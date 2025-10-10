@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-06-22 (Huygens, Constantijn - Vend\u00f4me, Louis de)",
+                "id": "huyg001/6451"
+            },
+            {
+                "score": "54%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "53%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "52%",
+                "title": "1631-10-08 (Huygens, Constantijn - Bocstadius, Abraham)",
+                "id": "huyg001/0638"
+            },
+            {
+                "score": "52%",
+                "title": "1695-07-12 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0148"
+            },
+            {
+                "score": "52%",
+                "title": "1700-06-16 (Leeuwenhoek, Antoni van - ?)",
+                "id": "leeu027/0213"
+            },
+            {
+                "score": "51%",
+                "title": "1671 (Swammerdam, Jan - Graaf, Reinier de)",
+                "id": "swam001/0027"
+            },
+            {
+                "score": "51%",
+                "title": "1645-08-04 (Huygens, Constantijn - Brasset, Jean)",
+                "id": "huyg001/4054"
+            },
+            {
+                "score": "51%",
+                "title": "1693-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0129"
+            },
+            {
+                "score": "51%",
+                "title": "1698-12-17 (Leeuwenhoek, Antoni van - Zoelen, Harmen van)",
+                "id": "leeu027/0196"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-06-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Aix-en-Provence (fr)]",
+        "recipient": "Vend\u00f4me, Louis de (1612-1669)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6451",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6451",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.272\">Met genoegen heb ik voldaan aan uw verzoek, om te zorgen voor de belangen van het geslacht de <span class=\"upername\">Malyeay</span> en voor die van den heer <span class=\"upername\">de Rovre</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Orange, 22<span class=\"sup\">e</span> Juin 65.</p>\n</div>\n</div>\n"
+}

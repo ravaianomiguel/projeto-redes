@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-06~ (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/3974"
+            },
+            {
+                "score": "52%",
+                "title": "1664-04-11 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6247"
+            },
+            {
+                "score": "52%",
+                "title": "1664-08-15 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6324"
+            },
+            {
+                "score": "52%",
+                "title": "1703-11-03 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0242"
+            },
+            {
+                "score": "51%",
+                "title": "1632-04-09 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1760"
+            },
+            {
+                "score": "51%",
+                "title": "1679-03-30 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0151"
+            },
+            {
+                "score": "50%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "50%",
+                "title": "1635-12-29 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2418"
+            },
+            {
+                "score": "50%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "50%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "escole"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Egmond (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/3974",
+        "extra": {},
+        "date": "1645-06~",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3974",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.265\">De schrijver van het boek, dat gij mij gezonden hebt, heeft, dunkt mij, mijne werken niet heel goed gelezen. En zijne bewering, dat mijne beginselen\nniet genoeg op ervaring steunen, \u2018ce qui empeschera mes principes d'estre receus dans l'escole\u2019, schijnt mij zonder grond. Ik zou \u2018les argumens de l'escole\u2019 een slechten dienst bewijzen, als ik ze wilde weerleggen, maar ik heb mij met opzet daarvan onthouden.\nDe heer <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">Van Zurck</span> zal u wel meedeelen, wat er te Utrecht voorvalt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(Juin 1645).</p>\n</div>\n</div>\n"
+}

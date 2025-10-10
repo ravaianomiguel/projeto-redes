@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-02-17? (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0378"
+            },
+            {
+                "score": "81%",
+                "title": "1657-02-17 (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0377"
+            },
+            {
+                "score": "77%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "75%",
+                "title": "1652-12-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0144"
+            },
+            {
+                "score": "75%",
+                "title": "1658-02-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0462"
+            },
+            {
+                "score": "74%",
+                "title": "1658-02-26 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0466"
+            },
+            {
+                "score": "74%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "74%",
+                "title": "1657~ (Fermat, Pierre de - Mylon, Claude)",
+                "id": "huyg003/0374"
+            },
+            {
+                "score": "73%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "73%",
+                "title": "1661-12-20 (Fr\u00e9nicle de Bessy, Bernard - Wallis, John)",
+                "id": "huyg003/0972"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "problema"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0376",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Fermat, Pierre de (1601-1665)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Toulouse (fr)]",
+        "pid": "huyg003/0378",
+        "extra": {},
+        "date": "1657-02-17?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0378",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.059\">Sequuntur duo Problemata Domino <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">De Fermat</span> rursus proposita ejusdem argumenti.</p>\n<div class=\"section\">\n<h4 lang=\"la\">1<span class=\"sup\">mum</span> Problema.</h4>\n<p lang=\"?\" n=\"p2\" r=\"1.028\">Invenire duos Cubos numeros, qui simul additi conficiant Cubum, vel, si eosdem reperiri non obtingat, ostendere Problema esse impossibile.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"la\">2<span class=\"sup\">dum</span> Problema.</h4>\n<p lang=\"?\" n=\"p3\" r=\"1.021\">Ostendere, utrum perfecti numeri ali\u00e2 ratione qu\u00e0m ab <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclide</span> traditur propositione ultima libri 9<span class=\"sup\">ni</span> Elementorum, hoc est, absque progressione dupla, sint inveniendi, nec ne.</p>\n</div>\n</div>\n"
+}

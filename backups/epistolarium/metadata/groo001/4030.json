@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-03-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4030"
+            },
+            {
+                "score": "86%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "83%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "83%",
+                "title": "1632-02-06 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1739"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "83%",
+                "title": "1617-09-28 (Groot, Hugo de - Cunaeus, Petrus)",
+                "id": "groo001/0536"
+            },
+            {
+                "score": "83%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "83%",
+                "title": "1631-03-01 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/1597"
+            },
+            {
+                "score": "83%",
+                "title": "1635-07-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/2166"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "andelius"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4030",
+        "extra": {},
+        "date": "1639-03-23",
+        "language": "Latin"
+    },
+    "pid": "groo001/4030",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.174\">Inter eos, qui primo favente vento ad vos navigant, etiam erit juvenis nomine Andelius, qui has ad te perferet. Ei patruus est advocatus Andelius;\nqui ob familiaritatem, quae illi nobiscum intercedit bonaeque causae patrocinium, meretur sane, ut nepos suus - ita mihi loqui liceat - non postremo apud te sit loco. Plura non addam, ne actum agere videar; novi enim te quali adversus omnes populares nostros sis animo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.208\">Illud tamen oblivisci non possum. Hesterno die qui erat XXII Martij excessisse e vivis Ploisium, quondam judicem vestrum, cui satis fuit totos octodecim annos libertati tuae Lupesteiniacae supervixisse: ipse equidem neque meminerat amplius cruenti illius judicij et reliquis siquibus quippiam ea de re superesset memoriae, cum Themistocle oblivionis artem optabat.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.019\">Vale, frater optime.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae, XXIII Martij 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.433\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de la Reine et couronne de Su\u00e8de prez le Roy Tr\u00e8schrestien A Paris.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.042\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 23 Martii 1639 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "aij",
+            "roij",
+            "majest\u00e9",
+            "honneur",
+            "sujet",
+            "cost\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-08 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1529"
+            },
+            {
+                "score": "80%",
+                "title": "1667-01-06 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1570"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-19 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg003/1536"
+            },
+            {
+                "score": "78%",
+                "title": "1668-12-20 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1680"
+            },
+            {
+                "score": "77%",
+                "title": "1666-01-21 (Huygens, Constantijn - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1516"
+            },
+            {
+                "score": "77%",
+                "title": "1666-04-19 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/1534"
+            },
+            {
+                "score": "77%",
+                "title": "1685-11-08 (Huygens, Constantijn - Mesmes, Jean Antoine de)",
+                "id": "huyg003/2409"
+            },
+            {
+                "score": "76%",
+                "title": "1666-04-19 (Huygens, Constantijn - Gramont, Antoine de)",
+                "id": "huyg003/1535"
+            },
+            {
+                "score": "76%",
+                "title": "1667-01-06 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg003/1569"
+            },
+            {
+                "score": "76%",
+                "title": "1685-02-21 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2380"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg003/1529",
+        "language": "French"
+    },
+    "pid": "huyg003/1529",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">8 April 66.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur;</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.401\">J'aij receu auec ce que je doibs de respect \u00e0 ce qui passe par vos mains et de la part du Roij, le tesmoignage qu'il vous a pleu me rendre des gracieuses intentions de Sa Majest\u00e9 pour la personne de mon fils.\nIl est vraij, Monsieur, que me voijant auanc\u00e9 en aage, j'aij sujet de souhaitter que tous mes enfans me voijent mourir, et que particulierement la conuersation de cestuyci m'est tres-douce et precieuse, \u00e0 cause du beau talent qu'il possede sans vanit\u00e9 en plusieurs sciences de mon goust; mais quand j'oppose \u00e0 cela l'honneur de la seule bienveillance d'un si grand Roij pour mon enfant, je ne voij pas que la balance trebuche de mon cost\u00e9, et me dispose en suitte \u00e0 me soubmettre humblement aux ordres de Sa Majest\u00e9 de laquelle j'aij eu l'honneur d'estre accueilli auec tant de clemence, que je ne s\u00e7aurois manquer sans beaucoup d'ingratitude, de m'asseurer qu'elle voudra continuer au sils les mesmes bontez dont le Pere a tant sujet de se lou\u00ebr.\nC'est en quoij, Monsieur, je me trouue d'autant plus anim\u00e9, que vous daignez bien me faire esperer de le vouloir honorer de vostre protection.\nJ'ose croire qu'il s'evertuera \u00e0 meriter ceste grace par ses seruices, comme je ne cesseraij de faire de mon cost\u00e9 tant que vous aggreerez que j'aije l'honneur de me dire &c.</p>\n</div>\n"
+}

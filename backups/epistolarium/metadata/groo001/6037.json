@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6037"
+            },
+            {
+                "score": "83%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "83%",
+                "title": "1643-01-17 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6043"
+            },
+            {
+                "score": "82%",
+                "title": "1643-01-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6047"
+            },
+            {
+                "score": "82%",
+                "title": "1642-11-18 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5960"
+            },
+            {
+                "score": "82%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "82%",
+                "title": "1643-01-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6034"
+            },
+            {
+                "score": "82%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "82%",
+                "title": "1643-01-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6029"
+            },
+            {
+                "score": "81%",
+                "title": "1642-12-08 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5989"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roy",
+            "parlement",
+            "cardinal"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6037",
+        "extra": {},
+        "date": "1643-01-13",
+        "language": "French"
+    },
+    "pid": "groo001/6037",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.598\">Tout \u00e0 present je viens de recevoir vostre lettre du 15/25 Decembre et je veux esperer avecq vous que le roy et les evesques icy travailleront \u00e0 oster beaucoup d'abus et mauvaises coustumes gliss\u00e9es dans l'eglise. Je n'oublieray pas vos recommandations \u00e0 monsieur <span class=\"upername\">Spirinck</span> Silverkroon.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.477\">Les affaires icy ne vont point mal. Le roy est souventes fois au conseil, se sert principalement du <span class=\"rpername\" title=\"Mazarin, Jules (1602-1661)\">cardinal Mazarini</span> et de monsieur <span class=\"rpername\" title=\"Sublet, Fran\u00e7ois (1589-1645)\">de Noyers</span> et <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">de Chavigny</span>. Entre les parents du feu cardinal il y aura dispute pour la succession, qui est fort riche. Le roy commence \u00e0 addoucir beaucoup des choses enaigr\u00e9es. Il a laiss\u00e9 son frere revenir en cour et rappelle le <span class=\"rpername\" title=\"Vend\u00f4me, C\u00e9sar de (1594-1665)\">duc de Vendosme</span> et quelques autres.\nLe <span class=\"upername\">marescal de Bassompiere</span> et autres prisonniers ont bonne esperance. On fait de bons preparatifs pour la guerre en Italie, Espagne et aux Pais-Bas.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.531\">Grand nombre des bourgeois de Londres, ne pouvant plus souffrir la cessation du trafficq et des manufactures, font de grandes instances vers le parlement pour venir \u00e0 quelque accommodement avecq le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span>, qui a receu quelque escheq en divers endroicts et ne peut pas avoir l'assistance qu'il espere de Danemarcq pour ce qu'il ne tient pas des ports.\nLe <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> a assez d'affection pour ledit roy, mais les provinces\nles plus puissantes, soit par zele de religion, soit par jalousie, se veulent tenir dans la neutralit\u00e9 non pas toutesfois tellement qu'on ne voit leurs affections plus pencher pour le parlement.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.695\">Je demeure, monsieur, tousjours\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Le 13 Janvier 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

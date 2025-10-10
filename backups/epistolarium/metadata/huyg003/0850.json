@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "paquet",
+            "hier"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-03-21 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0850"
+            },
+            {
+                "score": "74%",
+                "title": "1667-08-12 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1596"
+            },
+            {
+                "score": "71%",
+                "title": "1664-08-06 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1249"
+            },
+            {
+                "score": "70%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "69%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "69%",
+                "title": "1660-11-04 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0800"
+            },
+            {
+                "score": "68%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "68%",
+                "title": "1672-04-08 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1879"
+            },
+            {
+                "score": "68%",
+                "title": "1658-10-30 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0543"
+            },
+            {
+                "score": "68%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-03-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/0850",
+        "language": "French"
+    },
+    "pid": "huyg003/0850",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.012\">Jeudy matin.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.510\">Je vous dis, Monsieur, encore vne fois Adieu bien mortifi\u00e9 de ne vous le pouuoir dire ch\u00e9s vous de viue voix comme il estoit bien raisonnable que je fisse. Donnes\nmoy de vos nouuelles quand vous ser\u00e9s a Londres pour m'oster d'inquietude et mandes moy si <span class=\"upername\">Milton</span> y est encore et sans estre recherch\u00e9 du pass\u00e9.\nJe receus hier vn paquet de Monsieur <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsius</span>.\nI'enuoye la Response a Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">de Beuning</span>.\nOblig\u00e9s moy de luy bailler la lettre latine que je vous remis hier afin quil la joigne a la mienne et quelles aillent ensemble dans son paquet. Je suis a vous sans reserue.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens de Zulikem</span>.</p>\n</div>\n"
+}

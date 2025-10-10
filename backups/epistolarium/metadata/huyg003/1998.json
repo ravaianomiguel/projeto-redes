@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-11-02 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1998"
+            },
+            {
+                "score": "80%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "80%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "80%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "80%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "79%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "79%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "79%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "79%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "79%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-11-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1998",
+        "language": "French"
+    },
+    "pid": "huyg003/1998",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.393\">Ayant rencontr\u00e9 cette bonne occasion du retour de Monsieur <span class=\"upername\">Esnault</span> en France, ie m'en suis voulu servir, au lieu de la Poste, pour vous envoyer cet inprim\u00e9, estant marri que ie n'ay pas quelque chose qui merite d'estre l\u00fb de vous et demeurant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Londres le 23 Octobre 74.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la Bibliotheque du Roy \u00e0 Paris.</p>\n</div>\n"
+}

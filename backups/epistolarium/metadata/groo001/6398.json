@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-09-01 (Groot, Hugo de - Oehm, Johann Bernhard von)",
+                "id": "groo001/6398"
+            },
+            {
+                "score": "74%",
+                "title": "1643-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6463"
+            },
+            {
+                "score": "72%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "72%",
+                "title": "1643-05-02 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6200"
+            },
+            {
+                "score": "71%",
+                "title": "1643-08-22 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6381"
+            },
+            {
+                "score": "71%",
+                "title": "1643-07-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6307"
+            },
+            {
+                "score": "71%",
+                "title": "1643-04-04 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6160"
+            },
+            {
+                "score": "71%",
+                "title": "1643-06-23 (Groot, Hugo de - ?)",
+                "id": "groo001/6278"
+            },
+            {
+                "score": "70%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "70%",
+                "title": "1635-08-02 (Groot, Hugo de - Otto)",
+                "id": "groo001/2213"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "seigneurie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oehm, Johann Bernhard von (-1656)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/6398",
+        "extra": {},
+        "date": "1643-09-01",
+        "language": "French"
+    },
+    "pid": "groo001/6398",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.426\">J'ay est\u00e9 bien aize d'apprendre par la lettre de vostre Seigneurie qu'il n'y a pas eu du changement au serment des colonels wimariens comme le bruict avoit couru icy, et je remercie vostre Seigneurie de l'avis sur le faict de mon fils le plus jeune.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.294\">Icy la regence ne va pas mal. La bataille de Rocroi et la prise de Theonville donnent de la reputation aux affaires. Messieurs <span class=\"upername\">de Chavigni</span> et <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">d'Avaux</span> se preparent pour aller au traitt\u00e9 d'Allemaigne, Et le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> part pour mettre la paix dans l'Angleterre. Ceux de la Suede, de l'empereur, de Dannemarck sont en chemin, ou bien sur les lieux de la conference.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.551\">Je demeure, monsieur,\n<br/>de vostre Seigneurie le tres humble serviteur.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.191\">1 Septembre 1643 \u00e0 Paris.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.235\"><span class=\"i\">Bovenaan de copie staat:</span> A m. Pochem.</p>\n</div>\n"
+}

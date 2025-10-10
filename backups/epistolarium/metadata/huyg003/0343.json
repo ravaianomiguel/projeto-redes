@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-10-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0343"
+            },
+            {
+                "score": "82%",
+                "title": "1615-03-14 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0392"
+            },
+            {
+                "score": "82%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "81%",
+                "title": "1639-11-25 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4403"
+            },
+            {
+                "score": "81%",
+                "title": "1621-05-28 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "id": "groo001/0646"
+            },
+            {
+                "score": "81%",
+                "title": "1644-09-05 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/7036"
+            },
+            {
+                "score": "81%",
+                "title": "1636-03-12 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/2506"
+            },
+            {
+                "score": "81%",
+                "title": "1642-10-20 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5926"
+            },
+            {
+                "score": "81%",
+                "title": "1644-10-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7089"
+            },
+            {
+                "score": "81%",
+                "title": "1635-10-16 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2315"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "profectus",
+            "die"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0343",
+        "extra": {},
+        "date": "1656-10-13",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0343",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.198\">Clarissimus Dominus <span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpius</span>, qui nudiustertius hinc in Angliam discessit, sibique constituerat Te coram, Hagam pertransiens, salutare, eodem die per Delphos est profectus, qua de re ut Te certiorem facerem per amicum rogavit, ne quid aegr\u00e8 feras, cum aliorum consortio, cum quibus est profectus, iter suum ex animo instituere ipsi non datum fuerit. Post tres autem vel 4<span class=\"sup\">or</span> septimanas, se, Deo dante, huc reversurum asseveravit, quo tempore Tuam Claritatem compellare ipsi visum fuit. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Lugd. Bat. 13 Octobris 1656.</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.082\">Literas meas die Lunae praeterito ad Te missas qu\u00f2d receperis non diffido, atque insertas ad <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylonium</span> destinatas simul fuisse amandatas. Iterum Vale.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.229\">Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>, gelogeert ten huijse van Myn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlechem</span>.\n<br/>op t'pleyn In S'Graven-Hage.\n<br/>Cito\n<br/>cito\n<br/>port.</p>\n</div>\n"
+}

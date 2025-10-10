@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "duas"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-10-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1262"
+            },
+            {
+                "score": "79%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "79%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "77%",
+                "title": "1660-04-07 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0739"
+            },
+            {
+                "score": "77%",
+                "title": "1664-10-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1259"
+            },
+            {
+                "score": "77%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            },
+            {
+                "score": "77%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "77%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "77%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "77%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-10-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1262",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1262",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Ad <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusium</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">28 Octobris 1664.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.065\">De literis ad Campanum gratias et salute <span class=\"rpername\" title=\"Ricci, Michael Angelo (1619-1692)\">Riccio</span> dicenda.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.010\">De thermometro suo aquae salsae, lentius esse. Expertus sum. Sed tubo breviori. Certius tamen drebbeliano. In vacuo nil erit differentiae.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.014\">Cur calore ascendat, quod sal misceatur magis aquae.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.002\">de pendulis isochronis egit pater <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabrius</span> in libro <span class=\"upername\">Mosneri</span> sed pleraque falsa dedit nec quidquam demonstravit.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.109\">Regulam universalem habeo ad plana et solida.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.174\">De constructione ejus problematis solutio ope cujusvis conicae sectionis. Qualibet ellipsi inter duas datas duas medias reperi jam olim ut jam tum significavi.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-05 (Huygens, Christiaan - Andel, Matthijs Huybertsz. van)",
+                "id": "huyg003/0289a"
+            },
+            {
+                "score": "78%",
+                "title": "1621-05-16 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0643"
+            },
+            {
+                "score": "77%",
+                "title": "1630-10-19 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1517"
+            },
+            {
+                "score": "77%",
+                "title": "1678-01-20 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0115"
+            },
+            {
+                "score": "77%",
+                "title": "1691-01-01 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2656"
+            },
+            {
+                "score": "76%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "76%",
+                "title": "1624-04-05 (Hoefnagel, Susanna - Huygens, Constantijn)",
+                "id": "huyg001/0226"
+            },
+            {
+                "score": "76%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "76%",
+                "title": "1649-09-05 (Willeborts Bossaert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/4976"
+            },
+            {
+                "score": "76%",
+                "title": "1625-05-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0978"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rossum",
+            "vader",
+            "schrijven",
+            "wesen",
+            "weten"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Andel, Matthijs Huybertsz. van (-1657)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Zuilichem (nl)]",
+        "pid": "huyg003/0289a",
+        "extra": {},
+        "date": "1656-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0289a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Andel, Matthijs Huybertsz. van (-1657)\">van den Andel</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.264\">Desen ingesloten is mij gisteren van mijn Vader van Brussel toegesonden.\nBegeert dat VE die voorts aen den Heer <span class=\"upername\">van Rossum</span> sult doen behandigen, ende met eenen aen hem schrijven dat hem gelieve te laeten weten tegens wat tijdt hem sal gelegen wesen tot Bommel te komen.\nAlsoo daertegens mijn Vader, ofte in sijn absentie mijn Broer Lodewyck en ick, sullen mede maecken aldaer te wesen.\nTot wat eynde sal hy uyt mijn vaders schrijvens verstaen.\nVE volghe alleen dese ordre en laete ons weten wat den Heer <span class=\"upername\">van Rossum</span> sal tot antwoordt schrijven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">VE.</p>\n</div>\n</div>\n"
+}

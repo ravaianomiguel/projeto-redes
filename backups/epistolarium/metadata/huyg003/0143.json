@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-12 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0143"
+            },
+            {
+                "score": "76%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "76%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0085a"
+            },
+            {
+                "score": "75%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            },
+            {
+                "score": "75%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "75%",
+                "title": "1650-09-27 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0085"
+            },
+            {
+                "score": "75%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "75%",
+                "title": "1612-04-23 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0235"
+            },
+            {
+                "score": "75%",
+                "title": "1651-10-25 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0100"
+            },
+            {
+                "score": "75%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0143",
+        "extra": {},
+        "date": "1652-12",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0143",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.254\">Nondum penitus me febris reliquit; adeo ut scribendis Theorematibus adhuc supersedere cogar. Lectione tamen Geometricorum scriptorum non abstineo, quum non videatur fieri posse ut sanitati noxiam adferant quae tam mirifice delectant. Gratissimum igitur mihi facies si epistolam Professoris Oxoniensis de qua nuper nobis sermo erat, miseris perlegendam, et si quid praeterea novae rei tibi obvenerit. Vale.</p>\n</div>\n"
+}

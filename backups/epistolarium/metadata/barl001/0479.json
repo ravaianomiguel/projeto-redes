@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-05-22 (Barlaeus, Caspar - Wicquefort, Joachim de)",
+                "id": "barl001/0479"
+            },
+            {
+                "score": "82%",
+                "title": "1617-12-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0548"
+            },
+            {
+                "score": "81%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "81%",
+                "title": "1621-08-13 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0676"
+            },
+            {
+                "score": "81%",
+                "title": "1643-09-26 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6443"
+            },
+            {
+                "score": "81%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "81%",
+                "title": "1634-08-07 (Groot, Hugo de - Dupuy, Jacques)",
+                "id": "groo001/1943"
+            },
+            {
+                "score": "81%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "81%",
+                "title": "1639-11-11 (Groot, Hugo de - Oxenstierna, Gabriel Gabrielsson)",
+                "id": "groo001/4377"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "futurum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Wicquefort, Joachim de (1600-1670)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "barl001/0479",
+        "extra": {},
+        "date": "1645-05-22",
+        "language": "Latin"
+    },
+    "pid": "barl001/0479",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.299\">Diu me expectatione tui suspensum tenuisti. Putabam utique futurum, ut adventu illustrissimi <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotii</span> huc pertrahi posses, quem salutavi obiter & paucis. Exceptus fuit a Senatu & Consulibus perhumaniter.</p>\n<div class=\"poem\" lang=\"la\">\nVeteris sunt haec vestigia recti.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.399\">Clade Gallorum indolui. Nimia securitate & hostium supino contemptu Marti vapulant. <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstensonius</span> adhuc cis Istrum est, hic terminus fortunae Gothicae. <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Princeps noster</span> nondum movet. nec ego. Futurum tamen propediem puto, ut Hagam excurram, videndi nepotis caussa, quem:</p>\n<div class=\"poem\" lang=\"la\">\nCasta Venus genuit, sed non Simoentis ad undam.<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.253\">Tu negotiis publicis privatisque districtus me & amicos nescis. Ulciscar injuriam dentibus, non ut te mordeam, sed fenula tua. Audio te purgare domi non Augiae stabulum, sed loca purgatissima. Insaniendum hic est matronis, ne in virorum capita saeviant. Ab hoc metu liber sum.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Vale. Amstelod. 22 Maji, 1645. </p>\n</div>\n</div>\n"
+}

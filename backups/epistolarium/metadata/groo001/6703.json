@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "92%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            },
+            {
+                "score": "92%",
+                "title": "1644-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6623"
+            },
+            {
+                "score": "92%",
+                "title": "1645-04-01 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7400"
+            },
+            {
+                "score": "92%",
+                "title": "1645-07-05 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7444"
+            },
+            {
+                "score": "91%",
+                "title": "1635-03-28 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2033"
+            },
+            {
+                "score": "91%",
+                "title": "1635-04-01 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2043"
+            },
+            {
+                "score": "91%",
+                "title": "1644-11-26 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7166"
+            },
+            {
+                "score": "91%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "91%",
+                "title": "1643-09-07 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6409"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oxenstiernam",
+            "darent",
+            "baronem",
+            "illustrissimum",
+            "scribo",
+            "excellentiam",
+            "excellentia",
+            "aliter",
+            "excellentiae",
+            "vestram"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Osnabr\u00fcck (de)",
+        "pid": "groo001/6703",
+        "extra": {},
+        "date": "1644-02-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/6703",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.284\">Percepi et pridem et ex eis quae nuper ad me e Batavis scripta sunt, inter reges Galliae, Hispaniae et Angliae convenisse ut aliter inter se, aliter cum caeteris regibus agerent. Itaque aliorum regum legatis legati ipsorum Excellentiae titulum modo darent, modo non darent suo arbitratu. Quare cum per illustrissimum dominum <span class=\"upername\">baronem Oxenstiernam</span> acceperim inter chartas alias exemplum literarum domini <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">Davausii</span> ad Excellentiam vestram, miratus sum dari quidem in mediis literis Excellentiae nomen, at non in initio\natque fine, ubi id fieri maxime oportebat. Id utrum casu factum sit, an vero consulto ob eam quam dixi causam, pro sua prudentia Excellentia vestra iudicabit et de caetero legatorum Gallicorum in hoc rerum genere dicta factaque considerabit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.223\">Quae hic geruntur, non magna sunt in pecuniae summa inopia. Eorum quae ad illustrissimum <span class=\"upername\">baronem Oxenstiernam</span> scribo, non dubito quin particeps fiat Excellentia vestra. Scribo autem diebus septimis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.066\">Deus, excellentissime domine, Excellentiam vestram servet,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.036\">Excellentiae vestrae servire paratissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">XIII Februarii 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.333\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvius</span>, conseiller d'estat, chancellier de la cour, ambassadeur et plenipotentiaire de la reine et couronne de Suede, etc., \u00e0 Osnabrug.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.326\"><span class=\"i\">Bovenaan de brief staat in een onbekende hand:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonis Grotii</span>, anno 1644, die XIII Februarii.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Joanni Salvio</span>.</p>\n</div>\n"
+}

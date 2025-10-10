@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-06-03 (Blon, Michel le - Huygens, Constantijn)",
+                "id": "huyg001/3009"
+            },
+            {
+                "score": "45%",
+                "title": "1639-04-25 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4083"
+            },
+            {
+                "score": "44%",
+                "title": "1641-05-24 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/2717"
+            },
+            {
+                "score": "44%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "43%",
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3142"
+            },
+            {
+                "score": "43%",
+                "title": "1653-11-17 (Huygens, Constantijn - Chifflet, Jean Jacques)",
+                "id": "huyg001/5315"
+            },
+            {
+                "score": "42%",
+                "title": "1639-04-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4076"
+            },
+            {
+                "score": "42%",
+                "title": "1645-09-15 (Reede, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/4114"
+            },
+            {
+                "score": "42%",
+                "title": "1635-08-10 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2231"
+            },
+            {
+                "score": "42%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Blon, Michel le (1587-1656)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Heerewaarden, Fort Voorne (nl)]",
+        "pid": "huyg001/3009",
+        "extra": {},
+        "date": "1642-06-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3009",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.369\">Op de secretarie van Z.H. schijnt een paspoort te zijn blijven liggen, dat de <span class=\"upername\">prinses van Barlaimont</span> den Rhijngraaf gevraagd had voor haar medicus <span class=\"upername\">Joan van Toll</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Haege, den 3 Junij 1642.</p>\n</div>\n</div>\n"
+}

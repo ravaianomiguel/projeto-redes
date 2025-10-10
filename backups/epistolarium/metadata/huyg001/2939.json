@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02-03 (Wijk bij Duurstede, regering van - Huygens, Constantijn)",
+                "id": "huyg001/2939"
+            },
+            {
+                "score": "58%",
+                "title": "1637-09-16 (Zuidland, Iman van - Huygens, Constantijn)",
+                "id": "huyg001/1696"
+            },
+            {
+                "score": "56%",
+                "title": "1646-05-03 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/4329"
+            },
+            {
+                "score": "54%",
+                "title": "1636-01-25 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1344"
+            },
+            {
+                "score": "54%",
+                "title": "1637-05-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3080"
+            },
+            {
+                "score": "54%",
+                "title": "1626-03-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1061"
+            },
+            {
+                "score": "54%",
+                "title": "1628-04-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1249"
+            },
+            {
+                "score": "54%",
+                "title": "1632-01-08 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1724"
+            },
+            {
+                "score": "54%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "53%",
+                "title": "1648-01-06 (Eyck, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/4731"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Wijk bij Duurstede, regering van",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Wijk bij Duurstede (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2939",
+        "extra": {},
+        "date": "1642-02-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2939",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.137\">Wij hebben uw neef, Jhr. <span class=\"upername\">Schaep</span>, niet kunnen voorthelpen, omdat er, voordat hij kwam, al aan anderen beloften waren gegeven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Wijck, den III<span class=\"sup\">e</span> Feb.<span class=\"sup\">rij</span> 1642.</p>\n</div>\n</div>\n"
+}

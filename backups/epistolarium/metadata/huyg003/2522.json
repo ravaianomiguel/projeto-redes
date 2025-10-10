@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "gent",
+            "receu",
+            "compte",
+            "vie",
+            "livres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1688-05-04 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2522"
+            },
+            {
+                "score": "79%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "79%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "78%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "78%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "78%",
+                "title": "1671-08-09 (Picard, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1838"
+            },
+            {
+                "score": "78%",
+                "title": "1664-05-23 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1233"
+            },
+            {
+                "score": "77%",
+                "title": "1692-01-01 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2725"
+            },
+            {
+                "score": "77%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "77%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1688-05-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Voorburg, Hofwijck (nl)",
+        "recipientLoc": "Apeldoorn, Het Loo (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2522",
+        "language": "French"
+    },
+    "pid": "huyg003/2522",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Hofwijck ce 4 May 1688.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.383\">Il y a 5 jours que je suis icy dans mon nouueau menage, et que je tracasse depuis le matin jusqu'au soir a ranger un peu toutes choses en ordre en attendant que ma galerie s'acheve, ou mes livres et une partie de mes meubles trouveront leur place. Je n'ay point fait de tour a la Haye pendant ce temps, ni je n'en ay receu aucune nouvelle, et fais ainsi mon premier essay de la vie solitaire dont il faudra que je tasche de m'accommoder. Ce qui me fait un peu de peine c'est d'estre seul a diner et a souper, quoy que j'aye cela de commun avec les testes couronnees.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.425\">Quelques jours devant que de quiter vostre ma\u00eeson j'ay receu de Madame vostre Femme les 4 mille livres dont vous m'estiez debiteur en vertu de nostre partage, en deduisant ce que je devois de la tenture de cuir dor\u00e8 &c. Je creus qu'il estoit juste qu'elle me mist aussi en compte ce que je vous ay coust\u00e8 a nourrir avec un laquay pendant plus de 4 mois mais elle l'a rejett\u00e8 bien loin m'assurant que vous l'en desavoueriez si elle en usoit autrement. Je vous demeure donc redevable a tous deux et vous remercie de tant de bons et agreables repas et d'avoir occup\u00e8 si longtemps une des belles chambres de vostre logis.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.391\">Mr. <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">de Gent</span> me dit devant mon depart qu'il avoit receu des nouuelles de\nMr. <span class=\"upername\">Graef</span> qui est sur son retour, et qu'entre autres choses il luy mande que le Sr. <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> est en vie contre ce qu'on avoit debit\u00e8, et qu'il a achet\u00e8 de luy pour le compte de Mr. <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">de Gent</span>, mais assez cher, deux petites lunettes de poche. C'est <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachio de divinis</span> qui est mort d'ou sera venu la meprise.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.424\">Mijn Heer\n<br/>Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">van Zuijlichem</span>\n<br/>Secretaris van sijn Hoogheijdt\n<br/>Op de Loo.</p>\n</div>\n"
+}

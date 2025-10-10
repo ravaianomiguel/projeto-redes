@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "familie",
+            "jongen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-10-26 (Huygens, Constantijn - Bruce, Alexander)",
+                "id": "huyg001/6585"
+            },
+            {
+                "score": "70%",
+                "title": "1662-07-27 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/5872"
+            },
+            {
+                "score": "70%",
+                "title": "1626-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1083"
+            },
+            {
+                "score": "70%",
+                "title": "1631-04-10 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1616"
+            },
+            {
+                "score": "69%",
+                "title": "1631-02-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1590"
+            },
+            {
+                "score": "69%",
+                "title": "1631-03-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1607"
+            },
+            {
+                "score": "68%",
+                "title": "1635-06-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2147"
+            },
+            {
+                "score": "68%",
+                "title": "1627-03-20 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1141"
+            },
+            {
+                "score": "68%",
+                "title": "1637-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3073"
+            },
+            {
+                "score": "68%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-10-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Bruce, Alexander (1629-1680)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6585",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6585",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.198\">Wilt gij den hierbij gaanden brief nog eens ter hand stellen aan den armen jongen <span class=\"upername\">Arnot</span>, die maar niet geplaatst wordt bij de lijfwacht des Konings? Zijn vader heeft hier door brutaal optreden zijne familie heel veel kwaad gedaan. Kan de familie in Schotland den jongen man niet helpen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 16/26 Octob. 66.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.373\">Mijn <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Archimedes</span> ligt te Parijs ziek, maar hoopt toch spoedig zijne <span class=\"i\">Dioptrica</span> uit te geven.</p>\n</div>\n"
+}

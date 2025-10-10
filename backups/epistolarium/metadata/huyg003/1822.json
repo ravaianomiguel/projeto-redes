@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "inprimer",
+            "boyle",
+            "touchant"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1822"
+            },
+            {
+                "score": "79%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            },
+            {
+                "score": "79%",
+                "title": "1661-06-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0868"
+            },
+            {
+                "score": "79%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "78%",
+                "title": "1658-04-18 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0482"
+            },
+            {
+                "score": "78%",
+                "title": "1669-11-11 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1779"
+            },
+            {
+                "score": "78%",
+                "title": "1666-01-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1518"
+            },
+            {
+                "score": "78%",
+                "title": "1662-05-18 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1015"
+            },
+            {
+                "score": "78%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            },
+            {
+                "score": "78%",
+                "title": "1671-11-07 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1853"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1822",
+        "language": "French"
+    },
+    "pid": "huyg003/1822",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.582\">Le porteur de celle-cy me donne la commodit\u00e9 de vous faire mes baisemains et de vous prier d'accepter des papiers annexes, o\u00f9 vous trouuerez quelques observations des Anses de Saturne, qui vous donneront occasion de faire reflexion sur vostre systeme de ce planete. J'esperois de vous envoyer par le mesme, quelques nouueaux trait\u00e9s de Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span>, touchant la merveilleuse rarefaction de l'Air, mesme sans chaleur, comme aussi touchant la duration de sa force elastique etc.. Mais l'inprimeur ayant tard\u00e9 plus long temps que ie ne croyois, ie pourray vous faire tenir cela par les mains de Monsieur vostre pere, auec quelque bonne piece de verre pour vn telescope.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.523\">Dans les Transactions de ce mois on fera inprimer l'observation de Monsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevel</span> de Transitu Lunae super Venerem l'11<span class=\"sup\">me</span> d'Octobre 1670, ce qui a est\u00e9 observ\u00e9 aussi par vn Astronome Anglois, qui sera pri\u00e9 de nous la donner pareillement pour le faire inprimer le mois apres. C'est tout ce que i'ay \u00e0 vous dire \u00e0 present, sinon que Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span> et Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> vous saluent tres affectueusement, et que ie suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.428\">Monsieur\n<br/>Vostre treshumble & tresobeissant Seruiteur\n<br/><span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.676\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>\u00e0 la Haye.</p>\n</div>\n"
+}

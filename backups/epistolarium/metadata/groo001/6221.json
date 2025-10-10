@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6221"
+            },
+            {
+                "score": "86%",
+                "title": "1643-09-07 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6409"
+            },
+            {
+                "score": "86%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "86%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "86%",
+                "title": "1639-10-11 (Groot, Hugo de - Ban\u00e9r, Johan Gustafsson)",
+                "id": "groo001/4333"
+            },
+            {
+                "score": "85%",
+                "title": "1639-10-11 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4334"
+            },
+            {
+                "score": "85%",
+                "title": "1644-06-06 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6897"
+            },
+            {
+                "score": "85%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            },
+            {
+                "score": "84%",
+                "title": "1643-06-22 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6275"
+            },
+            {
+                "score": "84%",
+                "title": "1644-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6623"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellentiae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Appelboom, Harald Andersson (1612-1674)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/6221",
+        "extra": {},
+        "date": "1643-05-18",
+        "language": "Latin"
+    },
+    "pid": "groo001/6221",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.161\">Illustrissime et excellentissime domine legate, domine et patrone magne,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.170\">Accepi a <span class=\"upername\">Chemnitio</span>, urbis Gedanensis secretario, iam diu Hamburgi commoranti, literas nonnullas quibus ad dissertatiunculam quandam respondet sibi a me communicatam. Quae quia meum superant captum et Excellentiae vestrae sublimi prudentiae optime conveniunt, qui non ita pridem summo cum applausu belli pacisque normam universo orbi praescripsit, ea in sinum Excellentiae vestrae devotus transmitto. Author manum non addidit, quod nemini constare volebat se tanta tam libere scripsisse.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.025\">Hisce Excellentiam vestram Deo supplex commendo et me favori Excellentiae vestrae submisse devoveo, futurus dum vixero, illustrissime et excellentissime domine,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.190\">illustrissimae Excellentiae vestrae addictissimus servitor,\n<br/><span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">H. Appelboom</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Amstelodami, 18 Maii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.001\"><span class=\"i\">Adres:</span> Illustrissimo viro domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, sacrae regiae Maiestatis Sueciae ad regem christianissimum ordinario legato, domino meo observando.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.273\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 26 Maii.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.055\"><span class=\"i\">En in dorso:</span> 16 [<span class=\"i\">sic</span>] Mey 1643 <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

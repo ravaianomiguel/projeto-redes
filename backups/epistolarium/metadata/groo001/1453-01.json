@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Barlaeus, Caspar (1584-1648)",
+        "appendixOf": "groo001/1453",
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1453-01",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "extra": {},
+        "date": "1629-12-12",
+        "language": "Latin"
+    },
+    "pid": "groo001/1453-01",
+    "keywords": {
+        "words": [
+            "divo",
+            "poetae",
+            "lecturum",
+            "traditum",
+            "paulo",
+            "litteris",
+            "nunquam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1629-12-12 (Groot, Willem de - Barlaeus, Caspar)",
+                "score": "100%",
+                "id": "groo001/1453-01"
+            },
+            {
+                "title": "1629-11-30 (Groot, Hugo de - Groot, Willem de)",
+                "score": "86%",
+                "id": "groo001/1451"
+            },
+            {
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "score": "86%",
+                "id": "barl001/0111"
+            },
+            {
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "86%",
+                "id": "groo001/1839"
+            },
+            {
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "score": "86%",
+                "id": "groo001/1454"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "86%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "85%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "85%",
+                "id": "groo001/4301"
+            },
+            {
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "score": "85%",
+                "id": "groo001/2302"
+            },
+            {
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "85%",
+                "id": "groo001/0086"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.006\">Clarissime eruditissimeque domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.300\">Indicaveram nuper amico seni me ex receptis a fratre litteris intelligere fasciculum poematis tui in Galliam missi nunquam hactenus traditum fratri, nunquam visum; superesse tamen spei aliquantulum ideoque Rothomagum destinatas ab ipso ad amicos litteras. Nunc alia in litteris XXX Novembris ad me datis habeo nova eaque longe meliora, quae quominus ipsius fratris verbis enuntiem rationem non video, quanquam non ignoro quid mihi ex comparatione meorum cum fraternis metuendum sit. Ille sic scribit: Viro eruditissimo et poetae optimo <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Caspari Barlaeo</span> significes rogo carmen ipsius pervenisse ad me post longas moras et diu quaesitum. Traditum <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinali Riceliaco</span>, qui traditurum se regi exemplum Maiestati ipsius destinatum spopondit, non etiam lecturum regem, ut qui Latine vix intelligat, sed se lecturum sine mora. An aliquid amplius sperare debeat dicere non ausim, tanta hic est circa res bonas negligentia. Ego tamen non deero.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.072\">Et hactenus quidem frater, cui de vitio saeculi nostri inveterato conquerenti libenter illud Venusini poetae succinerem:</p>\n<div class=\"poem\" lang=\"la\">\nAetas parentum, peior avis, tulit<br/>\nNos nequiores, mox datura<br/>\nProgeniem vitiosiorem.<br/>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.203\">Quem ego poetam vel propter hanc solam sententiam prophetae nomine decorarem adstipulante divo <span class=\"upername\">Paulo</span>, qui idem honoris Graeco poetae tribuit, nisi cogitarem superius <span class=\"upername\">Horatii</span> dictum praecipue in ecclesiis nostris locum habere, adeo ut non tantum mihi, sed et ipsi divo <span class=\"upername\">Paulo</span>, si viveret, rigidissima eam ob rem ecclesiae censura esset subeunda.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.021\">Vale, vir clarissime et poeseos hoc tempore ad senium vergentis statumen atque sufflamen, nosque si mereri videmur amare perge,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.351\">Claritudini tuae addictissimus,\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.414\">Hagae Comitum, XII Decembris 1629.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p8\" r=\"1.108\"><span class=\"i\">Adres:</span> Clarissimo eruditissimoque viro domino <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Caspari Barlaeo</span>, medicinae doctori, Lugdunum Batavorum.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.298\"><span class=\"i\">In dorso minuten van een tweetal Latijnse gedichten, vermoedelijk van de hand van <span class=\"upername\">Barlaeus</span>.</span></p>\n</div>\n"
+}

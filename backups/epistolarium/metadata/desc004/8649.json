@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-12-12 (Kristina, queen of Sweden - Descartes, Ren\u00e9)",
+                "id": "desc004/8649"
+            },
+            {
+                "score": "86%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "85%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "85%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8688"
+            },
+            {
+                "score": "85%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "85%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "84%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7609"
+            },
+            {
+                "score": "84%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "84%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "84%",
+                "title": "1648-05 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8631"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "confirm\u00e9",
+            "chanut",
+            "estime",
+            "donn\u00e9"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Egmond-Binnen (nl)]",
+        "pid": "desc004/8649",
+        "extra": {
+            "alt_id": [
+                "AM8-108-649",
+                "AT532",
+                "EJB708"
+            ]
+        },
+        "date": "1648-12-12",
+        "language": "French"
+    },
+    "pid": "desc004/8649",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.669\">Ma curiosit\u00e9 me porta, il y a quelque temps, de vous\nfaire demander par M. <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span> votre sentiment sur la\nquestion du souverain bien: l\u00e0-dessus, Monsieur, vous l'avez\nd\u00e9clar\u00e9 dans une lettre que vous avez pris la peine de\nm'\u00e9crire, de laquelle je pr\u00e9tends de vous remercier par la\npr\u00e9sente, comme aussi du <span class=\"i\">Trait\u00e9 des Passions</span> que vous y\navez joint; je vous assure, Monsieur, que ces pi\u00e8ces m'ont\nconfirm\u00e9 dans la bonne opinion que ledit sieur <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span>\nm'avait donn\u00e9 de vous. Je savais d\u00e9j\u00e0 que, pour \u00eatre son\nami, il ne faudrait pas avoir moins de vertu et de savoir\nque Dieu vous en a donn\u00e9, et l'estime qu'avec grande raison\nj'ai donn\u00e9 \u00e0 son m\u00e9rite m'obligeait de n'en avoir pas moins\npour vous; \u00e0 cette heure vous vous \u00eates fait conn\u00e2itre par\nles beaux livres que vous avez \u00e9crits, je vous remercie de\ntout mon coeur de ce que vous m'avez confirm\u00e9 et augment\u00e9\nl'estime que j'avais pour l'un et pour l'autre, et vous prie\nde croire que j'embrasserai avec plaisir toutes les occasions\nqui me permettront de vous t\u00e9moigner que vos m\u00e9rites\nvous ont acquis l'estime et l'affection de</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christine</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.396\">Stockholm, le 2 d\u00e9cembre 1648.</p>\n</div>\n</div>\n"
+}

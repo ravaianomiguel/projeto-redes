@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-06-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0296"
+            },
+            {
+                "score": "81%",
+                "title": "1656-10-12 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0342"
+            },
+            {
+                "score": "80%",
+                "title": "1656-06-23 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0306"
+            },
+            {
+                "score": "79%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "78%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "78%",
+                "title": "1656-06-01 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0297"
+            },
+            {
+                "score": "78%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "77%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "77%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "77%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "primaut\u00e8",
+            "amener",
+            "points",
+            "dez",
+            "avantage",
+            "servez",
+            "solution",
+            "composition",
+            "avantages",
+            "carcavy",
+            "suit",
+            "fermat",
+            "tire",
+            "raisons",
+            "toutefois",
+            "scavoir",
+            "tenir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0296",
+        "extra": {},
+        "date": "1656-06-01",
+        "language": "French"
+    },
+    "pid": "huyg003/0296",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.243\">remercier de exemplaires.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p2\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milon</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.434\">Vostre lettre du 13e may avec celle de Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> n'arriva icy que le 24<span class=\"sup\">e</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.444\">Les problemes de Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> sont tout a fait beaux dans le gendre, et mal aisez \u00e0 resoudre, au moins il me semblent tels a moy qui ne me suis gueres exerc\u00e8 dans les questions des nombres, parce que j'ay tousjours pris plus de plaisir \u00e0 celles de Geometrie. Toutefois j'essayeray encore si j'en puis devenir maistre, et si non j'espere que vous me ferez la faveur de me envoyer la solution que l'autheur en donnera ou quelquun parmy vous autres scavants. J'ay pris grand contentement \u00e0 veoir vostre raisonnement sur ce que j'avois propos\u00e8 du jeu des dez. qui ne vous a pas tromp\u00e8 dans les premiers articles, \u00e0 scavoir quand vous dites que l'avantage de celuy qui \u00e0 la primaut\u00e8 est \u00e0 celuy de l'autre comme 6 a 5 quand ils doivent amener un certain point avec un d\u00e8 seulement. et que les avantages seroyent comme 2 \u00e0 1 si le d\u00e8 avoit seulement deux faces. Tout cela est vray, mais il faut pourtant que vostre argumentation ne soit pas bien asseuree, puis qu'elle vous meine \u00e0 une fausse conclusion aux cas suivants. Vous dites que si deux joueurs <span class=\"i\">A</span> et <span class=\"i\">B</span> jouent avec deux dez pour amener un mesme nombre de points, comme 7, la primaut\u00e8 du joueur <span class=\"i\">A</span> luy vaudra \u00e0 l'egard de <span class=\"i\">B</span>, comme 36 a 35. Ou vous vouliez que la primaut\u00e8 donne esgal avantage, quelque nombre de points qu'on ait \u00e0 amener, car dans ce qui suit apres vous vous servez de ce theoreme comme demonstr\u00e8 generalement. Et toutefois il est evident qu'il y a plus grand avantage en la primaut\u00e8 qu'and il faut amener 7 points que quand il en faut 12, parce qu'on rencontre plus sacilement les 7 que les 12. Quand on tire \u00e0 7 points il s'en suit que l'avantage de celuy qui \u00e0 la primaut\u00e8 est a celuy de l'autre comme 6 a 5, parce qu'en jouant avec un d\u00e8 et tirant \u00e0 un certain\npoint il se trouve estre tel. car cecy m'est egalement difficile que d'amener 7 points avec deux dez. Mais quand on tire \u00e0 12 je trouve les avantages en la raison de 36 \u00e0 trente 35. Quand donc vous vous servez de la composition de deux raisons comme vous faites pour trouver la solution de mon probleme qui seront de 6 a 5, et de 5 a 6 il en resultera la raison d'egalit\u00e8. Dont il appert qu'une telle composition de Raisons n'y peut avoir lieu. J'attends avec impatience ce qu'en dira Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> pendant quoy vous me permettrez de tenir cachee la solution que je puis demonstrer estre veritable, et a la quelle si qu'elqu'un pretendroit de contredire, je pourrois luy gagner son argent. Comme si vous estiez content de mettre 7 contre 6, il y auroit grande apparence que vous perdriez. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.802\">Monsieur\n<br/>Vostre &c.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.405\">Je vous prie de faire tenir ma lettre cy jointe a Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> et de me faire scavoir s'il n'est pas surintendant de la maison de Monsieur le <span class=\"rpername\" title=\"Plessis, Roger du (1598-1674)\">Duc de Liancourt</span>.</p>\n</div>\n"
+}

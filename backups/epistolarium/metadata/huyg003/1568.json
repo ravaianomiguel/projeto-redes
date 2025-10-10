@@ -1,0 +1,91 @@
+{
+    "keywords": {
+        "words": [
+            "histoire",
+            "experiences",
+            "connoissance",
+            "examiner",
+            "remarques",
+            "assembl\u00e9e",
+            "occupation",
+            "force",
+            "animaux",
+            "causes",
+            "naturelle",
+            "matieres",
+            "utile",
+            "faudroit",
+            "pesanteur",
+            "feu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1568"
+            },
+            {
+                "score": "84%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "82%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "81%",
+                "title": "1662-07-14 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1032"
+            },
+            {
+                "score": "81%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "81%",
+                "title": "1668-10-26 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1668"
+            },
+            {
+                "score": "80%",
+                "title": "1669-04-26 (Huygens, Christiaan - Nulandt, Franciscus Gulielmus de)",
+                "id": "huyg003/1728"
+            },
+            {
+                "score": "80%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "80%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "80%",
+                "title": "1673-05 (Perrault, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1942"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1568",
+        "language": "French"
+    },
+    "pid": "huyg003/1568",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.300\">Faire des experiences du vuide par la machine et autrement et determiner la pesanteur de l'air.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.119\">Examiner la force de la poudre \u00e0 canon en l'enfermant en petite quantit\u00e8 dans une boiste de fer ou de cuivre fort espoisse.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.305\">Examiner de mesme facon la force de l'eau rarefi\u00e8 par le feu.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.181\">Examiner la force et la vistesse du vent et l'usage qu'on en tire \u00e0 la navigation et aux machines.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.416\">Examiner la force de la percussion ou la communication du mouvement dans la rencontre des corps, dont je crois avoir donn\u00e8 le premier les veritables regles.</p>\n<div class=\"section\">\n<h4 lang=\"fr\">Pour l'Assembl\u00e9e de Physique.</h4>\n<p lang=\"fr\" n=\"p6\" r=\"1.522\">La principale occupation de cette Assembl\u00e9e et la plus utile doibt estre, \u00e0 mon avis, de travailler \u00e0 l'histoire naturelle \u00e0 peu pres suivant le dessein de <span class=\"rpername\" title=\"Bacon, Francis (1561-1626)\">Verulamius</span>. Cette histoire consiste en experiences et en remarques et est l'unique moyen pour parvenir \u00e0 la connoissance des causes de tout ce qu'on voit dans la nature. Comme pour s\u00e7avoir ce que c'est que la pesanteur, le chaud, le froid, l'attraction de l'aimant, la lumiere, les couleurs, de quelles parties est compos\u00e8 l'air, l'eau, le feu et tous les autres corps, \u00e0 quoy sert la respiration des animaux, des quelle fa\u00e7on croissent les metaux, les pierres et les herbes, de toutes lesquelles choses on ne\ns\u00e7ait encore rien ou tres peu, n'y ayant pourtant rien au monde dont la connoissance seroit tant \u00e0 souhaiter et plus utile.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.344\">L'on devroit, suivant les diverses matieres dont j'en viens de nommer quelquesunes, distinguer les chapitres de cette histoire et y amasser toutes les remarques et experiences qui regardent chacune en particulier, et de ne se pas tant mettre en peine d'y rapporter des experiences rares et difficiles \u00e0 faire, que celles qui paroissent essentielles pour la descouverte de ce que l'on cherche, quand bien mesme elles seroient fort communes.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.449\">L'utilit\u00e8 d'une telle histoire faite avec fidelit\u00e8 s'estend a tout le genre humain et dans tous les si\u00e8cles \u00e0 venir, parce qu'outre le profit qu'on peut tirer des experiences particulieres pour divers usages, l'assemblage de toutes est tousjours un fondement assur\u00e8 pour bastir une philosophie naturelle, dans laquelle il faut necessairement proceder de la connoissance des effets \u00e0 celle des causes.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.447\">La chimie et la dissection des animaux sont assurement necessaires \u00e0 ce dessein, mais il faudroit que les operations de l'une ou de l'autre tendissent toujours \u00e0 augmenter cette histoire de quelque article important et qui regardast la decouverte de quelque chose qu'on se propose, sans perdre de temps \u00e0 plusieurs mesmes remarques de quelques circonstances dont la connoissance ne peut avoir de la suite; pour ne pas encourir le reproche que faisoit <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Seneque</span> aux philosophes anciens: <span class=\"i\">Invenissent for sitan necessaria nisi et superflua quaesissent</span>.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.493\">Il faudroit commencer par les matieres que l'on jugera les plus belles et utiles, dont on pourra distribuer plusieurs \u00e0 la fois \u00e0 autant de personnes de ceux qui composent l'assembl\u00e9e qui toutes les semaines y feront le rapport et lecture de ce qu'ils auront recueilli, et ce sera ainsi une occupation regl\u00e9e, dont le fruit sera indubitablement tres grand.</p>\n\n<p lang=\"?\" n=\"p11\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Benschop, Hendrik van (-1630)",
+        "recipient": "?",
+        "appendixOf": "groo001/0591A",
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0591A-01",
+        "senderLoc": "Poederoijen, Slot Loevestein (nl)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1619-07-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/0591A-01",
+    "keywords": {
+        "words": [
+            "lienis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1619-07-14 (Benschop, Hendrik van - ?)",
+                "score": "100%",
+                "id": "groo001/0591A-01"
+            },
+            {
+                "title": "1603-07-28 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "49%",
+                "id": "groo001/0045"
+            },
+            {
+                "title": "1606-04 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "49%",
+                "id": "groo001/0076"
+            },
+            {
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "48%",
+                "id": "groo001/2025"
+            },
+            {
+                "title": "1609-10-28 (Gruter, Janus - Groot, Hugo de)",
+                "score": "48%",
+                "id": "groo001/0177"
+            },
+            {
+                "title": "1658-09-09 (Vliet, Johannes van - Huygens, Christiaan)",
+                "score": "48%",
+                "id": "huyg003/0513"
+            },
+            {
+                "title": "1659-09-04 (Colvius, Andreas - Huygens, Christiaan)",
+                "score": "47%",
+                "id": "huyg003/0661"
+            },
+            {
+                "title": "1639-02-12 (Groot, Hugo de - Salm-Kyrburg, Johann Kasimir von)",
+                "score": "47%",
+                "id": "groo001/3970"
+            },
+            {
+                "title": "1612-02-23 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "47%",
+                "id": "groo001/0227"
+            },
+            {
+                "title": "1641-12-30 (Groot, Pieter de - Groot, Hugo de)",
+                "score": "47%",
+                "id": "groo001/5529"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.180\">Dominus <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> laborat obstructione lienis ex humore mixto pituitoso et melancholico. Symptomata graviora sunt dolor lienis et ex fumo seri vaporibus elevatis vertigo; febris per intervalla inordinata subinde exoritur ex humoribus praedictis corruptis aut putrefactis. Morbus est lentus. Ad curationem inter caetera aer liberior est commodiss[imus] et contractior nocivus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.181\"><span class=\"rpername\" title=\"Benschop, Hendrik van (-1630)\">Henricus Benscopius</span>,\n<br/>medicus reipublicae Gorinch[emii].</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">14 Iulii ex arce Louvesteyn.</p>\n</div>\n</div>\n"
+}

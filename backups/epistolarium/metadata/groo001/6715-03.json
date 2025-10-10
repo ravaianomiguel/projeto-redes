@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-02-08 (? - Duncan de Cerisantes, Marc)",
+                "id": "groo001/6715-03"
+            },
+            {
+                "score": "90%",
+                "title": "1644-02-08 (? - Duncan de Cerisantes, Marc)",
+                "id": "groo001/6715-02"
+            },
+            {
+                "score": "82%",
+                "title": "1644-02-06 (Duncan de Cerisantes, Marc - ?)",
+                "id": "groo001/6696-04"
+            },
+            {
+                "score": "82%",
+                "title": "1644-03-05 (? - Duncan de Cerisantes, Marc)",
+                "id": "groo001/6715-04"
+            },
+            {
+                "score": "78%",
+                "title": "1635-01-06 (Oxenstierna, Axel - Orl\u00e9ans, Gaston van)",
+                "id": "groo001/1964A-03"
+            },
+            {
+                "score": "78%",
+                "title": "1644-02-16 (Kristina, queen of Sweden - Bouthillier, L\u00e9on)",
+                "id": "groo001/6715-01"
+            },
+            {
+                "score": "78%",
+                "title": "1638-10-16 (Andersson, Samuel - Groot, Hugo de)",
+                "id": "groo001/3808A"
+            },
+            {
+                "score": "78%",
+                "title": "1641-06-08 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/5220"
+            },
+            {
+                "score": "77%",
+                "title": "1643-09-20 (Mylonius von Bi\u00f6renklou, Matthias - Groot, Hugo de)",
+                "id": "groo001/6435"
+            },
+            {
+                "score": "77%",
+                "title": "1635-01-06 (Oxenstierna, Axel - S\u00e9guier, Pierre)",
+                "id": "groo001/9999-03"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cerisantes",
+            "regiae",
+            "maiestatis",
+            "commissarios",
+            "legatos",
+            "maiestas",
+            "regia",
+            "domino",
+            "dominus"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6715",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "?",
+        "recipient": "Duncan de Cerisantes, Marc (1612-1648)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "?",
+        "pid": "groo001/6715-03",
+        "extra": {},
+        "date": "1644-02-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/6715-03",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.148\">Libellus memorialis accessorius pro domino <span class=\"rpername\" title=\"Duncan de Cerisantes, Marc (1612-1648)\">de Cerisantes</span>. A. G[yldenklau].</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.126\">Etsi in ipso principali libello, articulo [6], regiae Maiestati visum fuerit domino <span class=\"rpername\" title=\"Duncan de Cerisantes, Marc (1612-1648)\">de Cerisantes</span> ut, si pe(r se) reperit dominos legatos sive commissarios Gallicos in U(ni)to Belgio subsistere, ipse transmissis ad regios (Sue)cicos legatos literis eo confestim iter suscipiat, (cum) tamen e re et usu tum regiae Maiestatis tum domini de Serisantes erit ut mutua communicatio coram fiat inter legatos sive commissarios Suecicos et dictum consiliarium aulicum, poterit hic ad eos primo se recipere. Praesertim cum dominum de Saint-Romain Monasterii degere regia Maiestas intellexerit, ipse <span class=\"rpername\" title=\"Duncan de Cerisantes, Marc (1612-1648)\">de Cerisantes</span> eo itinere seu tutiori fortasse uti poterit. Quin, si in vicina ipsius itineri Holsatia constiterit sacrae regiae Maiestatis campimareschallus dominus <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstensohnius</span>, poterit dominus <span class=\"rpername\" title=\"Duncan de Cerisantes, Marc (1612-1648)\">de Cerisantes</span> ad eundem quoque se conferre, offerendo illi literas regiae Maiestatis et conferendo cum ipso super iis mandatis quae regia Maiestas consiliario suo aulico commisit in Gallia peragendis.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.160\">M[atthias] S[oop], C[laudius] C[hristierni] H[orn], C[laudius] Fl[emingh], A[xelius] O[xenstierna], G[abriel] O[xenstierna].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.268\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Datum Stockholm, anno 1644, Ianuarius 29. A. G[yldenklau].</p>\n</div>\n"
+}

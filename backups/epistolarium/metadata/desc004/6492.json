@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-08-04 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/6492"
+            },
+            {
+                "score": "85%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "83%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "83%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "83%",
+                "title": "1646-03-11 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7527"
+            },
+            {
+                "score": "83%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "83%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "82%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Fl\u00e9celles, Nicolas de)",
+                "id": "desc004/8702"
+            },
+            {
+                "score": "82%",
+                "title": "1642-11-17 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/5361"
+            },
+            {
+                "score": "82%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "82%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "derni\u00e8rement"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Leu de Wilhem, David le (1588-1658)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/6492",
+        "extra": {
+            "alt_id": [
+                "AM6-275-492",
+                "AT395",
+                "EJB546"
+            ]
+        },
+        "date": "1645-08-04",
+        "language": "French"
+    },
+    "pid": "desc004/6492",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.432\">L'esp\u00e9rance que vous m'aviez donn\u00e9e derni\u00e8rement,\nlorsque je partis de la Haye, que je pourrais encore avoir\nbient\u00f4t l'honneur de recevoir quelque lettre de Monsieur\n<span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span>, a \u00e9t\u00e9 cause que je ne me suis pas h\u00e2t\u00e9 de r\u00e9pondre\n\u00e0 celle que vous m'oblige\u00e2tes derni\u00e8rement de me donner de\nsa part, encore que, v\u00e9ritablement, je n'en aie point attendu\nd'autres de lui, pource que je ne juge pas qu'il me voul\u00fbt\nmaintenant conseiller de rien faire, touchant ce dont j'avais\nd\u00e9sir\u00e9 savoir son jugement. Mon adversaire en a tant\noffens\u00e9 d'autres, plus puissants que je ne suis, et qui ont\nplus d'int\u00e9r\u00eat que moi \u00e0 faire qu'il soit ch\u00e2ti\u00e9, que, s'ils n'en\npeuvent venir \u00e0 bout, ce n'est point \u00e0 moi \u00e0 l'entreprendre.\nEt sans \u00eatre opini\u00e2tre \u00e0 poursuivre mes ennemis, il me suffit\nd'\u00eatre constant \u00e0 honorer et d\u00e9sirer rendre service \u00e0 ceux\n\u00e0 qui j'en ai vou\u00e9. C'est pourquoi je serai toute ma vie,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.478\">D'Egmond, le 4 d'Ao\u00fbt 1645.</p>\n</div>\n</div>\n"
+}

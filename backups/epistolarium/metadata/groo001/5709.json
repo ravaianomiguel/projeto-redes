@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-07 (Groot, Hugo de - Mersenne, Marin)",
+                "id": "groo001/5709"
+            },
+            {
+                "score": "67%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "66%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "66%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "66%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            },
+            {
+                "score": "66%",
+                "title": "1649-10-17 (Descartes, Ren\u00e9 - Brasset, Jean)",
+                "id": "desc004/8690"
+            },
+            {
+                "score": "66%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "65%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "65%",
+                "title": "1656-12-24 (Huygens, Christiaan - Bartholin, Erasmus)",
+                "id": "huyg003/0361"
+            },
+            {
+                "score": "65%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5709",
+        "extra": {},
+        "date": "1642-05-07",
+        "language": "French"
+    },
+    "pid": "groo001/5709",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.513\">Je vous renvoie le livre aveq remerciement. Il merite d'estre leu, quand ce ne seroit qu'\u00e0 cause des conceptions hardies et fort semblables \u00e0 celles de monsieur <span class=\"upername\">Herbert</span>, cy-devant ambassadeur icy pour le roy de la Grand-Bretagne. Il y en a de telles, que je ne voudrois pas\nentreprendre de soustenir; de quoy nous parlerons plus emplement, quand vostre commodit\u00e9 le vous permettra,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.458\">vostre serviteur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Le 7 de May 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.211\"><span class=\"i\">In de marge van de copie te Rotterdam:</span> Pere Mercenne.</p>\n</div>\n"
+}

@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2131"
+            },
+            {
+                "score": "91%",
+                "title": "1638-05-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2156"
+            },
+            {
+                "score": "88%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "87%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "87%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "87%",
+                "title": "1637-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2129"
+            },
+            {
+                "score": "87%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "87%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "86%",
+                "title": "1638-03-01 (Descartes, Ren\u00e9 - Mydorge, Claude)",
+                "id": "desc004/2145"
+            },
+            {
+                "score": "86%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "carr\u00e9",
+            "g\u00e9om\u00e9trie",
+            "contingentes",
+            "r\u00e8gle",
+            "parabole",
+            "trouver",
+            "maxima",
+            "fa\u00e7on",
+            "probl\u00e8mes",
+            "cube",
+            "duplam",
+            "parall\u00e9l\u00e9pip\u00e8de",
+            "apollonius",
+            "fallit",
+            "inveniatur",
+            "unquam",
+            "terminis",
+            "savoir",
+            "terminus",
+            "methodus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Alkmaar (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/2131",
+        "extra": {
+            "alt_id": [
+                "AM2-071-131",
+                "AT099",
+                "EJB145"
+            ]
+        },
+        "date": "1638-01",
+        "language": "French"
+    },
+    "pid": "desc004/2131",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R(\u00e9v\u00e9rend) P(\u00e8re),</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.423\">Je serais bien aise de ne rien dire de l'\u00e9crit que vous\nm'avez envoy\u00e9, parce que je n'en saurai dire aucune chose\nqui soit \u00e0 l'avantage de celui qui l'a compos\u00e9. Mais, \u00e0 cause\nque je reconnais que c'est celui m\u00eame qui avait t\u00e2ch\u00e9 ci-<span class=\"pageBreak\"/>devant de r\u00e9futer ma <span class=\"i\">Dioptrique,</span> et que vous me mandez\nqu'il a envoy\u00e9 ceci apr\u00e8s avoir lu ma <span class=\"i\">G\u00e9om\u00e9trie</span> et s'\u00e9tonnant\nde ce que je n'avais point trouv\u00e9 la m\u00eame chose, c'est-\u00e09\ndire (comme j'ai sujet de l'interp4reter) \u00e0 dessein d'entrer en concurrence et de montrer qu'il sait en cela plus\nque moi; puis aussi, \u00e0 cause que j'apprends par vos lettres\nqu'il a la r\u00e9putation d'\u00eatre fort savant en G\u00e9om\u00e9trie, je crois\n\u00eatre oblig\u00e9 de lui r\u00e9pondre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.379\">Premi\u00e8rement donc, je trouve manifestement de l'erreur\nen sa r\u00e8gle, et encore plus en l'exemple qu'il en donne, pour\n<div class=\"figure\"><img alt=\"[AT1-487a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-487a.gif\"/></div>\ntrouver les contingentes\nde la parabole. Ce que je\nprouve en cette sorte.\nSoit <span class=\"math\">BDN</span> la parabole\ndonn\u00e9e, dont <span class=\"math\">DC</span> est le\ndiam\u00e8tre, et que du point\ndonn\u00e9 <span class=\"math\">B</span> il faille tirer la\nligne droite <span class=\"math\">BE</span>, qui rencontre <span class=\"math\">DC</span> au point <span class=\"math\">E</span>,\net qui soit la plus grande\nqu'on puisse tirer du\nm\u00eame point Ejusques \u00e0 la\nparabole: <span class=\"i\">sic enim proponitur quaerenda maxima.</span> Sa r\u00e8gle dit: <span class=\"i\">Statuatur\nquilibet quaestionis terminus esse </span><span class=\"math\"><span class=\"i\">A</span></span>; je prends\ndonc <span class=\"math\">EC</span> pour <span class=\"math\"><span class=\"i\">A</span></span>, ainsi\nqu'il a fait. <span class=\"i\">Et inveniatur maxima</span> (\u00e0 savoir <span class=\"math\">BE</span>) <span class=\"i\">in</span>\n<span class=\"pageBreak\"/>\n<span class=\"i\">terminis sub <span class=\"math\"><span class=\"i\">A</span></span> gradu, ut libet, involutis;</span> ce qui ne se\npeut faire mieux qu'en cette fa\u00e7on: que <span class=\"math\">BC</span> soit <span class=\"math\"><span class=\"i\">B</span></span>, le\ncarr\u00e9 de <span class=\"math\">BE</span> sera <span class=\"math\"><span class=\"i\">Aq</span> + <span class=\"i\">Bq</span></span>, \u00e0 cause de l'angle droit <span class=\"math\">BCE</span>.\n<span class=\"i\">Ponatur rursum idem terminus qui prius, esse </span><span class=\"math\"><span class=\"i\">A</span> + <span class=\"i\">E</span></span>:\n\u00e0 savoir, je sais que <span class=\"math\">EC</span> est <span class=\"math\"><span class=\"i\">A</span> + <span class=\"i\">E</span></span> (ou bien, suivant son\nexemple, <span class=\"math\"><span class=\"i\">A</span> \u2212 <span class=\"i\">E</span></span>, car l'un revient \u00e0 l'autre); <span class=\"i\">iterumque inveniatur maxima</span> (\u00e0 savoir <span class=\"math\">BE</span>) <span class=\"i\">in terminis sub <span class=\"math\"><span class=\"i\">A</span></span> et <span class=\"math\"><span class=\"i\">E</span></span> gradibus,\nut libet, coefficientibus;</span> ce qui ne se peut mieux faire qu'en\ncette sorte: posons que <span class=\"math\">CD</span> ait \u00e9t\u00e9 ci-devant <span class=\"math\"><span class=\"i\">D</span></span>, lorsque <span class=\"math\">BC</span>\n\u00e9tait <span class=\"math\"><span class=\"i\">B</span></span>, et le c\u00f4t\u00e9 droit de la parabole sera <span class=\"figure\"><img alt=\"[AM2L131F028.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F028.gif\" width=\"27\"/></span>, \u00e0 cause qu'il\nest \u00e0 <span class=\"math\">BC</span>, la ligne appliqu\u00e9e par ordre, comme <span class=\"math\">BC</span> est \u00e0 <span class=\"math\">CD</span>,\nle segment du diam\u00e8tre auquel elle est appliqu\u00e9e. C'est\npourquoi maintenant que <span class=\"math\">CE</span> est <span class=\"math\"><span class=\"i\">A</span> + <span class=\"i\">E</span></span>, <span class=\"math\">DC</span> est <span class=\"math\"><span class=\"i\">D</span> + <span class=\"i\">E</span></span>;\net le carr\u00e9 de <span class=\"math\">BC</span> est <span class=\"figure\"><img alt=\"[AM2L131F037.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F037.gif\" width=\"180\"/></span>, qui \u00e9tant ajout\u00e9 au\ncarr\u00e9 de <span class=\"math\">CE</span>, qui est <span class=\"math\"><span class=\"i\">Aq</span> + <span class=\"i\">A</span> <span class=\"i\">in</span> <span class=\"i\">E</span> <span class=\"i\">bis</span> + <span class=\"i\">Eq</span></span>, il fait le carr\u00e9 de\n<span class=\"math\">BE</span>. <span class=\"i\">Adaequentur duo homogenea maximae aequalia:</span> c'est-\u00e09dire que <span class=\"math\"><span class=\"i\">Aq</span> + <span class=\"i\">Bq</span></span> soit pos\u00e9 \u00e9gal \u00e0 <span class=\"figure\"><img alt=\"[AM2L131F042.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F042.gif\" width=\"367\"/></span><span class=\"i\">. Et demptis communibus,</span> il reste <span class=\"figure\"><img alt=\"[AM2L131F043.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F043.gif\" width=\"262\"/></span> \u00e9gal \u00e0 rien. <span class=\"i\">Applicentur ad <span class=\"math\"><span class=\"i\">E</span></span> etc.,</span> il vient\n<span class=\"figure\"><img alt=\"[AM2L131F045.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F045.gif\" width=\"152\"/></span><span class=\"i\">. Elidatur </span><span class=\"math\"><span class=\"i\">E</span></span>, il reste <span class=\"figure\"><img alt=\"[AM2L131F047.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L131F047.gif\" width=\"102\"/></span> \u00e9gal \u00e0 rien.\nCe qui ne donne point la valeur de la ligne <span class=\"math\"><span class=\"i\">A</span></span>, comme\nassure l'auteur, et par cons\u00e9quent sa r\u00e8gle est fausse.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.286\">Mais il se m\u00e9compte encore bien plus en l'exemple de la\nm\u00eame parabole, dont il t\u00e2che de trouver la contingente.\nCar, outre qu'il ne suit nullement sa r\u00e8gle, comme il para\u00eet\n<span class=\"pageBreak\"/>\nassez de ce que son calcul ne se rapporte point \u00e0 celui que\nje viens de faire, il use d'un raisonnement qui est tel que, si\nseulement au lieu de <span class=\"i\">Parabole et Parabolen</span> on met partout\nen son discours <span class=\"i\">Hyperbole et Hyperbolen,</span> ou le nom de\nquelque autre ligne courbe, telle que se puisse \u00eatre, sans y\nchanger au reste un seul mot, le tout suivra en m\u00eame fa\u00e7on\nqu'il fait touchant la parabole, jusques \u00e0 ces mots: <span class=\"i\">Ergo <span class=\"math\">CE</span>\nprobavimus duplam ipsius <span class=\"math\">CD</span>, quod quidem ita se habet.\nNec unquam fallit methodus</span> Au lieu desquels on peut mettre:\n<span class=\"i\">Non ideo sequitur <span class=\"math\">CE</span> duplam esse ipsius <span class=\"math\">CD</span>, nec unquam\nita se habet alibi qu\u00e0m in parabol\u00e2, ubi casu, et non ex vi\npraemissarum, verum concluditur; semperque fallit ista\nmethodus.</span> Si cet auteur s'est \u00e9tonn\u00e9 de ce que je n'ai point\nmis de telles r\u00e8gles en ma <span class=\"i\">G\u00e9om\u00e9trie,</span> j'ai beaucoup plus de\nraison de m'\u00e9tonner de ce qu'il a voulu entrer en lice avec de\nsi mauvaises armes.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.418\">Mais je lui veux bien encore donner le temps de remonter\n\u00e0 cheval, et de prendre toutes les meilleures qu'il e\u00fbt pu\nchoisir pour ce combat: qui sont que, si on change quelques\nmots de la r\u00e8gle qu'il propose pour trouver <span class=\"i\">Maximam et\nMinimam,</span> on la peut rendre vraie, et est assez bonne. Ce\nque je ne pourrais n\u00e9anmoins ici dire, si je ne l'avais su d\u00e8s\nauparavant que de voir son \u00e9crit; car, \u00e9tant tel qu'il est, il\nm'e\u00fbt plut\u00f4t emp\u00each\u00e9 de la trouver, qu'il ne m'y e\u00fbt aid\u00e9.\nMais encore que je l'aurais ignor\u00e9e, et que lui l'aurait parfaitement sue, il ne semble pas qu'il e\u00fbt pour cela aucune\nraison de la comparer avec celle qui est en ma <span class=\"i\">G\u00e9om\u00e9trie,</span>\ntouchant le premier sujet. Car, premi\u00e8rement, la sienne\n(c'est-\u00e0-dire celle qu'il a eu envie de trouver) est telle que,\nsans industrie et par hasard, on peut ais\u00e9ment tomber dans\nle chemin qu'il faut tenir pour la rencontrer, lequel n'est\nautre chose qu'une fausse position, fond\u00e9e sur la fa\u00e7on de\nd\u00e9montrer qui r\u00e9duit \u00e0 l'impossible, et qui est la moins\n<span class=\"pageBreak\"/>\nestim\u00e9e et la moins ing\u00e9nieuse de toutes celles dont on se\nsert en Math\u00e9matique. Au lieu que la mienne est tir\u00e9e d'une\nconnaissance de la nature des \u00e9quations, qui n'a jamais \u00e9t\u00e9,\nque je sache, assez expliqu\u00e9e ailleurs que dans le troisi\u00e8me\nlivre de ma <span class=\"i\">G\u00e9om\u00e9trie.</span> De sorte qu'elle n'e\u00fbt su \u00eatre invent\u00e9e\npar une personne qui aurait ignor\u00e9 le fonds de l'Alg\u00e8bre; et\nelle suit la plus noble fa\u00e7on de d\u00e9montrer qui puisse \u00eatre,\n\u00e0 savoir celle qu'on nomme <span class=\"i\">a priori.</span></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.461\">Puis, outre cela, sa r\u00e8gle pr\u00e9tendue n'est pas universelle\ncomme il lui semble, et elle ne se peut \u00e9tendre \u00e0 aucune des\nquestions qui sont un peu difficiles, mais seulement aux plus\n<div class=\"figure\"><img alt=\"[AT1-490a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-490a.gif\"/></div>\nais\u00e9es, ainsi qu'il pourra \u00e9prouver,\nsi apr\u00e8s l'avoir mieux dig\u00e9r\u00e9e il\nt\u00e2che de s'en servir pour trouver\nles contingentes, par exemple, de\nla ligne courbe <span class=\"math\">BDN</span>, que je suppose \u00eatre telle, qu'en quelque lieu\nde sa circonf\u00e9rence qu'on prenne le\npoint <span class=\"math\">B</span>, ayant tir\u00e9 la perpendiculaire <span class=\"math\">BC</span>, les deux cubes des deux\nlignes <span class=\"math\">BC</span> et <span class=\"math\">CD</span> soient ensemble\n\u00e9gaux au parall\u00e9l\u00e9pip\u00e8de des deux\nm\u00eames lignes <span class=\"math\">BC</span>, <span class=\"math\">CD</span> et de la ligne\ndonn\u00e9e <span class=\"math\">P</span> (\u00e0 savoir, si <span class=\"math\">P</span> est 9 et que\n<span class=\"math\">CD</span> soit 2, <span class=\"math\">BC</span> sera 4, parce que\nles cubes de 2 et de 4 qui sont 8 et\n64, font 72, et que le parall\u00e9l\u00e9pip\u00e8de compos\u00e9 de 9, 2 et 4 est\naussi 72). Car elle ne se peut appliquer, ni \u00e0 cet exemple, ni aux autres qui sont plus difficiles;\nau lieu que la mienne s'\u00e9tend g\u00e9n\u00e9ralement \u00e0 tous ceux\nqui peuvent tomber sous l'examen de la G\u00e9om\u00e9trie; non\nseulement en ce qui regarde les contingentes des lignes\ncourbes, mais il est aussi fort ais\u00e9 de l'appliquer \u00e0 trouver\n<span class=\"i\">maximas et minimas,</span> en toute autre sorte de probl\u00e8mes.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.391\">De fa\u00e7on que, s'il l'avait assez bien comprise, il n'aurait\npas dit, apr\u00e8s l'avoir lue, que j'ai omis cette mati\u00e8re en ma\n<span class=\"i\">G\u00e9om\u00e9trie.</span> Il est vrai toutefois que je n'y ai point mis ces\ntermes <span class=\"i\">de maximis et minimis,</span> dont la raison est, qu'ils ne\n<span class=\"pageBreak\"/>\nsont connus que parce qu'<span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonius</span> en a fait l'argument de\nson 5<span class=\"sup\">e</span> Livre, et que mon dessein n'a point \u00e9t\u00e9 de m'arr\u00eater \u00e0\nexpliquer aucune chose de ce que quelques autres ont d\u00e9j\u00e0\nsu, ni de r\u00e9parer les Livres perdus d'<span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonius</span>, comme\n<span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vi\u00e8te</span>, <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span>, <span class=\"rpername\" title=\"Ghetaldi, Marino (1568-1626)\">Marinus Ghetaldus</span>, etc., mais seulement de\npasser au del\u00e0 de tous c\u00f4t\u00e9s, comme j'ai assez fait voir: en\ncommen\u00e7ant par une question que <span class=\"rpername\" title=\"Pappus (290-350)\">Pappus</span> t\u00e9moigne n'avoir\npu \u00eatre trouv\u00e9e par aucun des Anciens; et par m\u00eame moyen,\nen composant et d\u00e9terminant tous les lieux solides, ce\nqu'<span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonius</span> cherchait encore; puis, en r\u00e9duisant par ordre\ntoutes les lignes courbes, la plupart desquelles n'avaient pas\nm\u00eame \u00e9t\u00e9 imagin\u00e9es, et donnant des exemples de la fa\u00e7on\ndont on peut trouver toutes leurs propri\u00e9t\u00e9s; puis enfin,\nen construisant, non seulement tous les probl\u00e8mes solides,\nmais aussi tous ceux qui vont au sursolide, ou au carr\u00e9 de\ncube, et par m\u00eame moyen enseignant \u00e0 les construire en une\ninfinit\u00e9 de diverses fa\u00e7ons. D'o\u00f9 l'on peut aussi apprendre \u00e0\nd\u00e9guiser en mille sortes la r\u00e8gle que j'ai donn\u00e9e pour trouver\nles contingentes, comme si c'\u00e9taient autant de r\u00e8gles diff\u00e9rentes. Mais j'ose dire qu'on n'en peut trouver aucune, si\nbonne et si g\u00e9n\u00e9rale que la mienne, qui soit tir\u00e9e d'un autre\nfondement.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.526\">Au reste, encore que j'aie \u00e9crit que ce Probl\u00e8me pour trouver les contingentes f\u00fbt le plus beau et le plus utile que je\nsusse, il faut remarquer que je n'ai pas dit pour cela qu'il\nf\u00fbt le plus difficile, comme il est manifeste que ceux que j'ai\nmis ensuite, touchant les figures des verres br\u00fblants, lesquels\nle pr\u00e9supposent, le sont davantage. De fa\u00e7on que ceux qui\nont envie de faire para\u00eetre qu'ils savent autant de G\u00e9om\u00e9trie\nque j'en ai \u00e9crit, ne doivent pas se contenter de chercher ce\nprobl\u00e8me par d'autres moyens que je n'ai fait, mais ils\ndevraient plut\u00f4t s'exercer \u00e0 composer tous les lieux sursolides, ainsi que j'ai compos\u00e9 les solides, et \u00e0 expliquer la\nfigure des verres br\u00fblants, lorsque l'une de leurs superficies\nest une partie de Sph\u00e8re ou de Cono\u00efde donn\u00e9e, ainsi que\n<span class=\"pageBreak\"/>\nj'ai expliqu\u00e9 la fa\u00e7on d'en faire, qui aient l'une de leurs\nsuperficies autant concave ou convexe qu'on veut; et enfin\n\u00e0 construire tous les probl\u00e8mes qui montent au carr\u00e9 de\ncarr\u00e9 de carr\u00e9, ou au cube de cube, comme j'ai construit\ntous ceux qui montent au carr\u00e9 de cube. Et apr\u00e8s qu'ils\nauront trouv\u00e9 tout cela, je pr\u00e9tends encore qu'ils m'en\ndevront savoir gr\u00e9, au moins s'ils se sont servis \u00e0 cet effet de\nma <span class=\"i\">G\u00e9om\u00e9trie,</span> \u00e0 cause qu'elle contient le chemin qu'il faut\ntenir pour y parvenir; et que, si m\u00eame ils ne s'en sont point\nservis, ils ne doivent pas pour cela pr\u00e9tendre aucun avantage par-dessus moi, d'autant qu'il n'y a aucune de ces choses,\nque je ne trouve autant qu'elle est trouvable, lorsque je\nvoudrai prendre la peine d'en faire le calcul. Mais je crois\npouvoir employer mon temps plus utilement \u00e0 d'autres\nchoses. Je suis...</p>\n</div>\n"
+}

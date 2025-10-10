@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-11-13 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6451"
+            },
+            {
+                "score": "80%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "80%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "80%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "80%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "80%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "79%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "79%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "79%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "79%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/6451",
+        "extra": {
+            "alt_id": [
+                "AM6-172-451",
+                "AT",
+                "EJB495"
+            ]
+        },
+        "date": "1644-11-13",
+        "language": "French"
+    },
+    "pid": "desc004/6451",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.568\">Ces lettres me furent donn\u00e9es jeudi au soir \u00e0 Calais par\nun nomm\u00e9 Mr. <span class=\"upername\">Aquilius</span> qu'on m'a dit \u00eatre Agent de Mrs. des\n\u00e9tats dans les arm\u00e9es de France. Il n'a d\u00e9sir\u00e9 de moi sinon\nque je vous les misse entre les mains quand je serais \u00e0 la\nHaye, et ne m'a point dit qu'il y eut rien de press\u00e9. Mais\nje rev\u00e8re si fort le nom que j'ai vu en la suscription, que ne\npouvant avoir l'honneur de vous voir que dans un jour ou\ndeux, j'ai cru \u00eatre oblig\u00e9 de vous les envoyer le plus t\u00f4t\nqu'il est possible. Et je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.411\">Monsieur,\n<br/>Votre tr\u00e8s humble\n<br/>et tr\u00e8s fid\u00e8le serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.353\">De Dort, le 13 Novembre 1644.</p>\n</div>\n</div>\n"
+}

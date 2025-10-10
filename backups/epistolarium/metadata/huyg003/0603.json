@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-03-27 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0603"
+            },
+            {
+                "score": "47%",
+                "title": "1702-04-28 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0237"
+            },
+            {
+                "score": "47%",
+                "title": "1701-08-26 (Leeuwenhoek, Antoni van - Reede van Renswoude, Frederik Adriaan van)",
+                "id": "leeu027/0229"
+            },
+            {
+                "score": "47%",
+                "title": "1701-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0232"
+            },
+            {
+                "score": "46%",
+                "title": "1679-09-09 (Hartsoeker, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/2194"
+            },
+            {
+                "score": "46%",
+                "title": "1701-08-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0228"
+            },
+            {
+                "score": "46%",
+                "title": "1659-09-18 (Huygens, Christiaan - Bellair, Charles)",
+                "id": "huyg003/0667"
+            },
+            {
+                "score": "46%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "46%",
+                "title": "1700 (Leeuwenhoek, Antoni van - ?)",
+                "id": "leeu027/0217"
+            },
+            {
+                "score": "46%",
+                "title": "1692-04-22 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0120"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0603",
+        "extra": {},
+        "date": "1659-03-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0603",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaut</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.227\">Viens de recevoir.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.307\">Verwondert dat de glasen niet heeft ontfangen of hij kan vernemen nae <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.047\">Het horologe tot le <span class=\"upername\">comte de Briene</span>. <span class=\"rpername\" title=\"Hanet, Nicolas (fl. 1658-1660)\">Hanet</span>.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.235\">Guerre civile, <span class=\"rpername\" title=\"Boileau, Gilles (1631-1669)\">Boileau</span> aen <span class=\"upername\">Briene</span>, <span class=\"rpername\" title=\"Pellisson, Paul (1624-1693)\">Pelisson</span>.</p>\n<div class=\"comment\">\n<h4 lang=\"fr\">Traduction du sommaire</h4>\n<p lang=\"fr\" n=\"p6\" r=\"1.227\">Viens de recevoir.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.571\">Etonn\u00e9 qu'il n'a pas re\u00e7u les verres. S'il peut s'informer de <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.208\">L'horloge au <span class=\"upername\">comte de Brienne</span>. <span class=\"rpername\" title=\"Hanet, Nicolas (fl. 1658-1660)\">Hanet</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.173\">Guerre civile, <span class=\"rpername\" title=\"Boileau, Gilles (1631-1669)\">Boileau</span> \u00e0 <span class=\"upername\">Brienne</span>, <span class=\"rpername\" title=\"Pellisson, Paul (1624-1693)\">Pelisson</span>.</p>\n</div>\n</div>\n"
+}

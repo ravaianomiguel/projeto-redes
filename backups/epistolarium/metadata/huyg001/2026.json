@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-01-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/2026"
+            },
+            {
+                "score": "75%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "65%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "65%",
+                "title": "1645-03-18 (Dias, P.G. vas - Huygens, Constantijn)",
+                "id": "huyg001/3916"
+            },
+            {
+                "score": "65%",
+                "title": "1695-10-18 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0158"
+            },
+            {
+                "score": "64%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "64%",
+                "title": "1631-08-06 (Huygens, Constantijn - Ryder, Johannes)",
+                "id": "huyg001/0622"
+            },
+            {
+                "score": "64%",
+                "title": "1681-05-23 (Huygens, Constantijn - Francius, Petrus)",
+                "id": "huyg001/7176"
+            },
+            {
+                "score": "64%",
+                "title": "1699 (Leeuwenhoek, Antoni van - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "leeu027/0205"
+            },
+            {
+                "score": "64%",
+                "title": "1698-12-17 (Leeuwenhoek, Antoni van - Zoelen, Harmen van)",
+                "id": "leeu027/0196"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2026",
+        "extra": {},
+        "date": "1639-01-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2026",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.305\">Gij hebt mij veel genoegen gedaan door het zenden van uwe gedichten; dat op het boek van <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsius</span> is het grootsche werk van den grooten geleerde waardig.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Amstelod., XX Jan. 1639.</p>\n</div>\n</div>\n"
+}

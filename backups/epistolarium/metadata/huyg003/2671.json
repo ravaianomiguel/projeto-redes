@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "evolutione",
+            "aequalis",
+            "unde"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-03 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2671"
+            },
+            {
+                "score": "79%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "78%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "78%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "78%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "78%",
+                "title": "1691-05-05 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2681"
+            },
+            {
+                "score": "77%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "76%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0637"
+            },
+            {
+                "score": "76%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "76%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-03",
+        "extraFields": [],
+        "appendixOf": "huyg003/2670",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2671",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2671",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill25.gif\"/></div></p>\n<p lang=\"?\" n=\"p2\" r=\"1.032\">Sit MA ex evolutione EM. Ostenditur MPV==AN.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.053\">Sit PI ex evolutione ZP; unde PZ=IZ. Ostenditur PV aequalis IX. Ergo XI+IZ=VPZ.</p>\n\n<p lang=\"la\" n=\"p4\" r=\"1.188\">Propter aequalitatem angulorum in reflexione, est <span class=\"i\">\u03b1\u03b3</span>, pars reflexi, aequalis <span class=\"i\">\u03b2\u03b4</span> parti incidentis in <span class=\"i\">\u03b2</span>. Sed <span class=\"i\">\u03b9\u03f0</span> est=<span class=\"i\">\u03b1\u03b3</span> ex natura evolutarum. Ergo <span class=\"i\">\u03b9\u03f0</span>=<span class=\"i\">\u03b2\u03b4</span>. Itemque <span class=\"i\">\u03f0\u03bb</span>=<span class=\"i\">\u03b5\u03b7</span>, etc. Unde summa aequalis summae. Hoc est curva VM=AN. Sed ME est=EA, cum MA sit ex evolutione EM. Ergo tota VME=NA+AE sive 3/2 AN.</p>\n</div>\n"
+}

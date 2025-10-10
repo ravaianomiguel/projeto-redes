@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "aequatione",
+            "valor",
+            "curvae",
+            "aequationem",
+            "aequatio",
+            "exprimit",
+            "naturam",
+            "prima",
+            "nescio"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-02~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2737"
+            },
+            {
+                "score": "83%",
+                "title": "1692-02-12 (Huygens, Christiaan - Huygens, Hubertus)",
+                "id": "huyg003/2735"
+            },
+            {
+                "score": "81%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Colbert, Jean Baptiste)",
+                "id": "huyg003/1787"
+            },
+            {
+                "score": "80%",
+                "title": "1690-12 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2644"
+            },
+            {
+                "score": "80%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "79%",
+                "title": "1691-10 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2713"
+            },
+            {
+                "score": "78%",
+                "title": "1661-03-09 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0848"
+            },
+            {
+                "score": "77%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "77%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "77%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-02~",
+        "extraFields": [],
+        "appendixOf": "huyg003/2735",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2737",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2737",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.001\">Examen eorum quae habet <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huighenius</span> pag. 8 et 9.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.439\">Primum Exemplum erat ipsi aequatio <span class=\"i\">y</span><span class=\"sup\">3</span>+<span class=\"i\">ay\u03c8</span>=<span class=\"i\">b\u03c8\u03c8</span>-<span class=\"i\">\u03c8</span><span class=\"sup\">3</span>. Hanc aequationem pro ut voluit adsumsit dummodo <span class=\"i\">y</span> posita=o, etiam <span class=\"i\">\u03c8</span> foret=o.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill62.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill62.gif\"/>\n</div></p>\n<p lang=\"?\" n=\"p4\" r=\"1.002\">Spatium AEB curva AE, abscissa AB, et applicata normali BE, comprehensum, vocat <span class=\"i\">a\u03c8</span>; <span class=\"i\">a</span> est linea data. AB=<span class=\"i\">y</span>, BE=<span class=\"i\">x</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.166\">Haec aequatio spatium AEB exprimit per <span class=\"i\">y</span> et <span class=\"i\">a</span>, si lineae <span class=\"i\">\u03c8</span> valor inde eruatur.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.316\">Hinc invenit aequationem quae naturam curvae exprimit 3<span class=\"i\">ay</span><span class=\"sup\">2</span>+<span class=\"i\">ayx</span>=-<span class=\"i\">aa\u03c8</span>+2<span class=\"i\">bx\u03c8</span>+3<span class=\"i\">x\u03c8\u03c8</span>.</p>\n<p n=\"p7\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill63.gif\"/>\n</div></p>\n<p lang=\"?\" n=\"p8\" r=\"1.039\">Ego ipsius <span class=\"i\">y</span> muto in <span class=\"i\">x</span>; <span class=\"i\">x</span> in <span class=\"i\">z</span>; <span class=\"i\">a\u03c8</span> in \u00bd <span class=\"i\">yy</span> seu <span class=\"i\">\u03c8</span> in \u00bd <span class=\"i\">yy</span>/<span class=\"i\">a</span>.</p>\n<p lang=\"it\" n=\"p9\" r=\"1.053\">Ergo prima aequatio mihi fit:</p>\n<p lang=\"la\" n=\"p10\" r=\"1.328\"><span class=\"figure\"><img alt=\"[huyg003oeuv10fi473.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi473.gif\"/></span>; aequatio curvae effectricis AD.</p>\n<p lang=\"?\" n=\"p11\" r=\"1.040\"><span class=\"figure\"><img alt=\"[huyg003oeuv10fi474.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi474.gif\"/></span>; quadratura curvae AE, quae ex subnormalibus curvae AD constituitur, ut nempe BE sit aequalis subnormali BC, et sic ubique. Estque \u00bd qu. BD, seu \u00bd <span class=\"i\">yy</span>=spatio AEB ex Theor.<span class=\"sup\">a</span> <span class=\"rpername\" title=\"Barrow, Isaac (1630-1677)\">Barovij</span>.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.449\">Jam ad inveniendam aequationem curvae AE, primo secundum Regulam Tangentium, invenio ex aequatione hac ablatis fractionibus, subtangentem.</p>\n\n<ul lang=\"it\">\n<li>aequ<span class=\"sup\">o</span>. <span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">x</span><span class=\"sup\">3</span>+\u00bd <span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">xyy</span>-\u00bc <span class=\"i\">bay</span><span class=\"sup\">4</span>+\u215b<span class=\"i\">y</span><span class=\"sup\">6</span>=o</li>\n<li><span class=\"figure\"><img alt=\"[huyg003oeuv10fi247.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi247.gif\"/></span> subtangens BP.</li>\n<li><span class=\"figure\"><img alt=\"[huyg003oeuv10fi248.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi248.gif\"/></span> subnormalis BC.</li>\n<li>-<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">xz</span>+<span class=\"i\">bay</span><span class=\"sup\">2</span><span class=\"i\">z</span>-\u00be<span class=\"i\">y</span><span class=\"sup\">4</span><span class=\"i\">z</span>=3<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">xx</span>+\u00bd<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">yy</span> aequatio curvae AE.</li>\n</ul>\n\n<p lang=\"la\" n=\"p13\" r=\"1.224\">In hac aequatione si subftitui intelligatur valor <span class=\"i\">y</span>, inventus nempe ex aequatione prima <span class=\"figure\"><img alt=\"[huyg003oeuv10fi249.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi249.gif\"/></span>, (quod longum esset) habebitur ejusmodi, quae naturam expriment curvae AE per <span class=\"i\">x</span> et <span class=\"i\">z</span>.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.382\">Mutatis hic meis literis in ipsius idem significantes, fit:</p>\n\n<ul lang=\"it\">\n<li>-<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">yx</span>+2<span class=\"i\">baax\u03c8</span>-3<span class=\"i\">aa\u03c8\u03c8x</span>=3<span class=\"i\">\u00e1</span><span class=\"sup\">3</span><span class=\"i\">yy</span>+<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">\u03c8</span></li>\n<li>per <span class=\"i\">aa</span> div. 3<span class=\"i\">ayy</span>+<span class=\"i\">ayx</span>=-<span class=\"i\">a</span><span class=\"sup\">2</span><span class=\"i\">\u03c8</span>+2<span class=\"i\">bx\u03c8</span>-3<span class=\"i\">x\u03c8\u03c8</span>, aequ<span class=\"sup\">o</span> eadem</li>\n</ul>\n<p lang=\"la\" n=\"p15\" r=\"1.395\">quam supra.</p>\n\n<p lang=\"la\" n=\"p16\" r=\"1.151\">In caeteris exemplis eadem est ratio, nisi quod <span class=\"i\">\u03c8</span> in prima aequatione ad altiores gradus ascendit; unde valor ejus nescio qui inveniendus etiamsi immensum laborem subire non pigeat. Forsan Tschirnhausij inventis fidet, quae nescio an recte se habeant, certe nullius usus sunt.</p>\n</div>\n"
+}

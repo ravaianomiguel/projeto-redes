@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-07-05 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4722"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "91%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            },
+            {
+                "score": "91%",
+                "title": "1638-08-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3714"
+            },
+            {
+                "score": "91%",
+                "title": "1640-01-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4462"
+            },
+            {
+                "score": "91%",
+                "title": "1637-02-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2973"
+            },
+            {
+                "score": "91%",
+                "title": "1637-01-22 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2929"
+            },
+            {
+                "score": "91%",
+                "title": "1638-01-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3430"
+            },
+            {
+                "score": "91%",
+                "title": "1637-02-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2957"
+            },
+            {
+                "score": "91%",
+                "title": "1640-11-17 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4932"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "pacis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/4722",
+        "extra": {},
+        "date": "1640-07-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/4722",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.022\">Excellentissime et illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.232\">Cum his diebus adiissem Franciae cancellarium, ut quererer de vi facta Poissiaci adversus principis <span class=\"rpername\" title=\"Karl X Gustav, king of Sweden (1622-1660)\">Gustavi</span> familiam, voluit me cancellarius infra se collocare, ego vero sedem meam transmovi in locum superiorem dixique me facere, quod rationis esset, praeterea quae agerentur, scripturum me in Suediam. Video illos in animo habere magnum introducere discrimen inter regnum Suedicum ac Gallicum. Monendum autem hac de re Sublimitatem tuam censui, ut, si foedus renovetur, hoc quoque comprehendatur, ne minus honoris exhibeatur Suediae quam Angliae nunc aut antehac Hispaniae.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.262\">Vidit me postea <span class=\"rpername\" title=\"Mazarin, Jules (1602-1661)\">Mazarinus</span> pacis negotio a cardinali praepositus. Ex ejus sermonibus aliud judicare non possum quam id quidem agere Gallos, ut per disputationes de diplomatis ac titulis odium tardatae pacis in hostes rejiciant, caeterum nihil malle quam trahi bellum, plebi quidem grave, sed utile illorum rationibus, quorum res est in manu.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.072\">Deus, Excellentissime et illustrissime domine, Sublimitati tuae semper adsit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.272\">Sublimitatis tuae cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.230\">Lutetiae, XXV Junii/V Julii MDCXL.</p>\n</div>\n</div>\n"
+}

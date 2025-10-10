@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-02-13 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6704"
+            },
+            {
+                "score": "91%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "91%",
+                "title": "1641-04-13 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5140"
+            },
+            {
+                "score": "90%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-03 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4906"
+            },
+            {
+                "score": "90%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            },
+            {
+                "score": "90%",
+                "title": "1640-02-18 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4515"
+            },
+            {
+                "score": "90%",
+                "title": "1640-01-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4469"
+            },
+            {
+                "score": "90%",
+                "title": "1640-01-28 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4491"
+            },
+            {
+                "score": "90%",
+                "title": "1640-10-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4885"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "pacis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6704",
+        "extra": {},
+        "date": "1644-02-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/6704",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.358\">Gratias habeo pro remissis documentis. Videbimus quid hic fieri possit. Audio Bruxellae transactum negotium de captivis, etiam iis qui in Germania sunt, liberandis. Ita et noster libertatem recuperabit. Dominum <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardum</span> rogo urgeas, et editiones nostras.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.222\">Incendium illud in ecclesia aulica aliquid mali calvinismo mihi videtur portendere. Hic omnia sunt in veteri statu. Semina quidem sunt motuum, at motus nulli adhuc apparent. Exercitus parantur quatuor in Italia, Catalania, Alsatia et Campania. Ab Anglia nullam video spem pacis. Intrarunt eam hinc Scoti, inde Hiberni, et res regis ad Plimuthum retro eunt. Inter Barbarinos et Italiae principes foederatos magna spes pacis. Gallia vult conciliatrix esse inter Suedos et Danos.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.266\">Deus vos sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">13 Februarii 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/3226"
+            },
+            {
+                "score": "83%",
+                "title": "1687-06-17 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2466"
+            },
+            {
+                "score": "82%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "82%",
+                "title": "1670-11 (Leibniz, Gottfried Wilhelm - Oldenburg, Henry)",
+                "id": "huyg003/1821"
+            },
+            {
+                "score": "82%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "81%",
+                "title": "1652-12 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0142"
+            },
+            {
+                "score": "81%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "81%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "81%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "81%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "continuam",
+            "contemplatio",
+            "creatoris",
+            "simplicem",
+            "constantem",
+            "principiis",
+            "ordine",
+            "naturae",
+            "deum",
+            "unde"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Hogelande, Cornelis van (1590-1662)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/3226",
+        "extra": {
+            "alt_id": [
+                "AM3-312-226",
+                "AT179",
+                "EJB205"
+            ]
+        },
+        "date": "1639",
+        "language": "Latin"
+    },
+    "pid": "desc004/3226",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.236\">Quemadmodum Deus est unus et creavit Naturam\nunam, simplicem, continuam, ubique sibi cohaerentem et\nrespondentem, paucissimis constantem principiis elementis\nque, ex quibus infinitas propemodum res, sed in tria regna,\nMinerale, Vegetale et Animale, certo inter se ordine gradibusque distincta perduxit: ita et harum rerum cognitionem\nesse oportet, ad similitudinem unius Creatoris et unius\n<span class=\"pageBreak\"/>\nNaturae, unicam, simplicem, continuam, non interruptam,\npaucis constantem principiis (imo unico Principio principali)\nunde caetera omnia ad specialissima usque individuo nexu\net sapientissimo ordine deducta permanent, ut ita nostra\nde rebus universis et singulis contemplatio similis sit picturae\nvel speculo, Universi et Singularium ejusdem partium\nimaginem exactissime repraesentanti. De modo autem\nspeculum ejusmodi conficiendi, naturae maxime consentaneus, ille videtur (quem et Comenium hac de re libros\nMundi utriusque Majoris nimirum et Minoris cum libro\nScripturae, ut audio, potissimum consulentem, sibi eligere\nconficio), qui vestigia Creatoris in producendis rebus occuratissime observet: ita ut ex rationis lumine, primo, probetur\nnecessario concedendum esse rerum conditorem et Deum;\ndeinde Creaturae es pertractentur modo, quo Moses eas in\nGenesi su\u00e2 procreatas luculenter descripsit, quarum guberna<span class=\"pageBreak\"/>tionem libri profani, praecipue vero sacri ad finem usque\nsaeculorum continuandam explicant; denique ad Deum,\ntanquam ad punctum vel centrum unde progressa, omnia\nreducamus. Sicuti ex uno, per et ad unum contemplatio\nutilissima juxta atque jucundissima est futura.</p>\n</div>\n"
+}

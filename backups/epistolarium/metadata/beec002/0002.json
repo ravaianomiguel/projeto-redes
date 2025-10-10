@@ -1,0 +1,100 @@
+{
+    "meta": {
+        "sender": "Laren, Jeremias van (1590-1638)",
+        "recipient": "Beeckman, Isaac (1588-1637)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "beec002/0002",
+        "senderLoc": "Franeker (nl)",
+        "recipientLoc": "Zierikzee (nl)",
+        "extra": {},
+        "date": "1612-10-24",
+        "language": "Latin"
+    },
+    "pid": "beec002/0002",
+    "keywords": {
+        "words": [
+            "movetur",
+            "aer",
+            "vacuum",
+            "aerem",
+            "seinvicem",
+            "intermixtum",
+            "rariorfacta",
+            "majorem",
+            "subintrare",
+            "densari",
+            "rarescere",
+            "aqua",
+            "capit",
+            "globulis",
+            "ultimus",
+            "cedit",
+            "aere",
+            "subintrant",
+            "locum",
+            "animal"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1612-10-24 (Laren, Jeremias van - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "beec002/0002"
+            },
+            {
+                "title": "1613-11 (Beeckman, Isaac - Laren, Jeremias van)",
+                "score": "89%",
+                "id": "beec002/0003"
+            },
+            {
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "score": "76%",
+                "id": "desc004/4290"
+            },
+            {
+                "title": "1630-04-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "74%",
+                "id": "beec002/0019"
+            },
+            {
+                "title": "1649-08 (Descartes, Ren\u00e9 - More, Henry)",
+                "score": "74%",
+                "id": "desc004/8683"
+            },
+            {
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "score": "74%",
+                "id": "desc004/1f2a"
+            },
+            {
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "score": "74%",
+                "id": "desc004/7520"
+            },
+            {
+                "title": "1629-03 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "74%",
+                "id": "beec002/0013"
+            },
+            {
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "score": "74%",
+                "id": "desc004/4299"
+            },
+            {
+                "title": "1646-04-20 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "74%",
+                "id": "desc004/7532"
+            },
+            {
+                "title": "1649-07-23 (More, Henry - Descartes, Ren\u00e9)",
+                "score": "74%",
+                "id": "desc004/8681"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\"><span class=\"rpername\" title=\"Beeckman, Isaac (1588-1637)\">Isaaco Beeckmanno</span> amico veteri salutem \u00e0 Christo precatur <span class=\"rpername\" title=\"Laren, Jeremias van (1590-1638)\">Ierem. Larenus</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.426\">Etsi studium linguarum ac theologiae me totum requirit, nec ad philosophiam redire patitur, tamen surripio nonnunquam tempus quod huic impendam.\nId ipsum nunc feci, mi <span class=\"rpername\" title=\"Beeckman, Isaac (1588-1637)\">Beeckmanne</span>, non ut ingenium meum philosophicum proderem, sed ut proficerem ac tuae petitioni satisfacerem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.303\">Quaeris ex me an individuum in Logic\u00e2 debeat appellaris species.\nAffirmas hoc argumento: Quaecunque eandem rationem ad seinvicem servant, eodem titulo insigniri debent.\nUt autem se habet Petrus ad hominem et homo ad Petrum, sic se habet homo ad animal et animal ad hominem.\nErgo Petrus est species hominis, homo genus Petri.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.303\">Majorem inniti scribis huic notioni communi: Quod fieri potest per pauciora, mal\u00e8 fit per plura.\nSed nego minorem.\nRatio negationis est quia Petrus, ad hominem relatus, habet se ut natura singularis ad naturam universalem; homo autem relatus ad animal, habet se ut natura minus universalis ad naturam magis universalem.\nRamei nonnulli, quos concedo multos esse judiciosissimos, individuum quidem nominant speciem, sed speciem nimis lat\u00e8 sumunt.\nNam notio logica, rem universalem repraesentans, non debet eodem nomine appellari quo notio logica rem singularem repraesentans.\nNimirum; distinctis notionibus logicis distincta nomina sunt imponenda, si inveniri possunt.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.424\">Ad secundam quaestionem transeo: An in natur\u00e2 est vacuum? Esse probas hoc argumento: Quae eadem materia rariorfacta majorem capit locum, ei intermixtum est vacuum; aqua autem rariorfacta, si fiat aer, majorem capit locum; ergo aeri intermixtum est vacuum.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.400\">Quem syllogismum ad primam figuram refero, sed admodum, salvo tuo et aliorum judicio, intricatus mihi videtur.\nNam (ut omittam subjectum minoris) non includi subjecto majoris tanquam angusti\u00f9s suo latiori, quod fieri debet.\nIn prim\u00e2 figur\u00e2 apparent quatuor termini, quos sic numero: in duabus praemissis simul tres termini; in conclusione autem est unus terminus qui nec major, nec minor fuerit, nimirum aer; unde computo quatuor terminos.\nHoc modo mihi reformandus videtur syllogismus:</p>\n<p lang=\"la\" n=\"p7\" r=\"1.388\">Quae eadem materia rariorfacta majorem capit locum, ei est intermixtum vacuum; aqua rariorfacta et in aerem resoluta, est eadem materia quae majorem capit locum; ergo aquae rarefactae inque aerem resolutae, intermixtum est vacuum.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.237\">Sed nego utramque praemissam.\nMinorem quia aqua rariorfacta inque aerem resoluta, non est eadem materia, id est eadem res, neque habet eandem materiam proximam.\nSed hanc propositionem praetereo quia concess\u00e2, nihil facit ad stabiliendam tuam conclusionem de vacuo, quare ad majorem respondeo:</p>\n<p lang=\"la\" n=\"p9\" r=\"1.145\">Aerem qui ant\u00e8 aqua fuit, ampliorem quidem locum occupare, non tamen valere consequentiam ei intermixtum esse vacuum.\nInstas corpora seinvicem subintrare non posse, unde colligis, quia aerem subintrant corpora, esse vacuum in aere.\nSed nego seinvicem subintrare non posse, quia domum ceream undiquaque clausam, subintrare potest aqua, corpus humanum aer, fact\u00e2 respiratione pulmonum.\nQuod c\u00f9m dico, non intelligo absolut\u00e8 aerem penetrare ipsas partes, sed penetrare ipsas partes quatenus sunt porosae.\nPartes enim non porosas alicujus corporis aer penetrare nequit, atque hoc sensu vera est haec regula: Corpora seinvicem non subintrant.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.050\">Pergis argumentare: In continuo aut undique contiguo, nihil movetur.\nIn aere autem aves, in aqu\u00e2 pisces moventur; ergo non sunt undique contigua.\nMajorem hoc prosyllogismo confirmas: In quo movetur aliquid, id cedit; at undique contiguum non cedit; ergo in undique contiguo nihil movetur.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.216\">Sed h\u00eec tua minor stare non potest.\nSan\u00e8 in undique continuo aliquid movetur licet eo tempore quo movetur, aliquid in eo non sit continuum, sed discontinuum.\nInstas: undique contiguum non cedit, quod demonstratur globulis hisce seinvicem tangentibus 000000, ubi proximo moto, necessari\u00f2 movetur ultimus.\nRespondeo, etsi hoc verum esse concederem in globulis ejusdem duritiei, tamen non potest ex un\u00e2 praemiss\u00e2 particulari inferri conclusio universalis.\nSic enim argumentari videris in globulis seinvicem tangentibus: primo moto, movetur ultimus; ergo in omni continuo primo motu movetur ultimus, et per consequens etiam in aere, ultim\u00e2 vel infim\u00e2 parte mot\u00e2, movetur suprema.\nAdde esse exemplum dissimile, quod non potest applicari, quia globuli non ita rarescere et densari possunt quemadmodum aer, et hinc infimus aer motus non movet supremum, sed recedit in aerem sibi proximum collateralem et superiorem idque mobilitate velocissim\u00e2; et quo momento corpus locum suum relinquit, eo momento aer istius corporis spacium replevit.\nQuare duo sunt in aere quae cogitationem nostram suspensam tenent; velocissima ejus divisio ac repentina in quodvis alterius corporis spacium successio.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.159\">Quod autem existimas aerem non posse densari et rarescere sine vacuo, qu\u00e2 ratione id probas? San\u00e8 densus aer potest rarescere quia Deus ei potentiam rarescendi, subtilis aer densari, quia ei potentiam densandi indidit, non quia vacuum intermixtum habet.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.151\">Hactenus brevem et modestam ad tua argumenta responsionem dedi, quae si tibi non videbitur satis prolixa, temporis angustiae, si non satis subtilis, meae in philosophi\u00e2 infantiae ignoscas velim.\nSi lubet ulteri\u00f9s urgere et ostendere quid meae responsioni desit, aliqu\u00e2 secund\u00e2 epistol\u00e0 <doceas> quae mihi aeque ac prima voluptati erit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p14\">Vale.\n<br/>Scriptum 12, datum 24 Octob.\n<br/><span class=\"rpername\" title=\"Laren, Jeremias van (1590-1638)\">Jerem. Larenus</span></p>\n</div>\n<p lang=\"la\" n=\"p15\" r=\"1.129\">Salutem ex me Rectori heraeque dicas velim.</p>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p16\">Doctrin\u00e2 modesti\u00e2que ornato\n<br/>Viro juveni ac philosopho\n<br/><span class=\"rpername\" title=\"Beeckman, Isaac (1588-1637)\">Isaaco Beeckmanno</span>,\n<br/>commoranti\n<br/>Zirizeae.</p>\n</div>\n"
+}

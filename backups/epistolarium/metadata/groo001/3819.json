@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-10-30 (Groot, Hugo de - Andersson, Samuel)",
+                "id": "groo001/3819"
+            },
+            {
+                "score": "92%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "92%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "92%",
+                "title": "1638-12-11 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3885"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-24 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4940"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "92%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            },
+            {
+                "score": "92%",
+                "title": "1638-07-31 (Groot, Hugo de - Andersson, Samuel)",
+                "id": "groo001/3696"
+            },
+            {
+                "score": "92%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "91%",
+                "title": "1643-11-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6564"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "responso",
+            "belli",
+            "pacem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Andersson, Samuel (fl. 1638)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/3819",
+        "extra": {},
+        "date": "1638-10-30",
+        "language": "Latin"
+    },
+    "pid": "groo001/3819",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.071\">Clarissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.214\">Multum me obligavit sibi Claritudo vestra missa oratione Danorum et reginae dominae nostrae responso. Et hoc responso et literis, quas ab D. <span class=\"rpername\" title=\"Roe, Thomas (1581-1644)\">Roum</span> scripsit magnus D. cancellarius, nihil dici potuit, nihil est, quod cogitari possit\naut aequius aut prudentius. Felicem Suediam, quae tam bonis consiliis regitur; felices etiam vos, quibus datum sub tali magistro proficere. Pacem cupientium non est ad belli aspera addere contemptum eorum, qui, dum in armis sunt, hactenus saltem pares sunt et saepe ulciscendi se reperiunt occasionem. Qui autem adstringere nos volunt, ne pacem faciamus, nisi rebus suis bene positis, suscipere justam onerum partem debent praesertim potentes et longa pace opulenti hoc ipso nostris futuri feliciores, quod ad ferenda belli incommoda tanto serius et tam propinqua spe pacis accedunt.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.364\">Deus haec utraque consilia ad bonum tum orbis christiani, tum Suedici regni regat ac gubernet.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, 30 Octobris 1638.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.284\">Claritudinis vestrae studiosissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "soit",
+            "que"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-01 (Chambrun, Jacques Pineton de - Huygens, Constantijn)",
+                "id": "huyg001/6401"
+            },
+            {
+                "score": "52%",
+                "title": "1662-01-18 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5751"
+            },
+            {
+                "score": "50%",
+                "title": "1663-11-20 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6184"
+            },
+            {
+                "score": "47%",
+                "title": "1663-11-29 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6188"
+            },
+            {
+                "score": "47%",
+                "title": "1663-07-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6118"
+            },
+            {
+                "score": "46%",
+                "title": "1684-08-26 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/7220"
+            },
+            {
+                "score": "46%",
+                "title": "1658-03-20 (Cusance, Be\u0301atrix de - Huygens, Constantijn)",
+                "id": "huyg001/5577"
+            },
+            {
+                "score": "45%",
+                "title": "1665-02-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6405"
+            },
+            {
+                "score": "45%",
+                "title": "1641-08-31 (Wijts, Jacques - Huygens, Constantijn)",
+                "id": "huyg001/2841"
+            },
+            {
+                "score": "45%",
+                "title": "1663-01-18 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6014"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Chambrun, Jacques Pineton de (-1689)",
+        "pid": "huyg001/6401",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6401",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.217\">De katholieke geestelijken hebben een adres aan den Koning gezonden, om te verzoeken, \u2018que la perecation soit cess\u00e9e, avant que l'Estat soit entierement remis a son legitime souverain\u2019. Alleen de Franciscanen hebben niet geteekend. Wij verwachten u met ongeduld.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 1<span class=\"sup\">r</span> Fev. 1665.</p>\n</div>\n</div>\n"
+}

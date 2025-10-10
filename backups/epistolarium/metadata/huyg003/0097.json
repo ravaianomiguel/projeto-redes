@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0097"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "85%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "84%",
+                "title": "1641-11-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/5479"
+            },
+            {
+                "score": "84%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "84%",
+                "title": "1673-07-10 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/1960"
+            },
+            {
+                "score": "84%",
+                "title": "1602-09-04 (Groot, Hugo de - Bertius, Petrus)",
+                "id": "groo001/0036"
+            },
+            {
+                "score": "84%",
+                "title": "1614-08 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0367"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "videbo",
+            "errores",
+            "laetus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0098"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0097",
+        "extra": {},
+        "date": "1651-10",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0097",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">F. Schotenio</span> Viro Clarissimo S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.322\">Libellum meum a te perlectum et remissum laetus recepi, laetus inquam tam laudibus quibus me affatim cumulasti, nam cui non gratissimum accidat laudari \u00e0 laudato viro, quam accuratis in loca quaedam animadversionibus tuis, praecipu\u00e8 quod nonnulla de compositione et conversione rationis merito commonuisti, atque effecisti ut in posterum cautius ijs sim usurus. San\u00e8 si quando haec ut erant impressa fuissent, duos istos errores magno redemptos voluissem puto, etiamsi nullius ineptae ratiocinationis sed tantum incuriae indicium futuri fuerint atque tibi tam leves videantur ut ne errores quidem volueris vocare. De caetero videbo ut cum primum commodum erit, Theoremata ista in lucem edantur quandoquidem usque adeo absoluta et <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedea</span> tibi videntur.\nDe Patre <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio</span> dixi tibi nuper me machinari aliquid,\nquo Cyclometriam ipsius evertam, Eam jam duabus confutationibus ad absurdum deduxi. et constitui ad ipsum literas dare ut sciam num adhuc in sententia permaneat, ita enim et patri visum est atque utrum monitu meo Palinodiam edere malit an expectare ut ego quae deprehendi faciam publici juris. Videbo, quid hisce fecialibus responsi daturus sit, et interea bellum quam accuratissime potero instruere pergam. puto enim omnino eo opus fore.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.180\">Quae ad litem tuam pertinent, nimirum excerpta et exemplar apochae patris tui, quod petieras ea jam procuravi et penes me habeo, cumque a <span class=\"rpername\" title=\"Buysero, Laurens (-1674)\">Buseroio</span> subscripta erunt confestim patrono tuae causae mittentur. Vale.</p>\n</div>\n"
+}

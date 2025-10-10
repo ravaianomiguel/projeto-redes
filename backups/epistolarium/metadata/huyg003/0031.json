@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-01-24? (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0031"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "83%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "82%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "81%",
+                "title": "1659 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0678"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "80%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "79%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0992"
+            },
+            {
+                "score": "79%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "78%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cylindrus",
+            "rectus",
+            "basis",
+            "cylindrj",
+            "esto",
+            "aequalis",
+            "media",
+            "proportionalis",
+            "altitudo",
+            "quartj",
+            "diameter",
+            "superficiej",
+            "cylindrica",
+            "recta",
+            "portio",
+            "quartus",
+            "superficie",
+            "intelligatur",
+            "difficilis",
+            "demonstratio"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0030",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0031",
+        "extra": {},
+        "date": "1647-01-24?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0031",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill53.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill53.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.122\">Dato cylindro Scaleno: Inuenire cylindrum rectum, atque ex eius superficie Cylindrica quantumuis producta, portionem resecare aequalem superficiei cylindricae scalenae datae, quae portio fit eiusmodi vt \u00e0 quocunque terminj illius puncto, ad vnum idemque superficiej inueniendj cylindrj punctum, omnia interualla hoc est omnes rectae lineae ductae inter se sint aequales.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.345\">Esto recta <span class=\"math\">AB</span> aequalis diametro basis dati Cylindrj scalenj secta bifariam in <span class=\"math\">C</span>: recta autem <span class=\"math\">CD</span>. esto aequalis axj eiusdem; et angulus <span class=\"math\">DCB</span> sit inclinatio ipsius axis ad planum basis, ducatur recta <span class=\"math\">DE</span> perpendicularis ad rectam <span class=\"math\">AB</span> productam, si opus fuerit\nvsque in <span class=\"math\">E</span>, tum intelligatur secundus quidam Cylindrus, sed rectus, super eadem basj, cuius diameter <span class=\"math\">AB</span>, altitudo vero sit aequalis ipsi <span class=\"math\">CD</span>, Intelligatur etiam tertius Cylindrus idemque rectus, cuius diameter basis sit <span class=\"math\">CE</span>, & altitudo aequalis eidem <span class=\"math\">CD</span>.\nTandem jntelligatur quartus Cylindrus rectus quoque similis tertio, sed cuius superficies aequalis sit dimidiae superficiej secundj. In huius enim quartj Cylindrj superficie Cylindrica product\u00e2 quantum satis: jnteruallo autem lateris eiusdem quartj, delineabitur portio quaesita. Demonstratio longa est et difficilis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.215\">Quartus autem ille cylindrus sic inuenietur, inter <span class=\"math\">AC</span> et <span class=\"math\">CD</span> media proportionalis esto <span class=\"math\">F</span>. Item inter <span class=\"math\">CE</span> et <span class=\"math\">CD</span> media proportionalis esto <span class=\"math\">G</span>. atque vt <span class=\"math\">G</span> ad <span class=\"math\">CD</span> ita fiat <span class=\"math\">F</span> ad <span class=\"math\">H</span>. Et vt <span class=\"math\">G</span> ad <span class=\"math\">CE</span>, ita fiat <span class=\"math\">F</span> ad <span class=\"math\">I</span>, sicutj ergo <span class=\"math\">G</span> media proportionalis est inter <span class=\"math\">CE</span>, <span class=\"math\">CD</span>, sic <span class=\"math\">F</span> media erit inter <span class=\"math\">H</span> et <span class=\"math\">I</span>. eritque proportio eadem: quare Cylindrus rectus, cuius <span class=\"math\">H</span> erit altitudo, <span class=\"math\">I</span> autem diameter basis, est is quj quaeritur: nec difficilis est demonstratio.</p>\n</div>\n"
+}

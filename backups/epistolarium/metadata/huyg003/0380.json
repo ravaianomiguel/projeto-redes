@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-03-18 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0380"
+            },
+            {
+                "score": "82%",
+                "title": "1656-07-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0313"
+            },
+            {
+                "score": "82%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "81%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "81%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "81%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "81%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "80%",
+                "title": "1656-03-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0269"
+            },
+            {
+                "score": "80%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "80%",
+                "title": "1639-06-04 (Vossius, Gerardus - Groot, Hugo de)",
+                "id": "groo001/4148"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "qu\u00f2",
+            "operi",
+            "tractatum",
+            "loco",
+            "rogo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0380",
+        "extra": {},
+        "date": "1657-03-18",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0380",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.305\">Clarissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. a Schooten</span>. S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.250\">Ecce tibi, Vir Clarissime, tractatum tuum de Ratiocinijs in aleae ludo, \u00e0 me Latin\u00e8 versum, quem tibi remitto ut eum accurat\u00e8 perlegere digneris. Cum enim impraesentiarum tractatum ultimum mearum exercitationum praelo subjicere inceperint, cui h\u00ecc tuus Appendicis loco eleganter est accessurus, qu\u00f2 omnigena in Mathematicis exercendi materia cuivis constet, permittes confido, ut versionem hanc meam illius, \u00e0 te diligenter examinatam, coronidis loco operi meo subjungam. Quocirca rogo, ut ea, quae praefationis loco praemittere te velle antea dixisti, supplere non desistas, eaque porr\u00f2 adjungere, quae tibi visa sunt, qu\u00f2 simul omnia post 3 aut 4 septimanas, ubi ad finem operis mei perventum fuerit, typographo tradantur. Belgicam descriptionem tuam, ubi similiter \u00e0 te revisa ac ad umbilicum perducta erit, rogo ut perinde transmittere non grave ducas, ut illa non minus ornamento operi accedat. Caeterum responsum meum ad <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatij</span>\nquaestiones et <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylonij</span> epistolam credo \u00e0 te acceptum, et jam jam ad ipsum transmissum. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Dabam Lugd. Bat. 18 Martij, 1657.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.302\">A Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>, ten huijse van de Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span> op 't pleijn in S'Graven-Hage.\n<br/>cito port</p>\n</div>\n"
+}

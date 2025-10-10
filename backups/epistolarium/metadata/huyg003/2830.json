@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "rayons",
+            "caustiques",
+            "acause",
+            "avisa",
+            "etoient",
+            "bernouilli",
+            "incidence",
+            "rompus",
+            "egalit\u00e9",
+            "perpendiculaires",
+            "refraction",
+            "donn\u00e9",
+            "triangles",
+            "chemin",
+            "racines",
+            "differentes",
+            "paroist",
+            "arc",
+            "courbe",
+            "fautes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            },
+            {
+                "score": "86%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "86%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "86%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "85%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "85%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "85%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6414"
+            },
+            {
+                "score": "85%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "85%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "84%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-10-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Oucques (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2830",
+        "language": "French"
+    },
+    "pid": "huyg003/2830",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Ouques ce 21<span class=\"sup\">e</span> Octobre [1693].</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.537\">Je vous rends graces, Monsieur, de ce que vous m'avez fait appercevoir que mes deux courbes etoient de mesme espece. Ce qui m'avoit tromp\u00e9 etoit que les formules qui les donnent sont fort differentes, et que dans le cas d'egalit\u00e9 la premiere donne un cercle et la seconde une ligne droite. J'en vois \u00e0 present la raison qui consiste en ce que l'egalit\u00e9 <span class=\"i\">zz</span>-2<span class=\"i\">px</span>/<span class=\"i\">y z</span>=<span class=\"i\">pp</span>-<span class=\"i\">qq</span> a deux racines telles que l'une estant substitu\u00e9e dans la 1<span class=\"sup\">ere</span> formule et l'autre dans la 2.<span class=\"sup\">e</span> elles donnent les mesmes valeurs pour <span class=\"i\">y</span>. Le chemin ANMP de la courbe lors que <span class=\"i\">p</span> est moindre que\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill178.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill178.gif\"/></div>\n<span class=\"i\">q</span> est singulier et je n'en scais pas la raison c'est pourquoi vous me ferez plaisir de me l'apprendre. Jl me paroist que la description mechanique de mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilli</span> ne peut servir que pour la portion AN. J'atends avec impatience que vous fassiez part au public de vos nouveaux horloges qui ne craignent point l'agitation de la mer et de la courbe qui sert \u00e0 en regler le mouvement, et comme vous nous avez donn\u00e9 dans vos pendules une mesure tres exacte du temps pour les gens de terre, il ne restoit plus qu'a en faire de mesme pour les marins, ce qui sera d'un usage merveilleux pour les longitudes.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.397\">Le nom de l'autheur de la logistique ou de la science generale des lignes courbes ne vous est pas inconnu, car c'est Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">abb\u00e9 Catelan</span>. Son livre est rempli de tant de paralogismes et de fautes grossieres qu'il a est\u00e9 oblig\u00e9 enfin de le supprimer, quoi qu'il l'eust corrig\u00e9 auparavant par trois differentes fois. Son proced\u00e9 \u00e0 mon egard a est\u00e9 fort irregulier, il savoit qu'il y avoit plus de deux ans que j'avois travaill\u00e9 sur ces matieres et que j'avois mesme communiqu\u00e9 mes ecrits a quelques uns de mes amis qui etoient aussi des siens et qui lui en avoient montr\u00e9 quelque chose: cependant sans en rien dire a personne, il s'avisa de faire imprimer \u00e0 la chose: cependant sans en rien dire a personne, il s'avisa de faire imprimer \u00e0 la haste ce beau livre apparemment afin de me prevenir, et c'est ce qui m'a donn\u00e9 occasion d'en remarquer quelques unes des fautes les plus apparentes sous le nom de Mr. G***.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.512\">Mr. <span class=\"upername\">de Lagny</span> m'a fait present de son livre, c'est un homme assez habile dans les mathematiques. L'invention qu'il contient me paroist peu de chose, car ce n'est qu'une expression aproch\u00e9e de la racine des cubes imparfaits; or comme vous savez Monsieur on peut exprimer ces racines par des suites dont la somme de quelques uns des termes donne ces sortes d'expressions. Il est vrai que le chemin qu'il a suivi est different, mais il n'en est pas pour cela meilleur.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill179.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill179.gif\"/></div></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.242\">J'ai trouv\u00e9 un chemin fort court pour arriver \u00e0 la construction des caustiques par refraction de laquelle mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilli</span> fait un si grand mystere.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.301\">Soit une courbe quelconque DHM et un point rayonnant A d'ou partent les rayons d'incidence AH, A<span class=\"i\">h</span> infiniment proches l'un de l'autre: on demande le point de concours I des rayons rompus HI, <span class=\"i\">h</span>I, le rayon HB de la developp\u00e9e etant donn\u00e9.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.483\">Ayant men\u00e9 les perpendiculaires BC, B<span class=\"i\">c</span> et BE, B<span class=\"i\">e</span> tant sur les rayons d'incidence AH, A<span class=\"i\">h</span> que sur les rompus HI, <span class=\"i\">h</span>I, et decrit des centres A, I, et des rayons AH, IH, les petits arcs de cercle HK, HL (que l'on considere comme de petites droites perpendiculaires sur AH, <span class=\"i\">h</span>I) on nommera les donn\u00e9es AH, <span class=\"i\">y</span>; HC, <span class=\"i\">t</span>; HE, <span class=\"i\">s</span>; et la raison de BC \u00e0 BE, <span class=\"i\">m/n</span>; et le petit arc HK, <span class=\"i\">dx</span>.\nCela pos\u00e9 on aura, acause des triangles semblables BHC et <span class=\"i\">h</span>HK, BHE et <span class=\"i\">h</span>HL, AHK et AR<span class=\"i\">c</span>, les proportions suivantes HC:HE\u2237HK:HL=<span class=\"i\">sdx</span>/<span class=\"i\">t</span> et AH\u2237 AC\u2237HK:R<span class=\"i\">c</span>=<span class=\"i\">ydx</span>+<span class=\"i\">tdx</span>/<span class=\"i\">y</span>. Or par la propriet\u00e9 connue de la refraction B<span class=\"i\">c</span>:B<span class=\"i\">e</span>\u2237BC:BE, et partant B<span class=\"i\">c</span>-BC, c'est-\u00e0-dire R<span class=\"i\">c</span>:B<span class=\"i\">e</span>-BE, c'est-\u00e0-dire N<span class=\"i\">e</span>\u2237BC:BE\u2237<span class=\"i\">m</span>:<span class=\"i\">n</span>. On trouvera donc N<span class=\"i\">e</span>=<span class=\"i\">nydx</span>+<span class=\"i\">ntdx</span>/<span class=\"i\">my</span>, et acause des triangles semblables HLI, N<span class=\"i\">e</span>I; HL-N<span class=\"i\">e</span>:HL\u2237HE:HI=<span class=\"i\">mssy</span>/<span class=\"i\">msy</span>-<span class=\"i\">nty</span>-<span class=\"i\">ntt</span>, d'ou l'on tire la construction qui est dans les actes. On peut remarquer que cette valeur de HI se reduit \u00e0 <span class=\"i\">sy</span>/2<span class=\"i\">y</span>-<span class=\"i\">s</span>, dans les caustiques par\nreflexion, parce qu'alors <span class=\"i\">m</span>=<span class=\"i\">n</span>, et <span class=\"i\">t</span>=-<span class=\"i\">s</span>, le point C tombant de l'autre cot\u00e9 du point H par rapport au point E. Je suis \u00e0 la campagne pour quelque temps, mais cela ne doit pas vous empescher de me faire l'honneur de m'\u00e9crire parce que j'ai donn\u00e9 ordre qu'on m'envoyast vos lettres. Je suis tres sincerement Monsieur v\u00f4tre treshumble et tres obeissant serviteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Ms. de lHospital</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.074\">Hollande\n<br/>A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Huygens</span>, seigneur de Zeelhem in 't noordeinde naast de Crabre A la Haye.</p>\n</div>\n"
+}

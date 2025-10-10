@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "construction",
+            "palmam",
+            "primae",
+            "bernoullij",
+            "inventionis",
+            "catenaria",
+            "bernoully",
+            "connoitre",
+            "appliqu\u00e9e",
+            "hyperbole",
+            "leipsich",
+            "decouvertes",
+            "axe",
+            "vel",
+            "sommet",
+            "methode",
+            "demonstrations",
+            "inventions",
+            "egale",
+            "recherche"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-09-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2695"
+            },
+            {
+                "score": "86%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "86%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "86%",
+                "title": "1691-09-01 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2693"
+            },
+            {
+                "score": "84%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "84%",
+                "title": "1693-09-17 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2822"
+            },
+            {
+                "score": "84%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "84%",
+                "title": "1691-04-21 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2677"
+            },
+            {
+                "score": "84%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            },
+            {
+                "score": "84%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-09-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Voorburg, Hofwijck (nl)",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2695",
+        "language": "French"
+    },
+    "pid": "huyg003/2695",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Hofwijck \u00e0 la Haye ce 4 Septembre 1691.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.448\">Il y a 3 jours que je me donnay l'honneur de vous escrire une assez longue lettre. A peine une demie heure apres que je l'eus envoi\u00e9e \u00e0 la poste, je trouvay avec plaisir ce que jusques l\u00e0 je n'avois pu penetrer, scavoir la Reduction de la Construction de la Catenaria \u00e0 la quadrature de l'Hyperbole, de sorte que je souhaitois fort de faire revenir ma lettre pour y adjouter cela, mais comme je demeure icy \u00e0 ma maison de campagne, \u00e0 une lieue de la Haye, le courier auroit est\u00e8 parti devant que j'eusse pu contremander celuy que j'en avois charg\u00e8. Je n'ay donc pu m'empescher de vous escrire cette autre, non seulement pour vous epargner la peine de me montrer ce qui en cecy m'avoit sembl\u00e8 trop difficile, comme je vous en avois pri\u00e8, mais aussi pour vous faire voir la Construction qui m'est venue, asin que je puisse scavoir si je n'ay pas tenu la mesme route que vous, Monsieur, dans cette recherche; ce que je croiray estre ainsi, si j'apprens que vous ayez rencontr\u00e8 la mesme construction, devant que d'aller \u00e0 la vostre par les Logarithmes. C'est une merveille comment quelque fois en un clin d'oeil on s'apper\u00e7oit de ce qu'on n'a s\u00e7u voir auparavant quoy qu'en estant fort proche.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.393\">J'avoue qu'il y a eu du hazard et du bonheur \u00e0 mon egard, et c'estoit beaucoup de s\u00e7avoir que la chose estoit possible: c'est pourquoy j'admireray d'autant plus vostre methode, si elle vous a conduit d'abord \u00e0 faire cette decouverte, aussi bien que Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, sans que vous s\u00e7ussiez rien l'un de l'autre, quant \u00e0 ce point de recherche. Ma construction est telle: que CS, RV se coupent \u00e0 angles droits en B, qui soit le sommet de la Chainette, BC le parametre, \u00e0 qui soit prise egale BM.\nPour trouver la longueur de quelque appliqu\u00e9e AE \u00e0 un point A dans l'axe, il\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill39.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill39.gif\"/></div>\nfaut mettre CR egale \u00e0 CA, et sur CR mener la perpendiculaire RS, qui rencontre l'axe en S. Puis appliquer ST \u00e0 angles droits \u00e0 l'axe BS de la Parabole BT, dont le sommet soit B, le foier M. Alors, si de la courbe parabolique BT on oste la droite RS, ou bien RT, qui est tangente de la parabole en T, le reste sera egal \u00e0 l'appliqu\u00e9e AE. Cette construction differe beaucoup de celle de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullij</span> sans que je me puisse imaginer pourtant, par quelle autre voie la siene a est\u00e8 trouv\u00e9e hors celle que j'ay suivie.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.355\">Ce seroit une belle chose qu'une methode pour connoitre, quand l'equation d'une Courbe est donn\u00e9e, si sa dimension se peut reduire \u00e0 celle de l'Hyperbole ou du Cercle, et j'avois cru que vous et Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullij</span> aviez eu quelque telle invention. C'est ce qui m'a fait faire bien du chemin en vain, sans m'appercevoir\ndu veritable, qui est fort beau et sans beaucoup de detour, comme je crois que vous le scavez fort bien.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.399\">Avant hier me vint voir icy le Sr. <span class=\"upername\">Weigelius</span>, professeur \u00e0 Jena, qui m'entretint\nde ses grands desseins pour l'avancement des sciences et qui paroit extremement satisfait de certaines demonstrations qu'il pretend avoir de l'existence de Dieu et de la Providence. Je l'iray voir \u00e0 la Haye, o\u00f9 il dit avoir un coussin rempli de ressorts et autres curiositez qu'il veut me montrer. Il dit qu'il a l'honneur de vous connoitre, depuis le temps que vous estudiez en mathematiques sous luy. J'aimerois bien mieux voir icy son disciple, a qui je suis etc.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.538\">Monsieur\n<br/>Tres humblement</p>\n</div>\n<p lang=\"fr\" n=\"p8\" r=\"1.463\">P.S. Devant que de fermer cette lettre, j'ay consider\u00e8 les paroles de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoully</span>, dans ce qu'il a donn\u00e8 dans les Acta, touchant la Catenaria, o\u00f9 il dit: <span class=\"i\">Hujus autem et praecedentis Constructionis demonstr ationem lubens omitto</span>, <span class=\"i\">ne Celeberrimo Viro primae inventionis palmam vel praeripiam</span>, <span class=\"i\">vel inventa sua super hac materia plane supprimendi ansam praebeam</span>. D'o\u00f9 il semble qu'il avoit envoi\u00e8 ses decouvertes \u00e0 Mrs. de Leipsich pour vous estre communiqu\u00e9es. Car si son intention eust est\u00e8 qu'elles fussent tenues secrettes, jusqu'\u00e0 la publication generale, comment vous pouvoit il <span class=\"i\">praeripere palmam primae inventionis</span>, (de quoy il a cru se garder en ne decouvrant pas ses deux demonstrations) ou vous donner sujet de supprimer vos inventions. Je veux croire pourtant, puis que vous m'en assurez, Monsieur que vous n'avez point vu la construction de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoully</span>, devant que de donner la. vostre; mais il se pourroit qu'il seroit venu \u00e0 vostre connaissance (puis que le memoire de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilly</span> estoit \u00e0 Leipsich depuis le mois de Decembre et qu'il n'en avoit pas recommand\u00e8 le secret) qu'il l'avoit \u00e0 la quadrature de l'hyperbole; ce qui me paroist d'autant plus vraisemblable, que l'invention de cette construction ne semble pas dependre de vostre methode, mais d'une remarque particuliere qui ne s'offre pas facilement d'elle mesme. Il est vray aussi que lorsqu'au mois d'Octobre 1690 vous me racontastes sommairement vos decouvertes touchant cette courbe, vous adjoutiez <span class=\"i\">supposita ejus constructione</span>, de sorte que vous n'aviez pas encore alors cette construction. Vous auriez pu prevenir tous ces doutes, qui en tout cas ne vous peuvent pas faire grand tort, en donnant\nvos inventions sous la couverture du chifre, comme je vous l'avois conseill\u00e8 plus d'une fois.</p>\n</div>\n"
+}

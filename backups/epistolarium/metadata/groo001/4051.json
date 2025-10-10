@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-04-03 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4051"
+            },
+            {
+                "score": "78%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "77%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "77%",
+                "title": "1603-07-21 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0044"
+            },
+            {
+                "score": "77%",
+                "title": "1641-04-07 (Barlaeus, Caspar - Myle, Cornelis van der)",
+                "id": "barl001/0419"
+            },
+            {
+                "score": "77%",
+                "title": "1627-08-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0062"
+            },
+            {
+                "score": "77%",
+                "title": "1614-02-05 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0315"
+            },
+            {
+                "score": "77%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "77%",
+                "title": "1642-11-29 (Barlaeus, Caspar - Myle, Adriaan van der)",
+                "id": "barl001/0458"
+            },
+            {
+                "score": "77%",
+                "title": "1637-09-29 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3277"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4051",
+        "extra": {},
+        "date": "1639-04-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/4051",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.282\">Inter eos, quos quidem mihi novisse contigit Germanos, neminem vividiore ingenio repperi quam eum, qui has te perferet litteras <span class=\"rpername\" title=\"Fabricius, Vincentius (1612-1667)\">Fabricium</span> graecis latinisque litteris non vulgariter imbutum et ex eo poetarum numero, quales paucos nostra videt aetas.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.197\">Ei etsi ad te commendatitias dare supervacuum est - nosti enim et mores et studia ipsius -, hasce tamen ad te deferendas negare nolui, ut vel hoc inde discas eum amicitiam tecum initam fideliter nobiscum exercuisse.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.108\">Multa is super <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsio</span>, multa super <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasio</span> referre poterit, quae audire non paenitebit, nam utrique satis familiaris fuit non ita tamen, ut ad omnia, quod plerique hoc tempore solent vitia, conniveat.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.576\">Hodie extulimus praeceptorem olim nostrum nobisque, dum viveret, addictissimum <span class=\"upername\">Iacobum Lassonium</span>; ita nullum non anni tempus amicos nobis eripit.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.034\">Vale, frater optime, et nos ama.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Hagae, III Aprilis 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.517\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de A Paris.</p>\n<p lang=\"de\" n=\"p10\" r=\"1.112\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 3 Aprilis <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span> 1639.</p>\n</div>\n"
+}

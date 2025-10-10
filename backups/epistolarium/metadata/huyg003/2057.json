@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "formules",
+            "irrationelles",
+            "equations",
+            "racines",
+            "equation",
+            "cardan",
+            "degrez",
+            "racine",
+            "meno",
+            "extrahibles",
+            "problemes",
+            "imaginaires",
+            "irrationels",
+            "section",
+            "nombres",
+            "rationel",
+            "rationelle",
+            "generale",
+            "approchans",
+            "piu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2057"
+            },
+            {
+                "score": "87%",
+                "title": "1675-09-30 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2058"
+            },
+            {
+                "score": "82%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "78%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "77%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "76%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "75%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "75%",
+                "title": "1690-12-05 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2639"
+            },
+            {
+                "score": "75%",
+                "title": "1692-02-19 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2740"
+            },
+            {
+                "score": "75%",
+                "title": "1656-11 (Schooten, Frans van - Mylon, Claude)",
+                "id": "huyg003/0350"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2057",
+        "language": "French"
+    },
+    "pid": "huyg003/2057",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.425\">Je vous envoye le liure de <span class=\"upername\">Bombelli</span>, dont je vous ay parl\u00e9. Vous y verrez pag. 292 comment il se sert des racines imaginaires, (:il appelle par exemple \u221a - 121, ou 11 \u221a - 1, piu di meno 11; et - \u221a - 121 ou - 11 \u221a - 1 mene di meno 11:), et comment il trouue par la la racine de l'equation 1<span class=\"sup\">3</span> \u03a0 15<span class=\"sup\">1</span> plus 4, c'est \u00e0 dire <span class=\"i\">y</span><span class=\"sup\">3</span>\u03a0 15 <span class=\"i\">y</span>+4. Il dit d'en avoir une demonstration en lignes, qu'il met aussi pag. 298. mais il y prouue seulement qu'une telle equation est possible, et que sa racine\nest quelque chose de reel, qui se peut donner en lignes. Mais il ne s'ensuit pas que l'operation par son piu di meno est bonne. Car quoyque il dise \u00e0 la fin de la page 294 que ces racines sont venues de l'equation ce n'est pas pourtant sans supposition. Il paroist aussi par la page 293. qu'il ne pouuoit pas resoudre par cette methode l'equation <span class=\"i\">y</span><span class=\"sup\">3</span> \u03a0 12 <span class=\"i\">y</span> + 9, dont la racine rationelle est fausse ou negative, s\u00e7avoir - 3. Il trouve neantmoins en essayant, par une autre methode (: tir\u00e9e aussi de <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardan</span>:) que l'equation se peut diviser par <span class=\"i\">y</span> + 3, ne scachant pas que par cette m\u00eame raison - 3 en est la racine fausse: et il trouue par ce moyen la vraye 1\u00bd + \u221a 5\u00bc la quelle estant compos\u00e9e d'un nombre et d'une racine quarr\u00e9e ne pouuoit pas estre tir\u00e9e des formules de <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardan</span>: parce que les racines qu'on a par ces formules sont tousjours ou irrationelles cubiques ou nombres. D'ou vient qu'il a cr\u00fb que les formules de <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardan</span> ne servent pas en cette rencontre, et ne sont pas generales.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.545\">Ainsi je croy d'avoir demonstr\u00e9 le premier (1) que les formules de <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardan</span> sont absolument bonnes et generales, soit extrahibles, soit non extrahibles; soit vrayes, soit fausses ou negatives (2) que nous avons par ce moyen la resolution generale de toutes les equations cubiques. (3) J'ai trouv\u00e9 le premier qu'on peut former des racines compos\u00e9es non extrahibles de tous les degrez pairs, qui contiennent des imaginaires, et dont neantmoins la realit\u00e9 peut estre rendu\u00eb palpable sans extraction: pour faire juger que la realit\u00e9 de telles formules n'est pas born\u00e9e par l'extrahibilit\u00e9: dont l'exemple de la formule <span class=\"figure\"><img alt=\"[huyg003oeuv07fi13.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07fi13.gif\"/></span> qui vaut \u221a6, est une preuue tres considerable (4) je demonstre, ce que personne a demonstr\u00e9 encor, que toute l'equation cubique qui peut estre deprim\u00e9e contient une <span class=\"i\">racine rationelle</span> pourveu que l'equation m\u00eame soit propos\u00e9e en termes rationaux. D'ou il s'ensuit que celle qui ne peut estre divis\u00e9e par l'inconnue + ou - un <span class=\"i\">diviseur rationel</span> du dernier terme, est solide. Proposition tres importante, puisqu'elle nous donne un moyen asseur\u00e9 de scavoir si un probleme est solide en effect ou s'il l'est seulement en apparence.\nMonsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span> ne parle pas si positivement, car il dit, qu'il faut examiner <span class=\"i\">toutes les quantit\u00e9s</span> qui peuuent\ndiviser le dernier, qu'il suppose estre un entier et rationel: et il semble qu'il n'ose pas dire, <span class=\"i\">tous les nombres</span>, ou toutes les <span class=\"i\">quantitez rationelles</span>. De sorte qu'il nous laisse en doute, s'il ne faut pas aussi examiner les diviseurs irrationels: soit qu'il n'avoit point de demonstration assez convaincante pour les diuiseurs rationels \u00e0 l'exclusion des irrationels; soit qu'il n'ait neglig\u00e9 de parler plus exactement. De la vient aussi qu'on peut demonstrer en cinquieme lieu (5) par la seule analyse, sans aide de Geometrie, que toute l'equation cubique est possible, pourveu qu'elle soit conceue en termes possibles. De plus (6) l'obstacle qui a embarass\u00e9 principalement la resolution des equations par racines irrationelles estant lev\u00e9, ceux qui chercheront des formules pour les plus haut degrez, ne seront plus rebutez par la rencontre des irrationelles, au lieu que sans cela ils chercheront envain des expressions differentes de celles qu'ils ont deja trouu\u00e9es. D'ou vient que des personnes fort habiles en ces matieres ont cr\u00fb avant cela qu'on ne scauroit trouuer une expression generale pour tout un degrez: persuasion qui les obligeroit \u00e0 examiner inutilement toutes les formules, et toutes les combinaisons possibles des irrationelles, pour chercher des expressions particulieres pour certains cas qui semblent n'estre pas compris dans la generale. (7) Lorsqu'on aurait trouu\u00e9 les racines irrationelles des equations, tous les problemes qui peuuent estre reduits \u00e0 une equation reviendront seulement \u00e0 deux problemes de Geometrie, s\u00e7avoir \u00e0 la section de l'angle, et \u00e0 celle de la raison. J'entends par la section de la raison, ou si vous voulez, des Logarithmes, qui r\u00e9pondent en quelque fa\u00e7on aux arcs; l'extraction des racines. (8) Vous connoistrez mieux tout ceci par l'\u00e9crit, que je vous ay fait voir, et vous jugerez par les autres, que vous avez veu de m\u00eame, de ce que j'appelle <span class=\"i\">section des puissances</span>, et de cette Table de Theoremes, qui peut estre continu\u00e9e \u00e0 l'infini, et qui a de grands usages, tant pour resoudre quelques equations affect\u00e9es, que pour donner des abregez considerables dans le calcul, lorsqu'il s'agit de purger une equation des quantitez irrationelles, et de calculer par les puissances des grandeurs compos\u00e9es. Et comme ces theoremes donnent aussi la resolution de quelques formules des equations affect\u00e9es de tous les degrez \u00e0 l'infini, vous trouverez en (9) lieu, que c'est la premiere fois qu'on donne la resolution de quelques equations indeprimables plus que solides, par les irrationelles de leur propre degrez, puisqu'on n'en a pas encor trouu\u00e9 aucun exemple dans le 5<span class=\"sup\">me</span> degr\u00e9 seulement, bien loin d'avoir donn\u00e9 une table, qui passe par tous les degrez \u00e0 l'infini, comme j'ay fait.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.494\">Enfin, il n'y a personne, qui puisse mieux juger que vous de la qualit\u00e9 de deux inventions que je n'ay pas encor expliqu\u00e9es, qui sont (10) l'une de la Methode de tirer en nombres veritables ou approchans, les racines des binomes, ou il entre des imaginaires: et l'autre du <span class=\"i\">compas des equations</span>, qui donne sans aucun calcul, tout \u00e0 la fois, toutes les racines d'une equation propos\u00e9e de quelque degr\u00e9 et de quelque formule d'un degr\u00e9 donn\u00e9 qu'elles puissent estre; soit geometriquement en lignes soit arithmetiquement en nombres approchans, dont on peut incontinent tirer les veritables s'il y en a, sans aucun calcul. Il semble qu'apres cet instrument il n'y a quasi plus rien \u00e0 desirer pour l'usage que l'Algebre peut ou pourra avoir dans la m\u00e9chanique et dans la practique. Il est croyable que c'estoit le but de la G\u00e9ometrie des anciens, (: au moins de celle d'<span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonius</span>:) et la fin des lieux qu'ils avoient introduits; par ce qu'ils avoient reconn\u00fbs que peu de lignes determinent en un instant ce que de grands calculs en nombres ne scauroient faire, qu'apres un long travail, capable de rebuter le plus ferme. Ils n'avoient pas pouss\u00e9 la chose fort loing: Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span> a suivi leur traces, et a donn\u00e9 une methode de digerer par ordre les courbes et de les accommoder aux problemes. Mais il ne s'y est pas pris de la maniere la plus simple et la plus naturelle pour ce qui est de les accommoder aux equations; d'ou vient que pour ces sursolides par exemple, il aura d\u00e9ja besoin quasi d'autant d'instrumens differens qu'on luy proposera de problemes. J'ay eu le bonheur de rencontrer le chemin que la nature semble avoir fait expr\u00e9s. Les constructions s'y font sans calculs, et sans autre preparation que celles de changer les ouvertures des parties d'un meme instrument; le quel, \u00e0 raison de sa grandeur, sert \u00e0 toutes les equations imaginables.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.437\">Vous m'exhortez, Monsieur, de publier ces pens\u00e9es et quelques autres, que vous avez veu de moy, du temps pass\u00e9. Si vous t\u00e9moignez d'estre encor de cette\nm\u00eame opinion, j'y travailleray tout de bon, et le sentiment que vous en avez me tiendra lieu d'approbation generale, dont je me flatte apres la vostre.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.476\">Au reste je suis\n<br/>Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n</div>\n</div>\n"
+}

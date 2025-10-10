@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-04-16 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4604"
+            },
+            {
+                "score": "87%",
+                "title": "1640-02-18 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4516"
+            },
+            {
+                "score": "87%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "87%",
+                "title": "1640-03-10 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4551"
+            },
+            {
+                "score": "87%",
+                "title": "1640-05-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4653"
+            },
+            {
+                "score": "86%",
+                "title": "1640-01-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4459"
+            },
+            {
+                "score": "86%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "86%",
+                "title": "1639-05-30 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4136"
+            },
+            {
+                "score": "86%",
+                "title": "1639-07-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4196"
+            },
+            {
+                "score": "85%",
+                "title": "1642-03-17 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5644"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "exempla",
+            "operibus",
+            "editionem",
+            "pollicetur",
+            "mane",
+            "tractatus",
+            "fide"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4604",
+        "extra": {},
+        "date": "1640-04-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/4604",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.236\">Literas tuas datas septimo hujus mensis heri mane accepi et ex iis propositum in edendis operibus tuis abunde percepi.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.174\">Eodem itaque die Amstodamum me contuli, ut eo magis editionem accelerarem citiusque certiorem te redderem, quid jam in ea profecerint.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.366\">Locutus sum hoc mane et D.<span class=\"sup\">o</span> <span class=\"rpername\" title=\"Courcelles, Etienne de (1586-1659)\">Corcelio</span> et <span class=\"rpername\" title=\"Blaeu, Joan (1596-1673)\">Blavio</span> ipso invenique perductam ad finem editionem eorum, quae de Fide et operibus scripsisti, alteram eorum nempe, quae ad Decalogum spectant, jam inchoatam esse.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.090\">In Anglia jam esse exempla aliquot tractatus \u03c0\u03b5\u03c1\u1f76 \u1f08\u03bd\u03c4\u03b9\u03c7\u03c1\u1f77\u03c3\u03c4\u03bf\u03c5 certificat <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavius</span>, in itinere esse ea, quae Galliae destinata sunt, missurumque se et eorum, quae nunc eduntur, exempla prima occasione pollicetur. Eorum de Fide et operibus exempla mille typis dedit totidem daturus postremi tractatus.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.316\">Auctor ei fui, quandoquidem pauca de Antichristo exstant exempla et in iis vitia sunt nonnulla, quae intellectum sensui demunt, ut ejus editionem repeteret correctiorem, idque facturum quam primum pollicetur.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.112\">De editione N. Testamenti propius cum eo loquar et ad te perscribam nihilque agam te inconsulto.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Amstol. XVI April. MDCXXXX.</p>\n</div>\n<p lang=\"?\" n=\"p10\" r=\"1.017\">Mitto exemplum unum de Fide et operibus. Tua de Antichristo et prostant ubique et venduntur abunde, quod non minus de reliquis futurum auguror.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p11\" r=\"1.195\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 26 April.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.047\"><span class=\"i\">En in dorso:</span> 16 April 1640 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n</div>\n"
+}

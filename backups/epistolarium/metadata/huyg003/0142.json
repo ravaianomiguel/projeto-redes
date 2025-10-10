@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-12 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0142"
+            },
+            {
+                "score": "86%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            },
+            {
+                "score": "86%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "86%",
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/4234"
+            },
+            {
+                "score": "85%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01 (Huygens, Christiaan - Sarasa, Alfonse Antonio)",
+                "id": "huyg003/0116"
+            },
+            {
+                "score": "85%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "85%",
+                "title": "1660-08-03 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0766"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sarasa, Alfonse Antonio)",
+                "id": "huyg003/0117"
+            },
+            {
+                "score": "84%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "animal",
+            "omnis",
+            "homo",
+            "lapis",
+            "datum",
+            "punctum",
+            "quomodo",
+            "ratione"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Tacquet, Andr\u00e9 (1612-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "huyg003/0142",
+        "extra": {},
+        "date": "1652-12",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0142",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>....S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.336\">Ex ijs quas nuper ad me dedisti, literis, didici demum praeposter\u00e8 Thesim vestram \u00e0 me intellectam fuisse. Quod autem isto modo ipsam interpretabar, effecit tum demonstratio ea quam in exemplum adduxeras quam te tanquam perfectam absolutamque omnibus numeris haberi velle putabam; tum quod subtilius aliquod <span class=\"i\">\u03c0\u03b1\u03c1\u03ac\u03b4\u03bf\u03be\u03bf\u03bd</span> assertioni tuae affingere studebam. Namque illud satis vulgare et dialecticis notissimum censebam quomodo ex falsis verum deduci possit etiam legitima et directa argumentatione; ut cum dicimus, omnis lapis est animal; omnis homo est lapis; ergo omnis homo est animal. et rursus omne animal ratione est praeditum, omnis homo est animal, ergo omnis homo est praeditus ratione. Hujuscemodi exemplis in Geometria quoque passim occurrentibus quum Thesis Tua vera esse demonstretur, nescio qui potuerit impossibilis viris doctis videri, (ut scribis) atque admirabilis. Sed haec jam si placet missa faciamus; potiusque de vero quaeramus ex veris eliciendo, quodque\nextra omnem sit disputationem. Innumera enim sunt in mathematicis scientijs, quorum disquisitio cum omni careat controversia, simul multo plus adferat utilitatis et delectationis. Egregia prae caeteris contemplatio est circa maximorum et minimorum inventionem, quam prioribus literis Tibi usu venisse scribebas in problemate Sectionis trianguli per datum punctum. Ejus problematis casus cum punctum intra triangulum datum est quia determinationem habet, lubentissime videre velim quomodo \u00e0 Te proposita sit, nam ab omnibus quos ego legerim praetermissam comperio.</p>\n</div>\n"
+}

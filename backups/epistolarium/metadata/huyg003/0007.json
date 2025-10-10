@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-06-29 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0007"
+            },
+            {
+                "score": "82%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "82%",
+                "title": "1631-04-17 (Groot, Hugo de - Saumaise, Claude de)",
+                "id": "groo001/1620"
+            },
+            {
+                "score": "82%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "82%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "82%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "81%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "81%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sarasa, Alfonse Antonio)",
+                "id": "huyg003/0117"
+            },
+            {
+                "score": "81%",
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1892"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "solverit",
+            "coloribus",
+            "videas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0007",
+        "extra": {},
+        "date": "1645-06-29",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0007",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovico</span> fratri S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.266\">Valde miror quare argentum Cognata non mittat quo nunc maxime indigeo, si quid enim disputare velit, faciat per me licet cum hanc rationem solverit, nihil enim in ea continetur quin Pater <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Constantino</span> id solverit absque contradictione; itaque festinet rogo, diutius enim carere non possum.\nEpistola Jacobi quae caesum <span class=\"rpername\" title=\"Piccolomini, Joseph Silvio Max (-1645)\">Piccolominaeum</span> reserebat, totam urbem percurrit, fuit apud <span class=\"rpername\" title=\"Spanheim, Friedrich (1600-1649)\">Spanhemium</span>, apud Praetorem <span class=\"rpername\" title=\"Bondt, Willem de (-1646)\">Bontium</span>, et alios plurimos quos non novisti. imo quidam suadebant ut imprimi facerem. Pingimus nos nunc coloribus siccis quod pingendi genus <span class=\"i\">doeselen</span> appellant; si videas quod hac ratione heri seci, nihili prorsus plumbum Hispanicum facias; imitatus sum effigiem senis \u00e0 Rembrando factam coloribus cum olco, ut vix differentiam videas, transmisissem artis specimen sed nimio labore et tempore constant. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">29 Jun. 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.289\">Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">L. Huijgens</span>, ten huijse vande heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span>.\n<br/>In s Gravenhage.\n<br/>P.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1570",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1630-12-31",
+        "language": "Latin"
+    },
+    "pid": "groo001/1570",
+    "keywords": {
+        "words": [
+            "numerarem",
+            "citius",
+            "facta",
+            "nunquam",
+            "animo"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-12-31 (Groot, Pieter de - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/1570"
+            },
+            {
+                "title": "1633-11-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "80%",
+                "id": "groo001/1895"
+            },
+            {
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "79%",
+                "id": "groo001/0086"
+            },
+            {
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/5617"
+            },
+            {
+                "title": "1626-10-06 (Groot, Cornelius de - Groot, Hugo de)",
+                "score": "78%",
+                "id": "groo001/1098"
+            },
+            {
+                "title": "1624-12-17 (Barlaeus, Caspar - Petit, J. le)",
+                "score": "78%",
+                "id": "barl001/0014"
+            },
+            {
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "score": "78%",
+                "id": "groo001/0195"
+            },
+            {
+                "title": "1634-07-15 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "78%",
+                "id": "groo001/1936"
+            },
+            {
+                "title": "1621-02-27 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "78%",
+                "id": "groo001/0618"
+            },
+            {
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "77%",
+                "id": "groo001/1513"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"la\">\nTot benefacta, Pater semper venerande, recoepi.\n<br/>Ut nunquam satis haec tua facta rependere possim,<br/>\nImo ista ut nunquam numero comprendere possim.<br/>\nIlla tamen potius numerarem saxa Timavi<br/>\nEt magni potius numerarem sidera coeli.<br/>\nNunc igitur quid agam? Videar ne ingratus eorum<br/>\nOceanus clausum dum fluctibus ambiet orbem<br/>\nDum vehet amnis aquas, animo haec inscripta tenebo.<br/>\nAnte lupos haedi rapient vitulique leones,<br/>\n<span class=\"upername\">Delphini</span> pisces fugient aquilaeque columbas,<br/>\nFlamma per incensas citius sedetur aristas<br/>\nFluminaque ad fontem citius quoque sint reditura,<br/>\nQuam tua facta animo vel mente excludere vellem.<br/>\nAd studium cupio tam magnam impendere curam,<br/>\nDicar ne indignus tam docto patre creatus.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p1\" r=\"1.301\">Tuus obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">Petrus Grotius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p2\" r=\"1.143\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> eynde 1630. <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.183\"><span class=\"i\">Verderop staat nog:</span> Tot.</p>\n</div>\n"
+}

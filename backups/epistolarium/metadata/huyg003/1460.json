@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "hook",
+            "hevelius",
+            "ombre",
+            "response",
+            "veoir",
+            "lune",
+            "forme",
+            "verre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-17 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1460"
+            },
+            {
+                "score": "86%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "85%",
+                "title": "1665-12-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1508"
+            },
+            {
+                "score": "85%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "85%",
+                "title": "1665-09-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1466"
+            },
+            {
+                "score": "85%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "84%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "84%",
+                "title": "1657-02-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0370"
+            },
+            {
+                "score": "84%",
+                "title": "1664-10-31 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1266"
+            },
+            {
+                "score": "83%",
+                "title": "1663-11-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1167"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1460",
+        "language": "French"
+    },
+    "pid": "huyg003/1460",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">17 septembre.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.452\">que je n'ay pas encore receu le livre de Monsieur <span class=\"rpername\" title=\"Petit, Pierre (1598-1677)\">Petit</span> ce que prie de luy dire et que l'ayant je luy feray response. que <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> m'a pri\u00e8 de suspendre mon jugement jusqu'a sa response qu'il donnera dans un second Prodromus. que je ne voy pas comment il se justifiera si comme vous dites les autres observations consentent avec les vostres. Je m'estonne qu'il n'a pas les predictions de <span class=\"rpername\" title=\"Cassini, Giovanni Domenico (1625-1712)\">Cassini</span>. Horologe ne s'arreste pas autrement. a quoy sert la petite chaisne. le crochet inutile, estoit fait par l'horologer sans mon ordre. que j'avois vu la premiere response de <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> en anglois. que je feray tenir a <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> l'exemplaire aisement, quand <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> me l'aura rendu. qu'il ne faut pas croire que <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> viendra a bout de sa machine, dont la pratique ne vaut rien, quand le cercle est mince, et la theorie n'est pas bonne quand il est large ou comme une forme creuse entiere par ce que la sphericit\u00e8 du verre et de la forme ne se corrigent pas l'un l'autre, ce que seroit necessaire. que ce que <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> n'a pas voulu donner l'essay de sa lunette donne a penser\nqu'elle ne surpasse pas la siene. que pourtant il faut qu'elle soit bien bonne pour veoir les ombres des satellites dans Jupiter. que je n'ay rien pu veoir, mais\nla lune empeschoit un peu. que jattens l'ombre du tertius. l'autre fois je crois qu'il n'y avoit point d'ombre a veoir a cause de la situation que je remarquay. Que son raisonnement de la lune me plait beaucoup. l'invention de <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> de l'alongement des Lunettes ne sera rien qui vaille pour l'utilit\u00e8 pour les raisons qu'il dit. Je ne puis encore vous dire rien de certain si non que je viendray. Que j'espere de trouuer bien moyen d'executer mes inventions quand j'en auray. Je demande pardon de n'avoir pas envoy\u00e8 les larmes de verre. mon Pere a une journee ou deux d'icy.</p>\n</div>\n"
+}

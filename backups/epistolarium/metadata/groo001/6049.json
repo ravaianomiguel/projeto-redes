@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-24 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6049"
+            },
+            {
+                "score": "91%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "90%",
+                "title": "1640-09-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4845"
+            },
+            {
+                "score": "90%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "90%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "90%",
+                "title": "1643-01-24 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6050-01"
+            },
+            {
+                "score": "90%",
+                "title": "1627-05-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/1147"
+            },
+            {
+                "score": "90%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "90%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "90%",
+                "title": "1625-08-01 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0998"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "annotata",
+            "libros"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/6049",
+        "extra": {},
+        "date": "1643-01-24",
+        "language": "Latin"
+    },
+    "pid": "groo001/6049",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Vir summe,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.257\">Distuli Praestantiae tuae scribere ideo quod eam intelligerem abesse in Frisia per nuptiarum causam; nunc cum rediisse te discam, nolui diutius cunctator esse. Gratias igitur ago pro bonis consiliis, et antehac saepe et nuper mihi datis. Cognoveris iam ea\napud me non fuisse infructuosa. Nunc te rogo per communes literas amicitiamque veterem, ut fratrem meum in omnibus editionibus meis quae apud vos curantur, consilio regas.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.343\">Ego hic interim otiosus non sum. Eduntur Annotata nostra ad Testamentum Vetus et ea quae ei addi solent. Excusa iam quae dicenda habui ad libros Mosis, libros historicos, poeticos, ethicos, praeterea ad Esaiam. Puto restare trium mensium laborem. Dum ista in lucem properant, scripsi Annotata ad Actus apostolicos, ad Epistolas apostolorum vel apostolicorum virorum, irno et ad Apocalypsin, ad quam me puto adferre aliquid novae lucis post Alcazarem, qui non parum vidit. Quaero nunc qui describant.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.373\">Danum quem mihi commendaveras, domui meae adscripsissem nisi eo veritus essem Suecorum offensas. Nosti gentium aemulatus, ut nihil dicam acerbius. De tuo, qui in Italia, pridem nihil audio, nisi excutere eum omnes bibliothecarum forulos et magni a doctis omnibus fieri, ut sane meretur.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.032\">Deus te, vir optime, cum optima coniuge et liberis servet ac sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.290\">venerator summae tuae eruditionis ac pietatis,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 24 Ianuarii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerardo Joanni Vossio</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.301\"><span class=\"i\">Bovenaan de copie te Rotterdam:</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">G. Vossio</span>.</p>\n</div>\n"
+}

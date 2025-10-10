@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0423"
+            },
+            {
+                "score": "81%",
+                "title": "1704-01-08 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0245"
+            },
+            {
+                "score": "80%",
+                "title": "1703-11-03 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0243"
+            },
+            {
+                "score": "80%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "79%",
+                "title": "1706-03-19 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0263"
+            },
+            {
+                "score": "79%",
+                "title": "1680-01-16 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0055"
+            },
+            {
+                "score": "79%",
+                "title": "1675-12-20 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0019"
+            },
+            {
+                "score": "78%",
+                "title": "1692-01-04 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0117"
+            },
+            {
+                "score": "78%",
+                "title": "1678-04-12 (Hartsoeker, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/2122"
+            },
+            {
+                "score": "78%",
+                "title": "1692-02-01 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0118"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "water"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0423",
+        "extra": {},
+        "date": "1657-10",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0423",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.249\">Mijn Heer en Neef</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.344\">Aengaende het Utrechtse water dacht ik dat Neef UE soon UE soude gerapporteert hebben het geene ick hem daer van geseydt hadde, te weten dat het water beyde seer schoon was gevonden.</p>\n</div>\n"
+}

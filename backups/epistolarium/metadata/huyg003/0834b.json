@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "mecredy",
+            "midy",
+            "pouu\u00e9s",
+            "heures",
+            "prendre",
+            "partie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-02-07 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0834b"
+            },
+            {
+                "score": "71%",
+                "title": "1661-02-02 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0833a"
+            },
+            {
+                "score": "69%",
+                "title": "1661-02-06 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0834a"
+            },
+            {
+                "score": "65%",
+                "title": "1637-08-22 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1652"
+            },
+            {
+                "score": "65%",
+                "title": "1689-07-27 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2550"
+            },
+            {
+                "score": "64%",
+                "title": "1680-12-27 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2236"
+            },
+            {
+                "score": "64%",
+                "title": "1655-09-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0233"
+            },
+            {
+                "score": "64%",
+                "title": "1685-04-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2382a"
+            },
+            {
+                "score": "64%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "64%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-02-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/0834b",
+        "language": "French"
+    },
+    "pid": "huyg003/0834b",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p n=\"p1\">Lundy matin</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.414\">N'ayant pu auoir des hier vostre response pour la partie de Monsieur <span class=\"rpername\" title=\"Amproux, Benjamin (fl. 1657-1661)\">Ampiou</span> je viens dapprendre de luy qu'elle ne pourra sexecuter qu'apres demain\nMecredy a cause qu'il en desire faire Monsieur <span class=\"upername\">de Monplaisir</span> Lieutenant <span class=\"upername\">de Roy</span> dArras son Amy et le mien et vn des plus honnestes hommes du monde. Si donc Monsieur vous pouu\u00e9s Mecredy luy faire cette grace comme je l'espere, il vous ira prendre entre onze heures et midy ou plus tost mesme ou vous enuoyera son carosse pour me venir prendre ensuitte afin d'aller ensemble ch\u00e9s luy. Mand\u00e9s moy je vous prie entre cy et midy aujourdhuy si vous pouu\u00e9s accomplir cette partie la Mecredy et en ce cas soyes sil vous plaist ches vous Mecredy matin depuis dix heures jusqua midy</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "observatien",
+            "geleerde",
+            "verstaan"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "87%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "87%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "86%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "84%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "84%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0049"
+            },
+            {
+                "score": "84%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "83%",
+                "title": "1696-10-26 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0178"
+            },
+            {
+                "score": "83%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "83%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0059"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "4-160"
+        },
+        "date": "1683-10-14",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Heinsius, Antoni (1641-1720)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0078",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0078",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Dese 14<span class=\"sup\">e</span> Octob<span class=\"sup\">r</span>. 83. Jn Delft.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.380\">Sijn Excellentie</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.281\">Jk hebbe in Sijn Ex<span class=\"sup\">e</span>: seer aen genamen vanden 8<span class=\"sup\">e</span>: deser gesien dat mijne laaste observatien, sijn Ex<span class=\"sup\">e</span>: ende andere die deselve waren gecommuniceert, remarquabel hadden bevonden, ende dat mijne Stellingen, aldaar veel geestimeert waren, als mede dat eenige van mijne observatien, in Frankrijk in soo danige agtinge waren, dat deselvige in het <span class=\"i\">journaal de Medicine</span>, dat nu met den jare 83. was begonnen, waren in gelijft, en andere stonden omme daar mede ingesteld te werden, welke saaken ik met groot aen genaamheijt heb verstaan, om dat hier uijt blijkt dat mijn arbeijt, die ik daar aan besteet heb, de geleerde Werelt, daar in een goet behagen schept. Jk heb de H<span class=\"sup\">r</span> M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Bleijswijk, Hendrik van (1640-1703)\">H: van Bleijswijk</span>, Mons<span class=\"sup\">r</span>\n<span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Tevenot</span> seer hoog hooren verheffen, en sal met verlangen verstaan, wat dien geleerden Curiusen Heer van mijne stellinge sal komen te seggen. Jk ben tegenwoordig doende om eenige observatien opt papier te stellen, die ik niet en twijffel of sij sullen de geleerde, mede aen genaam sijn. Jk erken met een dankbaar gemoet, de onverdiende beleeft heden die sijn Ex<span class=\"sup\">e</span>: t mijwaarts komt</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.289\">te doen, en heb voor dese maal van sijn Ex<span class=\"sup\">e</span>: niet te versoeken, als dat ik mag blijven in desselfs gunst, en</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p5\" r=\"1.264\">Sijn Ex<span class=\"sup\">e</span>:\n<br/>Onderdanigste Dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">A: Leeuwenhoeck</span></p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.121\">Omme Sijn Excellentie d'Heer M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Heinsius, Antoni (1641-1720)\">Antonj Heinsius</span>. Paris.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">[Mss. <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhouck</span> Delft 14 Octob. 1683]</p>\n</div>\n"
+}

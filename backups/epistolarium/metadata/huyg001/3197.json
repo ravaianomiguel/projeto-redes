@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-12-12 (Sluysken, Johan - Huygens, Constantijn)",
+                "id": "huyg001/3197"
+            },
+            {
+                "score": "44%",
+                "title": "1643-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6127"
+            },
+            {
+                "score": "43%",
+                "title": "1643-02-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6099"
+            },
+            {
+                "score": "43%",
+                "title": "1642-11-18 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5960"
+            },
+            {
+                "score": "43%",
+                "title": "1642-08-02 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5822"
+            },
+            {
+                "score": "43%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "43%",
+                "title": "1635-11-07 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "id": "groo001/2348"
+            },
+            {
+                "score": "43%",
+                "title": "1642-12-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6008"
+            },
+            {
+                "score": "42%",
+                "title": "1647-08-05 (Sluysken, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4638"
+            },
+            {
+                "score": "42%",
+                "title": "1642-02-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5608"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roy"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluysken, Johan (-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Arnhem (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3197",
+        "extra": {},
+        "date": "1642-12-12",
+        "language": "?"
+    },
+    "pid": "huyg001/3197",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.200\">Ik zend u hierbij het psalmboek, waarover ik u verleden sprak; plaats het in uwe bibliotheek, als een bewijs van de vriendschap tusschen onze families.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Arnhem, ce 12/2 de Decembre 1642.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.327\">\u2018Les Peaumes qu'avez de l'imprimerie de <span class=\"rpername\" title=\"Plantin, Christophe (1520-1589)\">Christofle de Plantin</span> de l'an 1564 portent le privilege du <span class=\"rpername\" title=\"Felipe IV, king of Spain (1605-1665)\">Roy d'Espaigne</span>, et ceux ci du <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">Roy de France</span> de l'an 1563, deux antiquitez de non mediocre admiration et qui difficilement tombe a la foy des catholiques Romains\u2019.</p>\n</div>\n"
+}

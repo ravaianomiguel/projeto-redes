@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0052"
+            },
+            {
+                "score": "66%",
+                "title": "1648-05-22 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0051"
+            },
+            {
+                "score": "63%",
+                "title": "1687-10-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2489"
+            },
+            {
+                "score": "63%",
+                "title": "1648-05-15 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0050"
+            },
+            {
+                "score": "60%",
+                "title": "1657~ (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0383"
+            },
+            {
+                "score": "60%",
+                "title": "1657~ (Fermat, Pierre de - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0372"
+            },
+            {
+                "score": "59%",
+                "title": "1674-11-07 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/1999"
+            },
+            {
+                "score": "59%",
+                "title": "1659~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0651"
+            },
+            {
+                "score": "59%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "59%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cost\u00e9",
+            "cube",
+            "double",
+            "proportionnelles",
+            "cubes",
+            "quarr\u00e9",
+            "ensuiuroit",
+            "proportionnel",
+            "quadruple",
+            "scauoir",
+            "esgal",
+            "cost\u00e9s",
+            "esgalles",
+            "cequi",
+            "racines",
+            "faux",
+            "lignes",
+            "moyenne",
+            "costes",
+            "proportion",
+            "oubien"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0050",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0052",
+        "extra": {},
+        "date": "?",
+        "language": "French"
+    },
+    "pid": "huyg003/0052",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.348\">Le quarr\u00e9 <span class=\"math\">A</span>, <span class=\"math\">B</span>, <span class=\"math\">C</span>, <span class=\"math\">D</span>, est supos\u00e9 l'vne des faces du Cube simple, et <span class=\"math\">E</span>, <span class=\"math\">B</span>, <span class=\"math\">F</span>, <span class=\"math\">G</span>, le quarr\u00e9 double, du quarr\u00e9 <span class=\"math\">ABCD</span>, sur <span class=\"math\">EB</span> soit faict le triangle jsocelle <span class=\"math\">EBH</span>, de la hauteur du quart double <span class=\"math\">EBFG</span>, le cost\u00e9 <span class=\"math\">BH</span>, comme celuy <span class=\"math\">EH</span>, son esgal, sera le cost\u00e9 du Cube quadruple <span class=\"math\">B</span>, <span class=\"math\">I</span>, <span class=\"math\">K</span>, <span class=\"math\">L</span>, et sy l'on cherche le milieu proportionnel d'entre <span class=\"math\">AB</span>, Cost\u00e9 du Cube simple, et <span class=\"math\">BI</span>, cost\u00e9 du quadruple, l'on trouuera <span class=\"math\">BH</span>, pour le Cost\u00e9 du Cube double <span class=\"math\">BN</span>, <span class=\"math\">OP</span>, pour preuue dequoy, le milieu proportionnel d'entre <span class=\"math\">PB</span>, Cost\u00e9 du Cube doubl\u00e9, et <span class=\"math\">BQ</span> cost\u00e9 de l'octuple <span class=\"math\">BQST</span>, donnera <span class=\"math\">BL</span>, mesme cost\u00e9 du quadruple, ainsy voila les Cost\u00e9s des 4 Cubes continuelz en proportion double, ou l'on verra 2 lignes proportionnelles entre 2 lignes en proportion double, Comme jl est demande. Car entre <span class=\"math\">AB</span> et <span class=\"math\">BQ</span>, qui sont en proportion double, <span class=\"math\">BN</span> et <span class=\"math\">BL</span>, sont proportionnelles.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.525\">Il est facile de faire voir par nombres que ces quatres lignes en la figure propos\u00e9e ne sont pas proportionnelles comme on le pretend. scauoir est <span class=\"math\">AB/BN, \u2219\u2225\u2219 BL/BQ</span></p>\n<p lang=\"?\" n=\"p3\" r=\"1.016\">Car soit posec la ligne <span class=\"math\">AB........2</span></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.152\">Et la ligne <span class=\"math\">BQ................4</span></p>\n<p lang=\"fr\" n=\"p5\" r=\"1.216\">Le quarr\u00e9 de <span class=\"math\">AB</span> sera 4</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.241\">Son double quarr\u00e9 sera le quarr\u00e9 de <span class=\"math\">EB....8</span></p>\n<p lang=\"fr\" n=\"p7\" r=\"1.260\">Dont le Cost\u00e9 scauoir est <span class=\"math\">EB</span> sera....\u221a\u2643 8</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.223\">Donc <span class=\"math\">BH</span> vel <span class=\"math\">BL</span>, qui est le Cost\u00e9 du Cube quadruple suiuant l'opinion de celuy qui fait ceste proposition sera..............\u221a\u2643 10</p>\n<p n=\"p9\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill64.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill64.gif\"/></div></p>\n<p lang=\"fr\" n=\"p10\" r=\"1.282\">Et selon le mesme la moyenne proportionnel entre <span class=\"math\">AB</span> et <span class=\"math\">BL</span> qui est le cost\u00e9 du Cube double sera <span class=\"math\">BN</span> et..............\u221a\u2643\u2643\u2643 40</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.228\">Et selon le mesme la moyenne proportionnelle entre <span class=\"math\">BN</span> et <span class=\"math\">BQ</span> qui deuroit estre esgal a <span class=\"math\">BL</span> a son aduis sera.............\u221a\u2643\u2643\u2643 10240</p>\n<p lang=\"?\" n=\"p12\" r=\"1.000\">Donc</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.589\">Cost\u00e9s des Cubes......2:\u221a\u2643\u264340:\u221a\u264310:4</p>\n<p lang=\"?\" n=\"p14\" r=\"1.005\">Cubes en raison double....8:16:32:64</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.541\">Cequi est faux. Car sy cela estoit il s'ensuiuroit que le rectangle des extremes de ses quatre proportionnelles seroit esgal au rectangle des moyennes.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.059\">Donc....8 \u2219\u2225\u2219 \u221a\u2643\u2643 4000</p>\n<p lang=\"nl\" n=\"p17\" r=\"1.141\">oubien \u221a\u2643\u2643 4096 \u2219\u2225\u2219 \u221a\u2643\u2643 4000</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.454\">Il s'ensuiuroit encores que ces costes ou racines seroient esgalles</p>\n<p lang=\"fr\" n=\"p19\" r=\"1.307\">scauoir est \u221a oe 16 \u2219\u2225\u2219 \u221a\u2643\u2643 40</p>\n<p lang=\"nl\" n=\"p20\" r=\"1.360\">oubien \u221a\u2643\u2643 oe 65536 \u2219\u2225\u2219 \u221a\u2643\u2643 oe 64000</p>\n<p lang=\"fr\" n=\"p21\" r=\"1.177\">comme aussy \u221a oe 32 \u2219\u2225\u2219 \u221a\u2643 10</p>\n<p lang=\"nl\" n=\"p22\" r=\"1.381\">oubien \u221a oe 1024 \u2219\u2225\u2219 \u221a oe 1000</p>\n<p lang=\"fr\" n=\"p23\" r=\"1.477\">Depuis il s'ensuiuroit que ces deux racines seroient esgalles</p>\n<p lang=\"fr\" n=\"p24\" r=\"1.279\">scauoir est \u221a\u2643 10 \u2219\u2225\u2219 \u221a\u2643\u2643\u2643 10240</p>\n<p lang=\"nl\" n=\"p25\" r=\"1.141\">oubien \u221a\u2643\u2643\u2643 1000 \u2219\u2225\u2219 \u221a\u2643\u2643\u2643 10240</p>\n<p lang=\"fr\" n=\"p26\" r=\"1.333\">Cequi paroist tres faux.</p>\n<p lang=\"fr\" n=\"p27\" r=\"1.570\">Enfin sy par le moyen de ses quatre cost\u00e9s ou racines qui sont ces quatre lignes proportionnelles vous faictes des Cubes vous aurez</p>\n<p lang=\"fr\" n=\"p28\" r=\"1.591\">Costes des Cubes...2:\u221a\u2643\u2643 40:\u221a\u2643 10:4</p>\n<p lang=\"fr\" n=\"p29\" r=\"1.387\">Cubes......8:\u221a\u2643\u2643 64000:\u221a\u2643 1000:64</p>\n<p lang=\"fr\" n=\"p30\" r=\"1.330\">Dou il s'ensuiuroient que</p>\n<p lang=\"?\" n=\"p31\" r=\"1.000\">16 \u2219\u2225\u2219 \u221a\u2643\u2643 64000</p>\n<p lang=\"nl\" n=\"p32\" r=\"1.141\">oubien \u221a\u2643\u2643 65536 \u2219\u2225\u2219 \u221a\u2643\u2643 64000</p>\n<p lang=\"fr\" n=\"p33\" r=\"1.259\">comme aussy 32 \u2219\u2225\u2219 \u221a\u2643 1000</p>\n<p lang=\"nl\" n=\"p34\" r=\"1.141\">oubien \u221a\u2643 1024 \u2219\u2225\u2219 \u221a\u2643 1000</p>\n<p lang=\"fr\" n=\"p35\" r=\"1.390\">Ce qui paroist tres euidamment faux.</p>\n</div>\n"
+}

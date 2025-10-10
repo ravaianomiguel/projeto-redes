@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-06-30 (Maurice, Theobaldus - Huygens, Constantijn)",
+                "id": "huyg001/4389"
+            },
+            {
+                "score": "81%",
+                "title": "1646-08-02 (Maurice, Theobaldus - Huygens, Constantijn)",
+                "id": "huyg001/4418"
+            },
+            {
+                "score": "81%",
+                "title": "1646-07-11 (Maurice, Theobaldus - Huygens, Constantijn)",
+                "id": "huyg001/4398"
+            },
+            {
+                "score": "78%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "77%",
+                "title": "1662-05-27 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5823"
+            },
+            {
+                "score": "77%",
+                "title": "1644-01-04 (Huygens, Constantijn - Tour d'Auvergne, Marie de la)",
+                "id": "huyg001/3441"
+            },
+            {
+                "score": "77%",
+                "title": "1622-06-20 (Groot, Hugo de - Oldenbarnevelt, Willem van)",
+                "id": "groo001/0769"
+            },
+            {
+                "score": "76%",
+                "title": "1664-03-04 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6232"
+            },
+            {
+                "score": "76%",
+                "title": "1664-09-15 (Huygens, Constantijn - Warwick, Philip)",
+                "id": "huyg001/6333"
+            },
+            {
+                "score": "76%",
+                "title": "1664-11-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6362"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sadite",
+            "altesse",
+            "malheur",
+            "ladite",
+            "envers",
+            "princesse",
+            "cour"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Maurice, Theobaldus (fl. 1637-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda (nl)]",
+        "pid": "huyg001/4389",
+        "extra": {},
+        "date": "1646-06-30",
+        "language": "French"
+    },
+    "pid": "huyg001/4389",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">Je rougis de vous importuner en une occasion si peu aggreable, mais je le fay par ordre de Madame la <span class=\"rpername\" title=\"Pfalz, Katharina Sophie von der (1595-1626)\">princesse Catherine</span>,\nseur du feu <span class=\"rpername\" title=\"Pfalz, Friedrich V von der (1596-1632)\">Roy de Boheme</span>, laquelle venant parde\u00e7a, pour veoir ses proches parents et changer d'air, s'est rencontr\u00e9e en un temps de nouvelle affliction, caus\u00e9e \u00e0 ceste maison par le malheur survenu \u00e0 Monseigneur le <span class=\"upername\">prince Philippe</span>, lequel malheur l'oblige de requerir son Altesse, qu'il luy plaise employer son entremise envers la Cour de Hollande, pour faire un peu differer l'adjournement que ladite Cour veut faire Mardy prochain avant midy par un acte et estat public. Ladite princesse vous prie tres affectueusement de contribuer vos bons offices envers sadite Altesse, a ce qu'elle puisse jouyr du fruit de l'esperance qu'elle a d'obtenir la requeste conten\u00fce en sa lettre cy-joincte, laquelle il vous plaira presenter a sadite Altesse. A quoy je n'ay rien a adjouster .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De la Haye, le 30/20<span class=\"sup\">e</span> de Juin 1646.</p>\n</div>\n</div>\n"
+}

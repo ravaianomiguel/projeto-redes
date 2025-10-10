@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-04-29 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4240"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "79%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "78%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "78%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "78%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "78%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "78%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "77%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            },
+            {
+                "score": "77%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "p\u00e8re",
+            "arm\u00e9e"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "desc004/4240",
+        "extra": {
+            "alt_id": [
+                "AM4-053-240",
+                "AT",
+                "EJB273"
+            ]
+        },
+        "date": "1640-04-29",
+        "language": "French"
+    },
+    "pid": "desc004/4240",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.536\">Le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> vous envoie ce Jardin, pour se d\u00e9charger dit-il, d'une vieille dette. Depuis, il m'a encore communiqu\u00e9 d'autres choses, desquelles il veut que je vous fasse\npart; mais ce ne sera pas pour cette fois ici, s'il vous pla\u00eet.\nLe d\u00e9part de l'Arm\u00e9e, qui est tout proche, m'occupe si fort,\nque je pense avoir aujourd'hui seul plus d'affaires que tous\nles Minimes de la Place Royale ensemble. De l'Arm\u00e9e je\nt\u00e2cherai de vous rendre un compte plus exact de ce que ce\nbon P\u00e8re m'ordonne. Excusez maintenant cette h\u00e2te, et\nne me croyez jamais autre,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.590\">Monsieur, que\n<br/>Votre tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A La Haye, ce 29<span class=\"sup\">e</span> d'Avril 1640.</p>\n</div>\n</div>\n"
+}

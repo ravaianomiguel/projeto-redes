@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Pompei, Lelio (fl. 1630-1636)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0550",
+        "senderLoc": "Wesel (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1630-10-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0550",
+    "keywords": {
+        "words": [
+            "compagnie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-10-20 (Pompei, Lelio - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0550"
+            },
+            {
+                "title": "1648-09-11 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "score": "58%",
+                "id": "huyg001/4870"
+            },
+            {
+                "title": "1641-07-15 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "57%",
+                "id": "groo001/5279"
+            },
+            {
+                "title": "1643-02-24 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "score": "56%",
+                "id": "huyg001/3226"
+            },
+            {
+                "title": "1644-04-02 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "55%",
+                "id": "groo001/6793"
+            },
+            {
+                "title": "1626-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "55%",
+                "id": "groo001/1100"
+            },
+            {
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "score": "55%",
+                "id": "huyg001/0312"
+            },
+            {
+                "title": "1641-05-28 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "score": "55%",
+                "id": "huyg001/2720"
+            },
+            {
+                "title": "1622-04-08 (Groot, Hugo de - Haen, Johan de)",
+                "score": "55%",
+                "id": "groo001/0738"
+            },
+            {
+                "title": "1637-05-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "55%",
+                "id": "groo001/3079"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.178\">Mijn broer, <span class=\"upername\">graaf Tomio</span>, komt om over zijne compagnie te spreken, en <span class=\"upername\">kapitein Carlo Cornetta</span>, om bevorderd te worden; beider belangen beveel\nik u ten zeerste aan, evenals die van twee andere Italiaansche edellieden, die eene plaats als vaandrig verlangen. De kwartiermeester der compagnie dingt ook naar die betrekking, maar hij deugt er niet voor. Mijn broeder zal u mondeling nader inlichten.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Wesel, li 20 8brio 1630.</p>\n</div>\n</div>\n"
+}

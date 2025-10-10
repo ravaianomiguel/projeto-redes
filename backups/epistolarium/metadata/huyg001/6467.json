@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-16 (Durand, Susanne - Huygens, Constantijn)",
+                "id": "huyg001/6467"
+            },
+            {
+                "score": "51%",
+                "title": "1629-03-14 (Nassau, Justinus van - Huygens, Constantijn)",
+                "id": "huyg001/0437"
+            },
+            {
+                "score": "46%",
+                "title": "1656-06-05 (Huygens, Constantijn - Boisschot, Fran\u00e7ois de)",
+                "id": "huyg001/5487"
+            },
+            {
+                "score": "45%",
+                "title": "1663-08-01 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6137"
+            },
+            {
+                "score": "43%",
+                "title": "1666-04-15 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/6546"
+            },
+            {
+                "score": "43%",
+                "title": "1641-08-26 (Nassau-Siegen, Christina van - Huygens, Constantijn)",
+                "id": "huyg001/2836"
+            },
+            {
+                "score": "42%",
+                "title": "1667-08-29 (Huygens, Constantijn - Coventry, Henry)",
+                "id": "huyg001/6609"
+            },
+            {
+                "score": "42%",
+                "title": "1664-05-07 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6261"
+            },
+            {
+                "score": "41%",
+                "title": "1664-06-19 (Huygens, Constantijn - Guiran, de)",
+                "id": "huyg001/6294"
+            },
+            {
+                "score": "40%",
+                "title": "1656-01-22 (Cusance, Be\u0301atrix de - Huygens, Constantijn)",
+                "id": "huyg001/5451"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Besan\u00e7on (fr)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Durand, Susanne (fl. 1665)",
+        "pid": "huyg001/6467",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6467",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Hierbij zend ik u een afschrift van het verslag der medici over de ziekte en den dood van <span class=\"rpername\" title=\"Cusance, Be\u0301atrix de (1614-1663)\">prinses Beatrice</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Besan\u00e7on, ce 16 Octobre 1665.</p>\n</div>\n</div>\n"
+}

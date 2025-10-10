@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "voorstel",
+            "metius",
+            "boek"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-02-28 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0037"
+            },
+            {
+                "score": "70%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "70%",
+                "title": "1659-06-09 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0014"
+            },
+            {
+                "score": "69%",
+                "title": "1663-10-13 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0026"
+            },
+            {
+                "score": "68%",
+                "title": "1703-11-03 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0242"
+            },
+            {
+                "score": "68%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "67%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "67%",
+                "title": "1659-05-19 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0013"
+            },
+            {
+                "score": "67%",
+                "title": "1675-07-12 (Pyle, Cornelis - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0048"
+            },
+            {
+                "score": "67%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "alt_id": "ML27"
+        },
+        "date": "1668-02-28",
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Alkmaar (nl)",
+        "recipientLoc": "[Nieuwe Niedorp (nl)]",
+        "recipient": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "sender": "Steenhuysen Boelens, Bartholt Dirksz van (fl. 1659-1668)",
+        "pid": "nier005/0037",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0037",
+    "text": "\n<div class=\"letter\">\n\n<p lang=\"nl\" n=\"p1\" r=\"1.308\">Goede Vriend <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirk Rembrantsz</span>. Op uw schryven van den 20 deser dient tot antwoort dat UE soo wel het eene als 't ander voorstel daar gy van handelt, regt hebt opgelost en ontbonden, ende wat belangt de drukfouten van het boek van <span class=\"rpername\" title=\"Metius, Adriaan (1571-1635)\">Adr. Metius</span> zyn door UE gelukkelyk ontdekt ende ook uytgevonden, ik hebbe myne gedagten over dit zyn voorstel nooit so nau laten gaan, nogte het selve so met opmerking bespeculeert, maar alleen ter loops gelesen, hebben de die Questie al over Jaaren gesolveert eer ik dit boek van <span class=\"rpername\" title=\"Metius, Adriaan (1571-1635)\">Metius</span> hebbe gesien, gelyk ik het selve tot nog toe ook niet en hebbe als alleen by zyn andere Astronomische werken in 't latyn, waar in dit voorstel niet en staat uytgedrukt, waar mede eyndigende sal uwe aansprake verwagten als gy alhier sult mogen komen, ende blyve na hertelyke groetenisse ende versoeke van onderhouding van goede kennisse.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\">Uwe goedgunstige Vriend\n<br/><span class=\"rpername\" title=\"Steenhuysen Boelens, Bartholt Dirksz van (fl. 1659-1668)\">B. van Steenhuyzen Boelensz</span>.</p>\n<p lang=\"nl\" n=\"p3\">Alkmaar den\n<br/>28 February 1668.</p>\n</div>\n</div>\n"
+}

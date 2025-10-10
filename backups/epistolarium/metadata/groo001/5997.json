@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-12-13 (Groot, Hugo de - Aitzema, Lieuwe van)",
+                "id": "groo001/5997"
+            },
+            {
+                "score": "89%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1644-12-03 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7176"
+            },
+            {
+                "score": "88%",
+                "title": "1612-06-06 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0239"
+            },
+            {
+                "score": "88%",
+                "title": "1621-10-23 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0702"
+            },
+            {
+                "score": "88%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            },
+            {
+                "score": "88%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "88%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "88%",
+                "title": "1630-04-18 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1492"
+            },
+            {
+                "score": "88%",
+                "title": "1643-02-28 (Groot, Hugo de - ?)",
+                "id": "groo001/6112-01"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sapiunt",
+            "alteram",
+            "navibus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Aitzema, Lieuwe van (1600-1669)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5997",
+        "extra": {},
+        "date": "1642-12-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/5997",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.092\">Negotium de captis Ulissiponae navibus suapte aequitate mihi se commendat. Ut autem melius de ea re iudicem, scire cupiam quae onera in navibus fuerint.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.244\">Scripta mea pro pace christianorum propositum habent honestum, spem vero non nisi longinquam. Non potest in hoc negotio fieri, quod rusticos arbitros ait facere Accurtius, qui rem controversam bipertiunt et partem alteram actori, alteram reo adiudicant. Sequendae sunt regulae quas ad pacem necessarias vetus ecclesia nobis monstrat ex apostolico instituto. Qui aliter sapiunt, suo periculo male sapiunt.</p>\n<p lang=\"it\" n=\"p3\" r=\"1.156\">Ego vero ero semper,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.340\">Nobilitati vestrae addictissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 3/13 Decembris 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.179\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> Leoni <span class=\"upername\">Aisemae</span>.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.401\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> D. Leoni <span class=\"upername\">Aisemae</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-11-15 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/5464A"
+            },
+            {
+                "score": "86%",
+                "title": "1643-06-20 (Kristina, queen of Sweden - Camerarius, Joachim)",
+                "id": "groo001/6233-02"
+            },
+            {
+                "score": "86%",
+                "title": "1636-02-07 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/2464"
+            },
+            {
+                "score": "85%",
+                "title": "1636-05-30 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2612"
+            },
+            {
+                "score": "84%",
+                "title": "1636-07-04 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2658"
+            },
+            {
+                "score": "84%",
+                "title": "1636-10-18 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2802"
+            },
+            {
+                "score": "84%",
+                "title": "1636-07-09 (Oxenstierna, Axel - Chevri\u00e8res, Melchior Mitte de)",
+                "id": "groo001/2724-01"
+            },
+            {
+                "score": "84%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "84%",
+                "title": "1638-07-20 (Salvius, Johan Adler - Groot, Hugo de)",
+                "id": "groo001/3682"
+            },
+            {
+                "score": "84%",
+                "title": "1635-01-06 (Oxenstierna, Axel - S\u00e9guier, Pierre)",
+                "id": "groo001/9999-03"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tis",
+            "bielke",
+            "salvium",
+            "publicae",
+            "legatum",
+            "gallia"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stralsund (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5464A",
+        "extra": {},
+        "date": "1641-11-15",
+        "language": "Latin"
+    },
+    "pid": "groo001/5464A",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.055\">Magnifice et generose domine legate, amice observande,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.254\">Quandoquidem S.R. Maiestas, domina nostra clementissima, ad pacis tractatum brevi, ut sperat, cum caesare instituendum me ut et S.M.<span class=\"sup\">tis</span> regnique sui senatorem, illustrem Dn. Thuronem Bielke, liberum baronem in Salstad, et S.M.<span class=\"sup\">tis</span> aulae cancellarium et legatum Hamburgi residentem, magnificum et generosum Dn. <span class=\"upername\">Johannem</span> <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvium</span>, haereditarium in Offersby, dignata est commissarios constituere, ego autem manente Dn. Thurone Bielke adhuc paululum in patria, nunc divina auxiliante gratia 24 Octobris feliciter Stralsundam adpuli praestolaturus hic in Pomerania, dum de praeliminaribus ipsius tractatus inter S.R. M.<span class=\"sup\">tis</span> legatum <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvium</span> et caesarianos aliosque quorum interest plene fuerit transactum. Interim vero, dum in hac provincia expecto maturationem negotii principalis, opus mihi est communicatione et notitia eorum, quae in Gallia et illi vicinis locis geruntur. Proinde Dominationem vestram requirendam censui, ut pro eo, quo communem caussam prosequitur affectu et S.R. M.<span class=\"sup\">ti</span> devinctu[s] est obsequio, velit in publicae rei commoda solitam suam perspectamque dexteritatem conferre et posthac cum ordinariis veredariis et, quoties dabitur occasio, de statu rerum in Gallia adiacentiumque regionum conditione consiliisque et aliis, quae ibi agitantur et publicae caussae interesse iudicaverit, ad me perscribere. Quare, quemadmodum S.R. M.<span class=\"sup\">tis</span> voluntati D. vestra p[r]ona fuerit, ita observantiam eius et studium debito modo commendare non desistam. Quibus D.v. divinae tutelae amice commendo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.176\">Magf.<span class=\"sup\">cae</span> Dom.<span class=\"sup\">is</span> v.<span class=\"sup\">rae</span> ad amica officia paratus</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Oxenstierna, Johan Axelsson (1611-1657)\">Johannes Oxenstern</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.004\">Dabantur Stralsundae, die 5 Novembris a.<span class=\"sup\">o</span> 1641.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.071\"><span class=\"i\">In dorso staat met andere hand:</span> Die 5 Novembris anno 1641, ad dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>. 4., Joh. Oxenst.</p>\n</div>\n"
+}

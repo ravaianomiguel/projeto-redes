@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5333"
+            },
+            {
+                "score": "86%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "85%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5335"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6491"
+            },
+            {
+                "score": "85%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Groningen, University of)",
+                "id": "desc004/6466"
+            },
+            {
+                "score": "85%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vo\u00ebtium",
+            "interdicta",
+            "caus\u00e2",
+            "accurate",
+            "scriptis",
+            "nemo",
+            "animo",
+            "certe",
+            "opus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Regius, Henricus (1598-1679)",
+        "senderLoc": "[Oegstgeest (nl)]",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "desc004/5333",
+        "extra": {
+            "alt_id": [
+                "AM5-153-333",
+                "AT270",
+                "EJB373"
+            ]
+        },
+        "date": "1642-02",
+        "language": "Latin"
+    },
+    "pid": "desc004/5333",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.225\">Quantum audio ab amicis, nemo legit Responsionem\ntuam in <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Vo\u00ebtium</span>, qui non eam valde laudet; legerunt\nautem quamplurimi; nemo qui <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Vo\u00ebtium</span> non irrideat, et\ndicat ipsum de caus\u00e2 su\u00e2 desperasse, quandoquidem ope\nvestri Magistratus indiguit ad ipsam defendendam. <span class=\"i\">Formas</span>\nautem <span class=\"i\">substantiales</span> omnes explodunt, et palam dicunt, si\nreliqua omnis nostra Philosophia ita esset explicata, neminem non eam amplexurum. Dolere non debes quod tibi\nPhysicorum problematum explicatio interdicta sit; quin\n<span class=\"pageBreak\"/>\net vellem etiam ut privata institutio interdicta fuisset: talia\nenim omnia in honorem tuum cedent, et in dedecus adversariorum. Ego certe, si tuorum Consulum loco essem, et\n<span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Vo\u00ebtium</span> vellem evertere, non aliter tecum agerem ejus\ncaus\u00e2, qu\u00e2m faciunt; et quis scit quid in animo habent?\nCerte non dubito quin Dominus <span class=\"rpername\" title=\"Hoolck, Gijsbert van der (1598-1680)\">Van der Hoolck</span> tibi faveat,\ndebesque accurate ejus consiliis mandatisque obtemperare.\nGaudeo quod noluerit, ut litteras quas ad te nuper scripseram, cuiquam ostenderes; etsi enim \u00e0 me ipso impetrassem,\nantequam mitterem, ut ea, si opus esset, praestarem, quae\n<span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Vo\u00ebtio</span> per ipsas promittebam, longe tamen malo ut ne sit\nopus; nimis multa me quotidie avocant \u00e0 <span class=\"i\">Philosophi\u00e2</span> me\u00e2,\nquam tamen hoc anno absolvere decrevi. Caeterum obsequere accurate ac laeto animo iis omnibus, quae tibi \u00e0 Dominis\ntuis praescribentur, ut certus ea tibi dedecori nullo esse\n<span class=\"pageBreak\"/>\nposse. Disputationes autem quae in te fient contemne, ac\ndicas tantum, si quid in illis boni afferant, ipsos etiam posse\nilludidem scriptis mandare te vero non posse nisi editis\nscriptis respondere. Vale.</p>\n</div>\n"
+}

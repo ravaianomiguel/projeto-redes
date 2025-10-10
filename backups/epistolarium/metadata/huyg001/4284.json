@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-03-06 (Goldman, Nicolaus - Huygens, Constantijn)",
+                "id": "huyg001/4284"
+            },
+            {
+                "score": "52%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "51%",
+                "title": "1633-11-02 (Huygens, Constantijn - Potier, Louis)",
+                "id": "huyg001/0842"
+            },
+            {
+                "score": "50%",
+                "title": "1640-12-10 (Blumenthal, Joachim Friedrich von - Huygens, Constantijn)",
+                "id": "huyg001/2593"
+            },
+            {
+                "score": "47%",
+                "title": "1635-04-10 (Fabry de Peiresc, Nicolas-Claude - Groot, Hugo de)",
+                "id": "groo001/2054"
+            },
+            {
+                "score": "47%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "47%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "46%",
+                "title": "1662-04-14 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5792"
+            },
+            {
+                "score": "46%",
+                "title": "1641-03-14 (Huygens, Constantijn - Dodock, Jean Casimir)",
+                "id": "huyg001/2666"
+            },
+            {
+                "score": "46%",
+                "title": "1623-11-16 (Aubery du Maurier, Benjamin - Groot, Hugo de)",
+                "id": "groo001/0859"
+            },
+            {
+                "score": "46%",
+                "title": "1662-08-08 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/1040"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Goldman, Nicolaus (1613-)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4284",
+        "extra": {},
+        "date": "1646-03-06",
+        "language": "French"
+    },
+    "pid": "huyg001/4284",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.221\">..... \u2018Son Altesse ayant bien re\u00e7eu mon petit travail de la fortification nouvelle, jointe l'esperence d'une recognition, je vous supplie en toute devotion, Monsieur, d'avoir la souvenance de vostre tres humble serviteur\u2019 .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Leide, ce 6<span class=\"sup\">me</span> du mois de Mars 1646.</p>\n</div>\n</div>\n"
+}

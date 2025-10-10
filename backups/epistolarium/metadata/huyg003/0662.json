@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-09-04 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0662"
+            },
+            {
+                "score": "79%",
+                "title": "1659-09-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0663"
+            },
+            {
+                "score": "79%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "78%",
+                "title": "1660-04-07 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0739"
+            },
+            {
+                "score": "77%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "77%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            },
+            {
+                "score": "77%",
+                "title": "1657-10-23 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0417"
+            },
+            {
+                "score": "77%",
+                "title": "1657-07-31 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0398"
+            },
+            {
+                "score": "76%",
+                "title": "1659-01-10 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0563"
+            },
+            {
+                "score": "76%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "76%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "noch",
+            "mijn",
+            "plana",
+            "constructionem",
+            "aequatio",
+            "continuo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "pid": "huyg003/0662",
+        "extra": {},
+        "date": "1659-09-04",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0662",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">[Sept. 1659].</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span>.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.319\">Quod hypothesin meam de Saturno non absurdam judicas gaudeo. Non Comitem tantum sed et figuras Saturni hocce triennio observatas Anglorum observationes comprobant. Annulum excentricum (noch mijn observatien noch mijn hypothesis). Jam mensem integrum studijs vacare non licuit, unde factum ut inventionem tuam quatenus ad problematum planorum constructionem pertinet ulterius non investigaverim. Nunc autem et hoc cogitare coepi, quorsum in ijs perquirendis operam collocem quae nec fortasse reperturus sim, et quae gratis abs te postea sim accepturus. Quid tamen polliceris scire opto, nempe an Problemata plana, in quibus aequatio ad quatuor dimensiones primo ascendere invenitur ut Pappi illud cujus antehac meministi, anne inquam methodus tua detegat continuo ea plana esse. Nam in posteriori quidem specimine continuo patet esse planum problema, cum tantum quaeratur intersectio circuli et ellipseos quorum idem centrum est. atque etiam aequatio tantum quadratica inde oritur. Ex qua tamen difficile foret tam brevem et concinnam constructionem atque tua est, elicere. Vale.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.058\">In Angliam.</p>\n</div>\n"
+}

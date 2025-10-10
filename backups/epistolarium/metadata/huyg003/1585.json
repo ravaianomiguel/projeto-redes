@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "largeur",
+            "fer",
+            "qpr",
+            "pouces",
+            "flesches",
+            "calesche",
+            "arcs",
+            "chaise",
+            "derriere",
+            "pieds"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-04-08 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1585"
+            },
+            {
+                "score": "76%",
+                "title": "1668-01-20 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1619"
+            },
+            {
+                "score": "73%",
+                "title": "1659-03-05 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0593"
+            },
+            {
+                "score": "72%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "72%",
+                "title": "1673-06-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1952"
+            },
+            {
+                "score": "72%",
+                "title": "1685-08-13 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2392"
+            },
+            {
+                "score": "72%",
+                "title": "1683-04-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2299"
+            },
+            {
+                "score": "72%",
+                "title": "1678-08-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2133"
+            },
+            {
+                "score": "71%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            },
+            {
+                "score": "71%",
+                "title": "1664-11-07 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1268"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Doublet, Philips (1633-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1585",
+        "language": "French"
+    },
+    "pid": "huyg003/1585",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 8 Avril 1667.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.369\">Voicy a la sin la figure de la calesche que je vous avois promise. Ie l'aurois envoi\u00e9e plustost si j'eusse trouu\u00e8 la commodit\u00e8 de la tirer a mon aise. Cecy comme vous voiez commence fort a ressembler aux carosses, mais la legeret\u00e8 ne laisse pas d'estre fort grande en comparaison de celles des calesches suspendues a l'ordinaire, a ce que m'assurent ceux qui le scavent par experience.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.610\">Le <span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">duc de Roanez</span> me persecute tousjours pour ces petits moulins, c'est pourquoy je vous prie de vous en souvenir. Vous scaurez peut estre desia, qu'il va se retirer chez les peres de l'Oratoire (non pas toutesois pour estre de leur nombre) et qu'il cede sa duch\u00e8 a Mademoiselle sa soeur qui espouse Monsieur <span class=\"rpername\" title=\"Aubusson, Fran\u00e7ois d' (1625-1691)\">de la Feuillade</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.304\">Madame <span class=\"rpername\" title=\"Musch, Elisabeth Maria (1637-1698)\">de Buat</span> arrivera icy aujourdhuy a ce que l'on vient de m'assurer.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershil</span> &c.\n<br/>A la Haye.</p>\n</div>\n<ul lang=\"fr\">\n<li>largeur des arcs de fer sur le champs 2\u2154 de pouces</li>\n<li>leur espaisseur 10 lignes.</li>\n<li>QPR est un fer attach\u00e8 sur les 2 arcs et appuy\u00e8 au milieu par le fer PO, qui pose sur la piece de bois DO.</li>\n<li>Ce fer QPR a deux montants QS et RT avec de traverses en haut qui supportent la chaise du cocher.</li>\n</ul>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill23.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill23.gif\"/></div></p>\n<ul lang=\"fr\">\n<li>largeur de derriere 3 pieds 4 pouces.</li>\n<li>largeur de devant 3 pieds.</li>\n<li>largeur des flesches 7 pouces.</li>\n</ul>\n<p lang=\"fr\" n=\"p7\" r=\"1.422\">On trouue qu'il vaut beaucoup mieux de suspendre la chaise comme l'on voit icy, que de l'attacher sur les flesches, et qu'il sert mesme a la douceur du mouuement.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.254\">Cette calesche peut tourner si court que l'on veut, et mesme tout en rond sans que les roues de derriere changent de place.</p>\n"
+}

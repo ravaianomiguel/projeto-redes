@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0866"
+            },
+            {
+                "score": "78%",
+                "title": "1661-08-22 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0885"
+            },
+            {
+                "score": "76%",
+                "title": "1683-12-12 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/2327"
+            },
+            {
+                "score": "75%",
+                "title": "1677-11-18 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2109"
+            },
+            {
+                "score": "75%",
+                "title": "1677-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2111"
+            },
+            {
+                "score": "75%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "75%",
+                "title": "1686-10-24 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/2445"
+            },
+            {
+                "score": "74%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "74%",
+                "title": "1654-11-26 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0205"
+            },
+            {
+                "score": "74%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "distantia",
+            "solis"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0865",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0866",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0866",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv03ill46.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill46.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.194\">Astronomus quidam Londinensis nomine <span class=\"upername\">Street</span>, semidiametrum solis tunc temporis calculo inveniebat 15\u2032.45\u2033. Ego vero hora 2<span class=\"sup\">da</span>. Mercurium vidi occupare locum C, (quantum nimirum oculi aestimatione determinare poteram) ita ut distantia ejus \u00e0 verticali AB per centrum \u2609 transeunte esset circiter 4\u2032.20\u2033. distantia vero a margine solis 3\u2032.20\u2033. Invertendum autem est Schema.</p>\n</div>\n"
+}

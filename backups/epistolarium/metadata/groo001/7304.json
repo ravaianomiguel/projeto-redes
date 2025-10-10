@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-06 (Vossius, Isa\u00e4c - Groot, Hugo de)",
+                "id": "groo001/7304"
+            },
+            {
+                "score": "86%",
+                "title": "1635-08-09 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2225"
+            },
+            {
+                "score": "86%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "86%",
+                "title": "1644-09-05 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/7036"
+            },
+            {
+                "score": "85%",
+                "title": "1642-08-02 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5817"
+            },
+            {
+                "score": "85%",
+                "title": "1640-11-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/4923"
+            },
+            {
+                "score": "85%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "85%",
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6375"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "martialem",
+            "locis",
+            "spero"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vossius, Isa\u00e4c (1618-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/7304",
+        "extra": {},
+        "date": "1645-02-06",
+        "language": "Latin"
+    },
+    "pid": "groo001/7304",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.300\">Per aliquot dies <span class=\"rpername\" title=\"Blaeu, Joan (1596-1673)\">Blauwius</span> ab hac urbe abfuit, quae est ratio, quod non ita certa possim rescribere quam vellem.\nSpero tamen <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blauwium</span> pro voluntate Excellentiae vestrae omnia facturum ubi reversus fuerit. Mitto vitam <span class=\"rpername\" title=\"Lucaris, Cyrillus (1572-1638)\">Cyrilli</span> patriarchae Constantinopolitani, Roma transmissam et scriptam a Leone <span class=\"upername\">Allatio</span>. Hoc ut facerem movit me, quod\nviderem Excellentiam vestram eam non habuisse, tum cum <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Riveto</span> responderet. Leo iste <span class=\"upername\">Allatius</span> curat hic excudi librum de templis Graecorum recentiorum praesertim, cuius iam aliqua pars edita est.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.345\">Impendi aliquod tempus in colligendis inscriptionibus quas diverso tempore et locis aut collegi aut ab aliis accepi. Eas curabo imprimi, si modo typographum in merce parum vendibili, ut ipsi aiunt, inveniam. Puto illas venire ad numerum trium millium. <span class=\"rpername\" title=\"Martialis (40-104)\">Martialem</span> vix ausim iam dare, cum verear hominum quorundam iudicia, his in locis satis morosa, qui putarent illum esse fructum peregrinationis meae, quod <span class=\"rpername\" title=\"Martialis (40-104)\">Martialem</span> intelligere didicerim. Hoc utique fieret, si illum primo protruderem. Consultius a sancti <span class=\"upername\">Ignatii</span> epistolis auspicabor, quae quamprimum, ut spero, praelo subiicientur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.311\">Excuditur Lugduni de Militia veterum Romanorum.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.435\"><span class=\"i\">Bovenaan de minuut staat:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-12-28 (Barlaeus, Caspar - Groot, Hugo de)",
+                "id": "groo001/4443A"
+            },
+            {
+                "score": "88%",
+                "title": "1639-12 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "groo001/4443A-01"
+            },
+            {
+                "score": "87%",
+                "title": "1639-12 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/2284"
+            },
+            {
+                "score": "86%",
+                "title": "1639-12 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0399"
+            },
+            {
+                "score": "71%",
+                "title": "1608-01-26 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0110"
+            },
+            {
+                "score": "71%",
+                "title": "1610-03-16 (Groot, Hugo de - Staten van Holland)",
+                "id": "groo001/0187A"
+            },
+            {
+                "score": "70%",
+                "title": "1608-03 (Groot, Hugo de - Jeannin, Pierre)",
+                "id": "groo001/0114"
+            },
+            {
+                "score": "70%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "70%",
+                "title": "1632-02-12 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1742"
+            },
+            {
+                "score": "70%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "70%",
+                "title": "1630-04-06 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1490"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "amas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/4443A-01"
+        ],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4443A",
+        "extra": {},
+        "date": "1639-12-28",
+        "language": "Latin"
+    },
+    "pid": "groo001/4443A",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.237\">Illustrissimo clarissimoque viro domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, regnorum Sueciae apud christianissimum regem legato, <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">C. Barlaeus</span> s[alutem] p[lurimam] d[icit].</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.057\">Pugnavimus, vicimus, triumphavimus, illustrissime <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Groti</span>. Arena Martis arenae Britannicae fuere, causa libertas, partes Hispanus et Federatus Belga, modus commissae inter se classes et veliferae arces. Succubuere signis nostris di hominesque, vel sacris vel profanis appellationibus clari. Teresas, Apolonias, Fortunas, Aquilas, Famas, Orpheos, Petros, Jacobos, Michaeles, Alexandros mersimus, exussimus, cepimus. De Sanctis victoriam retulere gentium dii, Neptunus, Aeolus, Vulcanus, ut de christianismo - da veniam verbo - triumphasse videatur gentilismus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.201\">Documenta dederunt potentissimi Ordines quantis rebus pares sint, cum reipublicae salus \u1f10\u03c0\u1f76 \u03be\u03c5\u03c1\u03bf\u03c5\u0302 \u1f35\u03c3\u03c4\u03b1\u03c4\u03b1\u03b9 \u1f00\u03ba\u03bc\u03b7\u0302\u03c2. Res tantas geri sine teste nefas putavi. Contuli ad communes patrum et populi plausus privatam vocem, et oratione primum, inde poemate elocutus ea fui quae effari perquam suave fuit et gratum. Sinistra silemus libentius quam fatemur, circa prospera facundi sumus et ab argumento eloquentiam mutuamur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.171\">Tu, vir summe, qui non nisi delicatis literatorum asellis et mullis elegantiarum vesci amas, qui non nisi sesamo et papavere aspersos carminum globulos emunctis naribus adhibes, nihil quoque contingere amas nisi planum, floridum et vernans, nihil audire nisi harmonicum et concentibus conspirans, si haec mea legere dignaveris, mitiore censura distringe. Audeo commenta mea tibi impartiri qui ad carmen et orationem olim nobis praeivisti et viam monstrasti qua ad Phocidem itur. Nec possunt non tibi grata esse ea quae de patriae tuae felicitate prosperisque successibus liquido testantur.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.376\">Fuit hic uxor tua domina Grotia, cum qua - vide quam non sim miser - per amicorum hic mensas, quibus hic effuse excepta est, una cum <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Hoofdiis</span>, <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossiis</span>, <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortiis</span>, <span class=\"upername\">Cloeckiis</span> ambulavi.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.121\">Vale, seculi nostri decus, et me, quod facis, amare perge.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Amstel[odami], XXVIII Decembris 1639.</p>\n\n<p lang=\"la\" n=\"p8\" r=\"1.609\">Salutat Excellentiam tuam collega meus clarissimus <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossius</span>, etiam nobilissimus <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortius</span>.</p>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p9\" r=\"1.223\"><span class=\"i\">Adres:</span> Illustri ac magnifico viro domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, regnorum Sueciae apud christianissimum regem legato, eruditorum Phoenici ac principi, Lutetiam.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.249\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 12 Ian.</p>\n</div>\n"
+}

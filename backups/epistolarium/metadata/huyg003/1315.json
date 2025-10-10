@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "lieu\u00ebs",
+            "capitaine",
+            "isle",
+            "pilotes",
+            "route",
+            "cens",
+            "pendules",
+            "arriver",
+            "vent"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1315"
+            },
+            {
+                "score": "72%",
+                "title": "1665-03-13 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1353"
+            },
+            {
+                "score": "67%",
+                "title": "1665-03-17 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1363"
+            },
+            {
+                "score": "67%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "67%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "66%",
+                "title": "1687-09-01 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2481"
+            },
+            {
+                "score": "66%",
+                "title": "1669-03-13 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1711"
+            },
+            {
+                "score": "65%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "65%",
+                "title": "1665-04-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1386"
+            },
+            {
+                "score": "65%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1315",
+        "language": "French"
+    },
+    "pid": "huyg003/1315",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.511\">Extrait d'une Lettre escrite de Londres, ce 13/23 Janvier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.420\">Enfin le Capitaine <span class=\"rpername\" title=\"Holmes, Robbert (1622-1692)\">Holmes</span> est arriv\u00e9, & la relation qu'il nous a faite de l'experience des Pendules, nous met hors de doute qu'elles ne re\u00fcssissent.\nIl partit de l'Isle de S. Thomas qui est sous la ligne, accompagn\u00e9 de quatre vaisseaux. Il fut oblig\u00e9 pour gagner le vent propre \u00e0 son retour, de tirer vers l'Ouest & de faire\nsix cens lieu\u00ebs de chemin, sans changer de route: apr\u00e9s quoy trouvant le vent favorable, il tira vers les costes d'Affrique, droit au Nord Nordest. Mais comme il eut fait sur ce Rhombe quatre \u00e0 cinq cens lieu\u00ebs, les Pilotes des trois navires qui estoient sous sa conduite, apprehendant de manquer d'eau, devant que d'arriver au lieu o\u00f9 ils pretendoient aller, luy proposerent d'aller faire equade aux Barbades. Sur cela ce Capitaine les ayant fait assembler, & fait apporter leur Journaux, ils se trouverent esloignez dans leur calcul de celuy de ce Capitaine, l'un de 80 lieu\u00ebs; l'autre de 100 & l'autre de 120. car ce Capitaine jugeoit par les Pendules, qu'il n'estoit plus gueres esloign\u00e9 que de 30 lieu\u00ebs de l'Isle del Fuego, qui est une de celles du Cap-vert, que ces Pilotes estimoient encore fort loin.\nEt parce qu'il avoit une entiere confiance en ces horloges, il so\u00fbtint qu'il falloit continuer la route, & le lendemain matin cette Isle parut comme il avoit jug\u00e9 qu'il devoit arriver.</p>\n</div>\n"
+}

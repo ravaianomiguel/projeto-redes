@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "dormir",
+            "boyle",
+            "repos",
+            "prendre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676-02-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2086"
+            },
+            {
+                "score": "80%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "80%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "80%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/6459"
+            },
+            {
+                "score": "80%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "80%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "80%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "80%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "79%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "79%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676-02-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2086",
+        "language": "French"
+    },
+    "pid": "huyg003/2086",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 7. f\u00e9vrier 1676.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.468\">Ces lignes ne sont pas pour vous importuner, vostre indisposition me le defendant absolument, mais pour vous assurer, que tous vos amis icy, entre lesquels Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span> et moy ne sommes pas des derniers, en sont tres-sensibles, et souhaitent vostre reconvalescence auec beaucoup d'affection. Ayant entendu quelque chose de la qualit\u00e9 de vostre mal, et en parl\u00e9 \u00e0 M. <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span>, il m'a desir\u00e9 de vous salu\u00ebr de sa part, et de vous persuader de prendre au temps de vostre coucher bonum haustum <span class=\"i\">jusculi tenuis pulli gallinacei</span>, pour vous faire dormir agreablement;\nla dite liqueur humectant les visceres et particulierement le foye, et envoiant des vapeurs benignes au cerveau pour causer du sommeil. Ou, si vous voulez, de prendre une bonne dose d' <span class=\"i\">Aqua simplex paralyseos</span>, (comme on l'appelle) au temps de dormir: Et il ne doubte pas, que vous n'en trouuiez du soulagement, et du repos. Il adjouste, que luy mesme ayant est\u00e9 quelque fois travaill\u00e9 de ces insomnies, il se fit porter souvent lorsqu'il faisoit beau temps, dans son carosse, o\u00fa par vne agitation moder\u00e9e il se prit \u00e0 dormir fort doucement par vne heure ou deux; ce qui le refraischit grandement. Monsieur, C'est l'interest que nous auons dans vostre sant\u00e9, qui nous donne cete libert\u00e9 de vous proposer ces choses, qui quoyqu'elles semblent petites, pourront contribuer \u00e0 vostre repos, qui, \u00e0 ce que nous venons d'entendre, vous manque fort. Dieu vueille benir tous les remedes, dont vous vous servez, \u00e0 fin que le monde puisse jouir encor longtemps des fruits de vostre esprit. C'est le voeu sincere de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.498\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la bibliotheque du Roy \u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

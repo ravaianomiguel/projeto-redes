@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-08 (? - ?)",
+                "id": "groo001/6996-01"
+            },
+            {
+                "score": "85%",
+                "title": "1644-08-11 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/6996"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-20 (Kristina, queen of Sweden - Camerarius, Joachim)",
+                "id": "groo001/6233-02"
+            },
+            {
+                "score": "83%",
+                "title": "1644-09-18 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7053"
+            },
+            {
+                "score": "82%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "81%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            },
+            {
+                "score": "81%",
+                "title": "1635-09-20 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2282"
+            },
+            {
+                "score": "81%",
+                "title": "1636-02-07 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/2464"
+            },
+            {
+                "score": "81%",
+                "title": "1644-03-29 (Groot, Hugo de - Gyllenstierna, Sigismund)",
+                "id": "groo001/6790"
+            },
+            {
+                "score": "81%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "literarum",
+            "dominum",
+            "domini"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6996",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "?",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "groo001/6996-01",
+        "extra": {},
+        "date": "1644-08-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/6996-01",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.467\">Titulus literarum:\n<br/>Literae legatorum Suecicorum, domini <span class=\"upername\">baronis Oxenstiernae</span> et domini <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Johannis Salvii</span>, ad legatos caesareos, dominum comitem ab Awersberg et dominum doctorem Krane.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.247\">Ad calcem literarum ponenda:\n<br/>Legati caesarei subodorati contenta et materiam supra positarum literarum noluerunt eas accipere.\nQuin imo aversati sunt illas ore vultuque et corporis declinatione.\nMelius iudicarunt tales non admittere quam admissarum evidentissimis rationibus non posse respondere.\nQuam studiose ergo Austriaci, qui vel minimam hanc de tractatu communicationem abhorruerunt, velint pacem reductam, iudicet lector.</p>\n</div>\n"
+}

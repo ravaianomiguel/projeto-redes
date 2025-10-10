@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-11-08 (Vassan de Saint-Paul, Jean de - Groot, Hugo de)",
+                "id": "groo001/5456"
+            },
+            {
+                "score": "64%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "64%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "64%",
+                "title": "1684-08-10 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2359"
+            },
+            {
+                "score": "64%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "63%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "63%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "63%",
+                "title": "1663-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1096"
+            },
+            {
+                "score": "63%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "63%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "verset",
+            "ancien",
+            "marqu\u00e9",
+            "latin",
+            "second",
+            "creu",
+            "page",
+            "longtemps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vassan de Saint-Paul, Jean de (-1641)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5456",
+        "extra": {},
+        "date": "1641-11-08",
+        "language": "French"
+    },
+    "pid": "groo001/5456",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.344\">En lisant ce que vous avez marqu\u00e9 sur le second verset du dixi\u00e8me chapitre de S. Matthieu\nen la page 193 je me suis ressouvenu de ce que j'ay veu il y a longtemps en l'ancien manuscrit des Epistres de S.<span class=\"sup\">t</span> Paul, qui est en lettres majuscules, avec un Latin de l'autre cost\u00e9 de page, qui est creu plus ancien que celuy de la Vulgaire traduction. S.<span class=\"sup\">t</span> Jean n'y est pas nomm\u00e9, si j'ay bien marqu\u00e9, mais simplement \u2018\u03a0\u1f73\u03c4\u03c1\u03bf\u03c2 \u03ba\u03b1\u1f76 \u1f38\u1f71\u03ba\u03c9\u03b2\u03bf\u03c2\u2019 et du Latin \u2018Petrus et <span class=\"upername\">Jacobus</span>\u2019. Je m'esbahis extr\u00e8mement que B\u00e8ze qui s'est servy de cet escrit \u00e0 la main de v\u00e9n\u00e9rable antiquit\u00e9, n'en a rien dit ny pr\u00e8s ny loing sur le 9<span class=\"sup\">me</span> verset du second aux Galates. Ce beau et pr\u00e9tieux volume n'est pas loin de chez vous, Mess. <span class=\"upername\">du Puy</span> qui m'ont fait le bien de me prester vos Evangiles, vous fourniront de l'exemplaire qu'ils poss\u00e8dent. J'ay creu ne vous devoir pas taire cette observation. Je voudroy vous pouvoir rendre quelque plus grand service, estant de longtemps,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.349\">vostre tr\u00e8s-humble et tr\u00e8s-ob\u00e9issant serviteur\n<br/>Fr. <span class=\"rpername\" title=\"Vassan de Saint-Paul, Jean de (-1641)\">Jean de S.<span class=\"sup\">t</span> Paul</span> m.F.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.151\">Monast\u00e8re de S.<span class=\"sup\">t</span> Bernard, ce 8 Nov.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.483\"><span class=\"i\">Adres:</span> A monsieur monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, ambassadeur de la couronne de Su\u00e8de.</p>\n</div>\n"
+}

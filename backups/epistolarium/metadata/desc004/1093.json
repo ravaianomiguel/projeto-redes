@@ -1,0 +1,102 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1093",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {
+            "alt_id": [
+                "AM1-328-093",
+                "AT070",
+                "EJB105"
+            ]
+        },
+        "date": "1637-02-27",
+        "language": "French"
+    },
+    "pid": "desc004/1093",
+    "keywords": {
+        "words": [
+            "m\u00e9thode",
+            "\u00e9crivez",
+            "existence",
+            "montrer",
+            "pr\u00e9tends",
+            "savent",
+            "d\u00e9pendent",
+            "trouveront",
+            "m\u00e9taphysique",
+            "touchant",
+            "d\u00e9monstration",
+            "discours",
+            "\u00e9crits",
+            "rend",
+            "\u00e9crit",
+            "physique",
+            "dessein",
+            "vrai",
+            "penser"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-02-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "100%",
+                "id": "desc004/1093"
+            },
+            {
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "score": "91%",
+                "id": "desc004/2141"
+            },
+            {
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "90%",
+                "id": "desc004/1106"
+            },
+            {
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "score": "90%",
+                "id": "desc004/1103"
+            },
+            {
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "score": "89%",
+                "id": "desc004/7541"
+            },
+            {
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/4288"
+            },
+            {
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/1038"
+            },
+            {
+                "title": "1636-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/1078"
+            },
+            {
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "89%",
+                "id": "desc004/4254"
+            },
+            {
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "score": "89%",
+                "id": "desc004/2121"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.348\">Je trouve que vous avez bien mauvaise opinion de moi, et\nque vous me jugez bien peu ferme et peu r\u00e9solu en mes actions,\nde penser que je doive d\u00e9lib\u00e9rer sur ce que vous me mandez de\nchanger mon dessein, et de joindre mon premier <span class=\"i\">Discours</span> \u00e0 ma\nPhysique, comme si je la devais donner au libraire d\u00e8s\naujourd'hui \u00e0 lettre vue. Et je n'ai su m'emp\u00eacher de rire,\nen lisant l'endroit o\u00f9 vous dites que j'oblige le monde \u00e0 me\ntuer, afin qu'on puisse voir plus t\u00f4t mes \u00e9crits; \u00e0 quoi je n'ai\nautre chose \u00e0 r\u00e9pondre, sinon qu'ils sont d\u00e9j\u00e0 en lieu et en\n\u00e9tat que ceux qui m'auraient tu\u00e9, ne les pourraient jamais\navoir, et que, si je ne meurs fort \u00e0 loisir et fort satisfait des\nhommes qui vivent, ils ne se verront assur\u00e9ment de plus\nde cent ans apr\u00e8s ma mort.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.613\">Je vous ai beaucoup d'obligation des objections que vous\nm'\u00e9crivez, et je vous supplie de continuer \u00e0 me mander\ntoutes celles que vous ou\u00efrez, et ce en la fa\u00e7on la plus\nd\u00e9savantageuse pour moi qu'il se pourra; ce sera le plus\ngrand plaisir que vous me puissiez faire, car je n'ai point\ncoutume de me plaindre pendant qu'on panse mes blessures, et ceux qui me feront la faveur de m'instruire et\nqui m'enseigneront quelque chose, me trouveront toujours\nfort docile.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.471\">Mais je n'ai su bien entendre ce que vous objectez touchant\n<span class=\"pageBreak\"/>\nle titre; car je ne mets pas <span class=\"i\">Trait\u00e9 de la M\u00e9thode,</span> mais\n<span class=\"i\">Discours de la M\u00e9thode,</span> ce qui est le m\u00eame que <span class=\"i\">Pr\u00e9face</span> ou\n<span class=\"i\">Avis touchant la M\u00e9thode,</span> pour montrer que je n'ai pas dessein de l'enseigner, mais seulement d'en parler. Car, comme\non peut voir de ce que j'en dis, elle consiste plus en pratique qu'en th\u00e9orie; et je nomme les Trait\u00e9s suivants des\n<span class=\"i\">Essais de cette M\u00e9thode,</span> parce que je pr\u00e9tends que les\nchoses qu'ils contiennent n'ont pu \u00eatre trouv\u00e9es sans elle,\net qu'on peut conna\u00eetre par eux ce qu'elle vaut: comme aussi\nj'ai ins\u00e9r\u00e9 quelque chose de M\u00e9taphysique, de Physique et\nde M\u00e9decine dans le premier <span class=\"i\">Discours,</span> pour montrer qu'elle\ns'\u00e9tend \u00e0 toutes sortes de mati\u00e8res.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.362\">Pour votre seconde objection, \u00e0 savoir que je n'ai pas assez\nexpliqu\u00e9 au long, d'o\u00f9 je connais que l'\u00e2me est une substance\ndistincte du corps, et dont la nature n'est que de penser,\nqui est la seule chose qui rend obscure la d\u00e9monstration\ntouchant l'existence de Dieu, j'avoue que ce que vous en\n\u00e9crivez est tr\u00e8s vrai, et aussi que cela rend ma d\u00e9monstration\ntouchant l'existence de Dieu malais\u00e9e \u00e0 entendre. Mais je ne\npouvais mieux traiter cette mati\u00e8re, qu'en expliquant amplement la fausset\u00e9 ou l'incertitude qui se trouve en tous les\njugements qui d\u00e9pendent du sens ou de l'imagination, afin\nde montrer ensuite quels sont ceux qui ne d\u00e9pendent que de\nl'entendement pur, et combien ils sont \u00e9vidents et certains.\nCe que j'ai omis tout \u00e0 dessein et par consid\u00e9ration, et principalement \u00e0 cause que j'ai \u00e9crit en langue vulgaire, de peur\nque les esprits faibles, venant \u00e0 embrasser d'abord avidement les doutes et scrupules qu'il m'e\u00fbt fallu proposer, ne\npussent apr\u00e8s comprendre en m\u00eame fa\u00e7on les raisons par\nlesquelles j'eusse t\u00e2ch\u00e9 de les \u00f4ter, et ainsi que je les eusse\nengag\u00e9s dans un mauvais pas, sans peut-\u00eatre les en tirer.\nMais il y a environ huit ans que j'ai \u00e9crit en latin un commencement de M\u00e9taphysique, o\u00f9 cela est d\u00e9duit assez au long;\n<span class=\"pageBreak\"/>\net si l'on fait une version latine de ce livre, comme on s'y\npr\u00e9pare, je l'y pourrai faire mettre. Cependant je me persuade que ceux qui prendront bien garde \u00e0 mes raisons touchant l'existence de Dieu, les trouveront d'autant plus\nd\u00e9monstratives, qu'ils mettront plus de peine \u00e0 en chercher\nles d\u00e9fauts, et je les pr\u00e9tends plus claires en elles-m\u00eames\nqu'aucune des d\u00e9monstrations des g\u00e9om\u00e8tres; en sorte\nqu'elles ne me semblent obscures qu'au regard de ceux qui\nne savent pas <span class=\"i\">abducere mentem \u00e0 sensibus,</span> suivant ce que\nj'ai \u00e9crit en la page 38.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.514\">Je vous ai une infinit\u00e9 d'obligations de la peine que vous\nvous offrez de prendre pour l'impression de mes \u00e9crits; mais\ns'il y fallait faire quelque d\u00e9pense, je n'aurais garde de souffrir que d'autres que moi la fissent, et ne manquerais pas de\nvous envoyer tout ce qu'il faudrait. Il est vrai que je ne\ncrois pas qu'il en f\u00fbt grand besoin; au moins y a-t-il eu des\nlibraires qui m'ont fait offrir un pr\u00e9sent, pour leur mettre\nce que je ferais entre les mains, et cela d\u00e8s auparavant m\u00eame\nque je sortisse de Paris, ni que j'eusse commenc\u00e9 \u00e0 rien\n\u00e9crire. De sorte que je juge qu'il y en pourra encore avoir\nd'assez fous pour les imprimer \u00e0 leurs d\u00e9pens, et qu'il\nse trouvera aussi des lecteurs assez faciles pour en acheter les exemplaires, et les relever de leur folie. Car, quoi\nque je fasse, je ne m'en cacherai point comme d'un\ncrime, mais seulement pour \u00e9viter le bruit, et me retenir la m\u00eame libert\u00e9 que j'ai eue jusques ici; de sorte que\nje ne craindrai pas tant, si quelques-uns savent mon\nnom; mais maintenant je suis bien aise qu'on n'en parle\npoint du tout, afin que le monde n'attende rien, et que ce\nque je ferai, ne soit pas moindre que ce qu'on aurait\nattendu.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p6\" r=\"1.475\">Je me moque avec vous des imaginations de ce chimiste\ndont vous m'\u00e9crivez, et crois que semblables chim\u00e8res ne\nm\u00e9ritent pas d'occuper un seul moment les pens\u00e9es d'un\nhonn\u00eate homme.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.213\"> Je suis, etc.</p>\n</div>\n"
+}

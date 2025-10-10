@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "princesse",
+            "angleterre",
+            "feroit",
+            "mande",
+            "mort",
+            "voyage",
+            "lettre",
+            "pere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-01-27 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0832"
+            },
+            {
+                "score": "84%",
+                "title": "1661-02-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0836"
+            },
+            {
+                "score": "83%",
+                "title": "1660-11-25 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0812"
+            },
+            {
+                "score": "83%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "83%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "83%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "83%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "83%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "83%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "83%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-01-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/0832",
+        "language": "French"
+    },
+    "pid": "huyg003/0832",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 27<span class=\"sup\">e</span> Janvier 1661.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.447\">Vous ne receurez pas des lettres de mon Pere ny par cet ordinaire, ny par celuy qui le suivra. Vendredy il re\u00e7eut une lettre par laquelle on le mande pour aller trouver Madame \u00e0 Cleves \u00e0 l'occasion de la mort de la <span class=\"upername\">Princesse Royale</span>. Comme le lendemain il partit, et selon le calcul que j'en fais, aura est\u00e8 la hier au soir. Il pourroit bien arriver, qu'on luy feroit faire le voyage d'Angleterre, et mesme dans la lettre, dont je viens de parler, il en est touch\u00e9 quelque chose, et en ce cas il m'a parl\u00e9 de vous faire venir la aupres de luy, et de tascher puis apres de se saire donner quelque commission pour Paris, que scavez qu'il a tousjours eu grande envie de voir. Mais tout cecy est encore bien incertain; et c'est pourquoy vous n'en devez rien dire \u00e0 personne, qui que ce soit. Ce voyage se feroit pour les affaires de la Tutele, comme sans doubte il en sera bon besoin, pour prevenir des brouilleries qui ne se pourront eviter \u00e0 moins qu'il soit fait des fort bons offices entre deux. d'Angleterre on nous mande que la Princesse <span class=\"upername\">Henriette d'Angleterre</span> est aussi tomb\u00e9e malade de la petite verole, estant desja embarquee pour aller en France espouser le Frere du Roy, mais cecy vous le s\u00e7aurez par des voyes plus courtes. Icy la Princesse <span class=\"upername\">Kien</span> mourut dimanche pass\u00e9 apres une longue maladie de trois mois, tellement que vous ne devez plus craindre d'auoir la teste rompue\ndes nouvelles de sa sant\u00e9. <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Tootbroer</span> nous escrit les plus plaisantes lettres du monde de Madrid, et se plaint fort de vous, dont il dit n'auoir receu lettre aucune jusques au 29. decembre datte de ses dernieres. Vous n'aviez que faire de prendre le deuil pour la mort de la Princesse mon Pere n'ayant pas jug\u00e9 necessaire que moy je le fisse. Adieu.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.235\">Ce fol <span class=\"upername\">de St. Agate</span> est encore \u00e0 Amsterdam et ne m'a pas envoy\u00e9 mon livre.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huijgens de Zuijlichem</span>. A Paris.</p>\n</div>\n"
+}

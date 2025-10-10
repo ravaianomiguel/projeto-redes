@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "uwe",
+            "voor",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-04-27 (Huygens, Constantijn - B\u00f6kelman, Johannes Fredericus)",
+                "id": "huyg001/6939"
+            },
+            {
+                "score": "65%",
+                "title": "1647-12-18 (Schurman, Anna Maria van - Huygens, Constantijn)",
+                "id": "huyg001/4718"
+            },
+            {
+                "score": "64%",
+                "title": "1639-04-05 (Barlaeus, Caspar - Groot, Hugo de)",
+                "id": "groo001/4053A"
+            },
+            {
+                "score": "64%",
+                "title": "1638-02 (Gronovius, Johannes Fredericus - Groot, Hugo de)",
+                "id": "groo001/3442A"
+            },
+            {
+                "score": "63%",
+                "title": "1637-04-30 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/3055"
+            },
+            {
+                "score": "63%",
+                "title": "1636-08-14 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/1418"
+            },
+            {
+                "score": "63%",
+                "title": "1641-01-16 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/2611"
+            },
+            {
+                "score": "63%",
+                "title": "1637-09-29 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3277"
+            },
+            {
+                "score": "63%",
+                "title": "1608-05-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0135"
+            },
+            {
+                "score": "63%",
+                "title": "1632-07-10 (Huygens, Constantijn - Camerarius, Ludwig)",
+                "id": "huyg001/0689"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-04-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "recipient": "B\u00f6kelman, Johannes Fredericus (-1681)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6939",
+        "language": "Latin"
+    },
+    "pid": "huyg001/6939",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.130\">Ik dank u voor uwe geschenken en voor uwe lofspraak op mijne <span class=\"i\">Pathodia</span>. \u2018Non possum, vir nobilissime, non invidere tibi tot illustrium hospitum conventum, quem expectare te hodie vel crastino intellexi .... Nec desperamus tamen, quin tu\u00e2 facundi\u00e2 permoveri possint tot amoena ingenia, ut Hagae quoque aliquando tam festum diem indulgeant. Vale, vir eximie, et festinanter ista scribillanti ignosce, oculis praeterea somnolentis a comessatiuncula musica, cui apud Sirenem nostram ad multam noctem vacavimus.\u2019</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">27 Apr. 1674.</p>\n</div>\n</div>\n"
+}

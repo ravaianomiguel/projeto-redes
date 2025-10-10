@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-08-28 (St\u00e5lhandske, Johan - Groot, Hugo de)",
+                "id": "groo001/6388"
+            },
+            {
+                "score": "88%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1640-10-03 (Jaski, Israel - Groot, Hugo de)",
+                "id": "groo001/4863"
+            },
+            {
+                "score": "85%",
+                "title": "1644-12-27 (Groot, Hugo de - Torstensson, Lennart)",
+                "id": "groo001/7216"
+            },
+            {
+                "score": "85%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            },
+            {
+                "score": "85%",
+                "title": "1638-08-30 (Jaski, Israel - Groot, Hugo de)",
+                "id": "groo001/3753"
+            },
+            {
+                "score": "84%",
+                "title": "1644-01-05 (Hessen-Eschwege, Friedrich - Groot, Hugo de)",
+                "id": "groo001/6633"
+            },
+            {
+                "score": "84%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellentiae",
+            "patria",
+            "excellentia",
+            "rerum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "St\u00e5lhandske, Johan (fl. 1643)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/6388",
+        "extra": {},
+        "date": "1643-08-28",
+        "language": "Latin"
+    },
+    "pid": "groo001/6388",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.220\">Non sinuit obsequii mei affectus, quem in Gallia Excellentia vestra singulari in me benevolentia sibi obstrinxit, tam commodam occasionem praeterfluere, quominus aliquam eius memoriam, exiguum hunc scribendi cultum Excellentiae vestrae devovendo, refricarem. Impulit calami motum nobilissimus dominus Siraumond, in illa loca profecturus, cuius singularis eruditio cum summa humanitate coniuncta ita sibi devinxit animos Suecorum ut praeter illustriores in republica viros unusquisque quasi invitus ab ipso divelleretur.\nNon eget in patria commendatione qui sic in aliena potuit desiderari. Rerum quid hic agatur ipse ille Excellentiae vestrae litterarum mearum veloci et exigua capacitate multo melius indicabit; si indicare dicendum sit ei qui divinis ingenii sui dotibus rerum abditissimarum gnarus ipsa viscera et penetralia publici huius orbis invasit. Caeterum, si quidnam est servitii in patria mea pro Excellentia vestra obeundi, quaeso per benigniorem Excellentiae vestrae animum dignetur me gloria et nomine istius honoris, qui si in caeteris me patiar vinci, nunquam perenni obsequio et affectu servorum alicui Excellentiae vestrae succumbam.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.075\">Vale, saeculi huius magnum decus, et publico bono diu supervive,\n<br/>Excellentiae vestrae addictissimus,\n<br/><span class=\"rpername\" title=\"St\u00e5lhandske, Johan (fl. 1643)\">Johannes Stalhans</span> m.p.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.093\">Die 18 Augusti, Holmiae 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.188\"><span class=\"i\">Onderaan de brief staat in een onbekende hand:</span> Inscriptio erat: A son Excellence/son Excellence <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span>, ambassadeur, Paris.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.271\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 8 Nov.</p>\n</div>\n"
+}

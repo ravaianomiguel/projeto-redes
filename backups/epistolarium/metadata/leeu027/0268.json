@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "edele",
+            "hoog",
+            "ontfangen",
+            "geschreven",
+            "brieven",
+            "laten"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "90%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "87%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "87%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "86%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "86%",
+                "title": "1697-02-19 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0182"
+            },
+            {
+                "score": "85%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "85%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "85%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "83%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "15-342"
+        },
+        "date": "1707-07-05",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "London (gb)",
+        "recipient": "Royal Society (London)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0268",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0268",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.181\">Delft desen 5<span class=\"sup\">e</span> julij 1707</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.368\">Aande Hoog Edele Heeren\n<br/>Mijn Heeren die vande Coninklijke Societeit in London.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.316\">Ik hebbe in Hare Hoog Edele Heeren seer aan genamen vanden 23<span class=\"sup\">e</span> Meij 1707. gesien, dat mijne Brieven, vande welke aan de H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Chamberlayne, John (1666-1723)\">Chamberlaijne</span> hebbe geschreven, Hare Hoog Edele Heeren hadden ontfangen, en laten Translateren en drukken inde Transactien, ende daar bij versekert, dat mijne Brieven, altijt aan genaam sijn, ende dat de Transactions sedert die ik laast hebbe ontfangen, mij toe gesonden sijn, ende al aan boort van een schip waren voor welke milde mede deelinge ik ten hoogsten dankbaar ben.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.333\">Ik hebbe in gedagten geweest, dat ik met de laaste schepen, die van de Rivier van London in ons land sijn gearriveert, deselve soude bekomen hebben, en sulks niet sijnde, sal ik die met verlangen te gemoet sien.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.213\">Hier nevens gaat een uijttreksel vande Brief aan <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Magliabechi</span> geschreven, die van de peerl sal ik int kort laten volgen, en onder des blijven</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p6\" r=\"1.367\">Hare Hoog Edele Heere\n<br/>Onderdanige Dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span>.</p>\n</div>\n</div>\n"
+}

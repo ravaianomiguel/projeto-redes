@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-12 (Foreest, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/2962"
+            },
+            {
+                "score": "77%",
+                "title": "1620-04-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0600"
+            },
+            {
+                "score": "77%",
+                "title": "1612-02-27 (Bertius, Petrus - Groot, Hugo de)",
+                "id": "groo001/0224B"
+            },
+            {
+                "score": "77%",
+                "title": "1614-01-27 (Groot, Hugo de - Sande, Frederick van den)",
+                "id": "groo001/0312"
+            },
+            {
+                "score": "76%",
+                "title": "1614-09-14 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0370"
+            },
+            {
+                "score": "76%",
+                "title": "1613-06-21 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0271"
+            },
+            {
+                "score": "76%",
+                "title": "1627-10-23 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1190"
+            },
+            {
+                "score": "76%",
+                "title": "1617-09-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0532"
+            },
+            {
+                "score": "76%",
+                "title": "1617-12-14 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0551"
+            },
+            {
+                "score": "76%",
+                "title": "1617-08-09 (Lingelsheim, Georg Michael - Groot, Hugo de)",
+                "id": "groo001/0524"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dolium"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Foreest, Jan van (1586-1651)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2962",
+        "extra": {},
+        "date": "1642-03-12",
+        "language": "Latin"
+    },
+    "pid": "huyg001/2962",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.151\">Ego etiam mihi dolium meum esse volvendum censui et chartis in hoc publico festo fumandum. Tu his pro libitu tuo utere, vel dolium, si quod tibi restat cremandum, ijs accende; et nomine meo lita tua manu, quae sacris huiusmodi magis convenit; imo sola ad ea facit. Vale et, si non mea, me saltem ama.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Comitis, IV<span class=\"sup\">o</span> Idus Mart. CI\u0186I\u0186CXLII.</p>\n</div>\n</div>\n"
+}

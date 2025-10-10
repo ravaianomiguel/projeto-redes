@@ -1,0 +1,84 @@
+{
+    "meta": {
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1113",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "extra": {
+            "alt_id": [
+                "AM1-376-113",
+                "AT",
+                "EJB125"
+            ]
+        },
+        "date": "1637-06-27",
+        "language": "French"
+    },
+    "pid": "desc004/1113",
+    "keywords": {
+        "words": [
+            "hora"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-06-27 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "100%",
+                "id": "desc004/1113"
+            },
+            {
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "73%",
+                "id": "desc004/1107"
+            },
+            {
+                "title": "1640-08-14 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "72%",
+                "id": "desc004/4256"
+            },
+            {
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "score": "72%",
+                "id": "desc004/3201"
+            },
+            {
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "score": "72%",
+                "id": "desc004/1108"
+            },
+            {
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "71%",
+                "id": "desc004/5329"
+            },
+            {
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "71%",
+                "id": "desc004/8618"
+            },
+            {
+                "title": "1640-07-24 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "71%",
+                "id": "desc004/4250"
+            },
+            {
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "70%",
+                "id": "desc004/4285"
+            },
+            {
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Deriennes, Jean)",
+                "score": "70%",
+                "id": "desc004/2142"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.387\">Je vous demande pardon d'avoir ob\u00e9i si tard \u00e0 ce qu'il\nvous avait plu me commander en faveur du sieur <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">Van Surck</span>.\nOn n'effectue pas tous les jours ce qu'on veut \u00e0 la\nCour. <span class=\"i\">Dat hora, quod hora negat.</span> Si j'obtiens cette gr\u00e2ce de\nvotre bont\u00e9 exemplaire, je m'en reconna\u00eetrai,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.384\">Monsieur,\n<br/>Votre tr\u00e8s oblig\u00e9\n<br/>et tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n</div>\n<div class=\"postscriptum\">\n<p lang=\"fr\" n=\"p4\" r=\"1.483\">L'offre de votre livre a \u00e9t\u00e9 re\u00e7u par Son Altesse comme il\nm\u00e9rite. Mais la grande presse d'affaires o\u00f9 il se trouve,\nemp\u00eache que nous en discourions moins qu'il ne se fera par\nci-apr\u00e8s. M. <span class=\"rpername\" title=\"Girard, Hercule (1588-1637)\">de Charnac\u00e9</span> vous menace de force objections,\nque je crois que vous appr\u00e9hendez, comme nous souhaiterions que vous redoutassiez la censure des Cardinaux.</p>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A la Haye, ce 27<span class=\"sup\">e</span> de Juin 1637.</p>\n</div>\n</div>\n"
+}

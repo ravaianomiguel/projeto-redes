@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-10-29 (Orange, kerkenraad van - Huygens, Constantijn)",
+                "id": "huyg001/5951"
+            },
+            {
+                "score": "41%",
+                "title": "1640-01-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4494"
+            },
+            {
+                "score": "41%",
+                "title": "1645-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7359"
+            },
+            {
+                "score": "41%",
+                "title": "1641-04-13 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5144"
+            },
+            {
+                "score": "41%",
+                "title": "1643-01-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6024"
+            },
+            {
+                "score": "40%",
+                "title": "1642-03-01 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5625"
+            },
+            {
+                "score": "40%",
+                "title": "1642-07-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5776"
+            },
+            {
+                "score": "40%",
+                "title": "1641-07-20 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5288"
+            },
+            {
+                "score": "40%",
+                "title": "1641-08-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5306"
+            },
+            {
+                "score": "39%",
+                "title": "1642-02-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5594"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-10-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Orange, kerkenraad van",
+        "pid": "huyg001/5951",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5951",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.167\">Wij roepen uwe hulp in voor zes arme gevangenen, die hun plicht hebben gedaan en nu bedreigd worden met levenslange gevangenschap of met de galeien.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 29<span class=\"sup\">e</span> Octobre 1662.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-06-25 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4185"
+            },
+            {
+                "score": "88%",
+                "title": "1639-12-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4445"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "88%",
+                "title": "1639-10-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4357"
+            },
+            {
+                "score": "88%",
+                "title": "1637-06-04 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/3105"
+            },
+            {
+                "score": "88%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "88%",
+                "title": "1636-12-12 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2878"
+            },
+            {
+                "score": "88%",
+                "title": "1637-03-12 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2987"
+            },
+            {
+                "score": "88%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            },
+            {
+                "score": "88%",
+                "title": "1640-11-03 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4906"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "daniae",
+            "rex"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/4185",
+        "extra": {},
+        "date": "1639-06-25",
+        "language": "Latin"
+    },
+    "pid": "groo001/4185",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.048\">Croatas duobus locis a nostris caesos gaudens intelligo speroque de Pirna et processu in Bohemiam intellecturos nos non minus laeta.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.368\">Placet et quod militem dimittit <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">rex Daniae</span>, dum ne imperatori eum transscribat. Quod et Lubecam et Visurgim navibus suis observat idem <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">Daniae rex</span>, eo non minus quam aliis rebus ostendit, quam parvi faciat civitates liberas parum inter se concordes et nullis externis societatibus spectabiles. Quod vero nitri travectionibus incommodat, id Batavis quam Suedis magis curandum\narbitror, cum his in Pomeraniam transitus pateat freto ipsius et quos insidet amnibus intactis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.315\">Caetera sunt in literis ad M.D. cancellarium.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.066\">Deus, Excellentiam vestram ejusque consilia sospitet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.082\">Excellentiae vestrae observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 15/25 Iunii 1639.</p>\n</div>\n</div>\n"
+}

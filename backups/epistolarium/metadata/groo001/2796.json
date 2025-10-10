@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Schmalz, Peter Abel (fl. 1635-1638)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2796",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1636-10-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/2796",
+    "keywords": {
+        "words": [
+            "cetera"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-10-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "100%",
+                "id": "groo001/2796"
+            },
+            {
+                "title": "1635-08-12 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "score": "91%",
+                "id": "groo001/2232"
+            },
+            {
+                "title": "1636-04-10 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "90%",
+                "id": "groo001/2545"
+            },
+            {
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "90%",
+                "id": "groo001/2196"
+            },
+            {
+                "title": "1638-03-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "90%",
+                "id": "groo001/3483"
+            },
+            {
+                "title": "1638-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "score": "90%",
+                "id": "groo001/3700"
+            },
+            {
+                "title": "1638-11-06 (Groot, Hugo de - M\u00fcller, Georg)",
+                "score": "90%",
+                "id": "groo001/3830"
+            },
+            {
+                "title": "1635-12-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "90%",
+                "id": "groo001/2380"
+            },
+            {
+                "title": "1637-05-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "90%",
+                "id": "groo001/3085"
+            },
+            {
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "90%",
+                "id": "groo001/2938"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.365\">Neque pro merito tuo neque pro nostra omnium in te benevolentia exceptus es a nobis tantillo tempore, quanto tibi visum est Lutetiae subsistere. Felices sumus, quibus negotium est cum tam benigno etiam minimorum officiorum interprete.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.182\">Vos recte pervenisse Lugdunum et iter sumsisse minus morbis obnoxium per Augustam Taurinorum gaudemus sane optamusque, ut cetera itineris vobis eadem prosperitate eveniant. Id autem saepe ex literis vestris cognoscere dulce nobis erit.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.091\">Nos Dei munere bene valemus.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.099\">Verum est et <span class=\"rpername\" title=\"Ginetti, Marzio (1586-1671)\">Ginettium</span> et <span class=\"upername\">Lugdunensem</span> cardinales diverso itinere se Coloniam ferre. Interim multa in arcano aguntur.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.229\">Nobis venti adversi per mensem totum nuntios ex Hollandia Germaniaque per maris viam invidere. Sed quae longo Germaniae ambitu veniunt literae octo hostium cohortes a nostris caesas affirmant.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.317\">Edidit <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">dux Rohanius</span> librum \u2018Perfecti Ducis\u2019 Gallice, lectu non inutilem.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.050\">Cetera hic sunt qualia reliqueras. Si qua in re opera nostra tuis rebus conducere potest, rogamus omnes, ei ne parcas.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p9\" r=\"1.389\">Tuus ad omnia tibi officia paratissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.000\">Lutetiae, XIV Octobris, anni MDCXXXVI novi Cal.</p>\n</div>\n</div>\n"
+}

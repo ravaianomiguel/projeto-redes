@@ -1,0 +1,95 @@
+{
+    "meta": {
+        "sender": "Beeckman, Isaac (1588-1637)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "beec002/0015",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "Paris (fr)",
+        "extra": {},
+        "date": "1629-06",
+        "language": "Latin"
+    },
+    "pid": "beec002/0015",
+    "keywords": {
+        "words": [
+            "qu\u00e0m",
+            "h\u00eec",
+            "sol",
+            "chordam",
+            "effa",
+            "psalmus",
+            "tensa",
+            "consonantijs",
+            "uncias",
+            "recurrere",
+            "moveri",
+            "dimidia",
+            "rationem",
+            "globum",
+            "alto",
+            "c\u00f9m",
+            "qu\u00e2",
+            "duplum",
+            "movetur",
+            "pedum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "100%",
+                "id": "beec002/0015"
+            },
+            {
+                "title": "1629-03 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "88%",
+                "id": "beec002/0013"
+            },
+            {
+                "title": "1630-04-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "87%",
+                "id": "beec002/0019"
+            },
+            {
+                "title": "1629-10-01 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "87%",
+                "id": "beec002/0018"
+            },
+            {
+                "title": "1631-10-07 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "84%",
+                "id": "beec002/0023"
+            },
+            {
+                "title": "1633-05-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "83%",
+                "id": "beec002/0026"
+            },
+            {
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "score": "83%",
+                "id": "desc004/1f2a"
+            },
+            {
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "score": "82%",
+                "id": "desc004/4290"
+            },
+            {
+                "title": "1656-09-07 (Hevelius, Johannes - Huygens, Christiaan)",
+                "score": "82%",
+                "id": "huyg003/0331"
+            },
+            {
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "score": "81%",
+                "id": "desc004/7520"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Doctissimo mathematico D. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Marino Marsenno</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.212\">Facilis tibi videtur, Vir doctissime, responsio ad quaestionem musicam a me tibi propositam.\nAt ego non facil\u00e8 crediderim plebem apud nos eundem ubique errorem errare, neque haec movissem nisi errorum fer\u00e8 omnium in reliquis psalmis ipse rationem reddere potuissem.\nExemplo sit Psalmus 40, lineis quint\u00e2 et sext\u00e2 ad verba \u2018Hors de fange et d'ordure\u2019, ubi</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[beec002jour04ill17.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/beec002jour/beec002jour04ill17.gif\"/></div></p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[beec002jour04ill18.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/beec002jour/beec002jour04ill18.gif\"/></div></p>\n<p lang=\"la\" n=\"p5\" r=\"1.070\">Ratio est qu\u00f2d e la mi debeat consonare cum g sol re ut, quia hic psalmus est secundi modi.\nEt fa sol, id est effa ut ad g sol re ut, h\u00eec esse tonum minorem, probatur ex consonantijs re sol et re fa h\u00eec frequentibus.\nAblato enim re fa 6.5 \u00e0 re sol 4.3, restat 10.9, quod cum 27.25 facit 6.5; distat igitur effa ut ab e la mi plus qu\u00e0m semitonio.\nH\u00eec, ut tuis verbis utar, rustica natura corrigit artem.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.018\">Vide igitur annon etiam in Psalmo 130 proposito indocti doctos corrigant.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.130\">C\u00f9m dicerem me rationem dulcedinis consonantiarum reddidisse, intelligebam me geometric\u00e8 demonstrasse chordam, octav\u00e2 altiorem, bis recurrere eo tempore</p>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[beec002jour04ill19.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/beec002jour/beec002jour04ill19.gif\"/></div></p>\n<p lang=\"la\" n=\"p9\" r=\"1.167\">quo gravior semel.\nChorda enim recta <span class=\"math\">AC</span> fit <span class=\"math\">AB</span>, <span class=\"math\">BC</span> tensa et <span class=\"math\">DC</span> dimidia recta fit <span class=\"math\">DE</span>, <span class=\"math\">EC</span> tensa, etiam dimidia tensae.\nSic <span class=\"math\">BD</span> duplum est <span class=\"math\">EF</span> et tempus quo <span class=\"math\">B</span> pervenit ad <span class=\"math\">D</span>, duplum ejus quo <span class=\"math\">E</span> pervenit ad <span class=\"math\">F</span>. Idem quoque de reliquis consonantijs eodem modo probabitur.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.170\">Hinc quidem sequi videtur quartam dulciorem esse terti\u00e2 majore etc.\nAt memini me mihi hac in re ante 12 annos satisfecisse omniaque satis accurat\u00e8 chartis mandasse, quas nunc non vacat evolvere, scholasticis negotijs nimis occupato.\nSi tamen aliud agenti mihi in man\u00fbs aliquando incidant, statim ad te perscribam.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.404\">Neque etiam tuis quaestionibus incubui, c\u00f9m quia secundis litteris tuis non majorem earum usum qu\u00e0m antehac aperuisti, t\u00f9m etiam quia non ostendis quo pacto observaveris chordam uno secundo temporis sexagies recurrere, ut ipse h\u00eec potuissem idem tentare.\nTubi enim duorum pedum longitudine, non omnes sunt ejusdem latitudinis.\nNon alius igitur modus haec mihi significandi occurrit, qu\u00e0m ut ipsum artificium observandi, quo manifest\u00e2 experienti\u00e2 id demonstrare te dicis, aperias.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.282\">Quae autem sit natura tensionis, intelliges commodissim\u00e8 ex instrumento <span class=\"rpername\" title=\"Drebbel, Cornelis Jacobsz. (1572-1633)\">Drebbeliano</span>, quo temperies aeris exploratur.\nIbi enim duplex calor aerem non reddit dupl\u00f2 rariorem exact\u00e8; in chord\u00e2 ver\u00f2 certum est <span class=\"math\">AC</span> tam expedit\u00e8 tendi usque ad <span class=\"math\">B</span> qu\u00e0m <span class=\"math\">DC</span> usque ad <span class=\"math\">E</span>, si supposueris chordam ubique esse uniformem; est enim ut <span class=\"math\">AC</span> ad <span class=\"math\">DC</span>, sic <span class=\"math\">AB</span>, <span class=\"math\">BC</span> ad <span class=\"math\">DE</span>, <span class=\"math\">EC</span>.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.240\">At h\u00eec rationem tuam cur lamina chalybea etc. inflexa resiliat, iterum expecto.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.265\">Quaeris quo tempore existimem violenter mota celerrim\u00e8 moveri.\nRespondeo lapidem projectum nunquam celeri\u00f9s moveri aut forti\u00f9s ferire qu\u00e0m c\u00f9m est in manu proijcientis.\nIdem de sagitt\u00e2 dicendum.\nGlobum ver\u00f2 tormentarium aliquando (non di\u00f9 tamen ) assequitur pulvis pyrius, jam ignis factus.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.330\">Nec alia est ratio cur haec pergant moveri, qu\u00e0m quia nihil impedit.\nIn vacuo enim quo semel movetur, perpetuo eodem modo movetur.\nQu\u00e2 ratione nihil unquam certi\u00f9s in mentem mihi venit, nec viginti annis quicquam legi, audivi aut meditatus sum quod minimam erroris suspicionem mihi h\u00eec movere potuerit.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.339\">Punctum autem, de quo tibi praecedentibus litteris scripsi, quodque te non intelligere dicis, invenio per bilancem.\nSume igitur globum leviorem ad facilitandum experimentum, puta 12 unciarum magnitudine qu\u00e0m maximum, incidatque ex alto in alteram lancem, videbis elevari uncias 13, ex altiori adhuc loco cadens elevabit uncias 14, etc., donec perveniatur ad altitudinem summam, id est qu\u00e2 nulla altior quicquid ponderi addit.\nSit haec altitudo 100 pedum ac cadat idem globus \u00e0 summitate turris cujuslibet altitudinis, videbis eum post centum pedes emensos non ampli\u00f9s celeritate crescere.</p>\n<p lang=\"la\" n=\"p17\" r=\"1.070\">Rationem pete ex duplicat\u00e2 proportione corporis ad superficiem.\nAt hinc causam redde cur exigua animalia ex alto cadentia, min\u00f9s laedantur.\nQuo theoremate mathematico aliud nullum physico utili\u00f9s repperi.</p>\n<p lang=\"la\" n=\"p18\" r=\"1.219\">Sed plura fortassis jam scripsi qu\u00e0m volebas, e\u00e2dem posthac brevitate, qu\u00e2 praeiveris sequuturus.\nSalutavi tuis verbis per litteras D. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Chartes</span>: eodem enim die, quo tuas accepi, illius etiam litterae mihi sunt redditae.\nVivit, valet tibique est amicissimus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p19\">Vale.\n<br/>tuus <span class=\"rpername\" title=\"Beeckman, Isaac (1588-1637)\">Isaac Beeckman</span>\n<br/>Dortrechti.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p20\" r=\"1.264\">Doctissimo viro\n<br/>D. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Marino Marsenno</span> F.M.\n<br/>\u00e0\n<br/>Parys.</p>\n</div>\n"
+}

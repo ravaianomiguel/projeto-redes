@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "dank",
+            "staten"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-05-20 (Huygens, Constantijn - Foreest, Dirk van)",
+                "id": "huyg001/5706"
+            },
+            {
+                "score": "59%",
+                "title": "1635-01-11 (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/1058"
+            },
+            {
+                "score": "59%",
+                "title": "1665-12-17 (Huygens, Constantijn - Vaurose, de)",
+                "id": "huyg001/6488"
+            },
+            {
+                "score": "58%",
+                "title": "1647-01-24 (Vaisse, J.C. - Huygens, Constantijn)",
+                "id": "huyg001/4528"
+            },
+            {
+                "score": "58%",
+                "title": "1640-04-22 (Basius, J. - Huygens, Constantijn)",
+                "id": "huyg001/2347"
+            },
+            {
+                "score": "58%",
+                "title": "1650-02-17 (Kelffken, Johan - Huygens, Constantijn)",
+                "id": "huyg001/5027"
+            },
+            {
+                "score": "58%",
+                "title": "1615 (Huygens, Constantijn - ?)",
+                "id": "huyg001/0015"
+            },
+            {
+                "score": "58%",
+                "title": "1643-07-07 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/3303"
+            },
+            {
+                "score": "57%",
+                "title": "1642-01-19 (Huygens, Constantijn - Oborsky Colomna, J.)",
+                "id": "huyg001/2934"
+            },
+            {
+                "score": "57%",
+                "title": "1639-04-09 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2076"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-05-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Hoorn (nl)]",
+        "recipient": "Foreest, Dirk van (1614-1679)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5706",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5706",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.237\">Ik dank u voor het zenden der \u0192 200, die de Staten aan de kerk van Zuilichem hebben toegekend. Eens hoop ik u een wederdienst te kunnen bewijzen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">'s Gravenhage, 20<span class=\"sup\">en</span> May 1661.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.252\">Wilt gij mijn dank aan de Staten overbrengen?</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-07-08 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4194"
+            },
+            {
+                "score": "88%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "88%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "88%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "87%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "87%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "87%",
+                "title": "1635-08-09 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2225"
+            },
+            {
+                "score": "87%",
+                "title": "1610-04-01 (Groot, Hugo de - Meursius, Johannes)",
+                "id": "groo001/0192"
+            },
+            {
+                "score": "87%",
+                "title": "1617-09-28 (Groot, Hugo de - Cunaeus, Petrus)",
+                "id": "groo001/0536"
+            },
+            {
+                "score": "87%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "corvino",
+            "opus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4194",
+        "extra": {},
+        "date": "1639-07-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/4194",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.393\">Proficiscenti ad vos <span class=\"rpername\" title=\"Corvinus, Arnold (-1680)\">Arnoldo Corvino</span> filio <span class=\"rpername\" title=\"Corvinus, Johannes Arnoldi (1582-1650)\">Johannis</span> quanquam nullis ad te commendatitiis scirem opus esse, cum propter eruditionem et virtutes patris tum propter eam, quae tibi cum eo intercedit consuetudinem, flagitanti tamen\naliquid ad te litterarum negare nolui, ut vel hac introductione ad te viam affectare ausit. Parens, vir optimus, jam laborat in pertexendis juris Erotematis, quorum ego jam partem aliquam in formam manualis vidi impressam. Scio id opus a te expectari nimisque jam diu suppressum ut et alia ejus viri scripta magno cum reipublicae litterariae incommodo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.384\">Pluribus jam tecum non agam, ut meum in exarando tuum in legendo laborem compendifaciam, hoc tantum addito haerere <span class=\"rpername\" title=\"Corvinus, Arnold (-1680)\">Corvino</span> comitem <span class=\"upername\">Guilielmum Episcopium</span>, juvenem minime malum, quem et ipsum tibi commendari per me amici voluerunt.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.013\">Vale, frater optime, et nos ut facis ama.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.309\">Tibi obedientissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae, VIII. Iulij 1639.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.129\">Grammaticam Latinam a <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span> editam et a te desideratam hac occasione transmitto.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.433\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de la Reine et Couronne de Su\u00e8de prez le Roy Tr\u00e8schrestien A Paris.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.164\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> rec. 11 Aug. 1639.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.110\"><span class=\"i\">En in dorso:</span> 8 Iulij <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span> 1639.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "rationum",
+            "arcus",
+            "arcu",
+            "producta",
+            "additionem",
+            "demonstrationem",
+            "rectam",
+            "circuli",
+            "radio",
+            "recta",
+            "aequalis",
+            "ducta",
+            "constructionem",
+            "rationem",
+            "pagina",
+            "toties",
+            "aliam",
+            "secundum",
+            "sententiam",
+            "ratione"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "87%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            },
+            {
+                "score": "87%",
+                "title": "1655-07-01 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0228"
+            },
+            {
+                "score": "86%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "86%",
+                "title": "1653-08-09 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0161"
+            },
+            {
+                "score": "86%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "86%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "85%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            },
+            {
+                "score": "85%",
+                "title": "1657-07-31 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0398"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/1046",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Hobbes, Thomas (1588-1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1047",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1047",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.027\">Censura missa ad bibliopolam <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbij</span> uti ipse petierat.</p>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">1662. Augusti.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.205\">In duplicatione cubi <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbiana</span> quae una cum Problematibus Physicis edita est recte satis se habent omnia usque ad versum illum pagina 117. <span class=\"i\">Ergo ducta</span> X T <span class=\"i\">et producta incidet in</span> Z. Hoc enim ex praemissis non sequitur, neque verum est. Recte autem sic dixisset, <span class=\"i\">Ergo ducta</span> X T <span class=\"i\">et producta usque in rectam</span> Y P, <span class=\"i\">ipsa quoque bifariam secabitur a recta</span> a T. Hinc vero nunquam efficietur XT productam incidere in Z; neque illud proinde, punctum X esse in circumferentia circuli YZV, unde reliqua pendet demonstratio.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.285\">Videtur autem autori imposuisse quod producta XT tam prope incidit in Z ut oculis discrimen notare nequiverit. Sed mirum est non animadvertisse illum vitiosam esse demonstrationem, in qua nulla fieret mentio ejus quod in constructionem problematis adsumptum fuerat, nempe <span class=\"i\">quod</span> AS <span class=\"i\">aequalis ponebatur semidiagonali</span> AI. Hoc enim necessario demonstrationem ingredi debuerat si bona esset.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.210\">Porro calculi arithmetici usum ad explorandam geometricam constructionem injuria rejicit. graviterque errat dum hac in re sententiam suam probare conatur.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.183\">Ad quadraturam circuli quod attinet, vitium in demonstratione manifestum est\npagina 130, ubi dicitur, <span class=\"i\">Quoties ergo</span> eg <span class=\"i\">est in</span> ef <span class=\"i\">toties est</span> co <span class=\"i\">sinus arcus</span> Bo <span class=\"i\">in recta</span> ct, <span class=\"i\">et toties ipse arcus</span> Bo <span class=\"i\">in arcu</span> BD.</p>\n<p n=\"p7\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill47.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill47.gif\"/></div></p>\n<p lang=\"la\" n=\"p8\" r=\"1.167\">Non enim in arcubus quibusvis haec proportio vera est licet arcus BS sit \u2153 arcus BD sicut et recta Bi \u2153 rectae BF.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.214\">Alteram demonstrationem non expendi cum scirem non posse hac prima meliorem esse, siquidem aliunde mihi constet falsum esse id quod probandum suscipitur arcui nimirum BD aequalem esse rectam BF. Ostendi enim in ijs quae de Circuli Magnitudine edidi BF semper majorem esse arcu BD, quando VX aequalis est radio semicirculi BDG. Quando autem XG eidem radio aequalis est, semper rectam BF minorem esse arcu BD.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.435\">Quod <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisius</span> scripserit rationem 5 ad 12 superare rationem 1 ad 3 ratione 1 ad 12, non est credibile per errorem hoc eum fecisse, sed quod pro additione rationum eam quoque habuerit quae fit addendo fractiones quae quantitatem rationum secundum ipsius et aliorum multorum sententiam exprimunt.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.358\">Non ignorat enim aliam et magis usitatam geometris rationum additionem seu\ncompositionem, secundum quam ratio 1 ad 3 una cum ratione 5 ad 4 constituunt rationem 5 ad 12. Et praestaret quidem mea sententia non aliam agnoscere additionem rationum. ne res duae diversissimae eodem nomine vocentur.</p>\n</div>\n"
+}

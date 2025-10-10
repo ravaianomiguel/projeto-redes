@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-06-08 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0159"
+            },
+            {
+                "score": "84%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "84%",
+                "title": "1678-06-22 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7087"
+            },
+            {
+                "score": "84%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "84%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "84%",
+                "title": "1617-08-09 (Lingelsheim, Georg Michael - Groot, Hugo de)",
+                "id": "groo001/0524"
+            },
+            {
+                "score": "84%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            },
+            {
+                "score": "84%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "84%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "84%",
+                "title": "1657-01-28 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0369"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "conferam",
+            "quum",
+            "epistolam",
+            "dominus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0159",
+        "extra": {},
+        "date": "1653-06-08",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0159",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.253\">Plurimum tibi de recuperata valetudine atque ex animo gratulor; ego jam inde \u00e0 Paschatis festo male habitus nondum plane liberatus sum, sed spero tamen crastino febrem non reversuram, quum heri mitissimam fuerim expertus. Circa librorum emendorum delegationem quid vis ut Tibi ignoscam? \u00e0 quo equidem non aliud petere intellexi quam ut vel bibliopolae vel alij cuivis id injungeres.\nEgo autem \u00e0 Domino <span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpio</span> per epistolam veniam ipse rogavi, quod crederem illi me privato negotio molestum fuisse, quem tum primis tantum literis alloquebar. Caeterum si epistolam cum argento quam ad te inscripseram, ille accepit, omnia se habent rect\u00e8; super hoc autem certior fieri velim, nam non scio qui factum est ut cum praesens adesset, de libris istis ne verbum quidem inciderit. Ad Tractatum meum de refractionibus quod attinet, dicebat idem Dominus <span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpius</span> constare sibi <span class=\"upername\">Elzevirios</span> non illibenter editionem ejus suscepturos. Sed si Dominus le Maire ista quae dicis eodem pertinentia imprimere statuit, lubenter mea quoque conferam, quandoquidem id et in rem ipsius fore existimas, et mihi simul honorificum <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span> heroe <span class=\"rpername\" title=\"Gutschoven, Gerard van (1615-1668)\">Gutschovioque</span> comitibus in publicum prodire. Schemata mea formam libri foliarem exigere videntur, ita pleraque in longum porrecta sunt; \u00e0 qua tamen si nimium abhorret typographus, videbo ut proxime minori ipsa attemperem quam in 4<span class=\"sup\">to</span> vocant sed grandiusculae tamen. De conditionibus credo non difficil\u00e8 inter nos conveniet; dummodo ne exigat ut operam et argentum insuper ego conferam, ipsi tantummodo lucrum cedat. Interim conabor quantocius quae conscripta habeo expolire atque absolvere; tibique gratiam habeo quod necdum inspecta, commendare tuo periculo non extimueris. <span class=\"rpername\" title=\"Gutschoven, Gerard van (1615-1668)\">Gutschovium</span> miror nihil de Commentarijs suis mihi subindicasse, quum tamen crebra praecipuaque per epistolas de dioptricis nobis mentio fuerit. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">8 Jun. 1653.</p>\n</div>\n</div>\n"
+}

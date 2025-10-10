@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Petit, J. le (fl. 1624-1642)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0059",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1627-05-26",
+        "language": "Latin"
+    },
+    "pid": "barl001/0059",
+    "keywords": {
+        "words": [
+            "beatitudinis",
+            "infantem",
+            "adminicula",
+            "cura"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1627-05-26 (Barlaeus, Caspar - Petit, J. le)",
+                "score": "100%",
+                "id": "barl001/0059"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "78%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "78%",
+                "id": "groo001/1513"
+            },
+            {
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "score": "78%",
+                "id": "groo001/3191"
+            },
+            {
+                "title": "1631-03-01 (Groot, Hugo de - Opitz, Martinus)",
+                "score": "77%",
+                "id": "groo001/1597"
+            },
+            {
+                "title": "1615-06-05 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "score": "77%",
+                "id": "groo001/0409"
+            },
+            {
+                "title": "1635-03-30 (Groot, Hugo de - Hooft, Pieter Cornelisz.)",
+                "score": "77%",
+                "id": "groo001/2039"
+            },
+            {
+                "title": "1631-08-20 (Groot, Hugo de - Barlaeus, Caspar)",
+                "score": "77%",
+                "id": "groo001/1668"
+            },
+            {
+                "title": "1621-02-27 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "77%",
+                "id": "groo001/0618"
+            },
+            {
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "77%",
+                "id": "groo001/1839"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Dilectissime Petiti,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.293\">Ex quo Ultrajecto discessi, nihil de te vel fando audivi, ut cogar his litterulis & tuum & mecum veternum excutere. Sed, quam stupui, cum audirem affinis tui filiolum, bene habitum illud \u03b2\u03c1\u1f73\u03c6\u03bf\u03c2 [<span class=\"i\">infantem</span>] & naturae luxuriantis germen decessisse. In illorum ordine est, de quibus <span class=\"rpername\" title=\"Vergilius (70 BC-19 BC)\">Virgilius</span>:</p>\n<div class=\"poem\" lang=\"?\">\nQuos dulcis vitae exsortes, & ab ubere primo<br/>\nAbstulit atra dies, & funere mersit acerbo.<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.274\">Puto nimia cura & importuna sollicitudine enecatum infantem. Simiae in tergum conjectae & a matribus negligentius habitae diurnant: at quae amplexibus matris inhaerent, petris facile scopulisque illiduntur. Placet mihi tua in amando prudens mediocritas. Inter sordidam enim negligentiam, & profusum amorem medium iter teneri posse arbitror. Serenissimus <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">Britanniae Rex</span> ante pauculos dies me aureo torque inauravit, per Illustrissimum <span class=\"rpername\" title=\"Carleton, Dudley (1573-1632)\">Carletonum</span> Legatum. Itaque damno illud <span class=\"rpername\" title=\"Ovidius (43 BC-17)\">Nasonis</span>: <span class=\"i\">studium quid inutile tractas?</span> Et licet eo fine versus istos non scripserim, ut utiles essent; tamen minime expedit, sapientem ista beatitudinis adminicula aversari. Duo adminicula: nec enim ad Beatitudinis essentiam faciunt, ut cum Philosopho loquar, sed eam illustriorem, splendidioremque reddunt. Ubi ad nos veneris, attrectare tibi non licebit sacrum illud depositum , nisi post solennem purificationem. Vale, vir suavissime, & multis mihi nominibus colende. Filiolae tuae valetudinem cura non nimis diligenter. Fruendum est liberis, sed ita, ut carere possis.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lugd. Bat. 7 Cal. Iun. 1627.</p>\n</div>\n</div>\n"
+}

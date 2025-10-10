@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8703"
+            },
+            {
+                "score": "70%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "69%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "69%",
+                "title": "1648-12-12 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/8650"
+            },
+            {
+                "score": "69%",
+                "title": "1643-12-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/6417"
+            },
+            {
+                "score": "68%",
+                "title": "1638-08-18 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3171"
+            },
+            {
+                "score": "68%",
+                "title": "1649-12-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8696"
+            },
+            {
+                "score": "67%",
+                "title": "1640-01 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4230"
+            },
+            {
+                "score": "67%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "66%",
+                "title": "1640-05-05 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4241"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "desc004/8703",
+        "extra": {
+            "alt_id": [
+                "AM8-315-703",
+                "AT585",
+                "EJB761"
+            ]
+        },
+        "date": "1650-01-15",
+        "language": "French"
+    },
+    "pid": "desc004/8703",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.457\"><span class=\"rpername\" title=\"Baillet, Adrien (1649-1706)\">Baillet</span> ne fait mention qu'une seule fois de cette lettre,\nconjointement avec celle du 4 d\u00e9cembre pr\u00e9c\u00e9dent, ci-avant,\np. 300. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> faisait de nouvelles recommandations \u00e0\n<span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> pour la distribution des exemplaires du <span class=\"i\">Trait\u00e9 des\npassions de l'\u00e2me.</span></p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-02-14 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/2043"
+            },
+            {
+                "score": "46%",
+                "title": "1633-11-18 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0847"
+            },
+            {
+                "score": "46%",
+                "title": "1624-02-29 (Baerle, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/0215"
+            },
+            {
+                "score": "46%",
+                "title": "1634-09-28 (Huygens, Constantijn - Smetius, Johannes)",
+                "id": "huyg001/1016"
+            },
+            {
+                "score": "44%",
+                "title": "1646-01-27 (Blon, Michel le - Huygens, Constantijn)",
+                "id": "huyg001/4259"
+            },
+            {
+                "score": "44%",
+                "title": "1666-06-10 (Sobirats, Pierre Fran\u00e7ois de - Huygens, Constantijn)",
+                "id": "huyg001/6563"
+            },
+            {
+                "score": "44%",
+                "title": "1634-08-18 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0985"
+            },
+            {
+                "score": "44%",
+                "title": "1638-07-30 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/1907"
+            },
+            {
+                "score": "43%",
+                "title": "1693-08-18 (Rabus, Pieter - Leeuwenhoek, Antoni van)",
+                "id": "leeu027/0125a"
+            },
+            {
+                "score": "43%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mannen",
+            "sterven",
+            "vader"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/2043",
+        "extra": {},
+        "date": "1639-02-14",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2043",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.167\">Met belangstelling volg ik uwe vorderingen in de wetenschap en met genoegen las ik uw gedicht op het sterven van uw makker. Nu er zoovele beroemde mannen sterven, is het een troost, dat er ook later groote mannen zullen zijn. Moogt gij uw vader evenaren! Misschien zal ik dat niet meer beleven, maar dan wellicht mijne kinderen. Groet uw vader.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">14 Febr. 1639.</p>\n</div>\n</div>\n"
+}

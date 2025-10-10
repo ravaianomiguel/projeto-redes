@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6409"
+            },
+            {
+                "score": "86%",
+                "title": "1646-04-20 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7531"
+            },
+            {
+                "score": "86%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "85%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "85%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            },
+            {
+                "score": "85%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "85%",
+                "title": "1632-05-10 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1051"
+            },
+            {
+                "score": "85%",
+                "title": "1637-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2129"
+            },
+            {
+                "score": "85%",
+                "title": "1641-06-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4304"
+            },
+            {
+                "score": "85%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "solution"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Pollotti, Alfonso (1603-1668)",
+        "senderLoc": "Egmond aan den Hoef (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/6409",
+        "extra": {
+            "alt_id": [
+                "AM6-057-409",
+                "AT326",
+                "EJB450"
+            ]
+        },
+        "date": "1643-11",
+        "language": "French"
+    },
+    "pid": "desc004/6409",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.366\">Sur ce que vous m'\u00e9criviez derni\u00e8rement de Mme. la\n<span class=\"rpername\" title=\"Pfalz, Elisabeth von der (1618-1680)\">Princesse de Boh\u00e8me</span>,\nj'ai pens\u00e9 \u00eatre oblig\u00e9 de lui envoyer\nla solution de la question qu'elle croit avoir trouv\u00e9e, et la\nraison pourquoi je ne crois pas qu'on en puisse bien venir\n\u00e0 bout, en ne supposant qu'une racine. Ce que je fais n\u00e9anmoins avec scrupule, car peut-\u00eatre qu'elle aimera mieux la\nchercher encore, que de voir ce que je lui \u00e9cris; et si cela\nest, je vous prie de ne lui point donner ma lettre si t\u00f4t.\nJe n'y ai point mis la date. Peut-\u00eatre aussi qu'elle a bien\ntrouv\u00e9 la solution, mais qu'elle n'en a pas achev\u00e9 les calculs,\nqui sont longs et ennuyeux, et en ce cas, je serai bien aise\nqu'elle voie ma lettre, car j'y t\u00e2che \u00e0 la dissuader d'y prendre\ncette peine, qui est superflue.</p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "mylord",
+            "hook",
+            "montre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "86%",
+                "title": "1675-07-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2043"
+            },
+            {
+                "score": "86%",
+                "title": "1675-08-09 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2046"
+            },
+            {
+                "score": "86%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "85%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "85%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "85%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "85%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "85%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "84%",
+                "title": "1675-04-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2020"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-07-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2039",
+        "language": "English"
+    },
+    "pid": "huyg003/2039",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 28 juin 1675.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.300\">Par ma derniere du 21 courant ie vous rendis graces pour le soin de nous envoyer vostre nouuelle montre. J'ay est\u00e9 desir\u00e9 depuis ce temps l\u00e1 de Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brounker</span> de m'informer de vous, si la dite montre auoit est\u00e9 ajust\u00e9 \u00e0 Paris ou non. Si non, combien elle s'esloignoit en son mouuement de la verit\u00e9, et si elle alloit trop viste ou trop lentement. On croit, que l'information de ces particularitez importe beaucoup pour juger comme il faut de la bont\u00e9 de cete machine. Quant \u00e0 celle de M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>, elle est encor entre les mains du Roy, qui n'en veut parler que le privilege n'en soit public; seulement il donne \u00e0 entendre, qu'il en a fort bonne opinion. Au reste, Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> est prest de payer l'argent que vous auez nomm\u00e9, s'il vous plait seulement d'appointer la personne, \u00e0 qui vous voulez qu'on la paye icy; dont i'attendray vostre ordre par le prochain ordinaire, demeurant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.506\">Ayant escrit ce que de l'autre cost\u00e9, ie receus vne lettre de M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> d'Escosse, qui parle d'une autre maniere de prouuer le mouvement de la terre, que celle de M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>. Je vous la donneray en ses propres mots.</p>\n<p lang=\"en\" n=\"p6\" r=\"1.440\">Since I haue read M. Hooks treatise about y<span class=\"sup\">e</span> motion os y<span class=\"sup\">e</span> Earth, I haue had some thoughts thereon, w<span class=\"sup\">ch</span> perchance (if not too obvious, and already known to you) may be of some consequence. Let C, D, be 2 fixt stars, S y<span class=\"sup\">e</span> Sun, CDBA a plain going through y<span class=\"sup\">e</span> 3 points C, D, S, and cutting y<span class=\"sup\">e</span> orbe of y<span class=\"sup\">e</span> Earth in A and B. Let a circle pass through y<span class=\"sup\">e</span> points A, C, D, cutting CB in E. The sine of y<span class=\"sup\">e</span> Angle CAD is to y<span class=\"sup\">e</span> sine of y<span class=\"sup\">e</span> angle CBD as DB to DE; w<span class=\"sup\">ch</span> proportion may be pretty sensible, if y<span class=\"sup\">e</span> Star D be much nearer than C; yea sometimes perchance so sensible, y<span class=\"sup\">t</span> D may from B seem on y<span class=\"sup\">e</span> one side of C, and from A on y<span class=\"sup\">e</span> other side. The points A, B, in y<span class=\"sup\">e</span> Orbe of y<span class=\"sup\">e</span> Earth, may be\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill83.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill83.gif\"/></div>\nwi<span class=\"sup\">th</span> ease found out more precisely, than is required fore this busines. My thoughts briefly are these: If from A and B y<span class=\"sup\">e</span> Angles CAD, CBD be observed and found vnequal, from thence two things may be inferr'd, hitherto question'd, viz. y<span class=\"sup\">e</span> motion of y<span class=\"sup\">e</span> Earth, and y<span class=\"sup\">e</span> unequal distance of y<span class=\"sup\">e</span> Fixt Stars. And these Angles (as to their inequality, if such a thing be) may be observ'd easily, because any two Stars in y<span class=\"sup\">e</span> firmament, if they fall w<span class=\"sup\">th</span>in one view of y<span class=\"sup\">e</span> Telescope, may be chosen for this effect; one of which may be a larger Star of y<span class=\"sup\">e</span> 1. magnit; and consequently in all probability near to vs; and y<span class=\"sup\">e</span> other of y<span class=\"sup\">e</span> 6<span class=\"sup\">th</span>; yea perhaps of y<span class=\"sup\">e</span> 60<span class=\"sup\">th</span> magnitude, and far from vs. And w<span class=\"sup\">ch</span> y<span class=\"sup\">e</span> most of all, this, wi<span class=\"sup\">th</span>out any considerable praeparation, may be easily and exactly observ'd by any sort of a micrometer; or (if D. be seen on both sides of C, wich may sometimes fall out), w<span class=\"sup\">th</span> a simple Telescope. If it be said, y<span class=\"sup\">t</span> from this only can be gathered yt y<span class=\"sup\">e</span> Fixt Stars haue parallax, and not how much it is in this or y<span class=\"sup\">t</span> Star; I answer, y<span class=\"sup\">t</span> 't is y<span class=\"sup\">e</span> main busines to prove, they haue parallax: And yet from a third observation, as suppose at F, may be gathered geometrically y<span class=\"sup\">e</span> parallax of both C and D, if y<span class=\"sup\">t</span> be esteemed operae pretium.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.372\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>, dans la bibliotheque du Roy, a Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

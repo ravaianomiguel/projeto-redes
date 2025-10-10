@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Ravoire, Paul de la (-1622)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0168",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[London (gb)]",
+        "extra": {},
+        "date": "1622-08-07",
+        "language": "French"
+    },
+    "pid": "huyg001/0168",
+    "keywords": {
+        "words": [
+            "adres",
+            "mij",
+            "somme",
+            "van",
+            "lettres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-08-07 (Ravoire, Paul de la - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0168"
+            },
+            {
+                "title": "1655-05-08 (Huygens, Constantijn - Wassenaer, Emilia van)",
+                "score": "63%",
+                "id": "huyg001/5408"
+            },
+            {
+                "title": "1642-07-18 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "score": "63%",
+                "id": "huyg001/3061"
+            },
+            {
+                "title": "1629-07-03 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "score": "63%",
+                "id": "huyg001/0449"
+            },
+            {
+                "title": "1680-09-04 (Huygens, Constantijn - Beuningen, Coenraad van)",
+                "score": "62%",
+                "id": "huyg001/7156"
+            },
+            {
+                "title": "1634-11-18 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "score": "61%",
+                "id": "huyg001/1040"
+            },
+            {
+                "title": "1661-04-13 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "score": "61%",
+                "id": "huyg001/5701"
+            },
+            {
+                "title": "1640-06-24 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "score": "60%",
+                "id": "huyg001/2421"
+            },
+            {
+                "title": "1645-10-25 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "score": "60%",
+                "id": "huyg001/4171"
+            },
+            {
+                "title": "1648-07-05 (Bie, Guillaume de - Huygens, Constantijn)",
+                "score": "60%",
+                "id": "huyg001/4836"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.075\">\u2018<span class=\"upername\">Martin le Maistre</span> avan\u00e7ant icy devant Mess.<span class=\"sup\">rs</span> les Estats d'Holande m'avoir envoy\u00e9 il y a envyron un moys certaines lettres d'eschange pour recepvoir la somme de 25 \u2114 sterlines au contoir de Mons.<span class=\"sup\">r</span> Burlemaqui, faict que je ne puis retirer de ses mains pareille somme qu'au prealable je ne\nluy rende les susdites lettres.\u2019 Nu zijn die brieven mij onder uw adres toegezonden; wilt gij dus dat pakje zenden aan het adres van uw vader? Groet den heer <span class=\"rpername\" title=\"Aerssen, Fran\u00e7ois van (1572-1641)\">Aerssen</span> van mij.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De L'Haye, ce 7 d'Aoust 1622.</p>\n</div>\n</div>\n"
+}

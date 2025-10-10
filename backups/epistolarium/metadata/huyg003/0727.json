@@ -1,0 +1,97 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0727"
+            },
+            {
+                "score": "54%",
+                "title": "1659 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0700"
+            },
+            {
+                "score": "53%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "52%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0756"
+            },
+            {
+                "score": "51%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0585"
+            },
+            {
+                "score": "51%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "49%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "49%",
+                "title": "1693-11-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2833"
+            },
+            {
+                "score": "48%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "48%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "48%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6408"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roullette",
+            "esgalles",
+            "racourcies",
+            "roullettes",
+            "allong\u00e9es",
+            "appliquees",
+            "appliqu\u00e9es",
+            "allongees",
+            "naturelle",
+            "moitie",
+            "inuention",
+            "soyent",
+            "courbes",
+            "diametre",
+            "sens",
+            "cas",
+            "dire"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0726",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0727",
+        "extra": {},
+        "date": "1660",
+        "language": "French"
+    },
+    "pid": "huyg003/0727",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.558\">On peut considerer les roullettes allong\u00e9es ou racourcies d'une autre maniere que n'a fait Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span>. Supposez qu'en la roulette ordinaire les seules\nappliquees soyent allong\u00e9es ou racourcies proportionellement, c'est a dire que l'axe demeurant le mesme chacune des appliqu\u00e9es est augmentee de la moitie, ou bien racourcie de la moitie, auquel cas il se produit des courbes nouuelles, celles des appliqu\u00e9es allongees sont au dehors de la roullette, et celles des appliquees racourcies sont au dedans. Je dis que toutes les roullettes allongees en ce sens sont esgalles \u00e0 la somme d'une ligne droicte et d'une circulaire, Et que toutes les roullettes acourcies au mesme sens sont esgalles \u00e0 des courbes paraboliques. Par Exemple soit une roullette allongee dont les appliqu\u00e9es soyent aux appliquees de la roullette naturelle comme le diametre d'un quarr\u00e9 \u00e0 son cost\u00e9, Je dis que cette roullette alongee, prise toute entiere, c'est a dire des deux costez, (Et que par la construction vous voyez estre plus grande que la naturelle) est esgale \u00e0 la circonference du cercle generateur de la roullette naturelle, et au double de son diametre, Ie pourrois adiouster le theoreme general pour touts ces cas, c'est \u00e0 dire pour l'inuention des paraboles esgalles aux roulettes accoursies, et pour l'inuention de l'agreg\u00e9 des droictes et des circulaires esgalles aux allong\u00e9es, mais ce sera pour un' autre fois, ma methode generalle ne depend que du chiffre que ie vous enuoyay l'annee pass\u00e9e avant que j'eusse veu le liure de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonville</span> &c.</p>\n</div>\n"
+}

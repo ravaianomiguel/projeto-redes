@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673 (Charas, Moise - Huygens, Christiaan)",
+                "id": "huyg003/1979"
+            },
+            {
+                "score": "46%",
+                "title": "1641-09-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5380"
+            },
+            {
+                "score": "45%",
+                "title": "1645-03-20 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7377"
+            },
+            {
+                "score": "45%",
+                "title": "1640-03-29 (Jaski, Israel - Groot, Hugo de)",
+                "id": "groo001/4576"
+            },
+            {
+                "score": "45%",
+                "title": "1631-03-22 (Ruarus, Martinus - Groot, Hugo de)",
+                "id": "groo001/1608"
+            },
+            {
+                "score": "45%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "45%",
+                "title": "1635-06-14 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2144"
+            },
+            {
+                "score": "45%",
+                "title": "1600-07-26 (Groot, Hugo de - Staten van Holland)",
+                "id": "groo001/0015A"
+            },
+            {
+                "score": "45%",
+                "title": "1641-11 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5314"
+            },
+            {
+                "score": "45%",
+                "title": "1609-03-16 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg001/0003"
+            },
+            {
+                "score": "45%",
+                "title": "1639-07-30 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4230"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Charas, Moise (1618-1698)",
+        "pid": "huyg003/1979",
+        "language": "French"
+    },
+    "pid": "huyg003/1979",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.371\">De Monsieur <span class=\"rpername\" title=\"Charas, Moise (1618-1698)\">Charas</span>.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.370\">Pour faire de la poudre fulminante</p>\n<p lang=\"la\" n=\"p3\" r=\"1.315\"><table>\n<tr>\n<td>R nitri purif partes</td>\n<td>3</td></tr>\n<tr>\n<td>Sulphuris unam.</td>\n<td/></tr>\n<tr>\n<td>Salis tartari</td>\n<td>1\u00bd</td></tr>\n</table></p>\n<p lang=\"la\" n=\"p4\" r=\"1.207\">misceantur in pulverem redacta.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.229\">Probatum. On met un grain ou 2 de cette composition sur une plaque de fer blanc et on l'echaufe par dessous, avec une chandelle. apres quelque minute de temps elle pete.</p>\n</div>\n"
+}

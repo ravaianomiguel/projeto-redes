@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-06-27 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/5359"
+            },
+            {
+                "score": "51%",
+                "title": "1626-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1083"
+            },
+            {
+                "score": "51%",
+                "title": "1622-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0730"
+            },
+            {
+                "score": "50%",
+                "title": "1637-04-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3023"
+            },
+            {
+                "score": "50%",
+                "title": "1633-02-16 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1816"
+            },
+            {
+                "score": "50%",
+                "title": "1641-06-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5233"
+            },
+            {
+                "score": "49%",
+                "title": "1691-12-18 (Blocquery, Salomon van de - Huygens, Christiaan)",
+                "id": "huyg003/2719"
+            },
+            {
+                "score": "49%",
+                "title": "1626-11-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1110"
+            },
+            {
+                "score": "49%",
+                "title": "1631-02-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1590"
+            },
+            {
+                "score": "49%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ontvanger",
+            "maand"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hilten, Anthonie van (-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5359",
+        "extra": {},
+        "date": "1654-06-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5359",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.315\">De ontvanger <span class=\"upername\">Wtenbogaerd</span> zal u binnen eene maand het geld uitbetalen voor de twee jaren, die gij nog te goed hebt; de landen van het convent van <span class=\"upername\">Catharina</span> worden nog deze maand verkocht. Ik begrijp niet, om welke reden gij zoo ontevreden zijt over den ontvanger.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Utrecht, le 17/27<span class=\"sup\">e</span> Junij 1654.</p>\n</div>\n</div>\n"
+}

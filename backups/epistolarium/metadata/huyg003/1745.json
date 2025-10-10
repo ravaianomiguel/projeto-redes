@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-06 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1745"
+            },
+            {
+                "score": "38%",
+                "title": "1691-10 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2713"
+            },
+            {
+                "score": "36%",
+                "title": "1657-10-23? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0418"
+            },
+            {
+                "score": "36%",
+                "title": "1672-01-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1869"
+            },
+            {
+                "score": "35%",
+                "title": "1657-02-17? (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0378"
+            },
+            {
+                "score": "35%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            },
+            {
+                "score": "33%",
+                "title": "1671-08-01 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1837"
+            },
+            {
+                "score": "33%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "33%",
+                "title": "1690 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2491"
+            },
+            {
+                "score": "32%",
+                "title": "1661-03-09 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0848"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-06",
+        "extraFields": [],
+        "appendixOf": "huyg003/1744",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1745",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1745",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Problema <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhaseni</span>.</p>\n<p lang=\"it\" n=\"p2\" r=\"1.071\">Dato speculo cavo aut convexo, itemque oculo et puncto rei visae, invenire punctum reflexionis.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill04.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill04.gif\"/></div></p>\n</div>\n"
+}

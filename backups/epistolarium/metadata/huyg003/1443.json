@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "tempestive",
+            "fratrem",
+            "nobilissime"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-08-19 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1443"
+            },
+            {
+                "score": "83%",
+                "title": "1661-11-26 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0922"
+            },
+            {
+                "score": "82%",
+                "title": "1666-01-13 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1514"
+            },
+            {
+                "score": "81%",
+                "title": "1639-01-24 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3944"
+            },
+            {
+                "score": "81%",
+                "title": "1643-02-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6086"
+            },
+            {
+                "score": "81%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "80%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "80%",
+                "title": "1632-02-12 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1742"
+            },
+            {
+                "score": "80%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-08-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/1443",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1443",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio Zulichemio</span>. Viro Nobilissimo S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.216\">Tuus in Galliam Britanniamque excursus, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span> Nobilissime, in caussa fuit iampridem, quominus mihi proximo biennio usus litterarum tecum esset frequentior. Quod unum tamen potui, votis pro tua incolumitate tantum non assiduis tibi adfui, Deumque veneratus sum, ut te in spem gloriamque nostrae gentis sospitem in seros annos praestaret. <span class=\"upername\">Elzevirio</span> etiam in mandatis dedi, ut exemplar <span class=\"upername\">Claudiani</span> non ita nuper editi ad te curaret perferendum. Si mandato meo is defuit, officij quaeso fac admoneatur tempestive. Nunc in poematis meis praelo typographico committendis idem bibliopola occupatur. Et quia libellum cupit excrescere in quantamcumque molem, quod a solis versibus meis pro eius desiderio vix exspectari potest, auctor mihi ac impulsor fuit, ut Musis meis alienas quoque paterer accedere. Si alienae tamen sunt dicendae, quae me compellant amic\u00e8, et honori meo meisque laudibus dantur praecipu\u00e8. Etsi autem necdum plene transegi mecum, ut bibliopolae morem hic geram, obsecro tamen te, fratrem <span class=\"upername\">Constantinum</span> moneas, ut si quid in utraque Elegia mihi inscripta, aut in alterutra, immutatum velit, eius tempestive certiorem me faciat. Merentur enim illae elegiae inter Musas potissimas lucem. Sed et te ipsum enixe rogo, ut si quid ad Cometas nuperos observasti, quod alios in eodem argumento illustrando sese occupantes potuit fugisse, id mecum communicare ne graveris.\nEst enim ex amicis nonnemo meis, qui varias variorum observationes super Cometis istis collegit, easdemque publici juris iam nunc facit. Quas inter exstat et <span class=\"rpername\" title=\"Rudbeck, Olof (1630-1702)\">Olai Rudbeckij</span> erudita epistola, qua mecum de re cometica agit verbis nec paucis nec inscitis.\nFratrem tuum <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovicum</span> ad haec in Hispania inspexisse codicem Metamorphoseon Nasonianarum veterrimum diu est quod audivi. Si quid is inde corrasit studijs meis profiturum, eo ne me defraudet aut frustretur, cupio illum summo opere rogatum. Nihil non ago, ut de meteoris nonnihil conquiram, quo opus tuum exornari atque adaugeri possit. Eaque de re iam per litteras <span class=\"rpername\" title=\"Rudbeck, Olof (1630-1702)\">Rudbeckium</span> conveni. Vale Vir Nobilissime, tumultuariaeque ac festinatae scriptioni benigniter ignosce.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Exaratum Holmiae Suecorum. CI\u0186I\u0186LXV a.d. XIX Sextilis Gregorian.</p>\n</div>\n</div>\n"
+}

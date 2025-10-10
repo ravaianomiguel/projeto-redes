@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "adversarii",
+            "scriptionem",
+            "libello"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-10-01 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0782"
+            },
+            {
+                "score": "82%",
+                "title": "1660-10-15 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0788a"
+            },
+            {
+                "score": "81%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "81%",
+                "title": "1660-12-03 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0819a"
+            },
+            {
+                "score": "80%",
+                "title": "1659-08-14 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0652"
+            },
+            {
+                "score": "80%",
+                "title": "1660-08-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0770"
+            },
+            {
+                "score": "80%",
+                "title": "1642-11-10 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5949"
+            },
+            {
+                "score": "80%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "80%",
+                "title": "1628-12-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1347"
+            },
+            {
+                "score": "80%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-10-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0783"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Firenze (it)]",
+        "recipient": "Dati, Carlo Roberto (1619-1676)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0782",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0782",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\">Viro Clarissimo <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolo Dati</span> <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolavs Heinsivs</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.326\">Ad omnes Tuas, Vir clarissime, quatuor, nisi fallor, fuerunt, iampridem respondi, ac <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenii</span> nostri epistolam Serenissimo Principi <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo</span> tradendam misi. Nunc cum pluribus Tecum agere velim, interventus amicorum, & tabellarii discessus me circumveniunt. Itaque differre scriptionem, quam Tibi copiosissimam parabam, cogor. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenius</span> responsionem suam una cum adversarii libello typis commisit. Suae responsionis exemplar ad Serenissimum Principem hic mittit; de adversarii libello nihil necesse fuit, nisi Te superfluis expensis onerare vellet. Ipse in procintu stat, Gallias aditurus cum Oratoribus nostris, hibernaturus Lutetiae. Cum <span class=\"upername\">Marucellio</span> ut familiaritatem contraheret, auctor illi fui, idque se facturum spopondit. Sex iam sunt hebdomades, quod ad Te scripsi, & postea scriptionem iteravi: nunc tertium scribo. Hoc volebam nescius ne esses. Vale, meum ac Musarum decus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.209\">Dabam praecipiti manu. Hagae Comitis MDCLX. primo die Octobris.</p>\n</div>\n</div>\n"
+}

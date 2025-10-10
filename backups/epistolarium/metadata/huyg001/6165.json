@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-10-12 (Bonfils, de - Huygens, Constantijn)",
+                "id": "huyg001/6165"
+            },
+            {
+                "score": "71%",
+                "title": "1660-01-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5629"
+            },
+            {
+                "score": "65%",
+                "title": "1655-06-11 (Salm, Frederik van - Huygens, Constantijn)",
+                "id": "huyg001/5415"
+            },
+            {
+                "score": "63%",
+                "title": "1628-12-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1348"
+            },
+            {
+                "score": "63%",
+                "title": "1636-03-13 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/1361"
+            },
+            {
+                "score": "62%",
+                "title": "1641-10-21 (Sohnius, Johann Wilhelm - Huygens, Constantijn)",
+                "id": "huyg001/2899"
+            },
+            {
+                "score": "61%",
+                "title": "1621-09-09 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0685"
+            },
+            {
+                "score": "61%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, de)",
+                "id": "huyg001/6501"
+            },
+            {
+                "score": "61%",
+                "title": "1624-04-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0894"
+            },
+            {
+                "score": "61%",
+                "title": "1628-06-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1267"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-10-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Bonfils, de (fl. 1663)",
+        "pid": "huyg001/6165",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6165",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.255\">Ik hoop, dat gij mij zult willen helpen in de zaak, waarover de heer <span class=\"rpername\" title=\"Sauzin, Jean (fl. 1637-1682)\">Sauzin</span> schrijft.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 12<span class=\"sup\">me</span> Octob. 1663.</p>\n</div>\n</div>\n"
+}

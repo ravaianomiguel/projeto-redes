@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/4271"
+            },
+            {
+                "score": "40%",
+                "title": "1662-10-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5926"
+            },
+            {
+                "score": "37%",
+                "title": "1662-09-24 (Cusance, Be\u0301atrix de - Huygens, Constantijn)",
+                "id": "huyg001/5921"
+            },
+            {
+                "score": "36%",
+                "title": "1635-07-25 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1180"
+            },
+            {
+                "score": "36%",
+                "title": "1623-01-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg001/0200"
+            },
+            {
+                "score": "35%",
+                "title": "1638-08-24 (Snouckaert, Maarten - Huygens, Constantijn)",
+                "id": "huyg001/1929"
+            },
+            {
+                "score": "35%",
+                "title": "1678-05 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0132"
+            },
+            {
+                "score": "35%",
+                "title": "1662-12-20 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6001"
+            },
+            {
+                "score": "34%",
+                "title": "1638-08-29 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1932"
+            },
+            {
+                "score": "33%",
+                "title": "1663-09-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6154"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "systeem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Egmond (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/4271",
+        "extra": {},
+        "date": "1646",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4271",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.131\">Gij vraagt mij om \u2018mon systeme pour faire un instrument de musique qui soit parfait\u2019. Voor een clavecymbaal van uwe dochter is het systeem echter te moeilijk, want zij is nog zoo jong.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.214\">[Volgt de beschrijving van een systeem, waarbij het octaaf niet in 12, maar in 16 deelen wordt verdeeld.]</p>\n</div>\n"
+}

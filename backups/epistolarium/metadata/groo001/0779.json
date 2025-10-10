@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Vossius, Gerardus Johannes (1577-1649)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0779",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "extra": {},
+        "date": "1622-08-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/0779",
+    "keywords": {
+        "words": [
+            "rigaltio",
+            "musis",
+            "rebus",
+            "solent",
+            "librum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-08-08 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0779"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "89%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/1189"
+            },
+            {
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "89%",
+                "id": "groo001/0864"
+            },
+            {
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "89%",
+                "id": "groo001/0661"
+            },
+            {
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "89%",
+                "id": "groo001/0686"
+            },
+            {
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "89%",
+                "id": "groo001/0915"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "89%",
+                "id": "groo001/0723"
+            },
+            {
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "89%",
+                "id": "groo001/2701"
+            },
+            {
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/2435"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.037\">Vir Clarissime Amplissimeque.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.207\">Vellem diem unum alterumque scribendi officium differre licuisset.\nPotuissem fortasse certius aliquid ad te perscribere de rebus meis.\nEst enim hodie octavus Augusti, quo, uti nosti, convenire Academiae huius Curatores solent.\nSed nefas putavi, ut sine literis meis Lutetiam iret Vir Ill. Aub. <span class=\"upername\">Maurerius</span>.\nInterim plane arbitror fore, ut intra triduum de professione si non ipse multum gaudeam mihi, saltem plurimum gratulentur mihi amici; qui caussas non plane leves adferunt, cur malint me in publico munere versari, quam privatim mihi canere et Musis.\nTamen fuit, qui insusurraret, vereri se, ne aliquid incommodet rebus meis quod inter literas interceptas quaedam ad me scriptae forent.\nId mihi parum credibile videbatur, quia de nullis rebus epistolae nostrae loqui solent, nisi privatis, aut de innocentibus Musis.\nQuicquid erit brevi resciscam. Simul illud cognoscam, quid ad me libri miseris.\nFuit qui putaret esse aliquid Clarissimi <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasii</span>.\nAlius intellexisse se dicebat esse librum a Cl. <span class=\"rpername\" title=\"Rigault, Nicolas (1577-1654)\">Rigaltio</span> missum.\nQuod si est, credo fuerit Onosander meus.\nId si est, perierit fortasse mihi. Nam etsi librum amo tot locis manu <span class=\"rpername\" title=\"Scaliger, Josephus Justus (1540-1609)\">Scaligeri</span> correctum, tamen non tanti duco, ut temporibus his, quibus suspicionum plena sunt omnia, reposcere eum digner a procerum nostrorum conventu.\nDissimulabo potius rem omnem. Haec nunc paucis, sed intra octiduum alteras a me literas exspecta, praesertim si quid actum erit in rebus meis.\nVIII Aug. CI\u0186I\u0186CXXII.\nSalutem coniugi, <span class=\"rpername\" title=\"Tilenus, Dani\u00ebl (1563-1633)\">Tileno</span>, <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasio</span>, <span class=\"rpername\" title=\"Rigault, Nicolas (1577-1654)\">Rigaltio</span>. VV. CC.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.127\">Tuus totus\n<br/><span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">G. Vossius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p4\" r=\"1.201\"><span class=\"i\">Adres:</span> Clarissimo Amplissimoque Viro <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> Lutetiam.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.002\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 7 Augusti 1622. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossius</span>.</p>\n</div>\n"
+}

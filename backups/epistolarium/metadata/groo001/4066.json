@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-04-16 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "groo001/4066"
+            },
+            {
+                "score": "90%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "90%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "90%",
+                "title": "1637-07-17 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/3169"
+            },
+            {
+                "score": "90%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "90%",
+                "title": "1620-10-08 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0606"
+            },
+            {
+                "score": "90%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "89%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "89%",
+                "title": "1617-12-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0548"
+            },
+            {
+                "score": "89%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ignotis",
+            "honorem",
+            "operum",
+            "poetarum",
+            "bene",
+            "italia"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Barlaeus, Caspar (1584-1648)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/4066",
+        "extra": {},
+        "date": "1639-04-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/4066",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.078\">Viro omni doctrinae genere florentissimo\n<br/><span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Caspari Barlaeo</span>/<span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span> S.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.021\">Vir praestantissime,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.116\">Mediceam hospitem videre pridem desidero gratiasque ago pro exemplo ad me misso, quod tamen ad me nondum pervenit: neque id mirum per maris incerta et lentum Rhotomago huc iter per adversum Sequanam. Ubi pervenerit, legam avide in honorem ejus, qui scripsit, in honorem reginae bene olim de multis, bene et de Batavis meritae, in honorem urbis, quae se tanta hospite dignam ostendit iam ostendetque in aeternum te interprete.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.230\">De charta transmissa vera est coniectura tua meae manus fuisse inscriptionem. Rogaverant me, ut id facerem, <span class=\"upername\">Puteani</span> fratres, <span class=\"rpername\" title=\"Fabry de Peiresc, Nicolas-Claude (1580-1637)\">Peiresio</span>, qualis et ego fui semper, amicissimi. Causa autem, cur meas preces ad eblandiendum a te carmen aliquod non adiecerim, ea ipsa est, quam ad excusationem adfers. Sciebam ista ignotis non facile praestari: tum vero sponte nasci ista debere, non ex imperio aut importunis flagitationibus. Tamen siquis est, pro quo liceat inverecundum esse petitorem, is fuit Peiresius, solitus bene facere et ignotis et non petentibus. Celebratus in Italia est orationibus. Nunc etiam carmina ex toto orbe ad ornandum eius memoriam colliguntur, quadraginta, quod factum nunquam est, linguis.\nEgo majoribus operum impar epigrammate latino persecutus sum viri de publico ac de me quoque optime meriti nomen. Mirari autem non debes, si Italia, non iniqua tuorum operum aestimatrix, vulgo poetarum non contenta abs te quoque, poetarum principe, condecoratum velit conspicere amatum sibi Peiresium. Caeterum, sicut iustas tibi excusandi fore causas et ipse praesensi, ita ad eas unam iustissimam ex morbo accessisse valde doleo: praeter enim quod amicitiae veteri mihique debeo, satis intelligo, quantum in eo sit publici mali, Deumque rogo, ut Cl. tuae, dominoque <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span> ac familiae vestrae det res prosperas in bona valetudine.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.120\">Vale, vir praestantissime.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, XVI Aprilis MDCXXXIX.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-08-10 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1625"
+            },
+            {
+                "score": "48%",
+                "title": "1666-01-13 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg001/6507"
+            },
+            {
+                "score": "47%",
+                "title": "1637-08-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1632"
+            },
+            {
+                "score": "47%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "46%",
+                "title": "1671-04-16 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0021"
+            },
+            {
+                "score": "46%",
+                "title": "1631-04-10 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1616"
+            },
+            {
+                "score": "46%",
+                "title": "1636-07-28 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2689"
+            },
+            {
+                "score": "45%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "45%",
+                "title": "1637-03-22 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/1537"
+            },
+            {
+                "score": "45%",
+                "title": "1615-09-12 (Matelief de Jonge, Cornelis - Groot, Hugo de)",
+                "id": "groo001/0420"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rumme"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda, Ginneken (nl)]",
+        "pid": "huyg001/1625",
+        "extra": {},
+        "date": "1637-08-10",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1625",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.353\">Mevrouw <span class=\"upername\">van Rumme</span> heeft mij gezegd, dat de Prinses het af keurt, dat gij telkens in uwe brieven aan haar vraagt, of deze haar wel aangenaam zijn.\nNoem vooral Mevr. <span class=\"upername\">van Rumme</span> niet.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Le 10 d'Aoust 1637 ..... a la Haye.</p>\n</div>\n</div>\n"
+}

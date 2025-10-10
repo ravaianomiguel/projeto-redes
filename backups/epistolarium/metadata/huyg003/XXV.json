@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg003/XXV"
+            },
+            {
+                "score": "98%",
+                "title": "1646-11-30 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7567"
+            },
+            {
+                "score": "78%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "78%",
+                "title": "1646-11-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7564"
+            },
+            {
+                "score": "78%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "77%",
+                "title": "1637-12-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2127"
+            },
+            {
+                "score": "77%",
+                "title": "1642-10-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5357"
+            },
+            {
+                "score": "77%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "77%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "77%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bannius",
+            "suiet",
+            "veut"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Egmond (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/XXV",
+        "extra": {},
+        "date": "1646",
+        "language": "French"
+    },
+    "pid": "huyg003/XXV",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.389\">Vous verrez icy la lettre musicale dont ie vous auois parl\u00e9. I'ay eu assez de peine \u00e0 la tirer d'vn mechant brouillon qui m'estoit demeur\u00e9, mais vous en aurez encore plus \u00e0 deuiner ce qu'elle veut dire si vous ne la conferez avec celle de M<span class=\"sup\">r</span> <span class=\"upername\">Bannius</span> escrite \u00e0 M<span class=\"sup\">lle</span> <span class=\"rpername\" title=\"Schurman, Anna Maria van (1607-1678)\">Schuermans</span> dont ie supose que vous auez copie. Si vous estes assez patient pour cela, vous prendrez peutestre plaisir \u00e0 voir ce qu'vn homme qui n'a iamais sceu apprendre \u00e0 chanter <span class=\"i\">ut re mi fa sol la</span>, ny \u00e0 iuger si vn autre le chantoit bien, a coniectur\u00e9 touchant vn suiet qui ne depend que du iugement de l'oreille. Et si M<span class=\"sup\">s</span> vostre second fils se veut exercer en cete matiere, il en peut auoir occasion en nous reprenant <span class=\"upername\">Bannius</span> et moy et monstrant que nous n'y auons rien entendu ny l'vn ny l'autre.\nCar nos raisons n'estant ny mathematiques ny physiques mais seulement morales, comme i'ay dit l\u00e0, il est ays\u00e9 d'en trouuer d'autres qui leur soient contraires. S'il escrit quelque chose sur ce suiet, ie seray bien ayse de le voir ... Ie n'oublieray iamais la resolution que i'ay prise d'estre constamment et auec passion,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.457\">Monsieur,\n<br/>Votre tres humble et tres obeissant seruiteur\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span>.</p>\n</div>\n</div>\n"
+}

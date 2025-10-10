@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-06 (Huygens, Constantijn - Voetius, Gisbertus)",
+                "id": "huyg001/3205"
+            },
+            {
+                "score": "53%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "49%",
+                "title": "1639-08-26 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/2217"
+            },
+            {
+                "score": "48%",
+                "title": "1638-06-30 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/1866"
+            },
+            {
+                "score": "48%",
+                "title": "1644-08-13 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/3688"
+            },
+            {
+                "score": "48%",
+                "title": "1641-09-24 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2873"
+            },
+            {
+                "score": "47%",
+                "title": "1639-07-10 (Spiring Silvercrona, Petter - Huygens, Constantijn)",
+                "id": "huyg001/2162"
+            },
+            {
+                "score": "47%",
+                "title": "1637-07-22 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/1583"
+            },
+            {
+                "score": "46%",
+                "title": "1641-01-13 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/2607"
+            },
+            {
+                "score": "46%",
+                "title": "1671-01-29 (Huygens, Constantijn - Berckoffer, Jean Henri de)",
+                "id": "huyg001/6783"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Voetius, Gisbertus (1589-1676)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "huyg001/3205",
+        "extra": {},
+        "date": "1643-01-06",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3205",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.256\">Hierbij gaat een brief aan u, mij door <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> toegezonden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., Postrid. Non. Jan. CI\u0186I\u0186CXLIII.</p>\n</div>\n</div>\n"
+}

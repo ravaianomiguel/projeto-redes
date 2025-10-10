@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-13 (Groot, Hugo de - Vossius, Isa\u00e4c)",
+                "id": "groo001/4255"
+            },
+            {
+                "score": "87%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "87%",
+                "title": "1639-07-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4196"
+            },
+            {
+                "score": "87%",
+                "title": "1639-05-21 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/4121"
+            },
+            {
+                "score": "87%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "87%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "87%",
+                "title": "1627-05-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/1147"
+            },
+            {
+                "score": "87%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "87%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "87%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ptolemaei",
+            "bibliotheca",
+            "amstelodami",
+            "liber",
+            "animo",
+            "nondum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Isa\u00e4c (1618-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/4255",
+        "extra": {},
+        "date": "1639-08-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/4255",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.141\">Vir eruditissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.303\">Pro geminata liberalitate geminas ago gratias, quanquam Scylacem tuum\nbis mihi abs te destinatum videre nondum licuit. Filius, ut credo, nondum reperit, per quem mitteret. Librarius autem plurimos post se libros in Batavis reliquit, etiam Scylacis exempla dubitatque, an ea fuerint in iis, quae Dunquercani sibi praedam fecerunt.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.006\">Ptolemaei editio bene tibi procedat opto. Exspectamus enim a te nihil non dignum Vossiano nomine.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.345\">Est in bibliotheca regia hic bonus Ptolemaei liber manu antiqua. Eum si quibus in locis consulere velis, <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bulialdus</span>, mathematicarum artium doctissimus, amicus et meus et omnium literas amantium, ea est humanitate, ut promto animo, sicut aliorum labores adiuvat, ita et tuos sit adiuturus.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.158\">Nos opperimur <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsiana</span> ad Novum Testamentum, iis visis parati et nostra dare edenda aut hic aut Amstelodami. Si Amstelodami id fiet, te rogo obstetricari velis partui mihi carissimo.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.151\">Salveat a me, vir in animo semper meo primus et amicitiae et eruditionis merito, parens tuus.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Tuus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, XIII Augusti MDCXXXIX.</p>\n</div>\n<p lang=\"la\" n=\"p9\" r=\"1.069\">Est et in bibliotheca Veneta Ptolemaei liber pervetus.</p>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p10\" r=\"1.376\"><span class=\"i\">Adres:</span> Viro eruditissimo <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Isaaco Vossio</span> Amstelodamum.</p>\n</div>\n"
+}

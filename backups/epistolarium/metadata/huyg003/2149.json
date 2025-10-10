@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "poligone",
+            "secteurs",
+            "lespace",
+            "cycloide",
+            "imparfaite",
+            "compos\u00e9\u00e9",
+            "enuoyray",
+            "herigone",
+            "egal",
+            "geometrie",
+            "dou",
+            "precedente",
+            "dautant",
+            "resoudre",
+            "solution",
+            "rouler",
+            "generateur",
+            "egaux",
+            "methode",
+            "problemes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-11-19 (Vaumesle, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/2149"
+            },
+            {
+                "score": "80%",
+                "title": "1678-10-29 (Vaumesle, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/2145"
+            },
+            {
+                "score": "77%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "77%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "77%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "76%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "76%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "75%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "75%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "75%",
+                "title": "1646-12-23 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0023b"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-11-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hambye (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Vaumesle, Pierre de (fl. 1678-1679)",
+        "pid": "huyg003/2149",
+        "language": "French"
+    },
+    "pid": "huyg003/2149",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.427\">Jay receu la lettre que vous auez pris la peine de mescrire Je vous en suis bien oblig\u00e9 Je vous diray monsieur en vous y respondant que puisque Japprens par\nla vostre qu'on na pas encor trouu\u00e9 les moyens de resoudre tous les problemes de geometrie et de connoistre quand ils sont plans ou non puisque vous y auez aussy pens\u00e9 Je fais dessein de rendre ma methode generale si Je le puis et si Je ne le puis Je vous enuoyray si peu que Jay ma methode na pour fondement que la solution dvn probleme que Jay trouu\u00e9 tres difficile et que Jay eu bien de la peine a resoudre Il est tel <span class=\"i\">a c d e</span> est vn Rombe Il faut du point <span class=\"i\">e</span> mener la ligne\n<span class=\"i\">efb</span> ensorte\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill27.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill27.gif\"/></div>\nque lintersegment <span class=\"i\">fb</span> soit egal a la ligne <span class=\"i\">g</span> donnee la solution de ce probleme est raport\u00e9\u00e9 par herigone vers la fin du premier tome de son cours la quelle solution a est\u00e9 trouu\u00e9\u00e9 par <span class=\"rpername\" title=\"Ghetaldi, Marino (1568-1626)\">marinus getaldus</span> par la methode ancienne la quelle ne ma de rien serui pour la trouuer par la nouuelle si vous prenez la peine de la construire Je croy que vous conuiendrez quil est difficile.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.373\">Pour ce qui est de lespace et de la courbe de la cycloide circulaire la demonstration en est tres facile de cette maniere.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.484\">Si lon fait rouler quelque poligone que soit sur vne ligne droitte cette cycloide imparfaite sera compos\u00e9\u00e9 dautant de secteurs vn moins que le poligone regul. a de costez et ces secteurs la sont tousiours egaux a deux fois le cercle au quel le poligone est inscript et lespace de cette mesme cicloide imparfaite contient outre ces secteurs plusieurs triangles qui tous ensemble sont tousiours egaux au poligone dou il est ais\u00e9 d'inferer que lespace de la cycloide egal a trois fois le cercle generateur Je croy que vous scauez mieux que moy ce que Je viens de dire mais si lon fait rouler vn poligone sur vn autre poligone egal et semblable au premier cette autre cycloide imparfaite sera compos\u00e9\u00e9 dautant de secteurs que la premiere mais ces secteurs icy sont doubles de ceux de la precedente et outre ces secteurs son espace contient les mesmes triangles que la precedente dou il ensuit que la courbe de celle cy est double de la precedente et que son espace est quintuple du cercle generateur Il ne saut que faire vne figure pour voir la verit\u00e9 de ce que Je dis cest pourquoy Je vous disois dans ma premiere lettre que cela estoit tres ais\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.469\">Je nay point entendu parler de cette belle inuention de mr. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">R\u00f6mer</span> dont vous me parlez Je suis dans vn pays dans lequel il ny a personne de curieux en cette science Je n\u00e9 point dautre commerce que le vostre qui ne fait que naistre et Jay peu de liures ce que Jeu ay sont le cours d'herigone les oeuures de mr. viete la geometrie de mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des cartes</span> comment\u00e9\u00e9 par <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Scoothen</span> et vostre horologium oscillatorium voila tout ce que Jay mais si vous auez la bont\u00e9 de dire a mr. <span class=\"rpername\" title=\"Huet, Pierre Daniel (1630-1721)\">hue</span> qui sont les meilleurs liures de cette science Je le priray de men enuoyer quelques vns.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.572\">Je vous enuoyray le plustost que Je pourray tout ce dont Je vous ay parl\u00e9 dans ma premiere lettre hormis les moyens de resoudre les plus difficiles problemes de geometrie que Je tascheray de perfectionner si Je puis si Je tarde vn peu vous en excuserez si vous plaist parceque ma profession ne me permet pas d'y trauailler autant que Je voudrois Je vous supplie de croire que Je suis auec bien de Respect.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Vaumesle, Pierre de (fl. 1678-1679)\">De Vaumesle</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">a hambye ce\n<br/>19 nouemb. 1678.</p>\n</div>\n</div>\n"
+}

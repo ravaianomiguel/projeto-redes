@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-05-12 (Graevius, Joannes Georgius - Huygens, Constantijn)",
+                "id": "huyg001/7185"
+            },
+            {
+                "score": "59%",
+                "title": "1653-12-10 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5319"
+            },
+            {
+                "score": "58%",
+                "title": "1677-09-30 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/7061"
+            },
+            {
+                "score": "56%",
+                "title": "1635-02-28 (Stavenisse, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/1081"
+            },
+            {
+                "score": "55%",
+                "title": "1675-08-20 (Chambrun, Jacques Pineton de - Huygens, Constantijn)",
+                "id": "huyg001/6985"
+            },
+            {
+                "score": "53%",
+                "title": "1634-05-31 (Pynssen van der Aa, Willem - Huygens, Constantijn)",
+                "id": "huyg001/0922"
+            },
+            {
+                "score": "52%",
+                "title": "1632-02-13 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/0659"
+            },
+            {
+                "score": "51%",
+                "title": "1633-07-27 (Fabricius, Vincentius - Huygens, Constantijn)",
+                "id": "huyg001/0807"
+            },
+            {
+                "score": "50%",
+                "title": "1634-09-28 (Huygens, Constantijn - Smetius, Johannes)",
+                "id": "huyg001/1016"
+            },
+            {
+                "score": "50%",
+                "title": "1636-01-18 (Vogelaer, Susanna - Huygens, Constantijn)",
+                "id": "huyg001/1340"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-05-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Graevius, Joannes Georgius (1632-1703)",
+        "pid": "huyg001/7185",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7185",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.207\">Wilt gij niet een gedicht schrijven op den dood van <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsius</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Trajecti, 4 Id. Maias CI\u0186I\u0186CLXXXII.</p>\n</div>\n</div>\n"
+}

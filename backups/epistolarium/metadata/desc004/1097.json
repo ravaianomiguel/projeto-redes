@@ -1,0 +1,86 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1097",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-340-097",
+                "AT",
+                "EJB113"
+            ]
+        },
+        "date": "1637-04-20",
+        "language": "French"
+    },
+    "pid": "desc004/1097",
+    "keywords": {
+        "words": [
+            "failli",
+            "mot",
+            "aise"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-04-20 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "desc004/1097"
+            },
+            {
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "score": "83%",
+                "id": "desc004/2121"
+            },
+            {
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "82%",
+                "id": "desc004/7555"
+            },
+            {
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "82%",
+                "id": "desc004/4285"
+            },
+            {
+                "title": "1641-12-22 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "82%",
+                "id": "desc004/5321"
+            },
+            {
+                "title": "1637-03-03 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "82%",
+                "id": "desc004/1093ter"
+            },
+            {
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "score": "82%",
+                "id": "desc004/2138"
+            },
+            {
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "81%",
+                "id": "desc004/4276"
+            },
+            {
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "score": "81%",
+                "id": "desc004/1068"
+            },
+            {
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "81%",
+                "id": "desc004/7560"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.690\">Je suis extr\u00eamement aise d'apprendre que Mme <span class=\"rpername\" title=\"Baerle, Suzanna van (1599-1637)\">de Zuylichem</span> se porte mieux, et quoique vous n'en mettiez qu'un\nmot par occasion dans la lettre que vous m'avez fait la\nfaveur de m'\u00e9crire, je vous assure que c'est le mot que j'y\nai le plus remarqu\u00e9 et duquel je vous ai le plus d'obligation.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.474\">Ce qui n'emp\u00eache pas toutefois que je n'estime beaucoup\nla correction que vous faites de ma perspective, en laquelle\nj'avoue que <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schooten</span> et moi avons failli, et si on en fait\njamais une autre impression, j'aurai soin qu'elle soit corrig\u00e9e.\nMais je ne crains pas que vous sachiez que je tire plus de\nvanit\u00e9 de ce que vous prenez la peine de me corriger en cela,\nque je n'ai de honte d'y avoir failli.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.415\">Lorsque vous serez las du livre du P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> et qu'il\nvous plaira me l'envoyer, je serai bien aise de le feuilleter.\nJe n'ose promettre davantage, sinon que je serai toute ma vie</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.347\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s affectionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">De Leyde, ce 20 Avril 1637.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.172\">A Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichen</span>,\n<br/>Chevalier, Conseiller et Secr\u00e9taire de Son Altesse,\n<br/>A La Haye.</p>\n</div>\n"
+}

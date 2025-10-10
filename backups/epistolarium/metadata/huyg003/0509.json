@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-08-25 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0509"
+            },
+            {
+                "score": "82%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "81%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "81%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "80%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "79%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "79%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "79%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "79%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "79%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tost",
+            "parole",
+            "envoyer",
+            "prie",
+            "livre",
+            "pere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Haarlem (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0509",
+        "extra": {},
+        "date": "1658-08-25",
+        "language": "French"
+    },
+    "pid": "huyg003/0509",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Haerlem le 25 Aoust 1658.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mon fr\u00e8re</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.415\">Je me suis engag\u00e9 de parole de faire auoir un des livres Flamands de mon Pere \u00e0 une personne d'icy, \u00e0 qui je ne l'ay p\u00fb aucunement refuser, je pretends de luy donner l'exemplaire qui m'est de\u00fb, en vertu de la lettre de dedication; mais d'autant qu'il seroit trop long temps avant qu'il pourroit estre reli\u00e9 et envoy\u00e9 icy, je\nvous prie de me faire la faveur de m'envoyer le vostre, soubs promesse que je vous en feray auoir un autre des aussi tost que je seray de retour. Vous m'obligerez beaucoup, car je serois fort marry d'estre reduit \u00e0 manquer de parole, comme je vous feray bien comprendre apres. Je vous prie de m'envoyer ce livre par les Chariots d'Haerlem qui partent demain au soir; ou enfin le plus tost que pourrez, car je seray encore icy jusques \u00e0 Samedy. I'ay entre les mains vostre Wint-roer, apres avoir tout une matin\u00e9e ce vieil Allemand, qui est malade \u00e0 present.\nIl me raccomoda tout aussi tost celuy de Monsieur <span class=\"upername\">Lyere</span> en nestoyant et graissant un peu le cuir de la pompe, qui estoit trop dur et sec. Adieu je vous prie de me faire auoir ce livre. J'espere que ma Soeur n'aura pas oubli\u00e9 d'envoyer mon linge avec celuy de mon Pere.</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.425\">Il faut adresser le paquet \u00e0 l'hostellerie <span class=\"i\">van't Gulde Vlies</span> et non pas \u00e0 la maison de Monsieur <span class=\"upername\">d'OutCaspel</span>, pour bonnes raisons.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.468\">Mijn Heere Mijn Heere <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Huijgens</span> ten huijse van Heere <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span> Jn s'Gravenhaghe.\n<br/>Port Cito Cito</p>\n</div>\n<p lang=\"nl\" n=\"p6\" r=\"1.302\">Dit is het merck van Confrater Johanna.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.283\">Brengher deses is een dienaer van Joffrouw <span class=\"upername\">Jean Jans</span> die je het paquetje wel mede nemen sal.</p>\n"
+}

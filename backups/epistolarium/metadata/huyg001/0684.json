@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Burgh, Jacob van der (1599-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0684",
+        "senderLoc": "Roermond (nl)",
+        "recipientLoc": "[Roermond (nl)]",
+        "extra": {},
+        "date": "1632-06-06",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0684",
+    "keywords": {
+        "words": [
+            "zorgen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1632-06-06 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0684"
+            },
+            {
+                "title": "1645-11-18 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "56%",
+                "id": "huyg001/4210"
+            },
+            {
+                "title": "1639-02-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "54%",
+                "id": "groo001/3966"
+            },
+            {
+                "title": "1638-06-28 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "53%",
+                "id": "groo001/3648"
+            },
+            {
+                "title": "1637-10-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "53%",
+                "id": "groo001/3282"
+            },
+            {
+                "title": "1639-09-10 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "53%",
+                "id": "huyg001/2226"
+            },
+            {
+                "title": "1635-05-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "52%",
+                "id": "groo001/2078"
+            },
+            {
+                "title": "1635-08-10 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "52%",
+                "id": "groo001/2231"
+            },
+            {
+                "title": "1635-11-27 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "score": "52%",
+                "id": "huyg001/1313"
+            },
+            {
+                "title": "1641-06-08 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "52%",
+                "id": "groo001/5222"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.201\">Kunt gij zorgen voor eene schuit, om het lijk van mijn meester te vervoeren? Er is er hier geen te vinden. De <span class=\"upername\">bevelhebber van Venlo</span> zou er eene naar Roermond kunnen zenden, terwijl bevel kan worden gegeven, dat alle commandanten langs de rivier voor gewapend geleide zorgen. Het leger breekt morgen op.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.518\">Du quartier de Monsieur le <span class=\"rpername\" title=\"Nassau-Dietz, Ernst Casimir van (1573-1632)\">Conte Ernest</span>, ce 6 Juin 1632.</p>\n</div>\n</div>\n"
+}

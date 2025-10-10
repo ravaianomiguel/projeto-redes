@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Camerarius, Ludwig (1573-1651)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/3081",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1637-05-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/3081",
+    "keywords": {
+        "words": [
+            "literato"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-05-19 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "100%",
+                "id": "groo001/3081"
+            },
+            {
+                "title": "1635-03-05 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "85%",
+                "id": "groo001/1994"
+            },
+            {
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "85%",
+                "id": "groo001/1839"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "85%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "84%",
+                "id": "groo001/2274"
+            },
+            {
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "84%",
+                "id": "groo001/2701"
+            },
+            {
+                "title": "1639-11-19 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/4395"
+            },
+            {
+                "title": "1628-12-09 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/1347"
+            },
+            {
+                "title": "1644-01-02 (Groot, Hugo de - Rosenhane, Schering)",
+                "score": "84%",
+                "id": "groo001/6624"
+            },
+            {
+                "title": "1628-05-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "score": "84%",
+                "id": "groo001/1260"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.124\">Quem videre desiderasti librum de electione <span class=\"rpername\" title=\"Ferdinand III (1608-1657)\">regis Romani</span>, eum tibi fert\nscriptor ipse <span class=\"rpername\" title=\"Stella, Johannes Tilmannus (-1645)\">Stella</span>, in hac aula sane gratiosus datusque a rege D. <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">Davausio</span> ad res Germanicas adjutor. Ille, qui se multa tua bonitate discere posse sperat publico profutura, pro magno habuit tuam amicitiam mereri. Ego officium aditus parandi, quod nemini literato eram negaturus, huic eximie literato et viris magnis probato lubens praestiti.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.438\">Plura non addam, nam gnarus eorum, quae hic geruntur, ipse ea perferet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.195\">Vale, vir Illustrissime.\n<br/>Illustrissimae Dominationi Tuae observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">XIX Maii Anno 1637.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.027\"><span class=\"i\">Adres:</span> <span class=\"rpername\" title=\"Camerarius, Ludwig (1573-1651)\">Ludovico Camerario</span>, Reginae Regnique Sueciae Consiliario et Legato apud Praepot. Ord. Foeder. Belgii.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.298\"><span class=\"i\">Boven aan de brief in de copie te Uppsala in margine:</span> A.<span class=\"sup\">o</span> 1637. Exhibuit mihi <span class=\"upername\">Stella</span> 3 Iunii.</p>\n</div>\n"
+}

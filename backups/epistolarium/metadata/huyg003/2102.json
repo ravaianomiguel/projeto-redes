@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "sant\u00e8",
+            "reprendre",
+            "respect",
+            "passe"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1677-09-16 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/2102"
+            },
+            {
+                "score": "83%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "83%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "83%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "83%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "82%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "82%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "82%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "81%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "81%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1677-09-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2102",
+        "language": "French"
+    },
+    "pid": "huyg003/2102",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A.M. <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.303\">Monseigneur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.426\">J'ay fait scavoir de temps en temps a Monsieur <span class=\"rpername\" title=\"Perrault, Claude (1613-1688)\">Perrault</span> des nouvelles de ma sant\u00e8, m'abstenant par respect de vous escrire jusqu'a ce que je fusse en estat de vous dire quelque chose de certain touchant mon retour en France, ce que je n'ay pu jusqu'icy par l'incertitude ou j'ay est\u00e8 la dessus moymesme. Il y a desia longtemps que l'on me juge entierement restably; mais ne croiant pas l'estre assez si je ne pouvois emploi[e]r utilement ma sant\u00e8 j'ay voulu essaier de reprendre mes estudes accoustumees, et c'est l\u00e0 que j'ay reconnu qu'il me manquent encore quelque chose des forces necessaires pour resister a cette sorte de travail. Je ferois tort a moy mesme et je crois Monseigneur que vous condamneriez mon imprudence si apres les deux dangereux accidents qui me sont arrivez, j'allois m'exposer avec une sant\u00e9 peu assurence a retomber dans un troisieme. C'est pourquoy j'ose esperer que vous trouverez bon que je passe cet hyver dans la patrie, a fin de m'esprouver encore pendant ce temps et dans une saison qui m'est la plus contraire. Que si je la passe heureusement sans estre trop incommod\u00e8 par l'application que je me propose, je retourneray avec joye a Paris vers le printemps pour reprendre ma place dans nostre Academie, si non, il faudra malgr\u00e8 moy pratiquer la le\u00e7on du sage de se connoistre soy mesme en choisissant un genre de vie conforme a mon\ntemperament. Cependant permettez moy Monseigneur de me pouvoir assurer de la continuation de vos bonnes graces comme je le suis d'estre a jamais, et avec tout respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.303\">Monseigneur\n<br/>&c.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A la Haye ce 16 Sept. 1677.</p>\n</div>\n</div>\n"
+}

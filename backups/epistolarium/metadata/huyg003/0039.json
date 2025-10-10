@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0039"
+            },
+            {
+                "score": "87%",
+                "title": "1646 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0021"
+            },
+            {
+                "score": "82%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "81%",
+                "title": "1646 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0022"
+            },
+            {
+                "score": "81%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "80%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "80%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "80%",
+                "title": "1641-06-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4303"
+            },
+            {
+                "score": "80%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bifariam",
+            "linea",
+            "alterutram",
+            "dividat",
+            "diameter",
+            "sequitur",
+            "puncto",
+            "alia"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Breda (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0039",
+        "extra": {},
+        "date": "1647",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0039",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">Lemma.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.170\">Sit parabola <span class=\"math\">ABCD</span> secta in <span class=\"math\">A</span>, <span class=\"math\">B</span>, <span class=\"math\">C</span>, <span class=\"math\">D</span>, \u00e0 diametris <span class=\"math\">AG</span>, <span class=\"math\">BH</span>, <span class=\"math\">CI</span>, <span class=\"math\">DK</span> aequali spatio distantibus; dico si haec puncta jungantur lineis <span class=\"math\">AB</span>, <span class=\"math\">BC</span>, <span class=\"math\">CD</span> et alijs duabus\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill56.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill56.gif\"/></div>\n<span class=\"math\">AD</span>, <span class=\"math\">BC</span>, prolongentur autem duae <span class=\"math\">AB</span>, <span class=\"math\">DC</span> usque dum sese intersecent in <span class=\"math\">F</span>, et inde ducatur alia diameter <span class=\"math\">FL</span>, hanc divisuram ambas <span class=\"math\">AD</span> et <span class=\"math\">BC</span> bifariam in <span class=\"math\">E</span> et <span class=\"math\">L</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.401\">Sciendum autem primum est, quod si unam ex ijs ut <span class=\"math\">BC</span> bifariam dividat, alteram <span class=\"math\">AD</span> quoque bifariam divisura sit. Nam si linea <span class=\"math\">FL</span> bifariam dividat <span class=\"math\">BC</span>, eodem modo dividet etiam omnes lineas quae \u00e0 line\u00e2 <span class=\"math\">AG</span> ad <span class=\"math\">DK</span> pertingunt quia spatia <span class=\"math\">GH</span>, <span class=\"math\">HI</span>, <span class=\"math\">IK</span> sunt aequalia posita, ergo etiam lineam <span class=\"math\">AD</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.099\">Si itaque dicatur linea <span class=\"math\">FL</span> ne alterutram quidem <span class=\"math\">AD</span> vel <span class=\"math\">BC</span> bisecare, ponatur alia diameter <span class=\"math\">PO</span> quae alterutram atque ideo utramque bisecet: quia igitur linea <span class=\"math\">AD</span>, <span class=\"math\">BC</span> utrinque parabolae occurrunt et \u00e0 diametro ejusdem bifariam dividuntur sequitur eas debere esse parallelas sed cum parallelae sint et \u00e0 linea <span class=\"math\">PO</span> bifariam divisae, sequitur quoque si lineae <span class=\"math\">AB</span>, <span class=\"math\">DC</span> quae eas jungunt producantur in eodem puncto <span class=\"math\">P</span> concursuras cum eadem <span class=\"math\">OP</span>, quod est absurdum, cum dictae fuerint concurrere in puncto <span class=\"math\">F</span>.</p>\n</div>\n</div>\n"
+}

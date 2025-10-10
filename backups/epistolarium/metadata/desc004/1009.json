@@ -1,0 +1,88 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Descartes, Pierre (1591-1660)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1009",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "extra": {
+            "alt_id": [
+                "AM1-026-009",
+                "AT003",
+                "EJB017"
+            ]
+        },
+        "date": "1623-03-21",
+        "language": "French"
+    },
+    "pid": "desc004/1009",
+    "keywords": {
+        "words": [
+            "alpes",
+            "parent",
+            "voyage",
+            "arm\u00e9e",
+            "affaires"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1623-03-21 (Descartes, Ren\u00e9 - Descartes, Pierre)",
+                "score": "100%",
+                "id": "desc004/1009"
+            },
+            {
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "score": "75%",
+                "id": "desc004/8635"
+            },
+            {
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "score": "73%",
+                "id": "huyg001/6503"
+            },
+            {
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "score": "73%",
+                "id": "groo001/0776"
+            },
+            {
+                "title": "1652-03-23 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "score": "73%",
+                "id": "huyg001/5225"
+            },
+            {
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "score": "73%",
+                "id": "huyg003/1522"
+            },
+            {
+                "title": "1635-09-20 (Groot, Hugo de - Wied, Elisabeth van)",
+                "score": "73%",
+                "id": "groo001/2285"
+            },
+            {
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "score": "72%",
+                "id": "huyg003/2753"
+            },
+            {
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "72%",
+                "id": "huyg001/6799"
+            },
+            {
+                "title": "1651-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "72%",
+                "id": "huyg001/5165"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"comment\">\n<p lang=\"fr\" n=\"p1\" r=\"1.082\">(/En marge:/ Lettre de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> \u00e0 son fr\u00e8re, du 21 mars 1623.)</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.352\">\u00abet il devait partir en poste le 22 du m\u00eame mois,\napr\u00e8s avoir mand\u00e9 \u00e0 ses parents qu'un voyage au del\u00e0 des\nAlpes lui serait d'une grande utilit\u00e9 pour s'instruire des\naffaires, acqu\u00e9rir quelque exp\u00e9rience du monde, et former des\nhabitudes qu'il n'avait pas encore; ajoutant que, s'il n'en\nrevenait plus riche, au moins en reviendrait-il plus capable.\u00bb</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.362\">La pens\u00e9e d'ex\u00e9cuter le dessein de ce voyage (en Italie)\nlui \u00e9tait venue d\u00e8s le mois de mars, sur la nouvelle gu'il\navait re\u00e7ue de la mort de M. <span class=\"rpername\" title=\"Sain, Ren\u00e9 (-1623)\">Sain</span> ou <span class=\"upername\">Seign</span> son parent\n(en marge: mari de sa marraine), qui de contr\u00f4leur des Tailles \u00e0\nCh\u00e2telleraut \u00e9tait devenu commissaire g\u00e9n\u00e9ral des vivres\npour l'arm\u00e9e du c\u00f4t\u00e9 des Alpes. Le pr\u00e9texte \u00e9tait d'aller\nmettre ordre aux affaires de ce parent, et de prendre cette\noccasion pour se faire donner, s'il \u00e9tait possible, la charge\nd'intendant de l'arm\u00e9e. Il s'\u00e9tait pourvu de toutes les procurations n\u00e9cessaires pour r\u00e9ussir dans cette affaire.</p>\n</div>\n"
+}

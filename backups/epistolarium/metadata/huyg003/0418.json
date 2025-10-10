@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-10-23? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0418"
+            },
+            {
+                "score": "86%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "86%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "85%",
+                "title": "1641-06-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4303"
+            },
+            {
+                "score": "84%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "84%",
+                "title": "1672-06-22 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1897"
+            },
+            {
+                "score": "82%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "82%",
+                "title": "1694-08 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2875"
+            },
+            {
+                "score": "82%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "81%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "81%",
+                "title": "1672-01-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1869"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "inuenire",
+            "coni",
+            "problema",
+            "datis",
+            "quinque"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0417",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Li\u00e8ge (be)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0418",
+        "extra": {},
+        "date": "1657-10-23?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0418",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill31.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill31.gif\"/></div></p>\n<div class=\"section\">\n<h4 lang=\"la\">Problema j<span class=\"sup\">um</span>.</h4>\n<p lang=\"la\" n=\"p2\" r=\"1.151\">Datis duobus circulis <span class=\"math\">A</span>, <span class=\"math\">C</span>, et recta <span class=\"math\">EF</span> inuenire circulum <span class=\"math\">EBDF</span> qui tangens datos circulos relinquat super dat\u00e2 rect\u00e2 arcum <span class=\"math\">EBDF</span> capacem angulj datj.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"la\">Problema 2<span class=\"sup\">dum</span>.</h4>\n<p lang=\"la\" n=\"p3\" r=\"1.054\">Datis quinque rectis <span class=\"math\">AG</span>, <span class=\"math\">BF</span>, <span class=\"math\">CK</span>, <span class=\"math\">DL</span>, <span class=\"math\">EH</span> inuenire coni-sectionem quae datas quinque rectas contingat. Oppositas autem Hyperbolas pro vn\u00e2 coni-sectione accipio.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill32.gif\"/></div></p>\n<p lang=\"?\" n=\"p5\" r=\"1.047\">Oportet autem tres ex ipsis non esse inter se parallelas aut ad idem punctum coalescentes.</p>\n</div>\n</div>\n"
+}

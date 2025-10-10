@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "planetes",
+            "machine",
+            "romer",
+            "manivelle",
+            "derriere",
+            "jupiter",
+            "mouvement",
+            "plaque",
+            "orbites",
+            "paroissent",
+            "saturne",
+            "mur",
+            "represente",
+            "roues",
+            "montre",
+            "jour",
+            "ouvre",
+            "miene",
+            "tourne",
+            "horloge"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-08-27 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/2273"
+            },
+            {
+                "score": "81%",
+                "title": "1682-02-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2255"
+            },
+            {
+                "score": "77%",
+                "title": "1658-03-28 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0477"
+            },
+            {
+                "score": "75%",
+                "title": "1682-09-13 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2277"
+            },
+            {
+                "score": "75%",
+                "title": "1691-11-02 (Huygens, Christiaan - Gousset, Jacques)",
+                "id": "huyg003/2708"
+            },
+            {
+                "score": "74%",
+                "title": "1664-10-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1258"
+            },
+            {
+                "score": "73%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "73%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "73%",
+                "title": "1678-08-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2133"
+            },
+            {
+                "score": "73%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1934"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-08-27",
+        "extraFields": [],
+        "appendixOf": "huyg003/2272",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2273",
+        "language": "French"
+    },
+    "pid": "huyg003/2273",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.141\">Description de la Machine Planetaire Automate.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.297\">La boete octagone qui contient la machine est large et haute de 2 pieds profonde de 6 pouces. La plaque dor\u00e9e ou l'on voit le systeme planetaire est couverte d'une glace enchassee dans une bordure de cuivre dor\u00e8 qui s'ouvre a charniere.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.536\">Les chemins ou orbites des Planetes sont perc\u00e9es tout au tour, et les planetes paroissent au dessus de la plaqu\u00e8, chacune estant represent\u00e9e par une petite demie boule d'argent plac\u00e9e et enchass\u00e9e au centre d'un petit rond dor\u00e8 plat qui represente le ciel ou vortex particulier de la planete et qui la rend plus ais\u00e9e a remarquer, outre que ces mesmes ronds servent dans Saturne Jupiter et la Terre a porter leur compagnons ou lunes, desquelles nostre lune tourne regulierement autour de la terre, et montre par sa position les nouvelles et pleines lunes et les autres phases.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.449\">Le nombre de l'ann\u00e9e, et le jour du mois paroissent a travers 2 ouvertures qui sont entre les orbites de Saturne et de Jupiter vers le bas.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.322\">L'heure et les minutes se voient dans l'ouverture en demi cercle qui est entre les orbites de Jupiter et de Mars, ou le petit rond qui porte le nombre de l'heure, marche de gauche a droite et marque en passant les minutes grav\u00e9es a la circonference. Et quand cette heure se cache, il en paroit une autre a l'opposite et ainsi toutes successivement.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.529\">Une horloge enferm\u00e9e dans la machine, et que l'on monte tous les 8 jours, fait aller les heures les jours les annees et toutes les planetes, fort precisement dans le temps de leur periodes, tant pour le moyen mouvement que pour l'inegalit\u00e8 qui demande qu'elles aillent plus lentement a mesure qu'elles se trouvent plus eloignees du soleil, en quoy j'ay represent\u00e8 l'hypothese de <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Kepler</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.454\">Quand on veut voir en un moment les mouvements des planetes qui se font pendant plusieurs annees, ou que l'on souhaite de scavoir leur position a quelque jour donn\u00e8 d'ann\u00e9e pass\u00e9e ou future, on applique la manivelle du cost\u00e8 droit, et on la tourne d'un mouvement fort ais\u00e8, jusqu'a ce que l'an et le jour donn\u00e8 paroissent au milieu des deux ouvertures susdites. alors toutes les planetes sont dans leur\nposition veritable pour le temps donn\u00e8. Et pour les remettre au jour present on n'a qu'a tourner la manivelle du sens contraire, jusqu'a ce que l'ann\u00e9e et le jour ou l'on est paroissent comme auparavant au milieu des mesmes ouvertures. L'on peut scavoir par ce moyen a quel jours toutes les conjonctions oppositions et divers aspects des planetes doivent arriver et quand elles devienent visibles ou se cachent pres du soleil. Auparavant que de tourner la manivelle l'on lache une vis en dedans de la machine, par ou l'horloge ne luy communique plus son mouvement aux planetes, mais les heures pourtant vont tousjours leur train et quand on a ost\u00e8 la manivelle on serre derechef cette vis a fin que tout reprenne son mouvement ordinaire.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.339\">Afin de voir quand on veut le dedans de la machine on a suspendu toute la boete a un chassis de fer qui tourne sur deux pivots. Il est cach\u00e8 pour la pluspart derriere la boete. Par ce moyen on fait venir devant le cost\u00e8 de derriere qui touchoit le mur ou la tapisserie, et alors en abatant le couvercle on voit toute l'invention de la machine et l'horloge qui donne le mouvement. La principale pi\u00e8ce qui paroist est un grand axe couch\u00e8 de travers le long de la placque de derriere dont il egale la largeur. cet axe porte les pignons qui engrainent dans les roues de chaque planete et dans celles des jours et des annees lesquelles roues sont toutes enfermees entre les 2 plaques de devant et de derriere dont la distance est d'un pouce. Et la plaque de derri\u00e8re est [ ] droit de chaque [ ] \u00e0 fin qu'ils puissent toucher leur roues.</p>\n\n<p lang=\"fr\" n=\"p9\" r=\"1.334\">Avantages de ma machine par dessus celle de Mr. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span>.</p>\n\n<p lang=\"fr\" n=\"p10\" r=\"1.506\">Que la miene represente toutes les orbites dans leur veritable proportion au lieu qu'il a falu a Mr. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span> faire celles de Mercure Venus la Terre et Mars</p>\n<ul lang=\"fr\">\n<li><span class=\"listLabel\">1.</span>beaucoup plus grandes qu'il ne faut a proportion de Jupiter et Saturne. D'ou</li>\n<li><span class=\"listLabel\">2.</span>s'en suit que sa machine ne represente pas la veritable Id\u00e9e du systeme du</li>\n<li><span class=\"listLabel\">3.</span>monde ni ne montre point les lieux apparents de Saturne et de Jupiter, ni les conjonctions des 3 planetes \u263f\u2640\u2642 ni de la lune avec Jupiter et Saturne.</li>\n<li><span class=\"listLabel\">4.</span>Que mes periodes de toutes les planetes sont beaucoup plus justes que dans la machine de M. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span>, parce que j'ay une meilleure methode de trouver les nombres des dents des roues.</li>\n<li><span class=\"listLabel\">4.</span>Que mes planetes courrent au dessus de la plaque au lieu que les sienes sont\nderriere et ne paroissent qu'a travers les cercles vuidez qui chacune en 4 endroits doivent laisser des morceaux pour tenir la plaque ensemble, derriere lesquels morceaux les corps des planetes s'eclipsent. Outre cela il y a encore</li>\n<li><span class=\"listLabel\">5.</span>ces deux avantages, l'un que Jupiter et Saturne portent avec eux leur satellites.</li>\n<li><span class=\"listLabel\">6.</span>l'autre qu'en mettant quand je veux une terre un peu plus grande, \u00e0 la place de celle que l'on y voit ordinairement accompagn\u00e9e de la lune, je represente par l\u00e0 les diverses saisons de l'ann\u00e9e, et l\u00e8 lever du soleil et des planetes au dessus de nostre horizon, et leur coucher. De mesme qu'en mettant un plus grand</li>\n<li><span class=\"listLabel\">7.</span>Saturne je montre la cause de toutes les differentes apparences de l'anneau dont cette planete est entour\u00e9e.</li>\n<li><span class=\"listLabel\">8.</span>Que ma machine a son propre mouvement par le moyen de l'horloge que j'y ay enfermee qui montre les Heures et les minutes. au lieu que l'autre ne va que lors qu'on la tourne avec la main. Et son mouvement estant malais\u00e8 il n'y auroit presque point moyen de la faire aller par une horologe, de plus ce mouvement difficile fait que lors qu'on veut faire voir a l'oeil le mouvement des planetes on ne peut pas appliquer une manivelle a l'arbre, mais il y faut necessairement une clef, ce qui produit un mouvement interrompu et par</li>\n<li><span class=\"listLabel\">9.</span>reprises; au lieu que ma machine tournant par le moyen d'une manivelle, fait voir un mouvement egal et continu dans toutes les planetes et qui va sans peine.</li>\n<li><span class=\"listLabel\">10.</span>Que celle de M. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span> ne peut estre suspendue contre un mur comme la miene mais qu'elle doit estre sur une table ou sur un pied, en sorte qu'on y puisse aller derriere pour la faire tourner avec la clef, et pour voir le jour de l'ann\u00e9e.</li>\n<li><span class=\"listLabel\">11.</span>Que l'on peut ouvrir la miene estant pendue contre un mur, de mesme que l'on ouvre une montre, pour faire voir le dedans et pour y toucher en cas de besoin, ce qui n'est pas ainsi dans celle de M. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span> qui ne s'ouvre que par quelqu'un des costez.</li>\n<li><span class=\"listLabel\">12.</span>Que le jour du mois se voit par devant sur la plaque, au lieu que dans la machine de M. <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span> ce jour est marqu\u00e8 sur le cost\u00e8 de derriere.</li>\n<li><span class=\"listLabel\">13.</span>Que dans la miene il y a un fil attach\u00e8 a la Terre et un autre au soleil par le moyen desquels on decouvre le lieu apparent des planetes dans le zodiaque, ce qui ne se peut faire dans la machine de <span class=\"rpername\" title=\"R\u00f6mer, Ole (1644-1710)\">Romer</span> a cause des tenons.</li>\n</ul>\n</div>\n"
+}

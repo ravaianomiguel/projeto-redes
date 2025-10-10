@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-04 (Huygens, Constantijn - Bornius, Arnoldus)",
+                "id": "huyg001/7113"
+            },
+            {
+                "score": "61%",
+                "title": "1617-10-08 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/0540"
+            },
+            {
+                "score": "60%",
+                "title": "1637-12-21 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3393"
+            },
+            {
+                "score": "59%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "59%",
+                "title": "1635-08-01 (Groot, Hugo de - Thou, Fran\u00e7ois Auguste de)",
+                "id": "groo001/2208"
+            },
+            {
+                "score": "59%",
+                "title": "1660-12-30 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5672"
+            },
+            {
+                "score": "59%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "59%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "59%",
+                "title": "1632-07 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1771"
+            },
+            {
+                "score": "59%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Alkmaar (nl)]",
+        "recipient": "Bornius, Arnoldus (1613-1679)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7113",
+        "language": "Latin"
+    },
+    "pid": "huyg001/7113",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.362\">Cl[arissimum] autorem carminis eucharistici ad archiatrum Alcmarianum amicus candide monendum duxit, de sex pedibus hic notatis paulo amplius deliberandum videri, quo, si id su\u00e2 interesse existimet, alter\u00e2 editiuncul\u00e2 tersiores exeant.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Aprili 1679.</p>\n</div>\n</div>\n"
+}

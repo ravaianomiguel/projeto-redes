@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "oudart",
+            "date",
+            "beauregard",
+            "princesse",
+            "lettre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-06 (Huygens, Constantijn - Kirckpatrick)",
+                "id": "huyg001/5986"
+            },
+            {
+                "score": "74%",
+                "title": "1662-11-15 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/5964"
+            },
+            {
+                "score": "73%",
+                "title": "1663-03-11 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/6038"
+            },
+            {
+                "score": "73%",
+                "title": "1662-11-21 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5969"
+            },
+            {
+                "score": "71%",
+                "title": "1662-12-22 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6002"
+            },
+            {
+                "score": "71%",
+                "title": "1664-03-18 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6236"
+            },
+            {
+                "score": "71%",
+                "title": "1663-10-14 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/6167"
+            },
+            {
+                "score": "71%",
+                "title": "1663-01-26 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6020"
+            },
+            {
+                "score": "70%",
+                "title": "1651-01-17 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5086"
+            },
+            {
+                "score": "70%",
+                "title": "1664-04-01 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6240"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Kirckpatrick (fl. 1662)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5986",
+        "language": "French"
+    },
+    "pid": "huyg001/5986",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.400\">Par ce tesmoignage du Sieur <span class=\"rpername\" title=\"Oudart, Nicolaas (-1681)\">Oudart</span> secretaire de feu la <span class=\"rpername\" title=\"Stuart, Mary (1662-1694)\">Princesse Royale</span> presentement \u00e0 Londres, il appert avec combien d'impudence et de fausset\u00e9 <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> pour justifier la notoire iniquit\u00e9 d'une partie de ses comptes, a os\u00e9 produire une pretendue lettre de ladite Dame Princesse en date du 2<span class=\"sup\">e</span> Aoust 1660, l\u00e0 o\u00f9 plus de deux mois apres S.A.R.<span class=\"sup\">le</span> a derog\u00e9 \u00e0 ce qu'elle apprenoit qu'on alloit pretendre de tous costez, en vertu de ce que chascun avoit fourr\u00e9 dans les blancs seings qu'on avoit d'elle, et ce jusques \u00e0 ce qu'elle auroit veu et examin\u00e9 toutes lesdites pretensions.\nComme se void par l'extraict de la lettre dudit Sr. <span class=\"rpername\" title=\"Oudart, Nicolaas (-1681)\">Oudart</span> cy joinct, en date du 21<span class=\"sup\">e</span> Octob. de la mesme ann\u00e9e 1660. Chose que ledit <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> n'a pas ignor\u00e9e, parce que luy mesme a sign\u00e9 la lettre du Bureau, responsive \u00e0 celle du Sr. <span class=\"rpername\" title=\"Oudart, Nicolaas (-1681)\">Oudart</span> susdit.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.423\">Monsieur <span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> jugera, s'il luy plaist, si telles gens sont dignes d'une protection estrangere contre les interests de leur maistre, de qui la Tutele ne songe qu'\u00e0 leur faire justice, et mesme toute faveur possible.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">6 Dec. 1662.</p>\n</div>\n</div>\n"
+}

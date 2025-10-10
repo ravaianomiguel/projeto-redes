@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "oculaire",
+            "miroir",
+            "verre",
+            "distance",
+            "usage",
+            "experience"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-06-08 (Huygens, Christiaan - Hautefeuille, Jean de)",
+                "id": "huyg003/2339"
+            },
+            {
+                "score": "89%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "89%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "88%",
+                "title": "1684-02-10 (Perrault, Claude - Huygens, Christiaan)",
+                "id": "huyg003/2328"
+            },
+            {
+                "score": "88%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "88%",
+                "title": "1692-10-09 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2767"
+            },
+            {
+                "score": "87%",
+                "title": "1669-06-26 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1744"
+            },
+            {
+                "score": "87%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "87%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "87%",
+                "title": "1675-10-09 (Huygens, Christiaan - Smethwick, Francis)",
+                "id": "huyg003/2063"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-06-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Hautefeuille, Jean de (1647-1724)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2339",
+        "language": "French"
+    },
+    "pid": "huyg003/2339",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.383\">A Monsieur l'<span class=\"rpername\" title=\"Hautefeuille, Jean de (1647-1724)\">Abb\u00e9 de Hautefeuille</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye ce 8 Juin 1684.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.510\">Outre les remerciements que je vous dois de m'avoir fait part de vostre Trait\u00e9 de l'usage des Telescopes sans tuyaux, il estoit bien juste que je vous envoyasse, ce que je viens de publier sur le mesme suject mais estant un peu gros pour vous l'adresser par la voye de la poste, j'ay pri\u00e8 Mr. <span class=\"rpername\" title=\"Perrault, Claude (1613-1688)\">Perrault</span> le medecin, de vous faire voir l'exemplaire que je luy ay envoy\u00e8, en attendant que je trouve quelque occasion, pour vous en faire tenir. Je vois que vous vous estes principalement arrest\u00e8, a trouver le lieu et la distance, ou se doit placer le verre oculaire, a quoy vous proposez un moyen, qui me paroit d'un embaras fort grand et superflu scavoir la reflexion d'un miroir concave puisqu'il ne faut qu'un fil pour marquer cette distance, et mesme pour le faire beaucoup plus exactement que ne scauroit faire le miroir. Mais je ne doute pas que d'autres ne vous aient desj\u00e0 remonstr\u00e8 la mesme chose, et que cette determination du lieu de l'oculaire estoit une des moindres difficultez qu'il y avoit en cette affaire. L'on n'aura pas manqu\u00e8 non plus de vous dire que vostre verre objectif compos\u00e8 d'anneaux ne pouvoit estre d'aucun usage dans la pratique; la difference des foyers dans un mesme verre estant tout autrement petite que vous ne croiez l'avoir trouv\u00e8 par experience. Et en effet ce n'est pas ce defaut, qui nous oblige \u00e0 si fort resserrer les ouvertures des verres, mais un autre incorrigible dont j'ay parl\u00e8 dans mon escrit. Vous ne trouverez pas mauvais j'espere, que je vous dise ainsi librement mes remarques. Je ne scay si Mr. <span class=\"upername\">Boffat</span>\naura donn\u00e8 au public le detail de son invention, qui est hors d'apparence de succes par les raisons que vous avez remarquez, et d'ailleurs il s'y rencontreroit encore bien de la difficult\u00e8 dans l'execution. Il faut avoir grand egard dans ces choses, \u00e0 ce qui est pratiquable, et il est bon de s'en asseurer par l'experience, comme vous verrez que j'ay fait. Je suis parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur</p>\n</div>\n</div>\n"
+}

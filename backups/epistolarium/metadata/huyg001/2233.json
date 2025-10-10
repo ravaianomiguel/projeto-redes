@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-09-17 (Langes de Montmirail, Louis de - Huygens, Constantijn)",
+                "id": "huyg001/2233"
+            },
+            {
+                "score": "67%",
+                "title": "1692-02-01 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0118"
+            },
+            {
+                "score": "66%",
+                "title": "1688-05-25 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0106"
+            },
+            {
+                "score": "66%",
+                "title": "1688-07-06 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0107"
+            },
+            {
+                "score": "66%",
+                "title": "1692-01-04 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0117"
+            },
+            {
+                "score": "65%",
+                "title": "1706-03-19 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0263"
+            },
+            {
+                "score": "65%",
+                "title": "1704-01-08 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0245"
+            },
+            {
+                "score": "65%",
+                "title": "1704-10-03 (Leeuwenhoek, Antoni van - Chamberlayne, John)",
+                "id": "leeu027/0251"
+            },
+            {
+                "score": "65%",
+                "title": "1657-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0423"
+            },
+            {
+                "score": "64%",
+                "title": "1705-12-18 (Leeuwenhoek, Antoni van - Corner, Francesco)",
+                "id": "leeu027/0260"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vijver",
+            "zout"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Langes de Montmirail, Louis de (fl. 1637-1642)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Roversberg (nl)]",
+        "pid": "huyg001/2233",
+        "extra": {},
+        "date": "1639-09-17",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2233",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">In den vijver van Courthezon is zout gevonden.\nMen heeft het op verschillende manieren er uit gehaald, ook het water uit den vijver afgeleid en het dan door de zon laten beschijnen.\nHet zout is daarna geheel en al klaar.\nVroeger, ten tijde van <span class=\"rpername\" title=\"Nassau, Filips Willem van (1554-1618)\">Prins Philips Willem</span>, moet hetzelfde verschijnsel zich hebben voorgedaan, dat wel in verband zal staan met de groote droogte.\nDe onderpachters maken nu aanspraak op dat zout.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 17<span class=\"sup\">me</span> Septembre 1639.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "nob",
+            "favorem",
+            "finem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-09-28 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2323"
+            },
+            {
+                "score": "86%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "86%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            },
+            {
+                "score": "86%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "85%",
+                "title": "1613-06-23 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0274"
+            },
+            {
+                "score": "85%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "85%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "85%",
+                "title": "1631-07-24 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/1664"
+            },
+            {
+                "score": "85%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "85%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-09-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2324"
+        ],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gent, Pieter van (1640-)",
+        "pid": "huyg003/2323",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2323",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">Nobilissime Vir</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.231\">En tandem prolixas satis nostri <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">Tschirnhausij</span> epistolas, in eum credo finem exaratas, quo et tuum sibi et Collegarum, quin et Regis favorem conciliaret, et in dicaret, quid ad vasta illa studia sumptuum requiratur, quo sapientiae templa serena omnes possent intrare. Petijt \u00e0 me, ut tibi has literas (negabat enim Cl. virum suam scripturam adeo expedite posse legere) describerem, id quod negotium libentissime et tui et Nob. amici gratia in me suscepi. Miraberis procul dubio praestantissima inventa, neque opem denegabis in ijs, quae in tua sunt potestate. Si quid meae preces possent apud te valere, idem amico Nob. oro. Tuam Ego nudius tertius accepi, ex quibus favorem et animum erga ipsum intellexi. Plura vetat hora. Quare finem facturus meque teque Deo et tuae benevolentiae commendo.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Raptim Amstel. 28 Septemb. 1683.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.314\">Tuus ad quaevis paratissimus Servus <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">Pet. \u00e0 Gent</span>.</p>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.126\">Fac sciam brevi has tibi rite traditas esse.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.141\">Wel Edele Gebooren Heer Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Hugens</span>, Hr. van Zulichem\n<br/>In 's Gravenhage.</p>\n</div>\n"
+}

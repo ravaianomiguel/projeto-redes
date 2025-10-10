@@ -1,0 +1,92 @@
+{
+    "keywords": {
+        "words": [
+            "cometae",
+            "incessisse",
+            "plano",
+            "tellurem",
+            "eclipticae",
+            "lineam",
+            "telluris",
+            "motu",
+            "paulo",
+            "distantiam",
+            "planum",
+            "solem",
+            "decembris",
+            "gradus",
+            "circiter",
+            "itineris",
+            "multo"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-15 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1459"
+            },
+            {
+                "score": "80%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "79%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "79%",
+                "title": "1677-11-18 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2109"
+            },
+            {
+                "score": "79%",
+                "title": "1665-03 (Huygens, Christiaan - Schuler, Johannes)",
+                "id": "huyg003/1369"
+            },
+            {
+                "score": "77%",
+                "title": "1664 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1302"
+            },
+            {
+                "score": "77%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "77%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "76%",
+                "title": "1665-01-23 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/1314"
+            },
+            {
+                "score": "76%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-15",
+        "extraFields": [],
+        "appendixOf": "huyg003/1458",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Stockholm (se)]",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1459",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1459",
+    "text": "\n<div class=\"letter\">\n<ul lang=\"la\">\n<li><span class=\"listLabel\">1</span>Cometam, qui conspici caepit mense decembri A<span class=\"sup\">o</span>. 1664, motu suo proprio ac vero (nam alius est in caelo apparens) incessisse per lineam rectam, cujus inclinatio ad planum eclipticae fuerit circiter gradus 11, quaeque illud planum secuerit in puncto paulo plus a sole distante quam tribus Orbis magni semidiametris.</li>\n<li><span class=\"listLabel\">2</span>Ducto plano per lineam dictam itineris Cometae quod sit plano Eclipticae ad rectos angulos, communem utrique plano sectionis lineam inter Martis ac Telluris orbitas transire, paulo tamen illi propiorem; ac respicere gradus 21 Arietis ac Librae.</li>\n<li><span class=\"listLabel\">3</span>Cometam aequabili motu incessisse in illa linea itineris sui, quam <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Keplerus</span> Trajectoriam vocabat.</li>\n<li><span class=\"listLabel\">4</span>Motumque eum paulo amplius quam sexcuplo celeriorem fuisse motu Telluris in Orbe magno sive annuo.</li>\n<li><span class=\"listLabel\">5</span>Minimam cometae a Tellure distantiam fuisse majorem aliquanto quam dimidiam ejus quae inter Tellurem ac Solem, eamque minimam distantiam contigisse 28 Decembris.</li>\n<li><span class=\"listLabel\">6</span>Caudae longitudinem fuisse fere duplam intervalli inter Solem ac Tellurem, quod intervallum mihi est circiter terrae diametrorum 12000.</li>\n<li><span class=\"listLabel\">7</span>Cum Cometae distantia a terris fuerit proxime eadem 10 Januarii quae 15 Decembris tamen posteriori harum observationum multo minus lucidum apparuisse ideoque videri revera lumine diminutum fuisse.</li>\n<li><span class=\"listLabel\">8</span>Ac proinde suspicandum an non materia ejus igne suo arserit paulatimque consumta sit.</li>\n<li><span class=\"listLabel\">9</span>Cum caput cometae magnis optimisque telescopijs spectatum instar exigui puncti semper apparuerit, non majori saltem quam 8 vel 10 secundorum scrupulorum latitudine; hinc minus illud fuisse colligo ad caudae amplitudinem comparatum quam sit arenae granulum ad sphaeram cujus diameter pedum 40.</li>\n<li><span class=\"listLabel\">10</span>Fieri posse ut Cometa aliquis in terram impingat, sed facilius multo ut Terra per caudam cometae transeat.</li>\n</ul>\n<p lang=\"la\" n=\"p1\" r=\"1.472\">Satis autem apparet in his omnibus <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Copernici</span> systema me secutum etiamsi non moneam.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-10-03 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/5903"
+            },
+            {
+                "score": "87%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            },
+            {
+                "score": "87%",
+                "title": "1643-04-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6166"
+            },
+            {
+                "score": "86%",
+                "title": "1639-09-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4298"
+            },
+            {
+                "score": "86%",
+                "title": "1617-09-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0532"
+            },
+            {
+                "score": "86%",
+                "title": "1616-06-26 (Groot, Hugo de - Overall, John)",
+                "id": "groo001/0460"
+            },
+            {
+                "score": "86%",
+                "title": "1616-12-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0490"
+            },
+            {
+                "score": "85%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "85%",
+                "title": "1642-03-22 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/5646"
+            },
+            {
+                "score": "85%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "praestantiam",
+            "pacis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/5903",
+        "extra": {},
+        "date": "1642-10-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/5903",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.263\">Vir eximie,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.281\">Multis nominibus Praestantiae tuae sum debitor, neque me otiosum fuisse lectorem eorum quae monuisti, videbis ex Voto nostro pacis ecclesiasticae, quod iam prodiit et brevi ut spero ad Praestantiam tuam deveniet.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.152\">Iam vero recens sum a lectione \u1f00\u03f0\u03f1\u03b9\u03b2\u03b5\u03c3\u03c4\u1f71\u03c4\u03b7\u03c2 commentationis vestrae de tribus Symbolis, operis utilissimi. Plane tecum sentio in controversiis quae Graecam ecclesiam a Latina\nabsciderunt,\npeccatum utrimque et speciatim quod ad quaestiones de iure sedis romanae pertinet, non dubito quin nonnulli Romanorum episcoporum plus postulaverint quam eis secundum canonas et mores veterum debebatur. Sed negari non debuisse arbitror, ubi de electione aut destitutione patriarchae lis oriebatur talis quae schisma de se pareret, <span class=\"upername\">episcopi Romani</span> fuisse hanc cognitionem, sed ita ut is nihil statuere debuerit nisi consultis \u1f10\u03be\u1f71\u03f1\u03c7\u03bf\u03b9\u03c2 quorum res non agebatur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.137\">Laurentiadem silentio ulciscar. <span class=\"rpername\" title=\"Maresius, Samuel (1599-1673)\">Borboritam</span> nihil puto dicere posse ad quod non parata habeam responsa. Maledictis non moveor. Mihi nihil quaero. Veri, quatenus mihi cognitum est, et pacis ago causam.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.297\">Deus Praestantiam tuam diu bono publico servet incolumem, uxoremque tuam et liberos sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.310\">Praestantiae tuae obligatissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 3 Octobris 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerardo Joanni Vossio</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.226\"><span class=\"i\">In de marge van de copie te Rotterdam:</span> D. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span> patri.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.293\"><span class=\"i\">Bovenaan de brief in de uitgave der Epist. eccl.:</span> <span class=\"upername\">Gerardo Vossio</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span> S.P.</p>\n</div>\n"
+}

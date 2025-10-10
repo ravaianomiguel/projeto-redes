@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Pijnacker, Cornelis van (1570-1645)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0178",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1609-11-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/0178",
+    "keywords": {
+        "words": [
+            "clientis",
+            "clientem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1609-11-02 (Pijnacker, Cornelis van - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0178"
+            },
+            {
+                "title": "1644-10-31 (Groot, Willem de - Groot, Hugo de)",
+                "score": "58%",
+                "id": "groo001/7122"
+            },
+            {
+                "title": "1617-11-08 (Lingelsheim, Georg Michael - Groot, Hugo de)",
+                "score": "57%",
+                "id": "groo001/0538"
+            },
+            {
+                "title": "1642-05-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "57%",
+                "id": "groo001/5712"
+            },
+            {
+                "title": "1638-05-28 (Groot, Hugo de - Corvinus, Johannes Arnoldi)",
+                "score": "56%",
+                "id": "groo001/3595"
+            },
+            {
+                "title": "1638-01-25 (Huygens, Constantijn - Hortensius, Martinus)",
+                "score": "56%",
+                "id": "huyg001/1789"
+            },
+            {
+                "title": "1616-09-06 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "56%",
+                "id": "groo001/0474"
+            },
+            {
+                "title": "1639-06-11 (Groot, Hugo de - Graswinckel, Dirck)",
+                "score": "56%",
+                "id": "groo001/4156"
+            },
+            {
+                "title": "1641-09-16 (Groot, Willem de - Groot, Hugo de)",
+                "score": "56%",
+                "id": "groo001/5368"
+            },
+            {
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "56%",
+                "id": "groo001/0668"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">S.D.P.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.003\">Domine observandissime.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.265\">Huius mei clientis qui tibi has tradet <span class=\"i\">res atteritur longo</span> <span class=\"i\">sufflamine litis</span>, idque nequitia et improbitate quorundam nebulonum et vitiligatorum, etsi meus hic Bitus et istic Bacchii et utraque pars <span class=\"i\">maculosae tegmine lyncis</span> tecta, tamen illi meum clientem vincunt et antecedunt multis parasangis improbitatis, quorum caput et dux est quidam <span class=\"upername\">Willem Gerrit Weynen</span> confictor scelerum et calumniarum, quod propediem manifestabitur argumentis liquidissimis. Interea rogo te obnixe ut saltem tuae benevolentiae aura propellatur mei clientis causa, quantum pote fieri, inibis gratiam apud meum hic clientem, quam rependere\nannitetur, pro quo ego spondeo, et si sciens fallo <span class=\"i\">\u03c4\u1f79\u03c4\u03b5 \u03bc\u03bf\u03b9 \u03c7\u1f71\u03bd\u03bf\u03b9 \u03b5\u1f50\u03c1\u03b5\u1fd6\u03b1 \u03c7\u03d1\u1f7d\u03bd</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.004\">Raptissime et quasi <span class=\"i\">stans pede in uno</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Postridie Kal. IX<span class=\"sup\">bris</span> CI\u0186I\u0186CIX.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.177\">Tuus nexus\n<br/><span class=\"rpername\" title=\"Pijnacker, Cornelis van (1570-1645)\">C. Pynackerus</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p7\" r=\"1.136\"><span class=\"i\">Van andere hand:</span> Inscriptio erat: Ampliss. Consult. D. <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> in Consistorio provinciali Senatori et fisci Advocato Domino meo colendo. Hagam.</p>\n</div>\n"
+}

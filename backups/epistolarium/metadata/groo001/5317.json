@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-08-11 (Innhausen und Knyphausen, Enno Wilhelm von - Groot, Hugo de)",
+                "id": "groo001/5317"
+            },
+            {
+                "score": "81%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "81%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "80%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "79%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "78%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "78%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "78%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "78%",
+                "title": "1639-09-11 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2227"
+            },
+            {
+                "score": "78%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "d\u00e9sire",
+            "croire",
+            "honneur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/5317-01"
+        ],
+        "sender": "Innhausen und Knyphausen, Enno Wilhelm von (1586-1656)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Hamburg (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5317",
+        "extra": {},
+        "date": "1641-08-11",
+        "language": "French"
+    },
+    "pid": "groo001/5317",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.422\">Je confesse d'avoir manqu\u00e9 de vous remercier de la courtois[i]e que vous avez tesmoign\u00e9 \u00e0 mon fils, alors quand il estoit \u00e0 Paris. Je vous en demande pardon, vous sup[p]liant de croire qu'il n'est pas arriv\u00e9 d'aucune n\u00e9gligence, puisque vos m\u00e9rites me sont tellement engrav\u00e9es au coeur que je ne les oublieray jamais, dont je vous asseure vous priant derechef par l'honneur de vos bonnes gr\u00e2ces que je poss\u00e8de, d'avoir recommand\u00e9 le porteur de ce[s]te, qui a est\u00e9 mon\nsecr\u00e9taire et d\u00e9sire d'apprendre la langue Fran\u00e7oise, et afin qu'il le puisse faire avec moins de despens d\u00e9sire-il \u00e0 servir \u00e0 quelque gentilhomme et seigneur de condition. Il est autrement de fort bonne extraction. Son p\u00e8re a est\u00e9 conseiller de l'<span class=\"upername\">\u00e9lecteur Palatin</span> et jurisconsulte bien renomm\u00e9. Luy-mesme a aussi bien estudi\u00e9, et d'autant que je s\u00e7ay qu'il y a quelques fois des seigneurs qui d\u00e9sirent avoir un homme de chambre, je vous prie d'avoir souvenance de luy et de luy tesmoigner toute sorte d'affection. En quoy vous m'obligerez infiniment et je tacheray de m'acquitter assez dignement de tant des obligations que je vous [a]y desj\u00e0, vous suppliant de pardonner \u00e0 ma hardiesse et croire que je tiens \u00e0 grand honneur de me dire, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.514\">de vostre Excellence le plus humble et passionn\u00e9 serviteur\n<br/><span class=\"rpername\" title=\"Innhausen und Knyphausen, Enno Wilhelm von (1586-1656)\">E.G. baron d'In- et Kniphausen</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.112\">A Hambourg, le 1 Aoust 1641.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.270\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 26/7 Sept.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "ydx",
+            "xdy",
+            "courbe",
+            "equation",
+            "termes",
+            "differentielle",
+            "ydy",
+            "supposant",
+            "valeurs",
+            "balancier",
+            "horlogeur",
+            "logarithmique",
+            "soutangente",
+            "substituant",
+            "regle",
+            "reduit",
+            "montres",
+            "aadm",
+            "yydy",
+            "aam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-05-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2805"
+            },
+            {
+                "score": "87%",
+                "title": "1693-07-02 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2807"
+            },
+            {
+                "score": "85%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "83%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            },
+            {
+                "score": "83%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "82%",
+                "title": "1693-09-03 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2819"
+            },
+            {
+                "score": "82%",
+                "title": "1693-07-23 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2810"
+            },
+            {
+                "score": "82%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            },
+            {
+                "score": "81%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "81%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-05-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2805",
+        "language": "French"
+    },
+    "pid": "huyg003/2805",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.627\">Je crois que vous ne serez pas fach\u00e9, Monsieur, de voir ici la regle dont je me suis serui pour resoudre les questions, que vous m'auez propos\u00e9es qui regardent la methode inuerse des tangentes, et d'autant plus que vous m'auez marqu\u00e9 en auoir quelque curiosit\u00e9.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.331\">1<span class=\"sup\">e</span>. question. On demande la nature de la courbe, dont la soutangente est 2<span class=\"i\">x</span>-<span class=\"i\">yy</span>/2<span class=\"i\">x</span>, c'est-\u00e0-dire en termes differentiels <span class=\"i\">ydx</span>=2<span class=\"i\">xdy</span>-<span class=\"i\">yydy</span>/2<span class=\"i\">x</span>. Toute la difficult\u00e9 se reduit maintenant \u00e0 diminuer le nombre des termes de cette equation afin de paruenir \u00e0 vne qui n'en ait que deux, et que l'on poura par consequent construire soit en prenant les sommes, soit en supposant les quadratures. Je suppose donc pour reduire les deux termes <span class=\"i\">ydx</span> et 2<span class=\"i\">xdy</span> en vn seul, <span class=\"i\">x</span>=<span class=\"i\">my</span><span class=\"sup\">2</span>, ce qui donne <span class=\"i\">dx</span>=2<span class=\"i\">mydy</span>+<span class=\"i\">yydm</span>, et mettant \u00e0 la place de <span class=\"i\">x</span> et de <span class=\"i\">dx</span> leurs valeurs dans la 1<span class=\"sup\">re</span>. equation on trouue 2<span class=\"i\">myydy</span>+<span class=\"i\">y</span><span class=\"sup\">3</span><span class=\"i\">dm</span>=2<span class=\"i\">myydy</span>-<span class=\"i\">yydy</span>/2<span class=\"i\">myy</span>, qui se reduit \u00e0 2<span class=\"i\">mdm</span>=-<span class=\"i\">dy</span>/<span class=\"i\">y</span><span class=\"sup\">3</span>, et prenant de part et d'autre les sommes il vient <span class=\"i\">mm</span>=\u00bd<span class=\"i\">y</span><span class=\"sup\">-2</span>\u2213<span class=\"i\">a</span> (ou l'on doit remarquer que j'aioutte ou retranche vne quantit\u00e9 constante <span class=\"i\">a</span>, parce qu'autrement la courbe deuiendroit vne ligne droite) c'est a dire en mettant pour <span class=\"i\">mm</span> sa valeur <span class=\"i\">xxy</span><span class=\"sup\">-4</span>, et ordonnant l'egalit\u00e9 2<span class=\"i\">aaxx</span>=<span class=\"i\">aayy</span> \u2213 2<span class=\"i\">y</span><span class=\"sup\">4</span>, qui est l'equation qui exprime la nature de la courbe cherch\u00e9e. La quadrature de l'espace curviligne se trouve ainsi, on a <span class=\"i\">xx</span>=<span class=\"i\">aayy</span>\u22132<span class=\"i\">y</span><span class=\"sup\">4</span>/2<span class=\"i\">aa</span>, et partant <span class=\"figure\"><img alt=\"[huyg003oeuv10fi156.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi156.gif\"/></span> dont la somme <span class=\"figure\"><img alt=\"[huyg003oeuv10fi157.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi157.gif\"/></span> donne la quadrature du complement de l'espace curuiligne.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.258\">2<span class=\"sup\">e</span>. question. On demande la courbe qui a pour soutangente 2<span class=\"i\">x</span>+<span class=\"i\">x</span><span class=\"sup\">3</span>/<span class=\"i\">yy</span> cette question se resout de la mesme maniere que la precedente.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.308\">3<span class=\"sup\">e</span>. question. Il faut trouuer la courbe qui a pour equation differentielle <span class=\"i\">aaxdy</span>=3<span class=\"i\">aaydx</span>-2<span class=\"i\">xyydx</span>+2<span class=\"i\">xxydy</span>, ou divisant par <span class=\"i\">aa</span>, afin de donner vne forme conuenable, <span class=\"i\">xdy</span>=3<span class=\"i\">ydx</span>-2<span class=\"i\">xyydx</span>+2<span class=\"i\">xxydy</span>/<span class=\"i\">aa</span>. Je suppose <span class=\"i\">y</span>=<span class=\"i\">mx</span><span class=\"sup\">3</span>, pour reduire les deux termes <span class=\"i\">xdy</span> et 3<span class=\"i\">ydx</span> en vn seul, et j'ay <span class=\"i\">dy</span>=3<span class=\"i\">mxxdx</span>+<span class=\"i\">x</span><span class=\"sup\">3</span> <span class=\"i\">dm</span> ce qui donne, en substituant ces deux valeurs, 3<span class=\"i\">mx</span><span class=\"sup\">3</span><span class=\"i\">dx</span>+<span class=\"i\">x</span><span class=\"sup\">4</span><span class=\"i\">dm</span>=3<span class=\"i\">mx</span><span class=\"sup\">3</span><span class=\"i\">dx</span>-2<span class=\"i\">mmx</span><span class=\"sup\">7</span><span class=\"i\">dx</span>+6<span class=\"i\">mmx</span><span class=\"sup\">7</span><span class=\"i\">dx</span>+2<span class=\"i\">mx</span><span class=\"sup\">8</span><span class=\"i\">dm</span>/<span class=\"i\">aa</span>, qui se reduit <span class=\"i\">\u00e0 mdx</span>=-\u00bd<span class=\"i\">xdm</span>++<span class=\"i\">aadm</span>/4<span class=\"i\">mx</span><span class=\"sup\">3</span>, et ainsi l'equation propos\u00e9e, qui etoit de quatre termes se trouue reduite \u00e0 vne de trois sur laquelle j'applique de nouueau la regle en supposant <span class=\"i\">x</span>=<span class=\"i\">nm</span><span class=\"sup\">-\u00bd</span> et partant <span class=\"i\">dx</span>=-\u00bd<span class=\"i\">nm</span><span class=\"sup\">-3/2</span><span class=\"i\">dm</span>+<span class=\"i\">m</span><span class=\"sup\">-\u00bd</span><span class=\"i\">dn</span>, ce qui donne\npar la substitution 4<span class=\"i\">n</span><span class=\"sup\">3</span><span class=\"i\">dn</span>=<span class=\"i\">aadm</span>, et prenant les sommes <span class=\"i\">n</span><span class=\"sup\">4</span>=<span class=\"i\">aam</span> ou bien en aiouttant ou retranchant vne quantit\u00e9 constante, <span class=\"i\">n</span><span class=\"sup\">4</span>=<span class=\"i\">aam</span>\u2213<span class=\"i\">a</span>, substituant enfin dans ces deux dernieres equations \u00e0 la place de <span class=\"i\">n</span> et de <span class=\"i\">m</span> leurs valeurs <span class=\"i\">xm</span><span class=\"sup\">\u00bd</span> et <span class=\"i\">yx</span><span class=\"sup\">-3</span>, on trouve <span class=\"i\">xy</span>=<span class=\"i\">aa</span>, et <span class=\"i\">yyx</span>-<span class=\"i\">aay</span>\u2213<span class=\"i\">x</span><span class=\"sup\">3</span>=0, qui sont les equations qui expriment la nature des courbes cherch\u00e9es.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.378\">Jl arriue quelque fois que l'equation differentielle ne peut estre reduite \u00e0 vn moindre nombre de termes par cette regle, soit parce qu'elle n'a pas vne forme conuenable, soit parce qu'en diminuant le nombre des termes d'vn cot\u00e9 on l'augmente de l'autre, de sorte qu'on n'est pas plus auanc\u00e9 qu'auparauant. Il faut auoir recours alors \u00e0 quelque adresse particuliere ce qui se comprendra mieux par un exemple. Soit propos\u00e9e l'equation differentielle\n<span class=\"i\">axydx</span>+<span class=\"i\">aaxdx</span>+<span class=\"i\">x</span><span class=\"sup\">3</span><span class=\"i\">dx</span>==<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">dy</span>+<span class=\"i\">axxdy</span>. Si l'on diuisoit par <span class=\"i\">ax</span>, on pouroit reduire les termes <span class=\"i\">ydx</span> et <span class=\"i\">xdy</span> en vn seul, mais parce que la mesme supposition augmente d'vn terme les autres, je prends plusieurs termes pour vn seul en supposant <span class=\"i\">aa</span>+<span class=\"i\">xx</span>=<span class=\"i\">am</span>, ce\nqui change l'equation en celle-ci <span class=\"i\">mdy</span>=\u00bd<span class=\"i\">ydm</span>+\u00bd<span class=\"i\">mdm</span> qui n'a que trois termes, et sur laqu'elle s'applique la regle en supposant <span class=\"i\">y</span>=<span class=\"i\">nm</span><span class=\"sup\">\u00bd</span> ce qui la reduit a <span class=\"i\">dn</span>=\u00bd<span class=\"i\">m</span><span class=\"sup\">-\u00bd</span><span class=\"i\">dm</span>, dont les sommes sont <span class=\"i\">n</span>=<span class=\"i\">m</span><span class=\"sup\">\u00bd</span> ou <span class=\"i\">n</span>=<span class=\"i\">m</span><span class=\"sup\">\u00bd</span>\u2213<span class=\"i\">a</span>, substituant enfin a la place de <span class=\"i\">n</span> et de <span class=\"i\">m</span> leurs valeurs <span class=\"i\">ym</span><span class=\"sup\">-\u00bd</span> et <span class=\"i\">aa</span>+<span class=\"i\">xx</span>/<span class=\"i\">a</span> je trouue <span class=\"i\">ay</span>=<span class=\"i\">aa</span>+<span class=\"i\">xx</span> et <span class=\"figure\"><img alt=\"[huyg003oeuv10fi158.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi158.gif\"/></span>, d'ou je connois que la courbe peut estre vne parabole ou vne ligne plus compos\u00e9e. Cette regle peut aussi seruir lorsque les courbes sont mecaniques. Soit propos\u00e9e par exemple de decrire la courbe qui a pour soutangente <span class=\"i\">x</span>+<span class=\"i\">y</span>. L'equation differentielle sera <span class=\"i\">ydx</span>=<span class=\"i\">xdy</span>+<span class=\"i\">ydy</span>, et supposant <span class=\"i\">x</span>=<span class=\"i\">my</span>, on aura, apres les substitutions faites, <span class=\"i\">ady</span>=<span class=\"i\">ydm</span>, qui est vne equation a la logarithmique, d'ou l'on tire cette construction.</p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill129.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill129.gif\"/></div></p>\n<p lang=\"fr\" n=\"p7\" r=\"1.290\">Soit vne logarithmique quelconque ABC qui a pour asymptote la droite DF sur la qu'elle soit abbaiss\u00e9e librement la perpendiculaire indefinie DAI, qui rencontre la logarithmique au point A, soit men\u00e9 DM parallele \u00e0 vne tangente quelconque BL et qui coupe en M l'ordonn\u00e9e BF qui part du point touchant B, et ayant pris DG=FM, soit acheu\u00e9 le rectangle FH, je dis que le point H sera \u00e0 la courbe requise. Car ayant men\u00e9 la touchante HE on aura DE=GH. Pour auoir la quadrature de cette courbe <span class=\"i\">ydx</span>=<span class=\"i\">xdy</span>+<span class=\"i\">ydy</span>, on aioustera de part et d'autre <span class=\"i\">ydx</span> et on aura 2<span class=\"i\">ydx</span>=<span class=\"i\">xdy</span>+<span class=\"i\">ydx</span>+<span class=\"i\">ydy</span>, d'ou il suit que la somme des 2<span class=\"i\">ydx</span>, c'est a dire le double de l'espace ADGH=<span class=\"i\">xy</span>+\u00bd<span class=\"i\">yy</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.487\">On demande la courbe qui a pour soutangente <span class=\"i\">yy</span>-<span class=\"i\">xy</span>/<span class=\"i\">a</span>, qui est celle de Mr. <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>. L'equation differentielle sera <span class=\"i\">adx</span>=<span class=\"i\">ydy</span>-<span class=\"i\">xdy</span>, et supposant <span class=\"i\">y</span>-<span class=\"i\">x</span>=<span class=\"i\">z</span>, on trouue apres les substitutions faites <span class=\"i\">adx</span>=<span class=\"i\">azdz</span>/<span class=\"i\">a</span>-<span class=\"i\">z</span>, d'ou l'on voit que la courbe\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill130.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill130.gif\"/></div>\nAMM dont les appliqu\u00e9es MC sont exprim\u00e9es par <span class=\"i\">z</span>, et les coup\u00e9es AC par <span class=\"i\">x</span>, depend de la quadrature de l'hyperbole, mais comme on a suppos\u00e9 <span class=\"i\">y</span>=<span class=\"i\">z</span>+<span class=\"i\">x</span>, il faut prolonger CM en B, en sorte que MB=AC, et le point B sera \u00e0 la courbe cherch\u00e9e. Je reserue \u00e0 la 1<span class=\"sup\">re</span> fois \u00e0 vous enuoyer la rectification d'vne portion quelconque de cette courbe qui est assurement plus difficile que celle de la logarithmique comme vous l'eprouuerez, si vous vous donnez la peine d'y penser. Vous me ferez plaisir de me faire part des regles que vous auez pour l'inuerse des tangentes. Au reste je n'ay p\u00fb resoudre vos deux courbes et il y a apparence qu'elles se reduisent \u00e0 des quadratures fort compos\u00e9es, si vous en sauez la resolution, mandez le moi et ie m'y appliquerai avec plus de soin.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.540\">J'ai ensin trouu\u00e9 vn horlogeur appell\u00e9 l'anglois qui demeure \u00e0 la place Dauphine, et qui est le seul que ie scache qui fasse des montres de l'inuention de Mr. <span class=\"rpername\" title=\"Hautefeuille, Jean de (1647-1724)\">Hautefe\u00fcille</span>, quoi qu'elle ne merite en nulle maniere le nom d'inuention puis qu'elle ne consiste qu'\u00e0 faire les balanciers pleins, mettre le ressort spiral au dessus qui est plus fort qu'\u00e0 l'ordinaire et qui fait plus de tours, et de faire des palettes au balancier plus grandes, tout cela parce que le balancier est beaucoup plus pesant. Jl pretend que l'air qui entre dans les balanciers creux doit oster quelque chose de leur justesse, et d'ailleurs que plus le balancier est pesant, plus la montre ira iuste. Je vous laisse \u00e0 penser si cela merite le nom d'inuention, pour moi j'estime beaucoup plus nos montres ordinaires \u00e0 grand balancier, et i'ai mesme fait auouer \u00e0 cet horlogeur que ces montres n'iroient pas plus iuste que les autres. Jl me paroit qu'elles seront suiettes \u00e0 vn grand inconuenient qui est que la pesanteur du balancier poura faire elargir les trous de la platine dans lesquels entre son piuot ce qui osteroit toute la justesse. Je vous prie de ne me point nommer car l'horlogeur m'a fait vn grand mystere de tout ceci, et m'a fort pri\u00e9 de n'en point parler, cependant la chose ne peut estre longtemps secrette, puis qu'il uendra, selon les apparences, incessamment de ces sortes de montres.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.419\">Je ne vous puis faire de reponce sur le suiet de Mr. le <span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">Duc de Roanez</span> car il est \u00e0 la campagne depuis quelque temps, et ie ne manquerai pas \u00e0 son retour de lui dire ce que vous me mandez. La longueur de cette lettre m'empesche de vous entretenir sur la baguette, plusieurs de nos philosophes se sont empressez d'en rendre raison sans beaucoup aprofondir la uerit\u00e9 du fait, je crois qu'il en sera comme de la dent d'or d'allemagne. Je suis tres veritablement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p11\" r=\"1.478\">Monsieur\n<br/>V\u00f4tre tres humble et tres obeissant seruiteur le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.000\">A Paris ce 12<span class=\"sup\">e</span> mai.</p>\n</div>\n<p lang=\"fr\" n=\"p13\" r=\"1.739\">Nous n'auons point ici les liurets du Sieur de beauval depuis la guerre ainsi vous me ferez plaisir Monsieur de m'enuoyer les feuilles que vous me marquez.</p>\n</div>\n"
+}

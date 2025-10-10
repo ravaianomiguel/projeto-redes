@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-09-02 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XXI"
+            },
+            {
+                "score": "76%",
+                "title": "1624-11-15 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0931"
+            },
+            {
+                "score": "75%",
+                "title": "1621-09-24 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0693"
+            },
+            {
+                "score": "75%",
+                "title": "1626-10-27 (Groot, Hugo de - Groot, Johan Hugo de)",
+                "id": "groo001/1102"
+            },
+            {
+                "score": "75%",
+                "title": "1624-11-28 (Groot, Hugo de - Groot, Johan Hugo de)",
+                "id": "groo001/0932"
+            },
+            {
+                "score": "75%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "74%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "74%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "74%",
+                "title": "1644-10-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7089"
+            },
+            {
+                "score": "74%",
+                "title": "1635-07-17 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/2186"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "prope"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg003/XXI",
+        "extra": {},
+        "date": "1644-09-02",
+        "language": "Latin"
+    },
+    "pid": "huyg003/XXI",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.116\">Perillustris domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.186\">Tristis nuntius modo animum perculit de morbo utriusque mei parentis, quos ex acutissima febre decumbere ac prope depositam valetudinem esse frater meus scribit...Studia tuorum ita digessi ut majoribus tribus prope nihil, Philippulo qu\u00e0m minimum fraudi esse possit mea absentia...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae postrid. Cal. Sept. MDCXLIV.</p>\n</div>\n<div class=\"comment\">\n<p lang=\"fr\" n=\"p4\" r=\"1.289\">Une lettre sans date, re\u00e7ue par <span class=\"upername\">Constantijn</span> le 16 octobre 1644, a \u00e9t\u00e9 publi\u00e9e par nous \u00e0 la p. 557 du T.I.</p>\n</div>\n</div>\n"
+}

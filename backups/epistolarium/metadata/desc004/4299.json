@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4299"
+            },
+            {
+                "score": "87%",
+                "title": "1649-02-05 (Descartes, Ren\u00e9 - More, Henry)",
+                "id": "desc004/8654"
+            },
+            {
+                "score": "87%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4300"
+            },
+            {
+                "score": "87%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "86%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "86%",
+                "title": "1628 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1012"
+            },
+            {
+                "score": "86%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "86%",
+                "title": "1615-06-25 (Walaeus, Antonius - Groot, Hugo de)",
+                "id": "groo001/0411"
+            },
+            {
+                "score": "85%",
+                "title": "1648-07-29 (Descartes, Ren\u00e9 - Arnauld, Antoine)",
+                "id": "desc004/8641"
+            },
+            {
+                "score": "85%",
+                "title": "1643-06-09 (Colvius, Andreas - Descartes, Ren\u00e9)",
+                "id": "desc004/5382"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "divisio",
+            "partes",
+            "vegetandi",
+            "homine",
+            "sentiendi",
+            "brutis",
+            "animae",
+            "mens",
+            "generis",
+            "bona"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Regius, Henricus (1598-1679)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "desc004/4299",
+        "extra": {
+            "alt_id": [
+                "AM4-344-299",
+                "AT239",
+                "EJB334"
+            ]
+        },
+        "date": "1641-05",
+        "language": "Latin"
+    },
+    "pid": "desc004/4299",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.044\">Tota nostra controversia, <span class=\"i\">de anim\u00e2 triplici,</span> magis est\nde nomine quam de re.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.121\">Sed primo, quia Romano-Catholico non licet dicere\n<span class=\"i\">animam</span> in homine esse <span class=\"i\">triplicem,</span> vereorque ne mihi homines\nimputent quod in tuis Thesibus ponis, mallem ab isto\nloquendi modo abstineas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.070\">2 Etsi <span class=\"i\">vis vegetandi et sentiendi</span> in brutis sint actus\nprimi, non tamen idem sunt in homine, quia <span class=\"i\">mens</span> prior\nest, saltem dignitate.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.182\">3 Etsi ea quae sub aliqu\u00e2 generali ratione conveniunt,\npossint \u00e0 logicis tanquam ejusdem generis partes poni,\n<span class=\"pageBreak\"/>\nomnis tamen ejusmodi generalis ratio non est verum genus;\nnec bona est divisio nisi veri generis in veras species, et\nquamvis partes debeant esse oppositae ac diversae, ut tamen\nbona sit divisio, non debent partes \u00e0 se mutuo nimium\ndistare. Nam si quis, exempli caus\u00e2, totum humanum corpus\nin duas partes distingueret, in quarum un\u00e0 solum nasum,\net in ali\u00e0 caetera omnia membra poneret, peccaret ista\ndivisio, ut tua, quod partes essent nimis inaequales.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.167\">4 Non admitto <span class=\"i\">vim vegetandi et sentiendi</span> in brutis mereri\n<span class=\"i\">animae</span> appellationem, ut <span class=\"i\">mens</span> illam meretur in homine;\nsed vulgus ita voluisse, quia ignoravit bruta <span class=\"i\">mente</span> carere,\natque idcirco <span class=\"i\">animae</span> nomen esse aequivocum, respectu\nhominis et brutorum.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">5 Denique.....</p>\n</div>\n"
+}

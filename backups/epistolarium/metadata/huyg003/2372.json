@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "commentaires",
+            "titre",
+            "livres",
+            "touchant",
+            "donner"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-10-09 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2372"
+            },
+            {
+                "score": "75%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "75%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "75%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "74%",
+                "title": "1685-04-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2382a"
+            },
+            {
+                "score": "74%",
+                "title": "1689-10-18 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2552"
+            },
+            {
+                "score": "74%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "74%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "74%",
+                "title": "1665-12-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1508"
+            },
+            {
+                "score": "74%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-10-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Soestdijk (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2372",
+        "language": "French"
+    },
+    "pid": "huyg003/2372",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Zoestdijck den 9 Oct. 1684.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.525\">Je vous avois pri\u00e9 de m'envoyer de l'information touchant quelques livres de l'Auction, mais vous avez oubliez de me la donner. Cependant le temps approche qu'il faut donner ordre. Je vous prie donc de me dire ce que vous en scavez, comme encore quel livre c'est qui est marqu\u00e9 n<span class=\"sup\">o</span>. 43. parmy les mathematici in\nFol<span class=\"sup\">o</span>. soubs le titre, de <span class=\"rpername\" title=\"Commandino, Frederico (1506-1575)\">Fed. Commandini</span> Urbinatis Commentaria. Pisauri 1602. Connoissez vous ces Commentaires?</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.536\">Pour moy je doubte si l'on n'a pas mal mis le Titre comme plusieurs autres et si ce n'est pas le <span class=\"rpername\" title=\"Pappus (290-350)\">Pappus Alexandrinus</span>, avec les Commentaires de <span class=\"rpername\" title=\"Commandino, Frederico (1506-1575)\">Commandin</span> qui est imprim\u00e9 Pisis selon le Catalogue de mes livres que j'ay icy, la mesme ann\u00e9e 1602.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.415\">Vous ne me mandez rien touchant mes diamants, qui devroyent estre faits, il y a longtemps. Nous sommes icy depuis avanthier, et y serons jusques vers la fin du mois, apres quoy Mr. le Pr[ince] ira encore faire la St. Hubert a Hooghsoeren, et n'ira a la Haye que pour le temps de l'Assembl\u00e9e prochaine.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.340\">J'ay veu a Utrecht Mr. et Madame <span class=\"upername\">de St. Paul</span>, et <span class=\"upername\">Oort</span> avec sa femme qui sera bientost plus grosse que la mienne.</p>\n</div>\n"
+}

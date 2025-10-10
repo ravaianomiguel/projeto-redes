@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "campani",
+            "thevenot"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-10-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1263"
+            },
+            {
+                "score": "72%",
+                "title": "1664-11 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1273"
+            },
+            {
+                "score": "72%",
+                "title": "1664-10-30 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1265"
+            },
+            {
+                "score": "71%",
+                "title": "1664-10-31 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1266"
+            },
+            {
+                "score": "70%",
+                "title": "1668-10-12 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1665"
+            },
+            {
+                "score": "70%",
+                "title": "1662-11-28 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1078"
+            },
+            {
+                "score": "70%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "70%",
+                "title": "1664-12-11 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1283"
+            },
+            {
+                "score": "70%",
+                "title": "1666-07-22 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1553"
+            },
+            {
+                "score": "69%",
+                "title": "1663-05-04 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1111"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-10-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1263",
+        "language": "French"
+    },
+    "pid": "huyg003/1263",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Patri.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">30 Octobre 1664.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.180\">Horologes encore a essaier.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.223\">Consul, il faudra veoir.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\"><span class=\"upername\">Prince Guillaume</span> bless\u00e8.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.398\"><span class=\"upername\">Duyst</span> n'extravague plus.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.049\">Temoigner a Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span> combien sa malheurs (?)</p>\n<p lang=\"it\" n=\"p8\" r=\"1.249\">Signora <span class=\"rpername\" title=\"Bergerotti, Anna (fl. 1655-1668)\">Anna</span> ment.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.165\">J'ay escrit a <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span>.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.424\">Pour la forme de la lunette de <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> je le crois, mais pour la bont\u00e8 non.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.440\">Nous avons fait essayer sur vostre description. Approche de ces longues est bien autre chose.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.356\">Van Gendere.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.447\"><span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span> n'aura donc pas vu ce que j'escris a <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span> s'il croit que je n'ay vu la figure de <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span>.</p>\n</div>\n"
+}

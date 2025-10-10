@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5719"
+            },
+            {
+                "score": "90%",
+                "title": "1641-02-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5061"
+            },
+            {
+                "score": "90%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "90%",
+                "title": "1642-07-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5775"
+            },
+            {
+                "score": "90%",
+                "title": "1640-09-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4845"
+            },
+            {
+                "score": "90%",
+                "title": "1642-04-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5684"
+            },
+            {
+                "score": "90%",
+                "title": "1641-04-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5159"
+            },
+            {
+                "score": "89%",
+                "title": "1639-12-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4437"
+            },
+            {
+                "score": "89%",
+                "title": "1642-03-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5656"
+            },
+            {
+                "score": "89%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "scripturam",
+            "animadversiones",
+            "dentur",
+            "pagina",
+            "faciant",
+            "aliam",
+            "exemplaria",
+            "quaeso",
+            "operam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5719",
+        "extra": {},
+        "date": "1642-05-17",
+        "language": "Latin"
+    },
+    "pid": "groo001/5719",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.214\">Quod editiones nostrae tibi cordi sunt, gaudeo. Habes iam exemplar editum dissertationis Americanae. Si bonus numerus eorum hinc ad Batavos mittitur, bene erit. Si minus, recte faciet <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavius</span>, si et ipse edat. Sed nec <span class=\"rpername\" title=\"Lucanus (39-65)\">Lucani</span> oblivisci debet. Dabis ei deinde poemata.\nAnthologiam postea ei dare poteris, si in prioribus non diu cunctatur et si reperire potest homines idoneos, qui indices faciant. Alioqui sunt hic qui operam suam offerunt.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.234\">De rebus privatis meis omnino iudico chartas edendas, in hoc ut primum decurionibus Rotterodamensibus singulis dentur exemplaria; si ii quod aequum est non faciant, dentur et populo. Erit id pro responso ad <span class=\"upername\">Jacobum</span> Laurentii. Non video, quid dominus <span class=\"upername\">Dussenus</span> in hoc meo consilio invenire possit, quod ipsi displiceat. Testimonium enim in hoc mihi datum est, ut uterer.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.299\">Animadversiones in Animadversiones <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Riveti</span> iam hic excuduntur. Ubi perfecta erit editio, poterit altera in Batavis fieri, nisi exemplaria satis multa etiam huius libri ad vos veniant.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.287\">Da operam, quaeso, ne <span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">Didericus</span> illo obtentu ex illis locis abeat et ad nos veniat. Plane enim id nolumus. Fallet sese, si putat se, ubi huc venerit, centuriam illico aliam habiturum. Spes eadem fratrem eius plane evertit.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.077\">Bassaea diutius defendi nequit. De Perpiniani fame intra sesquimestre tempus spem faciunt transfugae. Rex aegrotavit. Valet nunc melius. Cardinalis aquas salubres bibit inter Narbonam et Bezeriam.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.158\">Saluta, quaeso, matrem, uxorem et tuos nostrosque omnes,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">17 Maii 1642.</p>\n</div>\n<p lang=\"la\" n=\"p10\" r=\"1.227\">Si recuditur diatriba nostra Americana, velim pagina 11 pro \u2018literarum eam scripturam\u2019 poni: literariam scripturam; pagina 14 pro \u2018pertulerit\u2019 scribendum: perviderit; circa finem vero post vocem \u2018attuli\u2019: Caeterum ante has immigrationes quatuor, de quibus iam egi, vetustiorem fuisse aliam a Carthagine cur arbitror, dicam ad Deut. XVIII, 19.</p>\n</div>\n"
+}

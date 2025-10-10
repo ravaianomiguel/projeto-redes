@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "plastre",
+            "vander",
+            "lon",
+            "scauoir",
+            "maison",
+            "verre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-05-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1112"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "81%",
+                "title": "1661-02-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0836"
+            },
+            {
+                "score": "81%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "80%",
+                "title": "1662-08-17 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1045"
+            },
+            {
+                "score": "80%",
+                "title": "1663-05-25 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1115"
+            },
+            {
+                "score": "80%",
+                "title": "1685-08-15 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2393"
+            },
+            {
+                "score": "80%",
+                "title": "1684-08-13 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2360"
+            },
+            {
+                "score": "80%",
+                "title": "1663-06-29 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1126"
+            },
+            {
+                "score": "79%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-05-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/1112",
+        "language": "French"
+    },
+    "pid": "huyg003/1112",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye le 10me May 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.648\">Grand 'mercy pour les nouvelles de la Lunetterie, et les instructions pour le crayon. Sur le dernier pourtant je vous diray qu'il faut que ce plastre dont ils se servent, soit du plastre tout frais et qui n'ait jamais servy, comme n'estoit pas celuy dont j'ay fait mes pastels, qui n'auroit jamais voulu tenir ensemble \u00e0 moins d'y mesler quelque chose de glutineux, je vous prie de le scavoir un peu au vray.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.404\">Il vaudroit aussi la peine de voir trauailler <span class=\"rpername\" title=\"Espagnet, Jean d' (1564-1637)\">d'Espagnet</span>. Ce que vous dites dans vostre precedente de ce qu'il met quatre heures \u00e0 addoucir un grand verre, et quatre autres \u00e0 le polir n'est ce pas qu'il faut l'entendre d'un seul cost\u00e9? Je croy que si. o\u00f9 il faut que le diable s'en mesle. N'oubliez pas de scauoir un peu de luy comment il donne la vraye figure \u00e0 ses platines et si apres auoir fait un verre ou deux il n'est pas oblig\u00e9 de les repasser de nouveau. Il me tarde aussi de scauoir quelle fa\u00e7on de <span class=\"i\">Looper</span> il a et s'il se seroit bien aduis\u00e9 de nostre secret.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.292\">Sequitur la nouvelle que plusjeurs ont veu venir, toutes les choses s'y disposant de plus en plus, de l'escappade de Mademoiselle <span class=\"upername\">vander Meyden</span>, laquelle samedy pass\u00e9 ayant guest\u00e9 l'occasion d'une pourmenade qu'il Signor Padre alla faire \u00e0 son jardin qui est contre les remparts et ou elle promit de le suivre sans en auoir le dessein, et ayant trouv\u00e9 moyen d'euader de la maison ou elle estoit pourtant surveill\u00e9e d'importance, jusques \u00e0 celle de son voysin qui estoit un faiseur de tonneaux, elle se fit embaler dans un grand tonneau et fut ainsi sur un traineau emport\u00e9e jusques \u00e0 la porte de <span class=\"i\">Ter Goude</span> ou l'amant se trouva et un chariot tout prest qui les a amen\u00e9s lon ne scait pas vers o\u00f9. Lon dit que le Pere ne meine pas grand bruict mais qu'il n'en pense pas moins, madame <span class=\"upername\">Vlooswyc</span> et son mary au\ncontraire se tremoussent fort et font les fasch\u00e9s et ne cessent encor de medire de vander Meijden et de sa maison. Adio.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.454\">Pour le Frere.</p>\n</div>\n"
+}

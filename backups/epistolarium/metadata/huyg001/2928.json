@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-05 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2928"
+            },
+            {
+                "score": "64%",
+                "title": "1648-09-11 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/4870"
+            },
+            {
+                "score": "63%",
+                "title": "1643-12-12? (Groot, Hugo de - ?)",
+                "id": "groo001/6588-01"
+            },
+            {
+                "score": "63%",
+                "title": "? (? - ?)",
+                "id": "groo001/4417-01"
+            },
+            {
+                "score": "63%",
+                "title": "1624-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0876"
+            },
+            {
+                "score": "63%",
+                "title": "1636-07-31 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2694"
+            },
+            {
+                "score": "63%",
+                "title": "1636-07-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2686"
+            },
+            {
+                "score": "62%",
+                "title": "1618-09-13 (Groot, Hugo de - Nassau, Maurits van)",
+                "id": "groo001/0583"
+            },
+            {
+                "score": "62%",
+                "title": "1637-07-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3178"
+            },
+            {
+                "score": "62%",
+                "title": "1637-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3136"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "consul",
+            "marseille",
+            "staten"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hilten, Anthonie van (-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2928",
+        "extra": {},
+        "date": "1642-01-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2928",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.261\">Op verzoek van mijn zwager en andere vrienden, die te Marseille en in Provence op den Levant handel drijven, kom ik u vragen om brieven van aanbeveling van Z.H. voor den heer <span class=\"upername\">Jean Baptiste Poictier</span> aan de Staten-Generaal en de Staten van Holland, om in plaats van wijlen <span class=\"rpername\" title=\"Couwenhoven, Rochus Engelbert van (1593-1641)\">Rochus Ingebert van Kouwenhoven</span> consul te worden van deze kooplieden.\nHij woont nu 35 jaren te Marseille en is lang vice-consul geweest.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Utrecht, le 26<span class=\"sup\">e</span> de Decemb. 1641, st. vet.</p>\n</div>\n</div>\n"
+}

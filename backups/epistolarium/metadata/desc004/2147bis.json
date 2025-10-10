@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03/1638-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2147bis"
+            },
+            {
+                "score": "89%",
+                "title": "1638-03 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/1811"
+            },
+            {
+                "score": "79%",
+                "title": "1638-03-09 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2147"
+            },
+            {
+                "score": "78%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "78%",
+                "title": "1645-06 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6479"
+            },
+            {
+                "score": "78%",
+                "title": "1642-10-10 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5356"
+            },
+            {
+                "score": "77%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4271"
+            },
+            {
+                "score": "77%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3200"
+            },
+            {
+                "score": "77%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3180"
+            },
+            {
+                "score": "77%",
+                "title": "1638-12 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3186"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "livre",
+            "auteur",
+            "part",
+            "estime",
+            "nouvelles"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/2147bis",
+        "extra": {
+            "alt_id": [
+                "AM2-170-147bis",
+                "AT [114]",
+                "EJB770"
+            ]
+        },
+        "date": "1638-03/1638-04",
+        "language": "French"
+    },
+    "pid": "desc004/2147bis",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.514\">Je vous remercie tr\u00e8s affectueusement des nouvelles et\ndu livre dont il vous a plu me faire part; j'en suis aussi\ntr\u00e8s oblig\u00e9 \u00e0 M. <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">de Saumaise</span>, puisque c'est de lui qu'elles\nme viennent, et je l'estime \u00e0 tel point que je tiens \u00e0 beaucoup\nde bonheur, si j'ai quelque part en ses bonnes gr\u00e2ces.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.510\">Pour ce que l'auteur de ce livre dit de ma philosophie,\nqu'elle suit celle de <span class=\"rpername\" title=\"Democritus (460 BC-380 BC)\">D\u00e9mocrite</span>, je ne saurais dire s'il a raison\nou non; car je ne crois pas que ce qu'on nous rapporte de\ncet Ancien, qui vraisemblablement a \u00e9t\u00e9 un homme de tr\u00e8s\nbon esprit, soit v\u00e9ritable, ni qu'il ait eu des opinions si peu\nraisonnables qu'on lui fait accroire; mais je vous avoue\nque j'ai particip\u00e9 en quelque fa\u00e7on \u00e0 son humeur, lorsque\nj'ai jet\u00e9 les yeux sur le livre que vous m'avez envoy\u00e9: car,\ntombant par hasard sur l'endroit o\u00f9 il dit que <span class=\"i\">Lux est\nmedium proportionale inter substantiam et accidens,</span> je me\nsuis quasi mis \u00e0 rire, et n'en aurais pas lu davantage, n'\u00e9tait\n<span class=\"pageBreak\"/>\nl'estime que je fais de son auteur, et de tous ceux qui comme\nlui travaillent, autant qu'ils peuvent, \u00e0 la recherche des\nchoses naturelles, et qui, tentant des routes nouvelles,\ns'\u00e9cartent pour le moins du grand chemin, qui ne conduit\nnulle part et qui ne sert qu'\u00e0 fatiguer et \u00e9garer ceux qui\nle suivent. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.392\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s oblig\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

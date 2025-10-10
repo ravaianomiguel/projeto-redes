@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "hook",
+            "imprim\u00e9",
+            "demand\u00e9",
+            "montre",
+            "espere",
+            "livre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "85%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "85%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "85%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "84%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "84%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "84%",
+                "title": "1675-07-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2043"
+            },
+            {
+                "score": "84%",
+                "title": "1673-12-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1977"
+            },
+            {
+                "score": "84%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "83%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-04-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2025",
+        "language": "French"
+    },
+    "pid": "huyg003/2025",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A londres le 19 Avril, 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.482\">Depuis qui ie vous envoiois le Nomb. 111 des Transactions, ie vous ay demand\u00e9 par ma lettre du 22 Mars la gr\u00e1ce de faire faire vne de vos nouuelles\nmontres pour Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>, qui en a bonne opinion, et la voudroit bien confirmer par l'autopsie. J'espere, que cete lettre vous a est\u00e9 rendu\u00eb, et que vous ne refuserez point de faire ce bon office \u00e0 nostre President, qui ne manquera pas d'en paier l'ouvrier tout ce qu'il luy faut. Vous verrez par cet imprim\u00e9, comme ie me suis servi de la permission, qui vous m'auez donn\u00e9e de faire imprimer en Anglois la description de la dite montre. Monsieur <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> a aussi demand\u00e9 un privilege icy pour vne sienne montre, qu'il pretend dependre du mesme principe, et qu'il dit auoir eu\u00eb il y a plusieurs ann\u00e9es. Nous verrons par les effets, laquelle sera la meilleure.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.454\">Vous trounerez dans ce mesme imprim\u00e9 vn Extrait du livre de la mesure de la terre de M. <span class=\"rpername\" title=\"Picard, Jean (1620-1682)\">Picart</span>, qui m'a est\u00e9 communiqu\u00e9 par vn amy qui l'auoit l\u00fb. S'il y a des beveu\u00ebs i'espere, que l'autheur fera debiter par tout les Exemplaires du livre mesme, comme on en a envoy\u00e9 quelques vns dans 2 ou 3 quartiers du monde, sans trouver bon d'en faire part \u00e0 l'Angleterre, non obstant toutes les sollicitations, que i'en auois faites \u00e0 mes correspondens a Paris.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.579\">Je croy, que M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> donnera au public luy mesme ses observations touchant le dernier Eclipse de la Lune. Je ne doubte pas, que vous n'ayez v\u00fb celles de\nMonsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span>, auxquelles M. <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaud</span> trouve a redire, et non pas sans raison, \u00e0 l'avis de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulechem</span>, dans la Bibliotheque du Roy \u00e0 Paris.\n<br/>6 \u03b2</p>\n</div>\n"
+}

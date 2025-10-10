@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-28 (Groot, Hugo de - Courcelles, Etienne de)",
+                "id": "groo001/3596"
+            },
+            {
+                "score": "77%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            },
+            {
+                "score": "77%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/6459"
+            },
+            {
+                "score": "77%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "77%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "77%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "77%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "77%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "77%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "77%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vrayement",
+            "moulin",
+            "gr\u00e2ce",
+            "termes",
+            "dieu",
+            "parle",
+            "servir",
+            "livre",
+            "rendre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Courcelles, Etienne de (1586-1659)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/3596",
+        "extra": {},
+        "date": "1638-05-28",
+        "language": "French"
+    },
+    "pid": "groo001/3596",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.482\">Je vous remercie du livre que m'avez envoy\u00e9 contenant de consid\u00e9rations fort exellentes sur le diff\u00e9rent qui s'est \u00e9meu icy entre les sieurs Amiraus et Testard de l'une, et le sieur <span class=\"rpername\" title=\"Moulin, Pierre du (1568-1658)\">du Moulin</span> de l'autre part.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">J'ay tousiours creu, qu'en quelque chose ils ont raison les uns et les autres, ceux-l\u00e0 recognoissans un d\u00e9sir s\u00e9rieux de Dieu de voir convertis ceux auxquels l'\u00e9vangile est annonc\u00e9, et cestuy-cy, que restant cela il faut aller plus avant, et donner \u00e0 l'homme, \u00e0 qui Dieu donne une telle gr\u00e2ce, la libert\u00e9 de s'en servir ou de ne s'en servir pas.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.564\">Le sieur <span class=\"upername\">de Moulin</span> a raison de dire que les d\u00e9crets vrayement conditionels des l\u00e9gislateurs pr\u00e9supposent quelque pouvoir en ceux auxquelles ils sont proposez, soit que ce pouvoir laysoit dessa et imm\u00e9diament, soit pour le moins qu'ils ayent moyen de l'acqu\u00e9rir, ou de ne l'emp\u00e2cher pas comme parle monsieur <span class=\"rpername\" title=\"Milleti\u00e8re, Th\u00e9ophile Brachet de la (1588-1665)\">de la Mileti\u00e8re</span>, lequel parle bien haut pour la gr\u00e2ce, pour nous rendre humbles, mais toutes fois, quoique soubs de termes foibles, laisse \u00e0 l'homme tant qu'il suffice pour le rendre vrayement inexcusable s'il ne re\u00e7oit ce qui lui est offert.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.483\">Il y a en cette controverce certains termes qui diff\u00e9ront et ont chacun leur consid\u00e9ration qui ne heurtent pas la pi\u00e9t\u00e9. Il y a ausi parmi la doctrine de quelques-uns des exc\u00e8s si grandes que nous sommes obligez de les combattre, si nous volons avoir soing de nostre salut et de celuy de nostre prochain. Je ne doubte nullement que nostre livre, si plusieurs exemplaires viennent jousqu'icy, ne serve \u00e0 esclarcir quelques-uns qui ne seront pas trop pr\u00e9veues par les noms de docteurs, par leur propre honneur, ou pour le moins par une longue accoustumance aux sentimens contraires.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.577\">Je prie Dieu qu'il continue \u00e0 vous d\u00e9partir ces dons pour le bien non pas de sectes, mais du corps de l'\u00e9glise chrestienne.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le Vostre.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">A Paris, 28 du May 1638.</p>\n</div>\n</div>\n"
+}

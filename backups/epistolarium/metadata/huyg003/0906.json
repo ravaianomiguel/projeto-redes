@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0906"
+            },
+            {
+                "score": "62%",
+                "title": "1665-05-18 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1407"
+            },
+            {
+                "score": "60%",
+                "title": "1663-02-19 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1099"
+            },
+            {
+                "score": "53%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "53%",
+                "title": "1661-12 (Fr\u00e9nicle de Bessy, Bernard - Wren, Christopher)",
+                "id": "huyg003/0970"
+            },
+            {
+                "score": "49%",
+                "title": "1661-09-21 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0892"
+            },
+            {
+                "score": "49%",
+                "title": "1661-08-22 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0885"
+            },
+            {
+                "score": "49%",
+                "title": "1658 (Wren, Christopher - Neile, Paule)",
+                "id": "huyg003/0934"
+            },
+            {
+                "score": "49%",
+                "title": "1659-09-28 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0672"
+            },
+            {
+                "score": "48%",
+                "title": "1660-11-28 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/0817"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "diametrum"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0905",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0906",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0906",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.468\">Observatio <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Riccioli</span> annorum 1648, 1649 exhibet diametrum annuli ad diametrum globi, ut 256 ad 143.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.115\"><table>\n<tr>\n<td/>\n<td><span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Divini</span></td>\n<td>1647</td>\n<td>32\u00bc</td>\n<td>-</td>\n<td>14</td>\n<td/>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>1648</td>\n<td>ut 274</td>\n<td>-</td>\n<td>119</td>\n<td/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>14</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>_____</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>1096</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>274</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>_____</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>2628 } 32\u00bc</td>\n<td colspan=\"2\"/>\n<td>3836</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>3836 } 32\u00bc</td>\n<td colspan=\"6\"/>\n</tr>\n<tr>\n<td>1199 } 32\u00bc</td>\n<td colspan=\"6\"/>\n</tr>\n<tr>\n<td>11 } 32\u00bc</td>\n<td colspan=\"6\"/>\n</tr>\n<tr>\n<td/>\n<td><span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolo</span></td>\n<td>1650</td>\n<td>307</td>\n<td>-</td>\n<td>158</td>\n<td/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>14</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>_____</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>1228</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>307</td>\n<td colspan=\"2\"/>\n<td>11332 } 27\u2155</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n<td>4298</td>\n<td colspan=\"2\"/>\n<td>4298 } 27\u2155</td>\n</tr>\n<tr>\n<td colspan=\"6\"/>\n<td>1588 } 27\u2155</td>\n</tr>\n<tr>\n<td colspan=\"6\"/>\n<td>15 } 27\u2155</td>\n</tr>\n</table></p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><table>\n<tr>\n<td><span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Riccioli</span> 1648,49</td>\n<td>25</td>\n<td>14</td>\n</tr>\n<tr>\n<td>Idem 1650</td>\n<td>27\u2155</td>\n<td>14</td>\n</tr>\n<tr>\n<td><span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Divini</span> 1646, 47, 48</td>\n<td>32\u00bc</td>\n<td>14</td>\n</tr>\n</table></p>\n</div>\n"
+}

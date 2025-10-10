@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-09-06 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8644"
+            },
+            {
+                "score": "75%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "75%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "75%",
+                "title": "1643-12-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/6417"
+            },
+            {
+                "score": "75%",
+                "title": "1644-08-18 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6444"
+            },
+            {
+                "score": "74%",
+                "title": "1637-06-14 (Descartes, Ren\u00e9 - Colvius, Andreas)",
+                "id": "desc004/1110"
+            },
+            {
+                "score": "73%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Christiaan)",
+                "id": "huyg003/0249"
+            },
+            {
+                "score": "73%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "73%",
+                "title": "1630-12-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1037"
+            },
+            {
+                "score": "73%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "picot",
+            "paris"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/8644",
+        "extra": {
+            "alt_id": [
+                "AM8-084-644",
+                "AT528",
+                "EJB702"
+            ]
+        },
+        "date": "1648-09-06",
+        "language": "French"
+    },
+    "pid": "desc004/8644",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.284\">A) \u00abM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> passa de Leyde \u00e0 Amsterdam le VI de\nseptembre, d'o\u00f9 l'inqui\u00e9tude du f\u00e2cheux \u00e9tat o\u00f9 il avait\nlaiss\u00e8 la Ville de Paris et le P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, le fit \u00e9crire \u00e0\nM. <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> <span class=\"i\">[en marge: Lettr. MS. \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> du 6 Septemb. 1648],</span>\npour lui demander des nouvelles de l'un et de l'autre, et\npour lui recommander particuli\u00e8rement ce P\u00e8re dont la\nsant\u00e9 lui tenait fort au coeur, quoiqu'il ne juge\u00e2t point, en\npartant, sa maladie absolument mortelle. Trois jours apr\u00e8s,\nil alla se renfermer dans son Egmond en Nord-Hollande,\ncomme dans un port assur\u00e9 contre les temp\u00eates, dont il\navait d\u00e9j\u00e0 vu les pr\u00e9ludes dans son voyage.\u00bb</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.541\">B) \u00ab...Dans la 27<span class=\"sup\">e</span> lettre \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>, dat\u00e9e du 6<span class=\"sup\">e</span> sept.,\nM. D. dit \u00e0 cet ami qu'il a appris de M. <span class=\"rpername\" title=\"Hogelande, Cornelis van (1590-1662)\">d'Hogheland</span> qu'il\nlui avait envoy\u00e9 \u00e0 Paris des lettres de Berlin, qui sont celles\nauxquelles il r\u00e9pond dans cette lettre, et qu'il le prie de les\nlui renvoyer incessamment.\u00bb</p>\n</div>\n"
+}

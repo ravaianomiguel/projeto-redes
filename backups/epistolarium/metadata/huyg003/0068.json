@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0068"
+            },
+            {
+                "score": "85%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "84%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "82%",
+                "title": "1646 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0022"
+            },
+            {
+                "score": "82%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0992"
+            },
+            {
+                "score": "81%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "80%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "80%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "circumferentiam",
+            "spiralem",
+            "circumferentia",
+            "permutando",
+            "circulum",
+            "productam",
+            "circuli",
+            "secet",
+            "recta",
+            "absurdum",
+            "perpendicularis",
+            "ducatur",
+            "totius",
+            "minor",
+            "quum",
+            "major",
+            "extra"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/0068",
+        "extra": {},
+        "date": "1649",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0068",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">[1649].</h4>\n<p lang=\"it\" n=\"p1\" r=\"1.097\">Alia demonstratio prop. 18, <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> de Spiralibus.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.174\">Sit ARO Spiralis primae revolutionis; Circulus primus AOE; AB sit aequalis periferiae dicti circuli et ex B per O ducta sit recta linea; dico hanc contingere spiralem\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill68.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill68.gif\"/></div>\nin puncto O termino spirae. Si enim non tangit secabit eam vel intra vel extra circulum. secet primo eam recta BLO intra circulum in L: ducatur radius AF et cadat LH perpendicularis in AO. FL est ad FA vel OA ut circumferentia OF ad circumferentiam totius circuli quae est BA, ergo permutando etiam FL ad circumferentiam FO ut OA ad AB vel OH ad HL, quod est absurdum, quum OH sit major FL et HL minor circumferenti\u00e2 FO. Secet nunc spiralem productam, recta BOG extra circulum in G: ducatur iterum ex centro AG et sit GC perpendicularis in AO productam: GQ est ad QA vel OA ut circumferentia QO ad circumferentiam totius circuli AB, ergo et permutando GQ ad circumferentiam QO ut AO ad AB, sive ut CO ad CG, quod est absurdum; quum GQ major sit CO, et circumferentia QO minor rect\u00e2 CG. Sequitur igitur BO rectam, spiralem tangere.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "garde",
+            "cabinet",
+            "precedente",
+            "description",
+            "doute",
+            "hier"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-07-06 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1129"
+            },
+            {
+                "score": "85%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "83%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "83%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "82%",
+                "title": "1669-02-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1710"
+            },
+            {
+                "score": "82%",
+                "title": "1663-06-15 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1121"
+            },
+            {
+                "score": "82%",
+                "title": "1672-02-19 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1867"
+            },
+            {
+                "score": "82%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "82%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-07-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1129",
+        "language": "French"
+    },
+    "pid": "huyg003/1129",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres ce 6 Jullet 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.367\">Voicy la lettre pour <span class=\"rpername\" title=\"Vliet, Johannes van (1622-1666)\">Janus Vlitius</span> que je promis par ma precedente. Il me mande qu'il a envoi\u00e8 chez nous un exemplaire de son livre nouueau, qui est le Prodromus de sa description de Breda. S'il se presente quelque occasion pour le faire tenir icy ou a Paris, quand nous y serons vous me ferez plaisir de l'envoier. Il se plaint de ceux du Conseil du Prince de ce qu'ils s'opposent a l'Edition de la dite description, sur quoy je luy conseille de s'adresser au frere <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span>.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.495\">Je n'ay rien a vous mander depuis ma precedente mais j'attens que vous m'escriviez des nouuelles de la Haije. Il n'y auoit rien de vostre part la semaine pass\u00e9e ce qui me fait croire que vous estes demeur\u00e8 a <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Zulichem</span> plus long temps que vous ne faisiez estat dans vostre derniere. Hier il y avoit grande joie a la cour par l'arrivee d'un Expres du <span class=\"upername\">Roy de Portugal</span> qui confirma la defaite des Espagnols des quels il n'y en auroit que 2000 d'eschappez, avec la perte de tout le canon. Je ne doute pas qu'on n'ait desia toutes les particularitez chez nous de cette deroute.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.293\">Nous vismes hier une teste de <span class=\"upername\">Cromwel</span>, moul\u00e9e sur la siene propre apres sa mort, et peinte de couleurs avec des yeux de verre fort bien faits, de sorte qu'il semble qu'on le voit tout vivant.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.527\">Elle a est\u00e8 cydevant avec la figure de tout son corps dans <span class=\"upername\">la Chapelle</span> de Westminster, comme celles de plusieurs roys et reines, que sans doute vous aurez vues dans des quesses de bois, ou ils sont dans leurs propres habits, tout debout. Celuy qui garde le Cabinet du Roy, garde aussi maintenant cette belle relique et nous l'a fait veoir. La Lune que Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> a eboch\u00e9e se garde aussi dans ce cabinet et est fort plaisante a veoir avec toutes ses taches et petites vallees rondes.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.368\">Mandez moy je vous prie comment se porte la dame <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershil</span> et si elle\nn'accouchera pas bientost, car il y a longtemps que je n'en ay ouy parler. Je voudrois bien scavoir aussi si madamoiselle <span class=\"upername\">Tuytie</span> ne peut pas marcher encore et 2 ou 4 des difficiles mots qu'elle scait dire.</p>\n</div>\n"
+}

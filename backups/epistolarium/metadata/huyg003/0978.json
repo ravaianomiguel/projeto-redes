@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "quadrant",
+            "horologe",
+            "jour",
+            "equation",
+            "tard",
+            "table",
+            "secondes",
+            "minutes",
+            "difference",
+            "avantage",
+            "dernier",
+            "servir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0978"
+            },
+            {
+                "score": "72%",
+                "title": "1669 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1766"
+            },
+            {
+                "score": "72%",
+                "title": "1660-02-26 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0721"
+            },
+            {
+                "score": "71%",
+                "title": "1665-01-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1311"
+            },
+            {
+                "score": "70%",
+                "title": "1665-02-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1326"
+            },
+            {
+                "score": "70%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "69%",
+                "title": "1662-03-08 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0989"
+            },
+            {
+                "score": "69%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "68%",
+                "title": "1658-11-29 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0550"
+            },
+            {
+                "score": "68%",
+                "title": "1664-12-05 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1280"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662",
+        "extraFields": [],
+        "appendixOf": "huyg003/0977",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0978",
+        "language": "French"
+    },
+    "pid": "huyg003/0978",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.124\">Methode de se servir de la Table suivante.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.411\">Pour se servir de cette Table il faut veoir combien de minutes et secondes il y a marquees au jour que l'horologe aura est\u00e8 ajustee avec le soleil ou heure du quadrant, et aussi combien il y en a au jour que l'on veut scavoir leur difference. Et s'il y a d'avantage au premier jour qu'\u00e0 l'autre, il sera plus tard a l'horologe qu'au quadrant, mais s'il y a d'avantage au dernier jour il sera plus tard au quadrant qu'a l'horologe, et ce d'autant de minutes et secondes que sera la difference entre les deux dites equations. Par exemple, ayant ajust\u00e8 l'horologe avec le quadrant le 5<span class=\"sup\">e</span>. Mars, au quel jour la Table donne pour equation 3\u2032, 11\u2033, et voulant s\u00e7avoir combien il s'en faudra de l'un \u00e0 l'autre le 18 Octobre, ou l'equation est 30\u2032, 45\u2033; vous osterez la moindre equation de la plus grande ainsi</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><table>\n<tr>\n<td>30\u2032.</td>\n<td>45\u2033</td></tr>\n<tr>\n<td>3.</td>\n<td>11</td></tr>\n<tr>\n<td colspan=\"2\">_____</td></tr>\n<tr>\n<td>27.</td>\n<td>34</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.402\">Restent 27\u2032. 34\u2033 desquelles il sera plus tard au quadrant qu'a l'horologe, parce que l'equation du dernier jour excede celle du premier.</p>\n</div>\n"
+}

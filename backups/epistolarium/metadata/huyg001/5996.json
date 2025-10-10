@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-13 (Sauzin, Christophe - Huygens, Constantijn)",
+                "id": "huyg001/5996"
+            },
+            {
+                "score": "45%",
+                "title": "1663 (Graaf, Abraham de - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0029"
+            },
+            {
+                "score": "42%",
+                "title": "1701-08-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0228"
+            },
+            {
+                "score": "42%",
+                "title": "1682-04-25 (Droomers, Joannes - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0074"
+            },
+            {
+                "score": "42%",
+                "title": "1704-03-21 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0248"
+            },
+            {
+                "score": "42%",
+                "title": "1665-02-19 (Veen, Jacob van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0034"
+            },
+            {
+                "score": "41%",
+                "title": "1705-03-27 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0257"
+            },
+            {
+                "score": "41%",
+                "title": "1699-06-23 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0201"
+            },
+            {
+                "score": "41%",
+                "title": "1641-04 (Duarte, Jacques - Huygens, Constantijn)",
+                "id": "huyg001/2691"
+            },
+            {
+                "score": "41%",
+                "title": "1677 (Nierop, Dirck Rembrantsz van - Graaf, Abraham de)",
+                "id": "nier005/0058"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Christophe (fl. 1662)",
+        "pid": "huyg001/5996",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5996",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.346\">Mijn oom heeft mij de lasterpraatjes meegedeeld, die men u aangaande mij verteld heeft.\nIk verzeker u, dat daarvan geen woord waar is.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 13<span class=\"sup\">e</span> Decembre 1662.</p>\n</div>\n</div>\n"
+}

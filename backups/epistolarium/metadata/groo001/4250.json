@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-13 (Groot, Hugo de - Jaski, Israel)",
+                "id": "groo001/4250"
+            },
+            {
+                "score": "90%",
+                "title": "1639-03-19 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4024"
+            },
+            {
+                "score": "90%",
+                "title": "1640-01-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4469"
+            },
+            {
+                "score": "90%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "90%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "90%",
+                "title": "1639-08-13 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4249"
+            },
+            {
+                "score": "90%",
+                "title": "1639-01-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3910"
+            },
+            {
+                "score": "90%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "90%",
+                "title": "1638-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3700"
+            },
+            {
+                "score": "90%",
+                "title": "1639-08-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4258"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "legatio",
+            "spes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Jaski, Israel (1573-1642)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Gdansk (pl)",
+        "pid": "groo001/4250",
+        "extra": {},
+        "date": "1639-08-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/4250",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.084\">Quam de facili mutantur res humanae! <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">Dux Vinariensis</span>, prope dixerim ad exemplum ejus, quod olim de Cleomede Astypalaeo, deinde de Philopaemeno, postremo de Bruto et Cassio dictum fuit, ultimus Germanorum, in ipso conatu rerum maximarum obiit corrupitque spes nostras.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.261\">Augusta Taurinorum nuper exemta obsidio nunc in potestate est principum duorum Sabaudici sanguinis; an vero Hispanorum dicam, nescio. Arx defenditur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.054\">Galli ad Theodonis villam male a <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Piccolominaeo</span> habiti a spe capiendi Mousoni eundem depulere. Cepere Hesdinum frustra eodem impedire conante, nunc et Ivoium brevi, ut speratur, capturi et Mommedium et ea Lotharingiae oppida, quae in transitu coeperat <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Piccolominaeus</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.243\">\u03a4\u03b5\u03bb\u1ff6\u03bd\u03b1\u03b9 \u03f0\u03b1\u1f76 \u1f01\u03bc\u03b1\u03c1\u03c4\u03c9\u03bb\u03bf\u1f76 turbant orbem christianum. Vobis quomodo legatio successura sit, item Batavis, desideramus scire.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.207\">Colloquia illa repetita regis vestri et electoris <span class=\"rpername\" title=\"Brandenburg, Georg Wilhelm von (1595-1640)\">Brandenburgici</span> Suediam et Pomeraniam tenentibus non possunt non esse suspecta. Legatio Polonica,\nquantum fert conjectura, irrita non erit. Cum <span class=\"rpername\" title=\"Kurz, Ferdinand Sigmund (1592-1659)\">Curtio</span> abiit spes pacis, quam tamen reducere Deus potest et ut velit, orandus est, ne <span class=\"rpername\" title=\"Murad IV, sultan of Ottoman Empire (1612-1640)\">Turca</span> Venetis primum, deinde Italiae imminens discordias nostras rideat inque iis suum reperiat negotium.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.044\">Vale, vir nobilissime, meque veteris amicitiae semper memorem crede.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.384\">Nobilitatis vestrae addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Lutetiae, XIII Augusti MDCXXXIX.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.697\"><span class=\"i\">Adres:</span> A monsieur monsieur <span class=\"upername\">Jasky</span> \u00e0 Dantzig.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-12-02 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3368"
+            },
+            {
+                "score": "81%",
+                "title": "1639-02-17 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3978"
+            },
+            {
+                "score": "80%",
+                "title": "1639-02-24 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3988"
+            },
+            {
+                "score": "79%",
+                "title": "1639-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4451"
+            },
+            {
+                "score": "79%",
+                "title": "1641-02-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5068"
+            },
+            {
+                "score": "79%",
+                "title": "1639-12-01 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4399"
+            },
+            {
+                "score": "78%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "78%",
+                "title": "1636-08-30 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/2736"
+            },
+            {
+                "score": "78%",
+                "title": "1636-03-28 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/2530"
+            },
+            {
+                "score": "78%",
+                "title": "1637-07-23 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3175"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dereschef",
+            "surtout",
+            "chancelier",
+            "ans",
+            "france"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3368",
+        "extra": {},
+        "date": "1637-12-02",
+        "language": "French"
+    },
+    "pid": "groo001/3368",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.300\">En suitte de ma pr\u00e9c\u00e9dante ie vous envoye icy la duplicate \u00e0 mons.<span class=\"sup\">r</span> le gran chancelier, ayant par cy-devant respondu \u00e0 toutes vos lettres dont la derni\u00e8re estoit du 9/19 de 8bre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.281\">La di\u00e8te de Baden continue encor \u00e0 cause des pensions de Suisses qui en traittent avec l'ambassadeur de France Melian qui t\u00e2che de les contenter surtout pour le payement de 4 r\u00e9giments lev\u00e9s il y a plus de deux ans pour la France.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.289\">De monsieur <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Muller</span> ie n'ay point encor des nouvelles encor que ie luy aye escrit deux fois et m'en estonne bien, et peut bien de l\u00e0 conjecturer que les gens font leur propre affaire sans se soucier des autres qui servent aussy bien qu'eux, car s'il eust voulu faire quelque chose pour moy en partant de Su\u00e8de, come il me l'avoit promis, il auroit bien dispos\u00e9 le gran chancelier \u00e0 quelque subvention p\u00e9cuniaire pour moy qui en trois ans continuant ma charge avec beaucoup de despence n'ay point receu que mille dalers. I'attendray la responce \u00e0 celle-cy par laquelle ie sollicite dereschef mes payements, et cependant demeure en bien grandes perplexit\u00e9s pour mes deubtes, surtout en ce temps o\u00f9 ma femme fera dereschef ses couch\u00e9es vers le Nouel.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.711\">Je vous baise les mains et demeure passion\u00e9ment, monsieur,\n<br/>Vostre serviteur tr\u00e8s humble\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.148\">De Zurig, ce 22 de 9bre st. v. 1637.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"de\" n=\"p7\" r=\"1.097\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 22 Nov. 1637 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.306\"><span class=\"i\">Boven aan de brief:</span> Rec. 22 dec. 1637.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.329\"><span class=\"i\">en:</span> Apr\u00e8s ma response faict le mesme jour sur la pr\u00e9c\u00e9dente.</p>\n</div>\n"
+}

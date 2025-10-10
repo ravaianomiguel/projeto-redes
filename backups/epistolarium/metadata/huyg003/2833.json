@@ -1,0 +1,98 @@
+{
+    "keywords": {
+        "words": [
+            "rouleau",
+            "aire",
+            "stile",
+            "enveloppe",
+            "pointe",
+            "rouleaux",
+            "abscisse",
+            "bdc",
+            "corde",
+            "tangente",
+            "fig",
+            "voile",
+            "courbe",
+            "attirera",
+            "necessit\u00e8",
+            "diametre",
+            "aaxx",
+            "double",
+            "bernoulli",
+            "gregori"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-11-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2833"
+            },
+            {
+                "score": "83%",
+                "title": "1693-11-25 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2838"
+            },
+            {
+                "score": "82%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "81%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "80%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "80%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "80%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            },
+            {
+                "score": "79%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "79%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "79%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-11-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2834",
+            "huyg003/2835"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Oucques (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2833",
+        "language": "French"
+    },
+    "pid": "huyg003/2833",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span> au <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">5 Nov. 1693.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.398\">Devant que de respondre \u00e0 celle que je viens de recevoir de vostre part, je suppleeray icy ce que je devois dire sur 2 articles de votre precedente. L'un estoit touchant la necessit\u00e8 d'une seconde series pour les quadratures, outre celle que vous avez commune avec Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span>, laquelle equivalence je n'ay pas encore assez examin\u00e9e. J'avois donc dit que je ne vois pas la necessit\u00e8 de cette seconde series, dont vous jugerez apres avoir consider\u00e8 ce qui s'ensuit. Vous scavez, Mr. sans doute la maniere de trouver l'equation d'une courbe lors que sa quadrature est donn\u00e9e. Par exemple quand l'aire d'une courbe est <span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>, <span class=\"i\">x</span> estant l'abscisse, <span class=\"i\">a</span> une ligne donn\u00e9e. On en trouve l'equation <span class=\"i\">aaxx</span> \u221e <span class=\"i\">aayy</span>-<span class=\"i\">xxyy</span>, o\u00f9\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill180.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill180.gif\"/>\n</div> <span class=\"i\">y</span> est l'appliqu\u00e9e. De mesme quand l'aire est donn\u00e9e <span class=\"i\">aa</span>-<span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>, l'on trouve la mesme equation de courbe <span class=\"i\">aaxx</span> \u221e <span class=\"i\">aayy</span>-<span class=\"i\">xxyy</span>. Donc si cette equation de courbe est donn\u00e9e, je trouveray par la seule premiere suite de Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span>, son aire <span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>, sans avoir besoin de la seconde suite qui avec la premiere feroit trouver l'aire <span class=\"i\">aa</span>-<span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>. Il y a seulement \u00e0 remarquer que l'aire <span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span> sera l'espace infini des appliqu\u00e9es sur <span class=\"i\">a</span>-<span class=\"i\">x</span>, et que l'aire <span class=\"i\">aa</span>-<span class=\"i\">a</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span> sera l'espace des appliquees sur <span class=\"i\">x</span>,\nmais cette derniere se peut encore trouver sans considerer la 2.<span class=\"sup\">de</span> suite, parce qu'on voit qu'en posant dans la premiere <span class=\"i\">x</span> \u221e 0, l'aire devient \u221e <span class=\"i\">aa</span>, qui est quantit\u00e9 connue qui resulteroit de la 2.<span class=\"sup\">de</span> suite. Et cela arrive tousjours ainsi.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.313\">Le second article estoit la description des courbes de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Jo. Bernoulli</span>. Je me sers pour la faire de cordes et de rouleaux. Ainsi si on veut decrire la courbe AC [Fig. 2] dont les tangentes CD soi[en]t double[s] des abscisses DA, il faut que la corde DBEFBDC soit envelopp\u00e9e sur le rouleau EF tournant sur son centre fixe, alors en menant le stile D, o\u00f9 elle est attach\u00e9e, le long de la regle BA, de D\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill181.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill181.gif\"/>\n</div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill182.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill182.gif\"/>\n</div> vers A, elle attirera la pointe C, qui decrira la courbe requise CA; laquelle pointe on peut tenir perpendiculaire sur le plan horizontal par cette invention d'equilibre, [Fig. 3] ou les 2 poids egaux G, H, sont attachez \u00e0 la double equerre GKLH et pendent plus bas aux costez du plan horizontal que n'est la pointe C.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.366\">Dans ce cas la description est la plus simple. Dans les autres quand la tangente est plus grande que l'abscisse, il faut un double rouleau ou bien deux rouleaux attachez l'un sur l'autre, et qui tournent ensemble sur un mesme axe, comme dans cette autre figure, et il faut que le sil attach\u00e9 au stile D aille envelopper le rouleau\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill183.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill183.gif\"/>\n</div> E, et qu'un autre sil, qui enveloppe le rouleau F du sens contraire passe par BDC, qui attirera la pointe C pendant qu'on mene le stile D vers A. Et si l'on veut que la raison de la tangente \u00e0 l'abscisse soit comme <span class=\"i\">b</span> \u00e0 <span class=\"i\">c</span>, il faut que le diametre du rouleau F qui tire soit au diametre de l'autre E, qui est tir\u00e9, comme <span class=\"i\">b</span>-<span class=\"i\">c</span> \u00e0 <span class=\"i\">c</span>. Ainsi, si CD doit estre triple de AD, le rouleau F doit avoir le diametre double du rouleau E.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.404\">Lors que la tangente doit estre moindre que l'abscisse, c'est-\u00e0-dire <span class=\"i\">b</span> moindre que <span class=\"i\">c</span>, il y a un peu plus de fa\u00e7on, par ce qu'il faut tracer \u00e0 part les deux parties CA termin\u00e9e et CQ infinie [Fig. 5]. Pour descrire CA il faut que la corde qui vient du stile D, auquel elle est attach\u00e9e, enveloppe le rouleau E, et qu'une autre corde enveloppe du mesme sens l'autre rouleau F, et qu'elle aille par BDC, et tire la pointe C pendant qu'on menera le stile D vers A. Et la proportion du diametre\nde E \u00e0 celui de F doit estre comme <span class=\"i\">c</span> \u00e0 <span class=\"i\">c</span>-<span class=\"i\">b</span>. Mais pour la partie CQ, il faut placer le rouleau compos\u00e9 de l'autre cost\u00e9 de A, et faire que la corde qui vient du\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill184.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill184.gif\"/>\n</div> stile D enveloppe le moindre rouleau F; et que l'autre corde qui du mesme sens enveloppe le rouleau E, aille par BDC pour tirer la pointe C, pendant qu'on \u00e9loigne le stile D de A. Mais il faut pour cela qu'on empesche le mouvement ais\u00e9\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill185.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill185.gif\"/>\n</div> des rouleaux comme par un poids H, autrement la corde EDC se relacheroit.\nLa raison des diametres de E et F doit estre icy comme <span class=\"i\">b</span>+<span class=\"i\">c</span> \u00e0 <span class=\"i\">c</span>, de sorte qu'elle est autre que pour la partie CA et le mesme rouleau compos\u00e9 ne scauroit servir. Si on veut que la tangente CD fasse la moiti\u00e8 de l'abcisse, les diametres des rouleaux pour AC seront comme 2 \u00e0 1, mais pour CQ ils seront comme 3 a 2. Vous trouverez bien aisement les raisons de tout cecy par un petit calcul. Je ne me suis arrest\u00e8 que trop longtemps a ces petites speculations. J'adjouteray seulement que le point C, o\u00f9 commencent les parties CA, CQ est celuy du quel estant men\u00e8 la tangente CD, et la perp. CL a l'asymptote, la raison de CD a DL est comme de <span class=\"i\">c</span> \u00e0 <span class=\"i\">b</span>, ce qui se peut aussi montrer aisement par le calcul, et je l'avois remarqu\u00e8 sans cette aide et devant que d'avoir resolu le probleme. On peut par la maniere de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilli</span> descrire toute la partie CA, parce que le fil CD va en s'accourcissant mais rien de l'autre CQ, parce que ce fil devroit s'allonger.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.579\">Je viens, Mons.<span class=\"sup\">r</span>, \u00e0 vostre lettre, o\u00f9 je vois que vous avez fort bien demesl\u00e8 l'origine de la construction des caustiques qui est dans les Acta; mais ces lignes a peine meritent elles que vous prissiez cette peine, quel que beaut\u00e8 ou utilit\u00e8 qu'y veuillent trouver Mons. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">Tchirnhaus</span> et Ja. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.325\">Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> n'a donc pas mieux reussi dans sa science generale des lignes courbes que dans sa critique, qu'il publia cy-devant contre ma Theorie du centre d'agitation. Il faut avouer que la geometrie n'est pas faite pour toute sorte d'esprits.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.560\">J'avois promis de vous dire mon sentiment touchant le livre de la manoeuvre des vaisseaux. Vous allez l'apprendre par l'imprim\u00e8 cy-joint, qui est une feuille de nos Journaux. Celui, qui les compose, m'aiant prest\u00e8 ce livre, m'avoit pri\u00e8 de luy donner par ecrit cette Remarque et j'ay bien voulu qu'elle fust publique puis qu'il importoit de refuter une fausse Theorie qu'on propose pour instruire les Pilotes. Je m'estonne que tant de personnes scavantes l'aient pu trouver bonne.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.518\">Il y avoit quelques points dans mes lettres precedentes aux quels j'avois souhait\u00e8 vostre reponse, mais ce sera \u00e0 vostre loisir. Pour \u00e0 cette heure je demande seulement qu'il vous plaise de me faire response au plus tost sur ce que je vais vous demander touchant la recherche de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Jo. Bernoulli</span>, sur la figure de la voile, car vous m'avez fait scavoir que vous aviez confer\u00e8 la dessus avec luy. Je voudrois donc scavoir s'il pretend qu'une voile faite de parallelogrammes egaux et inflexibles (que je represente icy par des lignes droites) A, B, C, D, E, F, G, H\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill186.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill186.gif\"/></div>\nestant etendue par le vent se tiendrait courb\u00e9e, de mesme que feroit une telle chaine par son poids, puisqu'il assume que la chaine et la voile font la mesme courbure. Il me semble qu'il doit affirmer cela, parce qu'il me semble impossible autrement de rien penetrer dans cette affaire. Cependant je puis\ndemontrer\nque cela n'est pas ainsi. Le Professeur a avanc\u00e9 de grandes absurditez touchant cette tension de la voile, lesquelles j'ay envie de refuter en mesme temps. Je suis avec respect, etc.</p>\n</div>\n"
+}

@@ -1,0 +1,91 @@
+{
+    "keywords": {
+        "words": [
+            "motjbus",
+            "canones",
+            "libri",
+            "lunae",
+            "solis",
+            "planetarum",
+            "euclidis",
+            "scholijs",
+            "libri",
+            "theorja",
+            "scholiis",
+            "elementorum",
+            "tractatus",
+            "astronomicis",
+            "commentarijs",
+            "canones"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664 (Cassagnes, Jacques - Huygens, Christiaan)",
+                "id": "huyg003/1300"
+            },
+            {
+                "score": "44%",
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/4234"
+            },
+            {
+                "score": "43%",
+                "title": "1630-08-05 (Barlaeus, Caspar - Aitzema, Foppe van)",
+                "id": "barl001/0147"
+            },
+            {
+                "score": "43%",
+                "title": "1620-04-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0601"
+            },
+            {
+                "score": "42%",
+                "title": "1642-08-07 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XII"
+            },
+            {
+                "score": "42%",
+                "title": "1659-06-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0628"
+            },
+            {
+                "score": "42%",
+                "title": "1656-07-21 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0316"
+            },
+            {
+                "score": "42%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "42%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            },
+            {
+                "score": "41%",
+                "title": "1653-12-16 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0171"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Cassagnes, Jacques (1636-1679)",
+        "pid": "huyg003/1300",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1300",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"fr\">Livres de Mathematique Manuscripts en la bibliotheque Royale a Paris.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.185\">Mercurij Trimegistj mathematica ad Hammonem Aegiptjum. n<span class=\"sup\">o</span>.</p>\n<p lang=\"it\" n=\"p2\" r=\"1.343\">Iatromathematica uarja. n<span class=\"sup\">o</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.086\"><span class=\"upername\">Julianus</span> de constjtutjonibus planetarum. n<span class=\"sup\">o</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.033\"><span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> de Sphaera, de Cylindro, de Circuli mensura.</p>\n<div class=\"poem\" lang=\"nl\">\n<span class=\"i\">\u03c0\u03b5\u03c1\u1f77 \u03f0\u03c9\u03bd\u03bf\u03b9\u03b4\u03b5\u03c9\u03bd \u03f0\u03b1\u03b9 \u03c3\u03d5\u03b1\u03b9\u03c1\u03bf\u03b4\u03c9\u03bd \u03c0\u03b5\u03c1 \u03b5\u03bb\u03b9\u03f0\u03c9\u03bd.</span><br/>\n<span class=\"i\">\u03c0\u03b5\u03c1\u1f77 \u03b5\u03c0\u03b9\u03c0\u03b5\u03b4\u03c9\u03bd \u1f30\u03c3\u03bf\u03c1\u03c1\u03bf\u03c0\u03b9\u03f0\u03c9\u03bd \u03b2\u03b9\u03b2\u03bb\u03b9\u03b1 \u03b4\u03c5\u1f79.</span><br/>\n<span class=\"i\">\u03c8\u03b1\u03bc\u03bc\u1f77\u03c4\u03b7\u03c2 \u03c4\u03b5\u03c4\u03c1\u03b1\u03b3\u03c9\u03bd\u03b9\u03c3\u03bc\u03bf\u03c2 \u03c0\u03b1\u03c1\u03b1\u03b2\u03bf\u03bb\u1fc6\u03c2.</span><br/>\nEuthochij Ascalonitae in I. et II. <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> de Sphaera et Cylindro.<br/>\n</div>\n<p lang=\"en\" n=\"p5\" r=\"1.226\">Theonis Smyrnaei mathematica ad Platonem.</p>\n\n<p lang=\"?\" n=\"p6\" r=\"1.010\"><span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolemaei</span> magna Syntaxis libri XIV.</p>\n<p lang=\"it\" n=\"p7\" r=\"1.090\">Ptolomaei magna Syntaxis libri XIIII.</p>\n<div class=\"poem\" lang=\"?\">\nAstrologica uaria.<br/>\n<span class=\"i\">\u03d5\u03b1\u03c3\u03b5\u03b9\u03c2 \u1f00\u03c0\u03bb\u03b1\u03bd\u03c9\u03bd \u1f10\u03c0\u03b9\u03c3\u03b7\u03bc\u03b1\u03c3\u1f77\u03c9\u03bd.</span><br/>\n<span class=\"i\">\u03c0\u03b5\u03c1\u1f76 \u03f0\u03c1\u03b9\u03c4\u03b7\u03c1\u1f77\u2649 \u03f0\u03b1\u1f77 \u03b7\u03b3\u03b5\u03bc\u03bf\u03bd\u1f77\u03f0</span>\u2649.<br/>\nTheonis Alexandrini in I. et II. magnae Sytanxeos.<br/>\nSphericorum libri III.<br/>\nAutolicy de Sphaerae motu.<br/>\n<span class=\"i\">\u03c4\u03b1 \u03c0\u03c1\u1f78 \u03c4\u1ff6\u03bd \u03b5\u03c5\u03f0\u03bb\u03b9\u03b4\u03b5\u03b9\u03b4<span class=\"figure\"><img alt=\"[huyg003oeuv05fi03.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv05fi03.gif\"/></span> \u1f40\u03c0\u03c4\u03b9\u03f0\u1ff6\u03bd.</span><br/>\n</div>\n<p lang=\"?\" n=\"p8\" r=\"1.000\"><span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> opera.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.176\">Eutocis <span class=\"upername\">Ascalonita</span> in <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedem</span>.</p>\n<p lang=\"en\" n=\"p10\" r=\"1.149\">Theonis Alexandrini in <span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolemaei</span> magnam Syntaxin.</p>\n<div class=\"poem\" lang=\"?\">\nIncertj Isagoge in magnam Syntaxin Ptolomaei.<br/>\n</div>\n<p lang=\"la\" n=\"p11\" r=\"1.475\"><span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> geometricorum libri XII. cum Scholiis jncerti.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.019\">Alia item geometrica <span class=\"i\">\u1f00\u03bd\u03b5\u03c0\u1f77\u03b3\u03c1\u03b1\u03d5\u03b1.</span></p>\n<div class=\"poem\" lang=\"it\">\nData <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> marini Scholia.<br/>\nScholia incertj in <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> elementa.<br/>\n<span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> optjca. et Catoptrica.<br/>\n<span class=\"upername\">Hypsicles</span> anaphorius.<br/>\n<span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarchi</span> de magnitudine et distantia.<br/>\n<span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> phaenomena.<br/>\n</div>\n<p lang=\"la\" n=\"p13\" r=\"1.164\">Astronomica de Indicis stellarum ex <span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolomaeo</span>.</p>\n<div class=\"poem\" lang=\"?\">\nValentis <span class=\"i\">\u03c0\u03b5\u03c1\u1f76 \u03b5\u03c0\u03b5\u03bd\u03b2\u03b1\u03c3\u03b5\u03c9\u03c2 \u03c4\u03c9\u03bd \u03b1\u03c3\u03c4\u1f73\u03c1\u03c9\u03bd.</span><br/>\n</div>\n<p lang=\"la\" n=\"p14\" r=\"1.112\">Cleomedis libri II de metheoris. cum Scholiis.</p>\n<p lang=\"it\" n=\"p15\" r=\"1.152\">Appollonij mathematjci apostelmata.</p>\n<p lang=\"?\" n=\"p16\" r=\"1.030\">{ Cleomedis spherica.</p>\n<p lang=\"?\" n=\"p17\" r=\"1.041\">{ Ex Mercurio Trimegisto de XII signis et VII planetis.</p>\n<p lang=\"?\" n=\"p18\" r=\"1.020\">{ Ptolomej carpus.</p>\n<p lang=\"fr\" n=\"p19\" r=\"1.152\">{ Canones Solis et Lunae.</p>\n<p lang=\"la\" n=\"p20\" r=\"1.223\">Hi tractatus continentur in libro cui titulus est</p>\n<div class=\"poem\" lang=\"la\">\n<span class=\"upername\">Djoscorides</span> lexicon medicum.<br/>\n</div>\n<p lang=\"?\" n=\"p21\" r=\"1.006\">Liber astronomicus. Sphaera Indjca et Persjca.</p>\n<p lang=\"?\" n=\"p22\" r=\"1.022\"><span class=\"upername\">Sextus Empiricus</span> aduersus mathematicos III.</p>\n<p lang=\"it\" n=\"p23\" r=\"1.264\">Pachimerae de IIII mathematica, arithmetica, musica, geometrja, astronomja.</p>\n\n<p lang=\"la\" n=\"p24\" r=\"1.062\">Theonis Alexandrini in Canones Ptolomei cum tabulis astronomicis.</p>\n<p lang=\"it\" n=\"p25\" r=\"1.163\">Excerpta ex Ptolomaei Syntaxi.</p>\n<p lang=\"la\" n=\"p26\" r=\"1.058\"><span class=\"upername\">Dionisius</span> de Situ Orbis cum commentariis <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachij</span>.</p>\n<p lang=\"it\" n=\"p27\" r=\"1.111\">Astrologica ex Juljano, Dorotheo, et alijs.</p>\n\n<p lang=\"la\" n=\"p28\" r=\"1.530\"><span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> Elementorum libri XIII. cum Scholijs.</p>\n<p lang=\"?\" n=\"p29\" r=\"1.038\">Henrici Selderi tabulae astronomjcae.</p>\n\n<p lang=\"?\" n=\"p30\" r=\"1.000\"><span class=\"upername\">Theodosij</span> Sphaerjca.</p>\n<div class=\"poem\" lang=\"fr\">\nAutolyci de Sphaerae motu.<br/>\n<span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> optjca, phaenomena.<br/>\n<span class=\"upername\">Theodosij</span> <span class=\"i\">\u03c0\u03b5\u03c1\u1f76 \u03bf\u1f30\u03f0\u1f7b\u03c3\u03b5\u03c9\u03bd</span> de noctibus & diebus libri II.<br/>\n<span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarchus</span> de magnitudine et distantia Solis et lunae.<br/>\n<span class=\"upername\">Autolycus</span> de ortu et occasu libri II.<br/>\n<span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclydis</span> data. Senenus de Conisectjone.<br/>\nProcli astronomjcae hypotheses.<br/>\n</div>\n<p lang=\"la\" n=\"p31\" r=\"1.725\">Albumazaris introductorium majus.</p>\n<div class=\"poem\" lang=\"?\">\nLiber reuolutjonum.<br/>\nde Cometis. in Ptolomaej Tetrabiblion.<br/>\nStephani de messana Flores de Secretis astrologicis Hermetis.<br/>\nGuidonis Bonafors astronomica.<br/>\nAstronomicon Incertj.<br/>\n</div>\n<p lang=\"la\" n=\"p32\" r=\"1.424\"><span class=\"upername\">Theodosij</span> Sphaerjcorum libri III.</p>\n\n<p lang=\"?\" n=\"p33\" r=\"1.029\">Tractatus de Sphera materjalj</p>\n<div class=\"poem\" lang=\"la\">\nJoannis Anglici quadrans.<br/>\nCompotus astronomjcus.<br/>\nde Assignatione circulorum magnorum.<br/>\n</div>\n<p lang=\"nl\" n=\"p34\" r=\"1.094\"><span class=\"upername\">Proclus</span> in <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> Elementa.</p>\n<p lang=\"la\" n=\"p35\" r=\"1.070\"><span class=\"upername\">Proclus</span> in <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> Elementa cum Scholijs.</p>\n<p lang=\"la\" n=\"p36\" r=\"1.114\"><span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> uarja cum Eutochij commentarijs.</p>\n\n<p lang=\"?\" n=\"p37\" r=\"1.041\">Astrologica uaria ex Rhetorio, Deucalione et alijs capitjbus LXVI.</p>\n\n<p lang=\"la\" n=\"p38\" r=\"1.185\">Tractatus Sphaerae secundum Adalonum et Theorja planetarum. Practjca Astrolabij. tractatus de sphaera, canones de aequatjone planetarum.</p>\n<p lang=\"la\" n=\"p39\" r=\"1.297\">Theorja distantjarum omnjum sphaerarum a terra.</p>\n\n<p lang=\"?\" n=\"p40\" r=\"1.030\">Astrologica arabjco sermone hebrajcis litteris.</p>\n<p lang=\"la\" n=\"p41\" r=\"1.421\"><span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> libri XV elementorum ex arabjco in latinum, per Adelardum gothum Bathoniensem cum commentarijs <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Campanj</span> nauarriensis.</p>\n\n<p lang=\"la\" n=\"p42\" r=\"1.095\">Algorismus, computus ecclesjastjcus.</p>\n<div class=\"poem\" lang=\"fr\">\nTractatus de Sphaera.<br/>\nIo. <span class=\"upername\">de Sacrobosco</span> de composjtione quadrantjs.<br/>\nCampanus de quadrante composjto.<br/>\n</div>\n<p lang=\"la\" n=\"p43\" r=\"1.112\">Cycli Lunares. Selenedromium.</p>\n<p lang=\"en\" n=\"p44\" r=\"1.069\">Tabulae astronomjcae.</p>\n<p lang=\"la\" n=\"p45\" r=\"1.102\">Cl. Ptolomaej Tetrabiblios.</p>\n<div class=\"poem\" lang=\"la\">\nuariorum astrologorum apotelesmata.<br/>\n</div>\n<p lang=\"la\" n=\"p46\" r=\"1.352\">Planetarum, Signorum, et astrorum notae compendiarjae.</p>\n<div class=\"poem\" lang=\"en\">\nJoannis Alexandrinj de Vsu astrolabj.<br/>\nProcli Theorjca.<br/>\n</div>\n<p lang=\"?\" n=\"p47\" r=\"1.011\">de Signis Zodiaci.</p>\n<div class=\"poem\" lang=\"it\">\nTabula Cursus lunae per Signa zodiacia.<br/>\n</div>\n<p lang=\"la\" n=\"p48\" r=\"1.115\">Alcabatij introductjo astrologica cum Scholijs <span class=\"upername\">Ludoujci de Angulo</span> Hispanj.</p>\n<p lang=\"fr\" n=\"p49\" r=\"1.156\">Alfragamus de Stellis et motjbus celestjbus.</p>\n\n<p lang=\"la\" n=\"p50\" r=\"1.177\">Albertj Speculum. de uarijs Scriptis astrologicis et astronomicis.</p>\n<p lang=\"it\" n=\"p51\" r=\"1.161\">Ptolomaei magna Syntaxis Hebraica.</p>\n<div class=\"poem\" lang=\"it\">\n<span class=\"upername\">Auerrois</span> astrologica Hebraica per <span class=\"upername\">Jacob</span> F. Samsonis.<br/>\n</div>\n<p lang=\"fr\" n=\"p52\" r=\"1.145\">Alberti Teutonici de passjonibus a\u00ebris siue de impressjonibus.</p>\n\n<p lang=\"la\" n=\"p53\" r=\"1.354\">Fines et termini planetarum.</p>\n<div class=\"poem\" lang=\"?\">\nde Signis femininis et masculinis.<br/>\n</div>\n<p lang=\"fr\" n=\"p54\" r=\"1.053\">Canones de motjbus corporum celestjum.</p>\n<div class=\"poem\" lang=\"la\">\nTabula medij motus Solis in annos X. collectis ad merjdiem Nouarjac.<br/>\n</div>\n<p lang=\"en\" n=\"p55\" r=\"1.278\">Theonis Smyrnaei Mathematjca ad Platonem.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,93 @@
+{
+    "keywords": {
+        "words": [
+            "fdk",
+            "spatio",
+            "spatium",
+            "vfdqv",
+            "istk",
+            "bhqn",
+            "aequ",
+            "ductum",
+            "intervallum",
+            "sector",
+            "spat",
+            "spatii",
+            "ratione",
+            "curvam",
+            "duae",
+            "aequale",
+            "aequalis",
+            "spat"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2779"
+            },
+            {
+                "score": "78%",
+                "title": "1692-12-18 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2780"
+            },
+            {
+                "score": "72%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "71%",
+                "title": "1693-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2821"
+            },
+            {
+                "score": "70%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "68%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "68%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "68%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "64%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "62%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2781"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-12",
+        "extraFields": [],
+        "appendixOf": "huyg003/2777",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2779",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2779",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.061\">Problema Hospitalij simplicissima via resolvitur.</p>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill95.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill95.gif\"/></div></p>\n<p lang=\"?\" n=\"p3\" r=\"1.047\">BA Logarithmica. VHQ curva pag. 108; asymptoti hujus sunt FD, FV.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.026\">Logarithmicae asymptotos DFC.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.230\">BA portio curvae aequanda rectae.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.140\">Si ut YB ad BZ, hoc est, ut EB ad BX ita sit BG=<span class=\"i\">a</span> ad BH cadit H in curvam VHQ, et erit recta NB ad curvam BA ut \u25ad BGON ad spatium BHQN.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.270\">Quaerendum est spatium BHQN.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"?\" n=\"p8\" r=\"1.049\">Spatium VQKFV infinitum est aequale spatio FKLE (vid. pag. 108 posita hyperbola aequilatera FK, centro E, semidiametro EF=<span class=\"i\">a</span>=subtangente logarithmicae BA.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.365\">Si utrinque auferatur spatium FDK, erit spatium infinitum VFDQV aequale spatio FKLE-spatio FDK; hoc est \u25ad<span class=\"sup\">o</span> DL-2 spatio FDK. Ergo sumptis horum dimidiis, erit \u0394 EKD-spat.<span class=\"sup\">o</span> FDK hoc est sector hyperbolicus FEK aequalis \u00bd spatii VFDQV.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.188\">Eadem ratione erit sector hyperb. FEI aequalis \u00bd spatii infiniti VF<span class=\"i\">\u03b2</span>HV.</p>\n<p lang=\"?\" n=\"p11\" r=\"1.017\">Ergo spat. H<span class=\"i\">\u03b2</span>DQ=2 sector FEK-2 sector FEI; hoc est=2 spat. FRTK-2 spat. FRSI.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.102\">Ergo spat. H<span class=\"i\">\u03b2</span>DQ 2 spat. ISTK.</p>\n<p lang=\"en\" n=\"p13\" r=\"1.068\">Sp. BHQN=\u25ad B<span class=\"i\">\u03b2</span>+sp. H<span class=\"i\">\u03b2</span>DQ-\u25ad ND vel \u25ad B<span class=\"i\">\u03b2</span>+2 sp. ISTK--\u25ad ND=<span class=\"i\">a</span>\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span> \u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>+<span class=\"i\">aq</span>.</p>\n<p lang=\"it\" n=\"p14\" r=\"1.069\">\u25ad BO=<span class=\"i\">ay</span>-<span class=\"i\">av</span>.</p>\n<p lang=\"it\" n=\"p15\" r=\"1.319\">Ergo curva AB=\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>+<span class=\"i\">q</span>=XB-XN+<span class=\"i\">q</span>.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 III.</h4>\n<p lang=\"la\" n=\"p16\" r=\"1.106\">Si super asymptoto logarithmicae cujus subtangens esset=ER=\u221a\u00bd<span class=\"i\">aa</span>, applicarentur duae rectae in ratione SI ad TK, sive I<span class=\"i\">\u03b4</span> ad K<span class=\"i\">\u03b6</span>, earum intervallum\nductum in subtangentem faceret \u25ad aequale spatio ISTK. Si vero in hac Logarithmica cujus subtang. <span class=\"i\">a</span> applicentur duae in eadem ratione illa earum intervallum ductum in <span class=\"i\">a</span> faciet \u25ad aequ. duplo spatio ISTK hoc est aequ. spatio HQD<span class=\"i\">\u03b2</span>.</p>\n<p lang=\"it\" n=\"p17\" r=\"1.462\"><table>\n<tr>\n<td>E<span class=\"i\">\u03b2</span> vel <span class=\"i\">\u03b2\u03b4</span>-<span class=\"i\">\u03b2</span>I=I<span class=\"i\">\u03b4</span></td></tr>\n<tr>\n<td><span class=\"i\">x</span>-\u221a<span class=\"i\">xx</span>-<span class=\"i\">aa</span>=I<span class=\"i\">\u03b4</span></td></tr>\n<tr>\n<td>vel <span class=\"i\">a</span>\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>/<span class=\"i\">y</span>-<span class=\"i\">aa</span>/<span class=\"i\">y</span>=I<span class=\"i\">\u03b4</span></td></tr>\n<tr>\n<td><span class=\"i\">a</span>\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>/<span class=\"i\">v</span>-<span class=\"i\">aa</span>/<span class=\"i\">v</span>=K<span class=\"i\">\u03b6</span> si QD sit <span class=\"i\">v</span>.</td></tr>\n</table></p>\n<p lang=\"it\" n=\"p18\" r=\"1.241\"><table>\n<tr>\n<td>I<span class=\"i\">\u03b4</span>:K<span class=\"i\">\u03b6</span>=IS:KT=<span class=\"i\">a</span>\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>/<span class=\"i\">y</span>-<span class=\"i\">aa</span>/<span class=\"i\">y</span>:<span class=\"i\">a</span>\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>/<span class=\"i\">v</span>-<span class=\"i\">aa</span>/<span class=\"i\">v</span>.</td></tr>\n<tr>\n<td>ratio IS ad KT \u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>/<span class=\"i\">y</span>-<span class=\"i\">a</span>/<span class=\"i\">y</span>:\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>/<span class=\"i\">v</span>-<span class=\"i\">a</span>/<span class=\"i\">v</span></td></tr>\n</table>\n<table>\n<tr>\n<td>composita { \u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span></td><td>:</td><td>\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span></td></tr>\n<tr><td>composita {<span class=\"i\">v</span></td><td>:</td><td><span class=\"i\">y</span></td></tr>\n</table></p>\n<p lang=\"it\" n=\"p19\" r=\"1.127\">\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span>(E<span class=\"i\">\u03b8</span>):<span class=\"i\">y</span>(EB)=\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>-<span class=\"i\">\u00e1</span>(E<span class=\"i\">gl</span>):<span class=\"i\">y</span>\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>-<span class=\"i\">ya</span>/\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span> (E<span class=\"i\">\u03c0</span>)</p>\n<ul lang=\"nl\">\n<li>EN:E<span class=\"i\">\u03c0</span>=<span class=\"i\">v</span>:<span class=\"i\">y</span>\u221a<span class=\"i\">vv</span>+<span class=\"i\">aa</span>-<span class=\"i\">ya</span>/\u221a<span class=\"i\">yy</span>+<span class=\"i\">aa</span>-<span class=\"i\">a</span></li>\n</ul>\n<p lang=\"la\" n=\"p20\" r=\"1.116\">Est enim haec ratio eadem ac composita praecedens. Ergo \u25ad <span class=\"i\">\u03c6</span>C in <span class=\"i\">a</span> est==spat. HQD<span class=\"i\">\u03b2</span> et <span class=\"i\">\u03c6</span>C=<span class=\"i\">q</span>.</p>\n<ul lang=\"it\">\n<li>[curva] AB=XB-XN (sive <span class=\"i\">\u03bb\u03b8</span>)+<span class=\"i\">\u03c6</span>C</li>\n</ul>\n<p lang=\"la\" n=\"p21\" r=\"1.192\">Eadem igitur constructio hic oritur quae ex Hospitalij investigatione pag. 150.</p>\n<p lang=\"?\" n=\"p22\" r=\"1.023\">EF est subtangens. F<span class=\"i\">\u03b8</span>=FB. F<span class=\"i\">\u03bb</span>=FN. <span class=\"i\">\u03bb\u03c0</span> parall. <span class=\"i\">\u03b8</span>B.</p>\n</div>\n</div>\n"
+}

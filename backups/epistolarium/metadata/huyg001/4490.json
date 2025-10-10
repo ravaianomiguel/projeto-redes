@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-11-28 (Philemon, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/4490"
+            },
+            {
+                "score": "56%",
+                "title": "1627-03-15 (Huygens, Constantijn - Noot, Louise van der)",
+                "id": "huyg001/0346"
+            },
+            {
+                "score": "53%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0058"
+            },
+            {
+                "score": "53%",
+                "title": "1634-07-23 (Junius, Odilia - Huygens, Constantijn)",
+                "id": "huyg001/0962"
+            },
+            {
+                "score": "51%",
+                "title": "1639-07-24 (Portugal, Anna Louise van - Huygens, Constantijn)",
+                "id": "huyg001/2184"
+            },
+            {
+                "score": "50%",
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2349"
+            },
+            {
+                "score": "50%",
+                "title": "1628-11-21 (Huygens, Constantijn - Pontanus, Johannes Isacus)",
+                "id": "huyg001/0410"
+            },
+            {
+                "score": "50%",
+                "title": "1648-03-15 (Willeborts Bossaert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/4784"
+            },
+            {
+                "score": "50%",
+                "title": "1637-10-02 (Groot, Hugo de - Cloeck, Pieter)",
+                "id": "groo001/3278A"
+            },
+            {
+                "score": "50%",
+                "title": "1641-04-05 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/2683"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Philemon, Johannes (1587-)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4490",
+        "extra": {},
+        "date": "1646-11-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4490",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.352\">Ik zal trachten te bewijzen, hoezeer ik het op prijs stel, dat gij uw zoon bij mij aanbeveelt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Breda, 28 de Nov.<span class=\"sup\">r</span> 1646.</p>\n</div>\n</div>\n"
+}

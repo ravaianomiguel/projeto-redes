@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "adres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-02 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6402"
+            },
+            {
+                "score": "50%",
+                "title": "1664-03-11 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6234"
+            },
+            {
+                "score": "50%",
+                "title": "1636-09-09 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2749"
+            },
+            {
+                "score": "49%",
+                "title": "1635-10-02 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1250"
+            },
+            {
+                "score": "49%",
+                "title": "1673-04-13 (Huygens, Constantijn - Langes de Montmirail, Fr\u00e9d\u00e9ric de)",
+                "id": "huyg001/6892"
+            },
+            {
+                "score": "49%",
+                "title": "1627-11-13 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1196"
+            },
+            {
+                "score": "48%",
+                "title": "1642-03-01 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5628"
+            },
+            {
+                "score": "48%",
+                "title": "1635-12-06 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2379"
+            },
+            {
+                "score": "48%",
+                "title": "1637-10-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3293"
+            },
+            {
+                "score": "48%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6402",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6402",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.249\">De katholieke geestelijkheid heeft een adres aan den Koning gericht, om haar vrij te stellen van het betalen van 2400 livres van hunne inkomsten voor het onderhoud der predikanten en van het College; allen hebben dat adres onderteekend behalve de Franciskanen. Wij zullen eenige kamers van het kasteel van meubels voorzien.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orange, ce 2 Febvrier 1665.</p>\n</div>\n</div>\n"
+}

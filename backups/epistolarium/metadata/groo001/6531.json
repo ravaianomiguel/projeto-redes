@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-14 (Groot, Hugo de - St\u00e5lhandske, Johan)",
+                "id": "groo001/6531"
+            },
+            {
+                "score": "88%",
+                "title": "1643-11-14 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/6530"
+            },
+            {
+                "score": "85%",
+                "title": "1645-01-14 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/7249"
+            },
+            {
+                "score": "83%",
+                "title": "1641-08-31 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/5344"
+            },
+            {
+                "score": "83%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "83%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03-05 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/5630"
+            },
+            {
+                "score": "83%",
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "id": "groo001/2036"
+            },
+            {
+                "score": "83%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "83%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "benevolentiam",
+            "nobilissime",
+            "domine",
+            "animo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "St\u00e5lhandske, Johan (fl. 1643)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/6531",
+        "extra": {},
+        "date": "1643-11-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/6531",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n<p lang=\"la\" n=\"p2\" r=\"1.184\">Gratissimus mihi fuit nobilis domini Siraumontii adventus, et per se et per literas quas a Nobilitate vestra attulit. In quibus quod videam memoriam nostri non obliteratam, de ea plurimum gaudeo; quod vero meam in se benevolentiam Nobilitas vestra memorat, in eo certe ipsa, si animo benevolentiam metiamur, non fallitur. Factis quominus illa pateret, non animus occasioni, sed occasio animo defuit. Quod praesenti non exhibui optimi affectus testimonium, id perlubens exhibebo absenti, si norim qua in re nostra Nobilitati vestrae opera esse possit utilis. Id velim ea plane sibi persuadeat, et nos quando ita coepit amare, pergat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.172\">Deus, nobilissime domine, Nobilitatem vestram servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.340\">[Nobilitati vestrae addictissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>].</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 4/14 Novembris 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"St\u00e5lhandske, Johan (fl. 1643)\">Stalhans</span>.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.468\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> <span class=\"rpername\" title=\"St\u00e5lhandske, Johan (fl. 1643)\">Stalhans</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,91 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-16 (Huygens, Constantijn - Mersenne, Marin)",
+                "id": "huyg003/0003g"
+            },
+            {
+                "score": "81%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "80%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "80%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "79%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "79%",
+                "title": "1637-08-22 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1652"
+            },
+            {
+                "score": "79%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "79%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "79%",
+                "title": "1692-06-30 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2758"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bale",
+            "degrez",
+            "tir\u00e9",
+            "loysir",
+            "calais",
+            "piece",
+            "coup",
+            "attendray",
+            "observer",
+            "faict",
+            "coups",
+            "devoit",
+            "nuict",
+            "distance",
+            "subject",
+            "mer"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Assenede (be)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0003g",
+        "extra": {},
+        "date": "1644-08-16",
+        "language": "French"
+    },
+    "pid": "huyg003/0003g",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.194\">Je vien vous rendre compte du coup qu'en mon absence j'ay faict tirer au rivage de la mer, proche de la Haye \u00e0 45 degrez quoy que cela n'ayt reusci \u00e0 nostre contentement. Car voyci ce qu'on m'en escrit.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.322\">Le 20<span class=\"sup\">e</span> juillet en presence de personnes entendues on a tir\u00e9 aveq la mesme piece de 6 \u2114 chargee de 1\u00bd \u2114 de poudre 4 coups de suitte, sans jamais avoir peu observer ce que devenoit la bale, de sorte qu'elle a est\u00e9 port\u00e9e ou en mer \u00e0 gauche ou \u00e0 droicte dans les dunes, ce qui est arriv\u00e9 parce que sur cest affust ordinaire, la piece estant si hault eslev\u00e9e n'a peu estre empeschee de bransler, et faudroit y faire un engin expr\u00e8s.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.291\">Le 5<span class=\"sup\">e</span> coup a est\u00e9 tir\u00e9 (\u00e0 mesme charge tousjours) de point en blanq. Lors la premiere cheute de la bale a est\u00e9</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.373\"><table>\n<tr>\n<td/>\n<td>\u00e0</td>\n<td>398 pas</td>\n</tr>\n<tr>\n<td>le premier bond</td>\n<td>\u00e0</td>\n<td>790</td>\n</tr>\n<tr>\n<td>le second</td>\n<td>\u00e0</td>\n<td>1065</td>\n</tr>\n<tr>\n<td>le troisieme</td>\n<td>\u00e0</td>\n<td>1244</td>\n</tr>\n<tr>\n<td>le quatrieme</td>\n<td>\u00e0</td>\n<td>1394</td>\n</tr>\n<tr>\n<td>le cinquieme</td>\n<td>\u00e0</td>\n<td>1475</td>\n</tr>\n<tr>\n<td>le sixieme</td>\n<td>\u00e0</td>\n<td>1548</td>\n</tr>\n<tr>\n<td>le septieme</td>\n<td>\u00e0</td>\n<td>1626</td>\n</tr>\n<tr>\n<td>le 8<span class=\"sup\">e</span> et dernier</td>\n<td>\u00e0</td>\n<td>1750 o\u00f9 la bale a demeur\u00e9.</td>\n</tr>\n</table></p>\n<p lang=\"?\" n=\"p6\" r=\"1.050\">Je croy que ce dernier s'entend aveq son roulement.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.302\">Pour le 6<span class=\"sup\">e</span> coup le maistre ayant encor faict lever la piece \u00e0 45 degrez s'en est all\u00e9 luy mesme devant pour tascher d'observer la bale, et a march\u00e9 si avant, qu'a grand peine pouvoit il veoir la fum\u00e9e du Canon. Comme de bonne fortune la bale est venu tomber tout derriere luy, o\u00f9 elle ne fit qu'un petit trou et n'entra qu'\u00e0 1\u00bd pied, or ceste distance fut trouv\u00e9e de 3225 pas.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.466\">Il fut tir\u00e9 encor d'autres coups depuis, mais point de nouvelle de la Bale.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.502\">De sorte, Monsieur, que nous voyl\u00e0 sans mesure de temps, mais je remarque que,\ncomme vous avez prononc\u00e9 que la Bale verticale devoit avoir est\u00e9 \u00e0 3072 pieds, et qu'a 45 degrez elle devoit aller deux fois aussi loin, cela se verifie icy d'assez pr\u00e9s, par ce qu'aux 45 degrez nous trouvons 3225 pas, desquels pas, chascun contient deux pieds, estant ces pas la marche ordinaire d'un homme, ainsi vous avez moyen de supputer aucunement de la distance au temps.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.459\">Et icy je conclus nostre conference Canonique, en ayant tant d'autre icy autour de mes oreilles jour et nuict, qui reciproquement ne faict que coupper bras et jambes, que je n'ay plus loysir de traicter ces matieres en jouant. Quand vos Canonistes Royaulx seront revenus de la campagne j'attendray qu'\u00e0 Paris vous leur fassiez faire un essay \u00e0 leur mode, afin que puissions conferer les experiences, et on ne refuse pas si peu de chose aux gens d'Eglise, et de la consideration dont vous estes par vostre grand m\u00e9rite.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.485\">Le beau livre Physicomath\u00e9matique que vous me faictes esperer, n'est pas encor venu. Il me tarde fort de le veoir, selon l'estime que j'ay subject de faire de tout ce qui part de vos doctes mains.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.444\">Vous m'avez aussi bien remu\u00e9 la salive du Traict\u00e9 des raisons Physiques du systeme du monde mais tout n'est qu'en attente jusques \u00e0 present. Vous aurez, j'espere, receu le mauvais present que je vous ay envoy\u00e9 par Calais, je vous en demande pardon.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.353\">La Philosophie de Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> vient de m'estre rendue et de 8 jours je n'auray loysir d'y regarder. Je voudroy vous la pouvoir faire tenir, mais premierement j'attendray s\u00e7avoir que mon adresse de Calais soit seure, car j'ay subject d'en doubter pour des pacquets que j'ay faict passer par l\u00e0, et dont je n'entens point parler.\nContinuez moy l'honneur de vostre amiti\u00e9, je tascheray de la meriter en partie comme estant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p14\" r=\"1.539\">Monsieur\n<br/>Vostre tres humble serviteur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huijgens</span>.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.458\">Au Camp devant le Sass de Gant, place brave et forte et qui a la mine de ne se rendre qu'a petits morceaux ne manquant pas de poudre, ny pour le point en blanq ni pour les 45 degrez.</p>\n<p lang=\"?\" n=\"p16\" r=\"1.000\">16 d'aout 1644.</p>\n</div>\n<p lang=\"fr\" n=\"p17\" r=\"1.382\">C'est icy que vellem nescire literas pour me pouvoir dispenser de vous donner la triste nouvelle du trespas du pauvre Sieur <span class=\"upername\">Bannius</span> soudainement emport\u00e9 d'un catarrhe et d'une foiblesse survenue la nuict quand se croyant audesus de sa maladie, il avoit renvoy\u00e9 les parents qui l'estoyent venu visiter. Charitum et musarum iste luctus est. et les sciences y perdent beaucoup, nommement celle qu'il embrassoit si fort, car comme j'ay tousjours dit, il y avoit des choses considerables en ses principes; quoique la prattique n'en reuscissoit pas entre ses mains, car autre chose est de bien s\u00e7avoir la prosodie et autre d'estre bon po\u00e8te. Enfin, un honete amy perdu, mais Dieu l'a faict.</p>\n</div>\n"
+}

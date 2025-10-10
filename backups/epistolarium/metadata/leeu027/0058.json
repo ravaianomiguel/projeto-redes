@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "gunst",
+            "societeit",
+            "leden",
+            "eer"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0058"
+            },
+            {
+                "score": "83%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0059"
+            },
+            {
+                "score": "82%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "82%",
+                "title": "1702-04-20 (Leeuwenhoek, Antoni van - Hessen-Kassel, Karl von)",
+                "id": "leeu027/0235"
+            },
+            {
+                "score": "82%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "81%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "81%",
+                "title": "1680-06-14 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0061"
+            },
+            {
+                "score": "81%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "81%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "80%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "3-218"
+        },
+        "date": "1680-05-13",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "London (gb)",
+        "recipient": "Royal Society (London)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0058",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0058",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Delft den 13<span class=\"sup\">e</span> Meij 1680.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.367\">Hoogh Edele Heeren.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.294\">Mijn Heeren.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.270\">Jck stont seer verset te vernemen dat de Heeren leden vande Coninckl. Societeit mij gansch onverdient soo veel eer en waerdigheijt hadden gelieven te bewijsen, in mij te erkennen als een lit van der selver Hooghwaerdige College, ende dat eerst door een Brieff geschreven door de Heer Secretaris <span class=\"rpername\" title=\"Gale, Thomas (1635-1702)\">To: Gale</span>, ende eenige weijnige daer na door het becomen van een besegelt Diploma selfs beijde mijnet halven vol van expressien, dewelcke mijne meriten verre niet en konnen bereijcken, onder welcke protestatie houde mij dan echter ten hooghsten verplicht de Heeren leden vande op gemelte Societeit, bij desen voor de sonderlinge</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.225\">gunst aen mij bewesen, onder onveranderlijck voor nemen, ende belofte, dat ick mijn leven langh geduijerende, al mijn vermogen en krachten sal soecken in te spannen, om mij deselve eer en gunst noch verder waerdigh te maken, blijvende onder des, hoogh Edele Heeren UEd: gesamentlijck inde genadige bescherminge vanden Almagtigen Godt bevolen.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p6\" r=\"1.280\">UE. Hoogh Edele\n<br/>Seer onderdanige Dienaer\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.291\">Hoogh Edele Hoogh Wijse\nVoorsienige Seer Discrete\nHeeren.\n<br/>Mijn Heeren den President\n<br/>Raaden en Leden vande\n<br/>Coninckl. Societeit\n<br/>Tot London.</p>\n</div>\n"
+}

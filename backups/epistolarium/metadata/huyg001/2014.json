@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-12-23 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/2014"
+            },
+            {
+                "score": "53%",
+                "title": "1638-12-14 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/2009"
+            },
+            {
+                "score": "47%",
+                "title": "1634-12-06 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/1048"
+            },
+            {
+                "score": "46%",
+                "title": "1642-08-30 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3133"
+            },
+            {
+                "score": "44%",
+                "title": "1631-02-12 (Huygens, Constantijn - Tuldenus, Diodorus)",
+                "id": "huyg001/0576"
+            },
+            {
+                "score": "44%",
+                "title": "1632-06-23 (Huygens, Constantijn - Wendelinus, Godfried)",
+                "id": "huyg001/0686"
+            },
+            {
+                "score": "43%",
+                "title": "1679-07-12 (Huygens, Constantijn - Huybert, Anna Genoveva de)",
+                "id": "huyg001/7125"
+            },
+            {
+                "score": "43%",
+                "title": "1640-01-30 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/2306"
+            },
+            {
+                "score": "43%",
+                "title": "1638-11-16 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/1999"
+            },
+            {
+                "score": "42%",
+                "title": "1631-09-12 (Oem, Antonie - Huygens, Constantijn)",
+                "id": "huyg001/0630"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Puteanus, Erycius (1574-1646)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "huyg001/2014",
+        "extra": {},
+        "date": "1638-12-23",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2014",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.435\">Het spijt mij, dat gij een vijand zijt van mijn vriend <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. Hierbij gaat een vrijgeleide voor uw zoon <span class=\"upername\">Justus</span>. Groet <span class=\"rpername\" title=\"Tuldenus, Diodorus (-1645)\">Tuldenus</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">23 Decemb. 1638.</p>\n</div>\n</div>\n"
+}

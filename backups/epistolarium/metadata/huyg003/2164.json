@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "uoir",
+            "faict"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-03-15 (Fermat, Samuel de - Huygens, Christiaan)",
+                "id": "huyg003/2164"
+            },
+            {
+                "score": "83%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "83%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            },
+            {
+                "score": "82%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "82%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "82%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "82%",
+                "title": "1659-03-07 (Chapelain, Jean - Heinsius, Nicolaas)",
+                "id": "huyg003/0596"
+            },
+            {
+                "score": "82%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "82%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            },
+            {
+                "score": "82%",
+                "title": "1659-04 (Huygens, Christiaan - Brunetti, Cosimo)",
+                "id": "huyg003/0608"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-03-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2165"
+        ],
+        "senderLoc": "Toulouse (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fermat, Samuel de (1630-1690)",
+        "pid": "huyg003/2164",
+        "language": "French"
+    },
+    "pid": "huyg003/2164",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Thse le 15. Mars.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.562\">J'ay ueu par uostre lettre a un de mes amis qui uous a faict presenter un exemplaire de quelques ouuragesde Mathematiques qu'on a imprimes icy, de quelle fa\u00e7on\nuous temoign\u00e9s qu'ils ne uous ont pas depleu, et i'en ai beaucoup de ioie, l'estime que leur Autheur auoit pour uous estoit si iuste et si bien fond\u00e9e, que i'ai raison de croire que uostre approbation faict honneur a sa memoire, et qu'elle est auantageuse a ce liure, ie ne doubte pas, Monsieur, que uous n'en parlies auec cette candeur qui uous est si naturelle, comme uous en iug\u00e9s avec des lumieres si penetrantes, bien qu'elles soient si fort audessus de moi, et que ie ne puisse les uoir que de fort loin, i'ai neantmoins tasch\u00e9 de faire cognoistre il y a desia quelque temps l'admiration que i'ai pour elles par des uers que uous trouuer\u00e9s avec cette lettre qui sont tir\u00e9s de quelqu'une de mes bagatelles, et qui pourront uous faire uoir, tels qu'ils sont, que ce n'est pas d'aujourdhuy que ie commence a auoir une grande id\u00e9e de uostre m\u00e9rite extraordinaire, ie uous supplie d'estre bien persuad\u00e9 du respect auec lequel ie suis autant qu'on peut l'estre</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant Seruiteur <span class=\"rpername\" title=\"Fermat, Samuel de (1630-1690)\">Fermat</span>.</p>\n</div>\n</div>\n"
+}

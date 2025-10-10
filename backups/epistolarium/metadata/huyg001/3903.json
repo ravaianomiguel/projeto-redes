@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-27 (Vorstius, Adolphus - Huygens, Constantijn)",
+                "id": "huyg001/3903"
+            },
+            {
+                "score": "54%",
+                "title": "1641-04-15 (Bye, Nicolaes de - Groot, Hugo de)",
+                "id": "groo001/5145"
+            },
+            {
+                "score": "53%",
+                "title": "1645-12-11 (Tulp, Nicolaes - Huygens, Constantijn)",
+                "id": "huyg001/4225"
+            },
+            {
+                "score": "51%",
+                "title": "1638-10-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3796"
+            },
+            {
+                "score": "51%",
+                "title": "1656 (Reson, Focke Eltjes - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0003"
+            },
+            {
+                "score": "51%",
+                "title": "1642-09-22 (Vreelandt, Geraerd van - Groot, Hugo de)",
+                "id": "groo001/5890"
+            },
+            {
+                "score": "50%",
+                "title": "1642-09-23 (Bruyning, Leenaerdt - Groot, Hugo de)",
+                "id": "groo001/5892"
+            },
+            {
+                "score": "50%",
+                "title": "1675-05-17 (Huygens, Constantijn - Spanheim, Friedrich)",
+                "id": "huyg001/6973"
+            },
+            {
+                "score": "50%",
+                "title": "1678-10/1678-11 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0144"
+            },
+            {
+                "score": "50%",
+                "title": "1639-03-01 (Post, Pieter - Huygens, Constantijn)",
+                "id": "huyg001/2051"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vorstius, Adolphus (1597-1663)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3903",
+        "extra": {},
+        "date": "1645-02-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3903",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.227\">Ziehier de heer <span class=\"rpername\" title=\"Paravicino, Pietro (fl. 1645)\">Paravicino</span>.\nGij kunt met volkomen vertrouwen van zijne diensten gebruik maken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In Leyda, alli 27 Febraio 1645.</p>\n</div>\n</div>\n"
+}

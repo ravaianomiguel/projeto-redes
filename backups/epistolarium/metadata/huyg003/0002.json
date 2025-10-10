@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-07-18 (Huygens, Constantijn - Bruno, Henrick)",
+                "id": "huyg003/0002"
+            },
+            {
+                "score": "55%",
+                "title": "1630-12-31 (Barlaeus, Caspar - Buchelius, Arnoldus)",
+                "id": "barl001/0162"
+            },
+            {
+                "score": "54%",
+                "title": "1630-08-05 (Barlaeus, Caspar - Aitzema, Foppe van)",
+                "id": "barl001/0147"
+            },
+            {
+                "score": "53%",
+                "title": "1653-11-23 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5316"
+            },
+            {
+                "score": "53%",
+                "title": "1636-03-01 (Voisin, Joseph de - Groot, Hugo de)",
+                "id": "groo001/2495"
+            },
+            {
+                "score": "52%",
+                "title": "1624-12-17 (Barlaeus, Caspar - Petit, J. le)",
+                "id": "barl001/0014"
+            },
+            {
+                "score": "52%",
+                "title": "1639-06-11 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/0001b"
+            },
+            {
+                "score": "52%",
+                "title": "1613-11-30 (Groot, Hugo de - Bertius, Petrus)",
+                "id": "groo001/0306"
+            },
+            {
+                "score": "52%",
+                "title": "1620 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0608"
+            },
+            {
+                "score": "51%",
+                "title": "1655-12-28 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5442"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "calcem",
+            "capite",
+            "distichon",
+            "probat"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Bruno, Henrick (1617-1664)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0002",
+        "extra": {},
+        "date": "1640-07-18",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0002",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Ad <span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Brunonem</span></p>\n<div class=\"poem\" lang=\"la\">\ncum hoc distichon composuisset in <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianum</span>:<br/>\nA capite ad calcem circumflua pluma pavonis<br/>\nA capite ad calcem te probat esse levem.<br/>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">18 julii.</p>\n<div class=\"poem\" lang=\"la\">\nDistichon hoc stultum, crasso natumque cerebro<br/>\nTe a capite ad calcem mente carere probat.<br/>\n</div>\n</div>\n"
+}

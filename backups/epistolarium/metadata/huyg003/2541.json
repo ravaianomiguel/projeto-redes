@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "resistentiam",
+            "resistentia",
+            "abq",
+            "adq",
+            "moventis",
+            "secundum",
+            "corpus",
+            "urgetur",
+            "lineam",
+            "corp",
+            "horizonti",
+            "parallelam",
+            "velocitatis",
+            "partem",
+            "spatia",
+            "illius",
+            "parallela",
+            "casu",
+            "temporibus",
+            "corporis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2541"
+            },
+            {
+                "score": "83%",
+                "title": "1689 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2542"
+            },
+            {
+                "score": "82%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2540"
+            },
+            {
+                "score": "77%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "74%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1734"
+            },
+            {
+                "score": "72%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "72%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "72%",
+                "title": "1690 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2698"
+            },
+            {
+                "score": "71%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "71%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1689-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Newton, Isaac (1643-1727)",
+        "pid": "huyg003/2541",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2541",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.011\">AG horizonti parallela\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill61.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill61.gif\"/></div>\nAB, BC, CD &c. aequales A<span class=\"i\">a</span>, B<span class=\"i\">b</span>, C<span class=\"i\">c</span>. &c. continue proportionales et ipsi AG perpendiculares.</p>\n<div class=\"section\">\n<h4 lang=\"?\">Prop. 1.</h4>\n<p lang=\"la\" n=\"p2\" r=\"1.060\">Si resistentia secundum lineam horizonti parallelam sit in duplicata ratione velocitatis, projectile curvam <span class=\"i\">as</span> describens percurret spatia <span class=\"i\">ab</span>, <span class=\"i\">bc</span>, <span class=\"i\">cd</span>, <span class=\"i\">de</span> temporibus quae sunt in progressione geometrica (per Prop. V, Lib. II Princip. Math.) & uniformi descensu conficiet spatia temporibus proportionalia B<span class=\"i\">b</span>-A<span class=\"i\">a</span>, C<span class=\"i\">c</span>-B<span class=\"i\">b</span>, D<span class=\"i\">d</span>-C<span class=\"i\">c</span>, E<span class=\"i\">e</span>-D<span class=\"i\">d</span>, etc.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">Prop. 2.</h4>\n<p lang=\"la\" n=\"p3\" r=\"1.349\">Producatur J<span class=\"i\">i</span> ad <span class=\"i\">s</span> et agatur <span class=\"i\">st</span> Horizonti parallela et sit <span class=\"i\">it</span> spatium a projectili dato tempore descriptum, et resistentia quadrato velocitatis proportionalis, erit secundum lineam descriptam <span class=\"i\">it</span> ut lineae illius <span class=\"i\">it</span> quadratum, adeoque secundum lineam horizontalem <span class=\"i\">st</span> ut <span class=\"i\">it</span> \u00d7 <span class=\"i\">st</span>, & propterea sub finem motus infinite continuati, ubi <span class=\"i\">it</span> propemodum datur ut <span class=\"i\">st</span> quam proxime.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.028\">Res. corporis in AB, ad refist. corp. in AD ut AB<span class=\"i\">q</span> ad AD<span class=\"i\">q</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.252\">Res. corp. in AD moventis, ad resistentiam illius partem secundum AB ut AD ad AB, seu AD<span class=\"i\">q</span> ad AB \u00d7 AD.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.016\">Ergo ex aequo</p>\n<p lang=\"la\" n=\"p7\" r=\"1.230\">Res. corp. in AB mov. ad resistentiam alterius partem secundum AB ut AB<span class=\"i\">q</span> ad AB \u00d7 AD id est ut AB ad AD.</p>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill62.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill62.gif\"/></div></p>\n<p lang=\"la\" n=\"p9\" r=\"1.237\">Moveatur corpus in AB data cum velocitate. Deinde Impellatur Corpus idem versus E ut motu composito percurrat eodem tempore lineam AD et resistantia R in priore casu erit ad resistentiam S in hoc casu ut AB<span class=\"i\">q</span> ad AD<span class=\"i\">q</span>. Sed corporis in AD moventis resistentia absoluta S qua corpus urgetur in AD est ad resistentiam illius partem T qua corpus idem urgetur in parallelam ad AB, est ut AD ad AB hoc est ut AD<span class=\"i\">q</span> ad AB \u00d7 AD. Ergo resistentia R corporis in B moventis est ad resistentiae alterius S partem T qua corpus urgetur in parallela ad AB ut AB<span class=\"i\">q</span> ad AB \u00d7 AD id est ut AB ad AD.</p>\n</div>\n</div>\n"
+}

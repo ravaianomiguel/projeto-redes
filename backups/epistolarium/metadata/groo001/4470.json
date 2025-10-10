@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-14 (Groot, Hugo de - Groot van Kraayenburg, Dirck de)",
+                "id": "groo001/4470"
+            },
+            {
+                "score": "90%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "90%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "90%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "89%",
+                "title": "1640-10-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4897"
+            },
+            {
+                "score": "89%",
+                "title": "1640-01-28 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4492"
+            },
+            {
+                "score": "89%",
+                "title": "1635-05-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2091"
+            },
+            {
+                "score": "89%",
+                "title": "1625-05-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0984"
+            },
+            {
+                "score": "89%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rerum",
+            "consilium"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/4470",
+        "extra": {},
+        "date": "1640-01-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/4470",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.211\">Quod cepisti consilium, mi fili, id Deum rogo, ut fortunet. Certe rerum periti omnes mecum judicant optimas tibi inde spes portendi; contra in Batavis nihil nisi projectum ac vulgare.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.360\">Bene fecisti, quod amitae exhibuisti quod supremum possumus. Placet et in Zelandiam iter in comitatu maxime matris.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.309\">Bonum tibi consilium dedit senator <span class=\"rpername\" title=\"Reigersberch, Nicolaas van (1584-1654)\">Reigersbergius</span>, ut commentarios scribas rerum <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">ducis Vinariensis</span>, quatenus tibi notae sunt. Tuas ad me literas ad illud spectantes tempus collegi et prima occasione mittam. Hac enim opera et gratiam persolves optime de te non minus quam de publico merito principi et temet exercebis tum in memoria militarium rerum tum in scriptione. Id ubi perfeceris, perlegere mihi suavissimum erit.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p4\" r=\"1.379\">Vale, mi fili.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.092\">Tibi optime volens pater\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 14 Ianuarii 1640.</p>\n</div>\n</div>\n"
+}

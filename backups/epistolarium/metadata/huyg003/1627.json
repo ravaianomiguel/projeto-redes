@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "aij",
+            "faij",
+            "mont",
+            "pieds",
+            "cognoissance",
+            "entrer",
+            "lunettes",
+            "satisfaction",
+            "occasion"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-03-01 (Noot, Ferdinand van der - Huygens, Christiaan)",
+                "id": "huyg003/1627"
+            },
+            {
+                "score": "75%",
+                "title": "1668-09-25 (Noot, Ferdinand van der - Huygens, Christiaan)",
+                "id": "huyg003/1663"
+            },
+            {
+                "score": "72%",
+                "title": "1666-01-21 (Huygens, Constantijn - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1516"
+            },
+            {
+                "score": "71%",
+                "title": "1667-01-06 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1570"
+            },
+            {
+                "score": "70%",
+                "title": "1649-09-23 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg003/XXVII"
+            },
+            {
+                "score": "70%",
+                "title": "1685-02-21 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2380"
+            },
+            {
+                "score": "70%",
+                "title": "1685-11-08 (Huygens, Constantijn - Mesmes, Jean Antoine de)",
+                "id": "huyg003/2409"
+            },
+            {
+                "score": "69%",
+                "title": "1668-12-20 (Nulandt, Franciscus Gulielmus de - Huygens, Christiaan)",
+                "id": "huyg003/1681"
+            },
+            {
+                "score": "69%",
+                "title": "1666-04-19 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/1534"
+            },
+            {
+                "score": "69%",
+                "title": "1684-11-02 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2375"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-03-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Brussel (be)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Noot, Ferdinand van der (-1671)",
+        "pid": "huyg003/1627",
+        "language": "French"
+    },
+    "pid": "huyg003/1627",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.368\">Mon bonheur m'aijant fauoris\u00e9 d'entrer en l'honneur de la cognoissance de Monsieur <span class=\"rpername\" title=\"Mont, Henri du (1610-1684)\">du Mont</span> gentilhomme fran\u00e7ois qui ma fait un recit tout particulier\nde vos vertus et merites, faij que ie prenne la libert\u00e9 d'oser interompre vos serieuses occupations tant pour vous faire offre de mes services dans l'espoir de vous en rendre des preuues \u00e9uidentes, que pour vous donner a cognoistre la Joije que J'eu apprenant le contentement et satisfaction que recevez a faire des lunettes d'aproche que J'entens estre a la derniere perfection. Jl ij a environ deux ans que J'ij me suis entierement adonn\u00e9 pour satisfaire a ma Curiosit\u00e9, et a la verit\u00e9 J'ij aij trouu\u00e9 tant de satisfaction et plaisir que ne me contentant des lunettes de fix pieds a quatre verres j'en aij construit de douze pieds auec les quelles J'aij decouuert les bandes de Jupiter et depuis en aij faij de 28 pieds mais nij aij pas si bien reussy que aux autres. Jespere pourtant dij reussir en peu de iours. Voila Monsieur L'occasion que J'aij eu d'entrer en la cognoissance de Monsieur <span class=\"rpername\" title=\"Mont, Henri du (1610-1684)\">du Mont</span> que Je tascheraij de conserver, et m'insinuer en la faueur de la vostre que ie cherriraij tousiours, souhaittant l'occasion de nous entrevoir pour vous tesmoigner que ie suis de grand Coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.592\">Monsieur\n<br/>Vostre treshumble et tres dedie serviteur <span class=\"rpername\" title=\"Noot, Ferdinand van der (-1671)\">Ferdinand van der Noot</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">1668.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.444\">a Bruxelles ce premier de mars 1668.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-08-05 (Huygens, Constantijn - Vautier, Fran\u00e7ois)",
+                "id": "huyg001/4423"
+            },
+            {
+                "score": "64%",
+                "title": "1646-01-15 (Pieters, van - Huygens, Constantijn)",
+                "id": "huyg001/4251"
+            },
+            {
+                "score": "58%",
+                "title": "1646-01-13 (Hogelande, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/4246"
+            },
+            {
+                "score": "57%",
+                "title": "1624-04-05 (Hoefnagel, Susanna - Huygens, Constantijn)",
+                "id": "huyg001/0226"
+            },
+            {
+                "score": "57%",
+                "title": "1631-03-06 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/0584"
+            },
+            {
+                "score": "57%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "56%",
+                "title": "1616-01-17 (Hooft, Pieter Cornelisz. - Groot, Hugo de)",
+                "id": "groo001/0500"
+            },
+            {
+                "score": "56%",
+                "title": "1641-05-31 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2723"
+            },
+            {
+                "score": "56%",
+                "title": "1640-03-24 (Dodock, Jean Casimir - Huygens, Constantijn)",
+                "id": "huyg001/2333"
+            },
+            {
+                "score": "56%",
+                "title": "1690-02-11 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/2562"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Vautier, Fran\u00e7ois (1589-1652)",
+        "senderLoc": "Lokeren (be)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg001/4423",
+        "extra": {},
+        "date": "1646-08-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4423",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.122\">Ten zeerste ben ik u dankbaar voor uw goeden raad, dien ik zal opvolgen.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.239\">In castris Locrensibus, Non. Sext. CI\u0186I\u0186CXLVI.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.186\">Alle werken van <span class=\"upername\">Isaacus Hollandus</span>, die mij in handen komen, zal ik u zenden.</p>\n</div>\n"
+}

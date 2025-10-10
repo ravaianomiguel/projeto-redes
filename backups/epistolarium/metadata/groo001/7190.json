@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-12-10 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7190"
+            },
+            {
+                "score": "89%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "88%",
+                "title": "1641-12-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5501"
+            },
+            {
+                "score": "88%",
+                "title": "1640-03-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4580"
+            },
+            {
+                "score": "88%",
+                "title": "1640-01-28 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4491"
+            },
+            {
+                "score": "88%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            },
+            {
+                "score": "88%",
+                "title": "1640-01-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4462"
+            },
+            {
+                "score": "88%",
+                "title": "1641-01-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5007"
+            },
+            {
+                "score": "88%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "88%",
+                "title": "1640-12-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4971"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "copiae",
+            "pacis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/7190",
+        "extra": {},
+        "date": "1644-12-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/7190",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.202\">Post res mari gestas, etiam terra <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescallo Hornio</span> partam victoriam, est quod nobis gratulemur: utraque utilis esse poterit ad edomandos spiritus Danicos nimium antehac feroces. Ego, qui semper pacis amator fui, gaudeo coepisse de ea agi serio a nostris tum cum Danis tum cum imperatore. Spero Deum aliquando miseraturum populos tam diu gementes sub tam gravi onere. Magna sum in exspectatione, quid futurum sit de Juttia et Fionia. Deinde vero uter prior a Sala sit recessurus, <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescallus Torstensonius</span> an <span class=\"rpername\" title=\"Gallas, Matthias (1588-1647)\">Galassius</span>, et quo daturae se sint copiae <span class=\"upername\">Hassicae</span>. Tum vero - quando de rebus praeviis satis iam convenit Monasterii et Osnabrugae - quis ubi ad rem ventum fuerit maxime se\nostensurus sit pacis aequae cupidum, qua de re ex conditionibus quae proponentur, iudicabit totus orbis christianus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.184\">Hassici visi sunt in Halberstadiensi tractu, <span class=\"rpername\" title=\"Hatzfeldt, Melchior von (1593-1658)\">Hazfeldii</span> copiae in Coburgico. Videbimus, quo se daturi sint et hi et illi. Gallos a Germeshemii obsidione repulit <span class=\"rpername\" title=\"Werth, Johann von (1591-1652)\">Johannes Waertius</span>. <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">Comes Harcurtius</span> nondum hinc abiit in Catalaniam. In Italia hibernatur. In Anglia vix est, ut pax speretur, tam iniqua a rege poscunt parlamentarii. Baro quidam ex Languedocia hic in Bastiliam coniectus est, motus in illis locis creditus suscitasse, et pares ob causas de parlamento Burdegalensi sexdecim interdicti munerum suorum functione.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.179\">Deus, clarissime domine, Claritatem vestram servet,\n<br/>Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, X Decembris 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

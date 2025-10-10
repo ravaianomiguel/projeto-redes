@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-20 (Langes de Montmirail, Louis de - Huygens, Constantijn)",
+                "id": "huyg001/2966"
+            },
+            {
+                "score": "32%",
+                "title": "1645-12-23 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/4233"
+            },
+            {
+                "score": "28%",
+                "title": "1665-04-30 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6441"
+            },
+            {
+                "score": "27%",
+                "title": "1662-05-14 (Vial de Daillon, Matthieu - Huygens, Constantijn)",
+                "id": "huyg001/5810"
+            },
+            {
+                "score": "27%",
+                "title": "1686-04-23 (Huygens, Christiaan - Helder, Thomas)",
+                "id": "huyg003/2423"
+            },
+            {
+                "score": "26%",
+                "title": "1664-06-04 (Lionne, Hugues de - Huygens, Constantijn)",
+                "id": "huyg001/6285"
+            },
+            {
+                "score": "25%",
+                "title": "1664-03-20 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/1220"
+            },
+            {
+                "score": "25%",
+                "title": "1664-01-31 (Blumenthal, Joachim Friedrich von - Huygens, Constantijn)",
+                "id": "huyg001/6213"
+            },
+            {
+                "score": "24%",
+                "title": "1662-10-20 (Huygens, Constantijn - Raad van de Prins)",
+                "id": "huyg001/5939"
+            },
+            {
+                "score": "24%",
+                "title": "1668-03-04 (Bruynestein, Jan - Liebergen, Diederik van)",
+                "id": "huyg003/1628"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Langes de Montmirail, Louis de (fl. 1637-1642)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2966",
+        "extra": {},
+        "date": "1642-03-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2966",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.132\">Hierbij gaat het relaas van alles, wat er in Orange geschied is.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Orange, ce 20<span class=\"sup\">e</span> Mars 1642.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-04-11 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6809"
+            },
+            {
+                "score": "89%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "89%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "88%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "88%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "88%",
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0864"
+            },
+            {
+                "score": "88%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "88%",
+                "title": "1637-09-29 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3277"
+            },
+            {
+                "score": "87%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "87%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "salem",
+            "munus",
+            "secretarius",
+            "compotem",
+            "occasio",
+            "amicos"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/6809",
+        "extra": {},
+        "date": "1644-04-11",
+        "language": "Latin"
+    },
+    "pid": "groo001/6809",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.166\">Bene facis quod scriptis polemicis te hac aetate subtrahis. Illud male habet quod qui in te cornibus incurrunt posteriores sibi scribendi partes ut lacessiti quasi assumunt. Videtur enim apud minus doctos is qui prior silentium sibi imponit de victoria desperare, et semper in animos hominum ita solent agere scripta posteriora ut, nisi satisfiat omnibus argumentis, de tota lite moveant controversiam. Ignorat salem Latius, itaque eum scripto suo non inspersit, sed convitiis non abstinuit, id vocat ille salem. Pro iis quae me in ista materia amplius doces et protestatione ab <span class=\"upername\">Arnautio</span> interposita gratias summas habeo, et vellem aliquando referre liceret.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.234\">De negotiis filii maioris nihil tibi constare miror. A minore litteras accepimus quae ipsum libertatis compotem nuntiant. Eum qui hic est libenter ad aliquod munus promotum cernerem et videtur imminere occasio, nam <span class=\"upername\">Philippus Doubletius</span> secretarius Hagiensis tantum non animam agit, ut de successore non vana sit cogitatio. Est id munus honorificum; solus enim secretarius ubique verba facit, neque enim alium habent syndicum, et praeterea luculenti proventus, quod nemo negabit. Ipsum munus omnino pendet ex arbitrio Rationalium, inter quos plerique pro merito tuo bene tibi tuisque volunt. Nunc rogo ut pro filio sive ad Cameram, sive ad primatem aliosque amicos velis scribere, neque dubito quin ea res eum, ubi se tulerit occasio, voti compotem factura sit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.133\">Ego iam per hos aliquot dies Haga abfui, neque redux quicquam intellexi quod scire te velle arbitrer. <span class=\"upername\">Jodocum Brassardum</span>, hospitem olim nostrum, foro cessisse ab aliis puto intelliges. Ea res omnes amicos, imprimis proximos, pessime habet.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.039\">Deus Optimus Maximus te, tuam, tuos nostrosque omnes diu servet et omnia scaeva bonus averruncet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.393\">tibi obsequentissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Raptim. Hagae, XI Aprilis 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.507\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, ambassadeur de la reine et couronne de Suede, \u00e0 Paris. Port 18 s.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.258\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 20 April.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.047\"><span class=\"i\">En in dorso:</span> 11 April 1644 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

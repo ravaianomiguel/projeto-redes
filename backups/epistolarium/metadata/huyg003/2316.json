@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "prince"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-08-28 (Vegelin van Claerbergen, Philip Ernst - Huygens, Christiaan)",
+                "id": "huyg003/2316"
+            },
+            {
+                "score": "69%",
+                "title": "1687-12-14 (Vegelin van Claerbergen, Philip Ernst - Huygens, Christiaan)",
+                "id": "huyg003/2504"
+            },
+            {
+                "score": "68%",
+                "title": "1684-02-29 (Vegelin van Claerbergen, Philip Ernst - Huygens, Christiaan)",
+                "id": "huyg003/2330"
+            },
+            {
+                "score": "68%",
+                "title": "1651-12-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5199"
+            },
+            {
+                "score": "68%",
+                "title": "1663-12-29 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6205"
+            },
+            {
+                "score": "67%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "67%",
+                "title": "1662-05-27 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5823"
+            },
+            {
+                "score": "67%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "67%",
+                "title": "1664-03-04 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6232"
+            },
+            {
+                "score": "67%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-08-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2317"
+        ],
+        "senderLoc": "Leeuwarden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Vegelin van Claerbergen, Philip Ernst (1613-1693)",
+        "pid": "huyg003/2316",
+        "language": "French"
+    },
+    "pid": "huyg003/2316",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.389\">Il y a plus de 6 sepmaines que iestois resolu de vous aller offrir mes tres humbles respects a la Haye comme aussy a Monsieur vostre Pere, mais mon indisposition de la gravelle m'en a empesch\u00e8.\nJe ne manqueray pas dez que ie me porteray un peu mieux de vous veoir.\nMonsieur <span class=\"rpername\" title=\"Fullenius, Bernhardus (1640-1707)\">de Fullenius</span> Bourgem<span class=\"sup\">r</span>. de Franeker m'a mis lenclose entre mes mains pour vous les faire tenir, cest dommage pour le publiq quon ne donne de l'employ a cest honnest homme. Il ny a rien de nouueau icy. Mon Prince est all\u00e9 a Dessau pour y acheuer son mariage auec la 2<span class=\"sup\">de</span> fille du <span class=\"upername\">Prince d'Anhalt</span>. Je suis en attendant l'honneur de vos commandemens</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Vegelin van Claerbergen, Philip Ernst (1613-1693)\">Vegelin de Claerbergen</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">de Lewarden ce 28 aoust st. loci 1683.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.832\">pour Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n"
+}

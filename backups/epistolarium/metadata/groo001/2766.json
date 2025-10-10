@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2766",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1636-09-22",
+        "language": "French"
+    },
+    "pid": "groo001/2766",
+    "keywords": {
+        "words": [
+            "troupes",
+            "ennemy",
+            "quitter",
+            "affaires",
+            "duc"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-09-22 (Groot, Hugo de - Marin, Charles)",
+                "score": "100%",
+                "id": "groo001/2766"
+            },
+            {
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "score": "83%",
+                "id": "groo001/2205"
+            },
+            {
+                "title": "1636-08-19 (Groot, Hugo de - Marin, Charles)",
+                "score": "81%",
+                "id": "groo001/2717"
+            },
+            {
+                "title": "1636-09-22 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "score": "81%",
+                "id": "groo001/2768"
+            },
+            {
+                "title": "1636-07-29 (Groot, Hugo de - Marin, Charles)",
+                "score": "81%",
+                "id": "groo001/2690"
+            },
+            {
+                "title": "1635-11-07 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "score": "81%",
+                "id": "groo001/2348"
+            },
+            {
+                "title": "1635-08-21 (Groot, Hugo de - Marin, Charles)",
+                "score": "80%",
+                "id": "groo001/2245"
+            },
+            {
+                "title": "1642-02-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "score": "80%",
+                "id": "groo001/5608"
+            },
+            {
+                "title": "1635-11-27 (Groot, Hugo de - Marin, Charles)",
+                "score": "79%",
+                "id": "groo001/2367"
+            },
+            {
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "score": "79%",
+                "id": "groo001/5982"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.479\">Vos lettres du dernier d'Aougst et du 8<span class=\"sup\">e</span> de septembre m'ont est\u00e9 d\u00e9livr\u00e9es par diverses voyes au mesme iour du 16 de sept. J'ay envoy\u00e9 ce qui estoit pour monsieur le grand chancelier avecq des recommandations de vostre persone et de voz affaires. Son Ex.<span class=\"sup\">ce</span> a est\u00e9 receu en Su\u00e8de avecq des honneurs admirables et travaille pour le public esp\u00e9rant de faire passer bientost des nouvelles troupes dans l'Allemagne s'il ne les y meine luy mesme.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.438\">Nous (!) affaires en ces quartiers ne vont pas mal, puisque le <span class=\"rpername\" title=\"Ban\u00e9r, Johan Gustafsson (1596-1641)\">marescal Banier</span> estant renforc\u00e9 par <span class=\"rpername\" title=\"Leslie, Alexander (1580-1661)\">Lesle</span> a faict quitter \u00e0 Maracini ses posses, lequel se retire vers la Saxe.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.408\">Outre cela noz Su\u00e9dois ont pris le ville de Lunenbourg et un fort chasteau \u00e0 quatre lieues de Hambourg nomm\u00e9 Winsem et ont accord\u00e9 leurs diff\u00e9rents avecq Danemarq.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.289\">L'ennemy depuis quelque temps n'advance rien en France, ayant contre luy en Bourgogne les troupes du <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">prince de Cond\u00e9</span>, du <span class=\"rpername\" title=\"Nogaret de La Valette, Louis de (1593-1639)\">cardinal de la Valette</span> et du <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc de Weimar</span> et en Picardie la grande arm\u00e9e, dont l'avantguarde est command\u00e9e par monsieur le comte, le corps de bataille par monsieur et l'arri\u00e8reguarde par le roy estant en personne \u00e0 Senlis. Roy est repris et on esp\u00e8re en peu de temps faire quitter l'ennemy la France n'estant pas grande apparence qu'il puisse d\u00e9fendre aultre place que Corbie, laquelle il a fort bien fortifi\u00e9e.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.633\">Nous soubhaittons touts icy la sant\u00e9 de M.<span class=\"sup\">r</span> le <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">duc de Rohan</span> et la prosp\u00e9rit\u00e9 de ses affaires.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.458\">Vostre serviteur.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.310\">A Paris, ce 22 de sept. 1636.</p>\n</div>\n</div>\n"
+}

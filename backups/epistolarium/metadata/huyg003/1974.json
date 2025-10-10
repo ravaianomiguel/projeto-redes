@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "v\u00f3tre",
+            "m\u00e9me",
+            "estime"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-11-18 (Guisony, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1974"
+            },
+            {
+                "score": "83%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "82%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "82%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "82%",
+                "title": "1648-05 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8631"
+            },
+            {
+                "score": "81%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "81%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "81%",
+                "title": "1646-03-06 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7526"
+            },
+            {
+                "score": "81%",
+                "title": "1635-04-07 (Pas, Manass\u00e8s de - Groot, Hugo de)",
+                "id": "groo001/2050"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-11-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Avignon (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Guisony, Pierre (fl. 1660-1673)",
+        "pid": "huyg003/1974",
+        "language": "French"
+    },
+    "pid": "huyg003/1974",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.403\">A l'occasion de quelques entretiens de philosophie que i'ay l'honneur d'auoir icy aueq des personnes de qualit\u00e9, i'ay pri\u00e9 le R.P. <span class=\"upername\">Goudin</span> de me procurer la machine pneuphmatique de Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span> v\u00f3tre ami & le mien; & de la faire examiner \u00e0 quelque intelligente personne, auant que de me l'enuo\u00efer, de peur que la faute de l'ouurier me donna de la confusion dans l'execution des experiences. Sans mentir ie n'ay pas en cella io\u00fc\u00e9 d'un mediocre bonheur, quand il s'est adress\u00e9 \u00e0 vous, & qu'en acceptant le parti Vous luy a\u00ef\u00e9s temoign\u00e9 de ne m'auoir pas entierement oubli\u00e9. Depuis que i'eus l'auantage de vous aborder quelquefois \u00e0 la Haye, ie conceus Monsieur, des sentimens si releu\u00e9s de vous, que m\u00e9me ie ne p\u00f9s pas etant \u00e0 Rome vous en cacher quelque legere demonstration sur le suiet de votre systeme de Saturne; & ce qu'il y \u00e0 de gens d'etude & d'esprit en ces prouinces s\u00e1uent assez \u00e0 quel point i'estime le v\u00f3tre, & que l'\u00e1quisition que le Roy \u00e0 faite de v\u00f3tre personne \u00e0 la France surpasse \u00e1 mon auis la conquete de Hollande. Ce seroit sans doute, Monsieur, porter trop\nloing ma curiosit\u00e9, que d'ambitioner de s\u00e1uoir v\u00f3tre vie, vos decouuertes & vos desseins dans les sciences; J'oseray bien vous dire ingen\u00fament que la passion de m'instruire est en moy si forte, que ie souhaiterois m\u00e9me de penetrer jusqu'\u00e0 la moindre de vos pens\u00e9es. S'il y auoit en ce pa\u00efs, Monsieur, quelque chose digne de vos recherches, ie prendrai la liberte de vous y offrir mes derniers empressemens; & de vous asseurer qu'il n'y a personne au monde qui soit aueq plus d'estime & de respet que moy</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Guisony, Pierre (fl. 1660-1673)\">Guisony</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Auignon le 18<span class=\"sup\">e</span> 9<span class=\"sup\">bre</span> 1673.</p>\n</div>\n</div>\n"
+}

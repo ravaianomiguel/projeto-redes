@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "lamina",
+            "vitrum",
+            "tornatorio",
+            "schamno",
+            "canali",
+            "laminam",
+            "polituram",
+            "vitra",
+            "vitri",
+            "vitro",
+            "simili",
+            "circulo",
+            "aequalis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663 (Gutschoven, Gerard van - Huygens, Christiaan)",
+                "id": "huyg003/1147"
+            },
+            {
+                "score": "71%",
+                "title": "1653-02-10 (Gutschoven, Gerard van - Huygens, Christiaan)",
+                "id": "huyg003/0152"
+            },
+            {
+                "score": "51%",
+                "title": "1652-11-04 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0135"
+            },
+            {
+                "score": "51%",
+                "title": "1653-02-10 (Gutschoven, Gerard van - Huygens, Christiaan)",
+                "id": "huyg003/0151"
+            },
+            {
+                "score": "50%",
+                "title": "1683-02-06 (Huygens, Christiaan - Alberghetti, Sigismondo)",
+                "id": "huyg003/2289"
+            },
+            {
+                "score": "50%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "49%",
+                "title": "1686-10-10 (Tschirnhaus, Ehrenfried Walther von - Huygens, Christiaan)",
+                "id": "huyg003/2444"
+            },
+            {
+                "score": "49%",
+                "title": "1656-10 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0347"
+            },
+            {
+                "score": "48%",
+                "title": "1684-08-31 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/2364"
+            },
+            {
+                "score": "48%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663",
+        "extraFields": [],
+        "appendixOf": "huyg003/1146",
+        "appendices": [],
+        "senderLoc": "[Leuven (be)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gutschoven, Gerard van (1615-1668)",
+        "pid": "huyg003/1147",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1147",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.201\">Jnstrumentum ad vitra minoris sphaerae terenda.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill73.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill73.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.105\">Laminam eream AB schamno tornatorio affixam excavabis secundum circulum CD cuneo parato in formam circuli aequalis circulo vitri formandi. dico aequalis circulo maximae sphaerulae cuius lens particulam referat. in hoc excabato canali CD, atteres vitra capulae affixa et canali appressa: modo capulam in manu continuo dum vitrum attertur vertas, ut ex omni parte vitrum aequaliter atteratur: consultissimum autem erit laminam AB ita disponere et tornatorium schamnum ita parare, ut lamina horizontaliter circumagatur, nam hoc modo non tam facile arena decidet. vltimam autem polituram vitro addes simili lamina sed stannea terra tripolitana inserta: vel lamina simili lignea ex ligno aliquo molliori, quale est salicis, vel populi.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.044\">Lentes cavas formabis sphaerula stannea vel plombea EF schamno tornatorio affixa ut vides, polies vero eadem sphaerula vel lignea ut superius dictum terra tripolitana inserta.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill74.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill74.gif\"/></div></p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill75.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill75.gif\"/></div></p>\n<p lang=\"la\" n=\"p7\" r=\"1.162\">Hoc concavo cono schamno tornatorio affixo, scabies vitrorum limbos polies, ne dum ultimam in charta inducimus vitro polituram, particulae tenuiores vitri exsilientes et in poros chartae sese insinuantes vitrum deturpent.</p>\n</div>\n"
+}

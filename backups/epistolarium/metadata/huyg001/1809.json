@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03-06 (Huygens, Constantijn - Becker, Steven)",
+                "id": "huyg001/1809"
+            },
+            {
+                "score": "60%",
+                "title": "1676-01-25 (Huygens, Constantijn - Broeckhuijsen, van)",
+                "id": "huyg001/7003"
+            },
+            {
+                "score": "60%",
+                "title": "1615 (Huygens, Constantijn - ?)",
+                "id": "huyg001/0015"
+            },
+            {
+                "score": "59%",
+                "title": "1647-04-17 (Ploos van Amstel, Gerard - Huygens, Constantijn)",
+                "id": "huyg001/4578"
+            },
+            {
+                "score": "58%",
+                "title": "1667-10-27 (Huygens, Constantijn - Boreel, Willem)",
+                "id": "huyg001/6628"
+            },
+            {
+                "score": "58%",
+                "title": "1647-01-24 (Vaisse, J.C. - Huygens, Constantijn)",
+                "id": "huyg001/4528"
+            },
+            {
+                "score": "57%",
+                "title": "1674-10-28 (B\u00f6kelman, Johannes Fredericus - Huygens, Constantijn)",
+                "id": "huyg001/6957"
+            },
+            {
+                "score": "57%",
+                "title": "1676-02-20 (Huygens, Constantijn - B\u00e9ranger, Pierre de)",
+                "id": "huyg001/7008"
+            },
+            {
+                "score": "56%",
+                "title": "1635-01-11 (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/1058"
+            },
+            {
+                "score": "52%",
+                "title": "1637-01-07 (Huygens, Constantijn - Laren, Dani\u00ebl van)",
+                "id": "huyg001/1520"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Becker, Steven (fl. 1638)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/1809",
+        "extra": {},
+        "date": "1638-03-06",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1809",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.169\">Vriendelijk dank voor het zenden der Indische stokken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">6 Mars 1638.</p>\n</div>\n</div>\n"
+}

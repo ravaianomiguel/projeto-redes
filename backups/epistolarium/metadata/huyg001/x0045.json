@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Stembor, Fran\u00e7oise de - Huygens, Constantijn)",
+                "id": "huyg001/x0045"
+            },
+            {
+                "score": "71%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            },
+            {
+                "score": "71%",
+                "title": "1627-03-20 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1141"
+            },
+            {
+                "score": "71%",
+                "title": "1624-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0893"
+            },
+            {
+                "score": "70%",
+                "title": "1625-05-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0978"
+            },
+            {
+                "score": "70%",
+                "title": "1638-06-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3632"
+            },
+            {
+                "score": "70%",
+                "title": "1625-04-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0963"
+            },
+            {
+                "score": "70%",
+                "title": "1631-04-10 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1616"
+            },
+            {
+                "score": "70%",
+                "title": "1622-04-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0750"
+            },
+            {
+                "score": "69%",
+                "title": "1628-06-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1267"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "doublet",
+            "jaarlijks",
+            "staen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Stembor, Fran\u00e7oise de",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg001/x0045",
+        "extra": {},
+        "date": "?",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/x0045",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.250\">Mijne zuster en ik - wij zijn oude menschen - \u2018hebben al ons clijn vermogen van capitael staen onder de hand van menhier <span class=\"upername\">Doublet</span> en niet op het land\u2019; wij trekken daarvan jaarlijks \u0192 550, maar als het nu \u2018sau staen op het lant\u2019, zouden wij jaarlijks \u0192 110 missen. Wilt gij uw best doen, dat het geld blijft bij den heer <span class=\"upername\">Doublet</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">21 October.</p>\n</div>\n</div>\n"
+}

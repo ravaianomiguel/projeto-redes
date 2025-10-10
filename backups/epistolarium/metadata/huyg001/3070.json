@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-07-22 (Volbergen, Thymen van - Huygens, Constantijn)",
+                "id": "huyg001/3070"
+            },
+            {
+                "score": "43%",
+                "title": "1664-02-07 (Huygens, Constantijn - Alibert, d')",
+                "id": "huyg001/6217"
+            },
+            {
+                "score": "41%",
+                "title": "1625-03-11 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0952"
+            },
+            {
+                "score": "41%",
+                "title": "1638 (Maubus, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/1788"
+            },
+            {
+                "score": "40%",
+                "title": "1663-06-06 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6103"
+            },
+            {
+                "score": "40%",
+                "title": "1646-02-24 (Vic, de - Huygens, Constantijn)",
+                "id": "huyg001/4275"
+            },
+            {
+                "score": "40%",
+                "title": "1665-11-19 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6472"
+            },
+            {
+                "score": "40%",
+                "title": "1643-09-09 (Bacx, Willem Maurits - Huygens, Constantijn)",
+                "id": "huyg001/3400"
+            },
+            {
+                "score": "40%",
+                "title": "1645-07-06 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4009"
+            },
+            {
+                "score": "40%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Volbergen, Thymen van (fl. 1638-1645)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Budberg (de)]",
+        "pid": "huyg001/3070",
+        "extra": {},
+        "date": "1642-07-22",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3070",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.112\">Er zijn leveranciers, die klagen, dat zij geene betaling krijgen; er moeten dus maatregelen worden genomen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hage, XXII July 1642.</p>\n</div>\n</div>\n"
+}

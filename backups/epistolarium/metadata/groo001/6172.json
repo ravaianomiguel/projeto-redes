@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-04-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6172"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-02 (Groot, Hugo de - ?)",
+                "id": "groo001/6194"
+            },
+            {
+                "score": "80%",
+                "title": "1643-01-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6034"
+            },
+            {
+                "score": "79%",
+                "title": "1641-06-29 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5255"
+            },
+            {
+                "score": "79%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "79%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            },
+            {
+                "score": "79%",
+                "title": "1636-09-02 (Groot, Hugo de - Sublet, Fran\u00e7ois)",
+                "id": "groo001/2742"
+            },
+            {
+                "score": "79%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "78%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "continu\u00e9",
+            "roy",
+            "pay\u00e9",
+            "navires",
+            "terme",
+            "trouppes",
+            "parlement",
+            "soubs",
+            "terre",
+            "angleterre",
+            "arm\u00e9e"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6172",
+        "extra": {},
+        "date": "1643-04-14",
+        "language": "French"
+    },
+    "pid": "groo001/6172",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.298\">Le roy se porte mieux et a fait sortir de la cour monsieur <span class=\"rpername\" title=\"Sublet, Fran\u00e7ois (1589-1645)\">de Noyers</span>, homme cy-devant fort puissant dans l'esprit du roy et peu aim\u00e9 des protestans, qui tenoient sa devotion suspecte. Le roy a pay\u00e9 \u00e0 la Suede le terme du demi-an escheu en Novembre. Le terme suivant doit estre pay\u00e9 au mois de Juillet ou Aougst.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.520\">On menace la Franche-Comt\u00e9. Le roy de la Grand-Bretagne commence \u00e0 avoir de navires vers le ouest d'Angleterre et les trouppes par terre s'augmentent plus que celles du parlement, lequel a invit\u00e9 \u00e0 prendre service soubs le <span class=\"rpername\" title=\"Devereuz, Robert (1591-1646)\">comte d'Essex</span> tous les apprentifs de mestiers soubs promesse que ce temps-l\u00e0 qu'ils serviront leur profitera \u00e0 obtenir la maistrise, tout ainsi comme s'ils eussent continu\u00e9 \u00e0 servir, dont quelques galands ont pris occasion de faire une requeste au nom des escoliers, priant d'avoir permission de se mettre aussi dans l'arm\u00e9e du parlement \u00e0 condition qu'apr\u00e8z avoir servi ils passeront pour docteurs, comme s'ils eussent continu\u00e9 leurs estudes. On trouve icy fort mauvais que les navires parlamentaires ont tir\u00e9 de coups de canon contre une cabane, dans laquelle la reine d'Angleterre estoit lorsqu'elle estoit abord\u00e9e, et mesme tu\u00e9 quelques-uns de ses domestiques.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.408\">Le <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">roy de Danemarcq</span> continue \u00e0 estre arm\u00e9 par mer et par terre, sans qu'on s\u00e7ache son dessein. L'arm\u00e9e du <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescal Torstenson</span> est dans la Lusace renforc\u00e9e des trouppes qui ont est\u00e9 aux princes de Lunenburg et de ce qu'on a peu tirer de nos guarnisons.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.553\">Je demeure, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">le vostre.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.302\">Le 14 de May [<span class=\"i\">sic</span>] 1643.</p>\n</div>\n</div>\n"
+}

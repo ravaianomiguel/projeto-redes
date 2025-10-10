@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "practicos",
+            "delineatione",
+            "figuris",
+            "aliquis",
+            "viris",
+            "occasionem",
+            "interim",
+            "ipsum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-24 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0002"
+            },
+            {
+                "score": "83%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "82%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            },
+            {
+                "score": "82%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "82%",
+                "title": "1674-02-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1987"
+            },
+            {
+                "score": "82%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "82%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "82%",
+                "title": "1653-11-29 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/0167"
+            },
+            {
+                "score": "82%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "82%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0002",
+        "language": "Latin"
+    },
+    "pid": "swam001/0002",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.016\">Curiosissime expertissimeque vir</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.279\">Ecce tibi observationes anatomic\u00e6 qu\u00e6dam rariores, inter quas auctorem nota in structur\u00e6 valvularumque lymphaticorum vasorum delineatione, elegantissime et [illam] et valvulas expressisse, imo et ipsum a mea delineatione (tibi cum [Pari]siis degerem s\u00e6pius ostensa) in suis figuris vix discrepuisse. an [vero] meas viderit delineationes nunquam asserere valeo, interim ipsum quodammodo occasionem eas lustrandi habuisse nullus dubito, aliquis enim inter practicos amstelodamenses illas ante annum a me habuit. Pr\u00e6terito autem anno 1664 mense junii, eas Salmurii in Gallia prima vice delineavi, et variis viris curiosis ostendi, paucis vero diebus post 28 Iunii nempe eas ad Dom: <span class=\"rpername\" title=\"Stensen, Niels (1638-1686)\">Sten[oni]um</span> tunc temporis Hafni\u00e6 degentem misi; verum meus parens qui ubinam esset St: ignorabat epistolam suis cum figuris ad su[u]m reditum servare voluit, interim et viris egregiis, Epistola enim aperta erat, data occasione aliquando ostendit. Sic in principio statim postquam mea delineatio Amstelodami visa fuerit aliquis inter practicos egregius eas sibi delineandas curavit. Quicquid sit, hominem amo, vehementerque gaudeo veritatem tandem elucere, et cum nihil non tibi debeo, nolui hanc occasionem in qua curiositati tu\u00e6 satisfacere potui, perdere.</p> \n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\">Vale elegantissime vir et me ama. <span class=\"rpername\" title=\"Stensen, Niels (1638-1686)\">Stenonio</span> salutem dices.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.430\">ad tua officia qu\u00e6libet\n<br/>paratissimus\n<br/><span class=\"rpername\" title=\"Swammerdam, Jan (1637-1680)\">Ioannes Swammerdam</span></p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">dabam Amstelod. 1665 24. 7bris</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.622\">Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span>\n<br/>[Consei]ller dans les conseils\n<br/>[du Roy], au Marais\n<br/>a\n<br/>Paris.</p>\n</div>\n"
+}

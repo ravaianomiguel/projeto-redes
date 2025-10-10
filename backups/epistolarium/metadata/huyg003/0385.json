@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-04-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0385"
+            },
+            {
+                "score": "78%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            },
+            {
+                "score": "78%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "77%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "77%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "77%",
+                "title": "1621-09-24 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0694"
+            },
+            {
+                "score": "77%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "77%",
+                "title": "1627-01-24 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1126"
+            },
+            {
+                "score": "77%",
+                "title": "1609-10-21 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0176"
+            },
+            {
+                "score": "76%",
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1892"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0385",
+        "extra": {},
+        "date": "1657-04-14",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0385",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"la\">\nQuam Christianam, Christiane, gratiam<br/>\nPatri rependis! qui semel vitam tibi<br/>\nCasu caducam contulit, fluxam, brevem,<br/>\nHuic arte longam prorogas et perpetem,<br/>\nEt alterum sic te Patris praestas Patrem.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">14 Apr. 1657.</p>\n</div>\n</div>\n"
+}

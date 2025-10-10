@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "trapezium",
+            "area",
+            "trianguli",
+            "diagonios",
+            "trapezii",
+            "aequatio",
+            "valores",
+            "areae",
+            "quadratura",
+            "datae",
+            "aequalis",
+            "quatuor",
+            "loco"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-06 (Monforte, Antonio de - Huygens, Christiaan)",
+                "id": "huyg003/2128"
+            },
+            {
+                "score": "77%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "75%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            },
+            {
+                "score": "75%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "75%",
+                "title": "1663-12 (Peyr\u00e8re, Isaac la - Huygens, Christiaan)",
+                "id": "huyg003/1184"
+            },
+            {
+                "score": "75%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "75%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "75%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Colbert, Jean Baptiste)",
+                "id": "huyg003/1787"
+            },
+            {
+                "score": "75%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "74%",
+                "title": "1691-10 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2713"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Monforte, Antonio de (1664-)",
+        "pid": "huyg003/2128",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2128",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.296\"> Ex datis quatuor lineis trapezium efficere aream datae aequalem habens.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill13.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill13.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.065\">Datae quatuor lineae vocentur <span class=\"i\">a</span>, <span class=\"i\">b</span>, <span class=\"i\">c</span>, <span class=\"i\">d</span>. Area data cui aequalis esse debet area Trapezii <span class=\"i\">t</span>, diagonios <span class=\"math\">BD</span> <span class=\"i\">y</span>. Ex his ad aequationem, quae diagonion explicat, unde determinationem area[e] trapezii accipit, sic devenimus.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.077\">Semissis summae laterum trianguli <span class=\"math\">ABD</span> est <span class=\"i\">c</span> + <span class=\"i\">d</span> + <span class=\"i\">y</span>/2 differentiae inter hanc semissen, et singula latera, <span class=\"i\">d</span> + <span class=\"i\">y</span> - <span class=\"i\">c</span>/2. <span class=\"i\">c</span> + <span class=\"i\">y</span> - <span class=\"i\">d</span>/2. <span class=\"i\">c</span> + <span class=\"i\">d</span> - <span class=\"i\">y</span>/2 quae mutuo ductu efficiunt 2<span class=\"i\">ccdd</span> + 2<span class=\"i\">ccyy</span> - <span class=\"i\">y</span><span class=\"sup\">4</span> - <span class=\"i\">d</span><span class=\"sup\">4</span> + 2<span class=\"i\">dd</span> - <span class=\"i\">c</span><span class=\"sup\">4</span>/16 quadratura areae trianguli <span class=\"math\">ABD</span> e\u00e0demque ratione quadratura areae alterius trianguli <span class=\"math\">BDC</span> invenitur 2<span class=\"i\">aabb</span> + 2<span class=\"i\">bbyy</span> - <span class=\"i\">y</span><span class=\"sup\">4</span> - <span class=\"i\">b</span><span class=\"sup\">4</span> + 2<span class=\"i\">aa</span> - <span class=\"i\">a</span><span class=\"sup\">4</span>/16 Atqui trapezium divisum est in haec duo triangula, erit, (suppositis brevitatis gratia loco 2<span class=\"i\">ccdd</span> - <span class=\"i\">d</span><span class=\"sup\">4</span> - <span class=\"i\">c</span><span class=\"sup\">4</span>, <span class=\"i\">h</span>, et loco 2<span class=\"i\">cc</span> + 2<span class=\"i\">dd</span>, <span class=\"i\">k</span> nec non pro 2<span class=\"i\">aabb</span> - <span class=\"i\">b</span><span class=\"sup\">4</span> - <span class=\"i\">a</span><span class=\"sup\">4</span>, <span class=\"i\">s</span> et pro 2<span class=\"i\">bb</span> + 2<span class=\"i\">aa</span>, <span class=\"i\">g</span>) aequatio inter + <span class=\"i\">t</span> et \u221a<span class=\"i\">s</span> + <span class=\"i\">gyy</span> - <span class=\"i\">y</span>4/16 + \u221a<span class=\"i\">h</span> + <span class=\"i\">kyy</span> - <span class=\"i\">y</span>4 / 16. Sublataque asymmetria fit</p>\n<p lang=\"en\" n=\"p5\" r=\"1.129\"><table>\n<tr>\n<td><span class=\"i\">y</span><span class=\"sup\">4</span> \u221e 2<span class=\"i\">ghyy</span> + 2<span class=\"i\">fh</span></td></tr>\n<tr>\n<td>- 2<span class=\"i\">gf</span> - <span class=\"i\">ff</span></td></tr>\n<tr>\n<td>+ 32<span class=\"i\">gtt</span> - <span class=\"i\">hh</span></td></tr>\n<tr>\n<td>+ 32<span class=\"i\">ktt</span> - 32<span class=\"i\">htt</span></td></tr>\n<tr>\n<td>+ 2<span class=\"i\">kf</span> + 32<span class=\"i\">ftt</span></td></tr>\n<tr>\n<td>- 2<span class=\"i\">kh</span> + 256<span class=\"i\">t</span><span class=\"sup\">4</span></td></tr>\n<tr>\n<td>_____</td></tr>\n<tr>\n<td><span class=\"i\">kk</span> + <span class=\"i\">gg</span> + 64<span class=\"i\">tt</span> - 2<span class=\"i\">kg</span></td></tr>\n</table></p>\n<p lang=\"la\" n=\"p6\" r=\"1.240\">Si vero speciebus sequentes valores tribuantur, <span class=\"i\">a</span> 13, <span class=\"i\">b</span> 5, <span class=\"i\">c</span> 20, <span class=\"i\">d</span> 16, fiet <span class=\"i\">h</span> aequalis ipsi <span class=\"i\">f</span>, ac aequatio in hanc breviorem mutabitur</p>\n<p lang=\"la\" n=\"p7\" r=\"1.178\"><span class=\"i\">y</span><span class=\"sup\">4</span> \u221e 32<span class=\"i\">gttyy</span> - 256<span class=\"i\">t</span><span class=\"sup\">4</span> 32<span class=\"i\">ktt</span> + 64<span class=\"i\">ftt</span>/<span class=\"i\">kk</span> + <span class=\"i\">gg</span> + 64<span class=\"i\">tt</span> - 2<span class=\"i\">kg</span> ubi si pro <span class=\"i\">g</span>, <span class=\"i\">k</span> et <span class=\"i\">f</span> projuxta valores restituantur, et pro <span class=\"i\">t</span>, assumatur 126, totaque aequatio eveletur, ac juxta dictas regulas corrigatur expliceturque, emerget 144 pro <span class=\"i\">yy</span>, et diagonios <span class=\"math\">BD</span> erit 12, Hinc si supra diagonon <span class=\"math\">BD</span>, utrumque triangulum <span class=\"math\">BAD</span>, <span class=\"math\">BCD</span>, constitui intelligantur, ita ut trapezium <span class=\"math\">ABCD</span> efficiant, quaesito satisfactum est.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-10-22 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0241"
+            },
+            {
+                "score": "46%",
+                "title": "1651-06-02 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5148"
+            },
+            {
+                "score": "44%",
+                "title": "1655-08-12 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0231"
+            },
+            {
+                "score": "44%",
+                "title": "1641-12 (Coigneux, Jacques le - ?)",
+                "id": "groo001/5530-01"
+            },
+            {
+                "score": "43%",
+                "title": "1660-04-22 (Huygens, Constantijn - Cusance, Be\u0301atrix de)",
+                "id": "huyg003/0744"
+            },
+            {
+                "score": "42%",
+                "title": "1674-08-03 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1996"
+            },
+            {
+                "score": "41%",
+                "title": "1641-04-22 (Martinaye, de la - Huygens, Constantijn)",
+                "id": "huyg001/2696"
+            },
+            {
+                "score": "40%",
+                "title": "1686-10-01 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2438"
+            },
+            {
+                "score": "40%",
+                "title": "1658-03-04 (Huygens, Constantijn - Cusance, Be\u0301atrix de)",
+                "id": "huyg001/5576"
+            },
+            {
+                "score": "40%",
+                "title": "1663-11-29 (Doubleth, Phil. - Huygens, Christiaan)",
+                "id": "huyg003/1172"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": "huyg003/0240",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0241",
+        "extra": {},
+        "date": "1655-10-22",
+        "language": "French"
+    },
+    "pid": "huyg003/0241",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.304\">c'est le b mol de ci.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill139.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill139.gif\"/></div>.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.388\">Je n'ay encore pu avoir que ce second couplet. la chanson a est\u00e8 faite pour la Meneville la plus jolie entre les filles de la Reine.</p>\n</div>\n"
+}

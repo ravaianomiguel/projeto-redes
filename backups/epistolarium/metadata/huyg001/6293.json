@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "zaak"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-06-15 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6293"
+            },
+            {
+                "score": "69%",
+                "title": "1664-05-21 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6278"
+            },
+            {
+                "score": "57%",
+                "title": "1664-06-04 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6286"
+            },
+            {
+                "score": "55%",
+                "title": "1633-11-24 (Petersdorff, C.B. de - Huygens, Constantijn)",
+                "id": "huyg001/0850"
+            },
+            {
+                "score": "52%",
+                "title": "1643-05-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6217"
+            },
+            {
+                "score": "51%",
+                "title": "1664-06-22 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6296"
+            },
+            {
+                "score": "51%",
+                "title": "1666-05-16 (Huygens, Constantijn - Solms-Braunfels, Louise Christina van)",
+                "id": "huyg001/6558"
+            },
+            {
+                "score": "51%",
+                "title": "1641-11-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5460"
+            },
+            {
+                "score": "51%",
+                "title": "1626-03-13 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1062"
+            },
+            {
+                "score": "50%",
+                "title": "1662-10-18 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5935"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-06-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6293",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6293",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.198\">Gelukkig, dat gij maar voor korten tijd naar Engeland gaat. Er is ruzie tusschen den advokaat en den heer <span class=\"rpername\" title=\"Bergairolles, de (fl. 1669)\">de Berguerolles</span>; de zaak is voor het Parlement. De zaak van de Carmelieten is beslist. De brievenbode, die indertijd op aanstoken van <span class=\"rpername\" title=\"Sylvius, Jean (fl. 1662-1666)\">Sylvius</span> en <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> werd aangesteld, is een proces begonnen wegens achterstallig salaris.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orange, ce 15 Juin 1664.</p>\n</div>\n</div>\n"
+}

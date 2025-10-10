@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "plaist",
+            "escrire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-01-01 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0948"
+            },
+            {
+                "score": "84%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            },
+            {
+                "score": "83%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "82%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "82%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "82%",
+                "title": "1659-03-07 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0594"
+            },
+            {
+                "score": "82%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "81%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "81%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06-12 (Holles, Denzil - Huygens, Christiaan)",
+                "id": "huyg003/1418"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-01-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0950",
+            "huyg003/0949",
+            "huyg003/0951"
+        ],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Carcavy, Pierre de (1600-1684)",
+        "pid": "huyg003/0948",
+        "language": "French"
+    },
+    "pid": "huyg003/0948",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Ce 1 Janvier 1662.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.596\">Mon abscensce de Paris durant quatre a cinq moys m'ayant empesch\u00e9 de me donner l'honneur de vous escrire, agreez s'il vous plaist que Je vous rende astheure ce deuoir et que Je vous fasse part de quelques propositions que J'ay receues de Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>.\nJe les mets dans ce pacquet, et ne doute point que vous n'en receuiez beaucoup de satisfaction, il me demande de vos nouuelles, et de ces belles speculations que Je luy auois fait esperer que vous donneriez bientost au public, mais comme nous auons est\u00e9 longtems sans scauoir mesme le lieu ou vous estiez, faictes moy s'il vous plaist la grace Monsieur de me mander ce que ie luy en dois escrire, et de croire que J'auray toute ma vie le respect que ie dois pour vostre merite et pour vostre vertu estant auec passion,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.506\">Monsieur\n<br/>Vostre tres humble et obeissant seruiteur, <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">De Carcauy</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.233\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens Seigneur de Zulychem</span> a la Haye En Hollande.\n<br/>12.</p>\n</div>\n"
+}

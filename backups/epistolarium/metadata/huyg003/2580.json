@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "abusant",
+            "mouuement"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-04-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2580"
+            },
+            {
+                "score": "85%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "84%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "84%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "84%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "84%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "83%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1101"
+            },
+            {
+                "score": "83%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            },
+            {
+                "score": "83%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "83%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-04-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2581"
+        ],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2580",
+        "language": "French"
+    },
+    "pid": "huyg003/2580",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"> Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'hospital</span> a <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span></p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.502\">J'ay toujours eu, Monsieur, vne estime tres particuliere pour les scauans ouurages, que uous nous auez donnez. Le traitt\u00e9 du centre d'oscillation n'est pas a mon sens vn des moins ingenieux, et l'on y voit partout des marques de cette eleuation d'esprit qui vous met si fort au-dessus du reste des hommes; c'est\npourquoy j'ay est\u00e9 surpris que certaines gens abusant de la pens\u00e9e de Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span>, que la mesme quantit\u00e9 de mouuement se conserue toujours dans la nature, ayent os\u00e9 l'attaquer; je dis expressement, abusant, car quoi qu'il y ait beaucoup de rencontres, ou le mouuement semble se perdre, l'on peut neanmoins raisonnablement penser qu'il se communique aux corps inuisibles; mais cecy est vne question purement phisique que je ne pretens nullement approfondir. et je ne me sers que du principe du leuier pour prouuer la verit\u00e9 de vostre regle, comme vous verrez dans le petit ecrit que je vous enuoie. Si vous en estes content vous me ferez plaisir de le faire inserer dans vos journaux de Holande, au reste Monsieur, nous attendons auec grande impatience vostre liure de dioptrique et nous ne doutons point qu'il ne reponde parfaitement a la haute id\u00e9e que nous en auons conceu\u00eb. Je suis, tres parfaittement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.527\">Monsieur\n<br/>Vostre treshumble et tres obeissant seruiteur\n<br/>Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Paris ce 18<span class=\"sup\">e</span> auril 1690.</p>\n</div>\n</div>\n"
+}

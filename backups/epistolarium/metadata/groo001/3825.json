@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-11-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3825"
+            },
+            {
+                "score": "83%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            },
+            {
+                "score": "82%",
+                "title": "1633-11-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1895"
+            },
+            {
+                "score": "82%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "82%",
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2302"
+            },
+            {
+                "score": "81%",
+                "title": "1637-01-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2913"
+            },
+            {
+                "score": "81%",
+                "title": "1623-07-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0842"
+            },
+            {
+                "score": "81%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "81%",
+                "title": "1624-02-02 (Groot, Hugo de - Groot, Johan Hugo de)",
+                "id": "groo001/0877"
+            },
+            {
+                "score": "81%",
+                "title": "1643-02-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6079"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "incepit",
+            "illic",
+            "parte"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3825",
+        "extra": {},
+        "date": "1638-11-01",
+        "language": "Latin"
+    },
+    "pid": "groo001/3825",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.203\">Sero vespere a parentibus redux non possum omittere, quin tibi nuntiem me Sylvaeducis invisisse sororem in dextra corporis parte paralysi correptam, quae post meum adventum et febre carere incepit et lingua ac memoria melius uti incepit. Medicus, qui illic est, sane bonus morbum esse chronicum ait, rediisse aliis suis medicaminibus pristinas vires, tantumdem et de sorore se sperare, nisi nova ingruat e cerebro defluxio, obstare tamen tempus anni aegris et praesertim ejusmodi grave. Ita ego post aliquot dierum moram commendata sororis cura medico, marito et tribus, qui illic adsunt, liberis ad mea me recepi. Ego ut humanorum casuum non sum inscius ita - ut verum fatear - ab ista parte nihil\nmetuebam mali. Faxit Deus Optimus Maximus, ut omnia nobis in salutem cedant.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.107\">Parentes valent et ad nos Hagam affectant viam.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.019\">Raptissime.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae, 1 Novembris 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.517\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de A Paris.</p>\n<p lang=\"de\" n=\"p8\" r=\"1.097\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 1 Nov. 1638 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.254\"><span class=\"i\">En boven aan de brief:</span> Rec. 11 Nov.</p>\n</div>\n"
+}

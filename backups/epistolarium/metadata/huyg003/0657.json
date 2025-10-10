@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-08-24 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0657"
+            },
+            {
+                "score": "81%",
+                "title": "1642-07-14 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5788"
+            },
+            {
+                "score": "81%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "81%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "81%",
+                "title": "1623-09-24 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0851"
+            },
+            {
+                "score": "81%",
+                "title": "1643-08-24 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6383"
+            },
+            {
+                "score": "81%",
+                "title": "1615-08-25 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/0415"
+            },
+            {
+                "score": "80%",
+                "title": "1635-03-09 (Groot, Hugo de - Saumaise, Claude de)",
+                "id": "groo001/2004"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-23 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6224"
+            },
+            {
+                "score": "80%",
+                "title": "1625-04-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0970"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roma"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0658"
+        ],
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0657",
+        "extra": {},
+        "date": "1659-08-24",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0657",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.076\">Communico tibi quae Roma, ad me, quidam e meis discipulis, ante pauculos menses, eo missus, 2<span class=\"sup\">a</span> Augusti scribit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.289\">Vides hinc, quam prudenter consilio illorum morem gesseris, qui publicj ivris faceres tuam Jnuentionem, authores fuerunt. etiam Roma Jnuentum foetumque tuum admiratur. Finio rogans me solito affectu prosequare.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.418\">Tuus quem nosti <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Greg. a Sto Vincentio</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Gandauj 24 Aug. 1659.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p6\" r=\"1.466\">Clarissimo Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio a Zulichem</span> Hagae Comitis.</p>\n</div>\n"
+}

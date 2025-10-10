@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-10-21 (Huygens, Constantijn - Cimenes, R.)",
+                "id": "huyg001/4692"
+            },
+            {
+                "score": "62%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "62%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "62%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "61%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "60%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "60%",
+                "title": "1643-06-10 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3271"
+            },
+            {
+                "score": "60%",
+                "title": "1658-04-15 (Gevaerts, Jan Caspar - Huygens, Constantijn)",
+                "id": "huyg001/5580"
+            },
+            {
+                "score": "59%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "59%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "zenden"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Cimenes, R. (fl. 1647)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/4692",
+        "extra": {},
+        "date": "1647-10-21",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4692",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.251\">Ik dank u zeer voor het zenden der composities. Ten gevolge van de traagheid van mijn Parijschen drukker kan ik uwe beleefdheid nog niet beantwoorden door het zenden van mijne <span class=\"i\">Pathodia</span>, maar ik hoop dat binnen enkele dagen te kunnen doen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">21 Ottob. 1647.</p>\n</div>\n</div>\n"
+}

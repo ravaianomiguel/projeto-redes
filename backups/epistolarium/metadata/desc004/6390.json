@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-05 (Descartes, Ren\u00e9 - Colvius, Andreas)",
+                "id": "desc004/6390"
+            },
+            {
+                "score": "86%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            },
+            {
+                "score": "86%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "86%",
+                "title": "1614-10-31 (Episcopius, Simon - Groot, Hugo de)",
+                "id": "groo001/0384"
+            },
+            {
+                "score": "86%",
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0864"
+            },
+            {
+                "score": "86%",
+                "title": "1627-09-08 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/1170"
+            },
+            {
+                "score": "86%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            },
+            {
+                "score": "86%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nocere",
+            "leges"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Colvius, Andreas (1594-1671)",
+        "senderLoc": "Egmond aan den Hoef (nl)",
+        "recipientLoc": "Dordrecht (nl)",
+        "pid": "desc004/6390",
+        "extra": {
+            "alt_id": [
+                "AM6-008-390",
+                "AT313",
+                "EJB434"
+            ]
+        },
+        "date": "1643-07-05",
+        "language": "Latin"
+    },
+    "pid": "desc004/6390",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.073\">Clarissimo et praestantissimo viro\n<br/><span class=\"rpername\" title=\"Colvius, Andreas (1594-1671)\">A. Colvio</span> Theologiae Doctori\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">R. Des Cartes</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.184\">Non ita mihi complaceo ut nihil a me fieri existimem,\nquod merito possit reprehendi; et tanta teneor cupiditate\nerrores meos cognoscendi, ut etiam injuste reprehendentes,\nquibus non est animus malus, mihi soleant esse pergrati. Et\nsane dubitare non debes quin litterae, quas a te accepi,\nsummopere me tibi devinciant: etsi enim in illis quaedam\nmea reprehendas, in quibus non mihi videor valde peccasse,\nac me componas cum homine a quo quammaxime differre\n<span class=\"pageBreak\"/>\nvelim, quia tamen ab animo peramico simulque ingenuo et\npio profectas esse animadverto, non modo illas libenter legi,\nsed etiam reprehensionibus tuis assensus sum. Dolendum\nest quod non omnes homines commodis publicis inserviant,\net aliqui sibi mutuo nocere conentur; at justam defensionem\nmeae famae suscipere cogebar, et uni forsan nocere ut pluribus\nprodessem. Transgressus sum leges charitatis; at credidi me\nad eas erga illum non magis teneri, quam erga ethnicum et\npublicanum, quia audiebam ipsum nec fratrum suorum nec\netiam Magistratuum precibus flecti potuisse. Non celebravi\nejus egregias dotes, vel non vidi; nam indefessos labores,\nmemoriam et qualemcumque doctrinam, tanquam instrumenta vitiorum, timenda in eo esse putavi, non laudanda;\nvitae vero probitatem et modestiam prorsus non vidi. Petis\netiam: cui bono? Ego bonum pacis quaesivi; nimis enim\nmulti adversarii quotidie in me insurgerent, si nullas unquam\n<span class=\"pageBreak\"/>\ninjurias propulsarem. Non dico quid de eo jam fiet, neque\nenim scio. Sed ejus domini super hac re videntur velle deliberare, ut ex celebri eorum programmate forte notasti.\nQuid vero ad illud respondeam, in chartis h\u00eec adjunctis, si\nplacet, leges, et scies eo pluris me facere virtutes tuas, quo\naliorum vitia magis aversor. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Egmundae op de Hoef, 5 Julii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.286\"><span class=\"i\">Adresse:</span>\n<br/>A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Colvius, Andreas (1594-1671)\">Colvius</span>\n<br/>Ministre de la parole de Dieu\n<br/>A Dordrecht.</p>\n</div>\n"
+}

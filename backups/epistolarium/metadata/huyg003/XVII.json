@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-29 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XVII"
+            },
+            {
+                "score": "69%",
+                "title": "1615-05-13 (Aubery du Maurier, Benjamin - Groot, Hugo de)",
+                "id": "groo001/0402"
+            },
+            {
+                "score": "67%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "67%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "66%",
+                "title": "1642-02 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5333"
+            },
+            {
+                "score": "66%",
+                "title": "1691-11-16 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2711"
+            },
+            {
+                "score": "66%",
+                "title": "1691-06 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2686"
+            },
+            {
+                "score": "66%",
+                "title": "1613-03-03 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0255"
+            },
+            {
+                "score": "66%",
+                "title": "1636-02-12 (Barlaeus, Caspar - Buchelius, Arnoldus)",
+                "id": "barl001/0318"
+            },
+            {
+                "score": "65%",
+                "title": "1642-08-07 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XII"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aristotelicos",
+            "aristotelem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg003/XVII",
+        "extra": {},
+        "date": "1644-07-29",
+        "language": "Latin"
+    },
+    "pid": "huyg003/XVII",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.116\">Perillustris domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.246\"><span class=\"upername\">Luciano</span> absoluto in <span class=\"upername\">Homeri</span> lectione jam sumus. Philosophiam quoque moralem vidimus ex <span class=\"rpername\" title=\"Burgersdijk, Franck Pieterszoon (1590-1635)\">Burgersdicio</span>: ea, ut et Logica, disputationibus tant\u00f9m deinceps videtur exercenda. Sed in Physicis quid fiet? quid sequemur? Philosophiamne hodie in Academijs receptam et Aristotelem, et Aristotelicos? an illum qui novatorem fecit Aristotelem, et cujus Physica jam diu sub praelo est? Inter Aristotelicos <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelinus</span>, qui Physicam edidit, multum commendatur <span class=\"rpername\" title=\"Burgersdijk, Franck Pieterszoon (1590-1635)\">Burgersdicij</span> disputationes naturales quas Collegium Physicum inscripsit, elegantes sunt et accuratae. multa vidit ille vir quae alios fug\u00eare...Quod ad rem Historicam, <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovicus</span> egoque Caesari summam manum imposuimus; novus est successor habendus. An <span class=\"upername\">Florus</span>? An <span class=\"upername\">Curtius</span>? An <span class=\"upername\">Livius</span>?...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.023\">Scribebam raptissime, urgente tabellario, Hagae IV. Cal. Aug. MDCXLIV.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.208\">Perillustris domine tuus omni obedientia servus\n<br/><span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Henricus Bruno</span></p>\n</div>\n</div>\n"
+}

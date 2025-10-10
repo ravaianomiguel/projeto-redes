@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5726"
+            },
+            {
+                "score": "91%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "90%",
+                "title": "1642-08-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5860"
+            },
+            {
+                "score": "90%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            },
+            {
+                "score": "89%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "89%",
+                "title": "1644-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7126"
+            },
+            {
+                "score": "89%",
+                "title": "1642-08-02 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5817"
+            },
+            {
+                "score": "89%",
+                "title": "1642-05-31 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5732"
+            },
+            {
+                "score": "89%",
+                "title": "1631-06-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1646"
+            },
+            {
+                "score": "89%",
+                "title": "1642-03-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5647"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bassaea",
+            "rivetum",
+            "dedita",
+            "edi",
+            "pacis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5726",
+        "extra": {},
+        "date": "1642-05-24",
+        "language": "Latin"
+    },
+    "pid": "groo001/5726",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.174\">Exspectabo eruditorum iudicia de Americanis. Hic meae coniecturae omnibus probantur. Habes hic mea ad <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivetum</span>, quae et <span class=\"rpername\" title=\"Milleti\u00e8re, Th\u00e9ophile Brachet de la (1588-1665)\">Mileterio</span> ostendi ante \u1f10\u03f0\u03b4\u1f79\u03c3\u03b9\u03bd et <span class=\"rpername\" title=\"Petau, Denis (1583-1652)\">Petavio</span>, viro certe pacis et emendationis amanti et antiquitatis peritissimo. Libros de Iure belli ac pacis nondum accepi.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.069\">Bassaea ante dies quinque dedita est. De Perpiniano res incerta est. Clausi aditus, sed magnae ibi vires Hispanorum et crescunt quotidie. In Anglia hoc tempore rege ab auxiliis externis destituto nulla poterit transactio fieri, nisi per quam parlamenti nova potestas confirmatur et ius quoddam nanciscatur longae possessionis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.106\"><span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">Rex Galliae</span> a febre liber ab haemorrhoidibus laborat. At de <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinali Richeliaco</span> omnia pessima metuuntur. Succus corporis in pus abit. Mens quoque non constat. <span class=\"rpername\" title=\"Mothe-Houdancourt, Philippe de la (1605-1657)\">Motta Odincurtius</span> it obsessum Tortosam. Bassaea Hispanis dedita die huius mensis XIII. Nunc illi Castellum Cameracisii - id oppidi nomen est - obsident. Venturi inde ad Landresiacum.\nNam <span class=\"rpername\" title=\"Beck, Johann von (1588-1648)\">Beckius</span> cum <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melone</span> se iunxit habentque ultra XXX millia. His impares sunt <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">Harcurtius</span> et <span class=\"rpername\" title=\"Gramont, Antoine de (1604-1678)\">Guichius</span> nec inter se concordes.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.442\">Saluta, quaeso, matrem, uxorem tuam ac liberos et amicos. Petrus ubi Amstelodamum migraverit, fac me certiorem,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 24 Maii 1642.</p>\n</div>\n<p lang=\"la\" n=\"p8\" r=\"1.262\">Si libelli contra <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivetum</span> exempla non satis cito aut non satis multa ad vos venerint, rectum erit ibi quoque eum libellum edi. Privatas chartas edi plane opus est quamprimum.</p>\n</div>\n"
+}

@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "section",
+            "conique",
+            "points",
+            "couppe",
+            "axes",
+            "paralleles",
+            "droits",
+            "angles",
+            "cost\u00e8",
+            "parabole"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-03-23 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2221"
+            },
+            {
+                "score": "71%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "65%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "65%",
+                "title": "1646-05 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7538"
+            },
+            {
+                "score": "64%",
+                "title": "? (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2193"
+            },
+            {
+                "score": "64%",
+                "title": "? (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0057"
+            },
+            {
+                "score": "64%",
+                "title": "1656-07-06 (Roberval, Gilles Personne de - Huygens, Christiaan)",
+                "id": "huyg003/0311"
+            },
+            {
+                "score": "63%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "62%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "62%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680-03-23",
+        "extraFields": [],
+        "appendixOf": "huyg003/2220",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hire, Philippe de la (1640-1718)",
+        "pid": "huyg003/2221",
+        "language": "French"
+    },
+    "pid": "huyg003/2221",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">23 de mars 1680.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Theoreme.</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.458\">Si une section conique couppe une autre section conique en quatre points, et que leur axes soient paralleles, ou a angles droits l'un a l'autre, ces quatre\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill65.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill65.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill66.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill66.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill67.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill67.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill68.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill68.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill69.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill69.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill70.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill70.gif\"/></div>\npoints seront dans la circonference d'un cercle. Les hyperboles opposees sont contees pour une section.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.431\">D'ou s'ensuit que si une section conique couppe une parabole en quatre points, ayant leur axes paralleles ou \u00e0 angles droits l'un a l'autre, la somme des perpendiculaires qui tombent des points d'intersection sur l'axe de la\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill71.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill71.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill72.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill72.gif\"/></div>\nparabole d'un et d'autre cost\u00e8 seront egales ou l'une perpend. d'une cost\u00e8 aux trois de l'autre.</p>\n</div>\n"
+}

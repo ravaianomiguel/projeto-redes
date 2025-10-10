@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "horizontal",
+            "meridien",
+            "zenith",
+            "andromede",
+            "vertical",
+            "saturne",
+            "orient",
+            "heures"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-08 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1599"
+            },
+            {
+                "score": "79%",
+                "title": "1667-08 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/1600"
+            },
+            {
+                "score": "67%",
+                "title": "1665-02-24 (Fabri, Honor\u00e9 - Aix de la Chaise, Fran\u00e7ois d')",
+                "id": "huyg003/1377"
+            },
+            {
+                "score": "66%",
+                "title": "1692-03-19 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2746"
+            },
+            {
+                "score": "64%",
+                "title": "1667-08 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/1598"
+            },
+            {
+                "score": "63%",
+                "title": "1692-03-06 (Bayle, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/2743"
+            },
+            {
+                "score": "61%",
+                "title": "1669-05 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1741"
+            },
+            {
+                "score": "60%",
+                "title": "1684-06-05 (Cassini, Giovanni Domenico - Huygens, Christiaan)",
+                "id": "huyg003/2338"
+            },
+            {
+                "score": "59%",
+                "title": "1684-08-01 (Cassini, Giovanni Domenico - Huygens, Christiaan)",
+                "id": "huyg003/2358"
+            },
+            {
+                "score": "58%",
+                "title": "1665-01-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1311"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Auzout, Adrien (1622-1691)",
+        "pid": "huyg003/1599",
+        "language": "French"
+    },
+    "pid": "huyg003/1599",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"nl\">Obseruation de Saturne.</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.397\">Le 15 Aoust 1667 entre onze et 12 heures du soir.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.008\"><table>\n<tr>\n<td>\u2644</td>\n<td>\u2609</td>\n<td>Teste d'Andromede</td></tr>\n<tr>\n<td>longitude 27. 2\u2032. \u2651</td>\n<td>longitude 22. 50\u2032. \u264c</td>\n<td>Declinaison Boreale...27. 15\u2032. 20\u2033.</td></tr>\n<tr>\n<td>latitude Meridionale..21\u2032.</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>Declinaison Meridionale 21. 8\u2032. 30\u2033.</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>Ascension Droite...299. 10\u2032</td>\n<td>Ascension droite du poinct oppos\u00e9. 325. 10\u2032.</td>\n<td>Ascension driote...357. 43. 28.</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.051\">Lorsque Saturne parut au meridien, la teste d'Andromede estoit distante du Zenith vers l'orient de 49. 50\u2032.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.455\">C'estoit donc a 10 heures 16\u2032. 2\u2033.</p>\n\n<p lang=\"fr\" n=\"p5\" r=\"1.217\">\u2644 fut horizontal c'est a dire que son grand diametre fut parallele a lhorizon. quand Andromede estoit a distance du Zenith vers l'orient de 40. 55\u2032. Ainsy c'estoit a 11 heures 9\u2032. 58\u2033.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.053\">D'ou il suit que Saturne deuenoit horizontal quand il estoit dans vn cercle horaire distant du meriden de 13. 29\u2032 du cost\u00e9 de loccident et qu'ainsy jl deuoit estre inclin\u00e9 au meridien de 9.19. 45 et son vertical 13. 17. 35 mais par vne autre obseruation qui fut faite en mesme temps jl se trouue vn peu de difference. Car le vertical de Saturne horizontal fut obseru\u00e9 de 13. 28. 20, ce qui donneroit vne inclination au meridien de 9. 27. 15.</p>\n</div>\n</div>\n"
+}

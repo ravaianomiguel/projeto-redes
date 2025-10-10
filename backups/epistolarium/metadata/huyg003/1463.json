@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-17 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1463"
+            },
+            {
+                "score": "51%",
+                "title": "1675~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2008"
+            },
+            {
+                "score": "47%",
+                "title": "1675-02-11 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2007"
+            },
+            {
+                "score": "44%",
+                "title": "1675-02-09 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/2006"
+            },
+            {
+                "score": "41%",
+                "title": "1675-09-21 (Huygens, Christiaan - Thuret, Isaac)",
+                "id": "huyg003/2055a"
+            },
+            {
+                "score": "41%",
+                "title": "1675-02-20 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2013"
+            },
+            {
+                "score": "41%",
+                "title": "1665-03-12 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1350"
+            },
+            {
+                "score": "40%",
+                "title": "1663-10-20 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1156"
+            },
+            {
+                "score": "40%",
+                "title": "1665-11-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1491"
+            },
+            {
+                "score": "40%",
+                "title": "1665-10-23 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1485"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1463",
+        "language": "French"
+    },
+    "pid": "huyg003/1463",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Eodem die.</p>\n</div>\n<p lang=\"fr\" n=\"p2\">Remerciment a Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>. de mes interest en passant.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "exaratis",
+            "galilaeo",
+            "horologii",
+            "rei",
+            "literis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-04 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0749a"
+            },
+            {
+                "score": "82%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "80%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "80%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "79%",
+                "title": "1674-02-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1987"
+            },
+            {
+                "score": "79%",
+                "title": "1622-08-08 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0779"
+            },
+            {
+                "score": "79%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "79%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "79%",
+                "title": "1660-12-03 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0819a"
+            },
+            {
+                "score": "79%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Firenze (it)]",
+        "recipient": "Dati, Carlo Roberto (1619-1676)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0749a",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0749a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\">Viro Clarissimo <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolo Dato</span> <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolavs Heinsivs</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.166\">Exaratis hisce, quas nunc mitto, ad Te literis, cum ad tabellarium, cui tradendae erant, me contulissem, eum iam ad vos profectum invitus didici.\nDum itaque epistola in dies nonnullos proximos apud me moratur, pagellam <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonii</span> <span class=\"upername\">Goliani</span> inter chartas meas oberrantem inveni.\nEam nunc una accipies, cum literis ad Illustrissimum <span class=\"upername\">Carolum Antonium Puteanum</span> & <span class=\"rpername\" title=\"Bigot, Emery (1626-1689)\">Emericum Bigotium</span> a me exaratis, de quibus recte curandis Tibi rem commendo.\nConvenit me diebus proximis elapsis <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>, & narravit accepisse se Lutetia literas, quae inventum Horologii a se editi <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaeo</span> vestro vindicarent, sancte testatus eius rei cum ignarissimis ignarum se fuisse.\nQuod si ita res se habet, ea, qua par est ingenuitate puto agnoscet, & profitebitur huius inventi gloriam primo <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaeo</span> deberi.\nTu, quid eius rei sit, me velim doceas. Ille asseverat nonnulla se nuper addidisse priori invento, per quae motus horologii emendetur, & longe certior reddatur.\n<span class=\"upername\">Elzevirium</span> impellere non desino de permutandis Codicum Arabicorum exemplaribus, sed is frigide semper & ieiune respondet.\nVidebo an praesens apud praesentem plus possit proficere. Vale, decus nostrum.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Dabam Hagae Comitum MDCLXII. a.d. XVI. Januarii.</p>\n</div>\n</div>\n"
+}

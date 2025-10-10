@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-12-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3905"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5645"
+            },
+            {
+                "score": "81%",
+                "title": "1639-05-19 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4117"
+            },
+            {
+                "score": "81%",
+                "title": "1640-10-11 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4874"
+            },
+            {
+                "score": "81%",
+                "title": "1637-07-23 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3175"
+            },
+            {
+                "score": "81%",
+                "title": "1641-08-15 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5322"
+            },
+            {
+                "score": "81%",
+                "title": "1639-02-17 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3978"
+            },
+            {
+                "score": "81%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "81%",
+                "title": "1637-08-05 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3193"
+            },
+            {
+                "score": "81%",
+                "title": "1641-04-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5149"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "r\u00e9sidant",
+            "pay\u00e9",
+            "heuf",
+            "venise",
+            "argent",
+            "partie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3905",
+        "extra": {},
+        "date": "1638-12-27",
+        "language": "French"
+    },
+    "pid": "groo001/3905",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.388\">Celle-cy ie vous envoye par l'adresse de monsieur <span class=\"upername\">Relingher</span> en responce de la vostre du 14 courrant conforme laquelle i'addresseray fort volontiers mes lettres \u00e0 monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> pourveu que ie s\u00e7ache \u00e0 qui les reccomander \u00e0 Lyon n'y ayant personne de cognoissance, et jusques \u00e0 ce que i'en aye vostre advis ie seroy contraint de me servir du r\u00e9sidant de Venise, mon gran amy. Au reste ie prie derechef ledit sieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> pour le payement au moins d'une partie de mon argent, craignant que les descomtes de Su\u00e8de iront bien \u00e0 la longue more solito. On me doit mon gage pour XXVIII mois pass\u00e9s, de fa\u00e7on que encor que ie soyez contente de ces deux mille, huict mois me demeureront dereschef en arri\u00e8re contre mon accord fait avec monsieur le gran chancelier qui m'a promis que ie serois pay\u00e9 punctuellement chaque trois mois, car c'est pour cela que ie demande si peu d'argent \u00e0fin que ie fusse actuellement pay\u00e9, ayant peu autrement demander autant que les autres. Et vous ne s\u00e7auriez croire quel mauvais cr\u00e9dit me cause ce retardement, ayant depuis tant de temps donn\u00e9 des vaines esp\u00e9rances \u00e0 ceux que ie dois icy, et si ie ne suis bientost secouru pour le moins d'une partie d'argent Dieu m'est tesmoin que ie ne s\u00e7ay d'o\u00f9 prendre mon entret\u00e8nement, le prix de toutes choses cro\u00eessant iournellement en Suisse d'o\u00f9 tous les deux partys tirent leur vivres.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.507\">Les nouvelles de de\u00e7\u00e0 ie les vous envoyeray ieudy prochain par l'addresse du r\u00e9sidant de Venise, d'o\u00f9 on nous apporte la guerre asseur\u00e9e avec le <span class=\"rpername\" title=\"Murad IV, sultan of Ottoman Empire (1612-1640)\">Turc</span> et Dieu veille qu'elle pousse les Frances chrestiens \u00e0 une bonne paix en Allemagne.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.526\">Ie demeure, monsieur,\n<br/>Vostre serviteur tr\u00e8s humble\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.214\">De Zurig, ce 17/25 de Xbre 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.024\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 25 (!) Dec. 1638 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

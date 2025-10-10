@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "exemplaire",
+            "dernier"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-01-02 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0706"
+            },
+            {
+                "score": "84%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            },
+            {
+                "score": "84%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "83%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "83%",
+                "title": "1660-01-22 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0711"
+            },
+            {
+                "score": "83%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "83%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "83%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "83%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "82%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-01-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "pid": "huyg003/0706",
+        "language": "French"
+    },
+    "pid": "huyg003/0706",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 2. Januier 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.471\">J'ay eu des affaires qui m'ont ost\u00e9 le moyen de respondre a la vostre de l' XIe Decembre dernier; & je n'ay pas eu le temps de satisfaire au dernier article par lequel vous me demandez que je dresse la figure celeste d'vne personne de vos quartiers: Il faut que vous me faciez scauoir la hauteur du Pole du lieu ou elle est nee, & la distance du Meridien de celluy d'Vranibourg, afin que je puisse faire quelque chose d'exact.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.558\">J'ay distribu\u00e9 vne partie de vos liures, & j'ay fait aduertir ceux qui sont desnominez dans la vostre afin qu'ils prissent la peine de me venir trouuer. Monsieur <span class=\"rpername\" title=\"Bellair, Charles (-1659)\">de Belair</span> est mort, et ainsi l'exemplaire, qui estoit pour luy sera pour Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.\nJ'ay port\u00e9 moy mesme chez Monsieur <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span> l'exemplaire que vous luy auiez destin\u00e9, & jay laiss\u00e9 vn billet par lequel je le prie de vous escrire, & de vous tesmoigner quil a reccu le liure. Il estoit all\u00e9 a la campagne afin de rencontrer Monsieur le Surintendant des finances.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.405\">J'apprens qu'en Angleterre il y a vn homme qui a fait des lunettes dont le tuyau estant rempli d'eau claire jette vne grande lumiere la nuict par celle d'vne chandelle seule. L'on parle aussi d'vne autre longue d'vn palme auec laquelle on peut descouurir vne armee de 6. lieues loing. Je voudrois auoir veu tout cela; je croy la premiere veritable, mais la seconde non. Je vous envoyaj l'ordinaire pass\u00e9 vne lettre de Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcaui</span> qui contient plusieurs belles choses.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.491\">Je vous prie de voir Jupiter qui proche de l'estoile qui est au genouil posterieur du \u264c. & vous verrez si vous voulez calculer sur mes tables combien elles sont justes. Je vous souhaitte toute prosperit\u00e9 et sant\u00e9 a ce commencement d'annee; Je suis</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Monsieur.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.413\">Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Boulliau</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>. A la Haye.</p>\n</div>\n"
+}

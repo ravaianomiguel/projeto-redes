@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "lettre",
+            "pere",
+            "honneur"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-06-28 (Huygens, Christiaan - Fermat, Samuel de)",
+                "id": "huyg003/2180"
+            },
+            {
+                "score": "83%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "83%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "83%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "83%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "82%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "82%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "82%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "82%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-06-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Toulouse (fr)",
+        "recipient": "Fermat, Samuel de (1630-1690)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2180",
+        "language": "French"
+    },
+    "pid": "huyg003/2180",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.168\">A. M. <span class=\"rpername\" title=\"Fermat, Samuel de (1630-1690)\">de Fermat</span> Conseiller au Parlement de Tholoze.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">28 juin 1679.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.424\">Lors que je receus l'obligeante lettre que vous m'avez fait l'honneur de m'escrire, j'estois dans le plus fort d'une fascheuse maladie, qui est la 3<span class=\"sup\">me</span> que j'ay eue depuis que je demeure en France, et dont j'ay encore de la peine a me remettre. Sans cela je ne serois pas excusable d'avoir differ\u00e8 a vous tesmoigner ma reconnoissance, ayant receu tant de marques de vostre estime et affection. Je suis bien heureux Monsieur que ces mesmes sentiments que M. vostre pere daignoit avoir pour moy, soient passez en vous et vous devez croire que je n'omettray rien pour me conserver un bien si cher.\nJe n'ay pu lire sans quelque confusion les vers que vous avez adjoutez a vostre lettre, dans lesquels vous me mettez en parallele avec Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span>.\nJe scay bien que cet honneur ne m'appartient pas et que ces vers, si quelque jour ils devenoient publi\u00e9s comme ils le meritent, m'attireroient beaucoup d'envie.\nJe suis un de ceux qui ont profit\u00e9 des lumieres de cet excellent homme, et de celles de Mr. vostre Pere de qui j'admire encore d'avantage le grand scavoir en Geometrie quand je considere en quel temps il possedoit desia si parfaitement cette science.\nVous ne devez donc pas douter que mon sentiment touchant ses oeuvres, que vous avez vu dans ma lettre a mr. l'<span class=\"upername\">Abb\u00e9 de Miramion</span>, ne soit veritable et sincere, de mesme qu'est mon inclination a vous honorer et estre toute ma vie</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">etc.</p>\n</div>\n"
+}

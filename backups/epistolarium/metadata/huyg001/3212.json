@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-23 (Panterus, Guilielmus - Huygens, Constantijn)",
+                "id": "huyg001/3212"
+            },
+            {
+                "score": "41%",
+                "title": "1644-07-20 (Huygens, Constantijn - Stuart, Elisabeth)",
+                "id": "huyg001/3624"
+            },
+            {
+                "score": "38%",
+                "title": "1661-08-11 (Traudenius, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5717"
+            },
+            {
+                "score": "38%",
+                "title": "1648-03-04 (Reist, I. Franciscus de la - Huygens, Constantijn)",
+                "id": "huyg001/4771"
+            },
+            {
+                "score": "36%",
+                "title": "1625-11-17 (Bilius, Hubertus - Huygens, Constantijn)",
+                "id": "huyg001/0295"
+            },
+            {
+                "score": "36%",
+                "title": "1686-06-10 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0093"
+            },
+            {
+                "score": "36%",
+                "title": "1657-12-08 (Bruno, Alida - Huygens, Constantijn)",
+                "id": "huyg001/5559"
+            },
+            {
+                "score": "34%",
+                "title": "1686-05-14 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0092"
+            },
+            {
+                "score": "33%",
+                "title": "1652-11-04 (Huygens, Christiaan - Seghers, Dani\u00ebl)",
+                "id": "huyg003/0132"
+            },
+            {
+                "score": "33%",
+                "title": "1665-07-31 (Huygens, Constantijn - Gessan)",
+                "id": "huyg001/6460"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Panterus, Guilielmus (1623-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3212",
+        "extra": {},
+        "date": "1643-01-23",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3212",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.392\">Ik waag het u disputaties van mij op te dragen.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p2\" r=\"1.153\">X Kal. Febr.. Lugd. Bat., in Collegio D.D. Ord.</p>\n</div>\n</div>\n"
+}

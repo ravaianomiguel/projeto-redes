@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-06 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6244"
+            },
+            {
+                "score": "90%",
+                "title": "1643-10-26 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6498"
+            },
+            {
+                "score": "90%",
+                "title": "1641-02-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5061"
+            },
+            {
+                "score": "90%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6086"
+            },
+            {
+                "score": "89%",
+                "title": "1628-02-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1222"
+            },
+            {
+                "score": "89%",
+                "title": "1639-09-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4298"
+            },
+            {
+                "score": "89%",
+                "title": "1642-03-22 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/5646"
+            },
+            {
+                "score": "89%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "89%",
+                "title": "1640-04-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4599"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "simplicius",
+            "positum",
+            "regens",
+            "idque",
+            "epistola",
+            "miror",
+            "bona",
+            "ducem",
+            "deo",
+            "pace"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Delft (nl)]",
+        "pid": "groo001/6244",
+        "extra": {},
+        "date": "1643-06-06",
+        "language": "Latin"
+    },
+    "pid": "groo001/6244",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.120\">Dolor ex morte regis <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">Ludovici XIII</span> relevatur conspectu et filii nunc regis, in quo magna est indoles, et reginae nunc regentis citra exceptionem, in qua ea est morum suavitas ut nihil non boni ab ea sperandum sit. Sed haec prima et satis subita mutatio nescio annon post se tractura sit alias in aula valde mutabili. De proelio Rocroiano scripsi quae hic dicuntur. Puto <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">ducem Anguianum</span> non cessaturum in hoc rerum cardine.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.255\"><span class=\"rpername\" title=\"Graswinckel, Dirck (1601-1666)\">Graswinckelii</span> librum iam legi totum. Materia ei bona suggesta est et laudo qui res istas ita tractant ut maxime se adstringant \u03c4\u1ff7 \u1f51\u03c0\u03bf\u03f0\u03b5\u03b9\u03bc\u1f73\u03bd\u1ff3, nec faciant definitiones nimis diffusas. Magnus ei honos obtinget si <span class=\"rpername\" title=\"Selden, John (1584-1654)\">Seldenum</span> habebit adversarium, in omni iure peritissimum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.186\">Anthologiam rogo promoveas. <span class=\"rpername\" title=\"Blaeu, Joan (1596-1673)\">Blavium</span> miror in <span class=\"rpername\" title=\"Lucanus (39-65)\">Lucano</span> ita diu morari, poemata non inchoare. At ego iam omnia Graeca et Hebraea quae sunt in Annotatis ad Evangelia transtuli in Latinum, et haec aliquando ei dare potero si in aliis mihi satisfaciat. Domini\n<span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span> coniecturam de <span class=\"upername\">Simplicio</span> veram puto; <span class=\"upername\">Robertus Jansonius</span> forte idem est. Ego mihi non videor recte facturus si tot contradictoribus singulatim respondeam. Satis forte erit ad loca ipsa firmare sententiam meam. Fallitur <span class=\"upername\">Simplicius</span>, quod putat Psal. XLV, 10 Salomonem dici \u05dd\u05d9\u05d4\u05dc\u05d0 [Elohim], nam id nomen de hominibus positum plurale est; de Deo \u1f10\u03bb\u03bb\u03b5\u03b9\u03c0\u03c4\u03b9\u03f0\u1f74 pro \u05dd\u05d9\u05d4\u05dc\u05d0\u05d4 \u05d9\u05d4\u05dc\u05d0, Deus deorum. Sensus autem loci est Deum ipsum esse solium, id est firmamentum, \u1f14\u03f1\u03b5\u03b9\u03c3\u03bc\u03b1 Salomonis, idque\nperpetuo.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.230\">In expositionibus locorum Evangelii quaedam rectius iam pervidi quam olim. Inter ea est quod Lucae dicitur XXI, 23 et Apoc. XI, versu 2. Revera non ad tempus longius quam mensium XLII pertinere, per quod tempus Jovis idolum ab Adriano positum stetit in Sione, id est usque motum Barchochebae, ut ostendam ad locum Apocalypseos. Gentes enim ibi sunt idololatrae. \u039b\u03b5\u03b3\u1f79\u03bc\u03b5\u03bd\u03bf\u03b9 \u03b8\u03b5\u03bf\u1f76, 1 Cor. VIII, 5, non alii sunt quam dii a gentibus sic dicti, neque ulla fuit causa cur <span class=\"rpername\" title=\"Socinus, Faustus (1539-1604)\">Socinus</span>, quem <span class=\"upername\">Simplicius</span>\nsequitur, alio id traheret. De Epistola Johannis, in qua sola Antichristi vox est, video et hunc et alios nihil dicere, vi veri, ut spero, convictos. Ut iam ante scripsi, \u1f08\u03bd\u03c4\u1f77\u03c7\u03f1\u03b9\u03c3\u03c4\u03bf\u03c2, sive ut Syrus recte interpretatur, falsus Christus, \u03c8\u03b5\u03c5\u03b4\u1f79\u03c7\u03f1\u03b9\u03c3\u03c4\u03bf\u03c2, non potest esse nisi iudaeus; \u1f00\u03bd\u03c4\u03b9\u03f0\u03b5\u1f77\u03bc\u03b5\u03bd\u03bf\u03c2\nrespectum habet non ad Christum, sed ad Deum, et ita dicitur qui Deo se opponit et quod Dei est sibi vindicat, quod non potest convenire nisi paganis. Haec in antecessum tibi dico, ut scias nihil me dimoveri de sententia.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.235\">Gaudeo filium tibi esse qui ad peculiarem familiae nostrae laudem, id est ad poeticam aspiret. Deus ingenium eius prosperet bona fruge.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.079\">Ex epistola quadam <span class=\"rpername\" title=\"Ruarus, Martinus (1588-1657)\">Ruari</span> video minus ei placere postrema mea pro pace ecclesiae scripta, nec miror. Vult enim ille, ut et alii, suum sibi \u1f00\u03c0\u03bf\u03c3\u03c0\u03b1\u03c3\u03bc\u1f71\u03c4\u03b9\u03bf\u03bd manere incolume. Nostra ad Danielem mire probantur a Sorbonicis qui ea videre. Spero idem futurum de nostris ad Apocalypsin.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.144\">Velim primo commodo mitti ad me exempla aliquot opusculorum a nobis factorum pro pace ecclesiae ex editione Blavii. De chartis rogo res plane narretur ita ut gesta est; mea id interest etiam si obtenturus sim nihil.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.126\">Hic res adhuc bene procedunt. Regina regens omnibus modis nos certos esse vult nihil se facturam sine foederatis. Eremitae qui antehac adversus ducem Vendocinensem testati fuerant, testantur falsum sibi per tormenta expressum. Multa talia fecit cardinalis. Regina regens protestantes huius regni securos esse iussit. Mansere illis edicta, idque se publicaturam et relaturam in acta parlamenti.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p10\" r=\"1.243\">Vale cum uxore et liberis,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p11\" r=\"1.000\">6 Iunii 1643.</p>\n</div>\n</div>\n"
+}

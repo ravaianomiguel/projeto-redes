@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-10-28 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0014"
+            },
+            {
+                "score": "80%",
+                "title": "1668-02-01 (Mariotte, Edme - Huygens, Christiaan)",
+                "id": "huyg003/1621"
+            },
+            {
+                "score": "79%",
+                "title": "1668-01 (Mariotte, Edme - Huygens, Christiaan)",
+                "id": "huyg003/1622"
+            },
+            {
+                "score": "78%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "75%",
+                "title": "1687-10-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2489"
+            },
+            {
+                "score": "74%",
+                "title": "1646-10-13 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0013a"
+            },
+            {
+                "score": "74%",
+                "title": "1646-09-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0011"
+            },
+            {
+                "score": "74%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "73%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "73%",
+                "title": "1643-03-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5372"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "espace",
+            "progression",
+            "temps",
+            "vistesse",
+            "espaces",
+            "passe",
+            "cheute",
+            "absurde",
+            "arithmetique",
+            "empeschement",
+            "dits",
+            "doncque",
+            "geometrique",
+            "esgal",
+            "manifeste",
+            "second",
+            "posons",
+            "vacuo",
+            "passera",
+            "voions"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0014",
+        "extra": {},
+        "date": "1646-10-28",
+        "language": "French"
+    },
+    "pid": "huyg003/0014",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.444\">I'admire le bonheur, qui a faict tomber encore entre vos mains, le papier, qui n'estoit destin\u00e9 qu' a la ve\u00fce de mon Pere a tout le plus; et d'avantage vostre benignit\u00e9 qui m'avez estim\u00e9 digne d'une lettre si courtoise et pleine de bonne affection, envers moij. Mais voicij ce que je responds \u00e0 vos objections. Vous dites en premier lieu que tout <span class=\"i\">grave n'est pas capable de recevoir un mouvement si viste que soit</span> celuij du corps qui auroit descendu d'une ou plusieurs lieues de haut. Ie ne puis pas consentir a cela, et m'en rapporte a la Philosophie de Monsr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>, qui entre autres loix de la nature a remarqu\u00e9 cellecy, \u00e0 scavoir que toute chose continue son mouvement de la mesme vistesse que luy a est\u00e9 donn\u00e9e unefois, si quelque autre chose ne l'empesche; si donc la ou il n'y avoit point d'air nij autre empeschement\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill06.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill06.gif\"/></div>\nnous supposions quelqun qui avecq un arc tiroit deux flesches a la fois, l'une de bois pesant et l'autre de paille ou chose semblable, il est manifeste qu'elles iroient de vistesse esgale, a scavoir de celle qu'avoit la chorde de l'arc en retournant en sa premiere posture, et ne cesseroyent jamais, car il n'y a cause imaginable qui les arresteroit; Ie dis donques que tout corps est capable de quelconque vistesse, et que ce que la paille et la laine tirees hors d'un Canon tombent tout court, ne procede d'autre chose que de l'empeschement de l'air.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill07.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill07.gif\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.393\">La seconde objection estoit, que pour garder in vacuo les proportions des nombres 1, 3, 5, 7, il estoit necessaire que le grave tombast par tous les degrez de tardit\u00e9 et que cela n'estoit point, \u00e0 cause que la pierre avoit au commencement de sa cheute desja une certaine vistesse. Ie dis que sans doute elle passe par tous les degrez de tardite, et qu'elle a eu moindre vistesse que quelconque vistesse donnee. Car soit donnee la balle de plomb A qui roule sur le plan horizontal AB de B vers A avecq sort peu de vistesse contre le bras de la balance DCA, dont C est le poinct fixe, il est evident que le poids F. li\u00e9 de la corde FED qui passe par dessus la poulie, peut estre si peu pesant que la balle A le pourra leuer quelque peu.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.341\">Or tel est le principe sur lequel est fondee ma raison, que si la gravite P en commencant sa cheute passe en certain temps par l'espace PS, et au temps suivant par l'espace SR; et que la mesme en un autre temps du commencement de sa cheute passe par l'espace PV, et au temps suivant par l'espace VM; et que le temps de la cheute par l'espace PS soit au temps\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill08.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill08.gif\"/></div>\npar SR comme le temps par PV au temps par VM; que alors l'espace PS est a SR comme PV \u00e0 VM. Comme par exemple, si une pierre en tombant passe au premier minute de sa cheute un pied de mesure, et au second minute 5 pieds; que la mesme pierre parce qu'aux deux premiers minutes elle a donc passe 6 pieds, aussi aux deux suivants minutes elle en passera 30; car 1 est a 5 comme 6 \u00e0 30.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.454\">Cecy estant conced\u00e9, soient pass\u00e9 en egals temps les espaces AB, BC, CD, etc. il est donc manifeste que comme l'espace AB \u00e0 BC, ainsi est l'espace AC \u00e0 CE, et AD \u00e0 DG. Car comme le temps par AB a est\u00e9 egal au temps par BC ainsi le temps par AD a est\u00e9 egal au temps par DG.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.432\">Voions a cest heure s'il ij a quelque progression Geometrique, que puissent avoir les espaces AB, BC, CD etc, passez en temps esgaux. Soit donc l'espace AB \u221e <span class=\"i\">a</span> BC \u221e <span class=\"i\">b</span>; si c'est donc une progression Geometrique\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill09.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill09.gif\"/></div></p>\n<p lang=\"fr\" n=\"p8\" r=\"1.419\">De cette Analyse s'ensuit que les dits espaces ne peuvent estre en aucune progression Geometrique que de l'esgalit\u00e9. Lopinion doncque de ceux qui disent, qu'ils sont en la progression 1, 2, 4, 8 est fort ridicule. Car par exemple, posons que le poids N passe au premier temps par l'espace NO, 1, au second OP 2, au 3<span class=\"sup\">me</span> PQ 4, au 4<span class=\"sup\">me</span> QR 8: Et prenons a cest heure le[s] deux premiers temps auxquels il a passe par l'espace NP, pour le premier; ayant doncque pass\u00e9 au premier temps par l'espace NP 3 (car NO 1, et OP 2, sont 3) il passera au second temps a scavoir au 3<span class=\"sup\">me</span> et 4<span class=\"sup\">me</span>, selon leur progression 6,\nmais au 3<span class=\"sup\">me</span> et 4<span class=\"sup\">me</span> il a pass\u00e9 par l'espace PR 12 (car PQ 4 et QR 8 sont 12), il faudroit donc que 6 fust esgal a 12, ce qu'est absurde.</p>\n<p n=\"p9\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill10.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill10.gif\"/></div></p>\n<p lang=\"fr\" n=\"p10\" r=\"1.337\">Voions donc s'il y a quelque progression Arithmetique en la quelle les espaces puissent estre. Que le poids L donc aye pass\u00e9 au premier temps par l'espace LM \u221e <span class=\"i\">a</span>, au second MN <span class=\"i\">a</span> + <span class=\"i\">x</span>, au troisieme NO <span class=\"i\">a</span> + 2<span class=\"i\">x</span>, au 4<span class=\"sup\">me</span> OP <span class=\"i\">a</span> + 3<span class=\"i\">x</span>. il faut donc selon mon principe que\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill11.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill11.gif\"/></div></p>\n<p lang=\"fr\" n=\"p11\" r=\"1.428\">Nous avons doncq trouv\u00e9 la progression arithmetique en laquelle sont les dits espaces, car <span class=\"i\">x</span> estant trouv\u00e9 esgal \u00e0 2<span class=\"i\">a</span> l'espace MN <span class=\"i\">a</span> + <span class=\"i\">x</span> sera 3<span class=\"i\">a</span>, NO <span class=\"i\">a</span> + 2<span class=\"i\">x</span> sera 5<span class=\"i\">a</span>, OP <span class=\"i\">a</span> + 3<span class=\"i\">x</span> sera 7<span class=\"i\">a</span>. Et de cette Analyse est manifeste\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill12.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill12.gif\"/></div>\nqu'il n'y a point d'autre progression Arithmetique en la quelle puissent estre les dits espaces, et par consequent que l'opinion de ceux qui disent qu'ils sont 1, 2, 3, 4, etc. est absurde. Car posons que le poids E passe en esgaux temps les espaces EF, 1, FG 2, GH 3, HI 4; prenons puis les deux premier temps au quels il passe EG, pour le premier; passant doncq au premier temps par EG 3 il passera selon leur progression au temps egal suivant, (qui est esgal au 3<span class=\"sup\">me</span> et 4<span class=\"sup\">me</span>,) 6; il faudroit donc que l'espace GI fust 6, mais il est 7, estant compos\u00e9 de GH 3 et HI 4; 6 donc devroit estre 7 ce qu' est absurde. Mais si on examine de la mesme fa\u00e7on la progression trouv\u00e9e 1, 3, 5, 7, 9, 11, on ne trouvera rien d'absurd car 1 est \u00e0 3 comme 1 et 3, c'est 4, \u00e0 5 et 7, c'est 12; et comme 1, 3, 5, c'est 9 \u00e0 7, 9, 11, c'est 27, etc.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.560\">Et ie ne trouve point d'autres progressions qui ayent quelque regularit\u00e9, et la propriet\u00e9 requise que cellecy. Et pour cela je croij qu' il n'y a point d'ordre du tout, ou que c'est celuy de ces nombres impairs.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.165\">Tout cecy doit estre considere comme en une place ou il n'y a point d'empeschement d'air ny d'autre chose mais seulement une uniforme attraction d'en bas, soit grande ou petite.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.362\">Touchant la parabole, que font les missiles cela ne peut pas manquer, car in vacuo le mouvement donn\u00e9 au missile qui le fait aller de cost\u00e9 de vistesse egale, ne cessera jamais si quelque chose ne l'empesche; Or l' attraction d'en bas ne luy resiste point du tout, estant suppos\u00e9 qu'elle est \u00e0 angles droicts au mouvement horizontale. Le reste depend de la propriet\u00e9 de la parabole qui est assez conn\u00fce.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.406\">Ie fineray icij de peur de ne vous detenir pas trop longtemps, et vous envoyeray par une autre lettre la demonstration de ce qu' une corde ou chaine pendue ne faict point une parabole, et quelle doit estre la pression sur une corde matematique ou sans gravit\u00e9 pour en faire une; d'ont j'ay aussi trouve la demonstration, il n'y a pas longtemps.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.164\">Et en attendant avecq grand desir quelque particularitez des centres de percussion je demeureray</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p17\" r=\"1.626\">Monsieur\n<br/>Vostre treshumble. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christien Huygens</span>.</p>\n</div>\n</div>\n"
+}

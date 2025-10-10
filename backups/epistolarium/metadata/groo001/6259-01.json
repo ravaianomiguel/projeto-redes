@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643 (? - ?)",
+                "id": "groo001/6259-01"
+            },
+            {
+                "score": "78%",
+                "title": "1637-07-05 (M\u00fcller, Georg - ?)",
+                "id": "groo001/3259-01"
+            },
+            {
+                "score": "77%",
+                "title": "1643-06-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6273"
+            },
+            {
+                "score": "76%",
+                "title": "1643-07-25 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6336"
+            },
+            {
+                "score": "76%",
+                "title": "1643-06-13 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6260"
+            },
+            {
+                "score": "75%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "75%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "75%",
+                "title": "1643-11-17 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6541"
+            },
+            {
+                "score": "74%",
+                "title": "1643-05-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6209"
+            },
+            {
+                "score": "74%",
+                "title": "1643-06-23 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6277"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "suede",
+            "ambassadeur",
+            "reine",
+            "paix",
+            "duc"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6259",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "?",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "groo001/6259-01",
+        "extra": {},
+        "date": "1643",
+        "language": "French"
+    },
+    "pid": "groo001/6259-01",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.277\">(Memoi)re de monsieur l'ambassadeur (de) Suede, 1643.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.445\">L'ambassadeur de Suede asseure la reine-regente que la <span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">reine de Suede</span> continue en ses intentions d'observer exactement les traittez et de faire courageusement la guerre jusqu'\u00e0 ce que on puisse obtenir une paix juste, honnorable, seure et ferme pour les deux couronnes et pour les alliez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.364\">Prie sa Majest\u00e9 de donner ordre aux ambassadeurs qui iront aux traictez de la paix de faire tout ce qui faire se pourra pour le restablissement de la maison palatin[e].</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.300\">Et en cas qu'on traitte avecq le <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duc Charles</span> de Lorraine de vouloir avoir soing des droicts du <span class=\"upername\">duc de Croy</span> et des comtes de Nassau-Sarbruck.</p>\n</div>\n"
+}

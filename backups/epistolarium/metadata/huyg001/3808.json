@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3808"
+            },
+            {
+                "score": "66%",
+                "title": "1651-12-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5199"
+            },
+            {
+                "score": "64%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "64%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "64%",
+                "title": "1663-04-10 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6062"
+            },
+            {
+                "score": "63%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "63%",
+                "title": "1632-03-05 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1749"
+            },
+            {
+                "score": "63%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "63%",
+                "title": "1640-08-14 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4256"
+            },
+            {
+                "score": "63%",
+                "title": "1662-02-17 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0982"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "postdate",
+            "wicquefort",
+            "aye"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Bergen op Zoom (nl)]",
+        "pid": "huyg001/3808",
+        "extra": {},
+        "date": "1644-10-15",
+        "language": "French"
+    },
+    "pid": "huyg001/3808",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.505\">..... M. <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> verra par les passages que vous cottez, et par les vers mesmes ce qu'est de vos bonnes intentions, et n'aura besoin d'estre esclairci par vostre postdate, et il se verifiera, tout bien compte, que vous avez dit vray.\nJe ne scay si M. <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">de Wicquefort</span> a envoye vostre postdate; s'il l'a fait, c'est par vostre ordre, mais il s'est servi de vos traits, et qu'il vous aye defendu contre ce pervers jugement, cela suffit, et alors il n'aura occasion de se plaindre que M. <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Wicquefort</span> n'aye communique ses lettres, ou d'aller plus reserve avec luy doresenavant.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">15 8b 1644, a la Haye.</p>\n</div>\n</div>\n"
+}

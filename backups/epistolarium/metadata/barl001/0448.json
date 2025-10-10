@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642 (Barlaeus, Caspar - Stella, Johannes Tilmannus)",
+                "id": "barl001/0448"
+            },
+            {
+                "score": "87%",
+                "title": "1635-03-30 (Groot, Hugo de - Hooft, Pieter Cornelisz.)",
+                "id": "groo001/2039"
+            },
+            {
+                "score": "86%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "86%",
+                "title": "1642-11-29 (Barlaeus, Caspar - Myle, Adriaan van der)",
+                "id": "barl001/0458"
+            },
+            {
+                "score": "86%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "86%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "86%",
+                "title": "1635-08-09 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2225"
+            },
+            {
+                "score": "85%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "85%",
+                "title": "1625 (Groot, Hugo de - Louis XIII, king of France)",
+                "id": "groo001/0936A"
+            },
+            {
+                "score": "85%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "extulit",
+            "versibus",
+            "tanti"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Stella, Johannes Tilmannus (-1645)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "pid": "barl001/0448",
+        "extra": {},
+        "date": "1642",
+        "language": "Latin"
+    },
+    "pid": "barl001/0448",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Magnifice Vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.278\">Dum per ferias hasce Caniculares Hagae Comitis apud nobilissimum <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortium</span> diverto, afferuntur commode tuae ad ipsum litterae, quibus dum perscribis publica, etiam privati tui erga me amoris lineas aliquot ducis valde emphaticas. Nec enim contentus honeste de meis versibus sensisse & locutus esse, illud porro agis, ut me Eminentissimi <span class=\"rpername\" title=\"Richelieu (1585-1642)\">Cardinalis</span> favori insinues, & Principem erga me beneficum & munificum reddas, quem me versibus dicis populo secrevisse. Nec sinam ego unquam, ut lateant tanti Principis decora, & virtutum ejus solis invidenda hostibus fulgura, quibus uti Patriae suae nebulas & tempestates discutit, etiam devotas humanitatis studiis animas domi forisque promovet. Et eris, Tu mi Stella, propediem pro argumento novi furoris. Aut enim tuam illam erga me animi singularem propensionem eloquar publice, aut iratum mihi Apollinem & aversas Musas suspicabor. Extulit olim Deus Hebraeum fratrem, ut prodesset fratribus: forte Te extulit in Galliis, ut prodesses absenti amico. Ego Tui in me adfectus notam tanti facio, ut mihi optem vim eloquendi haec ipsa pro meritis & referendi. Quod dum non possum, fruar tacitus officii conscientia, & hoc agam, ut Te norint, quotquot fidem, eruditionem, facundiam, quibus Eminentissimo Duci places, sacra habent.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.068\">Vale, & mihi apud Ducem esse velis, quod fuit <span class=\"rpername\" title=\"Vergilius (70 BC-19 BC)\">Virgilio</span> & <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Horatio</span> apud <span class=\"upername\">Augustum</span> <span class=\"upername\">Pollio</span>, apud <span class=\"upername\">Gratianum</span> <span class=\"upername\">Ausonio</span> <span class=\"upername\">Paulinus</span>.</p>\n</div>\n</div>\n"
+}

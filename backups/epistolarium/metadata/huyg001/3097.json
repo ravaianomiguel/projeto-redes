@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-08 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/3097"
+            },
+            {
+                "score": "62%",
+                "title": "1645-08-26 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/4095"
+            },
+            {
+                "score": "58%",
+                "title": "1632-10-13 (Boreel, Willem - Huygens, Constantijn)",
+                "id": "huyg001/0720"
+            },
+            {
+                "score": "58%",
+                "title": "1643-01-02 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/3204"
+            },
+            {
+                "score": "56%",
+                "title": "1631-11-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1701"
+            },
+            {
+                "score": "56%",
+                "title": "1644-08-10 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/3672"
+            },
+            {
+                "score": "54%",
+                "title": "1631-11-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1692"
+            },
+            {
+                "score": "54%",
+                "title": "1646-09-07 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/4443"
+            },
+            {
+                "score": "53%",
+                "title": "1648-09-11 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/4870"
+            },
+            {
+                "score": "53%",
+                "title": "1642-07-27 (Boreel, Willem - Huygens, Constantijn)",
+                "id": "huyg001/3079"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "burgemeester",
+            "broeder"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boreel, Theodoor (fl. 1642-1652)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "[Budberg (de)]",
+        "pid": "huyg001/3097",
+        "extra": {},
+        "date": "1642-08-08",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3097",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.226\">De stadsbode brengt u de nominatie tot de verkiezing van burgemeesters en schepenen. Nu de heer <span class=\"rpername\" title=\"Schotte, Jacob (-1641)\">Schotte</span> gestorven is, zou mijn broeder, Mr. <span class=\"upername\">Jacob Boreel</span>, gaarne burgemeester worden.\nDe heer <span class=\"rpername\" title=\"Knuyt, Johan de (1587-1654)\">de Knuijt</span> zal hem door brieven bij Z.H. aanbevelen; wilt gij het mondeling doen? Dat mijn broeder ongetrouwd is, is zeker geen beletsel; ook burgemeester <span class=\"upername\">Veth</span> was ongehuwd.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Den 8<span class=\"sup\">en</span> Augusti 1642, Middelb.</p>\n</div>\n</div>\n"
+}

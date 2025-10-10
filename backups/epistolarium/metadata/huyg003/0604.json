@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-03-27 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0604"
+            },
+            {
+                "score": "51%",
+                "title": "1621-09-09 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0685"
+            },
+            {
+                "score": "51%",
+                "title": "1635-05-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2118"
+            },
+            {
+                "score": "49%",
+                "title": "1637-07-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3156"
+            },
+            {
+                "score": "49%",
+                "title": "1624-04-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0894"
+            },
+            {
+                "score": "49%",
+                "title": "1622-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0730"
+            },
+            {
+                "score": "48%",
+                "title": "1636-04-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2546"
+            },
+            {
+                "score": "48%",
+                "title": "1631-08-31 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1671"
+            },
+            {
+                "score": "48%",
+                "title": "1635-06-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2147"
+            },
+            {
+                "score": "48%",
+                "title": "1636-06-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2638"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0604",
+        "extra": {},
+        "date": "1659-03-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0604",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Aan <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcavy</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.273\">Bedancken. post. garen de andere bestellen. en t compliment. dat <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> iets praepareert.</p>\n<div class=\"comment\">\n<h4 lang=\"fr\">Traduction du sommaire</h4>\n<p lang=\"fr\" n=\"p3\" r=\"1.512\">Remercier. poste. je distribuerai volontiers les autres, avec les compliments. Que <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> pr\u00e9pare quelque chose.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.345\">Re\u00e7u le contenu de <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylon</span>. D\u00e9sire d'autant plus. \u00e0 lui l'obligation.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.754\">J'esp\u00e8re que <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> et <span class=\"rpername\" title=\"Gast, du (fl. 1659-1660)\">du Gast</span> auront re\u00e7u mes lettres. envoy\u00e9 \u00e0 <span class=\"upername\">Elsevier</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p6\" r=\"1.292\">Contenu van <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milon</span> gekregen. verlang te meer. aan hem de obligatie.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.230\">Hoop dat <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> en <span class=\"rpername\" title=\"Gast, du (fl. 1659-1660)\">du Gast</span> mijn brieven onfangen hebben. aen <span class=\"upername\">Elsevier</span> gesonden.</p>\n</div>\n"
+}

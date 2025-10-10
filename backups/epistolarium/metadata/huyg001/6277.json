@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "livres",
+            "som"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-05-20 (Huygens, Constantijn - Alibert, d')",
+                "id": "huyg001/6277"
+            },
+            {
+                "score": "51%",
+                "title": "1663-06-06 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6103"
+            },
+            {
+                "score": "50%",
+                "title": "1663-06-20 (Achard, B. - Huygens, Constantijn)",
+                "id": "huyg001/6112"
+            },
+            {
+                "score": "50%",
+                "title": "1664-05-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6282"
+            },
+            {
+                "score": "49%",
+                "title": "1649-08-07 (Hoeufft, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4966"
+            },
+            {
+                "score": "49%",
+                "title": "1663-09-30 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6156"
+            },
+            {
+                "score": "48%",
+                "title": "1663-04-15 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6067"
+            },
+            {
+                "score": "48%",
+                "title": "1662-11-22 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5971"
+            },
+            {
+                "score": "48%",
+                "title": "1663-04-25 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6072"
+            },
+            {
+                "score": "48%",
+                "title": "1664-10-28 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6341"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-05-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Alibert, d' (fl. 1664-1666)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6277",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6277",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.308\">Van de 48958 livres, die de pachters schuldig waren, zijn 25958 onbetaald gebleven; deze maken met het nieuwe kwartaal 37958 livres; wilt gij mij die som toezenden? Ik hoor, dat de heer <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">de Beauregard</span> \u2018se dispose \u00e0 lascher les arrestations de la somme de 20000 livres\u2019; in dat geval komt die som ook aan Z.H. Het verwondert mij, dat van uwe zijde geene enkele klacht is ingebracht bij den heer <span class=\"rpername\" title=\"Bazin, Claude de (1617-1684)\">de Bezons</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, ce 20 May 1664.</p>\n</div>\n</div>\n"
+}

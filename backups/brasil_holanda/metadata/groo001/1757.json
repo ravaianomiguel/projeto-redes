@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "occidentales",
+            "marchands",
+            "indes",
+            "navires",
+            "perdu",
+            "hollande",
+            "nouvelles",
+            "hommes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1632-04-05 (Groot, Hugo de - Dupuy, Pierre)",
+                "id": "groo001/1757"
+            },
+            {
+                "score": "75%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "75%",
+                "title": "1636-11-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2834"
+            },
+            {
+                "score": "74%",
+                "title": "1635-05-09 (Groot, Hugo de - Otto)",
+                "id": "groo001/2081"
+            },
+            {
+                "score": "74%",
+                "title": "1636-12-02 (Groot, Hugo de - Otto)",
+                "id": "groo001/2864"
+            },
+            {
+                "score": "74%",
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5925"
+            },
+            {
+                "score": "74%",
+                "title": "1636-04-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2561"
+            },
+            {
+                "score": "73%",
+                "title": "1631-12 (Groot, Hugo de - Dupuy, Pierre)",
+                "id": "groo001/1702"
+            },
+            {
+                "score": "73%",
+                "title": "1636-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2504"
+            },
+            {
+                "score": "73%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1632-04-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "pid": "groo001/1757",
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Dupuy, Pierre (1582-1651)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "language": "French"
+    },
+    "pid": "groo001/1757",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.368\">Les nouvelles des Indes Occidentales nous disent que noz gens ayant eu un exploict sur Paraiba, lieu situ\u00e9 environ quinze lieues de Fernambucq vers le Nord, n'ont pas r\u00e9ussi, mais perdu environ cinquante de leurs; ils se consolent de ce que les Portugais en se d\u00e9fendant ont perdu un plus grand nombre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.424\">Cette sepmaine partiront d'icy six cent navires de marchands vers les costes d'Allemagne et Norwegen conduicts par six navires de guerre du pays et douze autres des particuliers qui ont traitt\u00e9 avecq l'Estat sur le faict de la seuret\u00e9 de la navigation.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.339\">L'assembl\u00e9e d'Hollande est empesch\u00e9e sur la d\u00e9lib\u00e9ration de secours qu'on doibt faire au <span class=\"rpername\" title=\"Gustav II Adolf, king of Sweden (1594-1632)\">roy de Su\u00e8de</span>. Mons.<span class=\"sup\">r</span> le <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> se tient pour pouvoir sortir en campagne \u00e0 chaque heure.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.260\">J'envoye ceste observation exacte faicte icy d'une \u00e9clipse lunaire \u00e0 monsieur <span class=\"rpername\" title=\"Schickard, Wilhelm (1592-1635)\">Schichardus</span>. Si monsieur <span class=\"rpername\" title=\"Gassendi, Pierre (1592-1655)\">Gasendi</span> est encore \u00e0 Paris je vous prie de la luy faire voir et aprez de fermer la lettre et si avez occasion la faire addresser \u00e0 Tubinge, si non la donner \u00e0 ma femme qui en aura le soin.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.667\">Je demeure,\n<br/>Monsieur,\n<br/>vostre serviteur plus humble\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.514\">Je prie que mes recommendations soyent faictes \u00e0 mess.<span class=\"sup\">rs</span> de Thou et aux amis.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Le 5 d'Apvril 1631 (<span class=\"i\">sic</span>).</p>\n</div>\n<p lang=\"fr\" n=\"p9\" r=\"1.300\">Ceux de la Compaignie des Indes Occidentales attendent des nouvelles du succ\u00e8s de douze cents hommes envoyez par terre, et de treize bons nauires qui pour un autre dessein sont allez par mer.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.317\">Les marchands icy s'occupent \u00e0 obtenir des privil\u00e8ges et immunitez pour s\u00e9cher ce grand lac que vous verrez en la carte d'Hollande entre Haerlem et Leiden, portant le nom desdittes deux villes. Je ne croy pas que jamais les mains des hommes ayent entreprins un tel changement en si grand espace.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-14 (Mersenne, Marin - Groot, Hugo de)",
+                "id": "groo001/4256"
+            },
+            {
+                "score": "77%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "76%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "76%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Deriennes, Jean)",
+                "id": "desc004/2142"
+            },
+            {
+                "score": "76%",
+                "title": "1647-02-21 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/7580"
+            },
+            {
+                "score": "76%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "75%",
+                "title": "1656-07-06 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0310"
+            },
+            {
+                "score": "75%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "75%",
+                "title": "1684-03-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2331"
+            },
+            {
+                "score": "75%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sant\u00e9",
+            "livre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4256",
+        "extra": {},
+        "date": "1639-08-14",
+        "language": "French"
+    },
+    "pid": "groo001/4256",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.571\">I'oublie hyer \u00e0 vous envoyer un petit livret avec le manuscript, lequel i'ay fait imprimer pour resiouir les honnestes gens parmi leurs occupations plus s\u00e9rieuses. I'esp\u00e8re que vous y trouverez quelques petites consid\u00e9rations qui vous agr\u00e9eront. Si je pouvois faire que tous concourrussent \u00e0 vostre contentement, ie les y provoquerois tous, affin que les excellens ouvrages que nous attendons de\nvous, ne vous incommodent point la sant\u00e9 et qu'ils se ressentent de la grande joye et tranquillit\u00e9 qui acoustume d'acompagner vos actions. S'il vous plaist prendre la peine de voir les mati\u00e8res qui sont trait\u00e9es dans le manuscrit, vous feriez un oeuvre tr\u00e8s digne d'un grand chrestien, si vous vouliez les ajo\u00fbter et les traiter \u00e0 vostre fa\u00e7on dans vostre livre de Veritate Religionis, car vous y d\u00e9f\u00e9riez les mauvaises pens\u00e9es du livre des 3 imposteurs et de plusieurs autres qui sont peut-estre en aussi grande vogue que jamais.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.488\">Je ne vous la feray pas plus longue, priant Dieu, monsieur, de vous conserver en bonne sant\u00e9 et demeurant tousiours</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.314\">Vostre tr\u00e8shumble et tr\u00e8s affectionn\u00e9 serviteur\n<br/>F. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">M. Mersenne</span> M.<span class=\"sup\">e</span></p>\n<p lang=\"fr\" n=\"p5\" r=\"1.160\">De la Place Royalle, ce dimanche 14 Aoust.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.500\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.050\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, 14 d'Aougst 1639.</p>\n</div>\n"
+}

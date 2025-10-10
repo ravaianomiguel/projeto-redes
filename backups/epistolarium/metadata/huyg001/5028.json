@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-02-25 (Huygens, Constantijn - Hohenzollern, Maria Elisabeth van)",
+                "id": "huyg001/5028"
+            },
+            {
+                "score": "38%",
+                "title": "1664-02-11 (Huygens, Constantijn - Neur\u00e9, Michel de)",
+                "id": "huyg001/6221"
+            },
+            {
+                "score": "34%",
+                "title": "1664-02 (Neur\u00e9, Michel de - Huygens, Constantijn)",
+                "id": "huyg001/6223"
+            },
+            {
+                "score": "33%",
+                "title": "1664-02-10 (Neur\u00e9, Michel de - Huygens, Constantijn)",
+                "id": "huyg001/6220"
+            },
+            {
+                "score": "33%",
+                "title": "1637-03-22 (Mercier, Edmond - Episcopius, Simon)",
+                "id": "groo001/3039-01"
+            },
+            {
+                "score": "33%",
+                "title": "1663-05-30 (Huygens, Constantijn - Corneille, Pierre)",
+                "id": "huyg001/6093"
+            },
+            {
+                "score": "32%",
+                "title": "1640-01 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4230"
+            },
+            {
+                "score": "32%",
+                "title": "1657-03-04 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/5530"
+            },
+            {
+                "score": "31%",
+                "title": "1666-01-21 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6510"
+            },
+            {
+                "score": "30%",
+                "title": "1680-01-11 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2210"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Hohenzollern, Maria Elisabeth van (fl. 1648-1670)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/5028",
+        "extra": {},
+        "date": "1650-02-25",
+        "language": "French"
+    },
+    "pid": "huyg001/5028",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.609\">\u2018Si vous goustez ceste poesie, souvenez vous que la verit\u00e9 et vos souspirs me l'ont inspir\u00e9e\u2019 .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(25 Feb. 50).</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6484"
+            },
+            {
+                "score": "81%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6488"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "80%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "79%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "79%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5335"
+            },
+            {
+                "score": "79%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "79%",
+                "title": "1640-08-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4260"
+            },
+            {
+                "score": "79%",
+                "title": "1640-09-18 (Sarrau, Claude - Groot, Hugo de)",
+                "id": "groo001/4840"
+            },
+            {
+                "score": "79%",
+                "title": "1641 (Groot, Hugo de - ?)",
+                "id": "groo001/4992A"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lectori",
+            "nempe"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Regius, Henricus (1598-1679)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "desc004/6484",
+        "extra": {
+            "alt_id": [
+                "AM6-253-484",
+                "AT387",
+                "EJB537"
+            ]
+        },
+        "date": "1645-07",
+        "language": "Latin"
+    },
+    "pid": "desc004/6484",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.132\">Nescio quid obstiterit, cur non prius ad tuas responderim, nisi quod, ut verum fatear, non libenter a te dissentiam.\nEt quia non videbar in eo quod scribebas debere assentiri,\nidcirco cunctantius calamum assumebam. Mirabar enim te\nilla, quae horariae disputationis examini committere non\nauderes, indelebilibus typis credere velle, magisque vereri\nextemporaneas et inconsideratas adversariorum tuorum criminationes, quam attentas et longo studio excogitatas.\nCumque meminerim me multa legisse in tuo compendio\n<span class=\"pageBreak\"/>\nPhysico, a vulgari opinione plane aliena, qude ibi\nproponuntur, nullis additis rationibus, quibus lectori probabiles reddi possint, toleranda quidem illa esse putavi in\nThesibus, ubi saepe paradoxa colliguntur, ad ampliorem\ndisputandi materiam adversariis dandam; sed in libro,\nquem tanquam novae Philosophiae Prodromum videbaris\nvelle proponere, plane contrarium judico esse faciendum:\nnempe rationes esse afferendas, quibus lectori persuadeas\nquae vis concludere vera esse, priusquam ipsa exponas, ne\nnovitate sua illum offendant. Sed jam audio a D.\n<span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">Van S(urck)</span> te consilium mutasse, multoque magis probo id quod\nnunc suscipis, nempe Theses de Physiologia in ordine ad\nMedicinam; has enim et firmius stabilire, et commodius\ndeffendere te posse confido, et minus facile de ipsis male\nloquendi occasionem adversarii tui reperient. Vale.</p>\n</div>\n"
+}

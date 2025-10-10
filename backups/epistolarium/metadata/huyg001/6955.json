@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-10-07 (Huygens, Constantijn - Melos, Francisco de)",
+                "id": "huyg001/6955"
+            },
+            {
+                "score": "63%",
+                "title": "1674-10-07 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6956"
+            },
+            {
+                "score": "56%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            },
+            {
+                "score": "56%",
+                "title": "1639-02-07 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/2041"
+            },
+            {
+                "score": "56%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0058"
+            },
+            {
+                "score": "56%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "55%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "55%",
+                "title": "1635-10-13 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/1256"
+            },
+            {
+                "score": "55%",
+                "title": "1659-07-13 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0016"
+            },
+            {
+                "score": "55%",
+                "title": "1639-08-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4241"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-10-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Melos, Francisco de (fl. 1674)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6955",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6955",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.280\">Brenger dezes, een Isra\u00ebliet, die mij vroeger de Hebreeuwsche letters heeft geleerd, gaat naar Engeland, om het model van den tempel van Salomo te laten zien, waaraan hij jaren lang gewerkt heeft. Kunt gij hem ook voorthelpen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 7<span class=\"sup\">e</span> Octob. 1674.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.272\">Groet den heer <span class=\"rpername\" title=\"Marguetel de Saint-Denis, Charles de (1613-1703)\">de S.<span class=\"sup\">t</span> Evremont</span>.</p>\n</div>\n"
+}

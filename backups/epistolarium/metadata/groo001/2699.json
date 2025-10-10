@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2699",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Chiavenna (it)]",
+        "extra": {},
+        "date": "1636-08-04",
+        "language": "French"
+    },
+    "pid": "groo001/2699",
+    "keywords": {
+        "words": [
+            "recommandation",
+            "cognoissance",
+            "gentilhomme"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-08-04 (Groot, Hugo de - Marin, Charles)",
+                "score": "100%",
+                "id": "groo001/2699"
+            },
+            {
+                "title": "1637-03-22 (Mercier, Edmond - Episcopius, Simon)",
+                "score": "70%",
+                "id": "groo001/3039-01"
+            },
+            {
+                "title": "1662-12-11~ (Dohna, Frederik van - Huygens, Constantijn)",
+                "score": "69%",
+                "id": "huyg001/5991"
+            },
+            {
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "score": "69%",
+                "id": "huyg003/1522"
+            },
+            {
+                "title": "1690-11-01 (Huygens, Christiaan - Huygens, Constantijn)",
+                "score": "69%",
+                "id": "huyg003/2631"
+            },
+            {
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "68%",
+                "id": "huyg001/6799"
+            },
+            {
+                "title": "1667-11-11 (Huygens, Constantijn - Bennet, Henry)",
+                "score": "68%",
+                "id": "huyg001/6631"
+            },
+            {
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "68%",
+                "id": "desc004/8667"
+            },
+            {
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "score": "68%",
+                "id": "groo001/3650"
+            },
+            {
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "score": "68%",
+                "id": "groo001/2086"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.346\">J'ay fait cognoissance avecq monsieur <span class=\"upername\">Gersdorf</span>, gentilhomme danois de tr\u00e8s bon lieu, de grande probit\u00e9 et rare s\u00e7avoir. Lequel prenant son chemin vers l'Italie par les Grisons m'a pri\u00e9 de pouvoir acqu\u00e9rir par ma recommandation quelque cognoissance. Mais certes de recommandation il n'a point affaire. Il suffit de l'indiquer. Il se recommandera assez soy mesme. La confiance que i'ay, monsieur, en vostre courtoisie m'a fait prendre recours \u00e0 vous en vous prier de vouloir assister ce gentilhomme de voz bons conseils pour la direction de son voyage.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.396\">Je suis, monsieur, tousiours\n<br/>vostre serviteur tr\u00e8s humble.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.609\">Le IV d'Aoust n. st. 1636 \u00e0 Paris.</p>\n</div>\n</div>\n"
+}

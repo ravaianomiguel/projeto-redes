@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-10-31 (Huygens, Constantijn - Routart)",
+                "id": "huyg001/1992"
+            },
+            {
+                "score": "56%",
+                "title": "1634-08-15 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/0981"
+            },
+            {
+                "score": "56%",
+                "title": "1635-11-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1288"
+            },
+            {
+                "score": "55%",
+                "title": "1637-10-31 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3323"
+            },
+            {
+                "score": "54%",
+                "title": "1636-07-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2677"
+            },
+            {
+                "score": "54%",
+                "title": "1635-06-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2147"
+            },
+            {
+                "score": "54%",
+                "title": "1635-05-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2118"
+            },
+            {
+                "score": "54%",
+                "title": "1641-05-24 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/2717"
+            },
+            {
+                "score": "54%",
+                "title": "1637-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3073"
+            },
+            {
+                "score": "53%",
+                "title": "1634-07-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/0950"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "brieven"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Routart (fl. 1638-1648)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Brussel (be)]",
+        "pid": "huyg001/1992",
+        "extra": {},
+        "date": "1638-10-31",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1992",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.215\">Hierbij zend ik u uwe papieren terug, die in onze handen waren gevallen; uwe particuliere brieven bleven ongeopend. Andere brieven wil ik wel aan de geadresseerden toezenden. Is het paspoort voor den Bommelerwaard, dat ik indertijd van den <span class=\"rpername\" title=\"Moncada, Francisco de (1586-1635)\">markies van Aytona</span> kreeg, nu nog van kracht?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ultima Octob. 1638.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-16 (Brandenburg, Friedrich Wilhelm von - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6104-01"
+            },
+            {
+                "score": "82%",
+                "title": "1639-10-11 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4334"
+            },
+            {
+                "score": "82%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "82%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "82%",
+                "title": "1645-01-21 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7272"
+            },
+            {
+                "score": "82%",
+                "title": "1639-11-19 (Lagerfelt, Isra\u00ebl - Groot, Hugo de)",
+                "id": "groo001/4394"
+            },
+            {
+                "score": "81%",
+                "title": "1638-12-04 (M\u00fcller, Georg - Groot, Hugo de)",
+                "id": "groo001/3875"
+            },
+            {
+                "score": "81%",
+                "title": "1645-01-15 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/7257"
+            },
+            {
+                "score": "81%",
+                "title": "1635-12-20 (Groot, Hugo de - Brahe, Per)",
+                "id": "groo001/2398"
+            },
+            {
+                "score": "81%",
+                "title": "1636-05-30 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2612"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "prosperitate",
+            "dominationem",
+            "votum",
+            "illustrissimam",
+            "feliciter",
+            "vestram",
+            "die",
+            "animo",
+            "rerum"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6104",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Brandenburg, Friedrich Wilhelm von (1620-1688)",
+        "recipient": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "senderLoc": "Kaliningrad (ru)",
+        "recipientLoc": "[Szczecin (pl)]",
+        "pid": "groo001/6104-01",
+        "extra": {},
+        "date": "1643-02-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/6104-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.071\">Illustrissime domine legate,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.286\">Quod illustrissima vestra Dominatio qua pro itineris nostri instantis versus electoratum Brandenburgensem et rerum gerendarum prosperitate, qua pro anni, quem non ita pridem inchoavimus, felici decursu concepit votum, ex literis illustrissimae vestrae Dominationis, die 15/25 modo praeteriti mensis Ianuarii ad nos perscriptis et paucis abhinc diebus nobis redditis, libenti intelleximus animo, supremum numen ex animo venerantes dictum modo votum confirmare clementerque largiri velit, ut quem ingressi sumus annum feliciter decurrere et in summa rerum omnium prosperitate et tranquillitate exigere utrinque valeamus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.258\">Praefatum porro iter nostrum quod attinet, cum bono Deo ad ipsum hesterno die nos accinximus et feliciter huc advenimus, non intermissuri, quamprimum ad locum in electorali nostra Marchia destinatum appulerimus, quantocius illustrissimam vestram Dominationem de adventu nostro certiorare nostrosque commissarios sufficienti mandato instructos, nomine armistitii plene absolvendi, ad illustrissimam vestram Dominationem ablegare, quam interea temporis optime valere cupimus,</p>\n<p lang=\"la\" n=\"p4\" r=\"1.056\"><span class=\"rpername\" title=\"Brandenburg, Friedrich Wilhelm von (1620-1688)\">Fridericus Guilielmus</span>, Dei gratia marchio Brandenburgensis, Sacri Romani Imperii princeps, elector et archicamerarius, in Prussia, Juliae, Cliviae, Montium, Stetini Pomeraniae etc. dux, etc.,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.145\">illustrissimae vestrae Dominationis amicus benevolus,\n<br/><span class=\"rpername\" title=\"Brandenburg, Friedrich Wilhelm von (1620-1688)\">Fridericus Wilhelmus elector</span>.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.063\">Datae ex arce nostra Brandenburgensi, die 16 Februarii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.099\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Elector Brande(nb). (Jo)hanni Oxenst., 16 Febr. 1643.</p>\n</div>\n"
+}

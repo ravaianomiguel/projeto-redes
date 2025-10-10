@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Heinsius, Dani\u00ebl (1580-1655)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0164",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "extra": {},
+        "date": "1609-04",
+        "language": "Latin"
+    },
+    "pid": "groo001/0164",
+    "keywords": {
+        "words": [
+            "elzevirium",
+            "cras",
+            "exemplaria",
+            "hodie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1609-04 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "100%",
+                "id": "groo001/0164"
+            },
+            {
+                "title": "1639-01-31 (Groot, Pieter de - Groot, Hugo de)",
+                "score": "83%",
+                "id": "groo001/3953"
+            },
+            {
+                "title": "1608-12-11 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "83%",
+                "id": "groo001/0152"
+            },
+            {
+                "title": "1640-06-25 (Groot, Willem de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/4709"
+            },
+            {
+                "title": "1641-01-14 (Groot, Willem de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/5008"
+            },
+            {
+                "title": "1609-03-07 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "82%",
+                "id": "groo001/0161"
+            },
+            {
+                "title": "1616-09-06 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/0474"
+            },
+            {
+                "title": "1642-06-30 (Groot, Willem de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/5769"
+            },
+            {
+                "title": "1635-03-26 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/2028"
+            },
+            {
+                "title": "1640-12-10 (Groot, Willem de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/4964"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.123\">Clarissime <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsi</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.330\">Intelligo iam ante dies aliquot absolutum libellum meum. Scio tempore opus esse ut compingantur exemplaria. caeterum sperabam habere me posse die Saturni.\n<span class=\"rpername\" title=\"Tuning, Gerard (1566-1610)\">Tuningius</span> hodie putabat <span class=\"rpername\" title=\"Elzevier, Lodewijk (1604-1670)\">Elzevirium</span> venturum: at eum filius cras demum exspectat. Interim multum in eo situm est ut quamprimum mittantur exemplaria. nec refert per <span class=\"rpername\" title=\"Elzevier, Lodewijk (1604-1670)\">Elzevirium</span> an per alterum. oro igitur cures ut habeam hodie si fieri potest. sin minus, cras mane summo.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Tuus <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.261\"><span class=\"i\">Adres:</span> Erntfeste hoochgeleerde wijse voorzyenige here <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Daniel de Heins</span> Professoor inde Universiteyt van Leyden.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.467\">In sijn absentie te openen by <span class=\"rpername\" title=\"Raphelengius, Franciscus (1568-1643)\">Franchois Rapheleng</span> in de groote druckerye op de Brede straet. Den bode is geloont.</p>\n</div>\n"
+}

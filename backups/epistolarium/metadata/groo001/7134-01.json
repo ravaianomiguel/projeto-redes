@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-11-10 (Groot van Kraayenburg, Dirck de - Groot, Willem de)",
+                "id": "groo001/7134-01"
+            },
+            {
+                "score": "80%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "78%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "78%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "77%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "77%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "77%",
+                "title": "1662-08-17 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1045"
+            },
+            {
+                "score": "77%",
+                "title": "1670-05-22 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1807"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "foudre",
+            "supplie",
+            "pay",
+            "pieces",
+            "tient",
+            "envoye",
+            "part"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/7134",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Bacharach (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7134-01",
+        "extra": {},
+        "date": "1644-11-10",
+        "language": "French"
+    },
+    "pid": "groo001/7134-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.535\">Je vous envoye un foudre de vin de ce pay[s].\nIl est de cette ann\u00e9e et du meilleur qui soit cru en ces quartiers, pourveu qu'on vous le livre sans qu'il soit falsifi\u00e9.\nJ'y mets tous les ordres qu'il m'est possible.\nLe foudre fait bien autant que font quatre pieces, comme sont celles que vous avez ordinairement en vostre pay[s].\nJe n'ay sceu avoir le temps pour le faire mettre en deux pieces, mais au deffaut de cela je vous supplie d'en faire part \u00e0 monsieur <span class=\"upername\">de Reigersberg</span>.\nVos menages sont fort inegaux: il est seul de sa bande et vous avez beaucoup de beuveurs.\nC'est pourquoy je croy qu'il seroit injuste que sa part fut aussy grosse que la vostre.\nEnfin je remets le tout \u00e0 vostre discretion et vous supplie d'accepter ce present d'aussy bon coeur comme je le vous envoye et supplie mon frere surtout de se souvenir de moy lorsqu'il en boira.\nJe ne luy escris point par cette voye, estant asseur\u00e9 que vous aurez de mes lettres plus nouvelles, avant que vous receviez cecy.\nJ'ay fait marquer la piece de W.D.G. Elle tient six aumes et l'aume tient 80 pots.\nC'est sur quoy vous pourrez faire vostre calcule.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.531\">Et vous supplie de me croire, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.432\">vostre tres humble et tres obeissant serviteur,\n<br/><span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">D. de Groot</span>.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.213\">A Baccharach, ce 10<span class=\"sup\">me</span> Novembre 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "dudit",
+            "kasteel",
+            "nous",
+            "verlaten",
+            "dagen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-03-25 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6431"
+            },
+            {
+                "score": "57%",
+                "title": "1641-07-08 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2769"
+            },
+            {
+                "score": "57%",
+                "title": "1664-11-06 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6346"
+            },
+            {
+                "score": "56%",
+                "title": "1663-11-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6185"
+            },
+            {
+                "score": "56%",
+                "title": "1663-10-25 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6174"
+            },
+            {
+                "score": "55%",
+                "title": "1664-08-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6327"
+            },
+            {
+                "score": "55%",
+                "title": "1619-03-30 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg001/0063"
+            },
+            {
+                "score": "55%",
+                "title": "1635-11-03 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/1282"
+            },
+            {
+                "score": "55%",
+                "title": "1644-06-16 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3536"
+            },
+            {
+                "score": "55%",
+                "title": "1638-07-10 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1882"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-03-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6431",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6431",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.215\">Wij hebben dadelijk gehoor gegeven aan al uwe bevelen; in twee dagen is een inventaris gemaakt van alles wat er in het kasteel was en heeft de bezetting dit verlaten. Ik ben in die dagen niet uit de kleeren geweest en\nzal nu het kasteel zoo weinig mogelijk verlaten, totdat gij hier zijt. \u2018Le recensement dudit inventaire a est\u00e9 faict de fort bonne grace et la sortie dudit Sieur commandant aussi, et nonobstant le mauvais traittement que j'en avois receu lors de mon emprisonnement et appres, nous nous sommes embrass\u00e9s.\u2019</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.162\">Au chasteau d'Orange, ce 25 Mars 1665.</p>\n</div>\n</div>\n"
+}

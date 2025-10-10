@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-06-03 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/4140"
+            },
+            {
+                "score": "77%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "76%",
+                "title": "1663-12-03 (Huygens, Constantijn - Acoste, d')",
+                "id": "huyg001/6192"
+            },
+            {
+                "score": "76%",
+                "title": "1616-09-29 (Huygens, Constantijn - Muelen, Andries van der)",
+                "id": "huyg001/x0001"
+            },
+            {
+                "score": "75%",
+                "title": "1663-06-21 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6113"
+            },
+            {
+                "score": "75%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "75%",
+                "title": "1662-08-22 (Huygens, Constantijn - Fresne, du)",
+                "id": "huyg001/5895"
+            },
+            {
+                "score": "75%",
+                "title": "1664-09-09 (Huygens, Constantijn - Warwick, Philip)",
+                "id": "huyg001/6332"
+            },
+            {
+                "score": "75%",
+                "title": "1662-09-22 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/5920"
+            },
+            {
+                "score": "75%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8667"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "recevoir",
+            "voyage"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Cornelius de (1613-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Lyon (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4140",
+        "extra": {},
+        "date": "1639-06-03",
+        "language": "French"
+    },
+    "pid": "groo001/4140",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.600\">Il y a deux sepmaines que je suis \u00e0 Lyon, espiant toutes commodit\u00e9s pour me rendre \u00e0 Paris et de l\u00e0 \u00e0 l'arm\u00e9e, suivant les commendemens qu'il vous a pleu de me faire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.618\">Mais ayant faute d'argent pour achever le dit voyage je me treuve contrainct de vous importuner par la pr\u00e9sente pour vous faire veoir l'estat de mes affaires et vous dire, que ce n'est que pour avoir voulu trop mesnager ce que vous m'avez fait recevoir, que je me trouve empesch\u00e9 \u00e0 poursuivre le dessein que j'ay d'ob\u00e9ir \u00e0 vos volontez, monsieur <span class=\"upername\">Diodati</span> ayant refus\u00e9 de me secourir comme vous pourrez aprendre par celle que je prends la hardiesse de vous escrire maintenant, accompagn\u00e9e de la sienne, et ayant est\u00e9 arrest\u00e9 icy par indisposition.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.502\">Donques je vous supplie tr\u00e8s humblement de me vouloir faire recevoir par quelque marchand icy la somme de deux cent francque pour payer ce que je doibs icy et me servir de ce que me restera sur la voyage. Je ne demande rien qui soit excessif et contrairie aux ordres, que madame ma m\u00e8re a donn\u00e9, ce faissant avec beaucoup d'humilit\u00e9 comme estant, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.433\">vostre tr\u00e8s ob\u00e9issant fils\n<br/><span class=\"rpername\" title=\"Groot, Cornelius de (1613-1661)\">C. de Groot</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.035\">A Lyon ce 3 Juin 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.214\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 14 Iunij.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.075\"><span class=\"i\">En in dorso:</span> 3 Iunij <span class=\"rpername\" title=\"Groot, Cornelius de (1613-1661)\">Corn. de Groot</span>.</p>\n</div>\n"
+}

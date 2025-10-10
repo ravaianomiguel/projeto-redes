@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-04-06 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0125"
+            },
+            {
+                "score": "86%",
+                "title": "1654-03-23 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0184"
+            },
+            {
+                "score": "85%",
+                "title": "1651-11-08 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0102"
+            },
+            {
+                "score": "85%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "85%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "84%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "84%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "84%",
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/4234"
+            },
+            {
+                "score": "84%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "minoris",
+            "multiplicata",
+            "maior",
+            "sollicitudinem",
+            "quoties",
+            "quaesitum",
+            "rationis",
+            "methodum",
+            "omnium"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0125",
+        "extra": {},
+        "date": "1652-04-06",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0125",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\"><span class=\"corr\">Gregorius</span> a S. Vincentio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>. S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.273\">Miraberis fortassis, quo consilio distulerim in hoc tempus, tuis respondere. Vnum rogo, id eo fine factum non fuisse credas, quod paruo tenear desiderio, videndi faciliorem eiusdem problematis compositionem, de qua vltimae mentionem fecerunt: et quod animus occupationibus distentus, quae a Geometricis alienae sunt, formidarit contractiores horas, quam requirat genius Geometricus: Gratis mihi impertiri renuis potiorem illam methodum tuam, pretiumque adiungis, vt exhibeam tibi, quoties ratio 53. ad 203. contineat rationem 5. ad 11. secundum sensum propositionis 44. libri 10 a me editi. Quaesitum hoc, aliquam sollicitudinem arguere videtur, a qua liberum te vellem. Expectas vt libello tuo respondeam, fiet, Deo propitio & vita comite; nec solum ad dubia quae vulgasti, sed ad omnium, qui primam quadraturam non ex mente mea perceperunt. Quaeso sollicitudinem hanc in me conijce, quae cum me minim\u00e8 premat, nec eos sollicitos reddere conuenit, qui difficultates suas proferendo, occasionem praebent, vberioris lucis extorquendae. Difficile fuit, materias vsque adeo intactas ad methodum doctrinae ita concinnare, vt omnium jngeniis, et iudicijs fieret satis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.151\">Ne tamen de pretio fraudare aliquid videar, ad quaesitum tuum respondeo vniversaliter. Datis duabus rationibus quibuscunque, toties maior continet minorem,\nquoties maior est multiplicata minoris. quodsi vlterius requiris: quoties maior est multiplicata minoris; hoc aio dependere, ab inuentione rationis, quae communis est mensura, et maioris, et minoris rationis. Hanc materiam obiter tractauit Pater <span class=\"rpername\" title=\"Sarasa, Alfonse Antonio (1618-1667)\">Sarasa</span>, (qui te salutarj iubet) in responso ad <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersennium</span>; et diductius eam tractabimus in Mezabio. En pretium habes quod petijsti: iure igitur postulo quod promisisti. <span class=\"corr\">Vale</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Gand. 6. Apr. 1652.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>.\n<br/>Hagae Comitis.</p>\n</div>\n"
+}

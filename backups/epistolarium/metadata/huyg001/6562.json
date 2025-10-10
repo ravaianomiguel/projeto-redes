@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-06-10 (Huygens, Constantijn - Benard)",
+                "id": "huyg001/6562"
+            },
+            {
+                "score": "57%",
+                "title": "1664-08-15 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6324"
+            },
+            {
+                "score": "56%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6496"
+            },
+            {
+                "score": "56%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "56%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            },
+            {
+                "score": "56%",
+                "title": "1663-09-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6154"
+            },
+            {
+                "score": "55%",
+                "title": "1689-04-26 (Volder, Burchardus de - Huygens, Christiaan)",
+                "id": "huyg003/2537"
+            },
+            {
+                "score": "55%",
+                "title": "1623-01-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg001/0200"
+            },
+            {
+                "score": "55%",
+                "title": "1634-05-11 (Petersdorff, C.B. de - Huygens, Constantijn)",
+                "id": "huyg001/0908"
+            },
+            {
+                "score": "55%",
+                "title": "1679-03-30 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0151"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-06-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Benard (fl. 1666)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6562",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6562",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.156\">De koopman uit Amsterdam is er nog niet geweest, maar als hij komt, zal ik hem het werk van <span class=\"rpername\" title=\"Tavernier, Jean Baptise (1605-1689)\">Tavernier</span> aanbevelen.\nToch is het boek eigenlijk alleen voor de Franschen van belang en voor ons heel weinig; hier zal men liever wachten op \u2018ces belles cartes en taille douce que de s'en approprier les originaulx \u00e0 grand prix\u2019 .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 10<span class=\"sup\">e</span> Juin 1666.</p>\n</div>\n</div>\n"
+}

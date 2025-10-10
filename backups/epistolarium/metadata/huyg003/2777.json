@@ -1,0 +1,101 @@
+{
+    "keywords": {
+        "words": [
+            "probleme",
+            "quadrature",
+            "courbe",
+            "leibnits",
+            "fatio",
+            "soutangentes",
+            "abch",
+            "varignon",
+            "hyperbole",
+            "cartes",
+            "tangentes",
+            "resout",
+            "renvers\u00e8",
+            "construction",
+            "difficult\u00e8",
+            "geometrie",
+            "newton",
+            "solution",
+            "autheur",
+            "regle"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "89%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "89%",
+                "title": "1692-02-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2732"
+            },
+            {
+                "score": "88%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "88%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "88%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "87%",
+                "title": "1693-09-17 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2822"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "87%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            },
+            {
+                "score": "87%",
+                "title": "1693-04-09 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2801"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-12-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2778",
+            "huyg003/2779",
+            "huyg003/2780",
+            "huyg003/2781",
+            "huyg003/2782"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2777",
+        "language": "French"
+    },
+    "pid": "huyg003/2777",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye, le 29 Dec. 1692.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.457\">Je reconnois de plus en plus Monsieur le grand progrez que vous avez fait dans ces belles subtilitez de la geometrie qui la portent si loin au del\u00e0 de ce qu'elle a est\u00e8 cy-devant. La derniere solution de vostre Probleme est encore meilleur que la premiere et je vous suis oblig\u00e8 d'avoir bien voulu m'indiquer le moien dont vous vous estes servi pour y parvenir. Je vois qu'il sert en plusieurs autres cas; mais l'aiant essai\u00e8 \u00e0 trouver la somme des \u221a<span class=\"i\">aa</span>+<span class=\"i\">yy dy</span>/<span class=\"i\">y</span>, qui seroient les petites tangentes de la portion de la Logarithmique, sans les diviser en deux, comme vous avez fait, je suis venu \u00e0 la quadrature d'une courbe fort compos\u00e9e, qu'on ne voit pas qu'elle depende de la quadrature de l'hyperbole. Mais j'ay remarqu\u00e8 en mesme temps que la dite somme des \u221a<span class=\"i\">aa</span>+<span class=\"i\">yy dy</span>/<span class=\"i\">y</span> ne depend que de la quadrature d'une courbe dont l'equation est <span class=\"i\">a</span><span class=\"sup\">4</span>+<span class=\"i\">aayy</span> \u221e <span class=\"i\">xxyy</span>, que j'ay trouv\u00e8 il y a longtemps qu'elle depend de celle de l'hyperbole. Ainsi sans tout ce subtil detour que vous avez suivi Monsieur, l'on peut resoudre vostre probleme. Mais ce que j'ay admir\u00e8, l'on vient \u00e0 vostre mesme derniere construction, qui s'abrege encore un peu en prenant EC pour BI dans vostre figure DG pour AK.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill91.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill91.gif\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.419\">Ce que vous dites de la quadrature de l'espace FLM, dans vostre mesme figure, je le trouve veritable, et que la construction se peut un peu abreger, \u00e0 peu pr\u00e8s de mesme que celle dont je viens de parler. Mon calcul en cecy m'a men\u00e8 par la courbe 2<span class=\"i\">a</span><span class=\"sup\">3</span> \u221e <span class=\"i\">aax</span>-<span class=\"i\">zzx</span> et par l'hyperbole. Puis que j'ay trac\u00e8 la figure, je puis en 3 mots adjouter a quoy se reduit vostre construction de l'autre probleme. C'est qu'aiant pris TP \u221e TD et TO \u221e TE, je mene OK parallele \u00e0 PD et j'applique les lignes EC, KA, alors la difference des KA, EC, avec PO font ensemble la longueur de la courbe DC. Mais ces constructions sont peu de chose apres la solution du probleme.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.474\">Vous auez fort bien et savemment resolu toutes les questions que je vous avois propos\u00e9es, et il paroit que vous avez aussi la regle de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> que Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnits</span> n'a pas. Vous ne pouvez non plus ignorer, Mons.<span class=\"sup\">r</span>, comme je crois, une methode peu connu\u00eb, que j'ay debrouill\u00e9e il n'y a pas longtemps; qui sert grandement dans ces recherches des quadratures, des centres de gravit\u00e8 et du probleme renvers\u00e8 des Tangentes. C'est de la que j'ay pris cette derniere quadrature que je viens de raporter, et d'ou celle que vous et Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnits</span> m'avez resolu\u00eb se tirent facilement, avec plusieurs autres. C'est par elle aussi que je suis venu \u00e0 bout de la quadrature assez remarquable de la courbe dont l'equation est <span class=\"i\">x</span><span class=\"sup\">3</span>+<span class=\"i\">y</span><span class=\"sup\">3</span> \u221e <span class=\"i\">xyn</span>, que Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>, dans sa lettre 65<span class=\"sup\">e</span> du 3<span class=\"sup\">e</span> volume, et nostre Mr. <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudde</span> ont consider\u00e9e pour autre chose Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span> en parle comme si elle avoit plusieurs feuilles, quoy qu'elle n'en ait qu'une, comme dans cette figure est ABCH, son trait continuant en AK, AL, le long de l'asymptote EFG, perpendiculaire au diametre CA, prolong\u00e9 d'un tiers AF. Je trouve le contenu de la feuille ABCH \u00e9gal \u00e0 \u2159 <span class=\"i\">nn</span> ou \u2153 du quarr\u00e9 du diametre AC; et l'espace infini des deux costez entre AK, AL et l'asymptote, encore de la mesme grandeur. On ne s'imagineroit pas que cette\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill92.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill92.gif\"/></div>\ncourbe dust avoir une quadrature si reguliere et si simple. Celle qui est generale pour les segments l'estant de mesme, qui s'exprime par un seul terme.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.472\">La question de la courbe de Mr. <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>, que propose M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> dans sa lettre 79<span class=\"sup\">e</span> du 3<span class=\"sup\">e</span> vol. ne tombe point dans la regle de M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> ni dans celle dont m'a fait part Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnits</span>. C'est pourquoy je seray bien aise de voir quelle courbe vous avez trouv\u00e8 pour la soutangente donn\u00e9e <span class=\"i\">yy</span>-<span class=\"i\">xy</span>/<span class=\"i\">a</span>. Je crois de mesme bien difficiles \u00e0 trouver celles qui ont les soutangentes que vous marquez 2<span class=\"i\">y</span><span class=\"sup\">3</span>/<span class=\"i\">yy</span>+2<span class=\"i\">yx</span>-<span class=\"i\">xx</span> et \u221a<span class=\"i\">ay</span>+<span class=\"i\">xx</span>, qui sont aussi hors de ces regles. Mais sur tout je souhaite de voir de quelle espece est la derniere des deux. Apparemment elle est transcendente, dont la construction suppose quelque quadrature, comme celle qui a pour soutangente <span class=\"i\">aa</span>/\u221a<span class=\"i\">aa</span>-<span class=\"i\">xx</span> demande les quadratures du cercle et de l'hyperbole. J'avoue que je ne vois pas encore par quelle adresse on pourra developper ces courbes qui respondent \u00e0 vos soutangentes, si ce n'est peut estre par quelque converse de la regle des tangentes de Mr. <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberval</span>, dont l'usage\ns'etend plus loin que peut-estre l'autheur n'a scu. Mais je ne veux pas me donner la peine de chercher, esperant de l'apprendre de vous ou de Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.414\">Voicy encore deux exemples de soutangentes, par ce que vous en demandez, ou les regles que je connois ne reussissent point; <span class=\"i\">aay</span>+<span class=\"i\">xyy</span>/<span class=\"i\">ax</span>-<span class=\"i\">xy</span>-<span class=\"i\">ay</span> et\n <span class=\"i\">x</span><span class=\"sup\">3</span><span class=\"i\">y</span>/3<span class=\"i\">x</span><span class=\"sup\">3</span>+3<span class=\"i\">aay</span>-2<span class=\"i\">xyy</span>, qui semblent estre du genre dont est la premiere de vos deux precedentes et peut-estre celle de la courbe de Mr. <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.395\">Je vois que Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> fait mention de la solution qu'il auroit envoi\u00e9e pour cette ligne, mais je doute si elle aura est\u00e8 meilleure que celle qu'il donne pour la logarithmique. S'il revenoit au monde il trouveroit la geometrie bien augment\u00e9e.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.213\">Le probleme du Sr. <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Viviani</span> n'avoit pas grande difficult\u00e8 et il avoit aussi est\u00e8 resolu d'abord par Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnits</span>, et en suite sur le mesme fondement par Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilli</span>, qui adjoute cette jolie remarque qu'en cheminant sur la Terre en sorte qu'on avance egalement en longitude et latitude, on decrit une ligne qui resout ce probleme. Et c'est cette ligne qui est egale \u00e0 celle d'une Ellipse, comme on peut demontrer assez facilement.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.350\">Un scavant Anglois vient de me dire que la seconde edition des Principes de Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, de la quelle Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> devoit avoir soin, ne se fera pas encore si-tost. Il y a une infinit\u00e9 de fautes \u00e0 corriger et quelques unes qui sont de l'autheur, comme il reconnoit luy mesme. J'estime beaucoup son scavoir et sa subtilit\u00e8, mais il y en a bien de mal emploi\u00e8 \u00e0 mon avis, dans une grande partie de cet ouvrage lors que l'autheur recherche des choses peu utiles, ou qu'il batit sur le principe peu vraisemblable de l'attraction. Le mesme Anglois m'apprend, qu'on imprime, ou qu'on a desia imprim\u00e8 la methode de Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> pour le Probleme renvers\u00e8 des Tangentes, qu'on l'a joint au livre de <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> de Algebra, qu'il a donn\u00e8 cy-devant en Anglois et qui est maintenant traduit en Latin et augment\u00e8. L'Hypothese de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> dans son trait\u00e8 de la Pesanteur ressembloit \u00e0 celle de M. <span class=\"rpername\" title=\"Varignon, Pierre (1654-1722)\">Varignon</span>, et souffroit la mesme difficult\u00e8, qui est l'accumulation necessaire de la matiere autour du centre vers lequel selon eux elle pousse les corps. Laquelle difficult\u00e8 Mr. <span class=\"rpername\" title=\"Varignon, Pierre (1654-1722)\">Varignon</span> ne resout point, et M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> a besoin pour cela d'une hypothese fort estrange et peu concevable. Lors qu'il partit d'icy pour l'Angleterre il se plaignoit qu'il avoit perdu ce trait\u00e9. On trouve si peu d'occasion d'appliquer la geometrie \u00e0 la physique, que souvent je m'en estonne. Et quand on en trouve il est difficile de le faire avec justesse. Cependant c'est ce qui merite le plus, avec les inventions de mechanique, qu'on s'y occupe, car autrement <span class=\"i\">calculis ludimus</span>, <span class=\"i\">in supervacuis subtilitas teritur</span>, comme dit quelque part <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Seneque</span>.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.504\">A propos de mechanique il a pass\u00e9 icy un Fran\u00e7ois il y a quelque temps, qui montroit pour de l'argent une teste, construite en sorte qu'elle pronon\u00e7oit quelques paroles. Je n'en fus averti, qu'apres son depart; peut-estre, Monsieur, en scaurez vous quelque chose. L'on m'a envoi\u00e8 de Paris un certain imprim\u00e8, qui parle d'une invention du Sr. <span class=\"rpername\" title=\"Hautefeuille, Jean de (1647-1724)\">de Hautefeuille</span>, par la quelle il pretend que les pendules de poche ont receu une plus grande perfection. Il faudra voir ce que c'est, mais je connois a peu pres le talent et le genie du personnage.\nIl y a fort longtemps que je n'ay point ouy parler de Mr. le <span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">Duc de Roanes</span>. J'ay peur qu'il ne se souviene plus de moy. Si ce n'estoit pas prendre trop de libert\u00e8, je vous supplierois, Monsieur, de l'assurer de mes Respects et que je luy suis comme \u00e0 vous etc.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p12\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur</p>\n</div>\n</div>\n"
+}

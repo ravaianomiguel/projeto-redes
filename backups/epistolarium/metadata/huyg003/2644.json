@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "major",
+            "zyz",
+            "semper",
+            "curvae",
+            "tunc",
+            "unde"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-12 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2644"
+            },
+            {
+                "score": "81%",
+                "title": "1694-08 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2875"
+            },
+            {
+                "score": "80%",
+                "title": "1663-02-25 (Huygens, Christiaan - Witt, Johan de)",
+                "id": "huyg003/1101"
+            },
+            {
+                "score": "80%",
+                "title": "1692-02~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2737"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "79%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "79%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "79%",
+                "title": "1652-12-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0144"
+            },
+            {
+                "score": "78%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "78%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-12",
+        "extraFields": [],
+        "appendixOf": "huyg003/2643",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2644",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2644",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p lang=\"it\" n=\"p1\" r=\"1.339\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill113.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill113.gif\"/></div> dividi aequatio per <span class=\"i\">y</span><span class=\"sup\">4</span>.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"la\" n=\"p2\" r=\"1.191\">+ <span class=\"i\">y</span><span class=\"sup\">z</span> - <span class=\"i\">\u03c0aay</span><span class=\"sup\">v</span> + <span class=\"i\">\u03b8aaxx</span> = 0 supposita aequ. curvae - <span class=\"i\">zy</span><span class=\"sup\">z</span> + <span class=\"i\">v\u03c0aay</span><span class=\"sup\">v</span> / 2<span class=\"i\">\u03b8aax</span> = <span class=\"i\">s</span> sed hic nullus terminus in numeratore ubi <span class=\"i\">x</span> extet. at erit si pro - <span class=\"i\">zy</span><span class=\"sup\">z</span> ponatur ejus valor.</p>\n<p lang=\"de\" n=\"p3\" r=\"2.793\">- <span class=\"i\">zy</span><span class=\"sup\">z</span> = - <span class=\"i\">z\u03c0aay</span><span class=\"sup\">v</span> + <span class=\"i\">z\u03b8aaxx</span></p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill114.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill114.gif\"/></div></p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 III.</h4>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill115.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill115.gif\"/></div></p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill116.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill116.gif\"/></div></p>\n<p lang=\"?\" n=\"p7\" r=\"1.048\">Ergo eadem aequatio ad constructtionem, sive ponatur - <span class=\"i\">y</span><span class=\"sup\">z</span> sen + <span class=\"i\">y</span><span class=\"sup\">z</span> pro primo termino aequationis.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 IV.</h4>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill117.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill117.gif\"/>\n</div></p>\n<p lang=\"la\" n=\"p9\" r=\"1.249\">AB = <span class=\"i\">a</span> aequalis diagonali CD, tunc AC est maxima <span class=\"i\">x</span>. sive cum AC qu. aequatur \u215b AB qu.</p>\n<p lang=\"it\" n=\"p10\" r=\"1.128\"><span class=\"i\">y</span><span class=\"sup\">4</span> - <span class=\"i\">aayy</span> + 2<span class=\"i\">aaxx</span> = 0 mea curva</p>\n<p lang=\"it\" n=\"p11\" r=\"1.203\"><span class=\"i\">yy</span> = \u221a\u00bc <span class=\"i\">a</span><span class=\"sup\">4</span> - 2<span class=\"i\">aaxx</span> + \u00bd <span class=\"i\">aa</span></p>\n<p lang=\"it\" n=\"p12\" r=\"1.465\"><span class=\"i\">yy</span> = <span class=\"i\">a</span>\u221a\u00bc <span class=\"i\">aa</span> - 2<span class=\"i\">xx</span> + \u00bd <span class=\"i\">aa</span></p>\n<p lang=\"la\" n=\"p13\" r=\"1.203\"><span class=\"i\">xx</span> non major quam \u215b <span class=\"i\">aa</span></p>\n<p lang=\"la\" n=\"p14\" r=\"1.075\">in mea curva semper <span class=\"i\">aa</span> major quam 8<span class=\"i\">xx</span>, aut si haec aequales, tunc <span class=\"i\">yy</span> = \u00bd <span class=\"i\">aa</span>.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.088\">Item <span class=\"i\">yy</span> semper major \u00bd <span class=\"i\">aa</span> et \u00bd <span class=\"i\">aa</span> major 4<span class=\"i\">xx</span>. semper <span class=\"i\">yy</span> major quam 4<span class=\"i\">xx</span>. Unde tangens semper eodem versus quo <span class=\"i\">x</span> sumenda.</p>\n\n<p lang=\"?\" n=\"p16\" r=\"1.000\"><span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitsii</span> curva.</p>\n<p lang=\"en\" n=\"p17\" r=\"1.901\">- <span class=\"i\">y</span><span class=\"sup\">4</span> - <span class=\"i\">aayy</span> + 2<span class=\"i\">aaxx</span> = 0.</p>\n<p n=\"p18\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill118.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill118.gif\"/></div></p>\n<p lang=\"it\" n=\"p19\" r=\"1.409\"><span class=\"i\">yy</span> = \u221a\u00bc<span class=\"i\">a</span><span class=\"sup\">4</span> + 2<span class=\"i\">aaxx</span> - \u00bd<span class=\"i\">aa</span></p>\n<p lang=\"it\" n=\"p20\" r=\"1.702\"><span class=\"i\">yy</span> = <span class=\"i\">a</span>\u221a\u00bc<span class=\"i\">aa</span> + 2<span class=\"i\">xx</span> - \u00bd<span class=\"i\">aa</span></p>\n<p lang=\"it\" n=\"p21\" r=\"1.322\"><span class=\"i\">yy</span> = 3/2<span class=\"i\">aa</span> - \u00bd<span class=\"i\">aa</span> hoc est <span class=\"i\">y</span> = <span class=\"i\">a</span> si <span class=\"i\">a</span> = <span class=\"i\">x</span>.</p>\n<p lang=\"la\" n=\"p22\" r=\"1.105\">mutatis + <span class=\"i\">x</span> in - <span class=\"i\">x</span> vel + <span class=\"i\">y</span> in - <span class=\"i\">y</span> manent aequationes eaedem. Ideoque curvae quadrifariam exeunt e principio unde sumitur <span class=\"i\">x</span>.</p>\n<p lang=\"?\" n=\"p23\" r=\"1.029\">Curva utraque eandem aequationem tangentis praebet sunt tamen constructiones diversae uti et ipsae curvae propter + <span class=\"i\">y</span><span class=\"sup\">4</span> et - <span class=\"i\">y</span><span class=\"sup\">4</span>. In hac semper 2<span class=\"i\">xx</span> major quam <span class=\"i\">yy</span>, unde et in tangente, 4<span class=\"i\">xx</span> major <span class=\"i\">yy</span>, unde <span class=\"i\">s</span> in contrarium <span class=\"i\">x</span> sumenda, idque semper.</p>\n</div>\n</div>\n"
+}

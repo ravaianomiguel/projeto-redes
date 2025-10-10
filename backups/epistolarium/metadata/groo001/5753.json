@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-06-18 (Groot, Hugo de - Graswinckel, Dirck)",
+                "id": "groo001/5753"
+            },
+            {
+                "score": "90%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "90%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "90%",
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1892"
+            },
+            {
+                "score": "89%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0223"
+            },
+            {
+                "score": "89%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "89%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "89%",
+                "title": "1613-06-21 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0271"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "abolendum",
+            "sallustium",
+            "quodsi",
+            "edictum",
+            "civitates"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Graswinckel, Dirck (1601-1666)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5753",
+        "extra": {},
+        "date": "1642-06-18",
+        "language": "Latin"
+    },
+    "pid": "groo001/5753",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">Excellentissime atque illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.129\">Perlegi tua de Maiestate et Trapezitis; illa ad Sallustium saltuatim percurri; magni ingenii nec minoris eruditionis opera.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.238\">Gaudeo Nobilitatis vestrae laboribus ostendi, quam non frustra dictum sit iurisprudentiam esse rerum divinarum et humanarum notitiam. Late patet haec ars aequi et boni. Dux ei ratio, et quae Deus revelavit, comites scientiae prope omnes. Hanc ego in foro Batavo viam monstravi ut puto primus, et pro eo deberi mihi aliquid puto; tu vero mihi in magna mei muneris parte successor et me felicior magnum eris exemplum et tecum viventibus et post victuris. Quodsi\ngloriola tentarer, possem sperare credituros homines multo te plus veteri nostrae consuetudini debere quam debeas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.184\">De summo imperio quae dixisti talia sunt ut inde proficere possint et reverendissimus <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivetus</span> et reverendus <span class=\"rpername\" title=\"Maresius, Samuel (1599-1673)\">Maresius</span> et alii. Bonorum iurisconsultorum et bene christianorum est studere tranquillitati publicae, quam saepe turbant qui dicuntur theologi.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.258\">Ad faenebrem quaestionem ut veniam, pro certo habeo, in eo compendio quod pro datae usu pecuniae sumitur, posse esse \u03c0\u03bb\u03b5\u03bf\u03bd\u03b5\u03be\u1f77\u03b1\u03bd etiam deposita omni lege civili, non minus quam in contractibus aliis. Tum vero edictum Caroli V de ea re non posse aboleri per ea quae civitates seorsim faciunt, sed si abolendum esset, faciendum id per Nobilitatem et Civitates in hoc congregatas post legitimam deliberationem; quodsi etiam sententiae exquirantur utriusque Consessus iuridici, ut in rebus talibus mos est fieri, rationes forte adferrent cur abolendum id edictum non esset.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.268\">Quae ad Sallustium annotasti, sunt et egregia et bene digesta. Sum autem ego,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.293\">Nobilitati vestrae obsequentissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, 18 Iunii 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"upername\">Graswinckelio</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.286\"><span class=\"i\">In de marge van de copie te Rotterdam:</span> D. <span class=\"upername\">Graswinkelio</span>.</p>\n</div>\n"
+}

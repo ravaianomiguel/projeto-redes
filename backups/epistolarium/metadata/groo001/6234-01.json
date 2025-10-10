@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-30 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6234-01"
+            },
+            {
+                "score": "65%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "64%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "63%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "63%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "63%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "63%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "63%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "62%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "62%",
+                "title": "1669-12-06 (Nierop, Dirck Rembrantsz van - Huygens, Constantijn)",
+                "id": "huyg003/1782"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gezegt"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6234",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/6234-01",
+        "extra": {},
+        "date": "1643-05-30",
+        "language": "Latin"
+    },
+    "pid": "groo001/6234-01",
+    "text": "\n<div class=\"letter\">\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p1\" r=\"1.225\">... <span class=\"i\">schreef hij aan den heere <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvius</span>:</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.295\">Ik verheug mij ... dat 'tgeen ik aan de koninginne-weduwe tot troost gezegt heb, wel is opgenomen. Ik heb 't voor de vuist gezegt en daarvan geen aantekening gehouden.</p>\n"
+}

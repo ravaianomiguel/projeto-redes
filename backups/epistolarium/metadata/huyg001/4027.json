@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4027"
+            },
+            {
+                "score": "58%",
+                "title": "1676-10-09 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0026"
+            },
+            {
+                "score": "57%",
+                "title": "1645-07-13 (Junius, Alijt - Huygens, Constantijn)",
+                "id": "huyg001/4016"
+            },
+            {
+                "score": "56%",
+                "title": "1687-10-17 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0104"
+            },
+            {
+                "score": "56%",
+                "title": "1676-11-07 (Leeuwenhoek, Antoni van - Huygens, Constantijn)",
+                "id": "leeu027/0028"
+            },
+            {
+                "score": "55%",
+                "title": "1695-11-09 (Leeuwenhoek, Antoni van - Pfalz-Neuburg, Johann Wilhelm von)",
+                "id": "leeu027/0160"
+            },
+            {
+                "score": "55%",
+                "title": "1700-12-25 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0220"
+            },
+            {
+                "score": "55%",
+                "title": "1692-09-16 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0123"
+            },
+            {
+                "score": "55%",
+                "title": "1699-10-16 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0206"
+            },
+            {
+                "score": "54%",
+                "title": "1680-01-16 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0055"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Oosteeklo (be)]",
+        "pid": "huyg001/4027",
+        "extra": {},
+        "date": "1645-07-15",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4027",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.267\">De heer <span class=\"rpername\" title=\"Junius, Jacob (-1645)\">Junius</span> is den 12den van deze maand gestorven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ce 15 de Juillet 1645.</p>\n</div>\n</div>\n"
+}

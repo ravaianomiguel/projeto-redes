@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            },
+            {
+                "score": "79%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "78%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "78%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "77%",
+                "title": "1644-08-18 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6444"
+            },
+            {
+                "score": "77%",
+                "title": "1646-03-06 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7526"
+            },
+            {
+                "score": "77%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "77%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "77%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "touchelaye",
+            "touraine",
+            "picot",
+            "fr\u00e8re",
+            "terre",
+            "abb\u00e9",
+            "ann\u00e9e",
+            "france",
+            "pays"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/5369",
+        "extra": {
+            "alt_id": [
+                "AM5-256-369",
+                "AT294",
+                "EJB414"
+            ]
+        },
+        "date": "1643-02-02",
+        "language": "French"
+    },
+    "pid": "desc004/5369",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.228\">\u00abD\u00e8s le commencement de l'ann\u00e9e ou sur la fin de la pr\u00e9c\u00e9dente,\nl'Abb\u00e9 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>, qui l'\u00e9tait venu voir avec\nl'Abb\u00e9 <span class=\"upername\">de Touchelaye</span> Gentilhomme de la ville de Tours,\nfr\u00e8re de son ami, l'avait quitt\u00e9 pour retourner en France, et sur ce\nqu'il lui avait communiqu\u00e9 le dessein qu'il avait de faire un\nvoyage en Touraine pour y acheter une terre, M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>\nlui r\u00e9crivit le 2<span class=\"sup\">e</span> jour de F\u00e9vrier en ces termes\u00bb:</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.358\"><span class=\"i\">Je souhaite que vous puissiez trouver en Touraine une\nterre \u00e0 votre contentement. C'est un beau pays; mais je crains\nque la menue noblesse n'y soit importune, comme elle est\npresque par toute la France. Pour mon humeur, je choisirais\nplut\u00f4t d'acqu\u00e9rir du bien en un mauvais pays qu'en un bon, \u00e0\ncause que pour le m\u00eame argent j'aurais une \u00e9tendue de terre\nbeaucoup plus grande, et ainsi je ne serais pas si ais\u00e9ment\nincommod\u00e9 de mes voisins. Mais c'est d'ailleurs une grande\ndouceur d'en avoir qui soient honn\u00eates gens; et je vous all\u00e9guerai pour exemple M. <span class=\"upername\">de Touchelaye</span>,\ndont le voisinage vous serait sans doute fort agr\u00e9able.</span></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.370\">\u00abIl lui communiqua \u00e0 son tour les desseins qu'il avait de\nfaire imprimer premi\u00e8rement sa <span class=\"i\">Philosophie,</span> c'est-\u00e0-dire ses\n<span class=\"i\">Principes de Physique,</span> pendant l'ann\u00e9e qu'il devait passer\ndans la maison qu'il venait de louer \u00e0 Egmond du Hoef;\net au bout de l'an, dont le terme pour le louage devait\nexpirer le 1 de Mai de 1644, de venir en France, pour t\u00e2cher\nde sortir d'affaire avec M. <span class=\"rpername\" title=\"Descartes, Pierre (1591-1660)\">de la Bretailli\u00e8re</span> son fr\u00e8re a\u00een\u00e9,\ndont Monsieur <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> connaissait les dispositions peu favorables.\u00bb</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-17 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3276"
+            },
+            {
+                "score": "53%",
+                "title": "1624-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0876"
+            },
+            {
+                "score": "53%",
+                "title": "1632-10-13 (Boreel, Willem - Huygens, Constantijn)",
+                "id": "huyg001/0720"
+            },
+            {
+                "score": "53%",
+                "title": "1618-09-13 (Groot, Hugo de - Nassau, Maurits van)",
+                "id": "groo001/0583"
+            },
+            {
+                "score": "51%",
+                "title": "1641-04-21 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2695"
+            },
+            {
+                "score": "51%",
+                "title": "1646-09-07 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/4443"
+            },
+            {
+                "score": "51%",
+                "title": "1648-09-11 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/4870"
+            },
+            {
+                "score": "50%",
+                "title": "1637-04-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3028"
+            },
+            {
+                "score": "50%",
+                "title": "1632-09-28 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/0716"
+            },
+            {
+                "score": "50%",
+                "title": "1641-05-25 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2718"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nominatie",
+            "raad"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Buren (nl)]",
+        "pid": "huyg001/3276",
+        "extra": {},
+        "date": "1643-06-17",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3276",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.236\">De heeren van den Grooten Raad hebben op de nominatie voor president geplaatst de heeren <span class=\"rpername\" title=\"Cats, Jacob (1577-1660)\">Cats</span>, <span class=\"rpername\" title=\"Bicker, Andries (1586-1652)\">Bicker</span>, nu Gecommitteerde Raad, en <span class=\"rpername\" title=\"Beveren, Cornelis van (1591-1663)\">Van Beveren</span>, ontvanger van Zuid-Holland, en voor griffier den broer van <span class=\"rpername\" title=\"Dedel, Johan (1589-1665)\">Dedel</span>, den oudsten <span class=\"upername\">Persijn</span>, advocaat van den Graeve en nog drie anderen. Uit die zes zullen de Staten eene nominatie voor Z.H. maken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">17 Juin 1643, en haste.</p>\n</div>\n</div>\n"
+}

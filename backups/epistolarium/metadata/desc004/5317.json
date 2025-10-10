@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-12 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5317"
+            },
+            {
+                "score": "85%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4299"
+            },
+            {
+                "score": "85%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "85%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4300"
+            },
+            {
+                "score": "84%",
+                "title": "1648-07-29 (Descartes, Ren\u00e9 - Arnauld, Antoine)",
+                "id": "desc004/8641"
+            },
+            {
+                "score": "84%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "84%",
+                "title": "1630-10-17 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "id": "desc004/1032"
+            },
+            {
+                "score": "84%",
+                "title": "1607-01 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0093"
+            },
+            {
+                "score": "84%",
+                "title": "1649-08 (Descartes, Ren\u00e9 - More, Henry)",
+                "id": "desc004/8683"
+            },
+            {
+                "score": "84%",
+                "title": "1643 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6421"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dicam",
+            "partem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Regius, Henricus (1598-1679)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "desc004/5317",
+        "extra": {
+            "alt_id": [
+                "AM5-079-317",
+                "AT256",
+                "EJB355"
+            ]
+        },
+        "date": "1641-12",
+        "language": "Latin"
+    },
+    "pid": "desc004/5317",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.189\">Legi raptissime illa omnia quae jusseras ut perlegerem,\nnempe partem primi, et partem secundi quaternionis, et\nquinque alios integros.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.152\">Quae in primo <span class=\"i\">de adstringentibus, incrassantibus et narcoticis,</span> de tuo habes, mihi non placent; peculiarem enim\naliquem modum, quo forte potest aliquando contingere ut\nres fiat, tanquam universalem proponis, c\u00f9m tamen plures\nalii possint excogitari, ex quibus probabile est eosdem effectus saepius sequi.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.039\">In secundo, ais <span class=\"i\">Idiopathiam esse morbum per se subsistentem;</span> mallem dicere <span class=\"i\">esse ab alio non pendentem,</span> ne quis\n<span class=\"pageBreak\"/>\nphilosophus inde concludat, te fingere morbos esse substantias.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.180\"><span class=\"i\">De febribus</span> autem breviter h\u00eec dicam quid sentiam, ne\nnihil in h\u00e2c epistol\u00e2 contineatur; de reliquis enim vix quicquam dicam. Itaque febris est...</p>\n</div>\n"
+}

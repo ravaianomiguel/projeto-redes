@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "malyay"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-11-05 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6344"
+            },
+            {
+                "score": "58%",
+                "title": "1664-11-12 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6352"
+            },
+            {
+                "score": "57%",
+                "title": "1662-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5796"
+            },
+            {
+                "score": "57%",
+                "title": "1664-11-12 (Serres, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6353"
+            },
+            {
+                "score": "56%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            },
+            {
+                "score": "55%",
+                "title": "1626-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1083"
+            },
+            {
+                "score": "55%",
+                "title": "1672-08-04 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6849"
+            },
+            {
+                "score": "55%",
+                "title": "1691-12-18 (Blocquery, Salomon van de - Huygens, Christiaan)",
+                "id": "huyg003/2719"
+            },
+            {
+                "score": "55%",
+                "title": "1663-01-12 (Huygens, Constantijn - Raad van de Prins)",
+                "id": "huyg001/6012"
+            },
+            {
+                "score": "55%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-11-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6344",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6344",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.175\">Als Z.H. tot den leeftijd van puberteit komt, moet het Parlement hier hem dan niet meerderjarig verklaren? Er is erge ruzie tusschen de heeren\n<span class=\"rpername\" title=\"B\u00e9ranger, Pierre de (fl. 1664-1682)\">de Beaufain</span> en <span class=\"upername\">de Malyay</span>; er is soms gevaar, dat beide partijen elkaar slag leveren buiten de poorten der stad.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orange, ce 5 Novembre 1664.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.254\">De heer <span class=\"rpername\" title=\"Berger, G\u00e9d\u00e9on de (fl. 1662-1668)\">d'Alanson</span> heeft <span class=\"upername\">Malyay</span> gevangen laten nemen.</p>\n</div>\n"
+}

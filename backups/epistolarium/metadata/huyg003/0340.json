@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-10-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0340"
+            },
+            {
+                "score": "84%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "84%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "84%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            },
+            {
+                "score": "84%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "84%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cartesij"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0340",
+        "extra": {},
+        "date": "1656-10-06",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0340",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.305\">Clarissimo Viro <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.274\">Epistolam ad <span class=\"rpername\" title=\"Aynscom, Fran\u00e7ois Xavier (1624-1660)\">Ainscomium</span> quam nuper scriptam legisti ecce denuo tibi excusam typis mitto. Carteij literas quo magis inserendas crederem, fecit parum honorifica <span class=\"rpername\" title=\"Aynscom, Fran\u00e7ois Xavier (1624-1660)\">Ainscomij</span> de tanto viro commemoratio. Algebristam egregium illum vocat, Geometrae nomen non facile concessurus, ut ex ijs patet quibus optimum <span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpium</span> satis acerb\u00e8 taxavit. Neque vereri debes ut infensos nomini <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesiano</span> Jesuitas ea ratione efficiamus, quum jam pridem fuerint infensissimi. quale enim hoc quod nuper etiam animadverti in <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Riccioli</span> (qui et ipse Jesuita est) Almagesto novo? Ubi cum Catalogus proponatur Insignium omni aevo Mathematicorum, nulla facta est <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> mentio, cum tamen permulti recenseantur de quibus ne fando quidem inaudivimus. Caeterum <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> literas ad te perscriptas fuisse quod reticuerim prudenter feci, ni fallor, atque ex tua sententia. Domini <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span> memini mihi aliqua in eandem rem lecta esse, verum an exscripserim nescio, nunc cert\u00e8 ad manum non erant. De Catalogo librorum gratias ago, ipseque si possim prosiciscar cisthuc ut libros inspiciam. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">6 Oct. 1656.</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.490\">Alterum horum Exemplarium quaeso ad Dominum <span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golium</span> deferri curato.</p>\n</div>\n"
+}

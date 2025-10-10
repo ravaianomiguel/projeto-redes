@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-12 (Huygens, Constantijn - Brasset, Jean)",
+                "id": "huyg001/3686"
+            },
+            {
+                "score": "58%",
+                "title": "1639-07-16 (Huygens, Constantijn - Portugal, Anna Louise van)",
+                "id": "huyg001/2173"
+            },
+            {
+                "score": "53%",
+                "title": "1644-02-05 (Huygens, Constantijn - Gronovius, Johannes Fredericus)",
+                "id": "huyg001/3461"
+            },
+            {
+                "score": "53%",
+                "title": "1630-10-19 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1517"
+            },
+            {
+                "score": "53%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "53%",
+                "title": "1632-02-12 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/0658"
+            },
+            {
+                "score": "53%",
+                "title": "1638-05-28 (Groot, Hugo de - Vondel, Joost van den)",
+                "id": "groo001/3602"
+            },
+            {
+                "score": "52%",
+                "title": "1639-03-29 (Oudart, Robert - Groot, Hugo de)",
+                "id": "groo001/4043"
+            },
+            {
+                "score": "52%",
+                "title": "1640-08-13 (Huygens, Constantijn - Beuninghausen en Dorwardt, van)",
+                "id": "huyg001/2484"
+            },
+            {
+                "score": "51%",
+                "title": "1635-02-28 (Stavenisse, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/1081"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Brasset, Jean (1591-)",
+        "senderLoc": "Assenede (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3686",
+        "extra": {},
+        "date": "1644-08-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3686",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.246\">Wilt gij mijn boek geven aan den heer <span class=\"rpername\" title=\"Aiguebere, d' (fl. 1625-1645)\">d'Aigueberre</span>? Gij prijst het werk zeer ten onrechte.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Assen[ede], 12 Aoust 1644.</p>\n</div>\n</div>\n"
+}

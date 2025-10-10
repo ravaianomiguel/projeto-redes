@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "anm",
+            "asymptote",
+            "nuu",
+            "circonf",
+            "logarithmique",
+            "afc",
+            "construction",
+            "appliquera",
+            "perpend",
+            "droite",
+            "bernouilli",
+            "solution",
+            "probleme",
+            "falu",
+            "aiant",
+            "devient",
+            "precedente",
+            "differentes",
+            "courbe",
+            "courbes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "89%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "89%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "89%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "88%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "88%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "87%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2813"
+            },
+            {
+                "score": "87%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "87%",
+                "title": "1693-04-09 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2801"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-10-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Oucques (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2828",
+        "language": "French"
+    },
+    "pid": "huyg003/2828",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.080\">Sa solution est a admirer a cause du chemin difficile. <span class=\"upername\">Bernouli</span> se trompe en la condamnant comme fausse. puto posse reduci ipsius constructionem ad meam seu Bernoulianam. apparet quando futura sit geometrica curva nempe quando <span class=\"i\">p</span>-<span class=\"i\">q</span> vel <span class=\"i\">q</span>-<span class=\"i\">p</span> ad <span class=\"i\">q</span> ut numerus ad numerum: per logarithm. possunt aequalia trapezia hyp. abscindi. Una tantum datur curva quae satisfaciat, non duae ut putat. Fit enim aequatio ejus prima eadem quae Bernoulij, si ponatur 108 <span class=\"i\">b</span>, pro <span class=\"i\">a</span>, et dividatur per 432. ma construction. qualis curvae integrae. quomodo in circumferentiam abeunt. et in rectam. ma machine pour la description. Flexilis ambitum. an habet quadraturam lineae <span class=\"i\">y</span>=<span class=\"i\">aax</span>/<span class=\"i\">aa</span>+<span class=\"i\">xx</span> ex quadratura hyperbolae?</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye ce 1 Oct. 1693.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.535\">J'ay est\u00e9 etonn\u00e8, Monsieur, de voir que par le chemin que vous avez pris on pouvoit aussi parvenir \u00e0 la solution du Probleme de Mr. <span class=\"upername\">Bernouili</span>, et j'ay admir\u00e8 vos excellents artifices, qu'il y a falu emploier, o\u00f9 il y a bien des choses, qui peuvent servir en d'autres occasions, et sur les quelles j'auray \u00e0 vous consulter cy-apres quand j'auray le loisir de les examiner a fonds. Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilli</span> se trompe assurement, quand il soutient que vostre solution n'est pas bonne, estant certain, que toutes vos deux equations s'accordent avec la siene. Je dis toutes les deux, par ce que si dans la 1<span class=\"sup\">re</span>, l'on suppose 108 <span class=\"i\">b</span> \u221e <span class=\"i\">a</span>, et qu'on divise apres par 432, on\ntrouve justement son equation. Ce que je m'estonne que vous n'aiez pas remarqu\u00e8, Mons<span class=\"sup\">r.</span>, en luy faisant response, aussi bien que vous l'aviez decouvert dans la seconde. Il n'y a donc pas deux differentes courbes qui satisfassent au Probleme, comme vous aviez cru, mais vos deux constructions donnent la mesme, quoy que de differentes grandeurs. Je crois mesme qu'on les pourroit reduire \u00e0 la mesme simplicit\u00e9 de la miene que vous verrez icy, qui resulte aussi de la solution de <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Jac. Bernouilli</span> que vous avez vue dans les Acta du mois de Juin. Car pour ce qui est des trapezes Hyperboliques \u00e9gaux que vostre construction demande qu'on puisse retrancher, cela se fait aisement par le moien de la Logarithmique, et pour venir \u00e0 ma construction, il a falu y passer de mesme, comme vous pouvez juger par ce que je vous ay ecrit dans ma precedente. Cette construction donc est comme s'ensuit.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.259\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill174.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill174.gif\"/></div>\nSoit donn\u00e9 dans la droite AB, le point A, et qu'il faille trouver la courbe AFC telle que quelque droite qui la touche, comme CD, retranche dans AB la partie AD, qui ait \u00e0 CD une raison donn\u00e9e.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.201\">Constr. Supposant la Logarithmique quelconque FG, aiant l'asymptote AB, de quelque point qu'on y aura pris, soit appliqu\u00e9e la perpendiculaire FE. Et comme <span class=\"i\">b</span> \u00e0 <span class=\"i\">c</span> ainsi soit FE \u00e0\nEA. Puis aiant pris vers E quelque distance AD, et faisant comme <span class=\"i\">c</span> \u00e0 <span class=\"i\">b</span> ou AE \u00e0 EF, ainsi AD \u00e0 une autre DC, on decrira avec celle-cy comme raion et du centre D, la circonference CH, et l'on appliquera IG egale \u00e0 la mesme DC. Puis comme <span class=\"i\">b</span> \u00e0 deux fois <span class=\"i\">c</span>, ainsi on fera IE \u00e0 EK, qu'on prendra vers l, et on appliquera derechef \u00e0 la logar.<span class=\"sup\">que</span> la perpend. KL; et comme la somme des lignes KL, EF \u00e0 leur difference, ainsi on fera DC \u00e0 DB, qu'il faut prendre vers le point A, si AD est plus grande que AE, ou du cost\u00e8 oppos\u00e8 si elle est moindre. Maintenant la droite BC perpend. \u00e0 l'asymptote, coupera la circonf. CH, au point C, qui sera dans la courbe cherch\u00e9e AFC.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.493\">Je crois que vous aurez remarqu\u00e9 que lors que <span class=\"i\">c</span> est plus grande que <span class=\"i\">b</span>, la Ligne n'a pas une courbure simple, mais deux diff\u00e9rentes, qui aboutissent \u00e0 un mesme\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill175.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill175.gif\"/></div>\npoint, comme ANM, MP, laquelle derniere a l'asymptote AQ, la mesme que la Logarithmique. Lorsque ANM devient une demie circonf., il semble que cette MP devient une ligne droite et vous trouverez, comme je crois, que c'est celle que donne vostre construction dans le cas que <span class=\"i\">b</span> et <span class=\"i\">c</span> sont egales.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.573\">Le chemin abreg\u00e8 que vous avez rencontr\u00e8 apres avoir escrit vostre lettre est celuy que j'ay suivi, et sans doute aussi Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoully</span>, mais j'ay <span class=\"i\">au</span>/<span class=\"i\">n</span>-<span class=\"i\">nuu</span>=-<span class=\"i\">dz</span>/<span class=\"i\">z</span>, par ce que <span class=\"i\">n</span> est plus grand que <span class=\"i\">nuu</span>. Et pour ce signe\nde - devant <span class=\"i\">dz</span>/<span class=\"i\">z</span>, il ne doit point faire de peine, qui seroit+dans les cas que la\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill176.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill176.gif\"/></div>\ntouchante CD est inclin\u00e9e de l'autre sens que dans vostre figure, c'est-\u00e0-dire dans celle-cy.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.631\">J'avois dessein de vous envoyer la maniere que j'avois imaginee pour descrire mechaniquement ces courbes, mais je vois qu'il y a \u00e0 considerer quelque chose de plus dans les cas que <span class=\"i\">c</span> est plus grande que <span class=\"i\">b</span>, et je n'ay pas maintenant assez de temps\nde reste. Je differe donc aussi de vous respondre touchant ce que vous dites des quadratures par les series et touchant le livre de Monsieur <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.475\">J'ay envoi\u00e9 \u00e0 Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> une feuille pour estre inser\u00e9e au Journal de Leipsich, o\u00f9 je fais voir seulement que j'ay resolu le Probleme de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli</span> sans en dire d'avantage que ce que je vous en marquay dans ma precedente, a fin de laisser de l'exercice \u00e0 ceux qui s'y voudront occuper. J'y ay aussi parl\u00e8 de la courbe que je vous dis que j'avois trouv\u00e9e, et j'ay adjout\u00e8 qu'elle sert \u00e0 regler et rendre egal le mouvement de certains horologes, que j'ay nouvellement inventez, qui est tel que l'agitation de la mer ne scauroit luy nuire ni l'affoiblir, comme il arrive aux pendules, non obstant toutes les precautions. Je suis avec etc.</p>\n</div>\n"
+}

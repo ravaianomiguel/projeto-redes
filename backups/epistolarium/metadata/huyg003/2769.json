@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "asymptoton",
+            "particulae",
+            "seu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2769"
+            },
+            {
+                "score": "77%",
+                "title": "1691-03 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2669"
+            },
+            {
+                "score": "76%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "75%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "74%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "72%",
+                "title": "1659-01-26 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0577"
+            },
+            {
+                "score": "71%",
+                "title": "1647-01-24? (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0031"
+            },
+            {
+                "score": "71%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "70%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "70%",
+                "title": "1659 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0678"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-10",
+        "extraFields": [],
+        "appendixOf": "huyg003/2768",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2769",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2769",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.149\">Ut EB ad BT ita SB ad BK. Ergo EB seu PO in BK=BT seu BX in\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill75.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill75.gif\"/>\n</div> BS. Sed ut PO in BK cum sequentibus inter se ita sunt supersicies ex singulis BK circa asymptoton, ergo hae etiam ut \u25ad<span class=\"sup\">la</span> ex BX in BS.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.203\">Nota supersiciem ex BK circa ET, toties sumptam quot sunt particulae divisionis in BE, aequari supersiciei ex BX circa TEZ, quia totidem sunt particulae ipsi BK aequales in BT, cui aequalis BX.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill76.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill76.gif\"/></div></p>\n<p lang=\"?\" n=\"p4\" r=\"1.025\">Sed supersiciei istius cylindricae dimidia est conica superf. ex BT circa ET.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill77.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill77.gif\"/></div></p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill78.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill78.gif\"/>\n</div></p>\n<p lang=\"en\" n=\"p7\" r=\"1.233\">Sp logistica sive logarithmica asymptotos TM. BT tangens in B. BM perp. TB. BE perp. TM. BN=BE. TRH perp. TM. TR=TN. TH=TE. RS, HP parallelae TM. SK perp. HP.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.035\">Hic HT ad RT, hoc est P <span class=\"i\">\u03c1</span> ad S <span class=\"i\">\u03c0</span> ut in superiore figura EV seu VN ad XH hoc est ut VS' ad XL, unde KP hic [fig. 2] est <span class=\"i\">l</span>; quae\nnempe ad subtangentem TE=<span class=\"i\">a</span> se habet ut portio hyperbolica VS'LX ad qu. ES'VD in fig. superiori.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.113\">Jam sicut BM [fig. 2] ad BM+KP, ita erit superficies conica ex TB circa TE conversa, ad superficiem infinitam ex BSV circa asymptoton.</p>\n</div>\n"
+}

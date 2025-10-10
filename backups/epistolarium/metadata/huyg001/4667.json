@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-09-14 (Huygens, Constantijn - Wendelinus, Godfried)",
+                "id": "huyg001/4667"
+            },
+            {
+                "score": "48%",
+                "title": "1637-02-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2958"
+            },
+            {
+                "score": "47%",
+                "title": "1631-01-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1572"
+            },
+            {
+                "score": "47%",
+                "title": "1636-09-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2745"
+            },
+            {
+                "score": "47%",
+                "title": "1636-01-01 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2421"
+            },
+            {
+                "score": "45%",
+                "title": "1639-03-19 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2058"
+            },
+            {
+                "score": "44%",
+                "title": "1648-03-01 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/4765"
+            },
+            {
+                "score": "43%",
+                "title": "1636-05-23 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1388"
+            },
+            {
+                "score": "43%",
+                "title": "1631-07-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1658"
+            },
+            {
+                "score": "43%",
+                "title": "1648-03-20 (Gerbier, Balthasar - Huygens, Constantijn)",
+                "id": "huyg001/4790"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Wendelinus, Godfried (1580-1667)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Herck (be)]",
+        "pid": "huyg001/4667",
+        "extra": {},
+        "date": "1647-09-14",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4667",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.271\">Ik heb den <span class=\"rpername\" title=\"Solms-Braunfels, Johann Albrecht van (1599-1648)\">graaf van Solms</span>, den commandant van Utrecht, gesproken en hem uw verzoek overgebracht; hij heeft beloofd mij te helpen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., Postrid. Id. Sept. 47.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.200\">\u2018In paucis illis, quae [Trajecti] ad Rhenum, diplomatis <span class=\"upername\">Lossensibus</span> nihil suspicor extare eorum, quae ad Seelemios spectant; videbitur tamen\u2019.</p>\n</div>\n"
+}

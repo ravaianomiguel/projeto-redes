@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-11-02 (Haeghe, J. van der - Huygens, Constantijn)",
+                "id": "huyg001/3179"
+            },
+            {
+                "score": "44%",
+                "title": "1676-02-20 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/7009"
+            },
+            {
+                "score": "41%",
+                "title": "1644-12-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7173"
+            },
+            {
+                "score": "37%",
+                "title": "1640-08-20 (Huygens, Constantijn - Teresteyn, Cornelis van)",
+                "id": "huyg001/2492"
+            },
+            {
+                "score": "35%",
+                "title": "1643-06-10 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3271"
+            },
+            {
+                "score": "34%",
+                "title": "1665-11-26 (Huygens, Constantijn - Orange, kerkenraad van)",
+                "id": "huyg001/6476"
+            },
+            {
+                "score": "34%",
+                "title": "1652-12-30 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0147"
+            },
+            {
+                "score": "34%",
+                "title": "1660-11-08 (Jan Hendriken - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0018"
+            },
+            {
+                "score": "34%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "34%",
+                "title": "1665-04-04 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1374"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Haeghe, J. van der (fl. 1642)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3179",
+        "extra": {},
+        "date": "1642-11-02",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3179",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.419\">Het verheugt mij, dat gij baat hebt gevonden bij mijn geneesmiddel.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">d'Amsterdam, le 2<span class=\"sup\">me</span> 9embris (Nov.) 1642.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/1556",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1637-05-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1556",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-05-28 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/1556"
+            },
+            {
+                "title": "1654-04-23 (Bruno, Henrick - Huygens, Constantijn)",
+                "score": "32%",
+                "id": "huyg001/5348"
+            },
+            {
+                "title": "1625-08-24 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "28%",
+                "id": "groo001/1004"
+            },
+            {
+                "title": "1638-10-29 (Essen, Hendrik van - Huygens, Constantijn)",
+                "score": "24%",
+                "id": "huyg001/1990"
+            },
+            {
+                "title": "1641-07-21 (Haersolte, Sweder van - Huygens, Constantijn)",
+                "score": "23%",
+                "id": "huyg001/2789"
+            },
+            {
+                "title": "1668-01-12 (Huygens, Constantijn - Berger, G\u00e9d\u00e9on de)",
+                "score": "23%",
+                "id": "huyg001/6641"
+            },
+            {
+                "title": "1648-01-19 (Bubbenius, Adrianus - Huygens, Constantijn)",
+                "score": "21%",
+                "id": "huyg001/4739"
+            },
+            {
+                "title": "1638-06-13 (Schendel, Gillis van - Huygens, Constantijn)",
+                "score": "21%",
+                "id": "huyg001/1846"
+            },
+            {
+                "title": "1649-07-04 (Spanheim, Ezechi\u00ebl - Huygens, Constantijn)",
+                "score": "20%",
+                "id": "huyg001/4958"
+            },
+            {
+                "title": "1635-05-28 (Borch, Johannes ter - Huygens, Constantijn)",
+                "score": "20%",
+                "id": "huyg001/1134"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.283\">Wilt gij mijne belangen aanbevelen bij de heeren <span class=\"rpername\" title=\"Haersolte, Sweder van (1582-1643)\">van Haersolte</span>, <span class=\"upername\">van Lintelo</span>, <span class=\"upername\">Boukhorst</span>, <span class=\"rpername\" title=\"Teresteyn, Cornelis van (1579-1643)\">Teresteyn</span> en <span class=\"rpername\" title=\"Nobel, Hendrik Willemsz. (-1649)\">Nobel</span>?</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.161\">Properanter in camera rationum Principis, 28 Maij 1637.</p>\n</div>\n</div>\n"
+}

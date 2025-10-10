@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-11-22 (Bartholin, Erasmus - Huygens, Christiaan)",
+                "id": "huyg003/0352"
+            },
+            {
+                "score": "78%",
+                "title": "1656-12-24 (Huygens, Christiaan - Bartholin, Erasmus)",
+                "id": "huyg003/0361"
+            },
+            {
+                "score": "77%",
+                "title": "1665-07-30 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/XLVI"
+            },
+            {
+                "score": "77%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "77%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "77%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1693-11-05 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2831"
+            },
+            {
+                "score": "77%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "77%",
+                "title": "1659-02-05 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0581"
+            },
+            {
+                "score": "76%",
+                "title": "1683-09-16 (Huygens, Christiaan - Tellier, Fran\u00e7ois Michel le)",
+                "id": "huyg003/2321"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fistes",
+            "arriu\u00e9",
+            "meriter",
+            "pays"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bartholin, Erasmus (1625-1698)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "K\u00f8benhavn (dk)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0352",
+        "extra": {},
+        "date": "1656-11-22",
+        "language": "French"
+    },
+    "pid": "huyg003/0352",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Coppenhague le 22 du Nou. 1656.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.500\">Estant heureusement arriu\u00e9 en mon pays, je n'ay pas voulu manquer, \u00e0 vous faire s\u00e7auoir, comment vous conseruerez tousjours pendant ma vie, un seruiteur en ces pays, je vous prie seulement d'en faire l'experience. L'honneur que vous me fistes dernierement \u00e0 la Haye, et l'estime que je fais de vos merites m'oblige \u00e0 ce deuoir, bienque je ne s\u00e7ache comment meriter vostre amiti\u00e9 laquelle vous me tesmoignastes auec beaucoup de generosit\u00e9. Et puisque vous trouuiez agreable la continuation de mon seruice par lettres, j'accepte l'offre que vous me fistes de vostre affection, auec condition de la meriter par tous les seruices possibles. J'espere aussi que la communit\u00e9 des estudes me donnera suject d'admirer d'auantage vos rares vertus, et de vous faire agreer quelques fois mes respects par lettres, desquelles voicy le commencement.\nMonsieur <span class=\"rpername\" title=\"Lange, Wilhelm (1624-1682)\">Langius</span> nostre Professeur aux Mathematiques \u00e0 escript contre le Dialogue de Monsieur <span class=\"rpername\" title=\"Meibomius, Marcus (1630-1711)\">Meibomius</span> de Proportionibus; le liure est intitul\u00e9, De Veritatibus Geometricis contra Sextum Empiricum et <span class=\"rpername\" title=\"Meibomius, Marcus (1630-1711)\">Marcum Meibomium</span>. Cela est tout ce que je vous puis escrire de nouueau nouuellement arriu\u00e9 moy mesme. Je me tiendray tousjours fort honor\u00e9 du bien de vos nouuelles, ne desirant que d'estre conseru\u00e9 dans vos bonnes graces et demeurer perpetuellement</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Monsieur</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill165.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill165.gif\"/></div></p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.435\">Vostre tres-humble et tres-obeissant seruiteur <span class=\"rpername\" title=\"Bartholin, Erasmus (1625-1698)\">Erasme Bartholin</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.241\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Huijgens</span>, gentilhomme flammand\n<br/>a la Haye.</p>\n</div>\n"
+}

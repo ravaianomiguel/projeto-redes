@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "aequalis",
+            "aequales",
+            "uel",
+            "asymptoto",
+            "parallela",
+            "duct\u00e2",
+            "aequale",
+            "rectangulo",
+            "rectis",
+            "parallelis",
+            "rectangulum",
+            "ductis",
+            "qyl",
+            "sectioni",
+            "quamobrem",
+            "quare",
+            "circulus",
+            "oppositae",
+            "asymptoti",
+            "duplae"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/LXVI"
+            },
+            {
+                "score": "90%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "87%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "87%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "86%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "86%",
+                "title": "1653-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0164"
+            },
+            {
+                "score": "84%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "84%",
+                "title": "1658-07-05? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0496"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "83%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hire, Philippe de la (1640-1718)",
+        "pid": "huyg003/LXVI",
+        "language": "Latin"
+    },
+    "pid": "huyg003/LXVI",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.360\">Propositio 40. 3<span class=\"sup\">tii</span> Lib. Coni. <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">de la Hire</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.068\">Sint Sectiones oppositae AB, IM quarum Asymptoti CE, CD suntad rectosangulos: in alterutra sumpto puncto A, et duct\u00e2 AF aequidistante Asymptoto CE, bisect\u00e2 AF in H et ad libitum product\u00e2 HO perpendiculari ad AF; descripto circulo BAFIM cujus centrum sit in recta HO, et radius OA uel OF, si circulus occurrat sectioni AB in aliquo puncto B diuerso ab A, et sectioni oppositae duobus in punctis IM ductis BG, IP, MN parallelis Asymptoto CE.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.120\">Dico summam IP, MN esse aequalem BG.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.040\">Sed si circulus occurrat sectioni MI in unico puncto I. Dico duplam IP esse aequalem BG.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.153\">Tandem si circulus contingat sectionem BA in A, erit AF aequalis summae IP, MN, uel in secundo casu aequalis duplae IP.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.065\">Productis BA, MI et iunctis BM, AI, ductisque BR, IS parallelis CD; per 13 prop. 2<span class=\"sup\">i</span> huius aequales erunt EB, AD; ZM, IL; MV, XB; IQ, AT, quare ER aequalis est AF, similiter QS aequalis AF; sunt ergo ER, QS aequales; proptereadem erunt RX, MN aequales, et SL, MN aequales; aequales igitur RX, SL; et EX, QL.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.121\">Duct\u00e2 QY parallela ED et LY parallel\u00e2 MB erit triangulum QYL simile similiterque positum et aequale triangulo EBX; et recta YS parallela CD in directum occurret rectae IS, et simul constituent rectam lineam IY.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.157\">Propter circulum BAIM et parallelas QY, LY rectis ED, MB erunt anguli QIL,\nQYL simul aequales duobus rectis, quamobrem quadrilatero QILY circulus circonscribi potest cum anguli oppositi sint aequales duobus rectis, quare angulus QYS aequalis angulo EDC aequalis est angulo ZLC.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.228\">Iam si hyperbola MI cum recta ZMIL erit parallela ED quare per 18 prop. huius\n<div class=\"figure\"><img alt=\"[huyg003oeuv22ill22.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22ill22.gif\"/></div>\nrectangulum EA in AD uel EB erit aequale rectangulo LM in MZ uel LI: sed propter circulum rectangulum EB in EA aequale est rectangulo Eb in Ea et rectangulum LI in LM aequale est rectangulo La in Lb, quare rectangulum Ea in Eb aequale est rectangulo La in Lb quamobrem Ea, Lb sunt aequales: sed per constructionem circuli diameter HO bisecat chordam ab in d, erit igitur Ed aequalis Ld; sed EX aequalis est LQ; ergo dX aequalis est dQ; et duct\u00e2 Ae parallela DC erit de aequalis dC, et eX aequalis CQ. cum sint: LS aequalis RX, SQ aequalis AF uel eC, et CQ aequalis eX\nerit LC aequalis RC vel BG, sed per 38 huius IP cum MN aequalis est LC ergo IP cum MN aequalis est BG. quod erat propositum.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.325\">Pro caeteris casibus erit fere eadem demonstratio quod fusius in libro meo traditum est sed haec tibi sufficient uir Illustrissime. addam tamen propos. 38 hujus libri insupra allatam demonstrationem omnino necessariam.</p>\n<p n=\"p11\"><div class=\"figure\"><img alt=\"[huyg003oeuv22ill23.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22ill23.gif\"/></div></p>\n<p lang=\"it\" n=\"p12\" r=\"1.392\">Propositio 38.3<span class=\"sup\">tii</span> Libri Coni.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.132\">Esto hyperbola OTP cuius Asymptoti CL, CM et centrum C, sumpto puncto L in utrouis Asymptoto, et ductis rectis LA contingente in T et LM occurrente in O et P hyperbolae a punctis O, P, T ductis parallelis OQ, TV, PR Asymptoto in quo sumitur punctum.</p>\n<p lang=\"?\" n=\"p14\" r=\"1.001\">Dico summam OQ, PR esse aequalem duplo TV.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.222\">Per 13 prop. libri. 2<span class=\"sup\">i</span>. huius LO aequalis est PM et duct\u00e2 Oa parallela CM erit PR aequalis La quamobrem PR cum OQ aequalis est LC, sed per 12 prop. eiusdem LA bisecatur in T quare dupla TV aequalis est LC, erit igitur OQ cum PR aequalis duplae TV. quod erat propositum.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.243\">In propositione 39 idem demonstravi in sectionibus oppositis.</p>\n</div>\n"
+}

@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-06 (Descartes, Ren\u00e9 - Colvius, Andreas)",
+                "id": "desc004/7390bis"
+            },
+            {
+                "score": "83%",
+                "title": "1638-11-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3184"
+            },
+            {
+                "score": "82%",
+                "title": "1629-10-08 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1017"
+            },
+            {
+                "score": "82%",
+                "title": "1639-02-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3192"
+            },
+            {
+                "score": "82%",
+                "title": "1632-11/1632-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1055"
+            },
+            {
+                "score": "82%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "82%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "81%",
+                "title": "1639-06-19 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3207"
+            },
+            {
+                "score": "81%",
+                "title": "1638-05-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2157"
+            },
+            {
+                "score": "81%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "joue",
+            "octave",
+            "\u00e9pinette",
+            "marches",
+            "syst\u00e8me",
+            "diviser",
+            "pi\u00e8ces",
+            "toucher",
+            "parties",
+            "lieu",
+            "besoin",
+            "servir",
+            "prendre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Colvius, Andreas (1594-1671)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/7390bis",
+        "extra": {
+            "alt_id": [
+                "AM7-389-390bis",
+                "AT476",
+                "EJB564"
+            ]
+        },
+        "date": "1643-07-06",
+        "language": "French"
+    },
+    "pid": "desc004/7390bis",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.649\">Je ne re\u00e7us votre derni\u00e8re que lundi matin, une heure\napr\u00e8s avoir envoy\u00e9 celle que je vous \u00e9crivis dimanche au\nsoir, ce qui est cause que je n'y ajoutai point mon syst\u00e8me\npour faire un instrument de Musique qui soit parfait; car\nje ne pensais pas que vous le voulussiez encore voir, et je\nsais bien que vous n'en avez aucun besoin pour l'\u00e9pinette\nque vous voulez faire faire \u00e0 Mademoiselle votre fille; car,\npour l'\u00e2ge o\u00f9 elle est, il ne faut chercher que les choses les\nplus faciles, et ce syst\u00e8me est beaucoup plus difficile que\nle vulgaire. Mais vous en pourrez ais\u00e9ment juger, car le\nvoici:</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.410\">A savoir, au lieu qu'on a coutume de diviser l'octave\nen douze parties, pour les instruments ordinaires, il faut\nici la diviser en dix-huit. Comme, par exemple, aux \u00e9pinettes les marches d'une octave sont ainsi dispos\u00e9es, etc.,\net elles le devraient \u00eatre ainsi, etc.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.343\">Et les sons de ces marches doivent avoir entre eux\nm\u00eame proportion que les nombres ici mis; en sorte que,\n<span class=\"pageBreak\"/>\nsi la corde qui fait le son <span class=\"math\">C</span> \u00e9tait divis\u00e9e en 3600 parties\n\u00e9gales, 3456 de ses parties donneraient le son <span class=\"math\"><span class=\"i\">c</span></span>, et 3375 le\nson <span class=\"math\"><span class=\"i\">c</span></span>., et 3240 le son <span class=\"math\">D</span>, et ainsi des autres. Et c'est suivant\ncela qu'il faut accorder cette \u00e9pinette. Et on s'en peut servir\n<div class=\"figure\"><img alt=\"[AT4-679a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-679a.gif\"/></div>\npour jouer toutes les m\u00eames pi\u00e8ces qu'on joue sur les autres,\nsans qu'il soit besoin d'y rien changer, sinon qu'il faut\nprendre garde que, quand on veut se servir de la feinte <span class=\"math\"><span class=\"i\">c</span></span>\navec <span class=\"math\">A</span> ou <span class=\"math\">E</span>, il faut prendre le premier <span class=\"math\"><span class=\"i\">c</span></span>; et que, quand on\ns'en sert avec <span class=\"math\">F</span>, il faut toucher le second <span class=\"math\"><span class=\"i\">c</span></span>.; et qu'il faut\ntoucher le premier <span class=\"math\">D</span> avec <span class=\"math\">A</span> ou <span class=\"math\">F</span>, et <span class=\"math\">D</span>. avec <span class=\"math\">G</span> ou <span class=\"figure\"><img alt=\"[musique.png]\" height=\"26\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/musique.png\" width=\"14\"/></span>;\net <span class=\"math\"><span class=\"i\">d</span></span> avec <span class=\"figure\"><img alt=\"[musique.png]\" height=\"26\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/musique.png\" width=\"14\"/></span>, et <span class=\"math\"><span class=\"i\">d</span></span>. avec <span class=\"math\">G</span>; et <span class=\"math\"><span class=\"i\">f</span></span>. avec <span class=\"math\">A</span>, et <span class=\"math\"><span class=\"i\">f</span></span>. avec <span class=\"figure\"><img alt=\"[musique.png]\" height=\"26\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/musique.png\" width=\"14\"/></span>; et <span class=\"math\"><span class=\"i\">g</span></span>\navec <span class=\"math\">E</span>, et <span class=\"math\"><span class=\"i\">g</span></span>. avec <span class=\"math\">F</span> ou <span class=\"math\">C</span>; et enfin <span class=\"math\"><span class=\"i\">b</span></span> avec <span class=\"math\">F</span>, et <span class=\"math\"><span class=\"i\">b</span></span>. avec <span class=\"math\">G</span>;\nce qui s'entend pour les pi\u00e8ces qu'on joue en <span class=\"math\">B</span> carr\u00e9;\net pour celles qu'on joue en <span class=\"math\">B</span> mol, il ne faut que mettre <span class=\"math\">F</span>\nau lieu de <span class=\"math\">C</span>; <span class=\"math\">G</span> et <span class=\"math\">G</span>., au lieu de <span class=\"math\">D</span> et <span class=\"math\">D</span>., et ainsi de suite.\nEt ce que j'ai dit ici d'une octave, se doit entendre de tout\nle clavier, dans lequel toutes les octaves doivent \u00eatre divis\u00e9es\nl'une comme l'autre. Je suis,</p>\n</div>\n"
+}

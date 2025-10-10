@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "hire",
+            "rendues",
+            "copies",
+            "ouvrages",
+            "envoi\u00e8",
+            "impression",
+            "premiere",
+            "scavoir",
+            "estat"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1688-06-29 (Huygens, Christiaan - Chapelle Bess\u00e9, Henri de la)",
+                "id": "huyg003/2525"
+            },
+            {
+                "score": "85%",
+                "title": "1687-09-09 (Huygens, Christiaan - Chapelle Bess\u00e9, Henri de la)",
+                "id": "huyg003/2484"
+            },
+            {
+                "score": "82%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "82%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "81%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "81%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "81%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "81%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "80%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1688-06-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Chapelle Bess\u00e9, Henri de la (-1692)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2525",
+        "language": "French"
+    },
+    "pid": "huyg003/2525",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mr. <span class=\"rpername\" title=\"Chapelle Bess\u00e9, Henri de la (-1692)\">De la Chapelle</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye ce 29 Jun. 1688.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.468\">Je souhaite fort de scavoir une fois si mes lettres vous ont est\u00e8 rendues, dont jusqu'icy je suis incertain.\nLa premiere ayant manqu\u00e8 je me donnay l'honneur de vous en escrire une seconde et j'adjoutay a cette lettre la copie de la premiere.\nDu depuis j'ay encore escrit a Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">de la Hire</span>, tant pour scavoir ce qu'estoient devenues les susdites lettres avec lesquelles il y en avoit eu une pour luy, que pour apprendre en quel estat estoit l'impression des ouvrages de l'Academie.\nMais je n'ay point eu de responce. Si son silence et le vostre est une marque que l'on est mal satisfait de moy, je le dois imputer a mon malheur ne scachant pas d'en avoir donn\u00e8 suject.\nJ'ay envoi\u00e8 quelques copies de mes escrits a Mr. <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">de la Hire</span>, qui a ce que j'ay appris ont est\u00e8 rendues, et ie l'ay pri\u00e8 de ne rien faire imprimer de moy, dont je n'eusse envoi\u00e8 pareillement des copies de quoy je vous prie aussi d'avoir soin.\nJ'ay encore quelques autres de mes ouvrages a envoier dont je fais plus d'estat que des precedents et desquels je m'espargneray volontiers la peine de l'impression si vous et Mr. <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">de la Hire</span> voulez bien avoir la bont\u00e8 de vous en charger comme vous m'avez offert tous deux si obligeamment.\nJ'envoie cette lettre dans le pacquet de Mr. <span class=\"rpername\" title=\"Alenc\u00e9, Joachim d' (-1707)\">d'Alenc\u00e8</span>, dans l'esperance qu'elle vous sera rendue seurement et qu'elle vous temoignera que je suis tousjours parfaitement</p>\n</div>\n"
+}

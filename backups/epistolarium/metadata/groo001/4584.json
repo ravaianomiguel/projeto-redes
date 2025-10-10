@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4584"
+            },
+            {
+                "score": "90%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "90%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "90%",
+                "title": "1644-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6623"
+            },
+            {
+                "score": "90%",
+                "title": "1640-03-24 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4571"
+            },
+            {
+                "score": "90%",
+                "title": "1645-04-01 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7395"
+            },
+            {
+                "score": "90%",
+                "title": "1645-04-01 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7400"
+            },
+            {
+                "score": "89%",
+                "title": "1644-06-25 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6931"
+            },
+            {
+                "score": "89%",
+                "title": "1640-03-25 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4573"
+            },
+            {
+                "score": "89%",
+                "title": "1645-03-18 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7374"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "casimirus",
+            "rogavit",
+            "excellentiae",
+            "legatus",
+            "princeps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/4584",
+        "extra": {},
+        "date": "1640-03-31",
+        "language": "Latin"
+    },
+    "pid": "groo001/4584",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.180\">Plurimum Excellentiae vestrae debeo pro iis, quae mihi nuntiat aut nuntiari facit; quae ut semper vestris rebus sint optima, precor.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.249\">Viximus hic legatus Polonicus et ego ea inter nos officiorum vicissitudine, quae conveniebat regnis in pace satis longa positis et ea vicinitate, ut amicitia mutua utrique genti utilis esse possit. Digrediens legatus me rogavit, ut efficerem, si possem, concedi <span class=\"rpername\" title=\"Waza, Jan II Kazimierz (1609-1672)\">principi Casimiro</span> et ipsi literas tuti itineris per Pomeraniam et loca a nostris possessa. Dixi petendum hoc ab Excellentia vestra, quae illis in locis propinqua vicem regni Suedici fungeretur, me et desiderium hoc significandi et commendandi partes obiturum libenter. Rogavit autem, ut <span class=\"rpername\" title=\"Waza, Jan II Kazimierz (1609-1672)\">princeps Casimirus</span> illis literis non aliter quam <span class=\"rpername\" title=\"Waza, Jan II Kazimierz (1609-1672)\">princeps Casimirus</span> nominetur; in eo aucupenturne aliquid, quod in rem suam possint interpretari, an vero solius transitus commodum quaeratur, judicio atque arbitratui Excellentiae vestrae relinquo, cui et mea submitto omnia paratus, Illustrissime domine,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.030\">semper inservire Excellentiae vestrae\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 21/31 Martii 1640.</p>\n</div>\n</div>\n"
+}

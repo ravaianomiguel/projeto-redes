@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-08 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4229"
+            },
+            {
+                "score": "80%",
+                "title": "1640-01-03 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4228"
+            },
+            {
+                "score": "80%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "79%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "78%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "78%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "78%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "78%",
+                "title": "1639-12-12 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3220"
+            },
+            {
+                "score": "78%",
+                "title": "1639-12-17 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3222"
+            },
+            {
+                "score": "78%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Santpoort (nl)",
+        "pid": "desc004/4229",
+        "extra": {
+            "alt_id": [
+                "AM4-006-229",
+                "AT",
+                "EJB261"
+            ]
+        },
+        "date": "1640-01-08",
+        "language": "French"
+    },
+    "pid": "desc004/4229",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.320\">Je ne parle plus de mes occupations: je ne regrette que\nl'interruption des v\u00f4tres pour un sujet si indigne de votre\ncontemplation; et v\u00e9ritablement il me fait mal, de voir la\npeine que vous prenez au r\u00e9cit de plusieurs choses de n\u00e9ant;\net plus encore de celle que j'aper\u00e7ois que vous en allez\nprendre. Pendant quoi je ne laisse de disputer \u00e0 part moi,\ns'il ne vaudrait pas mieux de renouer le projet de l'arbitrage,\nque de s'amuser au pass\u00e9, que chacun publiera \u00e0 son go\u00fbt\net avantage. Et me semble qu'en se voyant \u00e0 Leyde, on\npourrait ajuster le tout en peu de paroles, ou enfin rompre\nen pr\u00e9sence des professeurs m\u00eame, et ainsi pr\u00e9venir toutes\ncavillations. C'en sont mes pens\u00e9es.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.456\">Si vous persistez aux v\u00f4tres, je r\u00e9ponds, sur la question\nque vous y ajoutez, qu'\u00e0 mon avis vous n'avez point \u00e0\nfaire r\u00e9flexion sur l'emploi de <span class=\"rpername\" title=\"Stampioen, Jan Janszn. (1610-1653)\">Stampioen</span> aupr\u00e8s de notre\njeune Prince, pourvu qu'on s'abstienne de le nommer en\nquelque endroit, qui ne serait pas chose d\u00e9cente. Car pour\nmoi-m\u00eame, si on vient \u00e0 r\u00e9citer ce qui a pass\u00e9 par mes\nmains, je d\u00e9sire qu'on ne m'y nomme ni d\u00e9signe qu'en paraphrase. Pardonnez \u00e0 cette h\u00e2te extr\u00eame, et me croyez,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.466\">Monsieur,\n<br/>Votre tr\u00e8s humble et acquis serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A La Haye, 8<span class=\"sup\">e</span> de Janvier 1640.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.662\">A Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, etc.</p>\n</div>\n"
+}

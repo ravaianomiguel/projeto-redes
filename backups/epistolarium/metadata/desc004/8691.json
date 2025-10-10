@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-10-21 (More, Henry - Descartes, Ren\u00e9)",
+                "id": "desc004/8691"
+            },
+            {
+                "score": "64%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7569"
+            },
+            {
+                "score": "63%",
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7552"
+            },
+            {
+                "score": "63%",
+                "title": "1641-06-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4304"
+            },
+            {
+                "score": "63%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "62%",
+                "title": "1641-03-31 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4294"
+            },
+            {
+                "score": "62%",
+                "title": "1637-02-25 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1092"
+            },
+            {
+                "score": "62%",
+                "title": "1638-03-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2146"
+            },
+            {
+                "score": "62%",
+                "title": "1640-10-07 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4264"
+            },
+            {
+                "score": "62%",
+                "title": "1643-05-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5380"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "morus",
+            "descartes",
+            "r\u00e9ponse",
+            "lettre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "More, Henry (1614-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Cambridge (gb)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "desc004/8691",
+        "extra": {
+            "alt_id": [
+                "AM8-292-691",
+                "AT574",
+                "EJB750"
+            ]
+        },
+        "date": "1649-10-21",
+        "language": "French"
+    },
+    "pid": "desc004/8691",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.366\"><span class=\"i\">\u00abClarissimo viro, summoque Philosopho, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Renato Descartes</span>.\n<span class=\"rpername\" title=\"More, Henry (1614-1687)\">Henricus Morus</span>. </span>\u00bb En-t\u00eate <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">de Clerselier</span>, Morus \u00e9crivit\ncette quatri\u00e8me lettre, sans avoir re\u00e7u la r\u00e9ponse \u00e0 sa\ntroisi\u00e8me du 23 juillet, p. 240 ci-avant. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> avait\nseulement pr\u00e9par\u00e9 une \u00e9bauche de r\u00e9ponse, Lettre 683,\nci-avant, p. 261, fin d'ao\u00fbt, qu'il n'envoya pas. Il ne r\u00e9pondit\npas non plus \u00e0 cette lettre du 21 octobre; nous n'en\nimprimerons pas le texte. En effet, il n'est pas n\u00e9cessaire \u00e0\nl'intelligence des lettres de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. On le trouvera en\nlatin. A. T., V, p. 435. Elle est relative \u00e0 la <span class=\"i\">Dioptrique</span> et aux\n<span class=\"i\">M\u00e9t\u00e9ores.</span></p>\n</div>\n"
+}

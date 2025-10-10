@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "91%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "91%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "90%",
+                "title": "1638-08-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3174"
+            },
+            {
+                "score": "90%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            },
+            {
+                "score": "89%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "89%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "89%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "88%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "88%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "\u00e9quation",
+            "ligne",
+            "courbe",
+            "tangente",
+            "homog\u00e8nes",
+            "fermat",
+            "\u00e9lision",
+            "ordonn\u00e9e",
+            "coupe",
+            "donn\u00e9e",
+            "cube",
+            "diam\u00e8tre",
+            "termes",
+            "soutenu",
+            "effacer",
+            "quantit\u00e9",
+            "substituer",
+            "fondement",
+            "ordonn\u00e9es",
+            "quantit\u00e9s"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Hardy, Claude (1604-1678)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/2159",
+        "extra": {
+            "alt_id": [
+                "AM2-287-159",
+                "AT125",
+                "EJB172"
+            ]
+        },
+        "date": "1638-06",
+        "language": "French"
+    },
+    "pid": "desc004/2159",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.530\">...Au reste, je vous suis tr\u00e8s oblig\u00e9 de ce que vous avez\nsoutenu mon parti, touchant la r\u00e8gle <span class=\"i\">De maximis</span> de\nM. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>,\net je ne m'\u00e9tonne point de ce que vous n'en jugez\npas plus avantageusement que je n'ai fait; car, de la fa\u00e7on\nqu'elle est propos\u00e9e, tout ce que vous en dites est v\u00e9ritable.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.422\">Mais pour ce que j'ai mis, d\u00e8s mon premier \u00e9crit, qu'on\nla pouvait rendre bonne en la corrigeant, et que j'ai toujours\ndepuis soutenu la m\u00eame chose, je m'assure que vous ne serez\npas marri que je vous en dise ici le fondement; aussi bien\nje me persuade que ces Messieurs, qui l'estiment tant, ne\nl'entendent pas, ni peut-\u00eatre m\u00eame celui qui en est l'auteur.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.364\">Soit donc la ligne courbe donn\u00e9e <span class=\"math\">ABD</span>, et que le point\n<span class=\"math\">B</span> de cette ligne soit aussi donn\u00e9, \u00e0 savoir, je fais l'ordonn\u00e9e <span class=\"math\">BC = <span class=\"i\">b</span></span>, et le diam\u00e8tre <span class=\"math\">AC = <span class=\"i\">c</span></span>, et qu'on demande\nun point en ce diam\u00e8tre, comme <span class=\"math\">E</span>, qui soit tel que la ligne\ndroite, qui en sera men\u00e9e vers <span class=\"math\">B</span>, coupe cette courbe en <span class=\"math\">B</span>,\net encore en un autre point, comme <span class=\"math\">D</span>, en sorte que l'ordonn\u00e9e <span class=\"math\">DF</span> soit \u00e0 l'ordonn\u00e9e <span class=\"math\">BC</span> en raison donn\u00e9e, par\nexemple, comme <span class=\"math\"><span class=\"i\">g</span></span> \u00e0 <span class=\"math\"><span class=\"i\">h</span></span>. Vous savez bien que, pour trouver\nce point <span class=\"math\">E</span>, on peut poser <span class=\"math\">EC = <span class=\"i\">a</span></span>, et <span class=\"math\">CF = <span class=\"i\">e</span></span>, et dire premi\u00e8rement, \u00e0 cause des triangles semblables <span class=\"math\">ECB</span> et <span class=\"math\">EFD</span>,\ncomme <span class=\"math\">CE = <span class=\"i\">a</span></span> est \u00e0 <span class=\"math\">BC =</span> <span class=\"i\">b,</span> ainsi <span class=\"math\">EF = <span class=\"i\">a</span> + <span class=\"i\">e</span></span>, est \u00e0 <span class=\"math\">DF</span>,\nqui par cons\u00e9quent est <span class=\"figure\"><img alt=\"[AM2L159F022.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F022.gif\" width=\"123\"/></span>. Puis, \u00e0 cause que\n<span class=\"pageBreak\"/>\n<span class=\"math\">DF</span> est l'une des ordonn\u00e9es en la ligne courbe, on la trouve\naussi en d'autres termes, qui seront divers, selon les diverses\n<div class=\"figure\"><img alt=\"[AT2-170a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-170a.gif\"/></div>\npropri\u00e9t\u00e9s de cette courbe.\nPar exemple, si c'est la\npremi\u00e8re des lignes que\nM. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> a imagin\u00e9es\n\u00e0 l'imitation de la parabole, c'est-\u00e0-dire celle en\nlaquelle les segments du\ndiam\u00e8tre ont entre eux\nm\u00eame proportion que les\ncubes des ordonn\u00e9es, on\ndira, comme <span class=\"math\">AC = <span class=\"i\">c</span></span> est\n\u00e0 <span class=\"math\">FA = <span class=\"i\">c</span> + <span class=\"i\">e</span></span>. ainsi le\ncube de <span class=\"math\">BC</span>, qui est <span class=\"math\"><span class=\"i\">b</span></span>, est au cube de <span class=\"math\">DF</span>, qui, par les termes\ntrouv\u00e9s ci-dessus, est <span class=\"figure\"><img alt=\"[AM2L159F029.gif]\" height=\"47\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F029.gif\" width=\"271\"/></span>\nCar ceci est le cube de <span class=\"figure\"><img alt=\"[AM2L159F030.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F030.gif\" width=\"64\"/></span>. Puis, multipliant les\nmoyennes et les extr\u00eames de ces quatre proportionnelles,\n<span class=\"math\"><span class=\"i\">c</span></span>, <span class=\"math\"><span class=\"i\">c</span> + <span class=\"i\">e</span></span>, <span class=\"math\"><span class=\"i\">b</span><span class=\"sup\">2</span></span>, et <span class=\"figure\"><img alt=\"[AM2L159F034.gif]\" height=\"47\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F034.gif\" width=\"271\"/></span>, on a\n<span class=\"figure\"><img alt=\"[AM2L159F035.gif]\" height=\"47\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F035.gif\" width=\"417\"/></span>.\nEt divisant le tout par <span class=\"math\"><span class=\"i\">b</span><span class=\"sup\">3</span></span>, et le multipliant par <span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">3</span></span>, il vient\n<span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">2</span><span class=\"i\">c</span> + <span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">e</span> = <span class=\"i\">ca</span><span class=\"sup\">3</span> + 3<span class=\"i\">caae</span> + 3<span class=\"i\">caee</span> + <span class=\"i\">ce</span><span class=\"sup\">3</span></span>, et \u00f4tant de\npart et d'autre <span class=\"math\"><span class=\"i\">ca</span><span class=\"sup\">3</span></span>, il reste <span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">e</span> = 3<span class=\"i\">caae</span> + 3<span class=\"i\">caee</span> +\n<span class=\"i\">ce</span><span class=\"sup\">3</span></span>. Et enfin, parce que le tout se peut diviser par <span class=\"math\"><span class=\"i\">e</span></span>, il vient\n<span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">3</span> = 3<span class=\"i\">caa</span> + 3<span class=\"i\">cae</span> + <span class=\"i\">cee</span></span>. Mais parce qu'il y a ici deux\nquantit\u00e9s inconnues, \u00e0 savoir <span class=\"math\"><span class=\"i\">a</span></span> et <span class=\"math\"><span class=\"i\">e</span></span>, et qu'on n'en peut trouver qu'une par une seule \u00e9quation, il en faut chercher\nencore une autre, et il est ais\u00e9 par la proportion des lignes\n<span class=\"math\">BC</span> et <span class=\"math\">DF</span>, qui est donn\u00e9e; \u00e0 savoir: comme <span class=\"math\"><span class=\"i\">g</span></span> est \u00e0 <span class=\"math\"><span class=\"i\">h</span></span>,\nainsi <span class=\"math\">BC = <span class=\"i\">b</span></span> est \u00e0 <span class=\"figure\"><img alt=\"[AM2L159F050.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F050.gif\" width=\"123\"/></span>, et par cons\u00e9quent <span class=\"figure\"><img alt=\"[AM2L159F051.gif]\" height=\"42\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM2L159F051.gif\" width=\"136\"/></span>, ou bien <span class=\"math\"><span class=\"i\">ha</span> = <span class=\"i\">ga</span> + <span class=\"i\">ge</span></span>; et par le moyen de\ncette \u00e9quation on trouve ais\u00e9ment l'une des deux quantit\u00e9s\n<span class=\"math\"><span class=\"i\">a</span></span> ou <span class=\"math\"><span class=\"i\">c</span></span>, au lieu de laquelle il faut par apr\u00e8s substituer en l'autre\n<span class=\"pageBreak\"/>\n\u00e9quation les termes qui lui sont \u00e9gaux, afin de chercher\nensuite l'autre quantit\u00e9 inconnue. Et c'est ici le chemin ordinaire de l'Analyse pour trouver le point <span class=\"math\">E</span>, ou bien la ligne\n<span class=\"math\">CE</span>, lorsque la raison qui est entre les lignes <span class=\"math\">BC</span> et <span class=\"math\">DF</span>\nest donn\u00e9e. Maintenant pour appliquer tout ceci \u00e0 l'invention\nde la tangente (ou, ce qui est le m\u00eame, de la plus grande), il\nfaut seulement consid\u00e9rer que, lorsque <span class=\"math\">EB</span> est la tangente, la\nligne <span class=\"math\">DF</span> n'est qu'une avec <span class=\"math\">BC</span>, et toutefois qu'elle doit \u00eatre\ncherch\u00e9e par le m\u00eame calcul que je viens de mettre, en supposant seulement la proportion d'\u00e9galit\u00e9, au lieu de celle\nque j'ai nomm\u00e9e de <span class=\"math\"><span class=\"i\">g</span></span> \u00e0 <span class=\"math\"><span class=\"i\">h</span></span>; \u00e0 cause que <span class=\"math\">DF</span> est rendue \u00e9gale \u00e0\n<div class=\"figure\"><img alt=\"[AT2-170b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-170b.gif\"/></div>\n<span class=\"math\">BC</span> par <span class=\"math\">EB</span>, en tant\nqu'elle est la tangente\n(au moins lorsqu'elle\nl'est), en m\u00eame fa\u00e7on\nqu'elle est rendue\ndouble, ou triple, etc.,\nde <span class=\"math\">BC</span>, par la m\u00eame\n<span class=\"math\">EB</span>, en tant qu'elle\ncoupe la courbe en\ntel ou tel point,\nlorsqu'elle l'y coupe.\nSi bien qu'en la seconde \u00e9quation, au lieu de <span class=\"math\"><span class=\"i\">ha</span> = <span class=\"i\">ga</span> + <span class=\"i\">ge</span></span>,\nparce que <span class=\"math\"><span class=\"i\">h</span></span> est \u00e9gal \u00e0 <span class=\"math\"><span class=\"i\">g</span></span>, on a seulement <span class=\"math\"><span class=\"i\">a</span> = <span class=\"i\">a</span> + <span class=\"i\">e</span></span>, c'est-\u00e09dire, <span class=\"math\"><span class=\"i\">e</span></span> \u00e9gal \u00e0 rien. D'o\u00f9 il est \u00e9vident que, pour trouver la\nvaleur de la quantit\u00e9 <span class=\"math\"><span class=\"i\">a</span></span>, il ne faut que substituer un z\u00e9ro\nen la place de tous les termes multipli\u00e9s par <span class=\"math\"><span class=\"i\">e</span></span> qui sont en la\npremi\u00e8re \u00e9quation, laquelle est <span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">3</span> = 3<span class=\"i\">caa</span> = 3<span class=\"i\">cae</span> + <span class=\"i\">cee</span></span>,\nc'est-\u00e0-dire qu'il ne faut que les effacer. Car une quantit\u00e9\nr\u00e9elle \u00e9tant multipli\u00e9e par une autre quantit\u00e9 imaginaire,\nqui est nulle, produit toujours rien. Et ceci est l'\u00e9lision des\nhomog\u00e8nes de M. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>, laquelle ne se fait nullement\ngratis en ce sens-l\u00e0. Or cette \u00e9lision \u00e9tant faite, il ne reste ici\nen notre \u00e9quation que <span class=\"math\"><span class=\"i\">a</span><span class=\"sup\">3</span> = 3<span class=\"i\">caa</span></span>, ou bien <span class=\"math\"><span class=\"i\">a</span> = 3<span class=\"i\">c</span></span>; d'o\u00f9\nl'on apprend que, lorsque <span class=\"math\">EB</span> est la tangente de la ligne\ncourbe propos\u00e9e, la lig(ne) <span class=\"math\">EC</span> est n\u00e9cessairement triple\nde la ligne <span class=\"math\">AC</span>.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p5\" r=\"1.483\">Voil\u00e0 donc le fondement de la r\u00e8gle, en laquelle il y a\nvirtuellement deux \u00e9quations, bien qu'il ne soit besoin d'y\nfaire mention expresse que d'une, \u00e0 cause que l'autre sert\nseulement \u00e0 faire effacer ces homog\u00e8nes. Mais il est fort\nvraisemblable que M. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> ne l'a point ainsi entendue,\net qu'il ne l'a trouv\u00e9e qu'\u00e0 t\u00e2tons, vu qu'il y a omis la principale condition, \u00e0 savoir celle qui pr\u00e9suppose ce fondement,\nainsi que vous pourrez voir, s'il vous pla\u00eet, par ce que j'ai\nmand\u00e9 ci-devant devoir y \u00eatre corrig\u00e9, dans une lettre\nadress\u00e9e au R. P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>. Je suis,...</p>\n</div>\n"
+}

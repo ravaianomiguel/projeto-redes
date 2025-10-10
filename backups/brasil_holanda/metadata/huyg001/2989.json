@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-01 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/2989"
+            },
+            {
+                "score": "50%",
+                "title": "1665-11-28 (Portugal, Ferdinand Alexander van - Huygens, Constantijn)",
+                "id": "huyg001/6479"
+            },
+            {
+                "score": "50%",
+                "title": "1635-09-04 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1228"
+            },
+            {
+                "score": "46%",
+                "title": "1630-07-11 (Huygens, Constantijn - Friesen, Heinrich von)",
+                "id": "huyg001/0518"
+            },
+            {
+                "score": "45%",
+                "title": "1627-03-25 (Brosterhuyzen, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/0347"
+            },
+            {
+                "score": "45%",
+                "title": "1632-03-20 (Beauvais, Charles de - Huygens, Constantijn)",
+                "id": "huyg001/0672"
+            },
+            {
+                "score": "45%",
+                "title": "1645-10-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4156"
+            },
+            {
+                "score": "45%",
+                "title": "1638-09-18 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/1956"
+            },
+            {
+                "score": "45%",
+                "title": "1635-03-03 (Brouart, Joannes - Huygens, Constantijn)",
+                "id": "huyg001/1084"
+            },
+            {
+                "score": "44%",
+                "title": "1630-11-29 (Huygens, Constantijn - Aubery du Maurier, Benjamin)",
+                "id": "huyg001/0563"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1642-05-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "pid": "huyg001/2989",
+        "sender": "Nassau-Siegen, Johan Maurits van (1604-1679)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Pernambuco (br)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2989",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.237\">Brenger dezes, mijn raad en secretaris <span class=\"upername\">Jan Karel Tolner</span>, brengt u mijne hartelijke groeten over.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Pernambuco, ce 1 de May 1642.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.324\">Ik beveel steeds mijn broeder <span class=\"rpername\" title=\"Nassau-Siegen, Hendrik van (1611-1652)\">Hendrik</span> bij u aan. Groet <span class=\"rpername\" title=\"Campen, Jacob van (1596-1657)\">van Campen</span>.</p>\n</div>\n"
+}

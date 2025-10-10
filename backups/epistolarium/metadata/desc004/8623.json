@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Utrecht, Vroedschap)",
+                "id": "desc004/8623"
+            },
+            {
+                "score": "75%",
+                "title": "1645-08-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6493"
+            },
+            {
+                "score": "74%",
+                "title": "1645-09-29 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/6502"
+            },
+            {
+                "score": "73%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "73%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "73%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "73%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "72%",
+                "title": "1642-09-01 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5350"
+            },
+            {
+                "score": "72%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "72%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "flamand",
+            "fran\u00e7ais",
+            "utrecht",
+            "langue",
+            "factum",
+            "latin",
+            "exemplaire",
+            "lettre",
+            "descartes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Utrecht, Vroedschap",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Utrecht (nl)",
+        "pid": "desc004/8623",
+        "extra": {
+            "alt_id": [
+                "AM8-013-623",
+                "AT508",
+                "EJB683"
+            ]
+        },
+        "date": "1648-02-21",
+        "language": "French"
+    },
+    "pid": "desc004/8623",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.332\"><span class=\"i\">Dans la lettre pr\u00e9c\u00e9dente, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> parle d'un</span> factum\n<span class=\"i\">qu'il doit envoyer avec \u00ab une petite lettre \u00bb au Magistrat\nd'Utrecht (p. 11, ci-avant). Nous n'avons plus cette \u00ab petite\nlettre \u00bb, qui peut-\u00eatre ne fut pas \u00e9crite. Mais il existe aux\nArchives d'Utrecht un exemplaire du factum, et c'est, en\nflamand, la \u00ab Lettre apolog\u00e9tique \u00bb d\u00e9j\u00e0 envoyee, en latin, au\nm\u00eame Vroedschap, le 16 juin 1645 (voir t. VI p. 243, n. 2):</span>\nQUERELA APOLOGETICA, etc. <span class=\"i\">Seulement, en 1645, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>\ns'\u00e9tait servi du latin, c'est-\u00e0-dire de la langue des doctes;\nen 1648, \u00e0 la veille de quitter la Hollande, o\u00f9 il pensait peut-\u00eatre\nne plus revenir, il s'adresse une derni\u00e8re fois \u00e0 tous les honn\u00eates\ngens en fran\u00e7ais et dans la langue du pays. L'exemplaire\nflamand d'Utrecht, qui est une copie manuscrite, se termine\npar l'autographe suivant:</span></p>\n<div class=\"blockquote\">\n<p lang=\"nl\" n=\"p2\">Geschreven tot Egmond den 21 Februarii 1648. Seer\nodmoedigen ende verplichten dienaer <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.149\"><span class=\"i\">Et au-dessous cette petite note en fran\u00e7ais:</span></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.589\">J'ai fait traduire cet \u00e9crit en Flamand; mais, pour ce\nque c'est une langue que j'entends fort peu, je prie ceux\nqui le liront d'avoir principalement \u00e9gard au Fran\u00e7ais,\nduquel seul je puis r\u00e9pondre.</p>\n</div>\n"
+}

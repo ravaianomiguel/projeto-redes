@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "maart",
+            "livres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-06-20 (Achard, B. - Huygens, Constantijn)",
+                "id": "huyg001/6112"
+            },
+            {
+                "score": "56%",
+                "title": "1649-08-07 (Hoeufft, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4966"
+            },
+            {
+                "score": "54%",
+                "title": "1662-11-22 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5971"
+            },
+            {
+                "score": "53%",
+                "title": "1643-08-28 (Myle, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/3385"
+            },
+            {
+                "score": "53%",
+                "title": "1663-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6083"
+            },
+            {
+                "score": "52%",
+                "title": "1663-10-09 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6161"
+            },
+            {
+                "score": "52%",
+                "title": "1664-10-28 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6341"
+            },
+            {
+                "score": "52%",
+                "title": "1625-03-25 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0957"
+            },
+            {
+                "score": "52%",
+                "title": "1637-09-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3274"
+            },
+            {
+                "score": "52%",
+                "title": "1637-01-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2925"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-06-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Achard, B. (fl. 1663)",
+        "pid": "huyg001/6112",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6112",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.285\"><span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Prins Frederik Hendrik</span> heeft mij een pensioen toegekend van vijftien livres per maand, maar na den 15<span class=\"sup\">den</span> Maart 1660 heb ik niets ontvangen, behalve van het Bureau 100 livres in Maart 1662.\nKunt gij niet maken, dat ik de rest ontvang?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 20 Juin 1663.</p>\n</div>\n</div>\n"
+}

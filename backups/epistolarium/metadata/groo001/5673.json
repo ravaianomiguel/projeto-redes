@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-04-11 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5673"
+            },
+            {
+                "score": "83%",
+                "title": "1644-12-27 (Groot, Hugo de - Torstensson, Lennart)",
+                "id": "groo001/7216"
+            },
+            {
+                "score": "83%",
+                "title": "1639-12-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4450"
+            },
+            {
+                "score": "83%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "82%",
+                "title": "1638-08-30 (Jaski, Israel - Groot, Hugo de)",
+                "id": "groo001/3753"
+            },
+            {
+                "score": "81%",
+                "title": "1639-11-19 (Lagerfelt, Isra\u00ebl - Groot, Hugo de)",
+                "id": "groo001/4394"
+            },
+            {
+                "score": "81%",
+                "title": "1639-10-11 (Groot, Hugo de - Ban\u00e9r, Johan Gustafsson)",
+                "id": "groo001/4333"
+            },
+            {
+                "score": "81%",
+                "title": "1641-07-06 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5264"
+            },
+            {
+                "score": "81%",
+                "title": "1644-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6623"
+            },
+            {
+                "score": "81%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            },
+            {
+                "score": "81%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellentiam",
+            "vestram"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Horn, Gustav Karlsson (1592-1657)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/5673",
+        "extra": {},
+        "date": "1642-04-11",
+        "language": "Latin"
+    },
+    "pid": "groo001/5673",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.248\">Cum Excellentiae vestrae reddita est libertas, Deo primum gratias ago, quod labores nostros tam diuturnos ad exitum perduxerit, deinde Eum precor, ut tam longae calamitatis tolerantiam prospero caeterae vitae tenore compenset. Spero Excellentiam vestram iter in patriam capturum per has regiones, eamque rogo, ut mihi et obviam adventanti procedere et tanto hospite gloriari liceat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.135\">Deus, illustrissime domine, Excellentiam vestram incolumem, valentem florentemque praestet,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.036\">Excellentiae vestrae servire paratissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, XI Aprilis 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.006\"><span class=\"i\">Adres:</span> Illustrissimo domino/domino <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Gustavo Hornio</span>, exercitus Suedici marescallo.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.009\"><span class=\"i\">En in andere hand:</span> Monsieur l'ambassadeur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> de Paris, du 11 d'Avril 1642, congratule \u00e0 son Excellence de sa delivrance.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Marescallo Hornio</span>.</p>\n</div>\n"
+}

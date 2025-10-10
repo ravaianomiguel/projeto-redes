@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-07 (Groot, Hugo de - Bode, Gerardus)",
+                "id": "groo001/5708"
+            },
+            {
+                "score": "89%",
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3016"
+            },
+            {
+                "score": "89%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "89%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            },
+            {
+                "score": "89%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "88%",
+                "title": "1636-10-22 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2807"
+            },
+            {
+                "score": "88%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "88%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "88%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "facere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Bode, Gerardus (fl. 1637-1642)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Helmstadt (de)",
+        "pid": "groo001/5708",
+        "extra": {},
+        "date": "1642-05-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/5708",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.119\">Vir doctissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.240\">Et summam parentis vestri in me meosque benevolentiam in recente semper memoria servo et gaudeo ei obtingere ex filiorum profectibus eam quae patribus maxima est voluptatem.\nTum vero tibi gratias ago ac debere me profiteor summas, quod exactae diligentiae limatissimique iudicii theses de Germanicis urbibus meo inscripseris nomine.\nPro quo honore mihi habito si quid vicissim possim facere, quod tibi sit suave, id facturus sum et libenter et tuo merito. Legi libellum planeque censeo quae ibi scribuntur esse vera, ac historiis tum illis quae ibi nominantur, tum minus cognitis aliis quas vidi congruentia.\nRogo pergas ita ut coepisti utilem te facere communi patriae Germaniae; quod studium ut tibi sit felix et gloriosum, Deum precor,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.161\">Claritudini tuae ad omnia obsequia paratissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, VII Maii 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p5\" r=\"1.012\"><span class=\"i\">Adres:</span> Clarissimo doctissimoque viro, domino <span class=\"rpername\" title=\"Bode, Gerardus (fl. 1637-1642)\">Gerardo Bode</span>, [Helmstadium].</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Bode, Gerardus (fl. 1637-1642)\">Gerardo Boden</span>.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.286\"><span class=\"i\">In de marge van de copie te Rotterdam:</span> D. <span class=\"rpername\" title=\"Bode, Gerardus (fl. 1637-1642)\">Gerardo Boden</span>.</p>\n</div>\n"
+}

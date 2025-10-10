@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-05 (Huygens, Constantijn - Swann-Ogle, Utricia)",
+                "id": "huyg001/3092"
+            },
+            {
+                "score": "66%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "66%",
+                "title": "1663-04-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6075"
+            },
+            {
+                "score": "65%",
+                "title": "1663-12-29 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6205"
+            },
+            {
+                "score": "65%",
+                "title": "1650-10-05 (Huygens, Constantijn - Corneille, Pierre)",
+                "id": "huyg001/5070"
+            },
+            {
+                "score": "65%",
+                "title": "1641-10-08 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "id": "huyg001/2886"
+            },
+            {
+                "score": "65%",
+                "title": "1660-12-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/0821"
+            },
+            {
+                "score": "65%",
+                "title": "1636-01-14 (Huygens, Constantijn - Myle, Magdalena van der)",
+                "id": "huyg001/1338"
+            },
+            {
+                "score": "65%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "65%",
+                "title": "1626-04-11 (Huygens, Constantijn - Dorp, Doroth\u00e9e van)",
+                "id": "huyg001/0311"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "belle",
+            "main"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Swann-Ogle, Utricia (1611-1674)",
+        "senderLoc": "[Budberg (de)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3092",
+        "extra": {},
+        "date": "1642-08-05",
+        "language": "French"
+    },
+    "pid": "huyg001/3092",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.150\">\u2018Je receus hier de Mad.<span class=\"sup\">le</span> <span class=\"rpername\" title=\"Dorp, Maria Charlotte van (-1659)\">Dorp</span> les deux beaux airs qu'il vous a pleu me faire copier. Jamais si beau pacquet ne me vint de si belle main par si belle main. Je vous laisse penser si je suis capable d'en comprendre la gloire, ou d'en recognoistre la faveur en paroles\u2019. Later hoop ik u enkele dingen van mij te zenden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">5 d'Aoust 1642.</p>\n</div>\n</div>\n"
+}

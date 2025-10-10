@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-01-22 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/3880"
+            },
+            {
+                "score": "62%",
+                "title": "1628-04-02 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0389"
+            },
+            {
+                "score": "60%",
+                "title": "1673-06-09 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/1947"
+            },
+            {
+                "score": "60%",
+                "title": "1645-01-19 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/3876"
+            },
+            {
+                "score": "60%",
+                "title": "1617-12-20 (Elmenhorst, Gerhardus - Groot, Hugo de)",
+                "id": "groo001/0552A"
+            },
+            {
+                "score": "59%",
+                "title": "1611-08-04 (Groot, Hugo de - Rutgersius, Janus)",
+                "id": "groo001/0210"
+            },
+            {
+                "score": "59%",
+                "title": "1637-07-12 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/3159"
+            },
+            {
+                "score": "59%",
+                "title": "1602-04-01 (Gruter, Janus - Groot, Hugo de)",
+                "id": "groo001/0030A"
+            },
+            {
+                "score": "59%",
+                "title": "1614-05-15 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0339"
+            },
+            {
+                "score": "59%",
+                "title": "1609-12-21 (Rutgersius, Janus - Groot, Hugo de)",
+                "id": "groo001/0180"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "jambus",
+            "spondaeum",
+            "fulgetri",
+            "versus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3880",
+        "extra": {},
+        "date": "1645-01-22",
+        "language": "Latin"
+    },
+    "pid": "huyg001/3880",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.225\">Hartelijk dank voor uwe bemoeiingen, waardoor ik van den Prins zulk een prachtig geschenk heb ontvangen. \u2018Po\u00ebmatum tuorum editioni tridui remoram iniecit Satrapae superstitio; qui cum exemplar tuum nitide descriptum inter sacras relliquias coniugis suae asservari velit, noluit illud a typographis conspurcari; iussit ergo describi; nos correctioni invigilabimus. <span class=\"i\">Fulgetri</span> vox bene se habet, similis plane voci <span class=\"i\">Feretri</span>, quam <span class=\"rpername\" title=\"Vergilius (70 BC-19 BC)\">Virgilius</span> medi\u00e2 corripit: <span class=\"i\">feretro <span class=\"upername\">Pallante</span> reposto</span>, licet autoritatem ullius poetae reperire nequiverim, qui vocem istam <span class=\"i\">fulgetri</span> vel producat, vel corripiat; muta cum liquida docet corripi posse, nec obstat aliqua natura longa. Illud quod de scazonte mones, qui inter iambos irrepsit, hallucinatio mea est. Saepius hoc accidit, ut, dum scazontes et jambos eodem interdum die scribo, scazontibus se jambus, jambus scazonti ingerat, ob carminum solo postremo pede discrepantiam. Ideo mos meus est, ut cum excudendos do, prius percurram ultimum carminis pedem, ut videam, an in spondaeum an in jambum desinant versus. Feci idem hic, et observavi spondaeum non suo loco, quem semovi tempestive. Blaeuius magnifice satis magnificos versus excudit, quos hac habebis hebdomade, ne gratia novitatis ob strenae titulum pereat. Avide exspectamus illa tua splenetica. Vale, vir praestantissime, et me ama.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">22 Jan. 1645.</p>\n</div>\n</div>\n"
+}

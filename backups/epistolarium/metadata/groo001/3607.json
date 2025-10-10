@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3607"
+            },
+            {
+                "score": "64%",
+                "title": "1638-12-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3905"
+            },
+            {
+                "score": "62%",
+                "title": "1643-09-17 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6428"
+            },
+            {
+                "score": "61%",
+                "title": "1644-03-24 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6778"
+            },
+            {
+                "score": "61%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "61%",
+                "title": "1643-05-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6213"
+            },
+            {
+                "score": "61%",
+                "title": "1639-02-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3954"
+            },
+            {
+                "score": "61%",
+                "title": "1668-08-10 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1657"
+            },
+            {
+                "score": "61%",
+                "title": "1637-07-23 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3175"
+            },
+            {
+                "score": "61%",
+                "title": "1643-09-24 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6442"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mande"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3607",
+        "extra": {},
+        "date": "1638-06-10",
+        "language": "French"
+    },
+    "pid": "groo001/3607",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.364\">Apr\u00e8s avoir ferm\u00e9 le paquet que ie vous mande par l'addresse du r\u00e9sidant de Venise i'ay trouv\u00e9 bon en escrivant \u00e0 monsieur Melian d'escrire aussy au sieur <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalzius</span> auquel ie mande le si\u00e8ge de Verceil que l'Espagnol a entrepris.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.382\">Sur ce me remettant \u00e0 icelles ie me reccomande \u00e0 vostre bonne gr\u00e2ce et demeure, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.459\">Tout le vostre\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.190\">De Zurig, ce 31 de May 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.153\"><span class=\"i\">Adres (met andere hand):</span> A Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Conseiller de sa Maiest\u00e9 de Su\u00e8de et son Ambassadeur \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.186\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 23 Iuny.</p>\n<p lang=\"it\" n=\"p8\" r=\"1.129\"><span class=\"i\">In dorso:</span> 31 Mei 1638 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

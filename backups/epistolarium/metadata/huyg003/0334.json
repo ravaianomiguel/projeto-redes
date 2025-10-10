@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-09-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0334"
+            },
+            {
+                "score": "82%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "82%",
+                "title": "1629-01-13 (Groot, Hugo de - Bernegger, Matthias)",
+                "id": "groo001/1366"
+            },
+            {
+                "score": "81%",
+                "title": "1638-11-01 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3824"
+            },
+            {
+                "score": "81%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "81%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "81%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "81%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "81%",
+                "title": "1635-04-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2047"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "monsieur",
+            "elzevirium",
+            "literas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0334",
+        "extra": {},
+        "date": "1656-09-26",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0334",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.307\">Bartolinus. Inscriptio. Signum.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>. S.P.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.205\">Hesterna die literas ad <span class=\"upername\">Elzevirium</span> isthuc misi quibus inerat alia epistola mea ad\n<span class=\"rpername\" title=\"Aynscom, Fran\u00e7ois Xavier (1624-1660)\">Ainscomium</span> Jesuitam, quam typis ipsius excudi cupiebam. Postea vero intellexi in Germania abesse <span class=\"upername\">Elzevirium</span> nec nisi post 3 hebdomadas reversurum. Itaque te quaeso Vir Humanissime ut literas illas repetere velis meo nomine a domo <span class=\"upername\">Elzeviriana</span> quo allatas esse non dubito, atque ad me remittere. Et quoniam in mora periculum est, ne scilicet in Germaniam absenti... rogo ut quamprimum hanc curam suscipias, quam profecto invitus, sed necessario tibi impono cum alioqui ipsi mihi eo proficiscendum fuerit ubi nihil praeterea negotij habeo. Tu si quid invicem rerum tuarum hic curatum voles mihi mandare ne dubita. Vale.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.186\">Inscriptio literarum est: A Monsieur Monsieur <span class=\"upername\">J. Elsevier</span>. Sed et manum cognosces et sigillum. <span class=\"rpername\" title=\"Bartholin, Erasmus (1625-1698)\">Bartholinum</span> si nondum forte isthinc discessit, meis verbis plurimum salvere jubeto.</p>\n</div>\n"
+}

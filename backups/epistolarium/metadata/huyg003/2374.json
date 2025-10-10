@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "diamants",
+            "van",
+            "der",
+            "asseurement",
+            "soyent",
+            "faudra",
+            "prie",
+            "femme",
+            "haye"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-10-12 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2374"
+            },
+            {
+                "score": "76%",
+                "title": "1687-10-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2492"
+            },
+            {
+                "score": "73%",
+                "title": "1685-04-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2382a"
+            },
+            {
+                "score": "73%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "73%",
+                "title": "1687-10-13 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2494"
+            },
+            {
+                "score": "73%",
+                "title": "1684-10-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2373"
+            },
+            {
+                "score": "72%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "72%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "72%",
+                "title": "1685-08-15 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2393"
+            },
+            {
+                "score": "72%",
+                "title": "1690-11-01 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2631"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-10-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Soestdijk (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2374",
+        "language": "French"
+    },
+    "pid": "huyg003/2374",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Zoestdijck ce 12. d'Oct. 1684.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.560\">J'ay receu la vostre d'hier. Pour l'horloge de Mons.<span class=\"sup\">r</span> <span class=\"upername\">de Ginckel</span> quand il sera raccommod\u00e9 je vous prie de le faire porter chez <span class=\"upername\">van Heteren</span> le fils qui fait ses affaires \u00e0 la Haye et la fera tenir a Middachten.\nMa femme payera ce qu'il faudra a <span class=\"rpername\" title=\"Ceulen, Johannes van (fl. 1682)\">van Ceulen</span>. Cependant il faudra faire un peu sa lecon a Oosterwijc qui ne peut estre excus\u00e9 de friponnerie. Pour mes deux diamants a boutons je vous prie de les faire depescher. Il faut asseurement qu'ils soyent plats par le bas pour pouvoir estre enschass\u00e9s mais je vous prie de me les envoyer sans qu'ils le soyent pour voir un peu comment ils sont faits, leur eau et leur couleur.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.386\">J'envoye par cet ordinaire a <span class=\"rpername\" title=\"Aa, Pieter van der (1659-1733)\">Pieter van der Aa</span>, le Catalogue de <span class=\"upername\">van der Wall</span>.\nJ'y ay marqu\u00e9 l'Uranometrie de <span class=\"upername\">Bayerus</span> qui m'estoit eschapp\u00e9e auparavant. Vous en aurez l'usufruict quand il sera a moy. Pour avoir l'Almagestum de <span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolomee</span> j'ay fait achepter iii in fol<span class=\"sup\">o</span>. ou cet ouvrage asseurement se trouvera, et il semble que s'en est l\u00e0 la derniere impression. Quand j'ay veu Madame <span class=\"upername\">de St. Pol</span> elle avoit desja est\u00e9 vol\u00e9e et je croyois que vous auriez sceu cela de ma femme a qui je l'avois mand\u00e9.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.130\">Il me tardera de scavoir si <span class=\"upername\">Oyen</span> est guery de la bonne maniere. On m'a dit icy qu'il parloit d'aller en France pour changer d'air.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.235\">Il n'y a rien de nouveau icy l'on dit que Mr. le Prince sera a la Haye vers le 10<span class=\"sup\">me</span> de Nov. Adieu.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.478\">Pourquoy est ce que <span class=\"upername\">Schoonderhagen</span> ne peut rien faire de mes grands diamants?</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.310\">Mijn Heer\n<br/>Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Huygens</span>\n<br/>ten huyse van den Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuylichem</span>\n<br/>Haghe.</p>\n</div>\n"
+}

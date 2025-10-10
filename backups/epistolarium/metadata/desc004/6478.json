@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-06-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6478"
+            },
+            {
+                "score": "64%",
+                "title": "1644-11-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6450"
+            },
+            {
+                "score": "63%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "62%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "61%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "59%",
+                "title": "1645-04-10 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6470"
+            },
+            {
+                "score": "58%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "57%",
+                "title": "1646-11-09 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/7563"
+            },
+            {
+                "score": "54%",
+                "title": "1645-12-20 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6510"
+            },
+            {
+                "score": "54%",
+                "title": "1644-05-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6435"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "version"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/6478",
+        "extra": {
+            "alt_id": [
+                "AM6-240-478",
+                "AT381",
+                "EJB535"
+            ]
+        },
+        "date": "1645-06-01",
+        "language": "French"
+    },
+    "pid": "desc004/6478",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.247\">\u00abPour la quatri\u00e8me partie de cette version (version\nfran\u00e7aise des <span class=\"i\">Principes),</span> elle ne fut achev\u00e9e de plus de six\nmois apr\u00e8s <span class=\"i\">[en marge: Lettr. MS. \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> du 1<span class=\"sup\">er</span> Juin 1645].</span>\u00bb</p>\n</div>\n"
+}

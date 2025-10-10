@@ -1,0 +1,100 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "91%",
+                "title": "1653-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0164"
+            },
+            {
+                "score": "90%",
+                "title": "1678 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/LXVI"
+            },
+            {
+                "score": "89%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "88%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "88%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "86%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "85%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "85%",
+                "title": "1653-10-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0166"
+            },
+            {
+                "score": "84%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "84%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rectangulum",
+            "aequale",
+            "rectangulo",
+            "quadrato",
+            "dat\u00e2",
+            "absciss\u00e2",
+            "aequalis",
+            "punctum",
+            "rectangula",
+            "positione",
+            "bina",
+            "aequalia",
+            "dato",
+            "constructionem",
+            "angulo",
+            "perpendicularis",
+            "parallela",
+            "agatur",
+            "datam",
+            "igitur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0094",
+        "extra": {},
+        "date": "1651-06-30",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0094",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.082\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span>, Nobili ac rarae eruditionis Juveni-Viro, D. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.182\">Negligentiae me forte accusabis Praestantissime Domine, Juvenum Ornatissime, utpote qui tuis, 13 May ad me missis, longo hoc intermisso tempore, nihil adhuc responsi dederim. Sed excusabis spero, cum intelliges me meorum transmigratione plura seponere debuisse, quae velut deperdita penes me tamdiu latu\u00eare, donec mihi animus curis omnibus ac negotijs esset solutus. Quapropter postquam me studijs rursus accinxi, statim mihi in mentem venit, ut, quae de hoc loco, quem plane solidum ante credideram (quippe calculo deceptus) non satis distincte conceperam, ea accuratius examinare ac cum tuis conferre susciperem. Planum igitur illum esse vel nemini dubium videri poterit, qui tum Analysin vestram, tum demonstrationem hanc\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill81.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill81.gif\"/></div>\nmeam plan\u00e8 est percepturus, quam itaque h\u00ecc subiungam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.120\">Datis positione puncto <span class=\"math\">A</span>, et line\u00e2 <span class=\"math\">BD</span>, in eaque puncto <span class=\"math\">C</span>; invenire <span class=\"math\">E</span> punctum, unde si ducatur <span class=\"math\">EA</span> ad datum punctum <span class=\"math\">A</span>, et <span class=\"math\">ED</span> ad datam positione lineam <span class=\"math\">BD</span> in angulo <span class=\"math\">D</span>, aequali dato <span class=\"math\">AFB</span>, sit rectangulum sub absciss\u00e2 <span class=\"math\">DC</span> et ali\u00e2 dat\u00e2 <span class=\"math\">AG</span> aequale quadrato <span class=\"math\">AE</span>.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.084\"><span class=\"i\">Constructio</span>. Duct\u00e2 <span class=\"math\">AG</span> parallel \u00e2 <span class=\"math\">BD</span>, agatur ex <span class=\"math\">C</span> ipsi <span class=\"math\">AF</span> parallela <span class=\"math\">CI</span>, donec secetur ab <span class=\"math\">AG</span>, product\u00e2 in <span class=\"math\">I</span>, et inveniatur inter <span class=\"math\">IA</span>, <span class=\"math\">AG</span> media proportionalis <span class=\"math\">AL</span>. Deinde, descripto super <span class=\"math\">AG</span> per 33.3 circuli segmento <span class=\"math\">AHG</span>, quod capiat angulum <span class=\"math\">AHG</span> aequalem dato <span class=\"math\">AFB</span>, describatur ex ejus centro <span class=\"math\">K</span> circulus <span class=\"math\">MELP</span>, transiens per punctum <span class=\"math\">L</span>. Dico, si in ejus circumferenti\u00e2 utcunque sumatur punctum <span class=\"math\">E</span>,\net ab ipso ad datum punctum <span class=\"math\">A</span> agatur <span class=\"math\">EA</span>, et <span class=\"math\">ED</span> ad positione datam <span class=\"math\">DB</span> in angulo dato <span class=\"math\">D</span> seu <span class=\"math\">F</span>, hoc est, ipsi <span class=\"math\">AF</span> parallela, rectangulum sub absciss\u00e2 <span class=\"math\">CD</span> et dat\u00e2 <span class=\"math\">AG</span> aequari quadrato <span class=\"math\">AE</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.270\"><span class=\"i\">Demonstratio</span>. Producantur enim <span class=\"math\">FA</span>, <span class=\"math\">EA</span> ad circumferentiam in <span class=\"math\">M</span> et <span class=\"math\">P</span>, et <span class=\"math\">IG</span> ad rectam <span class=\"math\">ED</span> in <span class=\"math\">N</span>, demissaque ex <span class=\"math\">K</span> in <span class=\"math\">HA</span> perpendiculari <span class=\"math\">KO</span>, jungatur <span class=\"math\">HG</span>. Quoniam igitur triangulorum <span class=\"math\">AHG</span> et <span class=\"math\">ANE</span> anguli ad <span class=\"math\">H</span> et <span class=\"math\">N</span> aequales sunt, et angulus ad <span class=\"math\">A</span> utrique communis: erit etiam tertius ad <span class=\"math\">G</span> tertio ad <span class=\"math\">E</span> aequalis, et triangulum <span class=\"math\">AHG</span> simile triangulo <span class=\"math\">ANE</span>. Quare erit per 4. 6 ut <span class=\"math\">AH</span> ad <span class=\"math\">AG</span>, ita <span class=\"math\">NA</span> ad <span class=\"math\">AE</span>, ac proinde per 16. 6 rectangulum <span class=\"math\">EAH</span> aequale rectangulo <span class=\"math\">NAG</span>. Deinde quoniam <span class=\"math\">KO</span> perpendicularis est ad <span class=\"math\">HA</span>, erit per 3. 3. <span class=\"math\">HO</span> aequalis <span class=\"math\">OA</span>, ut et <span class=\"math\">EO</span> aequalis <span class=\"math\">OP</span>. Quibus ab invicem subductis, relinquitur <span class=\"math\">EH</span> aequalis <span class=\"math\">AP</span>. Similiter cum <span class=\"math\">KA</span> per constructionem perpendicularis sit ad <span class=\"math\">ML</span>, erit et <span class=\"math\">MA</span> per 3. 3. aequalis <span class=\"math\">AL</span>. Hinc, cum per 35. 3 rectangulum <span class=\"math\">EAP</span>, hoc est, <span class=\"math\">AEH</span> aequale sit rectangulo <span class=\"math\">MAL</span> siue quadrato <span class=\"math\">AL</span>, et quadratum quidem <span class=\"math\">AL</span> per constructionem et 17. 6 aequale sit rectangulo <span class=\"math\">IAG</span>; erit quoque rectangulum <span class=\"math\">AEH</span> aequale rectangulo <span class=\"math\">IAG</span>. Aequalia igitur sunt bina rectangula <span class=\"math\">EAH</span> et <span class=\"math\">AEH</span> binis rectangulis <span class=\"math\">NAG</span> et <span class=\"math\">IAG</span>. Sunt autem bina rectangula <span class=\"math\">EAH</span> et <span class=\"math\">AEH</span> per 2. 2 simul aequalia quadrato totius <span class=\"math\">AE</span>. Bina vero rectangula <span class=\"math\">NAG</span> et <span class=\"math\">IAG</span> per 1. 2 simul aequalia rectangulo sub tot\u00e2 <span class=\"math\">IN</span>, hoc est, absciss\u00e2 <span class=\"math\">CD</span> et dat\u00e2 <span class=\"math\">AG</span>. Aequale ergo est rectangulum subabsciss\u00e2 <span class=\"math\">CD</span> et dat\u00e2 <span class=\"math\">AG</span> quadrato ex <span class=\"math\">AE</span>. Quod erat faciendum.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.157\">E\u00e2dem ferm\u00e8 ratione reliqui casus ad hujus imitationem construi ac demonstrari possunt, sed haec Tibi ostendisse sufficiant. Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.709\">Tibi addictissimus</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span>.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Leydae Ultimo Junij 1651.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p10\" r=\"1.205\">A Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Huijgens</span>, ten huijse van Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlechem</span>, op t'plein\n<br/>in S'graven-hage.\n<br/>port</p>\n</div>\n"
+}

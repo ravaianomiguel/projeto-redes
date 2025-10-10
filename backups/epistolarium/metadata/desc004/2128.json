@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-12-20 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2128"
+            },
+            {
+                "score": "87%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "87%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2119"
+            },
+            {
+                "score": "85%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "85%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "85%",
+                "title": "1651-11-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0104"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0416"
+            },
+            {
+                "score": "84%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "84%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "84%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fromondi",
+            "conclusiones",
+            "objectiones",
+            "salis",
+            "responsione",
+            "principia",
+            "aequalia",
+            "tant\u00f9m",
+            "expecto",
+            "sensu",
+            "nonnihil",
+            "domini",
+            "omni"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Plempius, Vopiscus Fortunatus (1601-1671)",
+        "senderLoc": "?",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "desc004/2128",
+        "extra": {
+            "alt_id": [
+                "AM2-061-128",
+                "AT097",
+                "EJB142"
+            ]
+        },
+        "date": "1637-12-20",
+        "language": "Latin"
+    },
+    "pid": "desc004/2128",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.266\">Gaudeo meam ad Domini <span class=\"rpername\" title=\"Fromondus, Libertus (1587-1653)\">Fromondi</span> objectiones responsionem tandem ad vos pervenisse. Illum autem ex e\u00e2\njudicasse me nonnihil propter suum scriptum exacerbatum\nvel irritatum fuisse, admodum miror; non enim fui ullo\nmodo, nec puto mihi vel minimum verbum in ipsum excidisse, cui non simile aut durius prior in me dixisset; adeo ut,\nillum eo stilo delectari existimans, nonnihil co\u00ebgerim naturam meam, ab omni alioquin contentione alienam, ne si forte\nnimis molliter et languide ipsius impetum sustinerem, hic\nludus ei minus placeret; atque ut illi, qui latrunculis aut\nscachis certant, non ideo minus amici inter se esse solent, et\nipsa etiam ludendi peritia inter nonnullos sit amicitiae causa\n<span class=\"pageBreak\"/>\net vinculum, ita studui ejus benevolentiam me\u00e2 responsione\ndemereri.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.109\">Cur liber apud vos nondum vendatur, nescio; sed si\nBibliopolae vestri \u00e0 meo habere velint, illum libentissime\nmissurum certo scio.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.212\">Nullum autem satis maturum judicium expecto ab his,\nqui mutuatitio tant\u00f9m exemplari festinanter perlecto usi\nerunt; quae enim sunt versus finem cujusque Tractat\u00fbs, non\npoterunt intelligi, nisi omnia quae praecedunt memoriter\nteneantur; et probationes eorum quae initio proponuntur, \u00e0\nsequentibus omnibus dependent. Quippe non ea, quae in\nprimis capitibus propono de natur\u00e2 luminis, de figur\u00e2\nparticularum salis et aquae dulcis, et similibus, mea principia\nsunt, ut ipse videris objicere, sed potius sunt conclusiones, quae\nper sequentia omnia demonstrantur. Magnitudines autem,\nfigurae, situs et motus pro meo objecto <span class=\"i\">formali</span> (ut Philosophorum terminis utar), et res physicae, quas explico, pro\n<span class=\"i\">materiali</span> sumendae sunt. At principia sive praemissae, ex quibus\n<span class=\"pageBreak\"/>\nconclusiones istas deduco, sunt tant\u00f9m illa axiomata quibus\nGeometrarum demonstrationes nituntur: ut, <span class=\"i\">totum est\nmajus su\u00e2 parte; si ab aequalibus aequalia demas, reliqua erunt\naequalia etc.;</span> non tamen ab omni sensibili materi\u00e2 abstracta,\nut apud Geometras, sed variis experimentis sensu cognitis\natque indubitatis applicata: ut c\u00f9m ex eo quod particulae\nsalis sint oblongae et inflexiles, deduxi figuram quadratam\nejus micarum, et alia qu\u00e0m plurima, quae sensu manifesta\nsunt. Haec quidem per illud volui explicare ut effectus per\ncausam, nequaquam autem probare, quia jam erant satis\nnota; sed contra illud per haec <span class=\"i\">\u00e0 posteriori</span> demonstrare, ut\nmemini me in responsione ad XI objectionem Domini <span class=\"rpername\" title=\"Fromondus, Libertus (1587-1653)\">Fromondi</span> fuse scripsisse.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.172\">Laetabor si Jesuita ille, cui librum commendasti, aliquid\nscribat; nihil enim nisi valde excoctum ab hominibus illius\nSocietatis facile exibit, et quo fortiores objectiones propo<span class=\"pageBreak\"/>nentur, tanto gratiores mihi erunt. Ideoque etiam tuas <span class=\"i\">de\nmotu cordis</span> avide expecto. Et sum, etc.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">20 D\u00e9cembre 1637.</p>\n</div>\n</div>\n"
+}

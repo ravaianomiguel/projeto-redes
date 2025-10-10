@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "neuue",
+            "suiet",
+            "secret",
+            "embarquer",
+            "longitude",
+            "instrument",
+            "falloit",
+            "cru",
+            "aupres",
+            "voyage",
+            "retour",
+            "terre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-01-17 (Voye, de la - Huygens, Christiaan)",
+                "id": "huyg003/2002"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "78%",
+                "title": "1675-06-03 (Voye, de la - Huygens, Christiaan)",
+                "id": "huyg003/2033"
+            },
+            {
+                "score": "77%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "77%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "77%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            },
+            {
+                "score": "77%",
+                "title": "1666-05-24 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1540"
+            },
+            {
+                "score": "77%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "76%",
+                "title": "1662-03-08 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0989"
+            },
+            {
+                "score": "76%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-01-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Brest (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Voye, de la (1619-1684)",
+        "pid": "huyg003/2002",
+        "language": "French"
+    },
+    "pid": "huyg003/2002",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a brest du 17<span class=\"sup\">me</span> Janvier 1675.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.399\">La personne dont je vous auois ecrit et qui pretend auoir trouu\u00e9 le secret de la longitude a ensin obtenu aupres d'vn capitaine de s'embarquer et va faire preuue de son secret dans vn voyage de terre neuue et de lamerique il fait icy grand bruit et la chose passe quasi pour assur\u00e9e aupres de la plus part des marins qui ne connoissent la longitude que de nom, ce nest pas que monseigneur <span class=\"upername\">de Segnelay</span> m'a fait l'honneur de m'escrire quauparauant quil sembarquast il falloit voir, si la chose auoit quelque apparence de succes mais comme il se fuit de moy, qu'il ne veut communiquer ny declarer son secret a personne qu'a son retour et apres lauoir prouu\u00e9 autentiquement dans ce voyage jay cru qu'il falloit le laisser satisfaire puis qu'il en est si fort entest\u00e9 sans que j'y voye (autant que jen ay pu apprendre) grand fondement. Comme J'ay vn beaufrere fort intelligent dans la nauigation qui apres auoir couru la plus part des mers depuis quinse ans est reuenu depuis peu au logis et se doit embarquer sur vn escadre de vaisseaux que lon arme en ce port tant pour terre neuue que pour les costes j'ay cru que vous ne seri\u00e9s point fasch\u00e9 que je vous fisse derechef offre de mes seruices pour lepreuue de vostre inuention ne pouuant la mettre en meilleures mains ny d'vne personne plus intelligente me reseruant lobseruation du depart et celle de son retour, il y a pres d'vn mois que je l'instruis sur ce suiet et y continue touts les jours en cas que vous soy\u00e9s dans les mesmes sentiments. Si vous souhaites m'enuoyer vostre instrument et vne petite instruction sur son suiet je prendray tout le soin qui sera necessaire pour l'en instruire, desorte que jespere que vous en aur\u00e9s vne satissaction entiere. Si vostre instrument\nnestoit pas prest encores, je le ferois retarder icy en attendant de vos nouuelles sur ce suiet je vous prie de croire que je ny veux prendre autre Interest que celuy de vostre satisfaction de celle d'vn peu de ma curiosit\u00e9 et de l'enuie de vous faire voir que je suis auec bien du respect &c.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Voye, de la (1619-1684)\">De la Voye</span>.</p>\n</div>\n</div>\n"
+}

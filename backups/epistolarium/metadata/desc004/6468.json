@@ -1,0 +1,108 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6468"
+            },
+            {
+                "score": "87%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "86%",
+                "title": "1641-04-21 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4295"
+            },
+            {
+                "score": "85%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7561"
+            },
+            {
+                "score": "84%",
+                "title": "1644 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6455"
+            },
+            {
+                "score": "84%",
+                "title": "1640-06-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4245"
+            },
+            {
+                "score": "84%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            },
+            {
+                "score": "83%",
+                "title": "1642-11-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5360"
+            },
+            {
+                "score": "83%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Morin, Jean-Baptiste)",
+                "id": "desc004/3177"
+            },
+            {
+                "score": "83%",
+                "title": "1643-04-26 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5374"
+            },
+            {
+                "score": "82%",
+                "title": "1648-06/1648-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/8637"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "corps",
+            "mouvement",
+            "d\u00e9termination",
+            "moiti\u00e9",
+            "modes",
+            "mouvoir",
+            "r\u00e8gles",
+            "vitesse",
+            "compatibles",
+            "transf\u00e8re",
+            "motion",
+            "vite",
+            "incompatibles",
+            "change",
+            "changement",
+            "r\u00e9fl\u00e9chir",
+            "degr\u00e9s",
+            "id\u00e9e",
+            "dieux",
+            "cons\u00e9quent"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Clerselier, Claude (1614-1684)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/6468",
+        "extra": {
+            "alt_id": [
+                "AM6-211-468",
+                "AT371",
+                "EJB518"
+            ]
+        },
+        "date": "1645-02-17",
+        "language": "French"
+    },
+    "pid": "desc004/6468",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.487\">La raison qui me fait dire qu'un corps, qui est sans\nmouvement, ne saurait jamais \u00eatre m\u00fb par un autre plus\npetit que lui, de quelque vitesse que ce plus petit se puisse\nmouvoir, est que c'est une loi de la nature, qu'il faut que\nle corps, qui en meut un autre, ait plus de force \u00e0 le mouvoir, que l'autre n'en a pour r\u00e9sister. Mais ce plus ne peut\nd\u00e9pendre que de sa grandeur; car celui qui est sans mouvement, a autant de degr\u00e9s de r\u00e9sistance, que l'autre, qui\nse meut, en a de vitesse. Dont la raison est que, s'il est m\u00fb\npar un corps qui se meuve deux fois plus vite qu'un autre,\nil doit en recevoir deux fois autant de mouvement; mais il\nr\u00e9siste deux fois davantage \u00e0 ces deux fois autant de\nmouvement.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.438\">Par exemple, le corps <span class=\"math\">B</span> ne peut pousser le corps <span class=\"math\">C</span>, qu'il\n<div class=\"figure\"><img alt=\"[AT4-184a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-184a.gif\"/></div>\nne le fasse mouvoir aussi vite qu'il se mouvra soi-m\u00eame\napr\u00e8s l'avoir pouss\u00e9: \u00e0 savoir, si <span class=\"math\">B</span> est \u00e0 <span class=\"math\">C</span> comme 5 \u00e0 4,\nde 9 degr\u00e9s de mouvement, qui seront en <span class=\"math\">B</span>, il faut qu'il\nen transf\u00e8re 4 \u00e0 <span class=\"math\">C</span> pour le faire aller aussi vite que lui; ce\nqui lui est ais\u00e9, car il a la force de transf\u00e9rer jusques \u00e0 4 et\ndemi (c'est-\u00e0-dire la moiti\u00e9 de tout ce qu'il a), plut\u00f4t que\nde r\u00e9fl\u00e9chir son mouvement de l'autre c\u00f4t\u00e9. Mais si <span class=\"math\">B</span> est\n\u00e0 <span class=\"math\">C</span> comme 4 \u00e0 5, <span class=\"math\">B</span> ne peut mouvoir <span class=\"math\">C</span>, si de ses neuf degr\u00e9s\n<div class=\"figure\"><img alt=\"[AT4-185a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-185a.gif\"/></div>\nde mouvement il ne lui en transf\u00e8re 5, qui est plus de la\nmoiti\u00e9 de ce qu'il a, et par cons\u00e9quent \u00e0 quoi le corps <span class=\"math\">C</span>\nr\u00e9siste plus que <span class=\"math\">B</span> n'a de force pour agir: c'est pourquoi <span class=\"math\">B</span> se\n<span class=\"pageBreak\"/>\ndoit r\u00e9fl\u00e9chir de l'autre c\u00f4t\u00e9, plut\u00f4t que de mouvoir <span class=\"math\">C</span>. Et,\nsans cela, jamais aucun corps ne serait r\u00e9fl\u00e9chi par la rencontre d'un autre.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.435\">Au reste, je suis bien aise de ce que la premi\u00e8re et la\nprincipale difficult\u00e9 que vous avez trouv\u00e9e en mes <span class=\"i\">Principes,</span>\nest touchant les r\u00e8gles suivant lesquelles se change le mouvement des corps qui se rencontrent; car je juge de l\u00e0 que\nvous n'en avez point trouv\u00e9 en ce qui les pr\u00e9c\u00e8de, et que\nvous n'en trouverez pas aussi beaucoup au reste, ni en ces\nr\u00e8gles non plus, lorsque\nvous aurez pris garde\nqu'elles ne d\u00e9pendent\nque d'un seul principe,\nqui est que, <span class=\"i\">lorsque deux\ncorps se rencontrent, qui\nont en eux des modes\nincompatibles, il se doit\nv\u00e9ritablement faire quelque changement en ces\nmodes, pour les rendre\ncompatibles, mais que ce changement est toujours le moindre\nqui puisse \u00eatre, c'est \u00e0 dire que, si, certaine quantit\u00e9 de ces\nmodes \u00e9tant chang\u00e9e, ils peuvent devenir compatibles, il ne s'en\nchangera point une plus grande quantit\u00e9.</span> Et il faut consid\u00e9rer\ndans le mouvement deux divers modes: l'un est la motion\nseule ou la vitesse, et l'autre est la d\u00e9termination de cette\nmotion vers certain c\u00f4t\u00e9, lesquels deux modes se changent\naussi difficilement l'un que l'autre.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.372\">Ainsi donc, pour entendre les quatre, cinq et sixi\u00e8me\nr\u00e8gles, o\u00f9 le mouvement du corps <span class=\"math\">B</span> et le repos du corps <span class=\"math\">C</span>\nsont incompatibles, il faut prendre garde qu'ils peuvent\ndevenir compatibles en deux fa\u00e7ons, \u00e0 savoir, <span class=\"i\">si <span class=\"math\"><span class=\"i\">B</span></span> change\ntoute la d\u00e9termination de son mouvement, ou bien s'il change\nle repos du corps <span class=\"math\"><span class=\"i\">C</span></span>, en lui transf\u00e9rant telle partie de son\nmouvement qu'il le puisse chasser devant soi, aussi vite qu'il\nira lui-m\u00eame.</span> Et je n'ai dit autre chose, en ces trois r\u00e8gles,\n<span class=\"pageBreak\"/>\nsinon que, lorsque <span class=\"math\">C</span> est plus grand que <span class=\"math\">B</span>, c'est la premi\u00e8re\nde ces deux fa\u00e7ons qui a lieu; et quand il est plus petit,\nque c'est la seconde; et enfin, quand ils sont \u00e9gaux, que\nce changement se fait moiti\u00e9 par l'une et moiti\u00e9 par l'autre.\nCar lorsque <span class=\"math\">C</span> est le plus grand, <span class=\"math\">B</span> ne peut le pousser devant\nsoi, si ce n'est qu'il lui transf\u00e8re plus de la moiti\u00e9 de sa\nvitesse, et ensemble plus de la moiti\u00e9 de sa d\u00e9termination\n\u00e0 aller de la main droite vers la gauche, d'autant que cette\nd\u00e9termination est jointe \u00e0 sa vitesse; au lieu que, se r\u00e9fl\u00e9chissant sans mouvoir le corps <span class=\"math\">C</span>, il change seulement toute\nsa d\u00e9termination, ce qui est un moindre changement que\ncelui qui se ferait de plus de la moiti\u00e9 de cette m\u00eame d\u00e9termination, et de plus de la moiti\u00e9 de la vitesse. Au contraire,\nsi <span class=\"math\">C</span> est moindre que <span class=\"math\">B</span>, il doit \u00eatre pouss\u00e9 par lui; car alors\n<span class=\"math\">B</span> lui donne moins que la moiti\u00e9 de sa vitesse, et moins que\nla moiti\u00e9 de la d\u00e9termination qui lui est jointe, ce qui fait\nmoins que toute cette d\u00e9termination, laquelle il devrait\nchanger, s'il r\u00e9fl\u00e9chissait.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.380\">Et ceci ne r\u00e9pugne point \u00e0 l'exp\u00e9rience; car, dans ces\nr\u00e8gles, par un corps qui est sans mouvement, j'entends un\ncorps qui n'est point en action pour s\u00e9parer sa superficie\nde celles des autres corps qui l'environnent, et, par cons\u00e9quent, qui fait partie d'un autre corps dur qui est plus\ngrand. Car j'ai dit ailleurs que, lorsque les superficies de\ndeux corps se s\u00e9parent, tout ce qu'il y a de positif, en la\nnature du mouvement, se trouve aussi bien en celui qu'on\ndit vulgairement ne se point mouvoir, qu'en celui qu'on\ndit se mouvoir; et j'ai expliqu\u00e9, par apr\u00e8s, pourquoi\nun corps, suspendu en l'air, peut \u00eatre m\u00fb par la moindre\nforce.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.599\">Mais il faut pourtant ici que je vous avoue que ces\nr\u00e8gles ne sont pas sans difficult\u00e9; et je t\u00e2cherais de les\n\u00e9claircir davantage, si j'en \u00e9tais maintenant capable; mais\npource que j'ai l'esprit occup\u00e9 par d'autres pens\u00e9es, j'atten<span class=\"pageBreak\"/>drai, s'il vous pla\u00eet, \u00e0 une autre fois, \u00e0 vous en mander\nplus au long mon opinion.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.350\">Je vous ai bien de l'obligation des victoires que vous\ngagnez pour moi aux occasions, et votre solution de l'argument que <span class=\"i\">Pagani habuerunt ideam plurium Deorum, etc.,</span>\nest tr\u00e8s vraie. Car, encore que l'id\u00e9e de Dieu <span class=\"i\">soit tellement\nempreinte en l'esprit humain,</span> qu'il n'y ait personne qui n'ait\nen soi la facult\u00e9 de le conna\u00eetre, cela n'emp\u00eache pas que\nplusieurs personnes n'aient pu passer toute leur vie, sans\njamais se repr\u00e9senter distinctement cette id\u00e9e. Et, en effet,\nceux qui la pensent avoir de plusieurs dieux, ne l'ont du\ntout point; car il implique contradiction d'en concevoir\nplusieurs souverainement parfaits, comme vous avez tr\u00e8s\nbien remarqu\u00e9; et quand les Anciens nommaient plusieurs\ndieux, ils n'entendaient pas plusieurs tout puissants, mais\nseulement plusieurs fort puissants, au dessus desquels ils\nimaginaient un seul Jupiter comme souverain, et auquel\nseul, par cons\u00e9quent, ils appliquaient l'id\u00e9e du vrai Dieu,\nqui se pr\u00e9sentait confus\u00e9ment \u00e0 eux. Je suis, etc.</p>\n</div>\n"
+}

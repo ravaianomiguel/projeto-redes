@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "connoistre",
+            "journal"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/LXIV"
+            },
+            {
+                "score": "80%",
+                "title": "1678 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/LXV"
+            },
+            {
+                "score": "79%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "79%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "79%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "79%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "79%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            },
+            {
+                "score": "79%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "78%",
+                "title": "1673-02-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1922"
+            },
+            {
+                "score": "78%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "pid": "huyg003/LXIV",
+        "language": "French"
+    },
+    "pid": "huyg003/LXIV",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.581\">Quand uous ne uous seriez pas donn\u00e9 la peine de uenir ni de m'escrire Monsieur je n'aurais pas manqu\u00e9 de uous faire uoir toutes choses, s'il uous a dit la maniere dont ie repondis \u00e0 celuy qui me l'a present\u00e9, et comme je luy dis que je m'en remettois a tout ce que uous uoudriez uous aurez p\u00fb connoistre Monsieur, que ie ne negligeray iamais les occasions de uous faire connoistre que je suis auec beaucoup d'attachement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.385\">Votre tres humble seruiteur\n<br/><span class=\"rpername\" title=\"Roque, Jean-Paul de la (fl. 1678-1685)\">De la Roque</span></p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.533\">J'ay differ\u00e9 \u00e0 uous enuoyer un Journal parce que ie uoulois uous l'aller porter moy m\u00eame. au reste M<span class=\"sup\">r</span>. il y a quelques personnes qui sont apres a suppeter l'affaire du <span class=\"upername\">P. Lana</span> pour uoler en l'air. croiriez uous que ce fust une chose de Journal.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulechem</span>.</p>\n</div>\n"
+}

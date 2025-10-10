@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02-13 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/2948"
+            },
+            {
+                "score": "78%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "77%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "77%",
+                "title": "1612-04-23 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0235"
+            },
+            {
+                "score": "77%",
+                "title": "1630-12-15 (Groot, Hugo de - Episcopius, Simon)",
+                "id": "groo001/1565"
+            },
+            {
+                "score": "77%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            },
+            {
+                "score": "77%",
+                "title": "1628-11-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1342"
+            },
+            {
+                "score": "77%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "77%",
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "barl001/0111"
+            },
+            {
+                "score": "77%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "caussam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Barlaeus, Caspar (1584-1648)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "huyg001/2948",
+        "extra": {},
+        "date": "1642-02-13",
+        "language": "Latin"
+    },
+    "pid": "huyg001/2948",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.136\">Pertinaci silentio finem imponere cur hactenus distulerim, uno verbo caussam habe, vel, si mavis, duobus versibus:</p>\n<div class=\"poem\" lang=\"la\">\n<span class=\"i\">Non placuit praestolanti prius esse molesto,</span><br/>\n<span class=\"i\">Quam calamo posset pondus inesse meo</span>.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.320\">Qui eventus tandem cum inciderit in discessum amicissimi <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortij</span>, qui quid Hagae privatim publiceque rerum geratur, quo animo in <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Barlaeum</span> veteres amici simus, quam illi pro ducentis quadragintos quadragies quater annumeratos velimus, coram et diserte enarraturus est. Novam hanc et speciosissimam silendi caussam nactus videor, cui indormire certum est, donec ad Yae ripam in Muydano conveniamus, et profus\u00e2 garrulitate, si quid pauciloquio peccatum est, abunde compensemus .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Id. Febr. 1642.</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.220\">In Vitaulio quid heri actum sit, convivio villae inaugurali, <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortio</span> obiter exposui; summam rei ex edicto, quod ostendet, plane sine risu non capies. Muydam quoque nonnull\u00e2 manu epigrammatum varij argumenti instructus veniam.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-12-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0169"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "84%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "84%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "84%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "84%",
+                "title": "1651-10-06 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0096"
+            },
+            {
+                "score": "83%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "83%",
+                "title": "1651-12-28 (Huygens, Christiaan - Golius, Jacobus)",
+                "id": "huyg003/0107"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "clarissimi",
+            "alijs",
+            "parum",
+            "suam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0170"
+        ],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0169",
+        "extra": {},
+        "date": "1653-12-13",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0169",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> Clarissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.201\">Acceptis tuis, 10 Dec. ad me datis, gratijsque pro ijs redditis, nolui deficere promissis: nimirum, ut Te participem facerem eorum, quae Nobilissimus <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesius</span> et Ornatissimus <span class=\"rpername\" title=\"Bartholin, Erasmus (1625-1698)\">Bartholinus</span> dignati sunt ad me perscribere, singuli suam de Circuli Quadratur\u00e2 Clarissimi <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorij \u00e0 Sancto Vincentio</span> proferentes sententiam, prout eandem priori examinandam magnopere commendassem. Quocirca \u00e0 Te praecor, ne haec alijs communicatum iri sinas, siquidem alter ingenu\u00e8 mentem suam et coram amico exponit, quae si alijs communicata fuerint, pacem non parum dubio procul turbarent, (cum veritas odium pariat); et alter omnino \u00e0 me petierit, ut, quae ille ex literis Clarissimi Domini <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">De Beaune</span> piae memoriae excerpserat, penes me reservare vellem, nec ulli alteri ostendere. Quae tamen, ut ut mihi iniuncta, ut laterent Te, non committendum\nduxi, sed ut in veritatis defensionem, quam tibi defendendam suscepisti, usui forte esse possent. Si Guldino meo, alijsque quae commodavi Tibi, utaris parum, quaeso Ducquio committere velis, quem paucos intra dies hic exspecto, qui facil\u00e8 illa apportabit. Caeterum rogo ut me credas</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.775\">Tibi addictissimum <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Leijdae 13 Decembr. 1653.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.073\">Nobilissimo atque Clarissimo Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>, amico integerrimo.\n<br/>Hagae\n<br/>per amicum.</p>\n</div>\n"
+}

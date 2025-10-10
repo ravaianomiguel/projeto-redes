@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-01-05 (Descartes, Ren\u00e9 - Foreest, Jan van)",
+                "id": "desc004/7574"
+            },
+            {
+                "score": "81%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "81%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "80%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "80%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "80%",
+                "title": "1647-05-24 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/7596"
+            },
+            {
+                "score": "80%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "79%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            },
+            {
+                "score": "79%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "id": "desc004/8678"
+            },
+            {
+                "score": "79%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Fl\u00e9celles, Nicolas de)",
+                "id": "desc004/8702"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "voisin",
+            "d\u00e9sire",
+            "biens",
+            "prier",
+            "\u00e9crire",
+            "amis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Foreest, Jan van (1586-1651)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/7574",
+        "extra": {
+            "alt_id": [
+                "AM7-246-574",
+                "AT466",
+                "EJB629"
+            ]
+        },
+        "date": "1647-01-05",
+        "language": "French"
+    },
+    "pid": "desc004/7574",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.462\">C'est la femme de l'h\u00f4te notre voisin, maintenant fugitif\n\u00e0 cause du malheur qu'il a eu, qui d\u00e9sire que je vous \u00e9crive,\nafin de vous prier d'interc\u00e9der pour elle envers quelquesuns des M.<span class=\"sup\">rs</span> de la Chambre de Comptes de vos amis, \u00e0 ce\nqu'ils la traitent favorablement au regard de la confiscation des biens de son mari. Et encore que je sache tr\u00e8s bien\nque vous avez tant de charit\u00e9 et de bonne volont\u00e9 pour tous\nles habitants de ce quartier, que ce que je puis \u00e9crire ne la\ndoit en rien augmenter, et que j'aurais mauvaise gr\u00e2ce,\n\u00e9tant ici nouveau venu, de vous dire les qualit\u00e9s d'un homme\nque vous connaissez mieux que moi, ou de vouloir vous\ninformer de la valeur de ses biens, lesquels on dit \u00eatre moins\nque rien, pour ce qu'il a d\u00e9j\u00e0 employ\u00e9 tout le sien, et m\u00eame\ncelui de ses amis, en faux frais pour t\u00e2cher d'obtenir pardon:\ntoutefois, \u00e0 cause qu'on ne craint pas d'\u00eatre oblig\u00e9 \u00e0 ceux\nqu'on d\u00e9sire servir, je n'ai pas voulu refuser d'\u00e9crire ceci,\npour vous t\u00e9moigner que je prendrai part \u00e0 l'obligation que\nce pauvre voisin vous aura de ce que vous ferez en sa faveur.\nEt m\u00eame j'ai \u00e9t\u00e9 bien aise d'avoir cette occasion, pour vous\n<span class=\"pageBreak\"/>\nprier de me continuer l'honneur de votre amiti\u00e9 et de me croire</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant\n<br/>serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.431\">D'Egmond, le 5 Janv. 1647.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.155\"><span class=\"i\">Adresse:</span>\n<br/>Aen Myn Heer\n<br/>Myn Heer <span class=\"rpername\" title=\"Foreest, Jan van (1586-1651)\">Van Forest</span>\n<br/>Raedsheer Inden Hooghen Raed, etc.\n<br/>In s'Graven Haghe.</p>\n</div>\n"
+}

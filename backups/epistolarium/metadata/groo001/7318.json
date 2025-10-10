@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-18 (Groot, Hugo de - Vossius, Isa\u00e4c)",
+                "id": "groo001/7318"
+            },
+            {
+                "score": "84%",
+                "title": "1644-11-12 (Groot, Hugo de - Vossius, Isa\u00e4c)",
+                "id": "groo001/7137"
+            },
+            {
+                "score": "83%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "83%",
+                "title": "1642-04-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5684"
+            },
+            {
+                "score": "83%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "83%",
+                "title": "1643-02-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6086"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5656"
+            },
+            {
+                "score": "83%",
+                "title": "1643-01-24 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6049"
+            },
+            {
+                "score": "83%",
+                "title": "1625-08-01 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0998"
+            },
+            {
+                "score": "83%",
+                "title": "1642-07-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5775"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "martialem",
+            "videre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Isa\u00e4c (1618-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/7318",
+        "extra": {},
+        "date": "1645-02-18",
+        "language": "Latin"
+    },
+    "pid": "groo001/7318",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.131\">Et pro literis et pro historia de <span class=\"rpername\" title=\"Lucaris, Cyrillus (1572-1638)\">Cyrillo</span> gratias ago. Anthologiam nostram et Claritati vestrae et <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavio</span> commendo. Properat ad calcem aetas mea, propero et ego videre\npublici iuris fieri quae per omnem vitam didici, nec in periculo relinquere mali eius quod Picherelli et aliorum scriptis evenisse doleo. Velim a Claritate vestra edi <span class=\"upername\">Ignatium</span>, deinde inscriptiones, postremo\n<span class=\"upername\">Martialem</span>, pro cuius editione priores illae editiones erunt deprecatrices. At certe Batavi vestri aut <span class=\"upername\">Martialem</span> legere debent, aut sibi temperare a scribendis epigrammatibus. <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasii</span> et de Militia, et quae scribet\nposthac edita videre gaudebimus: \u03bf\u1f50 \u03bc\u1f73\u03bc\u03c8\u03b5\u03c4\u03b1\u03b9 \u03c4\u1ff3\u0302 \u039a\u03c1\u03bf\u1f77[\u03c3]\u1ff3. At quid <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsius</span>? <span class=\"upername\">Fortius</span> silentio se vindicabit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.064\">Vale, vir eruditissime,\n<br/>Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">[Lutetiae,] XVIII Februarii 1645,</p>\n</div>\n<p lang=\"it\" n=\"p5\" r=\"1.070\">Parthenius, iste nuper patriarcha Constantinopolitanus, ab altero Parthenio Adrianopolitano precario, deinde vi ereptus est ecclesiae dolenti.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.385\"><span class=\"i\">Bovenaan de copie te Leiden:</span> <span class=\"upername\">Grotii</span> ad <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Is. Vossium</span>.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.301\"><span class=\"i\">Bovenaan de copie te Rotterdam:</span> <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Isaaco Vossio</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Isaaco Vossio</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-01-13 (Maubus, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/4245"
+            },
+            {
+                "score": "42%",
+                "title": "1635-07-12 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/2180"
+            },
+            {
+                "score": "33%",
+                "title": "1637-10-12 (Foreest, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/1741"
+            },
+            {
+                "score": "33%",
+                "title": "1638 (Maubus, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/1788"
+            },
+            {
+                "score": "32%",
+                "title": "1642-10-20 (Spiring Silvercrona, Petter - Groot, Hugo de)",
+                "id": "groo001/5927"
+            },
+            {
+                "score": "32%",
+                "title": "1645-07 (Maubus, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/4028"
+            },
+            {
+                "score": "31%",
+                "title": "1636-01-26 (Nassau-Siegen, Christina van - Huygens, Constantijn)",
+                "id": "huyg001/1345"
+            },
+            {
+                "score": "30%",
+                "title": "1638-02-06 (Bergh, P. van den - Huygens, Constantijn)",
+                "id": "huyg001/1799"
+            },
+            {
+                "score": "29%",
+                "title": "1631-05-01 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1631"
+            },
+            {
+                "score": "29%",
+                "title": "1671-09-14 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1843"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Maubus, Anna van (fl. 1638-1686)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4245",
+        "extra": {},
+        "date": "1646-01-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4245",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.363\">Hierbij gaat eene declaratie voor de \u2018verschoten penningen\u2019 voor \u2018den huijse ende Casteele van Breda\u2019.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Bredae, 13 Januarij 1646.</p>\n</div>\n</div>\n"
+}

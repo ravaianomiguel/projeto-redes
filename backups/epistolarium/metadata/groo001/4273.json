@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08 (? - Groot, Hugo de)",
+                "id": "groo001/4273"
+            },
+            {
+                "score": "86%",
+                "title": "1638-01-30 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3436"
+            },
+            {
+                "score": "86%",
+                "title": "1637-04-10 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3022"
+            },
+            {
+                "score": "85%",
+                "title": "1638-03-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3483"
+            },
+            {
+                "score": "85%",
+                "title": "1640-01-28 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4491"
+            },
+            {
+                "score": "85%",
+                "title": "1643-05-16 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6219"
+            },
+            {
+                "score": "85%",
+                "title": "1640-12-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4971"
+            },
+            {
+                "score": "85%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "85%",
+                "title": "1639-01-22 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3941"
+            },
+            {
+                "score": "85%",
+                "title": "1641-03-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5101"
+            },
+            {
+                "score": "85%",
+                "title": "1637-05-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3098"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "credo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/4273-01"
+        ],
+        "sender": "?",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4273",
+        "extra": {},
+        "date": "1639-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/4273",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.019\">Illustrissime et excellentissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.329\">En hic habes <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">Bernardi ducis</span> epitaphium Gallicum auctore Chapelenio a te nudius tertius concupitum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.229\">Credo inducias Italicas a rege firmatas iri. <span class=\"rpername\" title=\"Nogaret de La Valette, Louis de (1593-1639)\">Valeta cardinalis</span> scripsit utrosque exercitus necessitate omniumque rerum penuria ad id coactos fuisse, cum etiam Casale convenienti praesidio commeatuque destitutum summo in periculo versaretur. Imperavit Longuevillano duci rex, uti ad exercitum Weimariensem contenderet iis rebus finem impositurus, quas jam Choisius et <span class=\"rpername\" title=\"Pr\u00e9vost, Paul Le (1607-1679)\">Oisonus</span> illud pro suae Maj.<span class=\"sup\">tis</span> commodo agere ceperunt. Haec est mandati mens.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.262\">Credo regem jam esse Divioni. Novissimus ex aula veniens <span class=\"upername\">Folenius</span> refert em.<span class=\"sup\">mum</span> cardinalem nunquam melius valuisse, quicquid contra blaterent ii, qui mortem ipsius concupiscunt.</p>\n</div>\n"
+}

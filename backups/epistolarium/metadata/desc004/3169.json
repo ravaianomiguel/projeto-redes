@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-08-01 (Mersenne, Marin - Descartes, Ren\u00e9)",
+                "id": "desc004/3169"
+            },
+            {
+                "score": "71%",
+                "title": "1641-03-31 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4294"
+            },
+            {
+                "score": "71%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4271"
+            },
+            {
+                "score": "71%",
+                "title": "1645-06 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6479"
+            },
+            {
+                "score": "71%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            },
+            {
+                "score": "71%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "71%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "70%",
+                "title": "1640-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4279"
+            },
+            {
+                "score": "70%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "70%",
+                "title": "1638-03-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2146"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "morin",
+            "style",
+            "savez",
+            "assure",
+            "r\u00e9ponse",
+            "philosophie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Santpoort (nl)]",
+        "pid": "desc004/3169",
+        "extra": {
+            "alt_id": [
+                "AM3-006-169",
+                "AT134",
+                "EJB184"
+            ]
+        },
+        "date": "1638-08-01",
+        "language": "French"
+    },
+    "pid": "desc004/3169",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.630\">Vous nous avez tellement consol\u00e9s et enrichis des excellentes r\u00e9ponses que vous nous avez faites \u00e0 M. <span class=\"rpername\" title=\"Morin, Jean-Baptiste (1583-1656)\">Morin</span> et \u00e0\nmoi, que je vous assure qu'au lieu de trente-huit sols de\nport qu'on a mis sur le paquet, voyant ce qu'il contenait,\nj'en eusse volontiers donn\u00e9 trente-huit \u00e9cus. Nous avons lu la\nr\u00e9ponse ensemble: et M. <span class=\"rpername\" title=\"Morin, Jean-Baptiste (1583-1656)\">Morin</span> a trouv\u00e9 v\u00f4tre style si\nbeau, que je vous conseille de ne le changer jamais. Car\nvos similitudes et vos raret\u00e9s satisfont plus que tout ce que\nproduisent les autres... Vous avez, au reste, fait un grand\ncoup dans la r\u00e9ponse \u00e0 M. <span class=\"rpername\" title=\"Morin, Jean-Baptiste (1583-1656)\">Morin</span> de montrer que vous ne\nm\u00e9prisez pas, ou du moins que vous n'ignorez pas la Philosophie d'<span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristote</span>.\nC'est ce qui a contribu\u00e9 \u00e0 augmenter l'estime que M. <span class=\"rpername\" title=\"Morin, Jean-Baptiste (1583-1656)\">Morin</span> t\u00e9moigne avoir pour vous.\nC'est aussi ce dont j'assure toujours ceux qui, tromp\u00e9s par la nettet\u00e9 et la\nfacilit\u00e9 de votre style, que vous savez rabaisser pour le\nrendre intelligible au vulgaire, croient que vous n'entendez\npoint la Philosophie scholastique: mais je leur fais conna\u00eetre\nque vous la savez aussi bien que les ma\u00eetres qui l'enseignent,\net qui paraissent les plus enfl\u00e9s de leur habilet\u00e9.</p>\n</div>\n"
+}

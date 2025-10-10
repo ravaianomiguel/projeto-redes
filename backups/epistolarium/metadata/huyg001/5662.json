@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "vegelin",
+            "graaf"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-07 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/5662"
+            },
+            {
+                "score": "73%",
+                "title": "1641-12-30 (Wetzel, Johann Burchard - Huygens, Constantijn)",
+                "id": "huyg001/2926"
+            },
+            {
+                "score": "73%",
+                "title": "1622-04-08 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0738"
+            },
+            {
+                "score": "73%",
+                "title": "1635-07-16 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2183"
+            },
+            {
+                "score": "72%",
+                "title": "1636-12-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2869"
+            },
+            {
+                "score": "72%",
+                "title": "1631-12-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1706"
+            },
+            {
+                "score": "72%",
+                "title": "1636-04-23 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2564"
+            },
+            {
+                "score": "72%",
+                "title": "1626-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1100"
+            },
+            {
+                "score": "71%",
+                "title": "1627-12-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1207"
+            },
+            {
+                "score": "71%",
+                "title": "1631-02-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1588"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5662",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5662",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.295\">Ik heb <span class=\"rpername\" title=\"Vegelin van Claerbergen, Philip Ernst (1613-1693)\">Vegelin</span> gesproken, den secretaris van <span class=\"rpername\" title=\"Nassau-Dietz, Willem Frederik van (1613-1664)\">graaf Willem Frederik</span>, en hij heeft mij beloofd met zijn meester over de zaak te spreken.\nMaar hij raadt aan, zelf ook den graaf te bezoeken; de beste tijd is dadelijk na de volgende vergadering.\nEn dan moet <span class=\"upername\">Bootsma</span> gezocht worden.\n<span class=\"rpername\" title=\"Vegelin van Claerbergen, Philip Ernst (1613-1693)\">Vegelin</span> gaat met <span class=\"rpername\" title=\"Haren, Willem van (1626-1708)\">van Haren</span> morgen naar Amsterdam.</p>\n<div class=\"closer\">\n<p n=\"p2\">CI\u0186I\u0186CLX. VII Novembr.</p>\n</div>\n</div>\n"
+}

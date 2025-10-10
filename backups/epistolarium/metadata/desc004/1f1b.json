@@ -1,0 +1,90 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1b"
+            },
+            {
+                "score": "79%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1a"
+            },
+            {
+                "score": "71%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "70%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "70%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "70%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1c"
+            },
+            {
+                "score": "69%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "69%",
+                "title": "1655-06-23 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0225"
+            },
+            {
+                "score": "69%",
+                "title": "1637-12-20 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2128"
+            },
+            {
+                "score": "69%",
+                "title": "1667-11-19 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1610"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "centum",
+            "libras",
+            "elevare",
+            "libram",
+            "librae",
+            "qu\u00e0m",
+            "h\u00eec"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f1b",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-399-f1b",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f1b",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.262\">Vectis ratio facillime demonstrari potest ex meo principio. Sit enim <span class=\"math\">AB</span> centum, <span class=\"math\">BD</span> item centum, et <span class=\"math\">BC</span>\nunum, erit quoque arcus <span class=\"math\">AG</span>, vel <span class=\"math\">DE</span>, centuplum arc\u00fbs\n<div class=\"figure\"><img alt=\"[AT4-694a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-694a.gif\"/></div>\n<span class=\"math\">CF</span>: eadem itaque vis unius librae in <span class=\"math\">A</span>, quae, dum descendit\nab <span class=\"math\">A</span> ad <span class=\"math\">G</span>, potest elevare unam libram, aut tantillo minus,\n\u00e0 <span class=\"math\">D</span> ad <span class=\"math\">E</span>, potest etiam elevare centum libras \u00e0 <span class=\"math\">C</span> ad <span class=\"math\">F</span>;\nquia nempe non major vis requiritur ad elevandas centum\nlibras ad unam partem spatii, ut <span class=\"math\">CF</span>, qu\u00e0m ad elevandam\n<span class=\"pageBreak\"/>\nunam libram ad centum partes, quales sunt in arcu <span class=\"math\">DE</span>.\nNeque h\u00eec celeritatis consideratio ullum habet locum, ut\njam ante monueram; et si <span class=\"math\">AB</span> longa est digitos centum, <span class=\"math\">BC</span>\ndigitum modo unum, non requiruntur duae librae in <span class=\"math\">A</span> ad\nattollendas centum libras in <span class=\"math\">C</span>, sed una tant\u00f9m et paulo\nplus, si respiciamus ad celeritatem, quia motus in <span class=\"math\">A</span> celerior\nest qu\u00e0m in <span class=\"math\">C</span>; quod tamen subtilioris est considerationis\nqu\u00e0m ut opus sit h\u00eec addi.</p>\n</div>\n"
+}

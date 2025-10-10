@@ -1,0 +1,81 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Fabry de Peiresc, Nicolas-Claude (1580-1637)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/3089",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Aix-en-Provence (fr)]",
+        "extra": {},
+        "date": "1637-05-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/3089",
+    "keywords": {
+        "words": [
+            "fragmenta",
+            "saeculi",
+            "epistola",
+            "novum",
+            "librum",
+            "alia"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-05-22 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "100%",
+                "id": "groo001/3089"
+            },
+            {
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/6375"
+            },
+            {
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "score": "89%",
+                "id": "groo001/3135"
+            },
+            {
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/1189"
+            },
+            {
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "88%",
+                "id": "groo001/4301"
+            },
+            {
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "88%",
+                "id": "groo001/3016"
+            },
+            {
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "score": "88%",
+                "id": "groo001/3781"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "88%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "score": "88%",
+                "id": "groo001/4367"
+            },
+            {
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "88%",
+                "id": "groo001/0552"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.018\">Nobilissime Amplissimeque Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.278\">Non novum est, quod facis, cum de me melius, quam res fert, existimas. Si ea mihi esset, quam vellem, facultas, non deesset unquam mea opera adjuvandis iis, qui ad tuam tutelam pertinent, id est, viris litteratis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.213\"><span class=\"rpername\" title=\"Holstein, Lucas (1596-1661)\">Holsteinius</span> quoque eodem quo tu morbo laborans mea in majus extulit. Dixeram ei collegisse me fragmenta christianorum primi secundique saeculi diligenter. In iis erant et illa ex Epistola <span class=\"upername\">Clementis</span>, quae nunc publici est juris, et alia ex Barnabae Epistola, quam nunc nactus sum prope totam; dixeramque ei, quod et tibi dictum volo, magno me ardere desiderio habendi e Graecia Pastorem Hermae adeo praedicatum jam ab <span class=\"upername\">Irenaei</span> temporibus librum; fragmenta ejus, quae sunt apud Graecos cum ea, quam latinam habemus, versione non male congruere video. Sed ex ipsis Graecis ejus saeculi locutionibus multa daretur observare usui futura.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.030\">Illa ex Enocho non verti; et nunc Gothicis detineor.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.330\">De <span class=\"upername\">Iosephi</span> ea parte, quae legis praecepta continet, interpretanda notis additis cogitavi sane, sed eam cogitationem partim operum alia partim itinera, quibus jactatus sum, interscidere. Nunc cum id susceperit <span class=\"rpername\" title=\"Petit, Samuel (1594-1643)\">Petitius</span>, magnae vir diligentiae et linguarum sciens, multum eo nomine gaudeo paratus conferre, quicquid potero, quod in hoc negotiorum aestu sane exiguum est.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.253\"><span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasius</span> ante Arnobiana librum nobis dabit <span class=\"i\">\u03b4\u03b1\u03bd\u03b5\u03b9\u03c3\u03c4\u03b9\u03f0\u1f79\u03bd</span>. <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsii</span> ad Novum Testamentum Notata sub praelo sunt et <span class=\"upername\">Casauboni</span> Epistolae. Laudari video <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesii</span> Galli partim Physica partim Mathematica edita in Batavis, sed quorum unum, quod in hac urbe est, exemplar videre mihi nondum contigit.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.187\">Vale, vir nobilissime, et perge amare non literatos tantum, sed et literarum amantes, quibus si meum adscribas nomen, id mihi honoris abunde erit.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, XXII Maii MDCXXXVII.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.458\">Tuae Nobilitati addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n"
+}

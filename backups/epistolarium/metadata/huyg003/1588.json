@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "laiss\u00e8",
+            "morray",
+            "attestation",
+            "envoier",
+            "personnes",
+            "nombre",
+            "crois"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-04-29 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1588"
+            },
+            {
+                "score": "81%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "81%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "81%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "80%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "80%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "79%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "79%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-04-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1588",
+        "language": "French"
+    },
+    "pid": "huyg003/1588",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 29 Avril 1667.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.456\">Ie vous prie d'envoier chez le Secretaire <span class=\"upername\">Graswinckel</span> pour une attestation, car je ne crois pas qu'il s'informera si je suis en France ou a la Haye quand vous y envoierez seulement en mon nom. L'ayant vous n'aurez qu'a me l'envoier, afin que je signe la quitance, sur la quelle l'on ne fera pas difficult\u00e8 de me payer les 100 \u2114 qui me sont du\u00ebs; ou autrement je prendray icy quelque attestation de\nl'Ambassadeur ou autre. Vous y marquerez le nombre du Fol<span class=\"sup\">o</span>. ainsi qu'il est dans le parchemin que j'ay laiss\u00e8 entre vos mains.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.166\">Vous prendrez en suite la peine de donner cet argent a <span class=\"rpername\" title=\"Oosterwijk, Severijn (fl. 1658-1685)\">Severijn Oosterwijck</span> en diminution des 270 \u2114 qui luy sont dues de l'horologe de Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Morray</span>, dont il vous fera un billet. Il y a des raisons pourquoy je ne veux pas presser ledit <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Morray</span> pour ce payement, et ainsi j'aime mieux en avancer cette partie du mien en attendant.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.402\">Pour les exemplaires de l'Instruction, si mon Pere est revenu, il se souuiendra qu'en partant je luy en ay laiss\u00e8 quelque vingtaine, dont je le prie d'en vouloir donner a cet Horologer. Ie crois aussi en avoir laiss\u00e8 un bon nombre dans la chambre ou j'ay enferm\u00e8 mes livres, d'ou vous en pourriez prendre. Ce seroit une bonne affaire si a la fin les Bewinthebbers commencoient a reveiller leur curiosit\u00e8 pour voir l'effect de ces horologes. l'on en fait trois icy par mon ordre, mais au depens du Roy, pour servir au voiage de Madagascar, ou nous devons deputer deux personnes pour faire des Observations d'astronomie et plusieurs autres. A celles l\u00e0 je ne fais point adjouter l'invention de la chaisnette, parce que je vois qu'elle donne trop d'embaras, quand il y a quelque chose a refaire, \u00e0 moins que ce ne soient des personnes fort intelligentes qui s'en meslent.</p>\n</div>\n"
+}

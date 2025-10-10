@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-09-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4856"
+            },
+            {
+                "score": "87%",
+                "title": "1640-08-18 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4787"
+            },
+            {
+                "score": "86%",
+                "title": "1640-10-06 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4866"
+            },
+            {
+                "score": "86%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "86%",
+                "title": "1640-11-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4907"
+            },
+            {
+                "score": "86%",
+                "title": "1640-09-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4845"
+            },
+            {
+                "score": "86%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "86%",
+                "title": "1640-10-13 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4876"
+            },
+            {
+                "score": "85%",
+                "title": "1640-05-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4653"
+            },
+            {
+                "score": "85%",
+                "title": "1640-07-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4726"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "exiere",
+            "taurinorum",
+            "thomas",
+            "urbe",
+            "nondum",
+            "princeps",
+            "rogo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/4856",
+        "extra": {},
+        "date": "1640-09-29",
+        "language": "Latin"
+    },
+    "pid": "groo001/4856",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.258\">Miror, unde originem culpa habeat, sed video res meas Amstelodami non qua deberent fide tractari. Heri quidam meorum fuit apud librarium <span class=\"upername\">Pellaeum</span>, ad quem multa a Blaviis advenerant. Explicationis Decalogi nullum exemplar. Dicebat Pellaeus intellexisse se me ea nolle huc mitti. Quo nihil falsius. Flaccus ille nondum advenit; ubi advenerit, quid futurum sit, nescio. Interim amicis satisfacere nequeo. Rogo in haec omnia inquiras et cur mea in rebus meis praecepta nihil valeant.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.238\">Taurinorum urbe exiere Hispani. <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">Princeps Thomas</span> in libertate est. Quibus conditionibus haec res confecta sit, nondum scimus.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.073\">Valet rex, regina et filii duo</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.022\">Tuus vere fraterno animo\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.336\">Lutetiae, 29 Septembris 1640.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.488\"><span class=\"rpername\" title=\"Maresius, Samuel (1599-1673)\">Maraisii</span> liber rogo quamprimum mittatur ad <span class=\"rpername\" title=\"Tresel, Dani\u00ebl (-1641)\">Treselium</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.023\">Catalani rursus in motu esse dicuntur.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.185\">Ex urbe Taurinorum qui exiere, ad octo fuere millia. <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">Princeps Thomas</span> Eporediae est apud viduam.</p>\n</div>\n"
+}

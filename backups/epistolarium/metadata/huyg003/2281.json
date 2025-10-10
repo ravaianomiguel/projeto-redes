@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "axe",
+            "balancement",
+            "pendules",
+            "hugens",
+            "principe",
+            "distances",
+            "balancemens",
+            "proposition",
+            "arcs",
+            "eloign\u00e9es",
+            "d\u00e9crivent",
+            "proportionelle",
+            "parties",
+            "angles",
+            "regle",
+            "distance",
+            "autour",
+            "sommet",
+            "ecrit",
+            "objection"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "91%",
+                "title": "? (Catelan, de - ?)",
+                "id": "huyg003/2261"
+            },
+            {
+                "score": "88%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            },
+            {
+                "score": "88%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "87%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "85%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2280"
+            },
+            {
+                "score": "84%",
+                "title": "1684-04 (Bernoulli, Jacques - Roque, Jean-Paul de la)",
+                "id": "huyg003/2332"
+            },
+            {
+                "score": "83%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "83%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "82%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Catelan, de (fl. 1681-1684)",
+        "pid": "huyg003/2281",
+        "language": "French"
+    },
+    "pid": "huyg003/2281",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.294\">R\u00e9ponse \u00e0 l'objection de Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> contre la Methode de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 de Catelan</span> pour determiner les Centres de Balancement.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.602\">Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> fait \u00e0 son tour une objection contre une proposition tir\u00e9e du principe que je donne pour d\u00e9terminer Math\u00e9matiquement le Centre de Balancement de Pendules; Mais s'il e\u00fbt pris la peine d'examiner ce qui precede l'endroit qu'il cite de mon Ecrit, il n'eut pas pris pour une regle generale l'application que je fais de ce principe \u00e0 un cas particulier que j'ay choisi pour servir d'exemple, & qui est le plus simple & le plus facile, s\u00e7avoir, lorsque les Pendules sont composez de parties qui d\u00e9crivent des arcs semblables autour d'un Axe avec lequel elles font un mesme plan; car alors les distances de cet Axe sont des rayons d'Arcs qui ont mesme proportion entre eux que les perpendiculaires, \u00e0 l'horizon ou les sinus, qui sont les hauteurs d'o\u00f9 le balancement commence.\nAinsi les Pendules que Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> apporte pour preuves de la fausset\u00e9 de ma proposition, estant des angles rectilignes agitez autour de leur sommet, ils n'ont pas les conditions qu'elle suppose, & par consequent ils ne prouvent rien contre moy. En effet si l'on con\u00e7oit qu'ils se meuvent sur un Axe d'o\u00f9 ils soient suspendus par leur sommet, il est visible que les sommes des distances de l'Axe \u00e0 tous les poins des lignes qui composent ces Pendules, sont in\u00e9gales selon que ces lignes font avec l'Axe des angles plus ou moins aigus: Et je trouve par ma regle, que les sommes des distances sont alors \u00e9gales \u00e0 des Paraboles ayant pour diametre la plus longue distance de l'Axe, & pour parametre la 4. proportionelle apr\u00e9s la ligne donn\u00e9e qui est la mesme dans chacun de ces Pendules, la plus longue distance qui est differente \u00e0 cause des differens angles, & l'unit\u00e9: d'o\u00f9 il suit que le temps du balancement est les deux tiers de la plus longue distance de l'Axe, & n'est pas par consequent le mesme; car il est d'autant plus\ncourt, que l'angle est plus ouvert, c'est \u00e0 dire que le Pendule est plus proche de son Axe.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.509\">Si Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> veut une proposition qui convienne aux Pendules qui font leurs\nbalancemens autour d'un point, il n'y a qu'\u00e0 changer quelques mots dans le Principe pour les Pendules qui ont un Axe: au lieu de <span class=\"i\">racines de leurs distances</span> il faut mettre <span class=\"i\">la somme</span>, <span class=\"i\">des lignes droites qui representent les temps des balancemens de toutes les parties prises separement;</span> De cette maniere la proposition sera pour les deux cas. Mais la chose se comprend mieux par le Principe general que je donne dans mon Ecrit, & qui est, que <span class=\"i\">dans un mesme Pendule toutes les parties ne pouvant se mouvoir qu'\u00e0 la fois \u00e0 cause de leur union</span>, <span class=\"i\">le balan\u00e7ement des moins distantes de l'Axe ou du point de suspension est tellement retard\u00e9 par celuy des plus eloign\u00e9es</span>, <span class=\"i\">& reciproquement celuy des plus eloign\u00e9es est tellement acc\u00e9ler\u00e9 par le balancement des autres</span>, <span class=\"i\">qu'il se fait entre elles une compensation de vitesses proportionelle aux arcs ou portions de courbes qu'elles d\u00e9crivent</span>; <span class=\"i\">de sorte que le temps du balancement de tout le Pendule est moyen entre les temps des balancemens que feroient ses parties si elles n'estoient point attach\u00e9es ensemble</span>, <span class=\"i\">c'est \u00e0 dire qu'il est \u00e9gal \u00e0 la somme de ces temps divis\u00e9e par le nombre de ces parties qu'on doit considerer comme \u00e9gales & infiniment petites</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.518\">Je pourray faire voir dans la suitte qu'il n'est pas si difficile, qu'il le semble \u00e0 Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, d'appliquer ce principe aux esp\u00e9ces particulieres de grandeurs geometriques, suspendu\u00ebs \u00e0 un Axe ou \u00e0 un point.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.517\">Pour ce qui est de l'experience, je suis prest \u00e0 d\u00e9montrer qu'il est impossible qu'elle s'accorde parfaitement avec les regles simples & generales qui se tirent des principes mathematiques, par la mesme raison, qu'il n'est pas possible d'\u00e9tablir une regle generale, certaine, & constante sur des faits particuliers, qui d\u00e9pendent de plusieurs causes que l'on ne connoit pas exactement.</p>\n</div>\n"
+}

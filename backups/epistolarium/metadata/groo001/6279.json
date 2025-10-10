@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-25 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6279"
+            },
+            {
+                "score": "81%",
+                "title": "1641-02-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5068"
+            },
+            {
+                "score": "81%",
+                "title": "1642-06-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5744"
+            },
+            {
+                "score": "81%",
+                "title": "1643-01-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6061"
+            },
+            {
+                "score": "79%",
+                "title": "1641-03-28 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5118"
+            },
+            {
+                "score": "79%",
+                "title": "1643-07-02 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6294"
+            },
+            {
+                "score": "79%",
+                "title": "1643-03-05 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6116"
+            },
+            {
+                "score": "79%",
+                "title": "1644-01-21 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6661"
+            },
+            {
+                "score": "79%",
+                "title": "1644-05-19 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6869"
+            },
+            {
+                "score": "79%",
+                "title": "1644-05-26 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6878"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "france",
+            "argent",
+            "secours",
+            "cardinal"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/6279",
+        "extra": {},
+        "date": "1643-06-25",
+        "language": "French"
+    },
+    "pid": "groo001/6279",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.437\">Je m'estonne de ce que [vous] me dites par vostre derniere que les finances de France sont tellement espuis\u00e9es par le feu cardinal et les siens qu'il n'y a rien de reste l\u00e0, o\u00f9 on croit icy que la France a de quoy faire la guerre mesme pour l'an qui vient et que ledit cardinal ait laiss\u00e9 au roy du sien environ douze millions d'or. On escrit que la France a donn\u00e9 aux Hollandois le secours d'argent deu, et quand nostre argent sera desbours\u00e9, je vous supplie de m'en donner advis et disposer monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> au parachevement de\nce qu'il me doit, puisque les deux mille dalers qu'on m'a envoy\u00e9 d'Hollande mes creanciers ont emport\u00e9, et tant que je ne leur paye le reste, ils font difficult\u00e9 de m'accommoder plus du prest de leur argent. C'est une piti\u00e9 qu'on me detient si longtemps mes arriere-gages, qui \u00e0 tous les autres sont pay\u00e9s.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.498\">Les liguez sont desja tous dans le Ferrarois, o\u00f9 ils s'entrebattent tousjours avec les gens du pape, qui par son opiniastret\u00e9 scandalize tout le monde et pourra s'attirer quelque ruine sur l'hierarchie romaine. Les Espagnols apr\u00e8s la reprise de Tortone se reposent dans le Milanois et le <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">prince Thomas</span> se trouve au Piedmont, attendant le secours qu'on luy envoye de France. Les Vinarois marchent vers Hohetvil avec 15 mille hommes pour combattre les Bavarois.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.576\">Je demeure, monsieur,\n<br/>vostre serviteur,\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">C. Marin</span> m.p.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.068\">De Zurig, ce 15 de Juin 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.266\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 10 Iulii.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.023\"><span class=\"i\">En in dorso:</span> <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span> 15 Iunii 1643.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0678"
+            },
+            {
+                "score": "84%",
+                "title": "1657-12-20 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0439"
+            },
+            {
+                "score": "81%",
+                "title": "1647-01-24? (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0031"
+            },
+            {
+                "score": "80%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "79%",
+                "title": "1658-02-26 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0466"
+            },
+            {
+                "score": "79%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "77%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "76%",
+                "title": "1659-02-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0582"
+            },
+            {
+                "score": "76%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0637"
+            },
+            {
+                "score": "76%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sphaeroidis",
+            "conoidis",
+            "basi",
+            "axem",
+            "aequalem",
+            "axis",
+            "afb",
+            "superficiem",
+            "parabolicae",
+            "coni",
+            "proportionalis",
+            "aequalis",
+            "acbd",
+            "sphaeroides",
+            "conoides",
+            "diameter",
+            "superficies",
+            "latus",
+            "media",
+            "rectam"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0677",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Gent (be)]",
+        "pid": "huyg003/0678",
+        "extra": {},
+        "date": "1659",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0678",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.305\">Sphaeroidis omnis oblongi superficies aequalis est circulo cujus circuli semidiameter est media proportionalis inter semidiametrum sphaeroidis et lineam aequalem utrisque his, diametro Sphaeroidis et arcui peripheriae descriptae super axe sphaeroidis cujus peripheriae diameter sit ad dictum axem ut axis ad distantiam umbilicorum in sectione per axem.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill158.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill158.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.218\">Sit sphaeroides oblongum cujus axis AB, sectio per axem ellipsis ACBD, in qua minor axis atque idem diameter sphaeroidis sit CD, centrum H. umbilici E, K. Et jungatur EC, eique parallela agatur BF, quae occurrat productae DC in F. dein centro F radio FB describatur super axe AB arcus BGA. Et sit inter semidiametrum HC et rectam aequalem utrisque simul diametro CD et arcui AGB, media proportionalis L recta. dico circulum hoc radio descriptum aequalem esse superficiei sphaeroidis ACBD.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.291\">Sphaeroidis omnis lati superficies aequalis est circulo cujus semidiameter media est proportionalis inter diametrum sphaeroidis et rectam aequalem lineae parabolicae cujus basis sit axis sphaeroidis, altitudo vero aequalis quartae parti distantiae umbilicorum in sectione per axem.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill159.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill159.gif\"/></div></p>\n<p lang=\"la\" n=\"p6\" r=\"1.184\">Esto latum sphaeroides cujus axis AB, sectio per axem ellipsis ACBD, in qua major axis qui h\u00eec diameter sphaeroidis vocatur sit CD, centrum H, umbilici, E, K. Sit autem descripta super AB parabola AFB cujus vertex F bifariam dividat HE. Esto autem inter rectam CD et curvae parabolicae AFB longitudinem media proportionalis G. Dico si radio G circulus describatur aequalem fore superficiei sphaeroidis propositi.</p>\n<p n=\"p7\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill160.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill160.gif\"/></div></p>\n<p lang=\"la\" n=\"p8\" r=\"1.131\">Inveni autem quomodo recta curvae parabolicae aequalis sumi possit posita hyperbolae quadratura, hoc modo. Esto data parabolae portio recta AFB. Et in eadem basi triangulum isosceles constituatur AEB altitudinem portionis duplam habens. deinde sit hyperbolae portio LMN, cujus semilatus transversum MO aequale sit basi portionis parabolae AB. tota vero OMP quae inter centrum sectionis et basin LN intercipitur,\nsit aequalis duabus AE, EB. Jam si ponatur parallelogrammum LQRN aequale esse portioni hyperbolicae LMN, dico rectam SO quam abscindit QR, aequalem esse curvae parabolicae AFB.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.326\">Si in eadem basi consistant conoides parabolicum et conus rectus, sit autem coni altitudo dupla ad altitudinem conoidis, erit superficies coni ad superficiem conoidis, utr\u00e2que sine basi sumt\u00e2, ut latus coni triplum ad idem latus duplum junctum ei lineae quae sit ad diametrum baseos sicut eadem diameter ad totum ambitum trianguli per axem.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.320\">Ut si sit conoides parabolicum ABC et in eadem basi conus ADC cujus dupla\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill161.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill161.gif\"/></div>\nsit altitudo ejus quae conoidis, sicut autem ambitus trianguli ADC per axem ad basin AC ita sit haec ipsa ad lineam quandam F. Dico superficiem coni ad superficiem conoidis, utr\u00e2que sine basi sumpt\u00e2, esse ut triplum latus AD vel DC, ad idem latus duplum additum lineae F.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.203\">Unde facile colligitur, si fuerit AD aequalis AC, superficiem conoidis curvam ad circulum baseos suae fore ut 14 ad 9.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.148\">Si vero AD sesquialtera AC, dictam superficierum rationem fore ut 13 ad 6.</p>\n<p lang=\"?\" n=\"p13\" r=\"1.034\">Et si fuerit AD dupla AC, ut 14 ad 5. Semperque commensurabiles fore, si AD sit commensurabilis AC.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.278\">Itaque vides Parabolici Conoidis superficiem absolut\u00e8 me invenisse quemadmodum Sphaericam <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedes</span>. Sphaeroidis autem oblongi ita, ut inventa ponatur circuli quadratura. Item lati sphaeroidis ut quadratura hyperbolae ponatur. Ex qua eadem etiam hyperbolici Conoidis superficies invenitur.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.225\">At quoniam constructio non aeque concinna est h\u00eec eam non adjunxi. Possumus autem semper cum datum est conoides hyperbolicum invenire sphaeroides latum, vel contra, et utriusque simul superficiei circulum absolute aequalem constituere.</p>\n</div>\n"
+}

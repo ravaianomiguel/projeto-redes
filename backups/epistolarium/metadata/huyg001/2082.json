@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-04-23 (Solms-Braunfels, Louise Christina van - Huygens, Constantijn)",
+                "id": "huyg001/2082"
+            },
+            {
+                "score": "51%",
+                "title": "1642-02-08 (Arnhem, Gerrit van - Huygens, Constantijn)",
+                "id": "huyg001/2944"
+            },
+            {
+                "score": "44%",
+                "title": "1636-04-17 (Nassau-Siegen, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/1377"
+            },
+            {
+                "score": "43%",
+                "title": "1643-08-31 (Waldeck, Philips Theodoor von - Huygens, Constantijn)",
+                "id": "huyg001/3388"
+            },
+            {
+                "score": "43%",
+                "title": "1646-03-03 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/4279"
+            },
+            {
+                "score": "40%",
+                "title": "1646-01-06 (Solms-Braunfels, Johann Albrecht van - Huygens, Constantijn)",
+                "id": "huyg001/4241"
+            },
+            {
+                "score": "40%",
+                "title": "1635-08-22 (Nassau-Siegen, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/1213"
+            },
+            {
+                "score": "40%",
+                "title": "1646-08-02 (Triest, Antoon - Huygens, Constantijn)",
+                "id": "huyg001/4420"
+            },
+            {
+                "score": "40%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "39%",
+                "title": "1644-10-04 (Bie, Guillaume de - Huygens, Constantijn)",
+                "id": "huyg001/3790"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gronsveld"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Solms-Braunfels, Louise Christina van (1606-1669)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2082",
+        "extra": {},
+        "date": "1639-04-23",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2082",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.153\">Mademoiselle <span class=\"upername\">van Gronsveld</span> vraagt een paspoort naar haar broeder, <span class=\"rpername\" title=\"Gronsveld, Joost Maximiliaan van (-1660)\">Joost Maximiliaan, graaf van Gronsveld</span>. Wilt gij daarvoor zorgen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De la Haye, ce 23 Avril 1639.</p>\n</div>\n</div>\n"
+}

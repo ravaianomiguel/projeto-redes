@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-03-09 (Huygens, Lodewijk - Huygens, Constantijn)",
+                "id": "huyg001/4779"
+            },
+            {
+                "score": "74%",
+                "title": "1640-06-11 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4689"
+            },
+            {
+                "score": "74%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "73%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "73%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "73%",
+                "title": "1640-12-03 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4953"
+            },
+            {
+                "score": "73%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "73%",
+                "title": "1628-07-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1289"
+            },
+            {
+                "score": "73%",
+                "title": "1636-03-03 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2496"
+            },
+            {
+                "score": "73%",
+                "title": "1636-08-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2702"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "litteras"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Lodewijk (1631-1699)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4779",
+        "extra": {},
+        "date": "1648-03-09",
+        "language": "Latin"
+    },
+    "pid": "huyg001/4779",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.159\">Mitto, dilectissime pater, quas hodie a <span class=\"rpername\" title=\"Kessel, Benedictus van (-1661)\">Kesselio</span> accepi litteras, ut ex iis penitius periculum, in quo nunc versatur, propter defectum salviconductus, possis cognoscere.\nDubitat, ut vides, acceperisne quas una cum veteri salvoconductu ante septimanas aliquot ad te exaravit litteras; sive itaque eas acceperis, sive non, rogo te, ut optimum hunc virum ab instanti hoc discrimine quantocyus liberes. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Raptim, Bredae, 9 Mart. 1648.</p>\n</div>\n</div>\n"
+}

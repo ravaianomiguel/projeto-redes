@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "brus",
+            "hobbes",
+            "voie",
+            "souhaite",
+            "horologes",
+            "trouue",
+            "mer",
+            "veux",
+            "tenir",
+            "fin",
+            "escrit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-20 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1083"
+            },
+            {
+                "score": "84%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "82%",
+                "title": "1665-02-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1338"
+            },
+            {
+                "score": "82%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "82%",
+                "title": "1662-12-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1086"
+            },
+            {
+                "score": "82%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "81%",
+                "title": "1663-11-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1167"
+            },
+            {
+                "score": "81%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "81%",
+                "title": "1662-12-14 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1082"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1084"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Moray, Robert (1610-1673)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1083",
+        "language": "French"
+    },
+    "pid": "huyg003/1083",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 20 Decembre 1662.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.589\">Je ne veux pas laisser partir Monsieur <span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">Brus</span> sans le charger de cet biliet pour vous outre le pacquet de livres que je l'ay pri\u00e8 de vous faire tenir. J'y ay mis le Mercurius in sole de <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> parce que vous m'avez escrit que vous ne l'aviez pas encore vu. De plus 2 exemplaires de mon traict\u00e8 de Circuli magnitudine, desquels je souhaite que Monsieur <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbes</span> puisse avoir l'un, a fin qu'il y voie le Theoreme dont il parle dans sa <span class=\"i\">defensio Geometricorum T.H. contra C.H.</span> et le quel il semble ne pas croire que j'aye demonstr\u00e9e. Vous verrez au reste ce que j'ay respondu au dit escrit si vous prenez la peine de lire la feuille cy jointe. Vous pourez apres si vous le trouuez a propos l'envoier au libraire de Monsieur <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbes</span> ou la luy faire tenir par quelqu'autre voie.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.390\">Monsieur <span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">Brus</span> porte avec luy ses deux horologes pour les Longitudes, et vous dira ou nous en sommes avec cette invention. Je n'en veux encore rien determiner, car je trouue que l'esperance que j'en ay croist tantost et tantost diminue selon que par mes observations je trouue plus grande ou moindre justesse dans les horologes. J'eusse souhait\u00e8 d'avoir eu plus de loisir pour les essaier icy dans ma chambre n'y aiant encore qu'un jour seulement qu'ils sont tous deux en estat, qui n'est pas assez pour les mettre bien ensemble. J'attendray pourtant auec impatience comment ils se seront comportez sur mer, de quoy Monsieur <span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">Brus</span> m'a promis qu'il m'advertiroit. Je luy souhaite un heureux voyage et pourtant la mer un peu agitee a fin que l'experience soit d'autant plus considerable. Il vous dira mieux que je ne puis combien je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur\n<br/><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugens de Zulichem</span>.</p>\n</div>\n</div>\n"
+}

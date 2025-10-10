@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-08-24 (Myle, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/2833"
+            },
+            {
+                "score": "59%",
+                "title": "1634-07-23 (Junius, Odilia - Huygens, Constantijn)",
+                "id": "huyg001/0962"
+            },
+            {
+                "score": "59%",
+                "title": "1639-02-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3985"
+            },
+            {
+                "score": "59%",
+                "title": "1627-07-25 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1162"
+            },
+            {
+                "score": "58%",
+                "title": "1625-03-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0959"
+            },
+            {
+                "score": "58%",
+                "title": "1637-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3073"
+            },
+            {
+                "score": "58%",
+                "title": "1626-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1100"
+            },
+            {
+                "score": "58%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            },
+            {
+                "score": "57%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            },
+            {
+                "score": "57%",
+                "title": "1639-09-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4290"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "wederholt",
+            "klundert",
+            "kapitein"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Myle, Adriaan van der (fl. 1638-1655)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Oeffelt (nl)]",
+        "pid": "huyg001/2833",
+        "extra": {},
+        "date": "1641-08-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2833",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.310\">Terwijl ik hier ben om mijne moeder te bezoeken, hoor ik, dat te Klundert <span class=\"upername\">kapitein Wederholt</span> <span class=\"upername\">kapitein Kuijl</span> heeft gedood. Wilt gij bijgaanden brief, die over deze zaak handelt, aan Z.H. geven? De bevelhebber te Klundert doet al zijn best, om Wederholt in handen te krijgen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De la Haye, ce 24 d'Aoust 1641.</p>\n</div>\n</div>\n"
+}

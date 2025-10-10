@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/5321"
+            },
+            {
+                "score": "55%",
+                "title": "1638-06-16 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1850"
+            },
+            {
+                "score": "51%",
+                "title": "1644-09-25 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3774"
+            },
+            {
+                "score": "51%",
+                "title": "1639-10-03 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2255"
+            },
+            {
+                "score": "50%",
+                "title": "1642-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3095"
+            },
+            {
+                "score": "50%",
+                "title": "1637-02-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2950"
+            },
+            {
+                "score": "50%",
+                "title": "1636-07-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2666"
+            },
+            {
+                "score": "50%",
+                "title": "1636-07-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2659"
+            },
+            {
+                "score": "49%",
+                "title": "1645-08-12 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/4068"
+            },
+            {
+                "score": "49%",
+                "title": "1641-06-24 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2744"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5321",
+        "extra": {},
+        "date": "1653-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5321",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.244\">De Duitsche student, dien ik naar u heb gezonden, heet <span class=\"rpername\" title=\"Nissel, Johann Gregor (1624-1662)\">Johannes Georgius Nisselius</span> en komt uit Spiers.\nKunt gij iets voor hem doen bij <span class=\"rpername\" title=\"Nassau-Dietz, Willem Frederik van (1613-1664)\">graaf Willem</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(Dec. 1653).</p>\n</div>\n</div>\n"
+}

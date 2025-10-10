@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "speculatien",
+            "deselvige",
+            "observatien",
+            "senden",
+            "gesonden",
+            "tijt"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "90%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "90%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "89%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "89%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "88%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "87%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "87%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "86%",
+                "title": "1675-12-20 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0019"
+            },
+            {
+                "score": "86%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "3-140"
+        },
+        "date": "1679-11-20",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Hooke, Robert (1635-1703)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0053",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0053",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">d'H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Robert Hooke</span></p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Delft den 20<span class=\"sup\">e</span> 9mb<span class=\"sup\">r</span>: 79.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Mijn Heer.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.292\">In UEd: seer aengenamen vanden 17<span class=\"sup\">e</span> Octob<span class=\"sup\">r</span> Oude Stijl seijt UEd: dat noch aen mij geschreven hebt inde maent Augustij, doch die missive is bij mij niet ontfangen en daer beneffens gesien, dat mijne geringe observatien, en consideratien, die ick laest aen UEd: hebbe gesonden, UEd: ende die gene die UEd: deselvige hadde gecommuniceert aen genaem waren, heb ick goet gedacht dese mijne speculatien UEd: mede te communiceren, ick heb deselvige op het ernstich versoeck vande Heer <span class=\"rpername\" title=\"Velthuysen, Lambert van (1622-1685)\">Velthuijsen</span> mede hem toe gesonden.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">.....</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.337\">Jck hadde wel voor genomen eenige observatien en figueren van het hout hier nevens te senden, maer de tijt ontbreeckt mij, ick sal niet naerlaten deselvige met den eersten te senden, en sal t' sijnd<span class=\"sup\">r</span> tijt gaerne van UEd: verstaen, hoe dat dese speculatien UEd: bevallen. blijve</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p7\" r=\"1.262\">Mijn Heer\n<br/>UEd: Ootmoedige en onderdanige Dienaer\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,87 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Descartes, Pierre (1591-1660)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1007",
+        "senderLoc": "Rennes (fr)",
+        "recipientLoc": "?",
+        "extra": {
+            "alt_id": [
+                "AM1-024-007",
+                "AT001",
+                "EJB015"
+            ]
+        },
+        "date": "1622-04-03",
+        "language": "French"
+    },
+    "pid": "desc004/1007",
+    "keywords": {
+        "words": [
+            "brochard",
+            "biens",
+            "somme",
+            "livres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-04-03 (Descartes, Ren\u00e9 - Descartes, Pierre)",
+                "score": "100%",
+                "id": "desc004/1007"
+            },
+            {
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "score": "61%",
+                "id": "groo001/4045A"
+            },
+            {
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "score": "60%",
+                "id": "huyg003/1106"
+            },
+            {
+                "title": "1689-07-27 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "score": "60%",
+                "id": "huyg003/2550"
+            },
+            {
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "score": "60%",
+                "id": "huyg003/0650"
+            },
+            {
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "score": "59%",
+                "id": "desc004/8635"
+            },
+            {
+                "title": "1625-06-24 (Descartes, Ren\u00e9 - Descartes, Joachim)",
+                "score": "59%",
+                "id": "desc004/1010"
+            },
+            {
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "59%",
+                "id": "desc004/7583"
+            },
+            {
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "score": "59%",
+                "id": "huyg003/2548"
+            },
+            {
+                "title": "1688-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "score": "59%",
+                "id": "huyg003/2511"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.403\">Je soussign\u00e9 m'oblige \u00e0 Monsieur M<span class=\"sup\">e</span> <span class=\"rpername\" title=\"Descartes, Pierre (1591-1660)\">Pierre Descartes</span>,\nConseiller du Roi au Parlement de Bretagne, mon fr\u00e8re, de\nne vendre point les biens compris en la procuration qu'il m'a\ndonn\u00e9e ce jourd'hui \u00e0 moindre prix que la somme de huit\nmille \u00e9cus: savoir, dix mille livres la maison et jardin de la\nville de Poitiers, et quatorze mille livres les terres sises \u00e0\nAvaille, si ce n'est que par son consentement; et au cas que\nje vende les dites choses, de rapporter la dite somme, ou plus\ngrande, si je la pouvais recevoir de la vendition des dits\nbiens, au total des successions de d\u00e8funtes Damoiselles\n<span class=\"upername\">Jehanne Sain</span> mon a\u00efeule, <span class=\"rpername\" title=\"Brochard Descartes, Jeanne (-1597)\">J. Brochard</span> ma m\u00e8re et <span class=\"rpername\" title=\"Brochard de Moulins, Jeanne (fl. 1622)\">J. Brochard Dame d'Archang\u00e9</span> ma tante, venant \u00e0 partage.\nFait \u00e0 Rennes, ce troisi\u00e8me jour d'avril mille six cent vingt-deux.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Ren\u00e9 Descartes</span>.</p>\n</div>\n</div>\n"
+}

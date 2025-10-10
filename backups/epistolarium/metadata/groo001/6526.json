@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6526"
+            },
+            {
+                "score": "84%",
+                "title": "1643-11-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6513"
+            },
+            {
+                "score": "81%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "81%",
+                "title": "1643-05-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6209"
+            },
+            {
+                "score": "81%",
+                "title": "1643-11-07 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6521"
+            },
+            {
+                "score": "80%",
+                "title": "1643-10-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6508"
+            },
+            {
+                "score": "80%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "79%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "79%",
+                "title": "1643-07-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6319"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tient",
+            "italie",
+            "saint",
+            "parlement",
+            "veulent",
+            "espagne",
+            "paix"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6526",
+        "extra": {},
+        "date": "1643-11-10",
+        "language": "French"
+    },
+    "pid": "groo001/6526",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.374\">J'ay receu la vostre du 12 d'Octobre et donn\u00e9 addresse au pacquet qui estoit pour la Suede, et vous servirai partout o\u00f9 il me sera possible.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.507\">La cour icy se porte bien et tout va en bon ordre. Nous esperons que le <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">marescal de Guebrian</span> \u00e0 present aura decharg\u00e9 le pais autour de Strasburg et de Benfeld. Nous attendons d'Italie les nouvelles du siege du Pont de Stura, qui se faict par les Fran\u00e7ois, et de Lerida, que veulent faire les Castellans, s'estans rendus les maistres du pays d'alentour.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.427\">Les ambassadeurs pour la paix generale sont ou seront bientost en Hollande, o\u00f9 ils sejourneront quelque temps pour traicter avecq ces messieurs-l\u00e0. La reine-regente persiste \u00e0 demander <span class=\"upername\">Montaigu</span> au parlement d'Angleterre, mais les parlamentaires ne le veulent pas rendre, disant qu'il a est\u00e9 condamn\u00e9 non seulement par le parlement, mais aussi par le roy de la Grand-Bretaigne, mais tient plus suspect ceux qui sont asteur mis dans les charges du thesorier, secretaire, conseillers, auxquels on croit icy estre plus pour l'Espagne que pour la France. Ledict roy a receu quantit\u00e9 des armes et poudre et canon \u00e0 Falmuth, tient la campagne, a pris l'isle de Saint-Lorent devant Pleimuth et en d'autres endroicts les villes de Betfort et Huntington; tient aussi les ponts de Thamise au-dessus d'Oxford jusqu'\u00e0 Meidenhaid.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.341\">Un resident de Dannemarq venant d'Espagne est pass\u00e9 par icy sans estre paru. L'ambassadeur de Pouloigne qui est icy se tient encore cach\u00e9. Le <span class=\"rpername\" title=\"Chevri\u00e8res, Melchior Mitte de (1586-1649)\">marquis de Saint-Chaumont</span> destin\u00e9 pour la paix d'Italie ne part point encore: on veut premierement sonder les humeurs du pape et des princes d'Italie pour selon cela diriger les instructions.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.800\">Je suis, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">10 Novembre 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "beauregard",
+            "schade"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-01-12 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6010"
+            },
+            {
+                "score": "66%",
+                "title": "1662-12-13 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5997"
+            },
+            {
+                "score": "65%",
+                "title": "1662-12-13 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5995"
+            },
+            {
+                "score": "62%",
+                "title": "1662-11-01 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5953"
+            },
+            {
+                "score": "61%",
+                "title": "1663-10-09 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6161"
+            },
+            {
+                "score": "61%",
+                "title": "1662-11-23 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5973"
+            },
+            {
+                "score": "60%",
+                "title": "1662-03-01 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5769"
+            },
+            {
+                "score": "59%",
+                "title": "1662-11-05 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5958"
+            },
+            {
+                "score": "59%",
+                "title": "1662-09-14 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5915"
+            },
+            {
+                "score": "59%",
+                "title": "1663-01-31 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6022"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-01-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6010",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6010",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.231\">Ik ben ongeveer eene maand lang ziek geweest. Van daag is in het Bureau besloten, dat de ordonnantie van Z.H. zal worden uitgevoerd; de heer <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">de Beauregard</span> had ziekte voorgewend en de advokaat was er tegen. De Rh\u00f4ne heeft schade aangericht op de eilanden van Z.H. en er is hier geen geld, om die schade te herstellen.\nDe heer <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">de Beauregard</span> moet een brief van minister\n<span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> hebben ontvangen. Hij vertelt weer allerlei leugens.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce XII<span class=\"sup\">e</span> Janvier 1663.</p>\n</div>\n</div>\n"
+}

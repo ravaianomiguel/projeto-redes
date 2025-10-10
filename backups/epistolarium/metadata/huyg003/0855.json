@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "boete",
+            "clef",
+            "ambassadeurs",
+            "laisse",
+            "ordinaire",
+            "van",
+            "receu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-04-12 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0855"
+            },
+            {
+                "score": "85%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "84%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "84%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "84%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "83%",
+                "title": "1685-08-15 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2393"
+            },
+            {
+                "score": "83%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "83%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "83%",
+                "title": "1663-11-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1175"
+            },
+            {
+                "score": "83%",
+                "title": "1678-10-05 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2139"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-04-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0855",
+        "language": "French"
+    },
+    "pid": "huyg003/0855",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres ce 12 Avril 1661.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.462\">Je vous prie de monter a ma chambre dont j'ay donn\u00e8 la clef en garde a ma Cousine. Vous trouverez l\u00e0 dans la boete qui enferme la machine de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> qui est sur ma table, la clef du plus grand de mes 2 cabinets. l'ayant ouvert il faut encore l'ouvrir par dessus ou j'ay mis mes verres de la grande lunette, lesquels vous prendrez la peine s'il vous plait d'empacqueter dans une boete un peu forte avec du cotton ou chose semblable, et ayant fait la superscription a Monsieur <span class=\"upername\">van Hulst</span> Secretaire de nos Ambassadeurs vous envoyerez cette boete par la\nposte si quelqu'autre occasion ne se presente. l'on m'a dit que la femme de Monsieur <span class=\"rpername\" title=\"Hoorn, Simon van (1618-1667)\">van Hoorn</span> l'un des Ambassadeurs devoit venir bientost, mais elle sera peut estre desia partie.\nJe ne fais pas volontiers cecy de hazarder ainsi mon bon verre, mais apres que je me suis vant\u00e8 qu'il estoit meilleur et de plus grand effect que ceux de 35 pieds que l'on m'a fait veoir icy, l'on ne me laisse pas en repos, et je ne seray pas creu a moins que l'on ne les aye compar\u00e8 ensembles. Ne manquez donc pas pour quoy que ce soit, de me l'envoyer. J'espere que mon Pere aura receu ma derniere du 8 de ce mois et je m'estonne de ce que je n'ay pas receu de response a celle que j'escrivis de Calais, car ce dernier ordinaire ne m'a rien apport\u00e8. Je luy aurois escrit a cet heure, mais il faut que j'aille encore trouuer le Marquis <span class=\"upername\">de Montjeu</span> pour ajuster ensemble nostre voyage que nous avons resolu de faire demain vers Oxfort, et il est desia tard. Je laisse icy cette lettre pour l'ordinaire de vendredy, ne devant estre de retour que dimanche ou samedy au soir au plus tost. Adieu.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p3\" r=\"1.366\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span>, chez Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

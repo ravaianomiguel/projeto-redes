@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-10 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6475"
+            },
+            {
+                "score": "91%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "90%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "90%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "89%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "89%",
+                "title": "1641-07-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5296"
+            },
+            {
+                "score": "89%",
+                "title": "1645-02-04 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/7292"
+            },
+            {
+                "score": "89%",
+                "title": "1644-03-26 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6784"
+            },
+            {
+                "score": "89%",
+                "title": "1644-06-25 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6931"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "edicta",
+            "debeat"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6475",
+        "extra": {},
+        "date": "1643-10-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/6475",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.186\">Literas Claritatis vestrae semper habui habeboque gratissimas.\n<br/>De Danis quid exspectari debeat, docebit, si non Danica ad Suedos, at Suedica ad Danos legatio. Lusitani regis postulata eo tendunt ut bellum habeamus aeternum. Familia Hassica-Casselensis ita merita est ut in pace facienda eius praecipue haberi debeat ratio.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.282\">Excellentissimus et illustrissimus dominus cancellarius ut recte valeat, Deum ut debeo summe precor. Nec ullus mihi poterit accidere honor maior quam ut illustrissimum dominum filium eius, magni ut audio in literis profectus, complecti possim et ostendere quantum patri debeam.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.007\">Recte faciunt legati reginae nostrae, quod Mindae morantur, ut videant quorsum se res sint daturae. Pompa legatorum Daniae Gallicae non erit par. Et Dani et Poloni,\nni fallor, molitiones monere nos debent ut, si fieri potest, honeste nos a bello Germanico explicemus.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.479\">Edicta in foederatis illis populis, apud quos Claritas vestra nunc vivit, et multa fiunt et severa. Et in speciem interdum fit aliquid secundum illa edicta, sed quod numerum romanocatholicorum non minuet; taedere enim coepit homines multitudinis sectarum, saepe secum et dogmata periculosa attrahentium.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.219\">Deus, vir clarissime, Claritatem vestram sospitet,\n<br/>Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, X Octobris 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"de\" n=\"p9\" r=\"1.101\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>:</span> 1643 - 10 Octobr.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span></p>\n<p lang=\"nl\" n=\"p11\" r=\"1.447\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> Dno. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelbomio</span>.</p>\n</div>\n"
+}

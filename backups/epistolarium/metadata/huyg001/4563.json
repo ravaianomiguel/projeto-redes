@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-03-09 (Zuerius Boxhorn, Marcus - Huygens, Constantijn)",
+                "id": "huyg001/4563"
+            },
+            {
+                "score": "46%",
+                "title": "1659 (Cavendish, Margaret - Huygens, Constantijn)",
+                "id": "huyg001/5597"
+            },
+            {
+                "score": "45%",
+                "title": "1641-02-15? (Huygens, Constantijn - Vorstius, Adolphus)",
+                "id": "huyg001/2635"
+            },
+            {
+                "score": "42%",
+                "title": "1631-02-12 (Huygens, Constantijn - Tuldenus, Diodorus)",
+                "id": "huyg001/0576"
+            },
+            {
+                "score": "40%",
+                "title": "1633-06-17 (Puteanus, Leonardus Ingenradius - Huygens, Constantijn)",
+                "id": "huyg001/0792"
+            },
+            {
+                "score": "40%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "40%",
+                "title": "1664-02-11 (Huygens, Constantijn - Pereyre, Isaac de la)",
+                "id": "huyg001/6222"
+            },
+            {
+                "score": "39%",
+                "title": "1634-02-23 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/0873"
+            },
+            {
+                "score": "38%",
+                "title": "1632-03-18 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0669"
+            },
+            {
+                "score": "38%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Zuerius Boxhorn, Marcus (1612-1653)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4563",
+        "extra": {},
+        "date": "1647-03-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4563",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Hierbij gaat mijn boek over de godin Nehalennia; ik ben zeer nieuwsgierig naar uw oordeel.\nIk ben erg verlegen om het werkje <span class=\"rpername\" title=\"Dasypodus, Konrad (1529-1600)\">Daspodij</span> <span class=\"i\">Arithmetica</span>; is dat soms in de bibliotheek van Z.H. of in de uwe? De brieven van <span class=\"upername\">Puteanus</span> worden gedrukt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Lugd. Bat., CI\u0186I\u0186CXLVII, Martij IX.</p>\n</div>\n</div>\n"
+}

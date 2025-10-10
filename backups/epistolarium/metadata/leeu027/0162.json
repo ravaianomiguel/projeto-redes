@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "fasciculum",
+            "idus",
+            "nobiliss",
+            "gratissimas",
+            "pridie",
+            "octobris",
+            "literis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1695-12-22 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0162"
+            },
+            {
+                "score": "79%",
+                "title": "1696-09-07 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0175"
+            },
+            {
+                "score": "77%",
+                "title": "1639-04-05 (Barlaeus, Caspar - Groot, Hugo de)",
+                "id": "groo001/4053A"
+            },
+            {
+                "score": "77%",
+                "title": "1696-08-28 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0173"
+            },
+            {
+                "score": "76%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "75%",
+                "title": "1695-08-16 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0153"
+            },
+            {
+                "score": "75%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "75%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "75%",
+                "title": "1639-11-25 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4403"
+            },
+            {
+                "score": "75%",
+                "title": "1622-08-08 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0779"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "11-152"
+        },
+        "date": "1695-12-22",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Firenze (it)",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0162",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0162",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\">Magnifico & Illustrissimo Viro\n<br/>D<span class=\"sup\">o</span> <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabechi</span>\n<br/>S.P.D.\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonius a Leeuwenhoek</span></p>\n<p lang=\"?\" n=\"p2\" r=\"1.029\">Magnifice & illustrissime Vir</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.220\">Ad gratissimas, quas Quarto idus Octobris ad me dedisti literas, pridie Kalend. Novemb. responsum dedi, quod Te jam accepisse spero; inter alia in eo significavi me Nobilissimo Baroni <span class=\"rpername\" title=\"Ricasoli, Bettino Antonio (1652-1734)\">Bettimo Riacoroli</span> fasciculum aliquot librorum tradidisse, qui id Dusseldorpium portaret, ut inde Florentiam per mulos deportaretur, meque eodem diem fasciculum Roterodamum misisse, ut inde per mare Livornam deferretur, hunc fasciculum probe obsignavi, atque literis A.M. notavi, junxique ei epistolam eadem nota insignitam, & Nobiliss. Nationis Batavae Consuli inscriptam, in qua Nobiliss. Consulem enixe rogavi, ut Tibi illos libros, una cum inclusis literis tradat. Postea cognovi nomen navis esse <span class=\"i\">auream rupem</span> (de Goude Rots) prefectus vero Frans Wildschut nominatur, qui tantummodo ventum secundum exspectabat. Post haec a Rev. P. Daniele Papenbroek gratissimas Tuas literas pridie Idus Octobris datas, & ex manu ipsius Clariss: Gronovi eas, quas ipsis Nonis Novembris scripsisti. Utraque epistola tot ac tantis existimationis testimoniis est repleta, ut quoties\nea in memoriam revocem pudore suffundar, utpote conscius me nunquam talia meruisse, adeo ut labor</p>\n</div>\n"
+}

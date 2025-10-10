@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-09-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0011"
+            },
+            {
+                "score": "80%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "80%",
+                "title": "1659-01-31 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0576"
+            },
+            {
+                "score": "79%",
+                "title": "1668-02-01 (Mariotte, Edme - Huygens, Christiaan)",
+                "id": "huyg003/1621"
+            },
+            {
+                "score": "78%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "78%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "77%",
+                "title": "1662-02-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0968"
+            },
+            {
+                "score": "77%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "77%",
+                "title": "1656-07-06 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0310"
+            },
+            {
+                "score": "77%",
+                "title": "1656-05-20 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0291"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "demonstr\u00e9",
+            "cecij",
+            "aij",
+            "cone",
+            "circonversion",
+            "corps",
+            "demonstre",
+            "parabole",
+            "progrez",
+            "hauteur",
+            "esgal",
+            "espaces",
+            "trouverez",
+            "demonstration",
+            "espace",
+            "poids",
+            "temps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/0011",
+        "extra": {},
+        "date": "1646-09-03",
+        "language": "French"
+    },
+    "pid": "huyg003/0011",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mon Fr\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.636\">La cause de ce que je n'aij pas respondu a la vostre qui m'a port\u00e9 les deux belles pieces de taille douce, d'ont[je] vous aij de l'obligation, a est\u00e9, que je n'avois [pas] beaucoup \u00e0 vous escrire que des particularitez [du] duel <span class=\"i\">\u03c4<span class=\"figure\"><img alt=\"[huyg003oeuv01fi02.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi02.gif\"/></span> \u03f0\u03c1\u03cc\u03bd\u2649</span>, et ne voulant pas entrepren[dre] de comparer mon eloquence avecq celle de Monsr. <span class=\"rpername\" title=\"Crommon, Gerard van (-1677)\">Crommon</span>, qui m'avoit dit qu'il vous en vouloit informer ab ovo, et d'autre part s\u00e7aschant bien que vous ne pouviez douter de la loyaut\u00e9 des messagers, j'aij estim\u00e9 la responce point du tout necessaire: Ie respons donc maintenant \u00e0 vostre derniere avecq laquelle vous m'avez envoy\u00e9 la question Geometrique, de laquelle vous trouverez la solution dans mes Commentaires que j'y ay faictes dessus aussi tost que je l'ay recu\u00eb: Pour\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill02.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill02.gif\"/></div>\nvous dire la verit\u00e9, vous monstrez clairement de n'avoir pas beaucoup exerc\u00e9 l'Algebre, au moins pas tant que moi; voicy quelques choses que j'aij trouv\u00e9es par son ayde pendant que je suis icy;</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.320\"><span class=\"math\">ABCE</span> est un corps, faict de la circonversion de la demije parabole <span class=\"math\">DBCE</span>, j'ay demonstr\u00e9 que ce corps est sesquialterum du cone <span class=\"math\">ABE</span>, (estant sur la mesme base et de hauteur esgale que ce corps) c'est \u00e0 dire que si le cone <span class=\"math\">ABE</span> est 2, le corps, qui s'appelle Conoideparabolicum, est 3. Cecij a este demonstre d'<span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimede</span> mais d'une autre demonstration que la miene.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill03.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill03.gif\"/></div></p>\n<p lang=\"fr\" n=\"p5\" r=\"1.346\"><span class=\"math\">ADBEC</span> est un corps faict de la circonversion de la figure <span class=\"math\">FBEC</span>, qui est ce qui reste du rectangle <span class=\"math\">FBGC</span> si on en tire la demie parabole <span class=\"math\">BECG</span>; j'ay demonstr\u00e9 que ce corps est esgal \u00e0 la moiti\u00e9 du cone <span class=\"math\">ABC</span>, ce que je ne pense pas qu' il auoit est\u00e9 demonstr\u00e9 cijdevant.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.395\"><span class=\"math\">AB</span> est une hauteur de la quelle on laisse tomber un poids <span class=\"math\">C</span>, je demonstre qu' au premier temps de sa cheute il passe un espace comme icy <span class=\"math\">CD</span>, au second temps esgal au premier, 3. de\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill04.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill04.gif\"/></div>\ntels espaces, et vient jusques en <span class=\"math\">E</span>, au troisieme temps 5. espaces, au quatriesme 7, et qu' ainsij continuera \u00e0 faire chasque fois encor de plus grands progrez, adjoustant au dernier tousjours deux fois le premier espace; mais il ne faut pas considerer la resistence de l'air, qui cause \u00e0 la fin (si le poids tombe d'une fort grande hauteur, quelque pesant qu'il soit) qu'il parvient \u00e0 un point, d'ou il commence en temps esgaux de faire des progrez esgaulx. Outre cecy j'ay demonstr\u00e9 que s'il est jett\u00e9 de quelque cost\u00e9, qu'il descrit une parabole; de tout cecij et encor d'une infinit\u00e9 de choses qui en dependent je n'aij jamais s\u00e7eu la demonstration avant que de l'inventer moij mesme, vous la trouverez \u00e0 vostre retour, dans le <span class=\"i\">boeckje</span> de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.265\">Vostre tresaffectionne frere <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Huygens</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">3 Sept. 1646.</p>\n</div>\n<p lang=\"fr\" n=\"p9\" r=\"1.411\">Vous pouvez monstrer cecij a mon Pere.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.271\"><span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Toot</span> s\u00e7ait aussi quelque chose.</p>\n</div>\n"
+}

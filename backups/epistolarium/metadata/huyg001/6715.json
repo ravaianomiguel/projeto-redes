@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-06-11 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6715"
+            },
+            {
+                "score": "56%",
+                "title": "1644-08-27 (Velt, Susanna - Huygens, Constantijn)",
+                "id": "huyg001/3713"
+            },
+            {
+                "score": "55%",
+                "title": "1632-02-16 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1744"
+            },
+            {
+                "score": "54%",
+                "title": "1643-06~ (Bodecher, J.W. - Huygens, Constantijn)",
+                "id": "huyg001/3293"
+            },
+            {
+                "score": "54%",
+                "title": "1628-10-14 (Reigersberch, Maria van - Reigersberch, Nicolaas van)",
+                "id": "groo001/1322-01"
+            },
+            {
+                "score": "54%",
+                "title": "1629-04-08 (Reigersberch, Nicolaas van - Reigersberch, Maria van)",
+                "id": "groo001/1384-01"
+            },
+            {
+                "score": "53%",
+                "title": "1637-02-02 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "id": "groo001/2946"
+            },
+            {
+                "score": "53%",
+                "title": "1628-04-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1249"
+            },
+            {
+                "score": "53%",
+                "title": "1673-04-19 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6894"
+            },
+            {
+                "score": "53%",
+                "title": "1627-06-27 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/1155"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-06-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huybert, Justus de (1610-1682)",
+        "pid": "huyg001/6715",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6715",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.420\">Mijne dochter <span class=\"upername\">Anthonia</span> is ondertrouwd met mijn neef <span class=\"rpername\" title=\"Jonge, Cornelis de (1645-1694)\">Cornelis de Jonge van Oosterlandt</span>. Kunt gij niet op de bruiloft komen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Middelburch, den 11 Junij 1669.</p>\n</div>\n</div>\n"
+}

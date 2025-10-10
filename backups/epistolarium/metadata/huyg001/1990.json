@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-10-29 (Essen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/1990"
+            },
+            {
+                "score": "55%",
+                "title": "1640-02-28 (Essen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2319"
+            },
+            {
+                "score": "47%",
+                "title": "1643-02-17 (Stavenisse, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/3222"
+            },
+            {
+                "score": "46%",
+                "title": "1643-01-26 (Echten, Roelof van - Huygens, Constantijn)",
+                "id": "huyg001/3214"
+            },
+            {
+                "score": "46%",
+                "title": "1639-12-10 (Stakenbroeck, Thomas van - Huygens, Constantijn)",
+                "id": "huyg001/2280"
+            },
+            {
+                "score": "45%",
+                "title": "1660-01-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5629"
+            },
+            {
+                "score": "44%",
+                "title": "1637-09-17 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1700"
+            },
+            {
+                "score": "44%",
+                "title": "1645-04-07 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3925"
+            },
+            {
+                "score": "43%",
+                "title": "1654-04-23 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/5348"
+            },
+            {
+                "score": "43%",
+                "title": "1646-02-01 (Payne, Stephanus - Huygens, Constantijn)",
+                "id": "huyg001/4264"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Essen, Hendrik van (1579-1641)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Arnhem (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/1990",
+        "extra": {},
+        "date": "1638-10-29",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1990",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.100\">Mijn zoon wil graag luitenant worden; wilt gij hem aanbevelen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Uyt Arnem, den 19/29 Octob. 1638.</p>\n</div>\n</div>\n"
+}

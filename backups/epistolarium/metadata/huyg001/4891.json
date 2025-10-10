@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-11-01 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/4891"
+            },
+            {
+                "score": "39%",
+                "title": "1669-10-12 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6725"
+            },
+            {
+                "score": "39%",
+                "title": "1624-02-13 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0214"
+            },
+            {
+                "score": "38%",
+                "title": "1651-09-24 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5181"
+            },
+            {
+                "score": "37%",
+                "title": "1632-12-19 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/0742"
+            },
+            {
+                "score": "36%",
+                "title": "1644-04-18 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3498"
+            },
+            {
+                "score": "35%",
+                "title": "1680-02-03 (Huygens, Constantijn - Ruysch)",
+                "id": "huyg001/7146"
+            },
+            {
+                "score": "35%",
+                "title": "1630-05-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1502"
+            },
+            {
+                "score": "34%",
+                "title": "1644-11-10 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/3835"
+            },
+            {
+                "score": "34%",
+                "title": "1650-05-01 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5040"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Rhenen (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4891",
+        "extra": {},
+        "date": "1648-11-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4891",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Ds. <span class=\"rpername\" title=\"Middelhoven, Michael van (-1652)\">Michael Middelhoven</span>, predikant te Renswoude en een vriend van mij, wordt misschien te Buren beroepen; wilt gij een goed woord voor hem doen bij Z.H.?</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.065\">Grinnibus, sive Rhenis,\nipsis Calend. Novembr. CI\u0186I\u0186CXLVIII.</p>\n</div>\n</div>\n"
+}

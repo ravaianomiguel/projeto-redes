@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-04-17 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0189"
+            },
+            {
+                "score": "84%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "84%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "83%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            },
+            {
+                "score": "83%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "83%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "83%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "83%",
+                "title": "1612-11 (Heinsius, Dani\u00ebl - Groot, Hugo de)",
+                "id": "groo001/0247"
+            },
+            {
+                "score": "83%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "verborum",
+            "proinde"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0189",
+        "extra": {},
+        "date": "1654-04-17",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0189",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">17 Apr. 1654.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.197\">Remitto tibi Epistolas nuncupatorias quas perlegere me voluisti. Video autem maxim\u00e8 in connexione periodorum te laborare, quam proinde nonnullis locis\nrestituere\nconatus sum. Etsi perdifficile fuit sensum sententiamque verborum tuorum quae sane optima est retinere ubique mutato licet ordine. Equidem omnino necessarium nobis studium existimo exercendi excolendique styli utique si nonnunquam in publicum Philosophari velimus. nescio enim qua ratione, sed ita <span class=\"corr\">fieri</span> animadverto ut quanto magis in Mathematicis proficimus, minus nos comitetur orationis ubertas concinnitasque. In me certe quotidie hoc experior neque tamen magni pendo, paucis praefari contentus. quod et Praecipuos quosque Geometras olim factitasse videmus, neque tamen unicam ipsos causam habuisse imbecillitatis suae conscientiam arbitror, sed hanc quoque quod praeclara opera sua nulla verborum commendatione indigere existimarent adeo ut prolixe aut ornate dicere nec potuerint nec voluerint. Spero jam Cyclometricum meum te invicem evolvisse et castigasse, quem proinde in crastinum quoque expectabo. Quaeso n\u00e8 frustra. Vale.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-06-02 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0298"
+            },
+            {
+                "score": "82%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "82%",
+                "title": "1638-06-08 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3569"
+            },
+            {
+                "score": "81%",
+                "title": "1635-04-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2047"
+            },
+            {
+                "score": "81%",
+                "title": "1644-10-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7089"
+            },
+            {
+                "score": "80%",
+                "title": "1642-06-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5762"
+            },
+            {
+                "score": "80%",
+                "title": "1643-08-24 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6383"
+            },
+            {
+                "score": "80%",
+                "title": "1642-03-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5656"
+            },
+            {
+                "score": "80%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "80%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "milonium",
+            "fermatio",
+            "respondit",
+            "nomine",
+            "misi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0298",
+        "extra": {},
+        "date": "1656-06-02",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0298",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.252\">Quod de folio isthic edito scribis cum titulo <span class=\"i\">Specilla</span> Circularia miror quid sit. Meum cert\u00e8 non est, nam cur sine nomine proposuissem curve te inscio? Itaque te rogo atque obsecro ut si quod ejus exemplar nancisci possis confestim mihi mittas, si opus sit remissurus. Et scito non minus ad me pertinere quam ad <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisium</span> quae de specillis prodeunt, qui mihi nunc aemulus est telescopiorum causa et ob novi planetae repertum, quod suis si possit Anglis arrogare conatur. Ad ultimas meas nondum respondit neque de Quadratura libelli quos promiserat adhuc perlati sunt, quod utrumque mihi permolestum est. De aleae ratiocinijs quae misi aequum est ut non\nante aggrediaris quam tua absolveris. Quaestionem in ijs ultimam quam non explicui, in Galliam ad <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonium</span> miseram, qui nihil ad rem respondit. Ipse vero porro <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatio</span> proponendum curavit per Dominum <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span>. Hunc an aliter quam de nomine noveris ex te scire velim et an aliquid memoratu dignum ab ipso profectum videris. Hoc enim acceptior mihi futura est ipsius amicitia, quam humanissimis literis obtulit. Etsi vel eo nomine expetenda esset quod mihi cum <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatio</span> commercium nectere promittat. Vale.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.385\">Epistolam tuam heri meae inclusam ad <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonium</span> misi.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">2 Jun. 1656.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.211\">Aen Mijn Heer Mijn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>\n<br/>Professor der Mathematycken inde Universiteyt\n<br/>Tot Leiden.\n<br/>Heeresteeg.</p>\n</div>\n"
+}

@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "tinaja",
+            "beuning",
+            "ches",
+            "phiole",
+            "vuide",
+            "creu",
+            "experience",
+            "faite",
+            "pays",
+            "doute",
+            "van"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-04 (Th\u00e9venot, Melchis\u00e9dec - Huygens, Christiaan)",
+                "id": "huyg003/1009"
+            },
+            {
+                "score": "78%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "78%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "78%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "78%",
+                "title": "1662-12-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1080"
+            },
+            {
+                "score": "77%",
+                "title": "1662-07-14 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1032"
+            },
+            {
+                "score": "77%",
+                "title": "1661-12-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0940"
+            },
+            {
+                "score": "77%",
+                "title": "1661-09-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0902"
+            },
+            {
+                "score": "77%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "77%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "pid": "huyg003/1009",
+        "language": "French"
+    },
+    "pid": "huyg003/1009",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.498\">Jay mille remercimens a vous faire de la relation de Monsieur <span class=\"rpername\" title=\"Caron, Fran\u00e7ois (1600-1673)\">Caron</span> et si il auoit la bont\u00e9 de permettre que lon copia cette traduction qu'il a faite de la meilleure des Japonois et quil voulut adiouster mille autres belles Remarques quil a faites en ces pays la il obligeroit fort les honnestes gens de ce pays qui ont eu vn plaisir indicible a en entendre parler quelquefois Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span> vostre pere.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.545\">Je nay point encore la Tinaja, elle est en chemin, Je lattens pour faire des experiences du vuide que vous ne sauries faire dans vos vessies. pour celle de tirer la phiole vuide dair Je ne la concois pas pour jmpossible dans la Tinaja, vne vessie attach\u00e9e au col de la phiole et de l'autre bout au bondon qui ferme le recipient dans la machine de Monsieur <span class=\"upername\">Boyles</span> pouuant ce me semble suffire a cette experience, mais J'\u00e9cris sy mal que Jay creu plus a propos de vous enuoier d'une autre main ce que Jauois a vous dire sur ces matieres et aussy la maniere de tailler les pieres que vous maues demandee. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.506\">Monsieur\n<br/>Vostre tres-humble et tres-obeissant seruiteur\n<br/><span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Theuenot</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.546\">Nos Messieurs de ches Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span> ne douteront jamais de la uerite de lexperience que vous aues faite, et ce fut le seul Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">van beuning</span> qui mit sur le tapis ce doute du quel J'auois tach\u00e9 de le guerir ches luy un jour que Je luy rendis visite et que je luy parl\u00e9 de vostre experience. jay creu estre oblig\u00e9 de faire\ncette iustice a nos Messieurs et que ce doute sera bien plus excusable dans la personne de Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">van Beuning</span> que dans celles de nos philosophes qui scauent et connoissent la solidite de vostre esprit.</p>\n\n<p lang=\"fr\" n=\"p6\" r=\"1.659\">Je suis en peine de nauoir point eu responce de Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span>, agrees sil vous plaist que je luy face icy mes tres humbles baisemains.</p>\n</div>\n"
+}

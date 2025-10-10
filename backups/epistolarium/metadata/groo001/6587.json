@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6587"
+            },
+            {
+                "score": "91%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "90%",
+                "title": "1638-11-06 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3830"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "90%",
+                "title": "1636-02-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2475"
+            },
+            {
+                "score": "90%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "90%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "90%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "90%",
+                "title": "1637-10-09 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3292"
+            },
+            {
+                "score": "90%",
+                "title": "1635-10-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2298"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "scire",
+            "nemo",
+            "extra",
+            "urbem",
+            "magna"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6587",
+        "extra": {},
+        "date": "1643-12-12",
+        "language": "Latin"
+    },
+    "pid": "groo001/6587",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.214\">Videris mihi hinc stare, inde causam dicere. Excusas inimicos de iis super quibus nemo hic eos excusat; me accusas de iis de quibus nemo me hic accusat, nec puto accusabit quisquam extra Hollandos vestros. Non aequum est ut ego aut libertatem meam aut dignitatem aliorum commodis subiiciam. Inscriptiones tuae ad me honestae sunt, sed sunt qui veniunt ab aliis aliter instituti. De industria res agitur, et Suedi, ad quos hoc pertinet, mihi succensent. Quare rogo in posterum, si urgearis, des literas ad uxorem; postea ego videro quid mihi faciendum sit. Interim velim scire editionibus nostris quid\nobstet, ut deliberem quid agendum sit. Abit aetas et periculosum est aliquid tale heredibus relinquere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.307\">Filiorum meorum maximus apud Venetos est, et nescio an quid transacturus sit, exortis novis difficultatibus circa dilectus apud Rhetos et Helvetios. De minimo in magna sumus sollicitudine. Scripsit ad nos 19 Novembris, capta Rothwila, ex castris ad eam urbem. Sed ex eo tempore tot ad Detlingam partim caesi, partim dediti, tot capti ad Memmingam, tot in fuga interfecti, dissipatus omnis exercitus in magna nos tenent formidine.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.123\">Forte hae clades Gallos facient ad pacem proniores. Quos adducit <span class=\"rpername\" title=\"Tour d'Auvergne, Henri de la (1611-1675)\">vicecomes Turenae</span> pauciores sunt quam ut supplendae huic cladi sufficiant. Quod seorsim divertunt <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">Davausius</span> et <span class=\"rpername\" title=\"Servien, Abel (1593-1659)\">Servianus</span> id non extra morem est, magnus enim est et huic et illi comitatus. Opipare exceptum gaudeo. Goringius pro rege Angliae clam in urbem venit praetentandis vadis; mox solenni more intrabit. Offensi fuere parlamentarii, quod in scripto <span class=\"upername\">comitis Harcurtii</span> comprehensum esset scire velle quae eos causa ad arma egeri\u2039n\u203at, ut ea componi possint ex legibus et moribus antiquis. Id vero minime placet episcoporum eiectoribus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.430\">Tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 12 Decembris 1643.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.087\">Rogo me commendes uxori. Liberos et amicos saluto. Velim scire an spes sit fore ut recudantur apud vos Parthenius et Praedestinatus. P. 26, linea 7 Dissertationis alterius de Americanis gentibus explicatius poni velim: \u2018Pari modo, id est quaerendo.\u2019</p>\n</div>\n"
+}

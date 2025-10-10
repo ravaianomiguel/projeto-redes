@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Gent, Willem van (fl. 1635)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/1176",
+        "senderLoc": "Amersfoort (nl)",
+        "recipientLoc": "[Neer (nl)]",
+        "extra": {},
+        "date": "1635-07-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1176",
+    "keywords": {
+        "words": [
+            "kapitein",
+            "compagnie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-07-20 (Gent, Willem van - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/1176"
+            },
+            {
+                "title": "1646-05-06 (Haersolte, Rutger van - Huygens, Constantijn)",
+                "score": "66%",
+                "id": "huyg001/4334"
+            },
+            {
+                "title": "1639-07-04 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "score": "64%",
+                "id": "huyg001/2153"
+            },
+            {
+                "title": "1629-09-20 (? - Huygens, Constantijn)",
+                "score": "63%",
+                "id": "huyg001/0470"
+            },
+            {
+                "title": "1636-04-15 (Huyghens, Rutger - Huygens, Constantijn)",
+                "score": "62%",
+                "id": "huyg001/1375"
+            },
+            {
+                "title": "1647-09-04 (Hume, Alexander - Huygens, Constantijn)",
+                "score": "59%",
+                "id": "huyg001/4660"
+            },
+            {
+                "title": "1646-05-10 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "score": "58%",
+                "id": "huyg001/4340"
+            },
+            {
+                "title": "1640-01-31 (Gent, Barthold van - Huygens, Constantijn)",
+                "score": "58%",
+                "id": "huyg001/2308"
+            },
+            {
+                "title": "1646-07-07 (Brasser, W. - Huygens, Constantijn)",
+                "score": "57%",
+                "id": "huyg001/4394"
+            },
+            {
+                "title": "1640-02-28 (Essen, Hendrik van - Huygens, Constantijn)",
+                "score": "57%",
+                "id": "huyg001/2319"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.235\">Ik ben wel weer wat beter, maar kan toch nog niet paardrijden.\nAls er eene compagnie van mijn regiment vacant wordt, zou ik gaarne zien, dat <span class=\"upername\">Leopold van Caerthuijsen</span>, kapitein-luitenant van mijne compagnie te Maastricht en gehuwd met eene natuurlijke dochter van mijn broer, <span class=\"rpername\" title=\"Gent, Otto van (-1640)\">baron van Dieden</span>, kapitein werd .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Amersfort, le 20<span class=\"sup\">me</span> Juillet 1635.</p>\n</div>\n</div>\n"
+}

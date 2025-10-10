@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "cometa",
+            "humero",
+            "andromedae",
+            "distans",
+            "peruenerat",
+            "australiore",
+            "aurorae",
+            "austrum",
+            "cathedra",
+            "horologium",
+            "orientalis",
+            "conspectus",
+            "altitudo",
+            "lumine",
+            "duarum",
+            "versus",
+            "aprilis",
+            "lucem",
+            "igitur",
+            "die"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-04 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1394"
+            },
+            {
+                "score": "64%",
+                "title": "1665-04 (Bertet, Jean - Huygens, Constantijn)",
+                "id": "huyg003/1376"
+            },
+            {
+                "score": "56%",
+                "title": "1664 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1302"
+            },
+            {
+                "score": "55%",
+                "title": "1665-09-15 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1459"
+            },
+            {
+                "score": "55%",
+                "title": "1665-04-17 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1393"
+            },
+            {
+                "score": "54%",
+                "title": "1672-03 (Boecler, Johann Heinrich - Chapelain, Jean)",
+                "id": "huyg003/1878"
+            },
+            {
+                "score": "47%",
+                "title": "1664-12 (Kechelius, Samuel Carolus - Huygens, Christiaan)",
+                "id": "huyg003/1297"
+            },
+            {
+                "score": "47%",
+                "title": "1665-03 (Huygens, Christiaan - Schuler, Johannes)",
+                "id": "huyg003/1369"
+            },
+            {
+                "score": "47%",
+                "title": "1677-12 (R\u00f6mer, Ole - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/2116"
+            },
+            {
+                "score": "47%",
+                "title": "1677-11-18 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2109"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-04",
+        "extraFields": [],
+        "appendixOf": "huyg003/1393",
+        "appendices": [],
+        "senderLoc": "[Li\u00e8ge (be)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1394",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1394",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.150\">Alter Cometa conspectus Leodij die 11 Aprilis 1665 primum obseruatus fuit die 11<span class=\"sup\">a</span> hora 3<span class=\"sup\">a</span> matutina iuxta horologium. videbatur autem aequalis aut potius maior praecedente certe multo lucidior.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.032\">Distabat a lucida super cathedra Cassiopeae 33.30\u2032. a lucida in dextro humero Pegasj et cruris eductione 12.14\u2032. Erat igitur in capite Andromedae distans a lucid\u00e2 illic sit\u00e2 circiter 3.45\u2032 versus occidentem declinans nonnihil ad austrum.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.043\">12<span class=\"sup\">a</span> Aprilis visus non est propter nubes.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.381\">13<span class=\"sup\">a</span> circa 3\u00bd iuxta horologium visus est imminutus lumine et magnitudine ob auroram, distans ab eadem in humero Pegasj 19.41\u2032 ab eadem in Cathedra 31.53\u2032 erat altitudo huius orientalis \u00bd hor\u00e2 ante obseruationem 32.30\u2032. Peruenerat igitur Cometa ad humerum Sinistrum Andromedae distans 2<span class=\"sup\">o</span> fere ab Australiore duarum illic sitarum versus austrum et paululum declinans ad occidentem.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.188\">14 Aprilis distabat ab eadem in humero Pegasi 22.15\u2032 ab eadem in Cathedra Cassiopeae 31.56\u2032 erat altitudo orientalis huius 34.18\u2032. Peruenerat igitur Cometa ad axillam Andromedae, distans circiter 2.15 versus ortum declinando nonnihil versus Austrum ab australiore duarum in humero Sinistro Andromedae.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.041\">15<span class=\"sup\">a</span> Aprilis distabat ab eadem in humero Pegasi 25.15\u2032 ab eadem in Cassiopea 33 4\u2032 eleuatio arcturi 39.58\u2032. Erat igitur in Pisce boreo immediate sub australiore trianguli in illius capite.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.180\">Haec obseruatio accurata esse non potuit, propter refractionem erat enim Cometa vicinus horizontj, nec differri propter lucem surgentis aurorae.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.257\">16. conspectus est orirj circa 3\u00bd matutinam sed tenuj lumine ob aurorae lucem qu\u00e2 factum est vt non licuerit obseruare distantiam eiusdem ab alijs stellis.</p>\n</div>\n"
+}

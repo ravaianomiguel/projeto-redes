@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-16 (Baerle, Jacomina van - Huygens, Constantijn)",
+                "id": "huyg001/3256"
+            },
+            {
+                "score": "64%",
+                "title": "1642-04-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5685"
+            },
+            {
+                "score": "64%",
+                "title": "1660-01-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5629"
+            },
+            {
+                "score": "64%",
+                "title": "1640-03-24 (Dodock, Jean Casimir - Huygens, Constantijn)",
+                "id": "huyg001/2333"
+            },
+            {
+                "score": "63%",
+                "title": "1634-07-23 (Junius, Odilia - Huygens, Constantijn)",
+                "id": "huyg001/0962"
+            },
+            {
+                "score": "63%",
+                "title": "1620-06-29 (Groot, Hugo de - Prouning, Jacob)",
+                "id": "groo001/0604"
+            },
+            {
+                "score": "63%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "63%",
+                "title": "1635-02-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1977"
+            },
+            {
+                "score": "63%",
+                "title": "1660-12 (Huygens, Constantijn - Conrart, Valentin)",
+                "id": "huyg001/5669"
+            },
+            {
+                "score": "62%",
+                "title": "1635-07-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2200"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "zoon"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Baerle, Jacomina van (-1651)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3256",
+        "extra": {},
+        "date": "1643-05-16",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3256",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.296\">Gij moet mij met de broeders <span class=\"upername\">Van Dorp</span> en <span class=\"upername\">Van Baerle</span> raad geven, wat ik met mijn zoon <span class=\"rpername\" title=\"Beck, Hendrick (1621-1688)\">Hendrik</span> moet doen.\nOver mijn anderen zoon <span class=\"upername\">Samuel</span> te Delft ben ik ook niet gerust. Men kan toch veel verdriet van zijne kinderen hebben. Gij moet mij helpen en raden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Den 16 Mey 1643.</p>\n</div>\n</div>\n"
+}

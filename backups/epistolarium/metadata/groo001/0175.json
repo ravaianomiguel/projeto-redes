@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Pijnacker, Cornelis van (1570-1645)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0175",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1609-10-12",
+        "language": "Dutch"
+    },
+    "pid": "groo001/0175",
+    "keywords": {
+        "words": [
+            "noel",
+            "weyselare",
+            "verhulst",
+            "contributie",
+            "betaelt"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1609-10-12 (Pijnacker, Cornelis van - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0175"
+            },
+            {
+                "title": "1631-02-14 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "score": "50%",
+                "id": "groo001/1586"
+            },
+            {
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "50%",
+                "id": "groo001/3142"
+            },
+            {
+                "title": "1637-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "49%",
+                "id": "groo001/3136"
+            },
+            {
+                "title": "1639-06-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "49%",
+                "id": "groo001/4150"
+            },
+            {
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "score": "49%",
+                "id": "huyg001/0312"
+            },
+            {
+                "title": "1629-05-27 (Reigersberch, Nicolaas van - Reigersberch, Maria van)",
+                "score": "49%",
+                "id": "groo001/1403-01"
+            },
+            {
+                "title": "1635-06-25 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "49%",
+                "id": "groo001/2160"
+            },
+            {
+                "title": "1629-08-31 (Reigersberch, Johan van - Groot, Hugo de)",
+                "score": "49%",
+                "id": "groo001/1420"
+            },
+            {
+                "title": "1625-05-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "48%",
+                "id": "groo001/0978"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mijn heer.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.306\">Ick gebiede my dienstich tot UE latende weten dat toonderse dezes my verclaert heeft dat Noel Verhulst haren tegenwoordigen man over veel jaren gewoont heeft tot Weyselare in Vlaenderen tusschen Oostende ende Yper ende de contributie aen de heren Staten betaelt als selffs wesende hooftman ende overbrenger vande voors. contributien. Nu is de vraege off de geenige dye contributie als vooren geseyt is betaelt hebben capaces fuerint successionum. En genomen dat het selve also is, wat voor bewijs daer toe sal dyenen, off van node soude wesen dat Noel Verhulst soude moeten reysen tot Weyselare ende aldaer certificatie vande magistraten becomen: rogo ut ipsi tribus verbis non gravate\nconsilium des, ad restim res redit cum misera supplice, commendata mihi est a Domino de Poelgeest, vel multo magis ab ipso Deo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.246\"><span class=\"rpername\" title=\"Baudius, Dominicus (1561-1613)\">Baudii</span> negotium cum Harpya ista transactum est hortatu et instigatione quorundam ex nostro collegio, ad quos redundabat aliquid maculae ex ipsius imminuto capite. quid faciemus? ferenda speranda multa sunt. <span class=\"i\">\u1f10\u03bd \u1f10\u03bb\u03c0\u1f77\u03c3\u03b9\u03bd \u03c7\u03c1\u1f74 \u03c4\u03bf\u1f7a\u03c2 \u03c3\u03bf\u03d5\u03bf\u1f7a\u03c2 \u1f14\u03c7\u03b5\u03b9\u03bd \u03b2\u1f77\u03bf\u03bd</span>. Ex musaeo nostro ipso Natali Edoardi VI Regis Anglorum an. 1537.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.177\">Tuus nexus\n<br/><span class=\"rpername\" title=\"Pijnacker, Cornelis van (1570-1645)\">C. Pynacker</span>.</p>\n</div>\n</div>\n"
+}

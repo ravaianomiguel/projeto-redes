@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-07-28 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0128"
+            },
+            {
+                "score": "84%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "84%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "84%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "84%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "84%",
+                "title": "1651-11-11 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0103"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "83%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "83%",
+                "title": "1659-02-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0587"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "postquam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0128",
+        "extra": {},
+        "date": "1652-07-28",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0128",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\">Viro Clarissimo <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.231\">Postquam litterae tuae certiorem me fecerunt te peracto itinere tuo <span class=\"upername\">Gandavensi</span> Hagam redijsse, non potui non gratulari tibi adventum tuum, et tractatum\nmeum de Locis Planis <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij</span> transmittere, quaerens ut evm perlegere digneris, et quaecunque repereris minus rect\u00e8 se habere, aut parum placere, subinde notare. Omnia scilicet ingenio tuo subjicio. Cum enim illud perspectum habeam, fore confido ut postquam singula accurat\u00e8 expenderis, non facil\u00e8 quid inventum iri quod aliorum tela habeat reformidandum. Intelligo te diu cum Patre <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio</span> esse collocutum, nec tamen interim te satis commod\u00e8 eius confessionem suae quadraturae mihi posse exprimere. De quo igitur cum excurrere mihi vacabit inter nos agemus. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Lugd. Bat. 28 Julij 1652.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.204\">Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Huijgens</span>, ten huijse van myn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span>\n<br/>in S'graven-hage op t' plein.\n<br/>port\n<br/>met een packjen W<span class=\"sub\">9</span>.</p>\n</div>\n"
+}

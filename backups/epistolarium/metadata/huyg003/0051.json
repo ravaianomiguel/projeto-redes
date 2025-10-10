@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-05-22 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0051"
+            },
+            {
+                "score": "83%",
+                "title": "1648-05-15 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0050"
+            },
+            {
+                "score": "81%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "81%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "80%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "80%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Huygens, Christiaan)",
+                "id": "huyg003/1789"
+            },
+            {
+                "score": "80%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "80%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            },
+            {
+                "score": "80%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "80%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cube",
+            "helice",
+            "duplication",
+            "compas",
+            "enuiron",
+            "degr\u00e9",
+            "cercle",
+            "quarr\u00e9",
+            "puissance",
+            "enuoyer",
+            "examiner",
+            "auteur",
+            "construction",
+            "trouuer",
+            "proportion",
+            "beau",
+            "haye",
+            "cost\u00e9"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0051",
+        "extra": {},
+        "date": "1648-05-22",
+        "language": "French"
+    },
+    "pid": "huyg003/0051",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.473\">Je suis marry de vous auoir enuoy\u00e9 la duplication du Cube que son auteur pensoit auoir trouu\u00e9e, et ie me haste de vous escrire que vous n'y trauailliez point, parce que la faute est trop grossiere; le compas l'a tromp\u00e9, car en esset en ce petit volume qui suit, l'on ne peut y trouuer \u00e0 redire auec le compas, parce que le Cube <span class=\"math\">LK</span> fait sur la ligne <span class=\"math\">HB</span> comme cost\u00e9, n'est point plus petit qu'il ne faut qu'enuiron d'une vintiesme partie d'un cube quadruple du cube <span class=\"math\">AD</span>, comme le cube sur le cost\u00e9 <span class=\"math\">PO</span> n'est point plus petit que le cube double du cube sur <span class=\"math\">AB</span>, que d'enuiron vne centiesme partie.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.590\">Je vous mets icy la mesme [?] figure et construction que l'auteur m'auoit baill\u00e9 pour l'examiner, et assin que vous puissiez mieux lire l'examen, ie m'en vais vous le faire transcrire.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.277\">Il a encore du depuis propos\u00e9 vne autre construction pour la duplication du cube par le moyen du cercle coup\u00e9 en certaine facon, s'il en reussit quelque chose de meilleur, ie vous le appranderay; et vous proposeray cependent vn beau probleme dont vous verrez si vous ou Mr. <span class=\"rpername\" title=\"Pell, John (1610-1685)\">Pell</span> le pourront soudre. Car ie n'en ay point encore v\u00fb la solution.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill63.gif\"/></div></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.372\">Soit l'helice <span class=\"math\">AFB</span> descrite dans le cercle <span class=\"math\">BCX</span>, en sorte qu'il y ayt tousiours mesme proportion de la circonference <span class=\"math\">BCX</span> \u00e0 l'arc <span class=\"math\">BC</span>, que de <span class=\"math\">AB</span> \u00e0 <span class=\"math\">FC</span>, ou que du quarr\u00e9 d'<span class=\"math\">AB</span> au quarr\u00e9 de <span class=\"math\">FC</span>, ou que du Cube d'<span class=\"math\">AB</span> au cube de <span class=\"math\">FC</span>, ou bien de telle puissance d'<span class=\"math\">AB</span> que l'on voudra \u00e0 la puissance de du mesme degr\u00e9 de <span class=\"math\">FC</span>, donner la regle generale pour trouuer la proportion du cercle <span class=\"math\">BCX</span> \u00e0 l'espace compris de la droite <span class=\"math\">AB</span> et de cette helice <span class=\"math\">AFB</span>, de quelque degr\u00e9 qu'elle puisse estre.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.555\">Or si vous estes encore \u00e0 la Haye, lors que vous receurez la presente, ie vous prie de faire auec Mr. vostre pere, que j'aye laiss\u00e9 du canon qu'il m'a promis, car voyla vn tel beau temps pour cet essay, du moins si le ciel est aussi serain et tranquille \u00e0 la Haye, qu'il est icy depuis 8 ou 10 iours.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.263\">En attendant de vos nouuelles, ie vous diray que si l'on nous tient promesse de Pologne qu'on nous doit icy enuoyer la machine volante en realit\u00e9 tout demont\u00e9e,\npour l'examiner, et que si cela arriue, ie vous en envoyeray le modelle. Je suis cependant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p9\" r=\"1.369\">Vostre tresaffectionn\u00e9 seruiteur <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne M.</span></p>\n<p lang=\"?\" n=\"p10\" r=\"1.000\">ce 22 May 1648.</p>\n</div>\n<p lang=\"fr\" n=\"p11\" r=\"1.294\">Je vous prie d'enuoyer le petit mot icy enferm\u00e9 au Sr. <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Scoten</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,100 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "88%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "87%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "86%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "86%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "85%",
+                "title": "1658-01-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0451"
+            },
+            {
+                "score": "85%",
+                "title": "1694-08 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2875"
+            },
+            {
+                "score": "85%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "84%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "84%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "84%",
+                "title": "1658-06 (Pascal, Blaise - ?)",
+                "id": "huyg003/0494"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "punctum",
+            "tangentem",
+            "flexus",
+            "gravitatis",
+            "curvae",
+            "cadet",
+            "concavam",
+            "puncto",
+            "tangens",
+            "tangentes",
+            "corollaria",
+            "axem",
+            "quadraturam",
+            "dato",
+            "latitudo",
+            "existente",
+            "duci",
+            "portionem",
+            "latitudinis",
+            "quaestionis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0419",
+        "extra": {},
+        "date": "1657-10-29",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0419",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro, Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>, <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. a Schooten</span> S.D.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.002\">Clarissime Vir,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.364\">Solutionem quaestionis \u00e0 Domino <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">de Sluze</span> propositae, cujus tangentem, gravitatis centrum, et quadraturam te invenisse mihi scripsisti, atque etiam Geometris, quos h\u00ecc novi proponi voluisti, praeterit\u00e2 hebdomade ab ijsdem accepi. Duobus ego illam proposueram, subindicando ijs ipsam \u00e0 te jam solutam; sed gratulari eandem quoque ab alijs quaeri. Cujus quidem quaestionis (quam san\u00e8 ingeniosam quisque\njudicavit) tangentem, quam unic\u00e8 per ocium mihi quaerere atque invenire datum fuit, cum tangentibus aliorum duorum consentire deprehendi; et quod ad ejusdem quadraturam ac gravitatis centrum attinet, deprehendi simul eos in eandem solutionem incidisse, quamvis diversis vijs illam quaesivisse mihi visi sint. Ade\u00f2 ut minim\u00e8 dubitare queam, quin omnia etiam inventis tuis sint responsura.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill33.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill33.gif\"/></div></p>\n<p lang=\"la\" n=\"p5\" r=\"1.088\">Quae igitur ad tangentem hujus curvae spectant, illa sic se habent.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.046\">Supposit\u00e2 <span class=\"math\">AB \u221e a</span>\n<br/><span class=\"math\">QL \u221e b</span>\n<br/><span class=\"math\">QA \u221e c</span>\n<br/><span class=\"math\">PA \u221e d</span>\n<br/><span class=\"math\">AI \u221e x</span>\n<br/>et <span class=\"math\">IC \u221e y</span>: erit aequatio, exhibens quo pacto tangens PC sit ducenda, quando punctum C est datum, <span class=\"i\">d</span> \u221e 2<span class=\"i\">xx - ax</span>/2<span class=\"i\">a</span> - 3<span class=\"i\">x.</span> At si ipsa ex puncto P in producto axe prodire debeat, erit aequatio <span class=\"figure\"><img alt=\"[huyg003oeuv02fi40.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi40.gif\"/></span>. Ac denique si ipsa ex L, puncto extra axem dato, sit ducenda, aequatio erit <span class=\"figure\"><img alt=\"[huyg003oeuv02fi41.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi41.gif\"/></span>. Quae quidem construi potest,</p>\n<p lang=\"la\" n=\"p7\" r=\"1.342\">utendo tantum rectis lineis et circulis.</p>\n\n<p lang=\"la\" n=\"p8\" r=\"1.245\">Corollaria, [ex praece] dentibus aequationibus resultantia.\n<ul>\n<li><span class=\"listLabel\">1.</span>Cum <span class=\"i\">x</span> est \u221e \u2154 <span class=\"i\">a</span>, erit punctum C supremum punctum curvae, et CI maxima ejus latitudo; ita ut recta eandem ibidem tangens ipsi AB sit futura parallela.</li>\n<li><span class=\"listLabel\">2.</span>Cum 2<span class=\"i\">x</span> est \u221e <span class=\"i\">a</span>, cadet punctum P in punctum A; sed quando 2<span class=\"i\">x</span> est minor qu\u00e0m <span class=\"i\">a</span>, tum punctum P cadet inter A et B; at 2 <span class=\"i\">x</span> existente majore qu\u00e0m <span class=\"i\">a</span> cadet P in productum axem.</li>\n<li><span class=\"listLabel\">3.</span>Cum punctum P est ipsi B proximum, erit C punctum flexus, distinguens ejus portionem concavam \u00e0 convexa, et fit <span class=\"i\">x</span> \u221e \u2153 <span class=\"i\">a.</span></li>\n<li><span class=\"listLabel\">4.</span>Ex collatione aequationis <span class=\"figure\"><img alt=\"[huyg003oeuv02fi42.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi42.gif\"/></span> cum 2<span class=\"sup\">do</span> Corollario sequitur ex puncto quolibet, in producto axe dato, unam duntaxat tangentem duci posse; sed ex puncto quocunque in axe usque ad extremum punctum, \u00e8 quo tangentem ducere licet, duas semper diversas duci posse, quarum una concavam et altera convexam portionem contingat. Ubi simul liquet, \u00e0 parte maximae latitudinis hujus curvae non praeter unum punctum flexus reperiri. Atque haec quidem, quae \u00e0 sinistra\nparte maximae latitudinis siunt; quae ver\u00f2 ad dextram hujus contingunt, ubi linea aliter est flexa, et tangentes facilius duci queunt, ipsa sic se habent.</li>\n</ul></p>\n<p n=\"p9\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill34.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill34.gif\"/></div></p>\n<p lang=\"la\" n=\"p10\" r=\"1.177\">Supposit\u00e2 <span class=\"math\">AB \u221e a</span>\n<br/><span class=\"math\">BS \u221e d</span>\n<br/><span class=\"math\">VB \u221e x</span>\n<br/>et <span class=\"math\">VE \u221e y</span>: erit aequatio, exhibens quo pacto tangens SE duci possit, puncto E existente dato, <span class=\"i\">d</span> \u221e 2<span class=\"i\">xx</span>/<span class=\"i\">a</span> - 3<span class=\"i\">x.</span> Sed, quando punctum S datum est, aequatio erit <span class=\"math\">xx + 1\u00bd dx - \u00bd ad \u221e 0</span>. Quod ver\u00f2 aequationem concernit, qu\u00e2 tangentem hanc, \u00e8 puncto, extra axem dato, ducere licet, ipsius quidem atque superioris par ratio est.</p>\n\n<p lang=\"la\" n=\"p11\" r=\"1.228\">Hinc sequentia Corollaria emergunt.\n<br/>1. Cum <span class=\"i\">a</span> est \u221e 3<span class=\"i\">x</span>, seu <span class=\"i\">x</span> \u221e \u2153 <span class=\"i\">a</span>, erit tangens (ut supra) axi parallela.\n<br/>2. <span class=\"i\">a</span> nunquam minor esse potest qu\u00e0m 3<span class=\"i\">x</span>, atque idcirco punctum S in axem cadere unquam potest.\n<br/>3. Ab hac parte nullum est flexus punctum.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.422\">Rel[iqua ad] quadraturam et gravitatis centrum hujus curvae spectantia, sunt hujusmodi.</p>\n<p n=\"p13\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill35.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill35.gif\"/></div></p>\n<p lang=\"la\" n=\"p14\">Fiat BG \u221e GC; BM \u221e MO \u221e OC; ducanturque perpendiculares MR, GK, et OQ, secantes curvam in L, H, et N. Deinde, assumpt\u00e2 HK \u221e \u2153 HG, vel NQ \u221e \u215b NO, vel LR \u221e 1 \u00bc LM, erit \u25ad BW \u221e datae figurae BZLHNVCSB.</p>\n<p lang=\"it\" n=\"p15\" r=\"1.100\">2<span class=\"sup\">do</span>. Ducendo NT parallelam BO, erit \u25ad BN \u221e portioni BZL HNOSB, adeoque \u25ad TQ + \u25ad OW \u221e reliquae portioni NVCSN; et \u25ad TK \u221e portioni NVCXN.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.123\">3<span class=\"sup\">tio</span>. NOS erit maxima latitudo curvae; L punctum flexus; et portio BZL \u221e portioni LHN.</p>\n<p lang=\"?\" n=\"p17\" r=\"1.036\">4<span class=\"sup\">to</span>. Sumendo CA \u221e \u2156 BC, erit A centrum gravitatis datae figurae BZLHNVCSB.</p>\n<p lang=\"la\" n=\"p18\" r=\"1.538\">Quibus cum abund\u00e8 quaesitis tuis satisfactum putent, rogarunt ut vicissim tibi, in\ngratiarum actionem, tangentes, quadraturas, atque gravitatis centra trium sequentium figurarum invenienda proponerem.</p>\n\n<p lang=\"it\" n=\"p19\" r=\"1.134\">Esto AG diameter; FD semi-ordinata; AD \u221e <span class=\"i\">x</span>; DF \u221e <span class=\"i\">y</span>: sitque AG cognita et \u221e <span class=\"i\">a.</span></p>\n<p n=\"p20\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill36.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill36.gif\"/></div></p>\n<p lang=\"?\" n=\"p21\" r=\"1.001\">Proprietates.</p>\n\n<p lang=\"fr\" n=\"p22\" r=\"1.104\">1 mae figurae.</p>\n<p lang=\"en\" n=\"p23\" r=\"1.843\"><span class=\"i\">aax</span> \u221e <span class=\"i\">y</span><span class=\"sup\">3</span> + 2<span class=\"i\">ayy</span> + <span class=\"i\">aay.</span></p>\n<p lang=\"?\" n=\"p24\" r=\"1.002\">2<span class=\"sup\">dae</span> figurae.</p>\n<p lang=\"en\" n=\"p25\" r=\"1.813\"><span class=\"i\">y</span><span class=\"sup\">6</span> \u2731 - 3<span class=\"i\">axy</span><span class=\"sup\">4</span> - 2<span class=\"i\">aaxy</span><span class=\"sup\">3</span> + 3<span class=\"i\">aaxxyy</span> - 6<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">xxy</span> <span class=\"figure\"><img alt=\"[huyg003oeuv02fi43.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi43.gif\"/></span>.</p>\n<p lang=\"en\" n=\"p26\" r=\"1.055\">3<span class=\"sup\">tiae</span> figurae.</p>\n<p lang=\"?\" n=\"p27\" r=\"1.000\"><span class=\"i\">x</span> + <span class=\"i\">y</span> \u221e \u221a\u221a <span class=\"i\">ax</span><span class=\"sup\">3</span>.</p>\n\n<p lang=\"la\" n=\"p28\" r=\"1.298\">Quantum ad constructionem centri gravitatis atque quadraturae harum trium figurarum spectat, asserunt illam omnino facilem esse; et quantum ad inveniendas tangentes, modum easdem \u00e8 vestigio investigandi extare in <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span>. His vale ac me amare perge.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p29\" r=\"1.000\">Lugd. Bat. 29 Octobris, 1657.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p30\" r=\"1.251\">A Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span>, ten huijse van Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlechem</span>. in S' Graven-hage. op t' pleijn.\n<br/>cito cito port.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "non"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-09-16 (Huygens, Constantijn - Gronovius, Johannes Fredericus)",
+                "id": "huyg001/6769"
+            },
+            {
+                "score": "39%",
+                "title": "1629-01-31 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0428"
+            },
+            {
+                "score": "38%",
+                "title": "1657-12-18 (Huygens, Constantijn - Gronovius, Johannes Fredericus)",
+                "id": "huyg001/5560"
+            },
+            {
+                "score": "34%",
+                "title": "1677-11 (Leeuwenhoek, Antoni van - Brouncker, William)",
+                "id": "leeu027/0035"
+            },
+            {
+                "score": "31%",
+                "title": "1631-03-03 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0582"
+            },
+            {
+                "score": "31%",
+                "title": "1640-04-07 (Groot, Hugo de - Spiring Silvercrona, Petter)",
+                "id": "groo001/4592A"
+            },
+            {
+                "score": "31%",
+                "title": "1625-11-09 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1028"
+            },
+            {
+                "score": "30%",
+                "title": "1633-03-22 (Huygens, Constantijn - Lesno, \u00e0)",
+                "id": "huyg001/0772"
+            },
+            {
+                "score": "29%",
+                "title": "1633-03-31 (Huygens, Constantijn - Boddens, Johannes Baptist)",
+                "id": "huyg001/0773"
+            },
+            {
+                "score": "29%",
+                "title": "1627-10-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1191"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-09-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "recipient": "Gronovius, Johannes Fredericus (1611-1671)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6769",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6769",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.119\">Den hierbij gaanden brief van <span class=\"upername\">Chapelain</span> bracht mijn <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Archimedes</span> mee, die ziek uit Frankrijk t'huis is gekomen.\n\u2018A. <span class=\"upername\">Gellium</span>, si inter membranas meas repertus fuisset, illico misissem; non fuisse, et reipublicae literariae et mea praecipue caussa doleo, quod hanc occasionem tibi, tanto amico, gratificandi occupare non contigerit\u2019 ....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hag., XVI Kal. Oct. CI\u0186I\u0186CLXX.</p>\n</div>\n</div>\n"
+}

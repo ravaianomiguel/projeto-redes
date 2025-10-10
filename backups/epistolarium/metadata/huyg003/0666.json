@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-09 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0666"
+            },
+            {
+                "score": "77%",
+                "title": "1658-05-10 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0485"
+            },
+            {
+                "score": "67%",
+                "title": "1675-05-01 (Huygens, Christiaan - Justel, Henri)",
+                "id": "huyg003/2026"
+            },
+            {
+                "score": "66%",
+                "title": "1664-07-31 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1247"
+            },
+            {
+                "score": "66%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "65%",
+                "title": "1674-07-07 (Hautefeuille, Jean de - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/2028"
+            },
+            {
+                "score": "64%",
+                "title": "1669-09-07 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1759"
+            },
+            {
+                "score": "64%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "64%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "64%",
+                "title": "1664-03-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1218"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vibration",
+            "balancier",
+            "detente",
+            "dent",
+            "lhorloge",
+            "renouuellement",
+            "poids",
+            "quainsi",
+            "languette",
+            "tomber",
+            "vibrations",
+            "roberual",
+            "rou\u00eb",
+            "dents",
+            "contrepoids",
+            "hugens",
+            "passer",
+            "feroit",
+            "nombre",
+            "faudroit"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Chapelain, Jean (1595-1674)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0666",
+        "extra": {},
+        "date": "1659-09",
+        "language": "French"
+    },
+    "pid": "huyg003/0666",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.317\">Dans vn entretien que j'eus le 4 Septembre 1659 auec Monsieur <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberual</span> sur son Dessein dhorloge dont j'ay enuoy\u00e9 la copie a Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> j'ay reconnu que</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.379\">Le gros balancier qui est mis sur le faiste de l'horloge a chaque vibration qu'il\nfait, fait passer vne dent de la rou\u00eb la plus proche de luy et quainsi c'est le balancier qui fait aller lhorloge et non pas le contrepoids quoy que le contrepoids y contribue par sa pesanteur.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.437\">Que si la vibration nestoit entretenue lhorloge n'iroit point quoy que le poids tirast, lequel en tirant aux autres horloges est le moteur et la cause du mouuement du balancier.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.357\">Que la vibration s'entretient par elle mesme jusques a vn certain nombre de reciprocations contees, passe lesquelles saffoiblissant elles ne feroient plus passer la dent si elles n'estoient renouuellees par vne detente, laquelle au dernier esbranslement de ce certain nombre de vibrations doit faire son effet de renouueller la vibration en sa premiere force, ce qui se fera en faisant tomber vn des poids dispose pour cela dans la Machine ou a ses cost\u00e9s par le moyen de cette detente, laquelle je m'imagine qui s'execute par quelque languette auanc\u00e9e en vne des dents de la roue la plus proche du balancier, la quelle rou\u00eb n'a quautant de dents qu'il en faut pour reuenir juste au nombre des vibrations vtiles pour faire passer chaque dent, et quainsi a chaque retour de cette languette le renouuellement se feroit de la vibration asses forte, et ce qui me le fait imaginer ainsi cest que Monsieur <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberual</span> me dit qua chaque renouuellement de vibrations deuoit tomber sans retour vn de ces poids qui le causeroient, et que quand on monteroit lhorloge il y faudroit mettre autant de ces poids quil en faudroit pour la faire aller vingtquatre heures par exemple plus ou moins selon qu'on voudroit.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.315\">Il ne mexpliqua point comment cette detente feroit tomber ces poids pour le branslement du balancier. Il me dit seulement que cestoit le moins difficile et que cela se pouuoit faire en cent manieres par les intelligens en mechanique comme Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</p>\n</div>\n"
+}

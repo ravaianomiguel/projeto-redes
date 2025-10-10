@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658 (Veen, Jacob van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0005"
+            },
+            {
+                "score": "60%",
+                "title": "1682-04-23 (Lantschot, Hendrik van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0071"
+            },
+            {
+                "score": "60%",
+                "title": "1665-03-06 (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0035"
+            },
+            {
+                "score": "60%",
+                "title": "1669-04-05 (Nierop, Dirck Rembrantsz van - Huygens, Christiaan)",
+                "id": "huyg003/1724"
+            },
+            {
+                "score": "60%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "60%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "59%",
+                "title": "1660-11-08 (Jan Hendriken - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0018"
+            },
+            {
+                "score": "59%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "58%",
+                "title": "1660-12-30 (Boddens, Abraham - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0020"
+            },
+            {
+                "score": "57%",
+                "title": "1665-02-19 (Veen, Jacob van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0034"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "afgrond",
+            "zegt"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Veen, Jacob van (1604-1674)",
+        "recipient": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "senderLoc": "Alkmaar (nl)",
+        "recipientLoc": "[Nieuwe Niedorp (nl)]",
+        "pid": "nier005/0005",
+        "extra": {
+            "alt_id": "ML05"
+        },
+        "date": "1658",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0005",
+    "text": "\n<div class=\"letter\">\n\n\n<p lang=\"nl\" n=\"p1\" r=\"1.194\">Queritur, als de Wereld in de Ecliptica loopt, hoe dat zy evenwel altoos in drie regte linien tusschen 't Zuyden en 't Noorden blyft?</p>\n<div class=\"poem\" lang=\"nl\">\nEy zegt eens Kunstenaar die de afgrond poogt te peylen<br/>\nDoor vaste regels, die wiskonstig niet en feylen,<br/>\nAls gy den Zon verplaast, en hem zegt stil te staan<br/>\nEn 't Aardryk in Zons weg doet dagelyks omme gaan.<br/>\nHoe is het mogelyk zyn uytweg te beschrijven,<br/>\nEn tusschen Zuyd en Noord hem eeuwig te zien blyven?<br/>\n</div>\n<div class=\"poem\" lang=\"nl\">\nZo gy wiskunstig weet dit voorstel solveeren,<br/>\nZal ik voor uwe jonst een Vaatje Wyn vereeren<br/>\nEn roemen over al dat ik nooyt iemand von,<br/>\nBy 't Menschelyk geslagt die d'afgrond beter kon.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\"><span class=\"rpername\" title=\"Veen, Jacob van (1604-1674)\">Jacob van Veen</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">1658</p>\n</div>\n</div>\n"
+}

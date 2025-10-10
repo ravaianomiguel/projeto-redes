@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "delft",
+            "passee",
+            "recommandation",
+            "examin\u00e9",
+            "famille",
+            "luij",
+            "veu",
+            "ordinaire",
+            "frere",
+            "voulu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-12-22 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2154"
+            },
+            {
+                "score": "81%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "80%",
+                "title": "1679-10-05 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2197"
+            },
+            {
+                "score": "80%",
+                "title": "1679-08-30 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2189"
+            },
+            {
+                "score": "78%",
+                "title": "1661-03-03 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/XXXVI"
+            },
+            {
+                "score": "78%",
+                "title": "1678-10-13 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2140"
+            },
+            {
+                "score": "78%",
+                "title": "1679-06-13 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2177"
+            },
+            {
+                "score": "78%",
+                "title": "1680-03-19 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2219"
+            },
+            {
+                "score": "78%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "78%",
+                "title": "1679-01-26 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2159"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-12-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Doublet, Philips (1633-1707)",
+        "pid": "huyg003/2154",
+        "language": "French"
+    },
+    "pid": "huyg003/2154",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haije le 22. Decemb. 1678.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.383\">Monsieur <span class=\"upername\">Putman</span> Frere de Monsieur le Baillij de Delft apres avoir fait une promenade aux Indes, et veu et examin\u00e9 tout ce qu'il ij a de curieux en ce monde la, n'aijant pas voulu negliger la bonne occasion qui se presentoit par le depart de nos Ambassadeurs, pour voir aussi la France, et estant presentement a Paris, je n'ay pas voulu refuser a la priere de Monsieur son frere susdit, un petit mot de recommandation pour luij a Vostre Seigne. qu'il souhaitte fort de cognoistre plus particulierement qu'il n'a fait jusques astheure; Je croy qu'il vous souviendra de l'avoir veu et d'avoir est\u00e9 en conversation auec luij l'annee passee a Delft, a certaine vente qui se faisoit chez ces Messieurs de curiositez Indiennes, ou vous estiez fort satisfait de son entretien, et asseurement vous le serez encore d'avantage avec le temps, estant tres inform\u00e9 de tout ce qui concerne ce pays la, et qu'il a examin\u00e9 fort soigneusement. Il sera bien aise aussi d'avoir par vostre moijen cognoissance auec d'autres personnes curieuses comme vous de particularitez de ces Paijs eloignez, et surtout dans la belle famille Indienne, de Madame <span class=\"rpername\" title=\"Boudaen, Constantia (1626-)\">Caron</span>, en cas qu'il ne l'aijt veue desja ce qui ne seroit pas estrange als Landtssluy sijnde qui se trouvent d'ordinaire les premiers, mesme il pourroit estre que vous l'aurez desia veu la dedans, et qu'ainssi ma lettre de recommandation ne luy seruira de rien comme je l'espere, son merite le recommandant assez quand on a l'auantage de le coignoistre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.381\">Pour le reste je me raporte a ma derniere de la semaine passee dans la quelle\nje vous ay rendu conte de ce qui se fait icij, depuis il n'est rien arriv\u00e9 que je sache qui vaille la peine de vous estre mand\u00e9. toutte la famille se porte bien encore a l'ordinaire Dieu mercij, et vous baise les mains. Adieu.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.266\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huijgens de Zuijlichem</span> etc.\n<br/>a l'Hostel de la Bibliotheque du Roij\n<br/>Rue Viuienne a Paris.</p>\n</div>\n"
+}

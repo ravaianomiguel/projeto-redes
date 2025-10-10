@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-07-28 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1442"
+            },
+            {
+                "score": "68%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            },
+            {
+                "score": "67%",
+                "title": "1663-05-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1116"
+            },
+            {
+                "score": "67%",
+                "title": "1662-07-20 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1036"
+            },
+            {
+                "score": "67%",
+                "title": "1672-02-19 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1867"
+            },
+            {
+                "score": "66%",
+                "title": "1665-07-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1432"
+            },
+            {
+                "score": "66%",
+                "title": "1672-02-25 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1870"
+            },
+            {
+                "score": "66%",
+                "title": "1661-11-16 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0919"
+            },
+            {
+                "score": "66%",
+                "title": "1663-06-15 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1121"
+            },
+            {
+                "score": "66%",
+                "title": "1667-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1592"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-07-28",
+        "extraFields": [],
+        "appendixOf": "huyg003/1441",
+        "appendices": [],
+        "senderLoc": "Gen\u00e8ve (ch)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg003/1442",
+        "language": "French"
+    },
+    "pid": "huyg003/1442",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.374\">Mandez au frere <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Louis</span> que je luy scay bon gr\u00e8 de l'information qu'il me vient de donner de sa fabrique.\nJe fais estat d'y passer, ne fut ce que pour veoir ce qu'il y aura \u00e0 faire contre ce sot ingrat et impudent de <span class=\"upername\">Van Genderen</span>.</p>\n</div>\n"
+}

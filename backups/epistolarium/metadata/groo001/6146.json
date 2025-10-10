@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-03-24 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6146"
+            },
+            {
+                "score": "84%",
+                "title": "1643-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6127"
+            },
+            {
+                "score": "80%",
+                "title": "1643-04-04 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6160"
+            },
+            {
+                "score": "80%",
+                "title": "1643-02-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6069"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            },
+            {
+                "score": "80%",
+                "title": "1643-01-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6034"
+            },
+            {
+                "score": "80%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "80%",
+                "title": "1643-03-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6143"
+            },
+            {
+                "score": "79%",
+                "title": "1642-02-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5608"
+            },
+            {
+                "score": "79%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roy",
+            "danemarcq",
+            "angleterre",
+            "geneve",
+            "croyent",
+            "paix",
+            "tenir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6146",
+        "extra": {},
+        "date": "1643-03-24",
+        "language": "French"
+    },
+    "pid": "groo001/6146",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.417\">L'incertitude de la sant\u00e9 du roy nous tient en apprehension. On parle beaucoup de la paix ou trefve, comme aussi de ce que le roy ordonnera pour la regence. Les affaires du <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span> prosperent, la reine y est arriv\u00e9e et le peuple crie pour avoir la paix. Les Hollandois ne se remuent pas encore. Et icy les garnisons de Picardie ont ordre de se tenir coi.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.377\">On dit que le <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">mareschal de Torstensoon</span> pour la seconde fois s'est retir\u00e9 du siege de Fribergh, sans que nous s\u00e7avons bien encore les causes et les suittes. Les Suisses et les Grisons et ceux de Geneve feront bien de se tenir bien unis pour leur conservation et s'exempter de trop grandes dependances des estrangers. Je croy que monsieur <span class=\"upername\">Godefroy</span>, qui est icy pour Geneve, recevra du contentement. Nous attendrons les advis de la paix entre le pape et le <span class=\"rpername\" title=\"Farnese, Odoardo (1612-1646)\">duc de Parme</span>, et ce qui arrivera de Tortona.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.456\">Le <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">roy de Danemarcq</span> se rend puissant par mer et par terre. Les discours en sont divers, quelques-uns croyent que c'est contre Hambourg, autres pour le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span>, autres pour le <span class=\"upername\">roy de Poulogne</span> contre Dantzig. Les Suedois ne laissent pas d'en prendre de l'ombrage. Je penche pour l'opinion de ceux qui croyent qu'il veut assister le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span>, pour ce que cy-devant quelque quinze cents de Danemarcq sont arrivez en Angleterre pour mesme fin.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.553\">Je demeure, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">le vostre.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le 24 Mars 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

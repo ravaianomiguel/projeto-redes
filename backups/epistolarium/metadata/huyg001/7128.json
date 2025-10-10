@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "raad"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-08-03 (Huygens, Constantijn - Riomal, Fran\u00e7ois)",
+                "id": "huyg001/7128"
+            },
+            {
+                "score": "67%",
+                "title": "1635-11-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1288"
+            },
+            {
+                "score": "67%",
+                "title": "1679-08-03 (Huygens, Constantijn - B\u00e9ranger, Pierre de)",
+                "id": "huyg001/7127"
+            },
+            {
+                "score": "65%",
+                "title": "1629-06-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1407"
+            },
+            {
+                "score": "65%",
+                "title": "1643-07-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6332"
+            },
+            {
+                "score": "65%",
+                "title": "1627-07-25 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1162"
+            },
+            {
+                "score": "65%",
+                "title": "1627-10-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1191"
+            },
+            {
+                "score": "64%",
+                "title": "1662-08-03 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5878"
+            },
+            {
+                "score": "64%",
+                "title": "1635-05-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2118"
+            },
+            {
+                "score": "64%",
+                "title": "1628-12-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1348"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-08-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "Riomal, Fran\u00e7ois (fl. 1665-1679)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7128",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7128",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.216\">Z.H. heeft gisteren het geduld gehad, zich in den Raad al de brieven uit Oranje te laten voorlezen. Het stuk, dat gij gezonden hebt, gaat gewijzigd hierbij terug. De heer <span class=\"rpername\" title=\"Beaucastel, de (fl. 1669-1672)\">Beaucastel</span> moet zich tot den Raad richten.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 3<span class=\"sup\">e</span> Aoust 1679.</p>\n</div>\n</div>\n"
+}

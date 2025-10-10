@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-12 (Huygens, Christiaan - Rochard)",
+                "id": "huyg003/0253b"
+            },
+            {
+                "score": "51%",
+                "title": "1644-06-04 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3526"
+            },
+            {
+                "score": "50%",
+                "title": "1655-12 (Huygens, Christiaan - Gangel, Gaspard van)",
+                "id": "huyg003/0253a"
+            },
+            {
+                "score": "48%",
+                "title": "1644-07-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3639"
+            },
+            {
+                "score": "48%",
+                "title": "1637-07-24 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1586"
+            },
+            {
+                "score": "48%",
+                "title": "1637-08-01 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1606"
+            },
+            {
+                "score": "48%",
+                "title": "1644-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3665"
+            },
+            {
+                "score": "47%",
+                "title": "1665-04-23 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1396"
+            },
+            {
+                "score": "46%",
+                "title": "1645-06-09 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3973"
+            },
+            {
+                "score": "46%",
+                "title": "1645-08-08 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/4061"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Rochard (fl. 1655)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0253b",
+        "extra": {},
+        "date": "1655-12",
+        "language": "French"
+    },
+    "pid": "huyg003/0253b",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.365\">Hier au soir nous receumes advis de Rotterdam que nos hardes y estoyent arrivees. Il y a bien 1 mois que nous les attendions.</p>\n</div>\n"
+}

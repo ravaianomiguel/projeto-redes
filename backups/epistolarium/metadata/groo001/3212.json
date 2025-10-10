@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-08-19 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/3212"
+            },
+            {
+                "score": "85%",
+                "title": "1622-06-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0761"
+            },
+            {
+                "score": "85%",
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3016"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "84%",
+                "title": "1614-05-15 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0339"
+            },
+            {
+                "score": "84%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "84%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "84%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "84%",
+                "title": "1639-10-08 (Groot, Hugo de - Israel, Menasse ben)",
+                "id": "groo001/4326"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "probabilia",
+            "multos",
+            "legi",
+            "multis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Gronovius, Johannes Fredericus (1611-1671)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/3212",
+        "extra": {},
+        "date": "1637-08-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/3212",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.307\">Legi Statiana tua, vir doctissime, non mediocri cum voluptate, pridemque nihil habui, quo magis luberet graviora negotiorum interstinguere. Multis locis et hujus et aliorum scriptorum affudisti haud dubiam lucem; multis vocibus parum notum vulgo sensum ex intimis doctrinae penetralibus dedisti. Multas locutiones e latebris eduxisti, quare ut ita  pergas rogo hortorque.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.327\">Epistolae quam dudum est quod ad me miseras, responderam epistola satis longa, in qua annotaveram quaecunque a me olim, Silvas Papinianas cum legerem, margini erant allita; miror eam ad te non pervenisse. Habeo ejus exemplum, sed non mitto; foret enim inutilis is labor, cum pleraque partim abs te partim ab aliis, quos ego non videram, sunt occupata, quaedam autem mea cogitata ita probabilia, ut alia non minus probabilia tibi aut aliis in mentem venerint. Neque vero legi tantum tua haec, sed et alios viros eruditos, quales multos habet Lutetia, ad eorundem invitavi lectionem. Ita non ego tantum tuis faveo studiis, sed et multos tibi fautores colligo.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Vale, mi <span class=\"rpername\" title=\"Gronovius, Johannes Fredericus (1611-1671)\">Gronovi</span>.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.152\">Tibi volens optime\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 19 Augusti 1637.</p>\n</div>\n</div>\n"
+}

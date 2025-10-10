@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6235"
+            },
+            {
+                "score": "89%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "88%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            },
+            {
+                "score": "88%",
+                "title": "1641-01-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4995"
+            },
+            {
+                "score": "88%",
+                "title": "1644-03-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6768"
+            },
+            {
+                "score": "88%",
+                "title": "1643-09-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6403"
+            },
+            {
+                "score": "88%",
+                "title": "1644-02-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6731"
+            },
+            {
+                "score": "87%",
+                "title": "1644-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6813"
+            },
+            {
+                "score": "87%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "87%",
+                "title": "1641-05-04 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5168"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vicquefortius",
+            "heredes",
+            "paenitentiam",
+            "agendum",
+            "duces",
+            "pecunias",
+            "fecit",
+            "batavis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6235",
+        "extra": {},
+        "date": "1643-05-30",
+        "language": "Latin"
+    },
+    "pid": "groo001/6235",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.134\">De mutatione hic circa tutelam regni iam quae scripsi et misi legeris. Videntur et aliae mutationes cum tempore secuturae. Est enim aula plane nova; veteres in odio magno. In proelio ad Rocroium capta dicuntur vexilla CCL. Dat haec res occasionem agendi Batavis.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.015\">De <span class=\"rpername\" title=\"Lucanus (39-65)\">Lucano</span> et poematis et Anthologia rogo urgeas agasque cum domino <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span>, cuius de filio nihil intelligo.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.205\">Jonius quae scribit nihil habent solidi. Grosechius mihi promisit duces hanc pecuniam soluturos, <span class=\"upername\">Vicquefortius</span> se quas haberet pecunias e manibus non amissurum donec filio meo satisfactum esset. Non est aequum me per eos decipi, qui nisi fidem illis habuissem iniecissem manum in ea quae erant Brisaci, sicut fecit <span class=\"rpername\" title=\"Erlach, Johann Ludwig von (1595-1650)\">Erlachius</span>. De Benfeldio nugae sunt. Particula ex testamento ad hanc rem pertinens data Petro fuit post abitum <span class=\"upername\">Diderici</span> e Batavis. Remitto Johnii scriptum, qui alicui usui esse poterit si iure agendum est, ut sane agendum est, nisi <span class=\"upername\">Vicquefortius</span> apertis\nverbis se faciat expromissorem. Non debeo causam tam iustam filii negligere. Interpellationum processit plus satis. Non possunt duces negare se esse heredes, et heredes omnes ad legata solvenda obligantur.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.391\">Inter alia quorum rex defunctus seriam testatus est paenitentiam, est quod marescallum Anchoritanum sine iuris forma fecit interfici, non dando ei ad paenitentiam\nagendam spatio, et quod matrem sivit in rebus arctis vivere, persuasus a <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinali Riceliaco</span> abundare ei pecunias. Nihil idolatricum, nihil superstitiosum in omni morbo eius animadverti potuit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.239\">Vale, mi frater, cum uxore et liberis, et nos ama,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 30 Maii 1643.</p>\n</div>\n<p lang=\"?\" n=\"p8\" r=\"1.030\">Cogita an ibi aliquis sit qui Graece ita noverit ut mea celeriter et minute scripta legere et describere possit.</p>\n</div>\n"
+}

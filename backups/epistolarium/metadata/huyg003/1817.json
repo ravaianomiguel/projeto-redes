@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "trait\u00e8",
+            "voiage",
+            "maladie",
+            "personnes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-10-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1817"
+            },
+            {
+                "score": "84%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "84%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "84%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "84%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "83%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "83%",
+                "title": "1670-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1820"
+            },
+            {
+                "score": "83%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "83%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "82%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-10-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "London (gb)",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1817",
+        "language": "French"
+    },
+    "pid": "huyg003/1817",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 15 Octobre 1670.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.435\">Celle cy vous sera rendue par Monsieur <span class=\"upername\">Morhovius</span> et luy servira d'introduction aupres de vous, si vous l'agreez. Il est Professeur dans l'Academie de Kiel en Holstein, scavant dans les belles lettres, bon Poete et amateur de la Philosophie telle que la pratique vostre Illustre Soci\u00e9t\u00e9 Royale et a ce que j'ay peu comprendre, son voiage en Angleterre n'est a autre sin que d'apprendre a connoistre des personnes qui font tant parler d'eux dans le monde.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.441\">Vous avez sceu Monsieur ma maladie peu moins que mortelle, et n'aurez pas est\u00e8 estonn\u00e8 de n'avoir rien receu de ma part pendant un si long temps. J'ay creu que pour changer d'air et pour me reposer de toute sorte d'affaires, je ne pouuois mieux faire que d'aller faire quelque s\u00e9jour dans le pais natal ce qui en effect m'a bien reussi et il ne s'en faut guere que je n'aye repris mes premieres forces. Je sens mesme quelque tentation d'accompagner mon Pere dans le voiage qu'il va faire en vos quartiers avec Monsieur le Prince d'Orange, mais dans la saison ou nous sommes j'apprehende que la fatigue seroit trop grande pour un reconvalescent comme moy.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.566\">Cependant je vous prie de ne me point laisser ignorer ce qui se fait de nouueau parmy vos Messieurs de la Societ\u00e8 et de m'envoier les Transactions dont les dernieres que j'ay veus sont celles ou vous avez inser\u00e8 mon petit trait\u00e8 des Parelies. Je vous en suis oblig\u00e8, par ce que cela fera qu'il sera examin\u00e8 par plus de personnes.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.307\">Je vis devant que partir de Paris, la seconde partie du livre de Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> de motu, mais n'osay en aucune maniere en entreprendre la lecture, le croyant rempli des calculs tres longs et difficiles. Il vint accompagn\u00e8 d'un autre trait\u00e8 de geometrie d'un de vos Messieurs, dont j'eus bien de la peine aussi a m'abstenir mais j'avois est\u00e8 trop mal trait\u00e8 par ma maladie pour oser contrevenir aux defenses des medecins.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.592\">Je vous baise les mains et suis de tout mon coeur\n<br/>Monsieur\n<br/>Vostre treshumble serviteur\n<br/><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.246\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>, Secretaire de la Societ\u00e8 Royale\n<br/>au Pal mail\n<br/>A Londres.</p>\n</div>\n"
+}

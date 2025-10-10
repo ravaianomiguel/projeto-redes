@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-05-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0289"
+            },
+            {
+                "score": "66%",
+                "title": "1656-07-21 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0316"
+            },
+            {
+                "score": "65%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "64%",
+                "title": "1619-03-26 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "id": "desc004/1002"
+            },
+            {
+                "score": "64%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "63%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "63%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "63%",
+                "title": "1663-01-12 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1091"
+            },
+            {
+                "score": "63%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "63%",
+                "title": "1632-11-01 (Golius, Jacobus - Huygens, Constantijn)",
+                "id": "huyg001/0730"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "expectatio",
+            "depositum",
+            "senarium",
+            "jacere",
+            "expectem",
+            "prior",
+            "casus",
+            "expectationem",
+            "lucretur",
+            "obvenire",
+            "maer",
+            "vicerit",
+            "ten",
+            "ick",
+            "eventura",
+            "puncta",
+            "een",
+            "casuum",
+            "ludo",
+            "utrobique",
+            "tesserae"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0288",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0289",
+        "extra": {},
+        "date": "1656-05-06",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0289",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">De Ratiocinijs in aleae ludo.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.247\">Quanquam in aleae ludo, ubi cuncta fortunae arbitrio parent, incerti sint victoriae eventus, attamen quanto quisque ad vincendum quam ad succumbendum propior sit, ex ludi constitutione certam determinationem accipit. Ut siquis primo jactu una tessera senarium jacere sibi sumat, incertum quidem an superior futurus sit eo certamine nec ne, at quanto verisimilius sit perdere eum quam vincere, per se definitum est, calculoque invenitur. Ita quoque si cum alio hac ratione certem, ut qui prior ter vicerit, quod depositum est lucretur, atque ego jam lusum unum praeceperim. incertum quidem adhuc uter nostrum prior ad tertium perventurus sit. Verum quanti expectatio mea, quantique illius contra aestimari debeat certissimo ratiocinio consequi licet definirique inde, si ludum uti est imperfectum omittere placuerit, quanta major portio ejus quod pignoris loco depositum est mihi quam adversario meo tribuenda esset. Vel si quis in sortem meam succedere cupiat, quo praetio eam me ipsi vendere aequum sit. Atque hinc innumerae quaestiones exoriuntur inter duos treisve aut plures numero collusores. Cumque minime vulgaris sit hujuscemodi supputatio, saepeque utilitate non careat, breviter hic, qua ratione methodoque expedienda sit expediam, ac deinceps etiam quae ad aleam propri\u00e8 sive tesseras spectant explicabo.</p>\n\n<p lang=\"la\" n=\"p3\" r=\"1.216\">Hoc autem utrobique utar fundamento, nimirum, in aleae ludo tanti aestimandam esse cujusque expectationem ad aliquid obtinendum, quantum si habeat, similem expectationem denuo nancisci possit, aequa conditione certans. Uti cum vel 3 vel 7 pari facilitate mihi eventura sunt, hanc expectationem meam 5 valere dico, quia scilicet, si 5 habeam, rursus eo reverti possum ut 3 vel 7 rursus pari necessitate eventura expectem, idque eo in lusu qui alteri damnosus non sit: quemadmodum in sequentibus demonstrabitur.</p>\n<div class=\"section\">\n<h4 lang=\"it\">Propositio.</h4>\n<p lang=\"la\" n=\"p4\" r=\"1.256\">Si vel <span class=\"i\">a</span> vel <span class=\"i\">b</span> expectem, quorum utrumvis aequ\u00e8 facile mihi obvenire queat, expectatio mea tantum valet ac si habeam <span class=\"i\">a</span> + <span class=\"i\">b</span> / 2.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.054\">Si vel <span class=\"i\">a</span> vel <span class=\"i\">b</span> vel <span class=\"i\">c</span> expectem quorum unumquodque pari facilitate obvenire queat, expectatio mea aestimanda est <span class=\"i\">a</span> + <span class=\"i\">b</span> + <span class=\"i\">c</span> / 3.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.265\">Si numerus casuum, quibus mihi eveniet <span class=\"i\">a</span> sit <span class=\"i\">p</span>, numerus vero casuum quibus veniet <span class=\"i\">b</span> sit <span class=\"i\">q</span>. Sumo autem unumquemque casum aeque in proclivi esse, Expectatio mea valebit <span class=\"i\">pa</span> + <span class=\"i\">qb</span> / <span class=\"i\">p</span> + <span class=\"i\">q</span>.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"it\">Propositio 4.</h4>\n<p lang=\"la\" n=\"p7\" r=\"1.065\">Ten drijen uijt &c. hoc pacto, ut qui prior ter vicerit, quod depositum est lucretur, atque ego jam bis vicero.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.172\">Maer het gheen ingeset gerechtiglyck wilden deelen. Sed pecunia de qua certamus, ita ut aequum est, partiri vellemus.</p>\n\n<p lang=\"la\" n=\"p9\" r=\"1.184\">Dat ick even het selfde voordeel &c. Tanto meliorem fore eo casu sortem meam illius sorte, quanto nunc hic melior est, ubi ex tribus lusibus binos habeo, ille ver\u00f2 unum tantummodo. Quia nimirum utrobique &c.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.244\">Dan souden wij gelycke kans hebben, aequatam tunc fore utriusque sortem.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"it\">Propositio 5.</h4>\n<p lang=\"nl\" n=\"p11\" r=\"1.288\">Soo heb ick dan een kans tegen een. &c. Itaque pari facilitate vel <span class=\"i\">a</span> mihi obtinget vel \u00be <span class=\"i\">a</span>.</p>\n\n<p lang=\"nl\" n=\"p12\" r=\"1.082\">Soo dat mijn kans is tot de sijne &c. ut mea sors ad sortem illius se habeat sicut 7 ad 1.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">Post Propositionem 9 ubi de Tesseris.</h4>\n<p lang=\"nl\" n=\"p13\" r=\"1.070\">Van hoeveel reysen men moet nemen &c. quota vice tessera una senarium jacere periclitandum sit, aut reliquorum punctorum aliquod.</p>\n<p lang=\"nl\" n=\"p14\" r=\"1.190\">Dat op eene steen syn 6 verscheyde werpen. Unius tesserae sex esse jactus diversos, quorum quilibet aeque facile eveniat.</p>\n<p lang=\"nl\" n=\"p15\" r=\"1.267\">Want tegen elcke boven leggende ooghen van de eene steen &c. Nam cum singulis tesserae unius jactibus potest unus e senis et alterius tesserae simul evenire.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.247\">Voorts so moet aengemerckt werden &c. Porro notandum duarum tesserarum unum duntaxat esse jactum, qui duo vel duodecim puncta, duos vero jactus qui tria puncta vel undecim efficiant.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"it\">Propositio 10.</h4>\n<p lang=\"la\" n=\"p17\" r=\"1.052\">Die het ten eersten neemt &c. si quis prima vice senarium jacere postulet, apparet unum esse casum quo vincat, lucreturque quod pignori depositum est. quinque vero casus quibus perdat, nihilque habeat.</p>\n<p lang=\"la\" n=\"p18\" r=\"1.114\">Maer hij heeft maer een kans &c. Atqui tantum unus casus est quo prima vice jaciat senarium, quinque vero casus quibus aliud eveniat, itaque ab initio unus casus est qui ipsi det <span class=\"i\">a</span>, quinque vero qui dent \u2159 <span class=\"i\">a</span>, quod per 3<span class=\"sup\">am</span> hujus valet 11/36 <span class=\"i\">a</span>. Quare contra certanti lusori debetur reliquum 25/36 <span class=\"i\">a</span>. Adeoque sors utriusque sive aestimatio expectationis eam rationem sequitur, quae est 11 ad 25.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"en\">In fine tractatus.</h4>\n<p lang=\"la\" n=\"p19\" r=\"1.151\">Gelijck indien ick en nogh een &c. Ut si ludamus duo duabus tesseris. alternisque jacientes hac ratione ut ego vincam cum primum 7 puncta jacero, ille vero, cum primum sibi 6 obtigerit, at ego illi concedam ut prior jacere incipiat. &c.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "noui",
+            "siue",
+            "hucusque",
+            "hugeni",
+            "liceat",
+            "tempore"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-12-06 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/1281"
+            },
+            {
+                "score": "87%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "87%",
+                "title": "1635-10-16 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2315"
+            },
+            {
+                "score": "87%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "87%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            },
+            {
+                "score": "87%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "87%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "87%",
+                "title": "1642-07-25 (Cassius, Christian - Groot, Hugo de)",
+                "id": "groo001/5807"
+            },
+            {
+                "score": "86%",
+                "title": "1639-07-30 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4230"
+            },
+            {
+                "score": "86%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-12-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Praha (cz)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)",
+        "pid": "huyg003/1281",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1281",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.077\">Perillustri, Nobilissimo et Clarissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Suo <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Godefr. Al. Kinner</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.352\">Vix amplius credo, stylum cognosces aut manum amantissimi quondam Tui <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinneri</span>, Praestantissime <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>, et id me\u00e0 quidem siue negligenti\u00e2 siue culp\u00e2, qui tanto hucusque tempore nullas ad te literas dedi. Tenuit me septem, et quod excurrit annos Aula Caesarea non minus ocij quam negotij palaestra, quorum alterum nisi in tam diuturni silentij purgationem admiseris, at confitenti saltem reo, quae tua humanitas est ueniam dabis. Mors demum sub exspiraturi mox anni principium, dum Serenissimum Principem meum uitae, me pariter Aulae uinculo soluit; sed alio nunc adstructum tenet corporis inualitudo, quae \u00e2 pluribus iam quidem annis, uerum a duobus maxim\u00e8 solit\u00f2 insolentius ius in me suum vel iniurias potius exercet, ut non corpus duntaxat aut membra sed ipsum quoque (quod aegrius fero) molestis suis incursionibus animum grauet, quominus assuetis eidem studijs liceat intendere. Tu vero Clarissime <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span> quid interim agis? Quid operum tuorum noui mundo dedisti? Equidem praeter Saturnium Systema, quod Viennam ad me direxeras, nihil \u00e8 tuis hucusque conspexi. Quodsi quid ab eo tempore foecundissima tua Minerva parturijt noui, quantocius, oro, mone, qu\u00f2 tam cupito solatio quam primum liceat frui.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.374\">His paucis finio, donec \u00e8 tuis intelligam te etiamnum meminisse</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Tui</p>\n<p lang=\"la\" n=\"p5\" r=\"1.223\">deuotissimi et amantissimi <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Godefr. Kinner</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Pragae 6 Decembris 1664.</p>\n</div>\n</div>\n"
+}

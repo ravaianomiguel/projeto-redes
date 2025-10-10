@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "escrire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-12-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0932"
+            },
+            {
+                "score": "80%",
+                "title": "1661-12-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0935"
+            },
+            {
+                "score": "78%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "75%",
+                "title": "1661-10-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0909"
+            },
+            {
+                "score": "75%",
+                "title": "1662-03-13 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0993"
+            },
+            {
+                "score": "74%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "74%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "74%",
+                "title": "1661-07-21 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0879"
+            },
+            {
+                "score": "74%",
+                "title": "1661-09-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0902"
+            },
+            {
+                "score": "73%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-12-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0933",
+            "huyg003/0934"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/0932",
+        "language": "French"
+    },
+    "pid": "huyg003/0932",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 13 Decembre.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.673\">N'ayant pas a ce moment assez de loisir pour vous escrire au long Je vous fais ce mot seulement pour accompagner le papier cy ioynt et pour vous dire que le porteur Monsieur <span class=\"upername\">Arel</span> a ordre de vous apporter une autre copie du Chimiste Sceptique puis qu'il semble que l'autre ne vous a pas este rendu. Je pretends vous escrire amplement ce soir par l'ordinaire. Je suis parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.473\">Monsieur\n<br/>Vostre treshumble et tresaffectionn\u00e9 seruiteur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n</div>\n"
+}

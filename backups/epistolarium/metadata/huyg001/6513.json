@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-01-28 (Huygens, Constantijn - Henricy)",
+                "id": "huyg001/6513"
+            },
+            {
+                "score": "55%",
+                "title": "1666-04-22 (Huygens, Constantijn - Amat)",
+                "id": "huyg001/6551"
+            },
+            {
+                "score": "50%",
+                "title": "1665-05-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1404"
+            },
+            {
+                "score": "49%",
+                "title": "1665-07-28 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1434"
+            },
+            {
+                "score": "49%",
+                "title": "1665-04-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1375"
+            },
+            {
+                "score": "49%",
+                "title": "1679-03-07 (Huygens, Constantijn - Giffard, Martha)",
+                "id": "huyg001/7105"
+            },
+            {
+                "score": "48%",
+                "title": "1678-10/1678-11 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0144"
+            },
+            {
+                "score": "48%",
+                "title": "1641-02-23 (Uytenbogaert, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/2653"
+            },
+            {
+                "score": "48%",
+                "title": "1673-03-18 (Swammerdam, Jan - Tiellens, Johan)",
+                "id": "swam001/0044"
+            },
+            {
+                "score": "48%",
+                "title": "1659-07-13 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0016"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-01-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Orange (fr)",
+        "recipient": "Henricy (fl. 1665-1666)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6513",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6513",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.273\">Gij behoeft den heer <span class=\"upername\">Vichet</span> niet aan te bevelen; de heer <span class=\"rpername\" title=\"Chambrun, Jacques Pineton de (-1689)\">Chambrun</span> deed het ook reeds en wij zijn overtuigd van zijne verdiensten.\nMaar wij moeten altijd denken aan het gelijke aantal katholieken en protestanten in alle ambten.\nHoewel het er voor de Munt al heel weinig toe doet.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye. ce 28<span class=\"sup\">e</span> Janv.<span class=\"sup\">r</span> 66.</p>\n</div>\n</div>\n"
+}

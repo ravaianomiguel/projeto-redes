@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-12-07 (Oxenstierna, Johan Axelsson - ?)",
+                "id": "groo001/7183-01"
+            },
+            {
+                "score": "81%",
+                "title": "1644-12-10 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7191"
+            },
+            {
+                "score": "81%",
+                "title": "1645-02-25 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7336"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3467A"
+            },
+            {
+                "score": "81%",
+                "title": "1635-08-10 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2229"
+            },
+            {
+                "score": "81%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "81%",
+                "title": "1637-08-29 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3227"
+            },
+            {
+                "score": "81%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "81%",
+                "title": "1644-06-25 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/6926"
+            },
+            {
+                "score": "81%",
+                "title": "1643-06-20 (Kristina, queen of Sweden - Camerarius, Joachim)",
+                "id": "groo001/6233-02"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellentiis",
+            "praeliminarium",
+            "caesarea",
+            "facilitate",
+            "maiestas",
+            "vestris",
+            "imperii"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/7183",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "recipient": "?",
+        "senderLoc": "Osnabr\u00fcck (de)",
+        "recipientLoc": "?",
+        "pid": "groo001/7183-01",
+        "extra": {},
+        "date": "1644-12-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/7183-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.084\">Illustrissimi domini,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.305\">Absolutis per Dei gratiam praeparatoriis pacis et plenipotentiis hinc inde commutatis, cum ipsa pacis negociatio iam tandem inchoari debeat, post invocatum divini Numinis auxilium, ut cuncta feliciter cedant, id inprimis tam ad omnimodam praeliminarium consumationem quam actionem principalem tum debite fundandam, tum maiori facilitate maturandam, necessario requiritur, ut sive per se sive per suos mandatarios adsint Imperii status, electores, principes, civitates. Sicut enim ea praecipue de causa hactenus tanti temporis bellum sustineri et tam diuturna lentorum praeliminarium fastidia exhaurire necessum fuerat, ut haec ordinibus facultas salva maneret, ita iam absque iis de pace nihil vel iure agi vel cum speratae securitatis effectu statui potest. Etsi vero caesarea Maiestas dato tandem universis et singulis generali salvo conductu iamdudum consenserit, ut libere secureque veniant vel mittant.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.232\">Quia tamen super eo consensu praeter binos nemo adhuc comparuit, explicatiori suae Maiestatis sententia adeoque impulsu opus est, ut confidentius citiusque approperent. Ante omnia igitur id loco primae propositionis postulamus, ut cum Excellentiae vestrae tum ipsa caesarea Maiestas eos, ut se absque ulteriori mora sistant, efficaciter moneant et adhortentur, ne per eos stet quominus sua[e] reipublicae tranquillitas maturius restituatur. Quodsi insuper placuerit Excellentiis vestris id quod per decanum dici fecerant, scripto nobis exhibere, nimirum - si recte percepimus - sibi non incongruum videri, ut ea quae anno 1635 inter regni Sueciae cancellarium et <span class=\"upername\">electorem Saxoniae</span> agitata sunt, reassumantur, etiam mentem nostram de materia tractandorum ulterius aperiemus. Quamprimum vero ordines advenerint, parati erimus ad rem ipsam aggrediendum eaque facilitate tractandum, ut omnibus constet nihil eorum quae ad universi Imperii pacem omni ex parte aequam, tutam, decoram maturandum conducere potuerunt, a nobis omissum esse, idem nobis de Excellentiis vestris indubie promittentes.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.055\">Quas hisce de caetero divinae protectioni commendamus,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">[<span class=\"rpername\" title=\"Oxenstierna, Johan Axelsson (1611-1657)\">J.A. Oxenstierna</span>, <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">J.A. Salvius</span>].</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Osnabrugae, die 27 Novembris anno 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.223\"><span class=\"i\">In dorso staat:</span> Copie de la proposition par messieurs les plenipotentiairs de Suede.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.287\"><span class=\"i\">En in de hand van <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 25 Nov. 1644.</p>\n</div>\n"
+}

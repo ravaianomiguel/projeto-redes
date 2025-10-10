@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Reneri, Henricus (1593-1639)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1042",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "?",
+        "extra": {
+            "alt_id": [
+                "AM1-192-042",
+                "AT034",
+                "EJB054"
+            ]
+        },
+        "date": "1631-06-02",
+        "language": "French"
+    },
+    "pid": "desc004/1042",
+    "keywords": {
+        "words": [
+            "laine",
+            "vent",
+            "air",
+            "\u00e9ther",
+            "pesanteur",
+            "audessus",
+            "place",
+            "plancher",
+            "verre",
+            "tuyau",
+            "tourbillons",
+            "nues",
+            "pores",
+            "imaginez",
+            "ferm\u00e9",
+            "pressent",
+            "sent",
+            "remplir",
+            "vif",
+            "exemple"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1631-06-02 (Descartes, Ren\u00e9 - Reneri, Henricus)",
+                "score": "100%",
+                "id": "desc004/1042"
+            },
+            {
+                "title": "1634-07-02 (Descartes, Ren\u00e9 - Reneri, Henricus)",
+                "score": "78%",
+                "id": "desc004/1064"
+            },
+            {
+                "title": "1643-03-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "78%",
+                "id": "desc004/5372"
+            },
+            {
+                "title": "1644-08 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "78%",
+                "id": "desc004/6445"
+            },
+            {
+                "title": "1632-05-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/1050"
+            },
+            {
+                "title": "1643-02-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/5371"
+            },
+            {
+                "title": "1642-11-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/5360"
+            },
+            {
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/5368"
+            },
+            {
+                "title": "1640-08-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/4259"
+            },
+            {
+                "title": "1640-06-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "77%",
+                "id": "desc004/4245"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.473\">Pour r\u00e9soudre vos difficult\u00e9s, imaginez l'air comme de la\nlaine, et l'\u00e9ther qui est dans les pores comme des tourbillons\nde vent, qui se meuvent \u00e7\u00e0 et l\u00e0 dans cette laine; et pensez\n<div class=\"figure\"><img alt=\"[AT1-205a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-205a.gif\"/></div>\nque ce vent qui se joue\nde tous c\u00f4t\u00e9s entre les\npetits fils de cette laine,\nemp\u00eache qu'ils ne se\npressent si fort l'un\ncontre l'autre, comme\nils pourraient faire sans\ncela. Car ils sont tous\npesants, et se pressent\nles uns les autres autant\nque l'agitation de ce\nvent leur peut permettre, si bien que la\nlaine qui est contre la\nterre est press\u00e9e de\ntoute celle qui est audessus jusques au del\u00e0\ndes nues, ce qui fait\nune grande pesanteur;\nen sorte que, s'il fallait\n\u00e9lever la partie de cette\nlaine, qui est, par exemple, \u00e0 l'endroit marqu\u00e9 <span class=\"math\">O</span>, avec toute\n<span class=\"pageBreak\"/>\ncelle qui est au-dessus en la ligne <span class=\"math\">QPQ</span>, il faudrait une force\ntrles consid\u00e9rable. Or cette pesanteur ne se sent pas commun\u00e9ment dans l'air, lorsqu'on le pousse vers le haut; parce que si\nnous en \u00e9levons une partie, par exemple celle qui est au point\n<span class=\"math\">E</span>, vers <span class=\"math\">F</span>, celle qui est en <span class=\"math\">F</span> va circulairement vers <span class=\"math\">GHI</span>\net retourne en <span class=\"math\">E</span>, et ainsi sa pesanteur ne se sent point: non\nplus que celle que ferait celle d'une roue, si on la faisait\ntourner, et qu'elle f\u00fbt parfaitement en balance sur son essieu.\nMais dans l'exemple que vous apportez du tuyau <span class=\"math\">DR</span>, ferm\u00e9\npar le bout <span class=\"math\">D</span> par o\u00f9 il est attach\u00e9 au plancher <span class=\"math\">AB</span>, le vifargent que vous supposez \u00eatre dedans, ne peut commencer \u00e0\ndescendre tout \u00e0 la fois, que la laine qui est vers <span class=\"math\">R</span> n'aille\nvers <span class=\"math\">O</span>, et celle qui est vers <span class=\"math\">O</span> n'aille vers <span class=\"math\">P</span> et vers <span class=\"math\">Q</span>, et ainsi\nqu'il n'enl\u00e8ve toute cette laine qui est en la ligne <span class=\"math\">OPQ</span>, laquelle\nprise toute ensemble est fort pesante. Car le tuyau \u00e9tant\nferm\u00e9 par le haut, il n'y peut entrer de laine, je veux dire\nd'air, en la place du vif-argent, lorsqu'il descend. Vous direz\nqu'il y peut bien entrer du vent, je veux dire de l'\u00e9ther, par\nles pores du tuyau. Je l'avoue; mais consid\u00e9rez que l'\u00e9ther\nqui y entrera ne peut venir d'ailleurs que du ciel; car encore\nqu'il y en ait partout dans les pores de l'air, il n'y en a pas\ntoutefois plus qu'il en faut pour les remplir; et par cons\u00e9quent, s'il y a une nouvelle place \u00e0 remplir dans le tuyau,\nil faudra qu'il y vienne de l'\u00e9ther qui est au-dessus de l'air\ndans le ciel, et partant que l'air se hausse en sa place.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.540\">Et afin que vous ne vous trompiez pas, il ne faut pas croire\nque ce vif-argent ne puisse \u00eatre s\u00e9par\u00e9 du plancher par aucune\nforce, mais seulement qu'il y faut autant de force qu'il en est\nbesoin pour enlever tout l'air qui est depuis l\u00e0 jusqu'audessus des nues.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.446\">Maintenant, quand il y a de l'air chaud dans un verre,\nimaginez-vous que c'est cette laine dans laquelle il y a des\ntourbillons de vent fort imp\u00e9tueux qui la font \u00e9tendre plus\nque de coutume, et ainsi occuper plus de place que lorsque\nl'air se refroidit. Or il faut que vous sachiez que l'imp\u00e9tuosit\u00e9 de ce vent est plus forte que la pesanteur de toute\nla laine qui est au-dessus, puisqu'elle ne laisse pas de faire\nque les parties de celle qui est au-dessous, s'\u00e9loignent l'une\nde l'autre en se rar\u00e9fiant. Que si on renverse un verre sur une\n<span class=\"pageBreak\"/>\npierre, et qu'on le bouche bien tout autour, l'air qui est\ndedans en se refroidissant, c'est-\u00e0-dire les parties de cette\nlaine cessant d'\u00eatre mues par le vent qui est parmi, n'auront\nplus besoin de tant de place, et ainsi la pesanteur de la laine\nqui est au-dessus commencera \u00e0 avoir son effet en pressant\nle verre tout autour, et le faisant resserrer et retr\u00e9cir en\ndedans le plus qu'il lui est possible. Mais parce que vous dites\nqu'encore que ce verre ne c\u00e8de aucunement, l'air qui est\nenferm\u00e9 dedans ne laissera pas de se refroidir sans se condenser, je l'accorde; car quoique le vent soit beaucoup diminu\u00e9,\nil est toujours suffisant pour \u00e9pandre \u00e7\u00e0 et l\u00e0 dans tout le\ncreux du verre le peu de laine qui y est renferm\u00e9. J'\u00e9cris ceci\nen courant, afin d'envoyer ma lettre d\u00e8s ce soir, et je vous en\npourrai dire jeudi davantage. Adieu.</p>\n</div>\n"
+}

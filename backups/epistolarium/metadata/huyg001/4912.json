@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-02-09 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/4912"
+            },
+            {
+                "score": "55%",
+                "title": "1632-06-29 (Huygens, Constantijn - Zuerius, Jacob)",
+                "id": "huyg001/0688"
+            },
+            {
+                "score": "53%",
+                "title": "1634-05-31 (Pynssen van der Aa, Willem - Huygens, Constantijn)",
+                "id": "huyg001/0922"
+            },
+            {
+                "score": "52%",
+                "title": "1635-08-05 (Venne, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/1193"
+            },
+            {
+                "score": "52%",
+                "title": "1650-06-16 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/5046"
+            },
+            {
+                "score": "52%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "51%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0058"
+            },
+            {
+                "score": "51%",
+                "title": "1638-09-18 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/1956"
+            },
+            {
+                "score": "51%",
+                "title": "1641-02-10 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2627"
+            },
+            {
+                "score": "51%",
+                "title": "1650-10-23 (Reede, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/5075"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Rhenen (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4912",
+        "extra": {},
+        "date": "1649-02-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4912",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Den heer <span class=\"upername\">de Casembroot</span>, die naar den Haag gaat, geef ik dezen brief mee, om te getuigen, dat ik nog in leven ben.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.065\">Proprid. Cal. Febr. styl Jul. CI\u0186CXLIX, Grinnibus sive Rhenis.</p>\n</div>\n</div>\n"
+}

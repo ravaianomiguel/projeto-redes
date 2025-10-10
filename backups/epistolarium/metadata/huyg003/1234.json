@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "silvius",
+            "hollande",
+            "depart",
+            "paris",
+            "envoier",
+            "response",
+            "tenir",
+            "lettre",
+            "receu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "87%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "87%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "87%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "87%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "86%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "86%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "86%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "86%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "86%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-06-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Calais (fr)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Moray, Robert (1610-1673)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1234",
+        "language": "French"
+    },
+    "pid": "huyg003/1234",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Calais ce 12 Juin 1664.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.513\">Me voicy a la veille de mon depart pour la Hollande devant que partir de Paris je receus une lettre de Monsieur <span class=\"rpername\" title=\"Silvius, Gabri\u00ebl (fl. 1664)\">Silvius</span> par la quelle il me manda entre autres que vous estiez estonn\u00e8 de n'avoir pas receu de response de moy sur quelque chose d'important que vous m'aviez escrit devant plus de 3 semaines. Il faut Monsieur que vostre lettre ait est\u00e8 perdue car je n'en ay point receu de vous depuis celle qui estoit accompagn\u00e9e de celle de Milord <span class=\"upername\">de Cincardin</span> a la quelle\nje vous ay envoy\u00e8 response il y a long temps. Je vous prie donc de me faire scavoir ce que contenoit vostre derniere car j'en suis en peine. Monsieur <span class=\"rpername\" title=\"Silvius, Gabri\u00ebl (fl. 1664)\">Silvius</span> m'escrit que vous m'allez envoier par l'ordinaire prochain l'adresse de celuy a qui je devrois faire tenir la machine, et je suis marry que mon depart est survenu si mal a propos pour cette affaire la, par ce qu'il faudra que vostre lettre me soit envoi\u00e9e de Paris en Hollande, d'ou j'escriray a ces Messieurs les Interessez si ce n'est que vous ou Monsieur <span class=\"rpername\" title=\"Silvius, Gabri\u00ebl (fl. 1664)\">Silvius</span> me preveniez, car je luy ay desia mand\u00e8 a qui il pouvoit s'adresser.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.485\">Mon pere part demain matin pour Angleterre, et il m'a promis de vous faire tenir celle-cy avec un petit livre de Monsieur <span class=\"rpername\" title=\"Sorbi\u00e8re, Samuel (1615-1670)\">Sorbiere</span>, que je vous envoie a tout hazard, quoy que peut estre vous l'aurez desia eu d'ailleurs.\nJ'ay pri\u00e8 Monsieur <span class=\"rpername\" title=\"Boreel, Willem (1591-1668)\">Boreel</span> de vous remettre cet autre de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> que je n'ay pu trouuer occasion de vous envoier plus tost. A Paris il n'y avoit rien de nouveau en matiere de Sciences, sinon que l'Academie chez Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span> a pris fin pour jamais, mais il semble que du debris de celle cy il en pourroit renaistre quelq\u00fce autre, car j'ay laiss\u00e8 quelques uns de ces Messieurs avec de tres bonnes intentions.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.083\">Je vous baise les mains et m'en vay attendre vos commandemens en Hollande estant de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugens de Z.</span></p>\n</div>\n</div>\n"
+}

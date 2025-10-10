@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-11-09 (Hoeufft, Johan - Groot, Hugo de)",
+                "id": "groo001/3837B"
+            },
+            {
+                "score": "59%",
+                "title": "1637-09-30 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3278"
+            },
+            {
+                "score": "59%",
+                "title": "1643-05-02 (Groot, Hugo de - ?)",
+                "id": "groo001/6194"
+            },
+            {
+                "score": "58%",
+                "title": "1643-02-04 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/6070"
+            },
+            {
+                "score": "58%",
+                "title": "1693-09-03 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2818"
+            },
+            {
+                "score": "58%",
+                "title": "1658-12-06 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0553"
+            },
+            {
+                "score": "58%",
+                "title": "1642-03-06 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5632"
+            },
+            {
+                "score": "58%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            },
+            {
+                "score": "58%",
+                "title": "1636-08-26 (Groot, Hugo de - Otto)",
+                "id": "groo001/2729"
+            },
+            {
+                "score": "58%",
+                "title": "1641-07-15 (Groot van Kraayenburg, Dirck de - Groot, Willem de)",
+                "id": "groo001/5307-01"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ung",
+            "relinger",
+            "goez",
+            "lion",
+            "basle",
+            "octobre",
+            "combat",
+            "perte"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hoeufft, Johan (1578-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3837B",
+        "extra": {},
+        "date": "1638-11-09",
+        "language": "French"
+    },
+    "pid": "groo001/3837B",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.433\">Monsieur Lumage m'a monstr\u00e9 les nouvelles que on luy a envoy\u00e9 de Lion par ung courir de Piedmont. Ladite nouvelle semble estre ung extrait des lestres de monsieur Relinger de Basle du 18/28 Octobre, portant que <span class=\"rpername\" title=\"G\u00f6tz, Johann von (1599-1644)\">Gotz</span> auroit par troix fois attaqu\u00e9s les restranchements, et \u00e0 la fin forc\u00e9 ung retranchement et prins une redoubte. Mais que son Altesse l'avoit repouss\u00e9 avec perte de 1600 hommes tu\u00e9s sur la place, 400 de noy\u00e9s et 600 prisonirs; que ce combat avoit continu\u00e9 jusques au 24<span class=\"sup\">e</span> au soir, et que <span class=\"upername\">Goez</span>, <span class=\"rpername\" title=\"Lamboy, Wilhelm von (1600-1656)\">Lamboy</span> et ..... c'estoient retir\u00e9s en confusion et depuis somm\u00e9s Fribourg et Neustadt, Nous aurons Dieu aidant par l'ordinaire la verit\u00e9 de ce qui en est, et si durant ses deux jours de combat rien n'est entr\u00e9s dans Brisach. J'ay eue advis de Lion de monsieur <span class=\"upername\">de Relinger</span> de Basle du 15/25 Octobre, confirmant la premiere ataque et comme Goez avoit est\u00e9 repouss\u00e9s avec grand perte. Si j'apprend quelque chose digne, je ne manqueray \u00e0 l'envoyer \u00e0 vostre Excellence, demeurant, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.451\">vostre tres humble serviteur,\n<br/><span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">J. Hoeufft</span>, m.p.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.159\">Ce 9<span class=\"sup\">e</span> Novembre 1638.</p>\n</div>\n</div>\n"
+}

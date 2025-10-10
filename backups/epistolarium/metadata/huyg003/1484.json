@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "motu",
+            "dies"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-23 (Huygens, Christiaan - Paget, Robert)",
+                "id": "huyg003/1484"
+            },
+            {
+                "score": "79%",
+                "title": "1665-10-29 (Paget, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1489"
+            },
+            {
+                "score": "77%",
+                "title": "1665-10-05 (Paget, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1475"
+            },
+            {
+                "score": "76%",
+                "title": "1660-07-13 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0758"
+            },
+            {
+                "score": "75%",
+                "title": "1665 (Huygens, Christiaan - Paget, Robert)",
+                "id": "huyg003/XLVIII"
+            },
+            {
+                "score": "75%",
+                "title": "1665-03-27 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1364"
+            },
+            {
+                "score": "75%",
+                "title": "1659-09-04 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0661"
+            },
+            {
+                "score": "74%",
+                "title": "1658-10-26 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0540"
+            },
+            {
+                "score": "74%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            },
+            {
+                "score": "74%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Dordrecht (nl)]",
+        "recipient": "Paget, Robert (-1684)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1484",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1484",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.306\"><span class=\"upername\">Fabrium</span> annulari hypothesi calculum addere in dialogis de motu terrae hoc anno editis, nec sine nostri elogio. nihil ad ultimum <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachij</span> scriptum responderam. Aequationis tabulam ad dies mensium potius quam ad signa Zodiaci accommodavi, quod usus esset facilior et calendarium Gregorianum ad multa saecula dies eosdem ad eadem loca solis ecliptica satis prope referat. Sympathiae causa quam dederam vera non est, sed effectus fuit qualem dixi. quid catenata horologia, Horologiopoeus 100 florenis automaton sese fabricaturum pollicetur. motu 8 dierum elatere instructum, absque tamen horarum sonitu. <span class=\"upername\">Colvio</span> Salutem.</p>\n</div>\n"
+}

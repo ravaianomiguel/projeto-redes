@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "bernoulli",
+            "centre",
+            "oscillation",
+            "refut\u00e9",
+            "to\u00fbjours",
+            "poids",
+            "principe",
+            "ascensionelle",
+            "gravit\u00e9",
+            "abb\u00e9",
+            "catelan",
+            "mouvement",
+            "marquis",
+            "separ\u00e9ment",
+            "choc",
+            "consume",
+            "monter",
+            "raisonnement",
+            "obstacles",
+            "physique"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "92%",
+                "title": "1690-08 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2604"
+            },
+            {
+                "score": "91%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "91%",
+                "title": "1690-07-06 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2598"
+            },
+            {
+                "score": "88%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "87%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "85%",
+                "title": "1690-04-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2581"
+            },
+            {
+                "score": "85%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            },
+            {
+                "score": "85%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "85%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-07",
+        "extraFields": [],
+        "appendixOf": "huyg003/2604",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Basnage de Beauval, Henri (1657-1710)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2606",
+        "language": "French"
+    },
+    "pid": "huyg003/2606",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.262\">Remarques de Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span> sur la Lettre pr\u00e9cedente, & sur le recit de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> dont on y fait mention.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.420\">J'ay to\u00fbjours cr\u00fb qu'il estoit difficile de trouver le centre d'Oscillation d'une autre maniere que celle dont je me suis servi. Aussi n'ay-je v\u00fb personne qui l'ait tent\u00e9 heureusement, soit \u00e0 l'\u00e9gard de la solution generale, soit au cas des pendules composez, dont les poids sont en ligne droite avec le point de suspension. C'est ce cas que Mr. le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span> apr\u00e8s plusieurs autres s'est propos\u00e9, & o\u00f9 je puis dire qu'il est le premier qui ait reussi. Car Mrs. <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> & <span class=\"rpername\" title=\"Mariotte, Edme (1620-1684)\">Mariotte</span>, &\nle Pere <span class=\"upername\">Deschales</span>, n'ont cherch\u00e9 que le centre de Percussion, & n'ont pas pu demontrer legitimement que c'est le m\u00e8me que celuy d'Oscillation, quoy que cela soit vray. Au reste, bien que la demonstration de Mr. le Marquis soit bonne & bien fond\u00e9e, & qu'elle semble fort naturelle, elle ne laisse pas de comprendre plusieurs choses, qui peuvent d'abord faire de la peine aux Lecteurs; comme lors qu'il considere la quantit\u00e9 de mouvement d'un corps tout au commencement de sa ch\u00fbte; & lors qu'il distingue & partage, comme il fait, le surplus de mouvement du corps A, s\u00e7avoir ce qu'il auroit davantage en tombant separ\u00e9ment, qu'en descendant comme partie du pendule compos\u00e9; & enfin, quand il dit qu'au pendule de trois poids, il faut considerer les deux A & B comme attachez en G leur centre d'Oscillation. Ces choses n'estant pas tout-\u00e0-fait evidentes, font voir que le chemin que Mr. le Marquis a pris est bien difficile, & qu'il a fallu beaucoup de justesse d'esprit pour ne s'y pas \u00e9garer. Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> dans son recit de la dispute entre Mr. l'Abb\u00e9 <span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Catelan</span> & moy, sur lequel je feray en suite quelques remarques, avoit suivi ce m\u00eame chemin: mais n'ayant p\u00fb aller jusqu'\u00e0 la fin, c'est une autre preuve de la difficult\u00e9 qui s'y rencontre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.323\">Je suis oblig\u00e9 \u00e0 Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, d'avoir to\u00fbjours pris mon parti dans cette dispute avec Mr. l'Abb\u00e9 <span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Catelan</span>. Cependant je n'ay p\u00fb comprendre comment apr\u00e8s avoir dit que ma proposition fondamentale du centre d'Oscillation depend de ce grand principe des Mechaniques, s\u00e7avoir <span class=\"i\">que le centre commun de gravit\u00e9 de plusieurs poids ne scauroit monter plus haut par l'effet de leur pesanteur</span>, <span class=\"i\">que d'o\u00f9 il est descendu</span>, il tourne en suite contre moy certain raisonnement qui est douteux,\nde son propre aveu, comme s'il estoit capable de mettre en doute la verit\u00e9 de cette m\u00eame proposition; au lieu qu'il devoit pl\u00fbt\u00f4t conclurre qu'il y avoit de la faute dans son raisonnement.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.481\">Touchant ce qu'il m'impute, de n'avoir pas refut\u00e9 dans ma premiere r\u00e9ponse le faux principe de Mr. l'Abb\u00e9, & que dans la derniere je ne l'ay pas refut\u00e9 par sa cause physique: je diray que dans ma premiere r\u00e9ponse je croyois que c'estoit assez de montrer un defaut manifeste dans le raisonnement qu'on m'opposoit, sans entrer plus avant en matiere; & que dans ma replique du 8. Juin 1684. je pourrois pretendre, aussi-bien que Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, d'avoir refut\u00e9 ce principe par sa cause physique, puis que je fais voir qu'il repugne au grand principe naturel, <span class=\"i\">que les corps pesants ne peuvent monter d'eux-m\u00eames</span>. Car je croy que c'est autant en cela que consiste la cause physique, de ce que dans le pendule compos\u00e9 les poids A & B estant descendus conjointement au bas de leur vibration, n'acquierent pas ensemble autant de vitesse, que s'ils estoient tombez separ\u00e9ment des m\u00eames hauteurs; qu'en ce que le poids A consume une partie de son mouvement en agissant sur le point fixe F, suivant la demonstration de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> & de Mr. le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>. Et ma raison est, qu'il se perd souvent du mouvement, sans qu'on puisse dire qu'il s'est consum\u00e9 \u00e0 rien, comme dans plusieurs cas du choc de deux corps durs, suivant ce que j'ay remarqu\u00e9 en publiant les loix de ces sortes de mouvements dans le Journal des S\u00e7avans en 1669. au mois de Fevrier: de sorte que ce n'est pas une necessit\u00e9 que la quantit\u00e9 de mouvement se conserve to\u00fbjours, si elle ne se consume\n\u00e0 quelque chose; mais c'est une loy constante, que les corps doivent garder leur <span class=\"i\">force ascensionelle</span>, & que pour cela la somme des quarrez de leurs vitesses doit demeurer la m\u00eame. Ce qui n'a pas seulement lieu dans les poids des pendules, & dans le choc des corps durs, comme je l'ay remarqu\u00e9 au m\u00eame endroit, mais aussi en beaucoup d'autres recherches de Mechanique.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.397\">J'avois montr\u00e9, qu'en admettant le principe de Mr. l'Abb\u00e9 <span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Catelan</span>, la <span class=\"i\">force ascensionelle</span> des poids d'un pendule s'augmentoit, & que par l\u00e0 leur commun centre de gravit\u00e9 pourroit monter plus haut que d'o\u00f9 il estoit descendu: d'o\u00f9 j'inferois que cela estant, ou auroit trouv\u00e9 le Mouvement Perpetuel. Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> ne demeure pas d'accord de cette consequence, \u00e0 cause de l'obstacle de l'air & quelques autres, qui en emp\u00eacheroient l'effet. Mais il devroit avoir consider\u00e9, que la hauteur qu'acquiert le centre de gravit\u00e9 par dessus celle qu'il avoit, estant to\u00fbjours d'une quantit\u00e9 determin\u00e9e, & l'effet des obstacles n'estant pas determin\u00e9, & se pouvant diminuer de plus en plus, ou pourroit facilement faire une machine, o\u00f9 l'avantage du rehaussement du centre de gravit\u00e9 surpasseroit l'emp\u00eachement des obstacles. Mais c'est de quoy assur\u00e9ment on ne sera jamais oblig\u00e9 de venir \u00e0 l'\u00e9preuve.</p>\n</div>\n"
+}

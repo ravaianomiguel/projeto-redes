@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "aujourdhuy",
+            "pere",
+            "prince",
+            "estat"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-13 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1533"
+            },
+            {
+                "score": "81%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "81%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "81%",
+                "title": "1689-04-24 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2536"
+            },
+            {
+                "score": "80%",
+                "title": "1661-01-27 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0832"
+            },
+            {
+                "score": "80%",
+                "title": "1672-02-19 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1867"
+            },
+            {
+                "score": "80%",
+                "title": "1665-07-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1432"
+            },
+            {
+                "score": "80%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "80%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "79%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1533",
+        "language": "French"
+    },
+    "pid": "huyg003/1533",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\">A la Haye ce 13 Avril 1666.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.442\">Je fais estat de partir au commencement de l'autre semaine lundy ou mardy, et souhaiterois que vous fussiez icy devant ce temps afin de vous pouvoir dire Adieu; c'est pour quoy si les affaires de dela vous le permettent aucunement ne manquez pas de venir. J'ay pri\u00e8 mon pere, qu'il me fist avoir la Iacht du Prince. Messieurs les Estats sont encore assemblez sur son suject, et l'on attend aujourdhuy l'issue de leur resolution. <span class=\"upername\">Zuylesteyn</span> est fort apparent de sauter, mais il sollicite fortement et fait tout ce qu'il peut pour se maintenir.\nL'on dit encore que <span class=\"rpername\" title=\"Boreel, Johan (1627-1691)\">Boreel</span> et <span class=\"upername\">Bornius</span> pourroient avoir leur cong\u00e8, mais ce ne sont jusqu'icy que des bruicts, aussi bien que ce qu'on dit que Monsieur <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">de Gent</span> auroit la place de <span class=\"upername\">Zuylestein</span>\net le Sieur <span class=\"upername\">de Langevelt</span> celle de <span class=\"upername\">Wotton</span>. ce seroit la un digne successeur pour le succes du principal de l'affaire a scavoir que le Prince soit reconnu Enfant d'Estat, l'on n'en doute point.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.381\">Le frere <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span> par ordre de Mon Pere a escrit a Monsient <span class=\"upername\">Coeymans</span> a fin qu'il fit response a vostre lettre, mais nous n'avons rien receu de sa part, il faut qu'il soit absent.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.274\">La tante <span class=\"rpername\" title=\"Huygens, Geertruyd (1599-1680)\">de St. Annelant</span> avec ma soeur et son mary sont aujourdhuy all\u00e8 a Leyden avec Monsieur <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">van Leeuwen</span> pour s'y divertir et aux environs par 3 ou 4 jours. Ie les y iray trouuer vendredy.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Myn Heer</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Myn Heer <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">L. Huygens</span></p>\n</div>\n</div>\n"
+}

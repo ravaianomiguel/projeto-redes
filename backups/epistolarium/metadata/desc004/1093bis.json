@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1093bis",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-332-093bis",
+                "AT",
+                "EJB106"
+            ]
+        },
+        "date": "1637-03-01",
+        "language": "French"
+    },
+    "pid": "desc004/1093bis",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-03-01 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "100%",
+                "id": "desc004/1093bis"
+            },
+            {
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "79%",
+                "id": "desc004/5329"
+            },
+            {
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "78%",
+                "id": "desc004/4285"
+            },
+            {
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "score": "76%",
+                "id": "desc004/1056"
+            },
+            {
+                "title": "1637-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "76%",
+                "id": "desc004/1100"
+            },
+            {
+                "title": "1629-07-18 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "score": "76%",
+                "id": "desc004/1015"
+            },
+            {
+                "title": "1641-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "76%",
+                "id": "desc004/5312"
+            },
+            {
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "score": "76%",
+                "id": "huyg003/1683"
+            },
+            {
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "score": "76%",
+                "id": "desc004/7609"
+            },
+            {
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "score": "76%",
+                "id": "huyg003/2753"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.389\">Pour cette fois le P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> ne se sert de mon entremise\nque par main tierce, sans m'\u00e9crire rien. Je ne sais quels avis\nil vous donne sur le sujet de votre livre et son Privil\u00e8ge;\nmais, s'il s'y rencontre quelque accroche, o\u00f9 vous jugiez que\nje puisse aider \u00e0 rem\u00e9dier, j'attendrai que vous preniez la\npeine de m'en faire le commandement.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.377\">Je vous demande pardon de m'\u00eatre \u00e9mancip\u00e9 \u00e0 un peu\nde censure du frontispice de votre oeuvre. Mon ignorance\nm'y peut avoir fait chopper. Et c'est me d\u00e9f\u00e9rer ce qui\nm'appartient moins qu'\u00e0 homme du monde, de faire r\u00e9flexion\nsur mes br\u00e8ves sentences, qui ne sauraient partir que d'un\nfol juge. Ce que vous versez d'abord vaut mieux que tout\nce [que] l'on peut d\u00e9lib\u00e9rer \u00e0 loisir. Oubliez ma sottise, s'il\nvous pla\u00eet. Je n'ai garde de pr\u00e9tendre au titre de votre\nConseiller; mon ambition ne va qu'\u00e0 celle,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.453\">Monsieur,\n<br/>de votre tr\u00e8s humble\n<br/>et tr\u00e8s affectionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A La Haye, ce premier de Mars 1637.</p>\n</div>\n</div>\n"
+}

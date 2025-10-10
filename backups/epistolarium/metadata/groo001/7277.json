@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-01-26 (Oxenstierna, Gabri\u00ebl Bengtsson - Groot, Hugo de)",
+                "id": "groo001/7277"
+            },
+            {
+                "score": "70%",
+                "title": "1647-02-27 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg003/0032"
+            },
+            {
+                "score": "70%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "69%",
+                "title": "1663-03-11 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/6038"
+            },
+            {
+                "score": "69%",
+                "title": "1635-02-23 (Groot, Hugo de - Bouthillier, L\u00e9on)",
+                "id": "groo001/1985"
+            },
+            {
+                "score": "69%",
+                "title": "1658-03-04 (Huygens, Constantijn - Cusance, Be\u0301atrix de)",
+                "id": "huyg001/5576"
+            },
+            {
+                "score": "69%",
+                "title": "1636-04-28 (Groot, Hugo de - Otto)",
+                "id": "groo001/2569"
+            },
+            {
+                "score": "69%",
+                "title": "1658-11-27 (Huygens, Constantijn - Wassenaer, Jacob van)",
+                "id": "huyg001/5595"
+            },
+            {
+                "score": "69%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "69%",
+                "title": "1640-01-02 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/4452"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "voyage"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Gabri\u00ebl Bengtsson (1586-1656)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/7277",
+        "extra": {},
+        "date": "1645-01-26",
+        "language": "French"
+    },
+    "pid": "groo001/7277",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.360\">Je vous fay ces lignes en faveur de monsieur mon fils, le <span class=\"upername\">baron Benoist Oxenstiern</span>, lequel ayant entrepris de faire un voyage en France, j'ay voulu l'accompagner de la presente pour vous prier de luy vouloir assister de vostre bon conseil, tant en ce qui concerne la connoissance de l'estat dudit royaume, qu'en ce qui luy pourra servir pour l'heureux acheminement de son voyage.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.184\">Je tascheray d'en avoir ma revenche aux occasions qui se presenteront, demeurant, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.219\">vostre bien affectionn\u00e9 \u00e0 vous rendre service,\n<br/><span class=\"rpername\" title=\"Oxenstierna, Gabri\u00ebl Bengtsson (1586-1656)\">Gabriel Oxenstiern</span>, liber <span class=\"upername\">baro de Moereby</span> et Lindholm, m.p.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Stockholm, ce 16<span class=\"sup\">me</span> Janvier 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.257\"><span class=\"i\">In dorso staat in een onbekende hand:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>.</p>\n</div>\n"
+}

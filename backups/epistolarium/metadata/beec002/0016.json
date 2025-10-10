@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Beeckman, Isaac (1588-1637)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "beec002/0016",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Dordrecht (nl)]",
+        "extra": {},
+        "date": "1629-08-20",
+        "language": "Latin"
+    },
+    "pid": "beec002/0016",
+    "keywords": {
+        "words": [
+            "qu\u00e0m",
+            "falsum",
+            "secundo",
+            "moveri"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1629-08-20 (Mersenne, Marin - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "beec002/0016"
+            },
+            {
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "score": "82%",
+                "id": "desc004/1f2a"
+            },
+            {
+                "title": "1646-07 (Clerselier, Claude - Descartes, Ren\u00e9)",
+                "score": "82%",
+                "id": "desc004/7543"
+            },
+            {
+                "title": "1646-08-29 (Descartes, Ren\u00e9 - Conte, Antoine le)",
+                "score": "81%",
+                "id": "desc004/7547"
+            },
+            {
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "score": "80%",
+                "id": "desc004/4293"
+            },
+            {
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "score": "80%",
+                "id": "desc004/7520"
+            },
+            {
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "score": "80%",
+                "id": "desc004/4290"
+            },
+            {
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Ciermans, Johannes)",
+                "score": "79%",
+                "id": "desc004/2151"
+            },
+            {
+                "title": "1629-10-01 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "79%",
+                "id": "beec002/0018"
+            },
+            {
+                "title": "1652-11-04 (Schooten, Frans van - Huygens, Christiaan)",
+                "score": "78%",
+                "id": "huyg003/0131"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.215\">... Sed et motum corporis cadentis celeri\u00f9s moveri supponis in secundo qu\u00e0m in primo, et in tertio qu\u00e0m in secundo pede, quod falsum arbitror, tam experienti\u00e2 me\u00e2 qu\u00e0m ratione fultus.\nCur enim veloci\u00f9s moveretur, c\u00f9m sit ubicunque loci et intineris ejusdem ponderis et semper naturaliter descendat? Imm\u00f2 credimus hic potius e\u00f2 moveri tardi\u00f9s qu\u00f2 magis descendit, quamquam neque id demonstrari queat et fortasse falsum est ...</p>\n</div>\n"
+}

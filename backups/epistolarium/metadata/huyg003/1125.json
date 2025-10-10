@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "portrait",
+            "reussi",
+            "oeil",
+            "jours",
+            "pourquoy"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-06-29 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1125"
+            },
+            {
+                "score": "79%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "78%",
+                "title": "1666-11-05 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1562"
+            },
+            {
+                "score": "78%",
+                "title": "1664-05-01 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1230"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "78%",
+                "title": "1663-06-22 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1123"
+            },
+            {
+                "score": "78%",
+                "title": "1661-12-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0937"
+            },
+            {
+                "score": "78%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "78%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "78%",
+                "title": "1663-04-26 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1110"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-06-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1125",
+        "language": "French"
+    },
+    "pid": "huyg003/1125",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres ce 29 Juin 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.477\">Vostre portrait de miniature estant dans vostre lettre toute ouverte Il Signor Padre s'en est empar\u00e8 le premier et n'a point envie de s'en defaire, c'est pourquoy vous ne devez pas me l'imputer si je ne la renvoie point. Je trouve que pour estre vostre premier ouvrage il a tresbien reussi, et vous feriez bientost aussi bien que vostre maistre si vous aviez la patience de continuer. Mais puis que vous dites qu'il y va tant de temps je ne croy pas que ce sera vostre fait. Il me semble que vous avez voulu corriger en quelque facon ce qui n'est pas bien dans le tableau de <span class=\"rpername\" title=\"Hanneman, Adriaan (1601-1671)\">Hanneman</span>, comme la longueur du visage, le trait de la bouche, et cela ne vous a pas tout a fait mal reussi, mais d'un autre cost\u00e8 vous avez fait l'oeil gauche un peu trop long, de sorte que le portrait ressemble mieux quand on couvre cet oeil. Il n'a point est\u00e8 endommag\u00e8 par le chemin du tout; c'est pourquoy vous pouvez bien m'adresser aussi la belle brune quand elle sera achev\u00e9e, et je vous promets d'en dire mon avis aussi franchement que de cett' autre. J'ay veu ces jours passez une partie des desseins de <span class=\"upername\">Lanier</span>, et entre autres une grande quantit\u00e8 de <span class=\"rpername\" title=\"Raphael (1483-1520)\">Raphael</span> qui sont incomparables. <span class=\"rpername\" title=\"Faes, Pieter van der (1618-1680)\">Lilly</span> ne m'a pas encore donn\u00e8 sa recepte pour le pastel, parce que je ne l'ay pu trouver chez luy depuis, ou bien s'il y estoit, there was a Lady sitting.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.503\">Je demanderay a Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Morray</span> qui est cet habil homme qu'il m'avoit adress\u00e8. Pour estre of the Royal Society, il ne faut pas que vous vous imaginiez que ce doive estre quelque chose d'extraordinaire, Car je voy qu'on y admet assez facilement tout le monde. Il y a 2 jours que j'en suis aussi sans que je me trouve plus habile, en quoyque ce soit, qu'auparavant.</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.645\">Ayez soin je vous prie de l'enclose a Monsieur <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">van Leeuwen</span>. Celle que vous m'avez envoiee de sa part estoit plus vieille de 15 jours que la vostre.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span>\n<br/>A la Haye.</p>\n</div>\n"
+}

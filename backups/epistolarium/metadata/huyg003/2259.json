@@ -1,0 +1,98 @@
+{
+    "keywords": {
+        "words": [
+            "balancement",
+            "centre",
+            "abb\u00e9",
+            "oscillation",
+            "pendule",
+            "lignes",
+            "hauteurs",
+            "poids",
+            "balancemens",
+            "compos\u00e8",
+            "journaux",
+            "catelan",
+            "montez",
+            "regle",
+            "attaqu\u00e8",
+            "somme",
+            "distance",
+            "inflexible",
+            "premieres",
+            "differentes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "98%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            },
+            {
+                "score": "89%",
+                "title": "1684-04 (Bernoulli, Jacques - Roque, Jean-Paul de la)",
+                "id": "huyg003/2332"
+            },
+            {
+                "score": "88%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "88%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "87%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "85%",
+                "title": "? (Catelan, de - ?)",
+                "id": "huyg003/2261"
+            },
+            {
+                "score": "85%",
+                "title": "1681 (Catelan, de - ?)",
+                "id": "huyg003/2260"
+            },
+            {
+                "score": "84%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "84%",
+                "title": "1684-09 (Catelan, de - ?)",
+                "id": "huyg003/2365"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-04-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2260",
+            "huyg003/2261"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2259",
+        "language": "French"
+    },
+    "pid": "huyg003/2259",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.614\">Pour Mr. l'<span class=\"rpername\" title=\"Roque, Jean-Paul de la (fl. 1678-1685)\">Abb\u00e9 la Roque</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">envoi\u00e9 le 16 Avr. 1682.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.491\">La variet\u00e8 et la nouveaut\u00e8 des choses contenues dans vos Journaux, qui fait que tout le monde les recherche, me les rend pour moy des livres defendus, lors que j'ay besoin de prendre garde au restablissement de ma sant\u00e8, par ce que je crains d'y trouver nouvelle matiere d'estude et d'application. C'est qui est cause que je n'ay rien sceu de ce que vous y avez inser\u00e9 contre moy de la part de M. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 de Catelan</span> du mois de Septembre dernier jusques a ce que j'ay trouv\u00e9 chez\nnos libraires les journaux de l'annee pass\u00e9e imprimez ensemble en ce pais. J'ay est\u00e8 surpris de voir qu'il ait attaqu\u00e8 ma theorie des centres de Balancement ou personne depuis 9 ans qu'elle a est\u00e8 publi\u00e9e dans mon trait\u00e8 des Pendules n'avoit rien trouv\u00e8 a dire mais ayant examin\u00e8 sa pretendue refutation de mon theoreme je l'ay trouvee telle que je m'estonne que depuis 7 mois qu'elle est imprim\u00e9e, l'autheur luy mesme ne se soit point avis\u00e8 de retracter. Car pour vous dire en peu de mots quelle est sa bevue, c'est qu'il veut que s'il y a deux lignes et encore deux autres de differente proportion que les premieres il veut, disje, que la somme des deux dernieres, ne puisse estre egale a la somme des deux premieres. Figurez vous les deux premieres de 4 et 8 pieds et les deux autres de 3 et de 9, et voyez si la somme des unes aussi bien que des autres ne peut pas estre 12.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.357\">Pour vous faire entendre que son erreur revient precisement a cela je me serviray du mesme exemple qu'il propose. A et B sont deux poids attachez \u00e0 une verge ou ligne DB, qu'il faut considerer comme sans pesanteur et inflexible, et qui puisse tourner\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill80.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill80.gif\"/></div>\nlibrement sur le point D. C'est icy ce que j'appelle un pendule compos\u00e8 des poids AB. Et leur centre d'oscillation est le point P lorsque la distance PD est egale a un pendule simple qui fait des balancemens de mesme duree que le pendule compos\u00e8 D A B. Or je dis, que si ce pendule fait une partie de son balancement, par exemple jusqu'en DFG, et que rencontrant l\u00e0 quelque plan contre le quel il se brise, les 2 poids se detachent de la ligne inflexible, et qu'ils tendent chacun avec sa vistesse acquise vers en haut jusqu'ou ils peuvent, comme en L et M, roulants si l'on veut par les plans inclinez qui touchent les arcs AF, BG. Je dis donc que le centre de pesanteur commun des corps A, B, montez en L et M, sera a mesme hauteur qu'il estoit en E, devant que le balancement fust commenc\u00e8.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.519\">Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 de Castelan</span> pour prouver la fausset\u00e9 de cette proposition, demontre que les hauteurs ou les 2 poids detachez sont montez comme icy NL, et OM sont differentes de celles d'ou ils sont descendus a scavoir AH, BI. Ce qui est tres vray par la raison qu'il donne que les unes sont entre elles comme les quarrez de DF, DG, et les autres comme ces mesmes lignes. <span class=\"i\">Si l'on divise donc</span>, dit il, <span class=\"i\">les differentes sommes des unes et des autres par le nombre de ces poids</span>, (c'est a dire si l'on prend la moiti\u00e9 des lignes LN, MO, et puis la moiti\u00e9 des lignes AH, BI) <span class=\"i\">l'on aura d'un cost\u00e8 la hauteur</span>, <span class=\"i\">dont le centre de pesanteur commun est remont\u00e8</span>, <span class=\"i\">et de l'autre la hauteur dont ce centre est descendu</span>. Il est encore vray que par cette division l'on aura ces deux hauteurs mais je ne demeure pas d'accord que les sommes a diviser fussent differentes, et c'est ce que Mr. l'abb\u00e9 ne pourra pas prouver ni par consequent que les deux hauteurs trouvees du centre de gravit\u00e9 soient inegales ainsi qu'il pretend dans sa conclusion. Car encore que les hauteurs LN et MO soient de proportion chacune differente d'avec AH et BI, il ne s'en suit pas que la somme des unes et des autres ne soit la mesme. Et cette meprise est si grossiere que je ne scay pas comment il est possible qu'on y puisse tomber.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.356\">Je pourrois remarquer outre cecy un autre endroit encore ou Mr. l'abb\u00e9 s'abuse grandement, mais je ne m'y arresteray pas, par ce que ce qu'il y avance n'entre point dans ce qu'il apporte contre moy. Je diray seulement encore un mot touchant son Examen Mathematique du centre d'oscillation que vous rapportez dans le Journal du 15 dec. ou il pretend par son raisonnement avoir trouv\u00e8 cette regle generale qui est</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.372\">Qu'il faut diviser par le nombre des parties d'un pendule la somme des racines de leurs distances de l'axe pour avoir une ligne droite qui soit la mesure du temps du balancement de ce pendule de la quelle par consequent le quarr\u00e8 ou la troisieme proportionnelle sera la distance d'entre l'axe et le centre d'oscillation.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.408\">Sans examiner autrement cette regle il suffit pour en faire voir la fausset\u00e8 de\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill81.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill81.gif\"/></div>\nremarquer que suivant elle le centre d'oscillation de deux lignes pesantes comme AB, BC attachees ensemble en quelque angle que ce soit et suspendues en B auroient tousjours un mesme centre d'oscillation, et par consequent les balancemens egalement vistes comme il est ais\u00e8 de comprendre a ceux qui entendent tant soit peu cette matiere. Mais ils verront aussi que cette egalit\u00e8 de balancement ne scauroit avoir lieu, par\nce qu'a la fin les 2 lignes estant jointes en une ligne droite aBc, elles devroient faire les balancements dans les mesmes temps qu'estant jointes en ABC, au lieu que la ligne droite ne fait point de balancemens estant suspendue par son milieu ou qu'elle les fait pour ainsi dire d'une lenteur infinie. Je crois au reste que Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">abb\u00e9 de Catelan</span> auroit bien de la peine a determiner par sa regle le centre de balancement dans les figures particulieres mesmes les plus simples, mais s'il en peut venir a bout dans quelques unes, il trouvera que jamais sa Theorie ne s'accordera avec l'experience et que la miene y conviendra tousjours dans la derniere precision, pourvu que l'experience soit faite sans erreur. A propos de quoy je n\u00e8 puis omettre de vous dire que le Pere <span class=\"upername\">Deschales</span> quelque part dans son grand Cours de Mathematique, en raportant une experience qu'il a faite d'un pendule compos\u00e8 de deux poids, sans mettre en compte <span class=\"i\">comme il devoit</span> la pesanteur du baston ou ils estoient attachez, accuse a tort les regles que j'ay donnees pour le centre de balancement de ce qu'elles ne respondent pas \u00e0 ce qu'il a trouv\u00e8 en effect. Si les poids A, B, sont egaux et aussi les distances DA, AB. par ex. chacune d'un pied la distance entre le centre de balancement et le point D selon ma regle sera de 20 pouces et selon celle de M. l'abb\u00e9 cette distance sera moindre que de 17 pouces 7 lignes.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.534\">Je m'assure Monsieur que vous voudriez bien avoir la bont\u00e8 de mettre dans vostre Journal ce que je viens d'escrire jusqu'icy, afin que ceux qui n'ont pas lu mes demonstrations ou qui ne les ont examinees que legerement ne croyent pas que les remarques de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">abb\u00e9 de Catelan</span> soient quelque chose de fort considerable pour estre debitees avec beaucoup d'assurance. Que s'il s'avise peut estre d'escrire une replique a ce que dessus, vous m'obligerez si devant que de les publier pour luy vous faites en sorte qu'il la communique a quelque personne de scavoir. Cela importe mesme \u00e0 son honneur. Et a vous dire la verit\u00e8 il m'est bien fascheux de me voir attaqu\u00e8 par de gens si ignorants et d'estre oblig\u00e8 de respondre a leur objections par ce que par le moyen de vos journaux elles sont vues par toute l'Europe, et semblent devoir estre quelque chose. Je vous prie donc de me menager un peu d'avantage a l'avenir en ne donnant pas si facilement place dans vos Escris a tous ceux qui voudroient me donner de pareil exercice.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p11\" r=\"1.268\">Je demeureray toute ma vie &c.</p>\n</div>\n</div>\n"
+}

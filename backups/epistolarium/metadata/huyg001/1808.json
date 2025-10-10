@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03-03 (Sypenesse, J.A. van - Huygens, Constantijn)",
+                "id": "huyg001/1808"
+            },
+            {
+                "score": "52%",
+                "title": "1673-03-18 (Swammerdam, Jan - Tiellens, Johan)",
+                "id": "swam001/0044"
+            },
+            {
+                "score": "51%",
+                "title": "1658-11-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0549"
+            },
+            {
+                "score": "50%",
+                "title": "1674-12-18 (Swammerdam, Jan - Genet, Hille)",
+                "id": "swam001/0064"
+            },
+            {
+                "score": "49%",
+                "title": "1672-10 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6858"
+            },
+            {
+                "score": "49%",
+                "title": "1636-08-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2735"
+            },
+            {
+                "score": "49%",
+                "title": "1634-03-07 (Reigersberch, Maria van - Reigersberch, Nicolaas van)",
+                "id": "groo001/1915B-01"
+            },
+            {
+                "score": "48%",
+                "title": "1676-01 (Swammerdam, Jan - Schrader, Justus)",
+                "id": "swam001/0078"
+            },
+            {
+                "score": "47%",
+                "title": "1640-04-01 (Huygens, Constantijn - Calandrini, Jean Louis)",
+                "id": "huyg001/2336"
+            },
+            {
+                "score": "47%",
+                "title": "1647-09-06 (Nassau, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/4661"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sypenesse, J.A. van (fl. 1638)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/1808",
+        "extra": {},
+        "date": "1638-03-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1808",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.284\">De vrouw van den man, die den manslag heeft begaan, klaagt dikwijls bij ons over hare armoede. Wilt gij nog eens denken aan het pardon voor hem?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Uijt Utrecht, den 3<span class=\"sup\">en</span> Martij 1638.</p>\n</div>\n</div>\n"
+}

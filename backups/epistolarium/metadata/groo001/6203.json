@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-05 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6203"
+            },
+            {
+                "score": "84%",
+                "title": "1643-06-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6273"
+            },
+            {
+                "score": "84%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "83%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            },
+            {
+                "score": "83%",
+                "title": "1643-05-12 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6212"
+            },
+            {
+                "score": "83%",
+                "title": "1643-05-02 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6200"
+            },
+            {
+                "score": "82%",
+                "title": "1643-04-11 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6169"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "82%",
+                "title": "1643-10-10 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6474"
+            },
+            {
+                "score": "81%",
+                "title": "1643-05-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6209"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gouvernement",
+            "peuple",
+            "roy",
+            "marescal",
+            "suede",
+            "duc",
+            "cardinal",
+            "paix"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6203",
+        "extra": {},
+        "date": "1643-05-05",
+        "language": "French"
+    },
+    "pid": "groo001/6203",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.630\">J'ay receu vos lettres du 6 Avril et envoy\u00e9 celle qui est pour la Suede comme je ne manque jamais.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.433\">Icy rien de grand ne se fait. La sant\u00e9 du roy continue dans l'incertitude. On console le peuple par des esperances, faisant s\u00e7avoir que le roy sent les effects de leurs prieres et en recompense leur promet la paix, qui est fort desir\u00e9e. On cache en des lieux incognus le corps du feu <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinal de Ricelieu</span>, pour ce que le peuple a grande envie de le maltraitter comme jadis le marescal d'Ancre. Quelques-uns se persuadent que la maladie du roy vient dudit cardinal, autres ont d'autres mescontentements, lesquels sont fomentez par le grand nombre des rappellez qu'on voit \u00e0 present \u00e0 la cour.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.368\">On ne fait rien sur la frontiere du Pays-Bas, mais monsieur <span class=\"rpername\" title=\"Porte, Charles de la (1602-1664)\">de La Milleray</span> va vers la Bourgogne. Il tiendra la lieutenance du gouvernement de la Bretagne, le gouvernement mesme estant donn\u00e9 au <span class=\"upername\">duc d'Anjou</span>, et au <span class=\"rpername\" title=\"Vend\u00f4me, C\u00e9sar de (1594-1665)\">duc de Vendosme</span> promesses d'un autre. Le roy a faict aller la reine au conseil et outre les autres aussi le <span class=\"upername\">duc de Longeville</span>. En Angleterre l'apparence de la paix se recueile, et pour la generale les Fran\u00e7ois differeront leur voyage tant qu'ils pourront.\nOn envoye au <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescal Torstenson</span> de la Suede un secours de six mille hommes.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.800\">Je suis, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">5 May 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

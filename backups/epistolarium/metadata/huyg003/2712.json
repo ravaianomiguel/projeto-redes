@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "illustris",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-11-20 (Meier, Gerhard - Huygens, Christiaan)",
+                "id": "huyg003/2712"
+            },
+            {
+                "score": "86%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            },
+            {
+                "score": "85%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1617-09-28 (Groot, Hugo de - Cunaeus, Petrus)",
+                "id": "groo001/0536"
+            },
+            {
+                "score": "84%",
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "id": "groo001/5617"
+            },
+            {
+                "score": "84%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-11-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2713"
+        ],
+        "senderLoc": "[Bremen (de)]",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Meier, Gerhard (1646-1703)",
+        "pid": "huyg003/2712",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2712",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.025\">Illustri Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenio</span> <span class=\"rpername\" title=\"Meier, Gerhard (1646-1703)\">G. Meiserus</span> S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.234\">Noli, quod videris facere in eam animi sententiam declinare, veluti si Nobiliss: <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitzius</span> diffisus promissis Tuis ea quae prius missa oportebat secum continuerit. Diu enim jam est quod inclusae et ad Te Vir Illustris adtinentes scriniis meis conservantur. Ego interea, si quid recte computo, in eam adducor opinionem Cl. Leibnitzium hoc in votis unum habere; ut, dum neuter institutos logarithmos introspexit, sed chartae utriusque apud me domi meae tabellariis allatae conveniunt codemque tempore mea, quam lubentissimus obtuli Tantis Viris, opera singulis communicantur, tanto major ex eo gratia redundat, cum in erudito isthoc et recondito negotio consoni et conspirantes repperientur ingeniorum motus et consentiens sibi calculus. Quemadmodum ergo id in mandatis dederat, prima ego hac angaria ad Te, Vir Celeb:, literas Cl. Leibnitzii transmittere volui, debui. Caeterum quae ego aliquando, ut quid de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesianae</span> philosophiae congruentia cum methodo scholastica et varii gradus ingeniis juventutis, ex Te rogaveram, hanc ut\nmeam libertatem aequi bonique consulas oro. Ego enim usque huc non video pollicitos a multis fructus in juventutem exuberasse, quandoquidem nec omnium aetas nec ingenii illud permodicum quod in plurima hominum parte repperias, ferendo sit illustri adeo lumine. Vale, Vir Illustris, et res Reip<span class=\"sup\">ae</span> literariae quo coepisti, eodem etiam porro, promove ardore. Dabam Bremae 10 Nov: 1691.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p3\" r=\"1.623\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>\n<br/>segneur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span>\n<br/>\u00e0 L'Haje.</p>\n</div>\n"
+}

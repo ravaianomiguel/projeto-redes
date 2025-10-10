@@ -1,0 +1,86 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Fabry de Peiresc, Nicolas-Claude (1580-1637)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/1540-01"
+        ],
+        "pid": "groo001/1540",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Belgentier (fr)]",
+        "extra": {},
+        "date": "1630-09-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/1540",
+    "keywords": {
+        "words": [
+            "nicolai",
+            "pertinentia",
+            "locus",
+            "nominis",
+            "dubie",
+            "libris",
+            "tempora",
+            "nomen",
+            "maxime"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-09-16 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "100%",
+                "id": "groo001/1540"
+            },
+            {
+                "title": "1630-09-06 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "87%",
+                "id": "groo001/1539"
+            },
+            {
+                "title": "1630-09 (? - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "84%",
+                "id": "groo001/1539-01"
+            },
+            {
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "84%",
+                "id": "groo001/4301"
+            },
+            {
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "score": "82%",
+                "id": "groo001/1892"
+            },
+            {
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "score": "82%",
+                "id": "groo001/3781"
+            },
+            {
+                "title": "1635-03-30 (Groot, Hugo de - Hooft, Pieter Cornelisz.)",
+                "score": "82%",
+                "id": "groo001/2039"
+            },
+            {
+                "title": "1641-05-04 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/5168"
+            },
+            {
+                "title": "1639-09-17 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/4298"
+            },
+            {
+                "title": "1628-02-11 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/1222"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.366\">Priusquam irent ad vos, vir maxime, quae nuper ad <span class=\"upername\">Nicolaum</span> pertinentia misi, occurrerunt et haec, quae adderentur, scriptorum loca tria ad vitam ipsius pertinentia. Unus praeterea locus, qui non [quidem] verbis totidem, at sensu tamen ex ipsius libris est petitus. In tribus illis notandum antiquioribus constitisse non placentas, sed ipsos palmarum fructus et quidem insignes maxime, <span class=\"upername\">Nicolai</span> nomine appellatos. Sed cum Athenaeus initium nominis referat ad gratiam mittenti habitam, addit <span class=\"rpername\" title=\"Plutarchus (46-120)\">Plutarchus</span>, ortum id ex similitudine fructuum cum <span class=\"upername\">Nicolai</span> corpore, vultu, ingenio, proceritate, rubore, suavitate. Quod verumne sit, an probabiliter excogitatum, nihil opus est excuti.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.277\">Locus vero ille, qui a Constantino Porphyrogenneta in libro de Provinciis adducitur non ideo suspectus esse nobis debet, quod Thracensium nomen credibile sit post Augusti tempora Asiam [in]colentibus inditum. Nam quod de <span class=\"upername\">Nicolao</span> dicit non ad nomen illud aut ad nominis originem - quae haud dubie a Graecis posterioribus reperta est, non satis ex vero -, sed ad ipsam narrationem referendum est, quae haud dubie fuit in <span class=\"upername\">Nicolai</span> libris; nam nunc etiam apud Herodotum et <span class=\"upername\">Aelianum</span> exstat, nisi quod pro Mysis nominantur vicini Paeones et res gesta refertur non ad Halyattae Lydorum, sed ad Darii Persarum regis tempora.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.263\">Nec aliud addam, ne occupationes tuas morer, nisi hoc unum: precari me, ut nos tuorum in numero esse semper velis.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, XVI Sept. MDCXXX.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.689\">T.A. addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n"
+}

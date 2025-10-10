@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "voegen",
+            "vogel",
+            "goet"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-03-20 (Dorp, Frederik van - Huygens, Constantijn)",
+                "id": "huyg001/6749"
+            },
+            {
+                "score": "67%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "66%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "66%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "66%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "66%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "65%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "64%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0059"
+            },
+            {
+                "score": "64%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "64%",
+                "title": "1680-08-09 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0063"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-03-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Dorp, Frederik van (1612-1679)",
+        "pid": "huyg001/6749",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6749",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.207\">Ick sende Uw Ed.<span class=\"sup\">t</span> in der voegen hiernevens een vette gans ende een schoonen haen, en noghtans maer eenen vogel. Gelieft het in dier voegen voor goet aen te nemen. Als Uw Ed.<span class=\"sup\">t</span> soudt willen desen vogel doen backen of brayen, soo soude ick pretenderen in der voegen daerop te gast te comen.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.227\">Mijn Heere, ick blyve in der voegen ...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">(20 M.<span class=\"sup\">t</span> 1670).</p>\n</div>\n<div class=\"poem\" lang=\"nl\">\nVan Godes zegen moet men t' verwaghten;<br/>\nHier tapt men goet bier by daegen en naghten.<br/>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-11-05 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4365"
+            },
+            {
+                "score": "89%",
+                "title": "1639-09-03 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4278"
+            },
+            {
+                "score": "89%",
+                "title": "1640-12-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4971"
+            },
+            {
+                "score": "89%",
+                "title": "1639-08-13 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4252"
+            },
+            {
+                "score": "89%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "89%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "89%",
+                "title": "1639-03-19 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4026"
+            },
+            {
+                "score": "89%",
+                "title": "1639-10-01 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4315"
+            },
+            {
+                "score": "89%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "89%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "domum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Camerarius, Joachim (1603-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/4365",
+        "extra": {},
+        "date": "1639-11-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/4365",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.265\">Non repeto quae ad illustrissimum dominum legatum scribo. Mitto enim Nobilitatis vestrae apertas literas, ut utrique serviant. Gratias autem ago Nobilitati vestrae pro liberali scriptione 17 Octobris.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.333\">In Vinariensibus desiderabitis constantiam. Nam quae egerunt, multum absunt a D. <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mulleri</span> chartula.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.176\">Quae de D. <span class=\"rpername\" title=\"Ban\u00e9r, Johan Gustafsson (1596-1641)\">Bannerio</span> aliisque ducibus nostris nuntiantur, satis placent. Videtur <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">rex Daniae</span> id agere, ut res omnes Infrasaxonicas, ut quondam in bello, ita nunc in praeparanda pace sui faciat arbitrii praepotens in illis partibus trahensque secum filii clarum nomen et Holsaticam domum.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.247\"><span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">Regis Britanniae</span> quae sit voluntas ad juvandam aut deserendam domum Palatinam, jam tempus est ut appareat. \u1f38\u03b4\u03bf\u1f7a \u1fe5\u1f79\u03b4\u03bf\u03c2 \u1f30\u03b4\u03bf\u1f7a \u03c0\u1f75\u03b4\u03b7\u03bc\u03b1.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.156\"><span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalchius</span> Amstelodami est. Creditur huc venturus.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.374\">Erfordiae aditus claudi ab hoste iterum audimus. Hohentwilum novam tormentis impetitur. Sed eruptionibus se tuetur.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.341\">Deus Nobilitatem vestram sospitet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p9\" r=\"1.357\">Nobilitatis vestrae studiosissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.000\">Lutetiae, 5 Novembris 1639.</p>\n</div>\n</div>\n"
+}

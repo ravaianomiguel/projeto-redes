@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-25 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4573"
+            },
+            {
+                "score": "90%",
+                "title": "1645-02-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7334"
+            },
+            {
+                "score": "89%",
+                "title": "1639-08-13 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4252"
+            },
+            {
+                "score": "89%",
+                "title": "1640-03-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4584"
+            },
+            {
+                "score": "89%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "89%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "89%",
+                "title": "1638-12-11 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3885"
+            },
+            {
+                "score": "89%",
+                "title": "1638-05-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3564"
+            },
+            {
+                "score": "89%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            },
+            {
+                "score": "89%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "casimiro",
+            "sublimitatis",
+            "regina"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/4573",
+        "extra": {},
+        "date": "1640-03-25",
+        "language": "Latin"
+    },
+    "pid": "groo001/4573",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">Excellentissime atque illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.281\">Cum palatinus et legatus Poloniae me rogaverit, ut adjutor ei esse vellem ad tutum iter per ea, quae regina nostra feliciter possidet, non ipsi tantum, sed et <span class=\"rpername\" title=\"Waza, Jan II Kazimierz (1609-1672)\">principi Casimiro</span>, putavi me hoc debere et illustrissimo sanguini, quem regina nostra cum <span class=\"rpername\" title=\"Waza, Jan II Kazimierz (1609-1672)\">principe Casimiro</span> communem habet, et paci isti nunc temporariae, quam spero fore perpetuam, inter regna duo potentissima neque minus virtutibus quam situ contermina, ne tam justo desiderio deessem. Scio, quae sit non in his modo, sed et in gravioribus rebus benignitas et humanitas Sublimitatis tuae; ita ut eam magis hac de re commonefaciendam quam orandam esse censeam. Ego quo magis omnibus bene facio, eo magis me Suedum puto: et cum multa mihi exemplaria in antiquis historiis proposita habeam, nulla malim imitari quam Sublimitatis tuae; quam Deus, Excellentissime et illustrissime domine, servet sospitem atque florentem.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.265\">Tuae Sublimitatis cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.396\">Die 15/25 Martii anni 1640.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p5\" r=\"1.031\"><span class=\"i\">Adres:</span> <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelio Oxenstiernae</span>, Sacrae Reg. Maj. Regnorumque Sueciae Senatori et Cancellario.</p>\n</div>\n"
+}

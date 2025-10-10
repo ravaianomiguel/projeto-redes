@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-08 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/3175"
+            },
+            {
+                "score": "89%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "89%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "89%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "89%",
+                "title": "1612-02-27 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0228"
+            },
+            {
+                "score": "88%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "88%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "88%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "88%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "illas",
+            "consilium",
+            "scribere",
+            "qu\u00e0m",
+            "omnino",
+            "quicquam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Plempius, Vopiscus Fortunatus (1601-1671)",
+        "senderLoc": "[Santpoort (nl)]",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "desc004/3175",
+        "extra": {
+            "alt_id": [
+                "AM3-052-175",
+                "AT139",
+                "EJB182"
+            ]
+        },
+        "date": "1638-08",
+        "language": "Latin"
+    },
+    "pid": "desc004/3175",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.233\">Equidem diu est quod novissimas tuas 20 Aprilis datas\naccepi, sed sive quia nihil continebant, quod festinationem\nposceret, sive quia aliis negotiis perpetuo destrictus fui,\nnescio qu\u00ee factum est ut ad te scribere hactenus cunctatus\nfuerim; sane tamen magnam tibi gratiam debeo quod mihi\nfacias potestatem inserendi objectiones tuas aliis, quas\ntypis mandare meditor.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.327\">Quantum vero ad eas, quae spectant circulationem\n<span class=\"pageBreak\"/>\nsanguinis, quas velles me omittere, faciam omnino in hoc\nprout tibi visum fuerit; verum certe illas pluris facio, qu\u00e0m\ntu, et merito possum inter validissimas, quas acceperim,\nreponere; quapropter si velles, mallem nihil immutari, nisi\nsi verba quaedam hic illic, prout erit in rem, inserantur,\nquibus profitearis te animi gratia, aut a me rogatum illas\nproponere, potius qu\u00e0m quod illas veras existimes. Sed\nsatis spatii habebis ad consilium tuum mihi hac de re significandum, antequam quicquam excudendum curem; vix\nenim ante tres menses incipiam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.316\">Ex duobus autem istis objectionum fasciculis, quos ex\nGallia acceperam, dum superiores meas ad te scriberem,\ngrandior, quem ex charta et litera praecipuum fore judicabam, repertus est nihil continere praeter nugas magna cura\n<span class=\"pageBreak\"/>\ncongestas, a quodam, qui doctus et ingeniosus haberi\nvoluit, nec erat; ita ut indignum eum judicaverim non\nmodo impressione, sed etiam responsione mea; aliae autem\njusto volumini conficiendo non sufficiunt.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.224\">Rogo te etiam ut gratias meis verbis agas Patri Ciermans,\nquod assentiatur impressioni eorum, quae ad me scribere\ndignatus est, nomen autem ejus edere nequaquam consilium est, neque porro speravi illum id permissurum quandoquidem voluerat ut etiam a me ignoraretur. Sed si quando\ntibi commodum erit, volupe esset intelligere quid ille de\nresponsis meis dixerit, et utium ipsi satisfecerint.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.499\">Quantum ad D. <span class=\"rpername\" title=\"Fromondus, Libertus (1587-1653)\">Fromondum</span>, scrupulus ad huc me\ntenet ne quicquam ex illo cum ejus nomine in lucem edam\nabsque expresso ejus permissu; cum enim ne meum quidem\nin scriptis meis inscribam, haud mi videtur apponendum tam\n<span class=\"pageBreak\"/>\nlibere alienum, sed tuum in hoc consilium omnino sequar;\nnam supponam illud ad voluntatem ejus conformari. Vale.</p>\n</div>\n"
+}

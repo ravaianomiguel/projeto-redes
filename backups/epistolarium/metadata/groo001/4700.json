@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            },
+            {
+                "score": "93%",
+                "title": "1641-02-02 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5038"
+            },
+            {
+                "score": "93%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "92%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "92%",
+                "title": "1643-12-12 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6593"
+            },
+            {
+                "score": "92%",
+                "title": "1640-12-22 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4980"
+            },
+            {
+                "score": "92%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "92%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            },
+            {
+                "score": "92%",
+                "title": "1640-03-03 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4539"
+            },
+            {
+                "score": "92%",
+                "title": "1639-01-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3910"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "britanniarum",
+            "regi",
+            "princeps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Scudamore, John (1601-1671)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Holme Lacy (gb)]",
+        "pid": "groo001/4700",
+        "extra": {},
+        "date": "1640-06-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/4700",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.285\">Est jam in libertate princeps <span class=\"rpername\" title=\"Pfalz, Karl Ludwig von der (1617-1680)\">elector Palatinus</span>, nondum tamen plena, cum verborum obligatione obstrictus adhuc teneatur. Ego quantum ex regis Galliae ministris potui cognoscere, non video futurum, ut hoc vinculo solvatur, nisi ei parti, in qua est Gallia, semet adjunxerit; rursumque non video, quomodo cum aliqua dignitate ac spe successus id facere possit optimus princeps suis opibus, quae satis sunt tenues, nisi ex Anglia adjuventur. Quare serio velim cogitare reverendissimum et illustrissimum D. <span class=\"rpername\" title=\"Laud, William (1573-1645)\">archiepiscopum Angliae primatem</span> et alios sapientissimos viros, quorum consilio rex Britanniarum utitur, an ferat regni status, ut rex in foedus venire possit cum Suedia Galliaque pro Germaniae et Europae totius bono, qua de re Hamburgi conditiones a nostris non iniquae propositae Fuerunt. Id enim si regi Britanniarum placeat, sperem non modo subditos plurimos majestatis ipsius id pro summo habituros beneficio gratisque animis agnituros, verum etiam brevi admodum perventuros nos ad pacem aequam ac diuturnam. Ut autem hoc non consilium meum - absit a me ea temeritas -, sed votum his literis proderem, fecit tum studium juvandae causae, in qua versor, tum miseratio tamdiu afflictae domus Palatinae; praecipue vero hujus principis, cujus ego virtutes summas, mores suavissimos et invictam inter tot adversa constantiam in dies magis magisque admiror ac veneror. Deus, in cujus manu sunt corda regum, regi Britanniarum ea adspiret fortunetque consilia, per quae primum regnis suis quietem det populosque sibi a Deo creditos in officio debitae reverentiae contineat, deinde vero et christianum orbem reponat in statum meliorem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.220\">Idem Deus, illustrissime domine, illustrissimam dominationem vestram favens atque propitius servet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.244\">Illustrissimae dominationis vestrae\n<br/>obsequiosissimus cultor\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, [19 Iunii] MDCXL.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.544\"><span class=\"i\">Adres:</span> A monsieur monsieur le vicomte de Scudamor etc.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.284\"><span class=\"i\">In dorso schreef Scudamore:</span> 1640. Lettres de m.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>. Receues 22 Juillet.</p>\n</div>\n"
+}

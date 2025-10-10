@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-09 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6953"
+            },
+            {
+                "score": "91%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "90%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "90%",
+                "title": "1641-06-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5229"
+            },
+            {
+                "score": "90%",
+                "title": "1639-05-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4094"
+            },
+            {
+                "score": "90%",
+                "title": "1640-10-13 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4875"
+            },
+            {
+                "score": "90%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "90%",
+                "title": "1641-06-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5217"
+            },
+            {
+                "score": "90%",
+                "title": "1642-12-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6018"
+            },
+            {
+                "score": "90%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "classe",
+            "navibus",
+            "urbem",
+            "rebus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6953",
+        "extra": {},
+        "date": "1644-07-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/6953",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.091\">Quae de classe e Suediae portubus profecta nuntiant literae Claritatis vestrae, datae XXVII Iunii, spem mihi bonam de maritimis nostris rebus faciunt, praesertim si et pecuniae adsint quae suis temporibus persolvantur conductis navibus Batavicis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.335\">De illustris <span class=\"upername\">comitis de La Gardie</span> in nos affectu benevolo non dubitamus, et si quid mihi nuntiatum velit de rebus meis, id ut ex optimo animo profectum accipietur cum gratia.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.236\">Videbimus, an Batavi tota sua cum classe fretum Orisundae sint transituri. Puto Amstelodamenses eo ferri, sed video et remoras quasdam adhaerescere navibus. Orta hic fuerat seditio quaedam adversus tributum in domorum novarum mensuras, sed ea reginae a Ruellis in urbem reditu et militum vi repressa est. De Gravelinga optima speramus eoque magis, quod de quadringentis quos per loca opportuna <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Piccolominaeus</span> in urbem mittere voluerat, aegre viginti pervenere caeteris aut caesis aut captis.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.041\">Deus, clarissime domine, bene Claritati vestrae faciat,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">[Lutetiae, 9 Iulii 1644].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

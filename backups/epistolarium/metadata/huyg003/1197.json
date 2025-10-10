@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663 (Bruce, Alexander - Huygens, Christiaan)",
+                "id": "huyg003/1197"
+            },
+            {
+                "score": "74%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "73%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "72%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "72%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "72%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "72%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "72%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "71%",
+                "title": "1663-11-16 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1166"
+            },
+            {
+                "score": "71%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bruce, Alexander (1629-1680)",
+        "pid": "huyg003/1197",
+        "language": "French"
+    },
+    "pid": "huyg003/1197",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.642\">Je vous prie de m'envoyer le livre de <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span> ou les mesures de divers payis sont marqu\u00e9es, et si vous avez quelque autre qui fait la mesme chose. et je vous les renvoyera en deux ou trois jours. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.538\">Monsieur\n<br/>Vostre treshumble seruiteur\n<br/><span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">A. Bruce</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.652\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian de Zulichem</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "tubo",
+            "alia"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-04-02 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0737"
+            },
+            {
+                "score": "75%",
+                "title": "1660-04-08 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0740"
+            },
+            {
+                "score": "75%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "75%",
+                "title": "1656-06-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0307"
+            },
+            {
+                "score": "74%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            },
+            {
+                "score": "74%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "74%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "74%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "74%",
+                "title": "1660-08-03 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0766"
+            },
+            {
+                "score": "74%",
+                "title": "1656-09-07 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0331"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-04-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0738"
+        ],
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "pid": "huyg003/0737",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0737",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime Domine.</p>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.011\">Tela praevisa minus ferire creduntur; quare vt minus feriant, haec amico, amic\u00e8 scribere cogor. Verba subiungam a meo <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gottignies</span> Roma missa.</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">Monsieur Voila le Cartel de Vostre defie.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.207\">Fundamentum, incredulitatem generans, conijcio versarj in eo, quod in libro tuo, dicatur, alia figura a te visum Saturnum, tubo 12 pedum longitudinis: alia vero dum vtereris tubo, ad 22 pedes extenso. aiunt enim tubos omnes, eandem formam obiecti visi, debere exhibere. Sed tibi facile erit, hoc euertere. Haec habebam, quae te, nisi aliunde jnnotuerint, potius recrearent, quam moerore afficerent; vt video, res agetur: quis praestantiore tubo, in arenam descendet. Et Controuersia quae maioris momenti doctrinam continet, in Consectarij locum euadet. Vale interim et viue menor</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.658\">Tui quem nosti amicissimum <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">G.A.S. Vincentio</span></p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Gandavi 2: Aprilis 1660.</p>\n</div>\n</div>\n"
+}

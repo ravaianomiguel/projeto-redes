@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-10-12 (Picard, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1764"
+            },
+            {
+                "score": "34%",
+                "title": "1664 (Campani, Giuseppe - Huygens, Christiaan)",
+                "id": "huyg003/1305"
+            },
+            {
+                "score": "29%",
+                "title": "1665-09-26 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1473"
+            },
+            {
+                "score": "28%",
+                "title": "1677-12 (R\u00f6mer, Ole - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/2116"
+            },
+            {
+                "score": "28%",
+                "title": "1677-12-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2112"
+            },
+            {
+                "score": "27%",
+                "title": "1678-02 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2115"
+            },
+            {
+                "score": "25%",
+                "title": "1612-07-18 (Beeckman, Isaac - ?)",
+                "id": "beec002/0001"
+            },
+            {
+                "score": "24%",
+                "title": "1665-01-22 (Huygens, Christiaan - Ruijsch, Johannes Hugo)",
+                "id": "huyg003/1313"
+            },
+            {
+                "score": "23%",
+                "title": "1658 (Wren, Christopher - Neile, Paule)",
+                "id": "huyg003/0934"
+            },
+            {
+                "score": "23%",
+                "title": "1656-12-20 (Hodierna, Giovanni Battista - Huygens, Christiaan)",
+                "id": "huyg003/0360a"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-10-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Picard, Jean (1620-1682)",
+        "pid": "huyg003/1764",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1764",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.184\">1669 Octobris die 12 vespere.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.464\">Horologi ostendet</p>\n<p lang=\"la\" n=\"p3\" r=\"1.092\"><table>\n<tr>\n<td>h. 11. 0.40</td>\n<td>h. 10.57</td>\n<td>Ps. mediceorum.</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>incipiet emergere e Jouis disco</td></tr>\n<tr>\n<td>h. 11.10.40</td>\n<td>11. 7</td>\n<td>totalis emersio</td></tr>\n<tr>\n<td>h. 11.20.40</td>\n<td>11.17</td>\n<td>distabit uno</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>sui corpusculo.</td></tr>\n</table></p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill102.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill102.gif\"/></div></p>\n</div>\n"
+}

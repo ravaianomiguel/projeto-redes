@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-27 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/3003"
+            },
+            {
+                "score": "45%",
+                "title": "1677-11 (Leeuwenhoek, Antoni van - Brouncker, William)",
+                "id": "leeu027/0035"
+            },
+            {
+                "score": "41%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "40%",
+                "title": "1626-03-31 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1066"
+            },
+            {
+                "score": "39%",
+                "title": "1642-05-01 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/2990"
+            },
+            {
+                "score": "39%",
+                "title": "1671 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0028"
+            },
+            {
+                "score": "38%",
+                "title": "1631-03-03 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0582"
+            },
+            {
+                "score": "38%",
+                "title": "1639-06-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4150"
+            },
+            {
+                "score": "38%",
+                "title": "1658-02-22~ (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5573"
+            },
+            {
+                "score": "38%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aliquid",
+            "cum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bannius, Johannes Albertus (1598-1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Haarlem (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3003",
+        "extra": {},
+        "date": "1642-05-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3003",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.141\">Hierbij gaat de korte inhoud van het boek, waarmede ik bezig ben; kijk dien eens door en zeg mij uw oordeel.\nDe liederen zullen gedrukt worden.\n\u2018Ex occasione gratissimum erit versus Anglicos videre, cum tua translatione Belgica; vix apud me erunt, quin statim aliquid tentabo.\nHabeo de modo et usu septem notarum, aut potius syllabarum, <span class=\"i\">ut, re, mi, fa, sol, la, ci</span>, aliquid quod percuncter te, sed in aliud tempus differam, cum intellexero, te in nativis meliori otio potiri\u2019....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Harlemi, VI Kal. Junias CI\u0186.I\u0186C.XLII.</p>\n</div>\n</div>\n"
+}

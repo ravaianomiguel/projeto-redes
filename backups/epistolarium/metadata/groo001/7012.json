@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-20 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7012"
+            },
+            {
+                "score": "89%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "89%",
+                "title": "1643-11-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6564"
+            },
+            {
+                "score": "89%",
+                "title": "1645-07-05 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7444"
+            },
+            {
+                "score": "88%",
+                "title": "1638-08-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3714"
+            },
+            {
+                "score": "88%",
+                "title": "1645-02-24 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7335"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4815"
+            },
+            {
+                "score": "88%",
+                "title": "1644-10-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7074"
+            },
+            {
+                "score": "88%",
+                "title": "1644-06-25 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6931"
+            },
+            {
+                "score": "88%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "baro",
+            "dominus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/7012",
+        "extra": {},
+        "date": "1644-08-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/7012",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.214\">Proficiscenti ad vos domino Marino, qui pro regina regnoque Suedico residens fuit apud Helvetios, non potui non dare testimonium, quod ei debeo, summae prudentiae, probitatis ac fidei in rem Suedicam, quae pridem ex literis eius, nunc autem multo propius ex colloquio cognovi. Magni eum facit excellentissimus dominus cancellarius et illustrissimus legatus <span class=\"upername\">baro Oxenstierna</span> et is qui nunc hac transiit, praelustris dominus baro frater huius, illius vero filius. Quare si qua in re iter ipsius aut consilio aut ope instruere poterit, faciet haud dubie Claritudo vestra id quod Suediae erit utile ac gloriosum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.100\">Deus, clarissime domine, Claritatem vestram servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, XX Augusti 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.389\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, \u00e0 Amsterdam.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

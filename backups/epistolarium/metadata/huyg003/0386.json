@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "81%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "79%",
+                "title": "1657-03-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0376"
+            },
+            {
+                "score": "79%",
+                "title": "1659-02-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0587"
+            },
+            {
+                "score": "78%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "78%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "77%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "77%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "77%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "77%",
+                "title": "1659-02-28 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0592"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "inveniendis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0386",
+        "extra": {},
+        "date": "1657-04-21",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0386",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.231\">Literas hasce binas <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonij</span> ipse ad te deferre in animo habebam, sed ob negotia quaedam propositum mutare coactus nolui id tibi fraudi esse. De constructione tua Cubicarum aequationum, falso suspecta, habes confitentem reum, Quae vero ex mente <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">De Frenicle</span> de quaestione \u00e0 <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatio</span> proposita in meis literis adscripsit examinanda tibi relinquo. Magna quaedam compendia in inveniendis cubicis istis numeris videtur adferre, quantaque fortasse non put\u00e2ras inveniri posse. Sed quibus rationibus nitantur inquirere operaepretium est.\nAlteram quaestionem quam <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatius</span> proposuerat de inveniendo quadrato qui in datum numerum ductus adsumpt\u00e2 ad productum unitate faciat quadratum; ego solveram, Canone quodam adhoc tradito: Atque existimo eodem usum esse <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Freniclium</span> ad inveniendos numeros quos mihi <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonius</span> mittit, sed immensi fuit laboris, quemque ego nequaquam suscipere vellem. Quae de inveniendis telescopij lentibus addit plane erronea sunt, videoque male ipsum retinuisse quae quondam \u00e0 <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">Robervallio</span> didicerat. Tractatum\nde Alea in quo nonnulla immutavi, pauca vero addidi, sequenti hebdomade tibi mittam vel ipse adferam potius. Interea Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae. 21 Apr. 1657.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.175\">Myn Heer Myn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>, Professor der Mathematiquen inde Universiteyt Tot Leyden.\n<br/>inde Heeresteegh.</p>\n</div>\n"
+}

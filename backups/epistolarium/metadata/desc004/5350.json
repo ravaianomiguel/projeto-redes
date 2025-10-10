@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-01 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5350"
+            },
+            {
+                "score": "86%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "86%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "86%",
+                "title": "1648-05 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8631"
+            },
+            {
+                "score": "86%",
+                "title": "1642-10-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5357"
+            },
+            {
+                "score": "86%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "86%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "86%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "86%",
+                "title": "1641-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5312"
+            },
+            {
+                "score": "85%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Goch (de)]",
+        "pid": "desc004/5350",
+        "extra": {
+            "alt_id": [
+                "AM5-211-350",
+                "AT",
+                "EJB392"
+            ]
+        },
+        "date": "1642-09-01",
+        "language": "French"
+    },
+    "pid": "desc004/5350",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.460\">Il y a quelque temps qu'un m\u00e9decin de Pologne fut\n\u00e0 Leyde chez M.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Hogelande, Cornelis van (1590-1662)\">de Hooghelande</span> pour lui demander o4u je\ndemeurais, et lui dit avoir une lettre de vous pour me\ndonner, mais je ne sais si le vent ou la mar\u00e9e l'emport\u00e8rent\nle lendemain qu'ils avaient propos\u00e9 de venir ici ensemble;\nje n'en ai point depuis ou\u00ef parler, ni n'ai re\u00e7u votre lettre.\nDe laquelle toutefois je prends occasion de vous \u00e9crire celle-ci,\nafin que si elle contenait quelque chose que je pusse faire\npour votre service, vous sachiez que ce n'est pas ma faute\nsi je ne l'ai ex\u00e9cut\u00e9, et m'obligiez encore de me l'apprendre.\nJ'ai bien pens\u00e9 aux moyens de lever les eaux, mais parce que\nje n'en ai trouv\u00e9 aucun qui me promette des miracles, je vous\navoue que je n'ai su encore me r\u00e9soudre \u00e0 commencer le\nmod\u00e9le de celui que je juge le meilleur de tous; car il me\nsemble que je ne m'en dois pas m\u00ealer si je ne puis faire\nquelque chose qui en vaille la peine.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.595\">Cependant j'ai tr\u00eav\u00e9 avec mes ennemis, et je ne vois plus\nque personne m'attaque, au moins ouvertement. C'est pourquoi je philosophe ici fort paisiblement et \u00e0 mon ordinaire,\n<span class=\"pageBreak\"/>\nc'est-\u00e0-dire sans me h\u00e2ter. Je prie Dieu qu'il vous donne\ntout ce que vous d\u00e9sirez et qu'il vous comble de ses gr\u00e2ces.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.381\">Je suis,\n<br/>Monsieur,\n<br/>Votre tr\u00e8s humble, tr\u00e8s ob\u00e9issant et tr\u00e8s passionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.241\">D'Endegeest, le 1<span class=\"sup\">er</span> Septembre 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.232\">A Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span>,\n<br/>Chevalier, Conseiller et\n<br/>Secr\u00e9taire de son\n<br/>Alatesse,\n<br/>\u00e0 l'Arm\u00e9e.</p>\n</div>\n"
+}

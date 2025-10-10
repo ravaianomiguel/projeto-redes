@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-01-20 (Aerssen, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/5325"
+            },
+            {
+                "score": "34%",
+                "title": "1650-05-09 (Puteanus, Maximiliaan - Huygens, Constantijn)",
+                "id": "huyg001/5042"
+            },
+            {
+                "score": "34%",
+                "title": "1662-01-04 (Aerssen, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/5745"
+            },
+            {
+                "score": "34%",
+                "title": "1683-10-17 (Francius, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/7211"
+            },
+            {
+                "score": "33%",
+                "title": "1641-04-27 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg001/2697"
+            },
+            {
+                "score": "32%",
+                "title": "1641-01-31 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg001/2623"
+            },
+            {
+                "score": "31%",
+                "title": "1667-08-29 (Huygens, Constantijn - Montb\u00e9liard, Sibylle van)",
+                "id": "huyg001/6610"
+            },
+            {
+                "score": "31%",
+                "title": "1640-10-17 (? - ?)",
+                "id": "groo001/4891-01"
+            },
+            {
+                "score": "30%",
+                "title": "1645-11-29 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/4219"
+            },
+            {
+                "score": "30%",
+                "title": "1635-11-13 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1290"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Aerssen, Cornelis van (1600-1662)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5325",
+        "extra": {},
+        "date": "1654-01-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5325",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.247\">Hierbij zend ik u van <span class=\"rpername\" title=\"More, Alexandre (1616-1670)\">Morus</span> \u2018une nouvelle production de sa veine\u2019; wilt gij het stuk na lezing aan den heer <span class=\"rpername\" title=\"Brasset, Jean (1591-)\">Brasset</span> teruggeven?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De la Haye, ce 20<span class=\"sup\">me</span> de Janvi. 1654.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "nauigation",
+            "au\u00e9s",
+            "longitudes",
+            "appris",
+            "promis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-25 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1334"
+            },
+            {
+                "score": "81%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "81%",
+                "title": "1665-03-10 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1349"
+            },
+            {
+                "score": "81%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "81%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "81%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "81%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "81%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "80%",
+                "title": "1658-06-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0490"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/1334",
+        "language": "French"
+    },
+    "pid": "huyg003/1334",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.482\">vous au\u00e9s veu par mes dernieres auec quelle joye jauois appris la confirmation de la solidit\u00e9 de vos horloges pour l'inuention des Longitudes et je ne vous la repeteray point icy inutilement. Ie vous diray seulement que j'en ay respandu la nouuelle partout et que pour la rendre encore plus publique j'ay communique vostre despesche a Monsieur <span class=\"upername\">Salo</span> Conseiller au Parlement afin qu'il en fist faire mention dans le Journal des Scauans qui par son soin et ses liberalit\u00e9s se debite icy toutes les semaines a la grande consolation des gens de lettres qui en tirent instruction et plaisir. Vous verres dans celuy que je vous enuoye et qu'il m'a tres-volontiers donne pour vous quand je luy ay demand\u00e9, si vous y au\u00e9s este bien traitt\u00e9 et si je me suis endormi pour vostre gloire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.383\">Ie ne m'endormirois pas dauantage pour vostre profit si jy voyois jour et si nostre Cour estoit disposee a reconnoistre vostre admirable descouuerte pour l'vtilit\u00e9 de la Nauigation, comme elle lestoit du temps du Cardinal <span class=\"rpername\" title=\"Richelieu (1585-1642)\">de Richelieu</span>, lequel ayant promis vne notable recompense a quiconque trouueroit le secret des longitudes fit donner a l'ignorant <span class=\"rpername\" title=\"Morin, Jean-Baptiste (1583-1656)\">Morin</span> qui se vantoit den estre venu a bout, vne pension de deux mille francs sur l'Abba\u00efe de Chailli. Depuis on na plus song\u00e9 a rien de pareil et comme sont presentement les choses je crains que vous n'ay\u00e9s pour cela de nous que beaucoup dadmiration et de louanges. Je ne scay au reste si en Espagne on a de plus fauorables dispositions et pour men esclaircir j'ay charg\u00e9 vn de mes Amis qui est parti il y a huit jours pour Madrid de sen enquerir soigneusement quand il y sera et de me faire scauoir ce quil en aura appris afin qu'aussi tost je vous en auertisse.\nVostre Ambassadeur qui y est pourroit auec bien autant de succes faire la mesme diligence. Donn\u00e9s moy part de vos desseins et m'inform\u00e9s exactement de tout ce qui fait a vostre honneur sur tout du detail que le Capitaine <span class=\"rpername\" title=\"Holmes, Robbert (1622-1692)\">Holmes</span> a promis a Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> de luy donner par escrit de sa nauigation et de la fidelite de vos Pendules. J'en feray l'vsage qu'il faudra et vous n'aur\u00e9s pas sujet de vous en repentir, car vos interests sont plus chers que les siens propres</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.509\">Monsieur\n<br/>\u00e0 Vostre treshumble et tres obeissant Seruiteur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Paris ce 25. Feurier 1665.</p>\n</div>\n</div>\n"
+}

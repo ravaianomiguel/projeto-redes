@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "dehu",
+            "toucher",
+            "accord",
+            "pays",
+            "honneur"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-11-28 (Moinne, Pierre le - Huygens, Constantijn)",
+                "id": "huyg001/5976"
+            },
+            {
+                "score": "71%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "71%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/6459"
+            },
+            {
+                "score": "71%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8667"
+            },
+            {
+                "score": "71%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "70%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8688"
+            },
+            {
+                "score": "70%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "70%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "70%",
+                "title": "1649-12-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/8697"
+            },
+            {
+                "score": "70%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-11-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Salins",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Moinne, Pierre le (fl. 1662-1667)",
+        "pid": "huyg001/5976",
+        "language": "French"
+    },
+    "pid": "huyg001/5976",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.481\">L'honneur que j'ay d'estre connu de vous, et le zele que j'ay pour le service de nostre Maistre me donnent la libert\u00e9 de vous dire que Madame la <span class=\"rpername\" title=\"Merode, Margu\u00e9rite Isabelle de (1591-1679)\">contesse d'Isenghien</span> ne s'est pas encor desist\u00e9 de la barre qu'elle avoit fait sur les biens de ce pays, nonobstant son accord, mais bien d'avantage elle espere de toucher tout ce qui reste dehu des anneez 1661 et 1662, jusques a la datte dudit trait\u00e9, disant qu'il est port\u00e9 par iceluy, qu'elle aura a son profit tout ce qu'elle ou ses commis ont ou peuvent avoir recu ou execut\u00e9 jusques lors, de quoy neaumoins messieurs nos intendants ne tombent d'accord.\nEt comme il est dehu plus de 12000 fr., il ne faut pas les luy laisser toucher, s'ils ne luy appartiennent.\nVous suppliant, Monsieur, m'en mander la verit\u00e9 pour nous y conformer, attendant l'honneur de vous voir en ce pays, ou je tacheray de vous preuver par mes tres humbles services comme je suis .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Salins, 28 9<span class=\"sup\">bre</span> 1662.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-05-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0221"
+            },
+            {
+                "score": "84%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "84%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "84%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "84%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "84%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "83%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "83%",
+                "title": "1655-05-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0222"
+            },
+            {
+                "score": "83%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "datum",
+            "terminus",
+            "planum",
+            "locum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0221",
+        "extra": {},
+        "date": "1655-05-26",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0221",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Franc. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.244\">Ex libris illis qui nuper Harlemi venierunt in auctione quorumque catalogum mihi per Dukium exhiberi curasti aliquos in chartula annotaveram quos mihi emptos cupiebam. eam si acceperis, non dubito quin diligenter negotium gesseris, quod sponte suscepisti, et profecto non parum tibi eo nomine me debiturum intelligo. Quod si tamen ob immodicum praetium vel alia de causa haberi non potuere facito quaeso ne frustra eos diutius expectem; fortasse enim aliunde conquirendi sese offeret occasio. Pater meus nuper inter manuscripta quae olim \u00e0 <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenno</span> missa sunt invenit libros duos Locorum planorum <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij</span> \u00e0 <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatio</span> restitutorum. Si\nte scirem eos inspicere velle mitterem lubens, sed credidi causam esse posse cur nolles. Videntur mihi demonstrationes <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatij</span> tuis demonstrationibus nequaquam aequiparandae; multa quoque aut perfunctorie nimis tractavisse aut in totum omisisse. In prima tamen Pappi propositione universali, quae legitur in fine paginae 162, aliquid amplius habet nisi fallor quam \u00e0 te inspectum sit. Non enim\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill132.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill132.gif\"/></div>\nmemini videre in tuis, quod si \u00e0 puncto uno vel duobus rectae duae agantur datum angulum continentes ut AC, BD; habeantque vel inter se datam rationem, vel datum comprehendant spatium, quod tum si unius terminus, puta C, contingat locum planum positione datum etiam alterius terminus D locum planum continget. Haec autem ejusmodi sunt ut etiamsi \u00e0 te non restituantur, nemo tamen crediturus sit propter difficultatem nimiam praetermissa esse. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae, 26 Maji 1655.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.200\">Mijn Heer Mijn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>\n<br/>Professor der Mathematycken inde Universiteijt\n<br/>Tot Leijden.\n<br/>Heeresteegh.</p>\n</div>\n"
+}

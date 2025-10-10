@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-01-01 (Huygens, Constantijn - Wassenaer, Emilia van)",
+                "id": "huyg001/5384"
+            },
+            {
+                "score": "67%",
+                "title": "1627-04-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1144"
+            },
+            {
+                "score": "67%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "67%",
+                "title": "1629-12-28 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1465"
+            },
+            {
+                "score": "66%",
+                "title": "1624-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0893"
+            },
+            {
+                "score": "66%",
+                "title": "1631-12-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1706"
+            },
+            {
+                "score": "66%",
+                "title": "1632-04-13 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1763"
+            },
+            {
+                "score": "66%",
+                "title": "1625-04-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0971"
+            },
+            {
+                "score": "65%",
+                "title": "1628-06-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1267"
+            },
+            {
+                "score": "65%",
+                "title": "1626-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1100"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Wassenaer, Emilia van (fl. 1655)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/5384",
+        "extra": {},
+        "date": "1655-01-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5384",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.190\">Ik wensch u een gelukkig jaar. Wilt gij uwe beide beste vrienden nog eens aan mij doen denken?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">1 Janv.<span class=\"sup\">r</span> 1655.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-03-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0376"
+            },
+            {
+                "score": "83%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "82%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "82%",
+                "title": "1657-09-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0408"
+            },
+            {
+                "score": "82%",
+                "title": "1657-08-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0401"
+            },
+            {
+                "score": "82%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "82%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "82%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "82%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            },
+            {
+                "score": "82%",
+                "title": "1653-08-09 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0161"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "constructionem",
+            "cubicis",
+            "mylonio",
+            "deprehendo",
+            "dividi",
+            "quadrato"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0377",
+            "huyg003/0378"
+        ],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0376",
+        "extra": {},
+        "date": "1657-03-13",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0376",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.404\">Clarissimo Viro Juveni Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> S.D.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.249\">Gratias tibi ago, Vir Clarissime, pro epistola \u00e0 <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonio</span> ad me missa, quam tu\u00e2 cur\u00e2 absque ullo vectigali accepi, in qua deprehendo eum Constructionem meam examini suo subjecisse, de quo gaudeo plurimum qu\u00f2 ipsi etiam ratio constet, cur in perficiundis reliquis casibus Methodi Domini <span class=\"rpername\" title=\"Pailleur, F. le (-1654)\">de Pailleur</span> utrumque nostrum minus propensum invenerit. Scrupulum suum mihi objectum \u00e0 te rect\u00e8 exemi deprehendo, quandoquidem non solum aequatio quadrato-quadrata \u00e0 <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylonio</span> allata per <span class=\"i\">z - p</span> dividi potest, sed etiam illae omnes, quae \u00e0 constructione mea dependent per <span class=\"i\">z</span> + vel - <span class=\"i\">p</span> \u221e 0 dividi queunt. Constructionem autem ipsam qu\u00f2d eam supra <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> constructionem extollas, non video, cum illius in genere tam aequationibus quadrato-quadratis, qu\u00e0m cubicis inserviat, postqu\u00e0m 2<span class=\"sup\">dus</span> terminus est sublatus; haecque mea non nisi in construendis cubicis solis locum habeat, atque insuper haec mea cum illa sua tantum unam simul constructionem facere videatur, propter affinitatem quam inter se habere perspexi. Porr\u00f2 litteras quas <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylonio</span> destinavi ubi perlexeris, rogo eas clausas ad ipsum transmitti curare velis, un\u00e0 cum responso meo ad <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatij</span> quaestiones de partibus aliquotis, si illud videre desideret, aut tibi id visum fuerit. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Lugd. Bat. 13 Martij 1657.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "gevangen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-08-20 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6146"
+            },
+            {
+                "score": "59%",
+                "title": "1635-12-18 (Baeckx van Baerlandt, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1331"
+            },
+            {
+                "score": "58%",
+                "title": "1663-12-01 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6191"
+            },
+            {
+                "score": "58%",
+                "title": "1664-04-16 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6249"
+            },
+            {
+                "score": "57%",
+                "title": "1668-05-01 (Huygens, Constantijn - Chie\u0300ze, Sebastien)",
+                "id": "huyg001/6664"
+            },
+            {
+                "score": "56%",
+                "title": "1628-02-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1231"
+            },
+            {
+                "score": "56%",
+                "title": "1631-11-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1691"
+            },
+            {
+                "score": "56%",
+                "title": "1645-09-02 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/4100"
+            },
+            {
+                "score": "56%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "56%",
+                "title": "1644-06-18 (Haersolte, S.H. van - Huygens, Constantijn)",
+                "id": "huyg001/3543"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-08-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6146",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6146",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.204\">Gij hebt zeker al gehoord, dat ik gevangen genomen ben. Het <span class=\"corr\">verbaal</span> gaat hierbij.\nDe meeste heeren wilden de benoeming der rechters niet uitstellen, zooals gij verlangdet, en hadden verschillende voorwendsels.\nOp hunne aansporing ben ik gevangen genomen.\nMijn neef, de rechter <span class=\"rpername\" title=\"Sauzin, Christophe (fl. 1662)\">Christophe Sauzin</span>, zou gaarne zijn tractement ontvangen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orange, ce 20 d'Aoust 1663.</p>\n</div>\n</div>\n"
+}

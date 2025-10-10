@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "courbure",
+            "rectangles",
+            "etoit",
+            "veullent",
+            "inverse",
+            "chaisne",
+            "savoir",
+            "parvenir",
+            "vois",
+            "bernoulli",
+            "voile",
+            "infini",
+            "maniere",
+            "pens\u00e9e",
+            "demonstration",
+            "tangentes",
+            "nombre",
+            "loisir",
+            "quantit\u00e9",
+            "somme"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "90%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "88%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "87%",
+                "title": "1695-03-14 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2892"
+            },
+            {
+                "score": "87%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "87%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "87%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "87%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "86%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-01-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2843",
+        "language": "French"
+    },
+    "pid": "huyg003/2843",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 18<span class=\"sup\">e</span> Janvier 1694.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.437\">Je suis si fort occup\u00e9 Monsieur \u00e0 cause de la mort de mr. le marquis d'autremonts, lieutenant general des provinces de bresse, bugey &c. oncle de ma femme et dont elle herite que je n'ai pas un moment de loisir pour songer aux sciences. Il a laiss\u00e9 beaucoup de biens mais bien des affaires et des proces, et c'est ce qui ne me convient gueres, cependant il faut tacher d'en sortir. Je vois par v\u00f4tre lettre du 24 d\u00e9cembre que je n'avois point compris ce que vous me demandiez touchant la courbure de la voile puisque je croyois que vous supposiez le nombre des rectangles egaux infini et c'etoit seulement dans cette supposition que mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> pretend que la courbure est la mesme que celle d'une chaisne, comme il n'etoit point question alors d'un nombre determin\u00e9 de rectangles je ne scais point positivement sa pens\u00e9e la dessus, mais autant que j'en puis juger par ses principes la courbure doit estre alors differente; je n'y vois mesme nul inconvenient, car il peut fort bien arriver que plus le nombre des rectangles est grand,\nplus aussi la courbure de la voile approche de celle de la chaisne, et qu'elle devient enfin la mesme lorsqu'il est infini.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.512\">J'ai ecrit expres \u00e0 mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, pour savoir quelle etoit sa pens\u00e9e la-dessus, sans vous citer, mais comme de moi, je vous ferai savoir ce qu'il me mandera dans sa reponce.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.519\">A l'egard des series pour parvenir aux quadratures, je vous enverrai au premier jour ma methode par laquelle vous verrez que je n'en ai point de besoin et que j'arrive au but par une maniere bien plus naturelle. Mais il ne me sera pas aussi facile de vous satisfaire sur la 3<span class=\"sup\">e</span> maniere de mesurer la feuille de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. Pour la demonstration elle est ais\u00e9e, car si vous prenez la differentielle de la quantit\u00e9 que je vous ai envoy\u00e9e vous trouverez-<span class=\"i\">udu</span>\u221a<span class=\"i\">b</span>-<span class=\"i\">u</span>/<span class=\"i\">b</span>+3<span class=\"sup\"><span class=\"i\">u</span></span> ce qui fait voir que cette quantit\u00e9 en est la somme et cela suffit pour la demonstration. Je vois bien que pour vous contenter il faudroit que je vous fisse voir le chemin que j'ai tenu pour parvenir \u00e0 trouver cette somme, c'est ce que je ne puis faire dans une lettre parce que cela depend de plusieurs regles particulieres qui sont une suite les unes des autres et qui demanderoient un petit trait\u00e9 \u00e0 part, mon dessein est de le faire quand j'auray le loisir, et je vous le communiquerai alors avec plaisir me trouvant heureux d'avoir quelque chose qui soit de v\u00f4tre goust, et \u00e0 vous dire le vrai c'est ce qui m'avoit empesch\u00e9 jusqu'\u00e0 pr\u00e9sent de vous envoyer cette 3<span class=\"sup\">e</span> maniere me doutant bien de ce qui est arriv\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.214\">Je tascherai de voir <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span> afin de savoir son sentiment sur votre remarque, et je vous en ferai part, comme il est galant homme je ne doute point qu'il n'avou\u00eb sa m\u00e9prise.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.405\">J'ai l\u00fb ce que vous me mandez de mr <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span>, et j'ai trouv\u00e9 qu'il repondoit si peu au titre fastueux, qu'a peine ay-je eu la patience de le lire, car sa machine est si fort compos\u00e9e, et tellement embarass\u00e9e qu'elle ne peut estre d'aucun usage dans la pratique, et de plus cela ne donne aucune v\u00fbe nouvelle pour l'inverse des tangentes, ce sont de ces gens qui veullent tout savoir et qui d'abort que les autres ont fait paroittre quelque chose de nouveau s'en veullent attribuer l'invention, ce n'est point du tout son inverse des tangentes que je vous demande, mais cest celle de <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span> qui est imprim\u00e9e a la fin du traitt\u00e9 de vallis de algebra nouvellement traduite en latin. Vous m'avez mand\u00e9 autre fois qu'on vous avoit promis de\nvous en envoyer une copie ecrite a la main. je suis parfaitement Monsieur v\u00f4tre tres humble et tres obeissant serviteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n</div>\n</div>\n"
+}

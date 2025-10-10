@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "necdum",
+            "lucem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-04 (Gottignies, Gilles-Fran\u00e7ois de - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0746"
+            },
+            {
+                "score": "69%",
+                "title": "1660-08-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0770"
+            },
+            {
+                "score": "69%",
+                "title": "1661-10-20 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0909a"
+            },
+            {
+                "score": "69%",
+                "title": "1656-04-01 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0277"
+            },
+            {
+                "score": "68%",
+                "title": "1664-12-02 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1304"
+            },
+            {
+                "score": "67%",
+                "title": "1659-09-28 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0672"
+            },
+            {
+                "score": "67%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "67%",
+                "title": "1661-08-22 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0885"
+            },
+            {
+                "score": "67%",
+                "title": "1658-09-16 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0515"
+            },
+            {
+                "score": "67%",
+                "title": "1659-02-28 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0592"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-04",
+        "extraFields": [],
+        "appendixOf": "huyg003/0745",
+        "appendices": [],
+        "senderLoc": "[Roma (it)]",
+        "recipientLoc": "[Gent (be)]",
+        "recipient": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "sender": "Gottignies, Gilles-Fran\u00e7ois de (1630-1689)",
+        "pid": "huyg003/0746",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0746",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.230\">Pater <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolus</span> aliquid in lucem edidit contra Systema Saturni a Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenio</span> editum, sed quod illud sit, necdum videre potuj: alia parantur; sed necdum lucem vident.</p>\n</div>\n"
+}

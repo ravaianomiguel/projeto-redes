@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "lunette",
+            "miroir",
+            "cassegrain",
+            "newton",
+            "gregory",
+            "ouverture",
+            "axe",
+            "conique",
+            "section",
+            "rayons",
+            "tuyau",
+            "parabolique",
+            "plat",
+            "concave",
+            "reflexion",
+            "plac\u00e9",
+            "vision",
+            "consequent",
+            "publi\u00e9e",
+            "reflexions"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-06 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1892"
+            },
+            {
+                "score": "81%",
+                "title": "1672-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1863"
+            },
+            {
+                "score": "80%",
+                "title": "1672-02-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1866"
+            },
+            {
+                "score": "77%",
+                "title": "1672-04-01 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1875"
+            },
+            {
+                "score": "77%",
+                "title": "1672-02-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1865"
+            },
+            {
+                "score": "75%",
+                "title": "1668-06-07 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1641"
+            },
+            {
+                "score": "75%",
+                "title": "1659-03-05 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0593"
+            },
+            {
+                "score": "74%",
+                "title": "1664-11 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1273"
+            },
+            {
+                "score": "74%",
+                "title": "1667-12-02 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1611"
+            },
+            {
+                "score": "74%",
+                "title": "1664-12-11 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1283"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-06",
+        "extraFields": [],
+        "appendixOf": "huyg003/1890",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Gallois, Jean (1632-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1892",
+        "language": "French"
+    },
+    "pid": "huyg003/1892",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"fr\">Reflexions sur la description d'une Lunette publi\u00e9e sous le nom de Monsieur <span class=\"rpername\" title=\"Cassegrain, Laurent (1629-1693)\">Cassegrain</span>.</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.325\">Depuis que M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> a invent\u00e9 son nouveau Telescope, dont nous avons parl\u00e8 dans le Journal du 29 de Fevrier dernier, on en a publi\u00e9 un autre que l'on pretend estre beaucoup plus commode & plus ingenieux.\nComme celuy de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> passe pour une invention tres-belle, plusieurs personnes ayant entendu dire que cette derniere Lunette estoit encore plus parfaite, ont cr\u00fb qu'il falloit que ce fust quelque chose de tres-excellent, & ont t\u00e9moign\u00e9 un grand desir de s\u00e7avoir au vray ce qui en est: C'est pourquoy il est \u00e0 propos de l'examiner icy, & de faire voir ce que l'on en doit attendre.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.265\">Cette Lunette, que l'on attribue \u00e0 M. <span class=\"rpername\" title=\"Cassegrain, Laurent (1629-1693)\">Cassegrain</span>, n'est pas nonvelle: Elle a est\u00e9 invent\u00e9e il y a longtemps par M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> qui en a donn\u00e9 la description dans le livre qu'il fit imprimer \u00e0 Oxfort l'an 1663, sous le titre d'<span class=\"i\">Optica Promota</span>. Voicy la figure qu'il en donne.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv07ill42.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill42.gif\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.284\"><span class=\"math\">ABDE</span> est un tuyau dans le fond duquel il y a un grand miroir concave <span class=\"math\">AE</span>, de section conique, perc\u00e9 en son milieu <span class=\"math\">MN</span>.\nIl y a un autre petit miroir <span class=\"math\">C</span> de section conique, plac\u00e9 au foyer du miroir <span class=\"math\">AE</span>, & dispos\u00e9 de telle maniere qu'il reflechit les rayons par l'axe <span class=\"math\">CF</span>.\nA l'ouverture <span class=\"math\">MN</span> est appliqu\u00e9 un petit tuyau <span class=\"math\">MLLN</span>, & au bout <span class=\"math\">LL</span> il y a un oculaire <span class=\"math\">LFL</span> \u00e0 travers lequel on regarde.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.443\">La description qu'on a publi\u00e9e de la Lunette de M. <span class=\"rpername\" title=\"Cassegrain, Laurent (1629-1693)\">Cassegrain</span> est differente de celle-l\u00e0 en deux choses: l'une qu'il n'y est point specifi\u00e9 que les miroirs doivent estre de section conique: l'autre qu'on a retranch\u00e9 le tuyau <span class=\"math\">MLLN</span>, & l'oculaire est immediatement plac\u00e9 \u00e0 l'ouverture <span class=\"math\">MN</span>. Mais ce n'est pas sans raison que M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> a determin\u00e9 la figure des miroirs. Car au moins le petit miroir doit necessairement estre de rection conique: & pour ce qui est du tuyan <span class=\"math\">MLLN</span>, c'est une piece absolument necessaire, sans laquelle on ne se s\u00e7auroit servir de la Lunette, comme je diray cy-apr\u00e9s.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.417\">On pretend que cette Lunette de M. <span class=\"rpername\" title=\"Cassegrain, Laurent (1629-1693)\">Cassegrain</span> a trois avantages par dessus celle de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>. I. Que l'ouverture <span class=\"math\">BD</span> du tuyau peut estre de telle grandeur qu'on voudra, & que par consequent il viendra plus de rayons sur le grand miroir <span class=\"math\">AE</span> dans cette Lunette que dans celle de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>. II. Que la reflexion des rayons se faisant par l'axe, sera plus naturelle & par consequent plus vive. III. Que la vision sera d'autant plus agreable, qu'on ne sera point incommod\u00e9 du grand jour, \u00e0 cause du fond <span class=\"math\">AE</span> qui couvrira le visage.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.256\">Si l'on avoit fait l'essay de cette Lunette, ont auroit v\u00fb combien tout cela est \u00e9loign\u00e9 de la v\u00e9rit\u00e9.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.398\">Car il n'est pas vray que l'ouverture de cette Lunette puisse estre plus grande que l'ouverture de celle de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, \u00e0 moins que le miroir <span class=\"math\">AE</span> ne soit parabolique; mais la Lunette de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> aura le m\u00eame avantage, si l'on y fait aussi ce miroir parabolique.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.563\">Il n'est pas vray non plus que la reflexion qui se fait dans l'axe soit plus vive que celle qui se fait hors l'axe: & ce que l'on allegue que la reflexion qui se fait par l'axe est plus naturelle, est avanc\u00e9 sans fondement; car toutes les reflexions sont \u00e9galement naturelles, soit qu'elles se fassent dans l'axe ou hors l'axe.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.233\">Enfin le Spectateur qui aura l'oeil \u00e0 l'ouverture <span class=\"math\">MN</span> bien loin de n'estre point\nincommodi\u00e9 du grand jour, & de jouir d'une vision agreable, sera tellement \u00e9blo\u00fcy de la lumiere qui entrera par l'ouverture <span class=\"math\">BN</span>, qu'il ne verra rien du tout: A quoy M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> a sagement remedi\u00e9 par le moyen du tuyau <span class=\"math\">MLLN</span>, qui est absolument necessaire dans cette espece de Lunette.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.398\">Au lieu du petit miroir plat dont se sert M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, il y en a un concave dans la Lunette de M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span>, & un convexe dans celle de M. <span class=\"rpername\" title=\"Cassegrain, Laurent (1629-1693)\">Cassegrain</span>: Mais le miroir plat est icy preferable au concave & au convexe, tant parce qu'ils sont difficiles \u00e0 bien placer, que parce qu'ils doivent estre de figure parabolique ou elliptique.\nQue si dans la Lunette de M. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> l'on vouloit faire plat le miroir <span class=\"math\">C</span>, comme dans celle de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, il faudroit qu'il fust la moiti\u00e9 aussi grand que le miroir <span class=\"math\">AE</span>, & par consequent il intercepteroit la quatri\u00e8me partie des rayons qui viendroient de l'objet.\nM. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> a bien vu ces difficultez, & c'est apparemment ce qui l'a empech\u00e9 d'ex\u00e9cuter le dessein de cette Lunette.</p>\n</div>\n</div>\n"
+}

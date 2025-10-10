@@ -1,0 +1,97 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Nierop, Dirck Rembrantsz van - Steenhuysen Boelens, Bartholt Dirksz van)",
+                "id": "nier005/0027"
+            },
+            {
+                "score": "70%",
+                "title": "1663-10-13 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0026"
+            },
+            {
+                "score": "64%",
+                "title": "1656-05-06 (Huygens, Philips - Huygens, Christiaan)",
+                "id": "huyg003/0287"
+            },
+            {
+                "score": "63%",
+                "title": "1669-12-06 (Nierop, Dirck Rembrantsz van - Huygens, Constantijn)",
+                "id": "huyg003/1782"
+            },
+            {
+                "score": "63%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "63%",
+                "title": "1657-04-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0410"
+            },
+            {
+                "score": "63%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "62%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "62%",
+                "title": "1694-09-14 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0139"
+            },
+            {
+                "score": "62%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cubik",
+            "cos",
+            "bakker",
+            "vergelykinge",
+            "divisie",
+            "deelgetal",
+            "divideren",
+            "cens",
+            "genoemt",
+            "manier",
+            "waarde",
+            "quadraat",
+            "aangaat",
+            "getoont",
+            "gebragt",
+            "getal",
+            "gevonden",
+            "vinden"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "recipient": "Steenhuysen Boelens, Bartholt Dirksz van (fl. 1659-1668)",
+        "senderLoc": "[Nieuwe Niedorp (nl)]",
+        "recipientLoc": "Alkmaar (nl)",
+        "pid": "nier005/0027",
+        "extra": {
+            "alt_id": "ML24"
+        },
+        "date": "?",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0027",
+    "text": "\n<div class=\"letter\">\n\n\n\n<p lang=\"nl\" n=\"p1\" r=\"1.283\">Wat aangaat de vergelykingen in de Cubik-Cos alwaar de questie niet en is by wien dit divideren eerst zoude gevonden wesen, want in <span class=\"upername\">N.P. van Deventer</span> vind men aldiergelyke manier van divideren, maar of men alle Cubik-Cos die Rationaal zyn kan brengen tot een Quadraat-Cos met deze divisie gelyk <span class=\"upername\">G.E. Bakker</span> wil (by zoo veer ik hem wel verstae) dit dan alzoo zynde, waarom dan niet ten eersten met deze divisie aangevangen? en waarom de 13 Cubise voorvallen eerst gebragt tot de 3 eerste, ende dan met zoo eene moeyelyke radende manier het trekken van de Cubikwortel uyt een tweenamige getallen, welke by deze <span class=\"upername\">G.E. Bakker</span> onverdraagelyke moeyelykheden, en verwarde doorpaden genoemt worden, by aldien dit met deze divisie is te vinden, die myns oordeels ook wel met drie maal minder moeyten te bekomen, en ook heel ligt te begrypen is, waarom dan zodanig een moeyelyken warre weg ingetreden? Maar of deze manier van <span class=\"upername\">G.E. Bakker</span> gesteld, om het regte deelgetal te vinden, gereeder en beter is dan die van <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">van Schooten</span> en andere, dat zoude moeten onderzogt worden; wat my aangaat, ik hebbe die voor dezen wel gevonden zonder eenige deelgetal in het ledige getal te zoeken, en dat eerst gezien hoe veel letters dat 'er komen moeten, ende dan wat de eerste, wat de tweede, wat de derde letter wesen moet, en dat al tot een groot getal wel van vier letteren toe, daar ik den Cubik tot een Quadraat-vergelykinge hebbe gebragt. Ik beelde my wel in of men alle Cubik en Cens de Cens AEquatienaldus tot een vierkante vergelykinge konde brengen, maar en wasser niet van versekert, doch daar na verstaande uyt <span class=\"rpername\" title=\"Kinckhuysen, Gerard (1625-1666)\">G. Kinkhuysen</span> dat zodanige vergelykinge plat genoemt worden, ende konnen de waarde van x door passer en liniaal getoont worden, daar van dat d'andere niet konnen gedeelt, lichamelyk genoemt worden, ende konnen niet dan door de Cubikwortels uytgesproken worden, daarvan de waarde van x niet dan door een Kegelsneede kan getoont worden.</p>\n</div>\n"
+}

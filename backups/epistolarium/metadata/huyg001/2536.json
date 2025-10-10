@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-09-12 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "id": "huyg001/2536"
+            },
+            {
+                "score": "66%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "66%",
+                "title": "1698-12-17 (Leeuwenhoek, Antoni van - Zoelen, Harmen van)",
+                "id": "leeu027/0196"
+            },
+            {
+                "score": "65%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "64%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "64%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "64%",
+                "title": "1624-02-29 (Baerle, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/0215"
+            },
+            {
+                "score": "64%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "64%",
+                "title": "1678-10/1678-11 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0144"
+            },
+            {
+                "score": "63%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0049"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Rivet, Andr\u00e9 (1572-1651)",
+        "senderLoc": "Grave (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2536",
+        "extra": {},
+        "date": "1640-09-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2536",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.228\">Wilt gij den heer <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">de Saumaise</span> bedanken voor het zenden van zijne werken? Hij is een groot geleerde, maar houdt zich te veel op met kleine schermutselingen.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.261\">A Grave, le 12<span class=\"sup\">e</span> de Sept. 1640.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.169\">De heer <span class=\"rpername\" title=\"Maresius, Samuel (1599-1673)\">des Marets</span> zendt mij zijn <span class=\"i\">Antichrist</span>, nl. zijn Antigrotius, maar ik heb alleen tijd, om er in te bladeren.</p>\n</div>\n"
+}

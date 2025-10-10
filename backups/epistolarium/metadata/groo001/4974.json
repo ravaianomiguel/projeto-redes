@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-12-15 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4974"
+            },
+            {
+                "score": "91%",
+                "title": "1639-03-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4028"
+            },
+            {
+                "score": "90%",
+                "title": "1640-01-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/4472"
+            },
+            {
+                "score": "90%",
+                "title": "1637-09-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3249"
+            },
+            {
+                "score": "90%",
+                "title": "1633-06-01 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1846"
+            },
+            {
+                "score": "90%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "90%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "90%",
+                "title": "1638-12-02 (Groot, Hugo de - Gardie, Jacob Pontusson de la)",
+                "id": "groo001/3870"
+            },
+            {
+                "score": "90%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "id": "groo001/2036"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sublimitatem",
+            "plurimum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Gabriel Gustavsson (1587-1640)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/4974",
+        "extra": {},
+        "date": "1640-12-15",
+        "language": "Latin"
+    },
+    "pid": "groo001/4974",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">Excellentissime atque illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.312\">Dignum certe splendore sui generis animum habet illustris filius Sublimitatis tuae, qui tantilla officia et quidem summo jure ipsi debita tam aestimat benigne. Non omittam etiam generoso domino <span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Crusio</span> inservire in omnibus, quae meae erunt facultatis. Sed haec omnia sunt exigua prae summa ista benevolentia, quam et hactenus in me ostendit Sublimitas tua et nunc recens suis literis supra merita mea pollicetur. Non desinam tamen omni modo laborare, non ut me hoc debito liberem, sed ne ingratus sim debitor ac omnibus, qui Sublimitatem tuam ullo contingent propinquitatis aut affinitatis gradu, dabo libentissime consilia, quae potero optima, colloquiis eorum fruar cum voluptate et de profectibus ipsorum gaudebo plurimum. Plus pollicerer, si earum animi dotium, quas illustrissimi D. <span class=\"upername\">Gabrielis</span> benignitas mihi tribuit, mihi essem conscius. Sicut vero nulli parco labori, ut ea exsequar omnia, non modo quae legatio requirit, sed et quae ad propagandam nobilissimae Suedorum gentis memoriam pertinent, ita plurimum laetor\nnactum me horum studiorum meorum tam aequos interpretes quam sunt ii, quorum res Suedica est in manu; quos omnes ac praecipue Sublimitatem tuam, excellentissime et illustrissime domine, Dei optimi tutelae ac favori toto animo penitus commendo.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.272\">Sublimitatis tuae cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, 15 Decembris 1640.</p>\n</div>\n</div>\n"
+}

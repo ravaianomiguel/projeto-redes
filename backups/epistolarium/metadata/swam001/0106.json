@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "exercitij",
+            "naturalium",
+            "rerum",
+            "officio",
+            "genus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1677-09-10 (Swammerdam, Jan - Oldenburg, Henry)",
+                "id": "swam001/0106"
+            },
+            {
+                "score": "86%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "86%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "85%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            },
+            {
+                "score": "85%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "85%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            },
+            {
+                "score": "85%",
+                "title": "1629-08-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1418"
+            },
+            {
+                "score": "85%",
+                "title": "1643-10-01 (Ruarus, Martinus - Pels, Paulus)",
+                "id": "groo001/6464-01"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1677-09-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0106",
+        "language": "Latin"
+    },
+    "pid": "swam001/0106",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.034\">Excellentissimo Viro Domino <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Henrico Oldenburg</span> &c\n<br/><span class=\"rpername\" title=\"Swammerdam, Jan (1637-1680)\">Swammerdam</span> felicitatem precatur</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.354\">Recte tu quidem, amicissime D. <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburgi</span> et officio Amici hominis convenienter agis, quod me languentem, ut putas, et veteris exercitij immemorem iteratis literis ad contemplationem rerum Naturalium revocas. Sed ut quod verum est fatear, fraeno magis quam Calcaribus opus habeo: Naturaliter omni ad hoc exercitij genus feror, ut quod me Judice, non minus utile, quam ingenuo homine dignum est: Praesertim quando rerum necessariarum officio alia munera non tenemur obire. igitur unum quod hic desiderari pose videtur illud est, quod haec de qua agimus rerum Naturalium investigatio, magnam partem illius temporis absumit, quod totum deo debebatur. quare occasions data, non male ego collocatum illud vitae nostrae momenti arbitror, quod simul immensam omnipotentis dei sapientiam, et nostram nobis imbecillitatem imo puerilem ignorantiam liquido ob Oculos ponit. Ideoque ut rerum mearum rationem tibi reddam, non temere alias quam per hos dies magis occupatus fui: et benedixit conatibus meis summus omnium Architectus: ut enim ea quae jam effecta sent taceam, dum Limacum omne genus qua pensum diligentia scrutor, praeter omnem expectationem, et contra quam vel sapientissimus quisque somniaret, In Cochleam incidi Viviparam, et sub vulgari specie ineffabilem sui Creatoris potentiam representationem: et haec quidem omnia, ubi uno fasciculo comprehensa prodierint, statim ad vos diferentur. Sane tractatum de Ephermero meum quod attinet, si is ad te perlatus non est, alterius non mea id culpa factum, nam deferendum dederam. Sed hanc qualem cumque facturam brevi te deus volet, resarciemus interim.</p> \n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\">Vale Doctissime Vir, et me, si dignes videbor amare perge. Dab. Amst. 10. Sept. 1677.</p>\n</div>\n</div>\n"
+}

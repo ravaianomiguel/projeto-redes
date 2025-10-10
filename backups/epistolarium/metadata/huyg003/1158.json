@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "livres",
+            "compte",
+            "present",
+            "van",
+            "argent",
+            "prie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-10-26 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1158"
+            },
+            {
+                "score": "76%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "76%",
+                "title": "1667-02-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1574"
+            },
+            {
+                "score": "76%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "76%",
+                "title": "1659-01-16 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0565"
+            },
+            {
+                "score": "76%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "75%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "75%",
+                "title": "1679-10-23 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2200"
+            },
+            {
+                "score": "75%",
+                "title": "1663-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1096"
+            },
+            {
+                "score": "75%",
+                "title": "1664-07-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1245"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-10-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1158",
+        "language": "French"
+    },
+    "pid": "huyg003/1158",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Paris 26 Octobre 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.456\">Monsieur <span class=\"upername\">van Loo</span> le Peintre ce matin m'a fait present d'un peu de Carmin dont je vous envoie icy la moiti\u00e8. Je croy que cet echantillon vous pourra suffire pour long temps, mais si vous en desirez d'avantage je vous en feray avoir.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.375\">Je vous avois recommand\u00e8 de faire faire un horologe a pendule de 3 pieds. Souvenez vous en je vous prie.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.471\"><span class=\"upername\">Van Dalen</span> me demande l'argent d'un compte de 85 livres. Je vous prie de luy payer 70 livres <span class=\"i\">op rekening</span>, apres qu'il vous aura escrit le dit compte et la quitance de 70 livres. Je vous devray de l'argent de reste en rabattant celuy de la perruque, et je l'employeray a ce que vous m'ordonnerez. Mon present du Roy de 1200 livres m'a est\u00e8 aport\u00e8 il y a quelques jours.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.184\">Adieu. l'on attend cette lettre.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span>.\n<br/>A la Haye.</p>\n</div>\n"
+}

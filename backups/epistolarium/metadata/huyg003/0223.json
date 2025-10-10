@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-06-05 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0223"
+            },
+            {
+                "score": "82%",
+                "title": "1680 (Tschirnhaus, Ehrenfried Walther von - Huygens, Christiaan)",
+                "id": "huyg003/LXXII"
+            },
+            {
+                "score": "79%",
+                "title": "1653-01-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0149"
+            },
+            {
+                "score": "79%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "79%",
+                "title": "1653-08-09 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0161"
+            },
+            {
+                "score": "78%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "78%",
+                "title": "1656-03-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0269"
+            },
+            {
+                "score": "78%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "78%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "78%",
+                "title": "1654-12-23 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0209"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aequationis",
+            "cardani",
+            "radix",
+            "aequatio",
+            "quantitate",
+            "tollent",
+            "regularum",
+            "radicem",
+            "ambigua",
+            "rursus",
+            "alteram",
+            "incognita",
+            "quoniam",
+            "unde",
+            "prioris",
+            "mutuo",
+            "loco",
+            "altera",
+            "nimirum",
+            "domini"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0223",
+        "extra": {},
+        "date": "1655-06-05",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0223",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.294\">Librorum negotium vellem ut minus scrupuloso commisisses, sed jam conqueri serum est. De <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Kepleri</span> institutionibus fratris mei nomine tibi gratias ago et praetium restituo, ipse enim Amstelodamum profectus est. Domini <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> literis quoniam alicubi me tangit video mihi respondendum fore; at quam vellem priores literas ipsius te non perdidisse, nam me quidem tibi eas remisisse cert\u00f2 scio. Nunc ex ijs quas tunc temporis ad te dedi repetenda erunt quae ad novas istas Quadratices\nlineas attinent. Equidem non multo meliora Gregorianis \u00e0 novo hoc Cyclometra expecto, sed tamen videndum. Domini Ordines quid statuerint circa Examen tuum meumve, non comperi. Veruntamen quia ne verbum quidem renunciari mihi aut gratias agi voluere, dabo operam ut resciscam quo consilio id fecerint.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.180\"><span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> regularum inventio per Algebram nostram, quam tantopere exponi tibi desideras, ea est hujusmodi. Proponatur aequatio <span class=\"i\">x</span><span class=\"sup\">3</span> \u221e - <span class=\"i\">px</span> + <span class=\"i\">q</span>, hoc est, <span class=\"i\">x</span><span class=\"sup\">3</span> + <span class=\"i\">px</span> - <span class=\"i\">q</span> \u221e o sitque invenienda quantitas <span class=\"i\">x</span>. Augeatur radix quantitate aliqua incognita <span class=\"i\">z</span> ut sit <span class=\"i\">x</span> + <span class=\"i\">z</span> \u221e <span class=\"i\">y</span>, hoc est <span class=\"i\">x</span> \u221e <span class=\"i\">y</span> - <span class=\"i\">z</span>. Ergo <span class=\"i\">x</span><span class=\"sup\">3</span> \u221e <span class=\"i\">y</span><span class=\"sup\">3</span> - 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> - <span class=\"i\">z</span><span class=\"sup\">3</span> et loco prius expositae aequationis quae erat <span class=\"i\">x</span><span class=\"sup\">3</span> + <span class=\"i\">px</span> - <span class=\"i\">q</span> \u221e o erit ista <span class=\"i\">y</span><span class=\"sup\">3</span> - 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> - <span class=\"i\">z</span><span class=\"sup\">3</span> + <span class=\"i\">py</span> - <span class=\"i\">pz</span> - <span class=\"i\">q</span> \u221e o. Hic quoniam - 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> fit ex ductu <span class=\"i\">y</span> - <span class=\"i\">z</span> in - 3<span class=\"i\">yz</span>; et rursus quod habetur + <span class=\"i\">py</span> - <span class=\"i\">pz</span> fit ex <span class=\"i\">y</span> - <span class=\"i\">z</span> in + <span class=\"i\">p</span>, apparet quod si 3<span class=\"i\">yz</span> sit \u221e <span class=\"i\">p</span>, tum se mutuo tollent dicti termini - 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> et + <span class=\"i\">py</span> - <span class=\"i\">pz</span>, solique restabunt <span class=\"i\">y</span><span class=\"sup\">3</span> - <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o. Sit igitur 3<span class=\"i\">yz</span> \u221e <span class=\"i\">p</span>. Ergo <span class=\"i\">z</span> \u221e\n\u2153 <span class=\"i\">p/y</span>. Et aequatio erit <span class=\"i\">y</span><span class=\"sup\">3</span> - 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span> / <span class=\"i\">y</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o. Unde <span class=\"i\">y</span><span class=\"sup\">6</span> \u221e <span class=\"i\">qy</span><span class=\"sup\">3</span> + 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span>, quae quadrata aequatio est, fitque <span class=\"i\">y</span><span class=\"sup\">3</span> \u221e \u00bd <span class=\"i\">q</span> + <span class=\"figure\"><img alt=\"[huyg003oeuv01fi22.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi22.gif\"/></span>. Quare <span class=\"i\">y</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi23.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi23.gif\"/></span>. Cognita jam quantitate <span class=\"i\">y</span> non ignorabitur <span class=\"i\">z</span>, quae erat \u221e \u2153 <span class=\"i\">p/y</span>. Erat autem <span class=\"i\">x</span> \u221e <span class=\"i\">y</span> - <span class=\"i\">z</span>. Ergo\n<span class=\"figure\">\n<img alt=\"[huyg003oeuv01ill133.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill133.gif\"/>\n<img alt=\"[huyg003oeuv01ill179.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill179.gif\"/></span></p>\n<p lang=\"la\" n=\"p4\" r=\"1.280\">Quae regula facilior videri possit quam <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> illa, quoniam semel tantum radicem cubicam extrahere opus sit. Caeterum ut ipsam <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> regulam exhibeamus, quantitatem <span class=\"i\">z</span> similiter ut <span class=\"i\">y</span> ex praecedentibus inveniemus. Nimirum ex eo quod ponebatur 3<span class=\"i\">yz</span> \u221e <span class=\"i\">p</span> fit <span class=\"i\">y</span> \u221e \u2153 <span class=\"i\">p/z</span>. Unde loco superioris aequationis <span class=\"i\">y</span><span class=\"sup\">3</span> - <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o erit 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span> / <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o. hoc est <span class=\"i\">z</span><span class=\"sup\">6</span> \u221e - <span class=\"i\">qz</span><span class=\"sup\">3</span> + 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span>. Unde <span class=\"i\">z</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi24.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi24.gif\"/></span>. Cum itaque fuerit <span class=\"i\">x</span> \u221e <span class=\"i\">y</span> - <span class=\"i\">z</span>. Erit jam <span class=\"i\">x</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi25.gif\"/></span>. Quae <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> regularum una est. Altera simili methodo invenitur in hunc modum. Detur <span class=\"i\">x</span><span class=\"sup\">3</span> \u221e <span class=\"i\">px</span> + <span class=\"i\">q</span>, sive <span class=\"i\">x</span><span class=\"sup\">3</span> - <span class=\"i\">px</span> - <span class=\"i\">q</span> \u221e o. Diminuatur radix quantitate incognita <span class=\"i\">z</span>, ut sit <span class=\"i\">x</span> - <span class=\"i\">z</span> \u221e <span class=\"i\">y</span>, hoc est, <span class=\"i\">x</span> \u221e <span class=\"i\">y</span> + <span class=\"i\">z</span>. Eritque prioris aequationis loco ista <span class=\"i\">y</span><span class=\"sup\">3</span> + 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> + <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">py</span> - <span class=\"i\">pz</span> - <span class=\"i\">q</span> \u221e o. Hic rursus si ponatur 3<span class=\"i\">yz</span> \u221e\n<span class=\"i\">p</span>, tollent se mutuo quantitates istae + 3<span class=\"i\">yyz</span> + 3<span class=\"i\">yzz</span> et - <span class=\"i\">py</span> - <span class=\"i\">pz</span>, tantumque supererunt <span class=\"i\">y</span><span class=\"sup\">3</span> + <span class=\"i\">z</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o. Sit ergo 3<span class=\"i\">yz</span> \u221e <span class=\"i\">p</span>, hoc\nest <span class=\"i\">z</span> \u221e \u2153 <span class=\"i\">p/y</span>. Ergo aequatio erit <span class=\"i\">y</span><span class=\"sup\">3</span> + 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span> / <span class=\"i\">y</span><span class=\"sup\">3</span> - <span class=\"i\">q</span> \u221e o. Unde <span class=\"i\">y</span><span class=\"sup\">6</span> \u221e <span class=\"i\">qy</span><span class=\"sup\">3</span> - 1/27 <span class=\"i\">p</span><span class=\"sup\">3</span>. Cujus aequationis ambigua est radix. Fit nimirum <span class=\"i\">y</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi26.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi26.gif\"/></span> vely <span class=\"i\">y</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi27.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi27.gif\"/></span>. Quod si porro quaeratur etiam <span class=\"i\">z</span> ex eo quod 3<span class=\"i\">yz</span> \u221e <span class=\"i\">p</span>, uti in prioris regulae inventione quaesita fuit, rursus ambigua radix aequationis invenietur, utque modo <span class=\"i\">y</span> ita nunc erit <span class=\"i\">z</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi26.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi26.gif\"/></span>, vel <span class=\"i\">z</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi27.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi27.gif\"/></span>. Itaque alteram radicem sumendo pro <span class=\"i\">z</span> alteram pro <span class=\"i\">y</span>, (etenim ponendum est alteram altera majorem esse) fiet <span class=\"i\">y</span> + <span class=\"i\">z</span>, hoc est, <span class=\"i\">x</span> \u221e <span class=\"figure\"><img alt=\"[huyg003oeuv01fi28.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi28.gif\"/></span>.</p>\n</div>\n"
+}

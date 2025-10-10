@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-10-29 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4269"
+            },
+            {
+                "score": "79%",
+                "title": "1640-05-28 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "id": "huyg001/2379"
+            },
+            {
+                "score": "78%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "77%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "77%",
+                "title": "1641-07-17 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5306"
+            },
+            {
+                "score": "76%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "76%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "76%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "76%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "76%",
+                "title": "1684-03-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2331"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "longtemps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "desc004/4269",
+        "extra": {
+            "alt_id": [
+                "AM4-196-269",
+                "AT",
+                "EJB305"
+            ]
+        },
+        "date": "1640-10-29",
+        "language": "French"
+    },
+    "pid": "desc004/4269",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.555\">Je m'acquitte par boutades, et comme les affaires me le\npermettent, des ordres que le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> me donne\nsouvent par forme de <span class=\"i\">Fidei Commis.</span> Il y a longtemps qu'il\ncroit ce livre entre vos mains: mais il ne vient que de\nsortir de l'enveloppe d'une partie de mes hardes d'arm\u00e9e.\nEncore je m'imagine qu'il ne vous aura gu\u00e8re trop tard\u00e9,\net que vous serez plus longtemps \u00e0 l'achever de lire, que je\nn'ai \u00e9t\u00e9 \u00e0 vous l'envoyer. Quoi qu'il en soit, ne mesurez\npas mon affection par mes devoirs, puisque tant d'occupations h\u00e9t\u00e9rog\u00e9n\u00e9es les interrompent. A pr\u00e9sent m\u00eame je suis\npress\u00e9 de finir, et de ne vous dire qu'\u00e0 la h\u00e2te, que je veux\nmourir,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.421\">Monsieur,\n<br/>Votre tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A la Haye, le 29<span class=\"sup\">e</span> d'Octobre 1640.</p>\n</div>\n</div>\n"
+}

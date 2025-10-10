@@ -1,0 +1,99 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-06-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4302"
+            },
+            {
+                "score": "51%",
+                "title": "1641-01-21 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4286"
+            },
+            {
+                "score": "47%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "46%",
+                "title": "1641-07-22 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5308"
+            },
+            {
+                "score": "46%",
+                "title": "1641-03-31 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4294"
+            },
+            {
+                "score": "45%",
+                "title": "1646-09-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7550"
+            },
+            {
+                "score": "44%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4271"
+            },
+            {
+                "score": "44%",
+                "title": "1631-10/1631-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1046"
+            },
+            {
+                "score": "44%",
+                "title": "1640-09-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4262"
+            },
+            {
+                "score": "43%",
+                "title": "1633-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1058"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ide\u00e2",
+            "quod",
+            "idea",
+            "principii",
+            "trianguli",
+            "petitio",
+            "aliae",
+            "dei",
+            "envoy\u00e9es",
+            "entends",
+            "sed",
+            "objections",
+            "r\u00e9ponse",
+            "soleil",
+            "mot",
+            "savoir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/4302",
+        "extra": {
+            "alt_id": [
+                "AM4-359-302",
+                "AT243",
+                "EJB340"
+            ]
+        },
+        "date": "1641-06-16",
+        "language": "French"
+    },
+    "pid": "desc004/4302",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.252\">Je ne fais point encore r\u00e9ponse aux deux petits feuillets\nd'Objections que vous m'avez envoy\u00e9es, \u00e0 cause que vous\nme mandez que je les pourrai joindre avec celles que je n'ai\npas encore re\u00e7ues, bien que vous me les ayez envoy\u00e9es il\ny a huit jours. Mais \u00e0 cause que celui qui demande ce que\nj'entends par le mot <span class=\"i\">Idea,</span> semble promettre davantage\nd'objections, et que la fa\u00e7on dont il commence me fait\nesp\u00e9rer que celles qui viendront de lui seront des meilleures\net des plus fortes qui se puissent faire, si par hasard il\nattendait ma r\u00e9ponse \u00e0 ceci, avant que d'en vouloir envoyer\nd'autres, vous lui en pourrez faire savoir la substance,\nqui est que, par le mot <span class=\"i\">Idea,</span> j'entends tout ce qui peut \u00eatre\nen notre pens\u00e9e, et que j'en ai distingu\u00e9 de trois sortes: \u00e0\nsavoir <span class=\"i\">quoedam sunt adventitiae,</span> comme l'id\u00e9e qu'on a vulgairement du Soleil; <span class=\"i\">aliae factae vel facitiae,</span> au rang desquelles on\npout mettre celle que les Astronomes font du Soleil par leur\nraisonnement; et <span class=\"i\">aliae innatae, ut Idea Dei, Mentis, Corporis,\nTrianguli, et generaliter omnes quae aliquas Essentias Veras,\nImmutabiles et AEternas representant. Jam vero, si ex Ide\u00e2\nfact\u00e2 concluderem id quod ipsam faciendo explicite posui, esset\nmanifesta petitio principii; sed quod ex Ide\u00e2 Innat\u00e2 aliquid\neruam, quod quidem in e\u00e2 implicite continebatur, sed tamen\nprius in ips\u00e2 non advertebam, ut ex Ide\u00e2 Trianguli, quod</span>\n<span class=\"pageBreak\"/>\n<span class=\"i\">ejus tres anguli sint aequales duobus rectis, aut ex Ide\u00e2 Dei,\nquod existat, etc., tantum abest ut sit petitio principii, quin\npotius est, etiam secundum <span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristotelem</span>, modus demonstrandi\nomnium perfectissimus, nempe in quo vera rei definitio\nhabetur pro medio.</span></p>\n</div>\n"
+}

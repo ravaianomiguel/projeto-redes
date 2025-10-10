@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-25 (Richelieu - Barlaeus, Caspar)",
+                "id": "barl001/0442"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "85%",
+                "title": "1673-07-10 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/1960"
+            },
+            {
+                "score": "85%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "85%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "85%",
+                "title": "1612-02-27 (Bertius, Petrus - Groot, Hugo de)",
+                "id": "groo001/0224B"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "85%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "85%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "agnosces",
+            "qualis",
+            "factum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Richelieu (1585-1642)",
+        "recipient": "Barlaeus, Caspar (1584-1648)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "barl001/0442",
+        "extra": {},
+        "date": "1642-01-25",
+        "language": "Latin"
+    },
+    "pid": "barl001/0442",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.363\">Heroicum carmen tuum accepi, legi, perlegi. eo gratius fuit, quod veluti miraculo factum est, ut dum Panegyricum meum ad me miseris, tuum a te acceperim. Laudantis saltem & laudati Panegyricus est libellus tuus. Dum, quae nobis tribuuntur, gesta extollis, ingenii tui acumen & industriam exhibes, eruditionem tuam prodis. Sic tibimet ipsi gratias debes, sed non solus, referam pro utroque & merito. cum tuo factum sit beneficio, ut majorem tui quam mei curam habere tenear. Religiose id me praestiturum agnosces, si res locusque dabunt.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.315\"><span class=\"i\">P.S. Versibus tuis qualis esse debeam Orbi Christiano palam fecisti. Ectypum meum ad te mitto, ut te doceat, qualis sim. Si in eo affectum erga te meum non cernis, agnosces, si usui unquam tibi esse possim.</span></p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Richelieu (1585-1642)\">Armandus Card. de Richelieu</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Datum Parisiis 8. Kal. Feb. 1642.</p>\n</div>\n</div>\n"
+}

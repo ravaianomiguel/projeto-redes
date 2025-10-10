@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-02-18 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0090"
+            },
+            {
+                "score": "85%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "83%",
+                "title": "1659-09-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0663"
+            },
+            {
+                "score": "83%",
+                "title": "1657-08-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0401"
+            },
+            {
+                "score": "83%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "82%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            },
+            {
+                "score": "82%",
+                "title": "1657-10-23 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0417"
+            },
+            {
+                "score": "82%",
+                "title": "1657-07-31 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0398"
+            },
+            {
+                "score": "82%",
+                "title": "1659-01-10 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0563"
+            },
+            {
+                "score": "82%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parabolam",
+            "datam",
+            "eademque",
+            "parabolae",
+            "problematis",
+            "constructionem",
+            "secundum",
+            "rationem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0090",
+        "extra": {},
+        "date": "1651-02-18",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0090",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.305\">Clarissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorius a Sancto Vincentio</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.159\">Litterae tuae, nescio quem querelarum odorem, qui inter amicos nonnunquam spirat, redolere visae sunt; quod non jndicarim tibi, solito vsus candore, quo loco, quaue pagina libellj tuj, aliquid a me repertum sit, in quo hallucinatum te credam: rogo, acquiescas responso a me dato: spero, aliud responsum me daturum, quo nullius damno, et a motis, et a mouendis doctrina, quae de quadratura est, difficultatibus vindicetur: quod, breuiore discursu expediri, nullatenus posse, facile iudicabit omnis, qui fundamenta mea noua, quibus hucvsque Geometria caruit, perspecta habet.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.159\">Constructionem tuam, problematis, de sectione spherae secundum datam rationem, cuj et antiquos, et me jncubuisse recte comperistj; nec sine sensu voluptatis, nec admirationis legi. eademque occasione, intermissas a me pridem eiusdem tenoris cogitationes resumere coactus sum. Parabolae proprietas, non contemnenda est quam reperistj, soluendo problemati <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedaeo</span> oportunam: eademque opera, vtilem, diuidendae parabolae, secundum datam rationem. praefero constructionem tuam, illi, qua vtitur Dionysodorus: minus etenim, a Geometrica effectione, semota est praxis, quae circulo parabolam dispescit, quam quae hyperbolae beneficio. Tentauj, dum parabolam contemplarer, problematis solutionem, De jnventione punctorum, quibus datus circulus datam parabolam secat; sed terruit me, partim varietas casuum, partim difficultas; et ad particulares casus, animum adiecj, quos libro de parabola jnseruj. Constructioni tuae, etsi non diffido, nihilominus promissam demonstrationem legere volupe erit. Finem imponam, vbi prius de libellis, quos ad me misisti, gratias egero; et ad vlteriores foetus enitendos, animos addidero. Vale meique memor viue.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Gandauj. 18 Feb. 1651.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.305\">Clarissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>\n<br/>Hagae Comitis.</p>\n</div>\n"
+}

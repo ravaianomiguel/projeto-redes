@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "91%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "90%",
+                "title": "1657-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0430"
+            },
+            {
+                "score": "89%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "86%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "85%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "85%",
+                "title": "1652-12-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0144"
+            },
+            {
+                "score": "85%",
+                "title": "1658-01-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0451"
+            },
+            {
+                "score": "85%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "84%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "velocitatem",
+            "curva",
+            "quantitatem",
+            "tripla",
+            "inveni",
+            "corporum",
+            "applicetur",
+            "comprehensum",
+            "ordinatim",
+            "contrarias",
+            "motus",
+            "continua",
+            "occursum",
+            "tangentem",
+            "cartesius",
+            "impetum",
+            "aequatione",
+            "san\u00e8",
+            "majoris",
+            "minoris"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "pid": "huyg003/0433",
+        "extra": {},
+        "date": "1657-12-07",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0433",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">vr. 7 Dec. 1657.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.153\">Quae de lineis curvis Leidensium mathematicorum doctissim\u00e8 respondisti pridem ad <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenium</span> misi e literis tuis exscripta, additis quae ipse inveneram; neque satis mirari possum, nihil hucusque eum respondisse. In prima linea cujus proprietas continebatur aequatione ista <span class=\"i\">aax</span> \u221e <span class=\"i\">y</span><span class=\"sup\">3</span> + 2 <span class=\"i\">ayy</span> + <span class=\"i\">aay</span> tangentem hoc modo duci posse inveni. In producta diametro DA sumantur AE, EF, ita ut in continua\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill46.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill46.gif\"/></div>\nanalogia sint hae quatuor GA, DF, AE, EI; sitque AK dupla ipsius AF Erit KF tangens quaesita.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.137\">Rationem porro parallelogrammi DC ad trilineum DAF, dixi esse eam quae <span class=\"i\">a</span> + <span class=\"i\">y</span> ad \u00bd <span class=\"i\">a</span> + \u00be <span class=\"i\">y</span> + 1/12 <span class=\"i\">ay</span>/<span class=\"i\">a</span> + <span class=\"i\">y</span>, quae cum tua consentit. Centrum vero gravitatis spatij AFD vel HAF non inveni et dubito ipsos quoque ignorare, qui quaerendum proposuere. Secundam lineam tentare nec mihi libuit, quae simili subtilitate ex alia simpliciori consarcinata videtur, atque ultima illa cujus proprietatem posuerunt <span class=\"figure\"><img alt=\"[huyg003oeuv02fi44.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi44.gif\"/></span>.\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill47.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill47.gif\"/></div>\nHujus vero tangentem sic duco. Punctum tangendum sit F, unde ordinatim applicetur FD. Interceptae vero DA in directum adjiciatur AB aequalis trienti AD, et applicetur ordinatim BC ipsi AB aequalis. Dico rectam CF tangere curvam in F. Spatium vero \u00e0 curva comprehensum AFGH aequale inveni septimae parti quadrati ab axe AG. Centrum denique gravitatis O ita dividere ipsam GA ut sit GO ad OA sicut 19 ad 14. Quae san\u00e8 rect\u00e8 perspexisti ex aliorum inventis manare omnia.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.169\">Tua vero curva contemplatione long\u00e8 dignior quam istae omnes; de qua quod\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill48.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill48.gif\"/></div>\nmonuisti, posse rationem segmentorum ipsius varijs casibus exhiberi, adeo verum invenio, ut in universum qualitercunque \u00e0 recta linea sectum fuerit spatium \u00e0 curva tua comprehensum dicta partium ratio data sit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.275\">De curva tua transeo ad ea quae de communicato corporum motu disseris. Ubi praeter magnitudinem et impetum, velocitatem quoque sive motus gradum te considerare ais. quem <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesius</span> motus quantitatem vocat. ut, si corpus A magnitudine triplum sit corporis B: sed contra velocitas ipsius B tripla velocitatis qua fertur A, eadem in utroque existat motus quantitas. Hanc quantitatem <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesius</span> considerat, quod eandem semper servari contendat post occursum corporum, quae fuerat ante. Quod ego falsum reperi. Nescio autem an cum <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span> hic sentias, sed vereor, quoniam alioqui non video quorsum opus sit quantitatem illam sive impetum expendere. In casu quem proposueram de corporibus in ratione tripla, ut et semper alias celeritas mihi idem est quod motus. Itaque scire nunc cupio an idem definiant regulae tuae quod ego casu illo eventurum dixi. Diversis principijs nos uti, inde comperio, quod statuis si corpus minus impingat in\nmajus quiescens (dummodo majus, minus, et eorum differentia, sint in continua\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill49.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill49.gif\"/></div>\n<span class=\"i\">\u1f00\u03bd\u03b1\u03bb\u03bf\u03b3\u1f77\u03b1</span> hoc est si majoris ad minus ea fuerit ratio quae inter partes lineae sectae media et extrema ratione) utrumque post occursum eadem velocitate ferri in partes contrarias. Ego enim existimo in contrarias quidem partes ipsa latum iri, sed celeritatem seu velocitatem majoris ad velocitatem minoris, eam fore quae dupli corporis minoris ad corporum differentiam.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.258\">Quod plurimum san\u00e8 \u00e0 tua determinatione dissidet. At experimentum si ceperis omnino ita contingere animadvertes. Utrius vero nostrum demonstrationes plus fidei mereantur postmodum exquiremus.</p>\n\n<p lang=\"la\" n=\"p7\" r=\"1.314\">De Persei epigrammate amplector explicationem tuam neque aliam admittere videtur. Ceterum merit\u00f2 miraris quod Theonem tibi citem; praepostere enim nam Proclum dicere volui.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.354\">Quadrationem curvae Patris <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorij</span> cum ex aequatione ipsa quam antea mihi exposuisti investigaveris, subtilis profecto inventio est; quam an assequi possim experiar.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "speculation",
+            "occasion"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-10-10 (Varignon, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/2493"
+            },
+            {
+                "score": "77%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "77%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "76%",
+                "title": "1694-10-04 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2879"
+            },
+            {
+                "score": "76%",
+                "title": "1643 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6419"
+            },
+            {
+                "score": "76%",
+                "title": "1684-06-08 (Huygens, Christiaan - Hautefeuille, Jean de)",
+                "id": "huyg003/2339"
+            },
+            {
+                "score": "76%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "76%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "75%",
+                "title": "1688-02-05 (Huygens, Christiaan - Lannion, de)",
+                "id": "huyg003/2513"
+            },
+            {
+                "score": "75%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-10-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Varignon, Pierre (1654-1722)",
+        "pid": "huyg003/2493",
+        "language": "French"
+    },
+    "pid": "huyg003/2493",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.488\">Je ne puis faire imprimer un livre de Mathematique sans prendre l'occasion d'en rendre un hommage au plus grand Mathematicien de notre si\u00e8cle. C'est m\u00eame\nune reconnaissance que je vous dois Monsieur pour tout ce que j'ay appris dans les exc\u00e9lens ouvrages que vous avez donnez au public. Vous y avez joint la plus fine speculation \u00e0 une pratique tres utile, c'est \u00e0 dire que vous avez r\u00e9uny en vous deux talens qui comprennent toutte la vaste \u00e9tendue des Mathematiques. Comme je ne prens pas pour exemple ce que je ne puis qu'admirer, je n'ay pas pr\u00e9tendu \u00e0 ce double merite dont je reconnois toutte la difficult\u00e9; jay born\u00e9 jusqu'icy a la seule speculation l'\u00e9tude que jay faite de la Mechanique, & cette sp\u00e9culation m\u00eame est encore trop imparfaite pour m\u00e9riter un autre nom que celuy de projet ou d'Essay, peut-\u00eatre deviendroit elle quelque chose de plus consid\u00e9rable, si j'osois esp\u00e9rer Monsieur que vous me fissiez l'honneur de m'en marquer les d\u00e9fauts, & de mouvrir les voyes qui pouroient servir \u00e0 la pousser plus loin: mais ce seroit vous en demander trop pour un homme obscur & inconnu qui doit se tenir trop heureux que cet ouvrage luy soit une occasion de vous asseurer qu'il est avec un profond respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Varignon, Pierre (1654-1722)\">P. Varignon</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Paris ce 10 octob. 1687.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.489\">Hollande A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span> De L'academie Royale des Sciences de Paris A la Haye.</p>\n</div>\n"
+}

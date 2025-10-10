@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-11-09 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/3837A"
+            },
+            {
+                "score": "29%",
+                "title": "1646-05 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7534"
+            },
+            {
+                "score": "27%",
+                "title": "1636-10-04 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/1459"
+            },
+            {
+                "score": "27%",
+                "title": "1639-09-11 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2227"
+            },
+            {
+                "score": "27%",
+                "title": "1645-06-23 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/6482"
+            },
+            {
+                "score": "26%",
+                "title": "1643-04-11 (Groot, Hugo de - Wertheim de Virneburg, Friedrich Ludwig L\u00f6wenstein von)",
+                "id": "groo001/6165"
+            },
+            {
+                "score": "25%",
+                "title": "1646-11-23 (Descartes, Ren\u00e9 - Cavendish, William)",
+                "id": "desc004/7565"
+            },
+            {
+                "score": "25%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "25%",
+                "title": "1640-04-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4238"
+            },
+            {
+                "score": "25%",
+                "title": "1629-10-26 (Ferrier, Jean - Descartes, Ren\u00e9)",
+                "id": "desc004/1019"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bignon, J\u00e9r\u00f4me (1589-1656)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3837A",
+        "extra": {},
+        "date": "1638-11-09",
+        "language": "French"
+    },
+    "pid": "groo001/3837A",
+    "text": "\n<div class=\"letter\">\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p1\" r=\"1.364\"><span class=\"i\">Le mesme</span> [sc. <span class=\"rpername\" title=\"Bignon, J\u00e9r\u00f4me (1589-1656)\">H. Bignon</span>] <span class=\"i\">en une autre lettre \u00e0 monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> du 9 Novembre 1638 dit</span></p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.431\">que les paroles de monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> sont le suc et le consomm\u00e9 de science encore toute epur\u00e9e et excellemment ordonn\u00e9e.</p>\n"
+}

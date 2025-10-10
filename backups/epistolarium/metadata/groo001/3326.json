@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-11-02 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/3326"
+            },
+            {
+                "score": "89%",
+                "title": "1635-05-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2091"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "89%",
+                "title": "1624-01-21 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0873"
+            },
+            {
+                "score": "89%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "89%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            },
+            {
+                "score": "89%",
+                "title": "1637-02-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2976"
+            },
+            {
+                "score": "89%",
+                "title": "1617-12-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0548"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "89%",
+                "title": "1644-03-26 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6784"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "regno",
+            "quotidie",
+            "ferme",
+            "domino"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Cornelius de (1613-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3326",
+        "extra": {},
+        "date": "1637-11-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/3326",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.225\">Venerande Pater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.265\">Post longam et difficilem navigationem, quae binos ferme per menses nos in Balthico detinuit mari ventis semper adversantibus, tandem cum domino <span class=\"rpername\" title=\"Spiring Silvercrona, Petter (1600-1652)\">Spiringio</span> Hagam attigi, qui locus jam eo jucundior mihi utiliorque, quod cum his\npartim\nqui juncti nobis consanguinitate, partim cum illis, quos ingens et mirabilis eruditio tua instructusque bonis immortalibus animus amic(o)s nobis effecit, dextram quotidie sermonesque jungo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.167\">E Suecia cum discederem domino magno cancellario valedixi; ille porrecto mihi istarum litterarum autographo, quarum pridem tibi copiam feci, haec ferme dixit. Operam tuam placere non ipsi tantum, qui ingentes de regno Suecico meretur gratias, quod te illa in administrandis rebus vigilantia eaque rerum experientia illo voluerit ornari munere, verum etiam reliquis omnibus, quorum in manibus sunt publica regni negotia. Legi quotidie recitarique in senatu litteras tuas pulcherrimas utilissimasque. Caeterum rogare se, uti temporis siquid supersit a publicis negotiis id ne ornando per scripta eidem regno impendere dubites; fore ut agnoscant id beneficium seque posteritati per te commendante non ingratos erga te ostendant. Proinde si forte contingat, ut a legatione ista revoceris bello hoc per pacem aut inducias finito, non defuturum tibi apud ipsos quem eligas locum nec regno infructuosum nec tibi.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.246\">De meo negotio quid sit, ex adjunctis cognosces litteris. Vivo interim in domini <span class=\"rpername\" title=\"Spiring Silvercrona, Petter (1600-1652)\">Spiringii</span> familia ejusque mensa et convictu fruar, quod si tibi aut honestum minus videatur aut etiam mihi minus utile, quid de me fieri velis, tuum exspecto imperium.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.027\">Deus te, Venerande Pater, diu cum matre incolumem te florentemque consiliis servet.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae, 1637 2 Nov.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.384\">Tuus tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Cornelius de (1613-1661)\">C. Grotius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"de\" n=\"p8\" r=\"1.097\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 2 Nov. <span class=\"rpername\" title=\"Groot, Cornelius de (1613-1661)\">Corn. de Groot</span> 1637.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.240\"><span class=\"i\">En boven aan de brief:</span> Rec. 12 Novembris.</p>\n</div>\n"
+}

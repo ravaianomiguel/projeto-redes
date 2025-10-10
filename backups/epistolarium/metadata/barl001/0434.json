@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-10 (Barlaeus, Caspar - Stella, Johannes Tilmannus)",
+                "id": "barl001/0434"
+            },
+            {
+                "score": "82%",
+                "title": "1608-03 (Groot, Hugo de - Jeannin, Pierre)",
+                "id": "groo001/0114"
+            },
+            {
+                "score": "81%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "81%",
+                "title": "1614-04-10 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0322"
+            },
+            {
+                "score": "81%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "81%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "81%",
+                "title": "1610-10-14 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/0200"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-30 (Groot, Hugo de - Hooft, Pieter Cornelisz.)",
+                "id": "groo001/2039"
+            },
+            {
+                "score": "81%",
+                "title": "1642 (Barlaeus, Caspar - Stella, Johannes Tilmannus)",
+                "id": "barl001/0448"
+            },
+            {
+                "score": "81%",
+                "title": "1627-08-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0062"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oratione",
+            "aliquando"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Stella, Johannes Tilmannus (-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "?",
+        "pid": "barl001/0434",
+        "extra": {},
+        "date": "1642-01-10",
+        "language": "Latin"
+    },
+    "pid": "barl001/0434",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.298\">Accipe, Vir nobilissime, Panegyricum de Eminentissimi <span class=\"rpername\" title=\"Richelieu (1585-1642)\">Cardinalis Richelii</span> laudibus. Voluissem illum a Te offerri potuisse: verum cum intellexissem Te adhuc in Sabaudis morari, misi illum per Regis Christianissimi Legatum, D. <span class=\"upername\">Thuillerium</span>. Tuam Panegyrin plenam majestatis & sententiarum, quibus firmantur imperia, perlegi, & pro paradigmate habui. Verum quae Tu soluta oratione exequutus es magnifice, ego stricta oratione minus graviter videor eadem elocutus: & tamen cum haec scriberem, incalui subinde, & sensi me sublimius raptum admiratione virtutum, & rerum gestarum tanti Principis. Si Parisiis esses, posses levare tua suffragatione conatus nostros, quod cum fieri jam per te non possit, sufficiet male natum foetum exposuisse. Forte propitium invenient Musae illum ipsum Principem, cui Poemation inscripsi. Interea reficit me recordatio suavissima convictus tui, & sermonum, quos aliquando a nobilissimo <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortio</span> excepti, amice commutavimus. Nec despero futurum, quin aliquando dexteras juncturi simus, & confabulaturi de rebus publicis et studiis, quae non minus ad regnorum decus roburque facere puto, quam arma & lituos.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.014\">Vale, & me Tui cultorem iis insere, quos non remisse amas. Amstelod. 10 Ianuar. 1642.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "chancelier",
+            "cardinal",
+            "voir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1636-03-04 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2498"
+            },
+            {
+                "score": "83%",
+                "title": "1636-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2504"
+            },
+            {
+                "score": "83%",
+                "title": "1636-12-29 (Groot, Hugo de - Otto)",
+                "id": "groo001/2908"
+            },
+            {
+                "score": "82%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "82%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "82%",
+                "title": "1635-08-19 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2242"
+            },
+            {
+                "score": "81%",
+                "title": "1635-12-19 (Groot, Hugo de - Otto)",
+                "id": "groo001/2397"
+            },
+            {
+                "score": "81%",
+                "title": "1636-04-28 (Groot, Hugo de - Otto)",
+                "id": "groo001/2569"
+            },
+            {
+                "score": "81%",
+                "title": "1636-04-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2561"
+            },
+            {
+                "score": "81%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1636-03-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "pid": "groo001/2498",
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "language": "French"
+    },
+    "pid": "groo001/2498",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.713\">Il y a quatre jours qu'ayant receu vostre lettre du quatriesme de Febvrier ie l'envoyay \u00e0 monseigneur le grand chancelier. Je vous remercie pour les nouvelles desquelles m'avez voulu faire part.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.708\">Quant au <span class=\"upername\">baron de Canysi</span> je n'ay pas eu l'honneur de le voir. Mais \u00e0 toutes vos lettres qui m'ont est\u00e9 address\u00e9es par diverses voyes j'ay faict response; et n'ay pas oubli\u00e9 de recommander voz affaires \u00e0 mon dict seigneur le chancelier. Voil\u00e0 le printemps qui vient pour nous fournir de plus ample mati\u00e8re pour escrire.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.377\">Le <span class=\"rpername\" title=\"Farnese, Odoardo (1612-1646)\">duc de Parme</span> tout satisfait de balets, banquets, com\u00e9dies va repasser les Alpes et va conter ses pays, pour s\u00e7avoir si en son absence il n'a rien perdu. Ceste feste ne sera pas si tost pass\u00e9e que nous n'attendions un autre \u00e0 cause de <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc Bernhard</span> qui n'est gu\u00e8res long de Paris; le <span class=\"rpername\" title=\"Nogaret de La Valette, Louis de (1593-1639)\">cardinal de la Valette</span> y est desi\u00e0 entr\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.252\">Mons.<span class=\"sup\">r</span> le <span class=\"rpername\" title=\"Bourbon, Louis de (1604-1641)\">comte de Soissons</span> aura le soing d\u00e9pendant de d\u00e9fendre la Champagne et le roy mesme veut aller en Picardie pour empescher les Croates n'y entrent.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.536\">Les affaires de Su\u00e8de n'ont prosp\u00e9rant et croy que le <span class=\"rpername\" title=\"Ban\u00e9r, Johan Gustafsson (1596-1641)\">mareschal Banier</span> est dans la mesme ayant les Saxons est\u00e9 repouss\u00e9 trois fois du fort de Westen.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.382\">L'apparence de la tresve en Hollande recule, le <span class=\"rpername\" title=\"Oostenrijk, Ferdinand van (1609-1641)\">cardinal-infant</span> voulant voir premi\u00e8rement le pouvoir donn\u00e9 de chasque province de celles qu'on appelle Unies avant que de faire voir le sien. Le traict\u00e9 faict l'ann\u00e9e pr\u00e9c\u00e9dente avecq la France et le d\u00e9sir qu'ont les marchands de se conserver le Brasil empescheront bien les Hollandois de n'aller pas trop viste pour trouver le repos.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.551\">Je souhaite de tout mon coeur, monsieur, de vous pouvoir estre utile, comme faisant profession d'estre</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p9\" r=\"1.382\">Vostre tr\u00e8s humble serviteur.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.250\">A Paris, le 4 de Mars 1636.</p>\n</div>\n</div>\n"
+}

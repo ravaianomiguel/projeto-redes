@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "mast",
+            "faudroit",
+            "vent",
+            "cordes",
+            "jardin",
+            "attacher",
+            "recommande",
+            "necessit\u00e9",
+            "pieds",
+            "pendules",
+            "fust",
+            "croy"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1686-04-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2420"
+            },
+            {
+                "score": "82%",
+                "title": "1686-04-06 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2419"
+            },
+            {
+                "score": "81%",
+                "title": "1685-08-15 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2393"
+            },
+            {
+                "score": "79%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "79%",
+                "title": "1683-03-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2291"
+            },
+            {
+                "score": "78%",
+                "title": "1686-04-26 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2424"
+            },
+            {
+                "score": "78%",
+                "title": "1686-08-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2430"
+            },
+            {
+                "score": "78%",
+                "title": "1685-08-11 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2390a"
+            },
+            {
+                "score": "78%",
+                "title": "1662-09-14 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1060"
+            },
+            {
+                "score": "78%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1686-04-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Dieren (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2420",
+        "language": "French"
+    },
+    "pid": "huyg003/2420",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Dieren le 10. d'Avril 1686.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.459\">Le vent, le mal de dents, l'occupation des Pendules tout a conspir\u00e9 pour empescher mes pauvres verres d'estre essayez. Il faut qu'il ait fait plus de vent en Hollande qu'icy ou nous avons eu trois soirees de temps fort calmes et belles.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.411\">Cet effort que le vent fait contre le mast est fascheux et il faudra de necessit\u00e9 remedier a cette incommodit\u00e9. J'espere que vous aurez trouv\u00e9 quelque expedient ensemble avec <span class=\"upername\">van de Werve</span> mais en cas que cela ne soit point, je croy qu'en dressant encore un mast de trente six ou si besoin est de cinquante pieds a quelques deux pieds du premier et attachant l'un a l'autre par des pieces de bois mis de travers, ou pourroit beaucoup affermir n\u00f4tre machine. Car pour l'attacher avec des cordes je ne voy point d'apparence parce que ces cordes donneroyent bien de l'embarras aux endroits ou il faudroit les attacher et qu'il faudroit de necessit\u00e9 que l'une des trois le fust dans le jardin du <span class=\"upername\">Prince Maurice</span> ou nous n'avons rien a dire.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.509\">De mettre un plus grand appuy du cost\u00e9 du West a n\u00f4tre mast serviroit tousjours de quelque chose quoyque peut estre cela ne suffiroit pas tout \u00e0 fait. Il faudroit a\nmon avis qu'il eust quelques dixhuit pieds de haut et qu'avec le bout d'embas il fust tout contre la separation de n\u00f4tre jardin.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.500\">Je vous recommande cependant d'essayer mes objectifs dans Saturne que l'on voit si bien maintenant une demie heure que vous mettrez a cela n'empeschera pas les Pendules de partir.\nJe vous recommande l'oculaire de la belle matiere: je croy qu'il sera aussi bon de le faire faire a nostre homme qu'a <span class=\"upername\">Joublot</span>, qui asseurement nous traisneroit encore plus que l'autre.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.007\">Voor Broer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n"
+}

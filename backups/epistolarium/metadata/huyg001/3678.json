@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644 (Huygens, Constantijn - Puteanus, Justus Caecilius)",
+                "id": "huyg001/3678"
+            },
+            {
+                "score": "52%",
+                "title": "1665-12-09 (Huygens, Constantijn - Guiran, de)",
+                "id": "huyg001/6484"
+            },
+            {
+                "score": "45%",
+                "title": "1635-05-07 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/1119"
+            },
+            {
+                "score": "43%",
+                "title": "1639-08-23 (Huygens, Constantijn - Puteanus, Justus Caecilius)",
+                "id": "huyg001/2211"
+            },
+            {
+                "score": "42%",
+                "title": "1630-07-11 (Huygens, Constantijn - Friesen, Heinrich von)",
+                "id": "huyg001/0518"
+            },
+            {
+                "score": "39%",
+                "title": "1636-01-28 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/1347"
+            },
+            {
+                "score": "38%",
+                "title": "1631-09-21 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/0636"
+            },
+            {
+                "score": "38%",
+                "title": "1639-07-27 (Huygens, Constantijn - Beuninghausen en Dorwardt, van)",
+                "id": "huyg001/2187"
+            },
+            {
+                "score": "38%",
+                "title": "1630-10-24 (Junius, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/0553"
+            },
+            {
+                "score": "37%",
+                "title": "1656 (Vondel, Joost van den - Huygens, Christiaan)",
+                "id": "huyg003/0362"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Puteanus, Justus Caecilius (1600-1650)",
+        "senderLoc": "?",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "huyg001/3678",
+        "extra": {},
+        "date": "1644",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3678",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.527\">Hierbij gaat het door u gevraagde stuk.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.325\">Groet uw vader en <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelinus</span> van mij.</p>\n</div>\n"
+}

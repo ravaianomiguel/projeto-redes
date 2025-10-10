@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-02-12 (Dedel, Johan - Huygens, Constantijn)",
+                "id": "huyg001/5098"
+            },
+            {
+                "score": "69%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "69%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "69%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "69%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "69%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "69%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "68%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "68%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "68%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tutrice",
+            "wesen",
+            "seggen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Dedel, Johan (1589-1665)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5098",
+        "extra": {},
+        "date": "1651-02-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5098",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.367\">Ick hebbe noyt gedacht sulx te seggen, maer gesecht, dat men het accommodement sulx soude connen uytvinden, dat de <span class=\"rpername\" title=\"Stuart, Mary (1662-1694)\">Princesse Royale</span> als tutrice soude vastgestelt werden, ende dat haer Hooch.<span class=\"sup\">t</span> ende de Keurvorst soude medevoochden wesen ende eene stemme met haer beyde inbrengen. Hoe\nconde ick sulx anders seggen? Want wat voorslach sonde dat syn, dat de Pr. R. alleen tutrice soude wesen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(12 Feb. 1651.)</p>\n</div>\n</div>\n"
+}

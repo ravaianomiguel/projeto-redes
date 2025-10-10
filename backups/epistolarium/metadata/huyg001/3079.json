@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-07-27 (Boreel, Willem - Huygens, Constantijn)",
+                "id": "huyg001/3079"
+            },
+            {
+                "score": "62%",
+                "title": "1645-08-26 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/4095"
+            },
+            {
+                "score": "55%",
+                "title": "1637-04-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3015"
+            },
+            {
+                "score": "55%",
+                "title": "1643-01-02 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/3204"
+            },
+            {
+                "score": "55%",
+                "title": "1631-12-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1707"
+            },
+            {
+                "score": "55%",
+                "title": "1644-05-11 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/3510"
+            },
+            {
+                "score": "53%",
+                "title": "1637-02-02 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "id": "groo001/2946"
+            },
+            {
+                "score": "53%",
+                "title": "1627-05-02 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1146"
+            },
+            {
+                "score": "53%",
+                "title": "1626-11 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1111"
+            },
+            {
+                "score": "53%",
+                "title": "1625-08-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1001"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boreel, Willem (1591-1668)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Budberg (de)]",
+        "pid": "huyg001/3079",
+        "extra": {},
+        "date": "1642-07-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3079",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.266\">Wilt gij bij Z.H. een goed woord doen, opdat mijn neef, Mr. <span class=\"upername\">Jacob Boreel</span>, nu schepen van Middelburg, de volgende maand tot burgemeester wordt benoemd?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In den Hage, den 27 Julij 1642.</p>\n</div>\n</div>\n"
+}

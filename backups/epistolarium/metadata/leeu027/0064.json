@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "hooke",
+            "missive",
+            "junij",
+            "gekomen",
+            "komen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "90%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "89%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "89%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "88%",
+                "title": "1676-10-30 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0027"
+            },
+            {
+                "score": "87%",
+                "title": "1680-08-09 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0063"
+            },
+            {
+                "score": "87%",
+                "title": "1677-02-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0030"
+            },
+            {
+                "score": "87%",
+                "title": "1680-06-14 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0061"
+            },
+            {
+                "score": "86%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "86%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "3-272"
+        },
+        "date": "1680-09-28",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Gale, Thomas (1635-1702)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0064",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0064",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">d'H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Gale, Thomas (1635-1702)\">Thomas Gale</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Delft den 28. 7mb<span class=\"sup\">r</span>. 1680</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Mijn Heer.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.296\">Jnde missive die ik laest van UEd: mede Broeder de H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Robert Hooke</span> heb ontfangen, verseekert deselve Heer mij, dat al wat Brieven ik aen hem Heer <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hooke</span> sal komen te schrijven, datse UEd: sekerlijk sal beantwoorden. en alsoo ik den 14<span class=\"sup\">e</span> Junij eenige observatien aende gemelte Heer heb gesonden, en daer over ook den 9<span class=\"sup\">e</span> Augustij heb versogt te weten, of mijn Missive was te regt \ngekomen, dog tot dato geen antwoort bekomen, soo kan ik mij niet anders inbeelden, of mijn missiven sijn vermist, dierhalven neme ik de vrijmoedigheijt desen aen UEd: te senden, met seriues versoek, of UEd: die goetheijt gelieft te hebben, om mij te adviseren of mijn verhaelde missive vanden 14 Junij UEd: is ter hand gekomen, alsoo ik het vervolg daer van, die ik alrede op het papier heb gestelt, beneffens nog verscheijde bij mij als nieuwe</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.312\">ontdeckingen, UEd: alsdan sal laten toe komen, afbreekende blijve na presentatie van mijn geringen dienst, en groetenisse aen het Hoogh weerdige Collegie vande Koninckl. Societeit</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p6\" r=\"1.153\">Mijn Heer.\n<br/>UEd: gans ten Hoogst Verpligten Dienaer\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n"
+}

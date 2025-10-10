@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "pictor",
+            "phaenomenon",
+            "datus",
+            "opera",
+            "spes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-01-28 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0959"
+            },
+            {
+                "score": "82%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "82%",
+                "title": "1662-03-29 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1000"
+            },
+            {
+                "score": "82%",
+                "title": "1606-09-24 (Heinsius, Dani\u00ebl - Groot, Hugo de)",
+                "id": "groo001/0080"
+            },
+            {
+                "score": "82%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "81%",
+                "title": "1661-11-26 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0922"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "81%",
+                "title": "1623-07-17 (Groot, Hugo de - Hotman de Villiers, Jean)",
+                "id": "groo001/0843"
+            },
+            {
+                "score": "81%",
+                "title": "1635-11-23 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2362"
+            },
+            {
+                "score": "81%",
+                "title": "1623-07-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0842"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-01-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0959",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0959",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Viro Nobilissimo S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.253\">Metus est iustissimus, ne quid mihi succenseas ob fidem de promissis phaenomenis tanto tempore non liberatam. Quanquam curas iampridem omnes huc converti, ut ocius consequereris, quod flagitaras. Adumbratum iam habebam rudi linea phaenomenon, cum timere caepi, ne charta complicata post agitationem longi itineris minus fideliter referret, quod illi a pictore erat creditum. Vivos igitur colores adhibendos duxi. Rem tantillam et minimi laboris procrastinat quotidie pigerrimus pictor, etsi hortari cunctantem non desino. Moram immodicam compensabit aliud phaenomenon anno, ni fallor, saeculi huius quinquagesimo octavo hic terrarum observatum. quod, quia opinabar tibi ignotum esse, eadem opera depingendum tradidi. Utrumque simul ad te veniet, brevi. nam si differre spes nostras perget supinus pictor, ad alium ibo. Tertij Phaenomeni spes facta est ab eodem amico, qui secundum mecum communicavit. Id quale sit, tibi significabo, cum mihi exhibebitur. Nam nunc inveniri a se haud posse asseverat, quod inter schedas suas lateat alicubi. Quartum alius se possidere nunciavit Pragae annis proximis conspectum, in quo cruces non unae appareant. Sed illud fortassis aliunde iam nactus sis. Epistolia haec rogo ut perferri a puero tuo cures ad illos, quibus destinata sunt. <span class=\"rpername\" title=\"Vliet, Johannes van (1622-1666)\">Vlitio</span> inscriptas literas data opera non obsignav\u00ec, quod ijs inserti sint versus genethliaci, iam quidem ante a te lecti, sed aliquanto nunc castigatiores. Vale, Vir Nobilissime.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Holmiae Suecorum A<span class=\"sup\">o</span>. CI\u0186I\u0186CLXII. XXVIII Januarij.</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.437\"><span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolus Datus</span> ultimis literis nunciabat Principem Etruriae <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldum</span> praelo typographico parasse describendum volumen observationum suarum naturalium primum. An Monachi isti duo, Eustathius et <span class=\"upername\">Faber</span>, obmutuerint fac quaeso, intelligam.\nNam <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Datus</span>, a quo multis mensibus nullas habueram, de illis nil omnino addit.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-07-04 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0194"
+            },
+            {
+                "score": "85%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "84%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "84%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "83%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "83%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "83%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "83%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "83%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "83%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "marci",
+            "circuli",
+            "itinere",
+            "alterum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0194",
+        "extra": {},
+        "date": "1654-07-04",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0194",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.277\">Generoso Clarissimoque Domino <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Aloisio Kinnero a L\u00f6wenthurn</span> C.H.S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.167\">Jam pridem epistolae Tuae me rescripsisse oportuit Vir Nobilissime et si jure mecum agere velis teneor equidem, sed culpam deprecor et <span class=\"rpername\" title=\"Martialis (40-104)\">Bilbilici Poetae</span> verbis: Per omnes juro deos, et non officiosus amo. Expectare scilicet volui donec una de circuli magnitudine inventa nostra tibi mittere possem, quorum editioni procurandae nonnihil quoque otij impendendum fuit. Nunc autem et distributione eorum inter amicos, et imminenti ad Spadanos Fontes itinere adeo distringor ut vix etiam haec scribere concedatur. Caeterum exemplum libelli eadem via ad te perferri posse speravi qu\u00e2 et tui ad me pervenit. Itaque Patri <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio</span> illud commendavi. Quod si nulla ipsi sese offerat occasio, ali\u00e2 tentabimus ire confestim atque ab itinere illo reversus fuero.\nOpera <span class=\"upername\">Marci Marci</span> nunc demum Antwerpi\u00e2 mihi missa sunt septem numero tractatus, quorum qui de percussione agunt obiter inspexi, plurimumque \u00e0 mea opinione diversos abire animadverti. Aenigmatis ejus quod ipsi proponendum nuper ad te perscripseram, haec est sententia.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.513\">Circumferentiam circuli minorem esse minore duarum mediarum proportionalium inter perimetros polygonorum similium quorum alterum circulo inscriptum sit alterum circumscriptum. Hoc enim demonstratum tibi inter caetera libellus noster exhibebit.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">4 Jul. 1654.</p>\n</div>\n</div>\n"
+}

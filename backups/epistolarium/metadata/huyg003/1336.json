@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "dauidson",
+            "seau",
+            "cheualier",
+            "holmes",
+            "mains"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1336"
+            },
+            {
+                "score": "75%",
+                "title": "1665-01-20 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1318"
+            },
+            {
+                "score": "73%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "73%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "73%",
+                "title": "1665-04-30 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1400"
+            },
+            {
+                "score": "72%",
+                "title": "1664-08-05 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1252"
+            },
+            {
+                "score": "71%",
+                "title": "1665-04-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1386"
+            },
+            {
+                "score": "71%",
+                "title": "1665-02-24 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1348"
+            },
+            {
+                "score": "71%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "70%",
+                "title": "1665-09-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1466"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1336",
+        "language": "French"
+    },
+    "pid": "huyg003/1336",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 16. Feurier 1665.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.598\">Ce mot vous sera mis entre les mains par le cheualier <span class=\"rpername\" title=\"Davidson, William (1593-1669)\">Guillaume Dauidson</span>, que Je vous ay cy deuant nomm\u00e9. il vous apporte les Obseruations Microscopiques de Monsieur <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>. Je croyois vous enuoyer aussi auec ce liure, un Thermometre que J'ay fait faire pour vous. Mais l'ouurier ne l'ayant pas encore empaquet\u00e9 comme il faut, Je tascheray de vous le faire tenir au plus tost, par le moyen du Correspondant du Cheualier <span class=\"rpername\" title=\"Davidson, William (1593-1669)\">Dauidson</span> qui est a Dunkerk.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.503\">Monsieur <span class=\"rpername\" title=\"Davidson, William (1593-1669)\">Dauidson</span> se chargera aussi de l'Horologe que vous auez intention de menuoyer, et vous en payera ce que vous luy direz, pour donner \u00e0 celuy qui l'a fait.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.404\">Le priuilege a pass\u00e9 le seau priu\u00e8, et s'en va au grand seau. J'ay parl\u00e9 ce matin en presence du Roy, et de Son Altesse Royale auec un des Capitaines qui estoit en la Compagnie de Monsieur <span class=\"rpername\" title=\"Holmes, Robbert (1622-1692)\">Holmes</span>, qui m'a confirm\u00e9 ce que <span class=\"rpername\" title=\"Holmes, Robbert (1622-1692)\">Holmes</span> mauoit dit touchant leur arriuee a l'ile de Fuego, sur la foy des Horologes. Mais Je ne l'ay pas interrog\u00e9 sur toutes les particularitez, comme Je pretends faire une autre fois.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.525\">J'ay escrit \u00e0 Monsieur l'<span class=\"rpername\" title=\"Beaufort, Regnier de (-1722)\">Abb\u00e9 de Beaufort</span> comme vous m'auez ordonn\u00e9, et attends sa responce par le premier ordinaire.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.603\">Messieurs <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">de Bruncker</span>, <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boile</span>, et vos autres amis icy vous baisent les mains et vous s\u00e7auez que je suis de bon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p8\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

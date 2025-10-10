@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "onces",
+            "grains",
+            "deniers",
+            "lhorologe",
+            "pese",
+            "contrepoids",
+            "plomb",
+            "liure",
+            "pendule",
+            "poids"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-08-08 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1251"
+            },
+            {
+                "score": "72%",
+                "title": "1662-02-17 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0981"
+            },
+            {
+                "score": "70%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "70%",
+                "title": "1664-08-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1253"
+            },
+            {
+                "score": "69%",
+                "title": "1662-02-03 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0964"
+            },
+            {
+                "score": "69%",
+                "title": "1668-11-23 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1674"
+            },
+            {
+                "score": "69%",
+                "title": "1664-07-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1242"
+            },
+            {
+                "score": "69%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "68%",
+                "title": "1662-03-14 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0994"
+            },
+            {
+                "score": "68%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-08-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1251",
+        "language": "French"
+    },
+    "pid": "huyg003/1251",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 29 Juillet 1664.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.597\">Jl m'est arriu\u00e9 tant d'empeschements, que Je n'auray pas assez de temps pour vous dire la moiti\u00e9 de ce que Je me suis propos\u00e9. C'est pourquoy Je remets tout autre chose a une autre fois, et vous diray seulement que voycy ce que Je viens dapprendre de Monsieur le Viscount <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Broncker</span> touchant tous les poids de lHorologe que vous luy auez enuoyee. Jl vous les enuoye tous afin que vous en scachiez\nla proportion. le petit plomb du pendule pese 8. deniers 4. Grains. le grand 9. onces 5. deniers 2. grains. le Contrepoids ou le grand plomb qui fait aller lHorologe pese 233. Onces 13. deniers 18. grains. il ne me reste plus de temps que pour vous dire que vos proportions ne sy sont point gardees. la verge du pendule il n'a pas sceu peser sans tout defaire. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.460\">le contrepoids est si leger quil a est\u00e9 oblig\u00e9 dy aiouster quelque 1\u00bd liures.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.146\">62 shilling pesent une liure.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.602\">la liure est de 12. onces du poids qu'on appelle icy Troy Weight. Cest celuy des orfeures.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> A la Haye.\n<br/>XII</p>\n</div>\n"
+}

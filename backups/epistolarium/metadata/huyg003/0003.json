@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-09-03 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0003"
+            },
+            {
+                "score": "76%",
+                "title": "1612-07-14 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0244"
+            },
+            {
+                "score": "76%",
+                "title": "1620-04-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0600"
+            },
+            {
+                "score": "75%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "75%",
+                "title": "1660-08-07 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0767"
+            },
+            {
+                "score": "75%",
+                "title": "1643-10-01 (Ruarus, Martinus - Pels, Paulus)",
+                "id": "groo001/6464-01"
+            },
+            {
+                "score": "74%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            },
+            {
+                "score": "74%",
+                "title": "1616-11-17 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0484"
+            },
+            {
+                "score": "74%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "74%",
+                "title": "1612-04 (Walaeus, Antonius - Groot, Hugo de)",
+                "id": "groo001/0232"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0003",
+        "extra": {},
+        "date": "1640-09-03",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0003",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">In <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianum</span> me ubique instar canis sequentem.</p>\n<div class=\"poem\" lang=\"la\">\nMagni Pythagorae siquidem sententia vera est,<br/>\nIn te migrasse spiritum putem canis.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Constantinus Hugenius</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">3 Sept. 1640.</p>\n</div>\n</div>\n"
+}

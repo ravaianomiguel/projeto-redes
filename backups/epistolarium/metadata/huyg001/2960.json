@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-05 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/2960"
+            },
+            {
+                "score": "76%",
+                "title": "1612-02-27 (Bertius, Petrus - Groot, Hugo de)",
+                "id": "groo001/0224B"
+            },
+            {
+                "score": "76%",
+                "title": "1643-05-23 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6224"
+            },
+            {
+                "score": "76%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "76%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "76%",
+                "title": "1613-11-11 (Groot, Hugo de - Bertius, Petrus)",
+                "id": "groo001/0303"
+            },
+            {
+                "score": "76%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "76%",
+                "title": "1678-06-22 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7087"
+            },
+            {
+                "score": "76%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "76%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "veniendo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Barlaeus, Caspar (1584-1648)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "huyg001/2960",
+        "extra": {},
+        "date": "1642-03-05",
+        "language": "Latin"
+    },
+    "pid": "huyg001/2960",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"?\">\n<span class=\"i\">Si bene tornatos incudi reddere versus</span>, caet.<br/>\n</div>\n<p lang=\"la\" n=\"p1\" r=\"1.378\">Nobile, inquam, argumentum est, ferocibus hero\u00efcis diris, si quis a te unquam impetendus exitiali</p>\n<div class=\"poem\" lang=\"la\">\n<span class=\"i\">Ferrum nefasto qui posuit die</span>.<br/>\n</div>\n<p lang=\"it\" n=\"p2\" r=\"1.191\">Ego desultorio, ut soleo, tale quid subito effudi, insistens argumento nuper erga <span class=\"i\">\u03c4\u1f74\u03bd \u1f00\u03c0\u03bf\u03c3\u03c4\u03ac\u03c4\u03b9\u03b4\u03b1</span> moto:</p>\n<div class=\"poem\" lang=\"nl\">\nVerstaet ghij 't, <span class=\"rpername\" title=\"Roemers Visscher, Maria Tesselschade (1594-1649)\">Tesselscha</span>?<br/>\nUw aensicht is aen stucken;<br/>\nTen minsten leert hier na<br/>\nAen beelden niet te bucken.<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.359\">Vale, et modiolum epigrammatum propediem expecta, quorum nonnullis\n<span class=\"rpername\" title=\"Heraclitus (540 BC-480 BC)\">Heraclitus</span> finem flendi faceret - nam et aliquot <span class=\"spat\">incerti</span> sunt - nisi me fallit ille, a quo tantopere se cavisse magister rhetorum ait, <span class=\"i\">inventionis amor</span>. Exscribendi tantam farraginem hodie otium non erat; accedit enim solitis negotijs</p>\n<div class=\"poem\" lang=\"la\">\n<span class=\"i\">Et Regina</span>, <span class=\"i\">gravi jam dudum saucia cura</span>,<br/>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.120\">quae, ut veniendo alios redditura est, me, nondum veniendo, tenet occupatissimum. Vale rursum, amicissime.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Hagae, 5 Mart. 1642.</p>\n</div>\n<p lang=\"la\" n=\"p6\" r=\"1.162\">Mittit ad te Cl. <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicofortius</span> <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> responsum ad theses <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Voetij</span> sub nomine <span class=\"upername\">Regij</span> editum. Quaeso te judicium tuum de illa controversia, mox atque chartulas illas lustraveris, mihi impertias candide, <span class=\"i\">\u1f00\u03bd\u03b1\u03bd\u03b1\u03b3\u03f0\u03ac\u03c3\u03c4\u03c9\u03c2</span>, <span class=\"i\">\u03bc\u03b5\u03c4\u1f70 \u03c0\u03b1\u03c1\u03c1\u03b7\u03c3\u1f77\u03b1\u03c2</span>, et quasi nullus <span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristoteles</span> extitisset.</p>\n</div>\n"
+}

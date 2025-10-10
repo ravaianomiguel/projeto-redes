@@ -1,0 +1,94 @@
+{
+    "keywords": {
+        "words": [
+            "locus",
+            "visus",
+            "verus",
+            "astre",
+            "firmament",
+            "paroitroit",
+            "locum",
+            "correspondre",
+            "eloign\u00e9",
+            "heureuse",
+            "terre",
+            "difference",
+            "lune",
+            "centre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-01-01 (Bayle, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/2655"
+            },
+            {
+                "score": "61%",
+                "title": "1691-01-13 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2657"
+            },
+            {
+                "score": "55%",
+                "title": "1660-04-22 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0743"
+            },
+            {
+                "score": "55%",
+                "title": "1691-11-02 (Huygens, Christiaan - Gousset, Jacques)",
+                "id": "huyg003/2708"
+            },
+            {
+                "score": "54%",
+                "title": "1665-01-29 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1317"
+            },
+            {
+                "score": "54%",
+                "title": "1657-02-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0370"
+            },
+            {
+                "score": "53%",
+                "title": "1658-09-19 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0516"
+            },
+            {
+                "score": "53%",
+                "title": "1691-01-16 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2658"
+            },
+            {
+                "score": "53%",
+                "title": "1662-04-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1003"
+            },
+            {
+                "score": "53%",
+                "title": "1691-08-28 (Gousset, Jacques - Huygens, Christiaan)",
+                "id": "huyg003/2692"
+            },
+            {
+                "score": "52%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-01-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Rotterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bayle, Pierre (1647-1706)",
+        "pid": "huyg003/2655",
+        "language": "French"
+    },
+    "pid": "huyg003/2655",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.473\">Il y a longtems que i'ai pens\u00e9 \u00e0 vous demander l'explication d'une chose qui ne vous chargera d'ancune meditation, et ie suis bien aise d'avoir differ\u00e9 iusqu'\u00e0 aujourdhui afin de pouvoir en meme tems vous souhaitter une bonne et heureuse ann\u00e9e.\nJe vous la souhaitte, Monsieur, tres heureuse celle que nous commencons, et plusieurs autres consecutivement.\npour venir \u00e0 ma petite question voici ce que c'est.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">Comme ie n'ai iamais fait d'operation Astronomique, ie ne sai point avec quels instrumens on prend la paralaxe d'un astre, et comment on peut remarquer la difference entre <span class=\"i\">le locum verum</span> et le <span class=\"i\">locum visum</span> d'un astre, car dit on, <span class=\"i\">locus verus</span> c'est celui o\u00f9 la lune paroitroit correspondre au firmament si on la regardoit du centre de la terre: <span class=\"i\">locus visus</span> est celui o\u00f9 nous la voions correspondre au firmament.\nJe comprens fort bien que plus un astre est eloign\u00e9 de la terre, moins doit on s'apercevoir de la difference entre son <span class=\"i\">locus verus</span> et son <span class=\"i\">locus visus</span>, mais je voudrois seulement savoir comment on sait que le <span class=\"i\">locus verus</span> de la lune, c'est a dire celui o\u00f9 elle paroitroit du centre de la terre, est l\u00e0 ou l\u00e0, eloign\u00e9 de tant et de tant de son <span class=\"i\">locus visus</span>.\nVous voiez Monsieur que c'est l\u00e0 une demande de Novice qui ne vous coutera que 2 coups de plume, si vous avez la bont\u00e9 de me la vouloir eclaircir \u00e0 votre premi\u00e8re commodit\u00e9, comme vous en suplie tres humblement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.437\">Monsieur\n<br/>Votre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Bayle, Pierre (1647-1706)\">Bayle</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A Rotterdam le 1. de l'an 1691.</p>\n</div>\n</div>\n"
+}

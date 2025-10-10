@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-24 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6102"
+            },
+            {
+                "score": "82%",
+                "title": "1643-02-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6099"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6115"
+            },
+            {
+                "score": "81%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            },
+            {
+                "score": "81%",
+                "title": "1643-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6127"
+            },
+            {
+                "score": "80%",
+                "title": "1643-04-11 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6169"
+            },
+            {
+                "score": "80%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "80%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "80%",
+                "title": "1643-03-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6143"
+            },
+            {
+                "score": "79%",
+                "title": "1643-06-13 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6260"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "catholicques",
+            "comte",
+            "romains",
+            "croit",
+            "reine",
+            "guerre",
+            "paix",
+            "angleterre",
+            "arm\u00e9e"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6102",
+        "extra": {},
+        "date": "1643-02-24",
+        "language": "French"
+    },
+    "pid": "groo001/6102",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.418\">Je vous diray rien de ce qui se faict au Palatinat et au pays de Wirtenbergh, parce que vous y estes plus proche. Mais icy on prepare tout \u00e0 la guerre et on croit que monsieur le <span class=\"upername\">comte de La Guarde</span> aura un nouveau regiment de cavallierie.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.555\">Le <span class=\"upername\">comte de Guiche</span> est dans Arrhas pour defendre cette ville avec six mille hommes. Le <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">duc d'Anguien</span> avecq <span class=\"rpername\" title=\"Hospital, Fran\u00e7ois de l' (1583-1660)\">d'Hallier</span>, <span class=\"rpername\" title=\"Gassion, Jean de (1609-1647)\">Gassion</span>, <span class=\"upername\">de Gesvre</span> aura une arm\u00e9e sur les frontieres de Picardie; monsieur <span class=\"rpername\" title=\"Porte, Charles de la (1602-1664)\">Millerai</span> en Bourgogne, puisque la neutralit\u00e9 des Contadins ne reussit pas.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.340\">La reine d'Angleterre a est\u00e9 forc\u00e9e par une tempeste furieuse de retourner en Hollande, mais je croy qu'\u00e0 present elle aura repris le voyage. On dit qu'il y a eu trois seigneurs anglois qui avoient le dessein de mener la reine quand elle seroit abord\u00e9e, non pas vers le roy, mais vers le parlament, pour procurer par ce moyen la paix.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.381\">L'arm\u00e9e du <span class=\"upername\">comte de Neucastel</span> est pleine de catholicques romains, lesquels partout o\u00f9 ils passent se mettent en la possession de l'eglise, y faisant l'exercice \u00e0 leur mode; ce qu'on croit que pourroit disposer les Escossois pour assister le parlement, ce qu'ils n'ont fait jusques icy. En Irlande plusieurs villes se rendent au party des catholicques romains, et si ceux-cy se peuvent rendre maistre de Dublin il y a apparence qu'ils passeront en Angleterre pour fortifier ceux de leur sentiment. Voila icy trois royaumes bien engagez dans la guerre civile, laquelle ils eussent peu eviter par une estrangere.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.543\">Nous verrons si l'esloignement du comte et <span class=\"upername\">duc d'Olivares</span> des affaires nous portera la paix, laquelle est fort desir\u00e9e par le peuple fransois.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.800\">Je suis, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Le 24 Febvrier 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p9\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

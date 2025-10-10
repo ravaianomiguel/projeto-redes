@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "enuoy\u00e9",
+            "iours",
+            "jeune",
+            "pacquet",
+            "cas",
+            "paris",
+            "homme"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "87%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "87%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "86%",
+                "title": "1661-03-22 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0851"
+            },
+            {
+                "score": "86%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "86%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "86%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "86%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "86%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "86%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-04-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1106",
+        "language": "French"
+    },
+    "pid": "huyg003/1106",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 27. March 1663.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.506\">Ce mot n'est que pour vous donner auis, que vostre derniere du 2 m'ayant fait iuger que vous seriez \u00e0 Paris dans peu de iours, J'y ay enuoy\u00e9 la responce de vos precedentes que Je vous auois promise, auec la figure du vaisseau du cheualier <span class=\"rpername\" title=\"Petty, William (1623-1687)\">Petty</span>. mais auec ordre au jeune homme qui porte le pacquet qu'il le mette entre les mains de Monsieur vostre pere en cas que vous n'y soyiez point arriv\u00e9. Jl a aussi un present a vous faire d'un liure dont il est l'autheur qu'il appelle Optica promota, qui traitte de la Dioptrique, et de l'Astronomie, dont Je ne veux rien dire pour vous en laisser le iugement entier. Apres l'auoir leu, et confer\u00e9 auec le jeune homme si au moins vous le voyez mandez m'en vostre sentiment. Seulement en tout cas, vous y apprendrez que J'ay eu raison de vous dire, touchant la publication de vos traittez, ce que J'ay dit dans le pacquet enuoy\u00e9 \u00e0 Paris. Je ne vous aurois point escrit \u00e0 cette heure n'estoit qu'une persone venue\nd'Hollande depuis 8. iours m'a dit, vous auoir veu a l\u00e0 Haye. Vous scauez au reste que Je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.473\">Monsieur\n<br/>Vostre treshumble et tresaffectionn\u00e9 seruiteur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.391\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>a la Haye.\n<br/>j\u03b2\n<br/>XII</p>\n</div>\n"
+}

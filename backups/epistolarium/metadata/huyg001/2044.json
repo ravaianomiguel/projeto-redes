@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-02-16 (Bacx, J.L. - Huygens, Constantijn)",
+                "id": "huyg001/2044"
+            },
+            {
+                "score": "59%",
+                "title": "1687-08-06 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0102"
+            },
+            {
+                "score": "59%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "59%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "59%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "58%",
+                "title": "1702-04-20 (Leeuwenhoek, Antoni van - Hessen-Kassel, Karl von)",
+                "id": "leeu027/0235"
+            },
+            {
+                "score": "58%",
+                "title": "1705-03-03 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0254"
+            },
+            {
+                "score": "58%",
+                "title": "1700-07-27 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0216"
+            },
+            {
+                "score": "58%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "57%",
+                "title": "1694-04-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0136"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "zusters"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bacx, J.L. (fl. 1639)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2044",
+        "extra": {},
+        "date": "1639-02-16",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2044",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.167\">Mijne twee zusters <span class=\"upername\">Elisabeth</span> en <span class=\"upername\">Ida</span> zijn zeer kort na elkander gestorven; mijne zuster <span class=\"upername\">Clara</span> gaat trouwen met een burgerzoon, wiens ouders graan kochten en bier brouwden, maar die \u2018godtvruchtich, vlot gestileert, ende seer sterck van middelen\u2019 is.\nHet zou ons zeer verheugen, wanneer gij, uw broeder en uwe zusters op de bruiloft wilden komen, die wij wegens de sterfgevallen \u2018cleijn ende reijn sullen maecken\u2019.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In Breda, den 16 Februarij 1639.</p>\n</div>\n</div>\n"
+}

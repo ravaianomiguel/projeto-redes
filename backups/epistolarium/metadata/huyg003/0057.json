@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0057"
+            },
+            {
+                "score": "76%",
+                "title": "? (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2193"
+            },
+            {
+                "score": "76%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "76%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6408"
+            },
+            {
+                "score": "76%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "75%",
+                "title": "1638-08-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3174"
+            },
+            {
+                "score": "74%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "74%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            },
+            {
+                "score": "74%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "74%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "quadrilatere",
+            "donn\u00e8s",
+            "touchante",
+            "diametre",
+            "donn\u00e8e",
+            "prolong\u00e8",
+            "angles",
+            "trouver",
+            "tirant",
+            "estans",
+            "raison",
+            "cercle"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0056",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0057",
+        "extra": {},
+        "date": "?",
+        "language": "French"
+    },
+    "pid": "huyg003/0057",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\">De problemata sijn dese</p>\n<div class=\"section\">\n<h4 lang=\"?\">1.</h4>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill65.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill65.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.238\">Au triangle <span class=\"math\">ABC</span> estant donn\u00e8s les points <span class=\"math\">D</span> et <span class=\"math\">E</span> en ses deux cost\u00e8s <span class=\"math\">AB</span> et <span class=\"math\">AC</span>: trouver un point <span class=\"math\">F</span> en son troisiesme cost\u00e8 <span class=\"math\">BC</span>, en sorte que tirant <span class=\"math\">DF</span>, <span class=\"math\">EF</span>, les angles <span class=\"math\">BDF</span>, <span class=\"math\">CEF</span> soient esgaux.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">2.</h4>\n<p lang=\"fr\" n=\"p4\" r=\"1.534\">Estans donn\u00e8s <span class=\"math\">AC</span> diametre d'un quadrilatere, les\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill66.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill66.gif\"/></div>\ndeux angles oppos\u00e8s <span class=\"math\">BCD</span>, <span class=\"math\">BAD</span>, ausquels aboutit ce diametre <span class=\"math\">AC</span>, estans encor donn\u00e8s les 2 angles <span class=\"math\">BCA</span>, <span class=\"math\">DCA</span>, et la raison de <span class=\"math\">BC</span> \u00e0 <span class=\"math\">CD</span>. Trouver le quadrilatere <span class=\"math\">ABCD</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.377\">Iisdem positis et datis. Except\u00e8 que la raison de <span class=\"math\">BA</span> \u00e0 <span class=\"math\">AD</span> est donn\u00e8e (au lieu de celle de <span class=\"math\">BC</span> \u00e0 <span class=\"math\">CD</span>) trouver le quadrilatere.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">3.</h4>\n<p lang=\"fr\" n=\"p6\" r=\"1.240\">Estant donn\u00e8 un cercle <span class=\"math\">BDC</span>. son diametre prolong\u00e8 <span class=\"math\">CBA</span> une touchante <span class=\"math\">AD</span>. Trouver dans le diametre prolong\u00e8 un point comme <span class=\"math\">E</span>, duquel tirant <span class=\"math\">EG</span> touchante au\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill67.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill67.gif\"/></div>\ncercle, et eslevant dudict point <span class=\"math\">E</span> une perpendiculaire <span class=\"math\">EF</span> jusqu'\u00e0 la 1<span class=\"sup\">ere</span> touchante <span class=\"math\">AD</span>, que <span class=\"math\">EG</span> soit \u00e0 <span class=\"math\">EF</span> en raison donn\u00e8e.</p>\n</div>\n</div>\n"
+}

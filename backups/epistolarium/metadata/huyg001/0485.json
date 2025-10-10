@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Vallensis, Jacobus (-1644)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0485",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Delft (nl)]",
+        "extra": {},
+        "date": "1630-01-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0485",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-01-12 (Huygens, Constantijn - Vallensis, Jacobus)",
+                "score": "100%",
+                "id": "huyg001/0485"
+            },
+            {
+                "title": "1677-02-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "score": "51%",
+                "id": "leeu027/0030"
+            },
+            {
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "score": "50%",
+                "id": "huyg001/2349"
+            },
+            {
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "score": "50%",
+                "id": "leeu027/0048"
+            },
+            {
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "score": "49%",
+                "id": "leeu027/0074"
+            },
+            {
+                "title": "1669-03-09 (Huybert, Justus de - Huygens, Constantijn)",
+                "score": "49%",
+                "id": "huyg001/6695"
+            },
+            {
+                "title": "1624-03-17 (Hoefnagel, Susanna - Huygens, Constantijn)",
+                "score": "49%",
+                "id": "huyg001/0219"
+            },
+            {
+                "title": "1622-03-17 (Groot, Hugo de - Haen, Johan de)",
+                "score": "48%",
+                "id": "groo001/0732"
+            },
+            {
+                "title": "1631-12-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "48%",
+                "id": "groo001/1719"
+            },
+            {
+                "title": "1663-10-07 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "score": "48%",
+                "id": "huyg001/6160"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.313\">Als uwe vrienden niet ziek zijn, bezoekt gij hen niet. Wilt gij mij de pillen, waardoor gij mij genezen hebt, nog eens zenden, met eene gebruiksaanwijzing?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae, 12 Ian. 1630.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.242\">Wat is uw oordeel over het \u2018acetum scilliticum\u2019, dat nog al eens door <span class=\"rpername\" title=\"Galenus, Claudius (129-195)\">Galenus</span> genoemd wordt?</p>\n</div>\n"
+}

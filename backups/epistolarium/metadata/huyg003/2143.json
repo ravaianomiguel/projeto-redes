@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "plaques",
+            "roue",
+            "trou",
+            "escrou",
+            "plaque",
+            "vis",
+            "fig",
+            "point\u00e8",
+            "milieu",
+            "figure",
+            "serr\u00e9e",
+            "placque",
+            "perc\u00e9e",
+            "object",
+            "cercle",
+            "estoile",
+            "rou\u00eb",
+            "grandeur",
+            "platine",
+            "ronde"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-10-21 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2143"
+            },
+            {
+                "score": "83%",
+                "title": "1678-11-18 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2148"
+            },
+            {
+                "score": "82%",
+                "title": "1678-08-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2133"
+            },
+            {
+                "score": "79%",
+                "title": "1678-11-23 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2150"
+            },
+            {
+                "score": "75%",
+                "title": "? (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2136"
+            },
+            {
+                "score": "72%",
+                "title": "1683-08-04 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2310"
+            },
+            {
+                "score": "72%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/3178"
+            },
+            {
+                "score": "70%",
+                "title": "1685-08-13 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2392"
+            },
+            {
+                "score": "70%",
+                "title": "1642 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5358"
+            },
+            {
+                "score": "70%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-10-21",
+        "extraFields": [],
+        "appendixOf": "huyg003/2142",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2143",
+        "language": "French"
+    },
+    "pid": "huyg003/2143",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.305\">La premiere figure n<span class=\"sup\">o</span>. 1 represente la placque de devant du microscope, la figure 2, la plaque de derriere. Entre ces deux plaques est inser\u00e9e la roue qui porte les objets, represent\u00e9e a part dans la figure 4<span class=\"sup\">e</span>.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.504\">Les 6 petits ronds qui sont marquez dans cette roue, representent autant de verres qui ont leur dessus a mesme hauteur que la surface de la roue qui paroit icy, et y sont attachez avec du mastic ou cire d'Espagne par l'autre cost\u00e8 en sorte qu'ils n'en puissent point sortir. De plus cette roue est creus\u00e9e par le cercle AA, et perc\u00e9e d'un rond au milieu dont la grandeur est marqu\u00e9e par le cercle point\u00e8 CC. Et sur ce rond perc\u00e8 il y a une platine ronde mobile BB qui a un petit trou au milieu, de mesme que l'estoile, qui est mise dessus, qui est relevee par le milieu, afin de faire ressort. Car le cost\u00e8 de derriere de la rou\u00eb s'applique contre la placque E, et y est serr\u00e9e autant qu'on veut par le moyen de l'escrou G et de la vis a teste quarr\u00e9e H qui, apres que la roue est mise entre 2 plaques, enfile l'estoile, et le petit cercle qui est dessous, et est en suite attir\u00e9e par l'escrou G. Tout cela n'est fait que pour faire remuer la rou\u00eb entres les 2 plaques et doucement; et en defaisant l'escrou G, et resserrant la vis par le trou quarr\u00e9 de la plaque D, l'on peut tousjours oster la roue d'entre les plaques pour la garnir d'objects.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.361\">Dans la 3<span class=\"sup\">me</span> figure M est la vis qui fait approcher et reculer l'object, et les plaques outre cela sont riv\u00e9es en O et P. Ma\u00efs si vous souhaitez d'avoir 2 vis il en faut mettre une autre en P au lieu d'y river les plaques, et couper alors la plaque E en Q comme il est marqu\u00e8 avec des points dans la figure 2. Pour la petite boule de verre vous voyez assez qu'elle est en S dans la fig. 1. Et le cercle est relev\u00e8 au tour comme en R fig. 3. Pour moderer la lumiere il n'y a que la platine ronde T fig. 2. serr\u00e9e par son milieu d'une vis. Et ayant trois petits trous vuidez en dedans de differente grandeur, et un grand trou X, qui sert a voir si l'object est devant la lentille, lors qu'on fait venir ce trou a l'endroit V, ou la plaque E est perc\u00e9e d'un trou de la mesme grandeur qui est icy point\u00e8.</p>\n</div>\n"
+}

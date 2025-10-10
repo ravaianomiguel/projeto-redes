@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "zaak",
+            "hooren"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5784"
+            },
+            {
+                "score": "68%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            },
+            {
+                "score": "68%",
+                "title": "1645-02-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7331"
+            },
+            {
+                "score": "68%",
+                "title": "1624-04-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0894"
+            },
+            {
+                "score": "67%",
+                "title": "1637-03-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3003"
+            },
+            {
+                "score": "67%",
+                "title": "1627-11-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1200"
+            },
+            {
+                "score": "67%",
+                "title": "1635-06-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2132"
+            },
+            {
+                "score": "67%",
+                "title": "1643-03-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6140"
+            },
+            {
+                "score": "67%",
+                "title": "1621-09-09 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0685"
+            },
+            {
+                "score": "67%",
+                "title": "1642-06-14 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5746"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Lom\u00e9nie, Henri Louis de (1635-1698)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5784",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5784",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.371\">Het is wel bedroevend voor mij, dat de Koning mij niet wil hooren en\nde vriendelijkste van zijne ministers mij niet wil begrijpen. Of ik Fransch spreek of Latijn, het wordt voor dooven gezongen. Gij handelt niet goed in deze zaak. Gaarne wil ik van u hooren, hoe het nu eigenlijk met de zaak van Oranje staat.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.422\">Lutet[iae], postrid. infamis diei, et quam nulli unquam Lomenio placuisse satis certus sum. CI\u0186I\u0186CLXII.</p>\n</div>\n</div>\n"
+}

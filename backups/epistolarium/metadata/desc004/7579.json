@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-02-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7579"
+            },
+            {
+                "score": "84%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "84%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "83%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "83%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "83%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "83%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "83%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "83%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "83%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "musique",
+            "bouche",
+            "\u00e9crire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/7579",
+        "extra": {
+            "alt_id": [
+                "AM7-267-579",
+                "AT",
+                "EJB634"
+            ]
+        },
+        "date": "1647-02-04",
+        "language": "French"
+    },
+    "pid": "desc004/7579",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.516\">Je pensais vous aller remercier de bouche pour les\nambrettes que vous m'avez fait la faveur de m'envoyer,\net apprendre aussi de votre bouche les choses que vous\navez remarqu\u00e9es touchant mes imaginations de Musique;\nmais le froid me retient au logis, et je pense que j'attendrai\n\u00e0 me donner l'honneur de vous voir jusques \u00e0 ce que la\nsaison soit plus douce. Cependant je ne puis m'abstenir\nd'\u00e9crire ces lignes pour vous prier de continuer en la volont\u00e9\nde me faire part de vos consid\u00e9rations sur le sujet de ma dispute avec <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannius</span>; car je ne doute point qu'elles ne servent\nbeaucoup \u00e0 mon instruction, et si je ne meurs que de vieillesse, j'ai encore envie quelque jour d'\u00e9crire de la th\u00e9orie\nde la Musique. En quelque temps que je meure ou que je\nvive, je serai toujours avec beaucoup de z\u00e8le,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble\n<br/>et tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.318\">D'Egmond, le 4 F\u00e9vrier 1647.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.172\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span>\n<br/>Chevalier, Conseiller et Secr\u00e9taire\n<br/>de son Altesse\n<br/>A La Haye</p>\n</div>\n"
+}

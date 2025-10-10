@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02-08 (Arnhem, Gerrit van - Huygens, Constantijn)",
+                "id": "huyg001/2944"
+            },
+            {
+                "score": "60%",
+                "title": "1634-10-08 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1021"
+            },
+            {
+                "score": "59%",
+                "title": "1637-02-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2950"
+            },
+            {
+                "score": "59%",
+                "title": "1637-09-17 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1700"
+            },
+            {
+                "score": "58%",
+                "title": "1642-07-16 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3060"
+            },
+            {
+                "score": "58%",
+                "title": "1636-12-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2869"
+            },
+            {
+                "score": "58%",
+                "title": "1646-03-03 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/4279"
+            },
+            {
+                "score": "58%",
+                "title": "1637-07-16 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1577"
+            },
+            {
+                "score": "58%",
+                "title": "1636-12-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2904"
+            },
+            {
+                "score": "57%",
+                "title": "1643-08-31 (Waldeck, Philips Theodoor von - Huygens, Constantijn)",
+                "id": "huyg001/3388"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "graaf"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Arnhem, Gerrit van (1598-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Maastricht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2944",
+        "extra": {},
+        "date": "1642-02-08",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2944",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.274\">Toen de <span class=\"rpername\" title=\"Solms-Braunfels, Johann Albrecht van (1599-1648)\">graaf van Solms</span> naar Duitschland vertrok, verzocht hij mij te zorgen voor een paspoort voor den <span class=\"upername\">graaf van Wils</span>, gouverneur van Limburg. Wilt gij dat in orde maken? De graaf is voor mij altijd zeer beleefd geweest.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Maestricht, ce 8 Febv. 1642.</p>\n</div>\n</div>\n"
+}

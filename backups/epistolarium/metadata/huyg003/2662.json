@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/2662"
+            },
+            {
+                "score": "83%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "73%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "72%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "72%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "72%",
+                "title": "1693-07 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2811"
+            },
+            {
+                "score": "71%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "71%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "71%",
+                "title": "1652-12-02 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0137"
+            },
+            {
+                "score": "69%",
+                "title": "1692-12-18 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2780"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "log",
+            "degc",
+            "log",
+            "numeri",
+            "qualium",
+            "fractio",
+            "binario",
+            "eritque",
+            "majoris",
+            "minoris",
+            "minorem",
+            "numerum",
+            "proxime",
+            "ratio"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/2660",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/2662",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2662",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill11.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill11.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.173\">Sit spatii DEGC ad qu. DN ratio invenienda. Dividatur DC bifariam in B, formeturque fractio numerica, cujus numerator sit ad denominatorem ut DB ad BA, quae fractio vocetur <span class=\"i\">d</span>. Eritque summa progressionis <span class=\"i\">d</span>+<span class=\"i\">d</span><span class=\"sup\">3</span>/3+<span class=\"i\">d</span><span class=\"sup\">5</span>/5+<span class=\"i\">d</span><span class=\"sup\">7</span>/7+<span class=\"i\">d</span><span class=\"sup\">9</span>/9 etc. bis sumpta aequaelis spatio DEGC, in partibus qualium quadr. DN est 1.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.393\">Sic si DC sit=DA fiet <span class=\"i\">d</span>=\u2153 quia DB ad BA ut 1 ad 3. Eritque spat. DEGC=logar. 2, qualium quadratum AE est 1. Verus autem\nlog. 2 existet si fiat ut 10000000000 ad inventum ductum in 10000000000, ita 434294481 ad alium.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.076\"><table>\n<tr>\n<td><span class=\"i\">d</span>=\u2153</td>\n<td>=</td>\n<td>0,3333333333</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">3</span>/3=1/81</td>\n<td>=</td>\n<td>0,0123456790</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">5</span>/5=1/1215</td>\n<td>=</td>\n<td>0,0008230453</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">7</span>/7=1/15309</td>\n<td>=</td>\n<td>653210</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">9</span>/9=1/177147</td>\n<td>=</td>\n<td>56450</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">11</span>/11=1/1948617</td>\n<td>=</td>\n<td>5132</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">13</span>/13=1/20726199</td>\n<td>=</td>\n<td>482</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">15</span>/15=1/215233605</td>\n<td>=</td>\n<td>46</td></tr>\n<tr>\n<td><span class=\"i\">d</span><span class=\"sup\">17</span>/17=1/2195 etc.</td>\n<td>=</td>\n<td>4</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>3465735900</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>2</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>0,6931471800</td></tr>\n<tr>\n<td colspan=\"3\"/></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>4342944819</td></tr>\n<tr>\n<td>log. 2 hyperb<span class=\"sup\">cus</span></td>\n<td/>\n<td>6931471800</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>34743558552</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>4342944819</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>30400613733</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>17371779276</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>4342944819</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>13028834457</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>39086503371</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>26057668914</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>log. 2 Tabul.<span class=\"sup\">m</span></td>\n<td/>\n<td>3010299954/6/1854604200 logar. 2.</td></tr>\n</table></p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"la\" n=\"p5\" r=\"1.170\">Si ratio ED ad GC ac proinde CA ad AD ut numeri ad numerum proxime minorem vel ad binario minorem, erit semper DB ad BA ut unitas ad numerum. Unde facile invenitur numeri dati logarithmus ex cognito log.<span class=\"sup\">o</span> numeri proxime minoris vel majoris, vel binario minoris aut majoris.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><table>\n<tr>\n<td>1/9 + 1/2187 + 1/295245</td>\n<td>100000000/11111111</td></tr>\n<tr>\n<td/>\n<td>45725</td></tr>\n<tr>\n<td/>\n<td>338</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>11157174</td></tr>\n<tr>\n<td/>\n<td>2</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>0,22314348 <span class=\"i\">l.</span> 5/4</td></tr>\n</table></p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 III.</h4>\n<p lang=\"la\" n=\"p7\" r=\"1.189\"><table>\n<tr>\n<td>0,69314718</td>\n<td>l. 2</td></tr>\n<tr>\n<td>2</td>\n<td/></tr>\n<tr>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td>1,38627436</td>\n<td>l. 4</td></tr>\n<tr>\n<td>0,22314348</td>\n<td>l. 5/4</td></tr>\n<tr>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td>1,60943784</td>\n<td>l. 5</td></tr>\n<tr>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td colspan=\"2\">sicut 2,30258502 l. 10 ad 1,00000000 ita 1,00000000 log. 10 ad suum</td></tr>\n</table></p>\n<p lang=\"?\" n=\"p8\" r=\"1.044\">quadr. hyperbolae 0,4342944 etc. subtang. logisticae.</p>\n</div>\n</div>\n"
+}

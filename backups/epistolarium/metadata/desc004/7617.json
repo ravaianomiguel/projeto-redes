@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-12 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/7617"
+            },
+            {
+                "score": "86%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            },
+            {
+                "score": "85%",
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7552"
+            },
+            {
+                "score": "84%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "84%",
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7583"
+            },
+            {
+                "score": "84%",
+                "title": "1646-04-20 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7531"
+            },
+            {
+                "score": "84%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "84%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "84%",
+                "title": "1645-05 (Descartes, Ren\u00e9 - Mesland, Denis)",
+                "id": "desc004/6476"
+            },
+            {
+                "score": "84%",
+                "title": "1637-02-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1093"
+            },
+            {
+                "score": "84%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/4272"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "envoie",
+            "r\u00e9ponse",
+            "jugement",
+            "demande"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Hogelande, Cornelis van (1590-1662)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "desc004/7617",
+        "extra": {
+            "alt_id": [
+                "AM7-386-617",
+                "AT502",
+                "EJB668"
+            ]
+        },
+        "date": "1647-12",
+        "language": "French"
+    },
+    "pid": "desc004/7617",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.606\">Sans user aujourd'hui de l'autorit\u00e9 que vous avez sur\nmoi, qui serait capable (si vous me le commandiez) de\nme faire supprimer des choses que j'aurais estim\u00e9es les plus\njustes et les plus raisonnables, je vous prie de ne faire\nintervenir que votre raison au jugement que je vous demande\nsur la r\u00e9ponse que j'ai faite \u00e0 un certain <span class=\"i\">Placart,</span> qui contient\nune vingtaine d'assertions touchant l'<span class=\"i\">Ame raisonnable.</span> Mon\n\u00e9crit, que je vous envoie, vous fera conna\u00eetre les raisons qui\nm'ont port\u00e9 \u00e0 y faire r\u00e9ponse; et quoique leur Auteur ait\nsupprim\u00e9 son nom, je ne doute point que vous ne le reconnaissiez par le style, ou m\u00eame que vous ne l'appreniez du bruit\ncommun, ainsi que je l'ai appris et reconnu moi-m\u00eame;\nmais, puisqu'il a t\u00e2ch\u00e9 de se mettre \u00e0 couvert, je ne vous\nle d\u00e9c\u00e9lerai point. Seulement je vous demande un peu de\npatience pour cette lecture, et beaucoup d'attention; car\nj'attends votre jugement pour me d\u00e9terminer si je le dois\ndonner au public. Et pour cela, je vous l'envoie tel que je\nme propose de le faire para\u00eetre, si vous ne l'improuvez\npoint.</p>\n\n\n</div>\n"
+}

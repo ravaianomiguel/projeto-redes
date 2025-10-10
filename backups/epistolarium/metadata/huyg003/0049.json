@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-05-02 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0049"
+            },
+            {
+                "score": "75%",
+                "title": "1647-01-24? (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0031"
+            },
+            {
+                "score": "72%",
+                "title": "1632-01 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1047"
+            },
+            {
+                "score": "68%",
+                "title": "1659-01-31 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0576"
+            },
+            {
+                "score": "68%",
+                "title": "1648 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3227"
+            },
+            {
+                "score": "68%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "67%",
+                "title": "1663-01-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1093"
+            },
+            {
+                "score": "67%",
+                "title": "1676-09-05 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2094"
+            },
+            {
+                "score": "67%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "67%",
+                "title": "1657-02-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0370"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "doigt",
+            "vuide",
+            "eleuation",
+            "rarefaction",
+            "enfle",
+            "vessie",
+            "baisser",
+            "quadrature",
+            "canon",
+            "ferait",
+            "port\u00e9e",
+            "enuoye",
+            "essay",
+            "degrez",
+            "propositions",
+            "trouu\u00e9",
+            "liure",
+            "cartes",
+            "pere",
+            "faudra",
+            "cylindrus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0049",
+        "extra": {},
+        "date": "1648-05-02",
+        "language": "French"
+    },
+    "pid": "huyg003/0049",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.560\">puisque vous estes l'un des premiers qui a os\u00e9 donner son aduis sur le gros liure <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Vincentij</span> de la Quadrature, qui est extremement long & ennuyeux, ie vous diray premierement qu'il supose vn probleme plus difficile que celuy de la quadrature lequel il ne reso\u00fbt point, ascauoir \u2018Estant donn\u00e9es trois grandeurs rationelles, ou irrationelles et deux de leurs logarithmes estant aussi donnez, trouuer Geometriquement le logarithme de la troisiesme, & partant il ne demonstre rien; nous trouuons\nqu'il a peu judicieusement fait, comme vous remarquez fort bien, de mesler tout ce qu'il dit des sections Coniques & mille autres choses.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.409\">Secondement il n'a donn\u00e9 ni application par lignes ni par nombres du cercle au quarr\u00e9, ce qu'il eust deu faire, s'il eust est\u00e9 certain de sa quadrature. Troisiemement on m'a dit depuis peu qu'vn de nos Geometres qui demeure \u00e0 Bloix y a trouu\u00e9 des paralogismes! i'espere luy en escrire affin qu'il me les marque. s'il le fait, ie vous en aduertiray aussi tost.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.487\">Au reste ie suis raui de l'esperance que Mr. vostre pere me donne que vous gouuernerez l'essay du Canon, car ie m'asseure desia que tout y sera obseru\u00e9 exactement si vous y estes present, & qu'on vous veuille croire.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.654\">Or puisque vous auez pris la peine de m'escrire ie ne veux pas que cette lettre s'en aille sans qu'elle vous porte quelques belles propositions qui vous exciteront aussi peut estre \u00e0 me faire part de quelques peu des vostres.</p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill59.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill59.gif\"/></div></p>\n<p lang=\"la\" n=\"p7\" r=\"1.109\">Dato cylindro scaleno, jnvenire cylindrum rectum, et ex eius superficie cylindric\u00e2 quantumuis product\u00e2, portiones resecare aequales superficiei cylindricae scalenae datae: quae portio sit eiusmodi ut a quocumque termini illius puncto ad vnum, idemque superficiei juveniendi cylindri punctum omnia jnterualla, hoc est, omnes rectae lineae ductae inter se sint aequales.</p>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill60.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill60.gif\"/></div></p>\n<p lang=\"la\" n=\"p9\" r=\"1.280\">Esto recta AB aequalis diametro basis dati cylindri scaleni, secta bifariam in C, recta autem DC esto aequalis axi eiusdem, et angulus DCB sit inclinatio ipsius axis ad planum basis.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.317\">Ducatur recta DE perpendicularis ad rectam AB, productam, si opus fuerit, usque in E, tum intelligatur secundus quidem cylindrus, sed rectus, supra eadem basi, cuius diameter AB, altitudo verum sit aequalis ipsi CD. Intelligatur etiam tertius cylindrus idemque rectus, cuius diameter basis sit CE, et altitudo aequalis eidem CD. Tandem intelligatur quartus cylindrus, rectus quoque, similis tertio, sed cuius superficies aequalis sit dimidio superficiei secundi. In huius enim quarti cylindri superficie cylindrica producta quantum satis, jnteruallo autem lateris eiusdem quarti delineabitur portio quaesita. Demonstratio longa est et difficilior.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.169\">Quartus autem ille cylindrus fic invenietur, Inter AC et CD media proportionalis esto F, jtem inter CE et CD media proportionalis esto G, et vt G ad CD ita fiat F ad H, et vt G ad CE ita fiat F ad I. Vt ergo G media proportionalis est inter CE, CD, sic F media est inter H et I, eritque proportio eadem. Quare\ncylindrus rectus, cuius H erit altitudo, I diameter basis, erit is qui quaeritur, nec difficilis est demonstratio.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.624\">N'estoit que ie desire que vous ne perdiez pas l'occasion de pouuoir lire ce Liure nouueau latin du vuide, que vient de faire le Recteur du College des Jesuites d'icy, qu'il enuoye a Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>, et qu'il receura s'il vous plaist de vostre part apres que vous l'aurez lu, et dont vous me donnerez s'il vous plaist vostre jugement, dont ie fais tres grand estat, si desia ie n'eusse desir\u00e9 que vous faisiez cette lecture, ie vous eusse encore enuoye quelques autres propositions, mais ce sera pour quelqu' autre voyage, Je vous prie cependant tousiours de me tenir en bonnes graces de Mr. vostre pere et de me croire</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p13\" r=\"1.438\">vostre treshumble seruiteur M. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne. M.</span></p>\n<p lang=\"?\" n=\"p14\" r=\"1.000\">ce 2 May 1648.</p>\n</div>\n<p lang=\"fr\" n=\"p15\" r=\"1.558\">J'oubliois de vous entretenir de nostre vuide et particulierement sur ce que vous m'auez escrit de la vessie qui s'enfle dans le vuide, vous croyez comme nous que c'est quelque particule d'air qui estant demeur\u00e9 dedans s'enfle et se rarifie, mais la rarefaction n'estant pas intelligible comme vous scauez que Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> l'a abandon\u00e9e \u00e0 cause de cela, contre quoy pouuez vous encore tenir cette rarefaction.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.391\">Et mesme sa qualit\u00e9 subtile n'est pas capable de faire cet enflement, car elle pasle partout aussi aysement que l'eau par vn filet de pescheur, et partant elle passeroit \u00e0 trauers la vessie sans l'enfler.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.428\">Vous voyez donc l'affaire jnsoluble, si la clart\u00e9 de vostre esprit n'y remedie.</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.337\">Nous auons aussi trouu\u00e9 qu'vn doigt d'air pur dans le vuide ferait baisser le vif argent d'un doigt, au lieu qu'un doigt d'eau mis dans le mesme vuide ne le ferait baisser que de 1/14 de doigt.</p>\n<p lang=\"fr\" n=\"p19\" r=\"1.346\">Je vous prie sur tout qu'\u00e0 l'essay du Canon, on obserue bien le temps de la port\u00e9e horizontale, et sa longueur, et celle de 45 degrez d'eleuation auec le temps.</p>\n<p lang=\"fr\" n=\"p20\" r=\"1.061\">Par exemple en quel temps le boulet ira de A en C.</p>\n<p lang=\"fr\" n=\"p21\" r=\"1.466\">BD est la terre ou l'orizon, BA l'eleuation du canon, qu'il faudra marquer, soit de 5, 6 ou plus de pieds, il faudra auoir vne corde ou chaine pour mesurer BC assez justement et tout de mesme la port\u00e9e de 45 degrez. Je ne vous dis point les\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill61.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill61.gif\"/></div>\nprecautions necessaires tant parce qu'il y a long temps que i'en ay escrit \u00e0 Mr. vostre pere, que par ce que ie scay qu'estant si excellent geometre, vous n'y obmetterez [?] rien.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p22\" r=\"1.480\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Huygens</span> fils de Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span>, Conseiller et Secretaire de Monsieur le Prince d'Orange\n<br/>A la Haye.</p>\n</div>\n"
+}

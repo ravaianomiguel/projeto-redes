@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "discursus",
+            "alteram",
+            "numquid",
+            "secundo",
+            "videris",
+            "partem",
+            "plus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-06-09 (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5649"
+            },
+            {
+                "score": "84%",
+                "title": "1646-03-09 (Goes, Willem - Huygens, Constantijn)",
+                "id": "huyg001/4288"
+            },
+            {
+                "score": "84%",
+                "title": "1635-08-01 (Groot, Hugo de - Thou, Fran\u00e7ois Auguste de)",
+                "id": "groo001/2208"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "84%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "84%",
+                "title": "1639-01~ (Gronovius, Johannes Fredericus - Groot, Hugo de)",
+                "id": "groo001/3939A"
+            },
+            {
+                "score": "84%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "84%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "84%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-06-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Graswinckel, Dirck (1601-1666)",
+        "pid": "huyg001/5649",
+        "language": "Latin"
+    },
+    "pid": "huyg001/5649",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.322\">..... \u2018Defunctus eo quod susceperam, alteram oggero molestiam, sed mortalibus, qui nostri agunt commatis, nec infrequentem, nec odiosam. Commentatus est in <span class=\"rpername\" title=\"Plutarchus (46-120)\">Plutarchi</span> Brutum <span class=\"upername\">Franciscus de Quevedo Villegas</span>; commentarium non produxit nisi ad Augusti cum <span class=\"upername\">Lepido</span> et <span class=\"upername\">Antonio</span> triumviratum. Ideoque titulus non nisi primam partem signans, ulteriores commentarios spondere videtur, utique hactenus sperare nos jubet. Editus est Mantuae Carpetanorum, anno 1645, idque secundo. Alteram partem hactenus videre non contigit. Nusquam illam adhuc nancisci potui. Scriptum est cordatum, nervosum, legi dignissimum. Feci ex Hispanico Latine ut loqueretur, nec facti piget, ac - <span class=\"i\">nisi quid tu</span>, <span class=\"i\">docte Trebati</span>, <span class=\"i\">dissentis</span> - lucem si videat, proderit. Per me non stabit. Rogans ergo primum - de quo nullus dubito; quid enim est quod incomparabilis <span class=\"upername\"><span class=\"corr\">Hugeni</span></span> curiositatem, diligentiam fugiat? - numquid videris? Secundo, numquid videris alteram partem? Quod si sic, habes hunc hominem un\u00e2 liter\u00e2 plus quam medicum, et audaciam apud te habere ausim pro muro. Si non, altera duo restant: I. Censeasne ulterius mihi procedendum\nquam quousque se illius ad <span class=\"rpername\" title=\"Plutarchus (46-120)\">Plutarchum</span> discursus exporriguntur? Habet alia pulchra hactenus inaudita, aut audita paucissimis, concernentia <span class=\"upername\">Ferdinandi Regis</span> et magnum Gonsalvum stabuli comitem etc. designata; politicos etiamnum aliquot discursus, qui seorsim haberi possint, ni totus fallor. Alterum est, possisne ad summum duas horas male perdere, perditas impendere tuo <span class=\"rpername\" title=\"Graswinckel, Dirck (1601-1666)\">Graswinckelio</span>, quem certe statuere potes, tibi soli plus quam ulli mortalium deferre. Nisi grave est, fac sciam. Unum non addam; agi de vita, moribus, gestis Romanorum ultimi M. <span class=\"upername\">Bruti</span>, de quo nondum ex ephebis egresso <span class=\"upername\">Caesar</span>, puerum illum quod cuperet, vehementer cupere. Aliquid mihi ex illo adhaesisse imaginare, et si qua idem cum Caesare judicas, etiam hic Caesarem, qui Bruto nihil unquam negare sustinuit, imitare.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Pervigilio Pentecostali 1660.</p>\n</div>\n</div>\n"
+}

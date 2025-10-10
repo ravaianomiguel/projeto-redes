@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "cercle",
+            "approximation",
+            "terminaison",
+            "gregory",
+            "chiffres",
+            "analytique",
+            "quantitez",
+            "polygones",
+            "proposition",
+            "arc",
+            "moyennes",
+            "polygone",
+            "approchante",
+            "supplement",
+            "tiers",
+            "hyperbole",
+            "quadrature",
+            "circonference",
+            "secteur",
+            "excedant"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "84%",
+                "title": "1674-11-07 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/1999"
+            },
+            {
+                "score": "80%",
+                "title": "1669-03 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1722"
+            },
+            {
+                "score": "80%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "80%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "79%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "79%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "79%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            },
+            {
+                "score": "79%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "78%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-11-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Gallois, Jean (1632-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1669",
+        "language": "French"
+    },
+    "pid": "huyg003/1669",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.393\">La recherche de la Quadrature du Cercle a fait trouver tant de belles choses aux Geometres, qu'afin qu'ils ne soient pas privez d'un exercice si utile, je suis d'avis de defendre contre Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> la possibilit\u00e8 d'y re\u00fcssir: Et je n'aurois pas attendu si long temps \u00e0 donner cette replique, si \u00e0 l'occasion de nostre dispute je ne m'estois laiss\u00e8 aller \u00e0 un examen tres exact de ce qui regarde la mesure\napprochante du Cercle et de l'Hyperbole; en quoy j'ay est\u00e8 interrompu plusieurs fois par d'autres occupations.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.359\">Je dis donc premierement, pour ce qui regarde l'impossibilit\u00e8 analytique de la Quadrature de ces Figures, que tant s'en faut, mesme apres le supplement que Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> a donn\u00e8 \u00e0 ses demonstrations, que cette impossibilit\u00e8 soit bien prouv\u00e9e; qu'il demeure encore incertain si le Cercle et le Quarr\u00e8 de son diametre ne sont pas commensurables, c'est \u00e0 dire \u00e0 raison de nombre \u00e0 nombre; et de mesme en ce qui est d'une portion determin\u00e9e de l'Hyperbole, et de sa figure rectiligne inscrite.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.314\">Et pour le faire voir, il suffit de remarquer que sa Proposition XI et son supplement ne prouvent rien lors qu'on determine les quantitez <span class=\"i\">a</span> et <span class=\"i\">b</span> dans sa progression convergente par des nombres rationels ou sourds; parce qu'alors la terminaison pourra aussi estre quelque nombre semblable, sans qu'on puisse demontrer le contraire par cette Proposition, d'autant qu'on ne pourra dire de quelle fa\u00e7on la terminaison est compos\u00e9e des premiers & des seconds termes. Par exemple, si <span class=\"i\">a</span> est 1; et <span class=\"i\">b</span>, 2; comment prouvera t on par sa Proposition XI que la terminaison n'est pas 3/7? Pour conclure donc que la raison du Cercle au Quarr\u00e8 de son diametre n'est pas analytique, il falloit demontrer non seulement que le Secteur de Cercle n'est pas analytique indefinit\u00e8 \u00e0 sa figure inscrite, quoyque cette demonstration ne laisse pas d'avoir sa beaut\u00e8; mais que cela est vray aussi <span class=\"i\">in omni casu definito</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.422\">Je dis de plus, que les quantitez <span class=\"i\">a</span> et <span class=\"i\">b</span> demeurant indetermin\u00e9es, la terminaison se reduira peut-estre \u00e0 quelque equation de celles dont on ne peut pas donner la racine; sans que le contraire se puisse prouver par sa Proposition XI ny par son supplement: Et neantmoins si cette terminaison estoit reduite \u00e0 quelque equation de cette nature, je croirois que la Quadrature seroit trouv\u00e9e geometriquement; et le Probleme se pourroit resoudre par l'intersection de quelques lignes courbes qu'on re\u00e7oit en Geometrie.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.513\">Je n'insisteray pas sur les autres objections que j'ay propos\u00e9es. Je diray seulement que comme elles n'ont plus de lieu apres les corrections que Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> a faites; aussi elles estoient bien fond\u00e9es auparavant, parce qu'ayant omis la division si necessaire par <span class=\"i\">a - b</span> en tant d'endroits de sa Proposition VII on pouvoit presumer qu'il ne scavoit pas qu'elle fust possible, et que par consequent il avoit cru qu'il estoit necessaire d'admettre des quantitez indefinies dans la composition dont il s'agit.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.446\">Je passe donc \u00e0 la comparaison de nos methodes pour la dimension approchante du cercle. Il est certain que ses premieres approximations fond\u00e9es sur sa Proposition XX et XXI sont les mesmes que j'avois donn\u00e9es dans mon Trait\u00e8 <span class=\"i\">de Circuli magnitudine</span>, o\u00f9 j'ay demontr\u00e8 ces mesmes Theoremes, s\u00e7avoir que si le Polygone inscrit au cercle, est <span class=\"i\">a</span>; et le Polygone circonscrit semblable, <span class=\"i\">d</span>; le contenu du cercle est moindre que \u2153 <span class=\"i\">a</span> + \u2154 <span class=\"i\">d</span> mais plus grand que 4/3 <span class=\"i\">c</span> - \u2153 <span class=\"i\">a</span>, posant <span class=\"i\">c</span> pour un Polygone inscrit de deux fois autant de costez que <span class=\"i\">a</span> ou <span class=\"i\">d</span>. Ce que je dis icy, et ce que je diray encore cy-apres du cercle, se doit entendre de mesme du secteur de cercle.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.420\">Outre cette approximation, Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> en propose une autre \u00e0 la fin de sa Proposition XXV, qu'il dit estre admirable, mais dont il avo\u00fce qu'il ne s\u00e7ait pas la demonstration. C'est qu'entre les deux termes que je viens de mettre \u2153 <span class=\"i\">a</span> + \u2154 <span class=\"i\">d</span>, et 4/3 <span class=\"i\">c</span> - \u2153 <span class=\"i\">a</span> ayant trouv\u00e8 quatre quantitez moyennes en proportion Arithmetique, il dit que la plus grande de ces quantitez approche si pres de la grandeur du cercle, que si les nombres qui designent les Polygones semblables <span class=\"i\">a</span> et <span class=\"i\">d</span>, ont le premier tiers de leurs chiffres semblable l'un \u00e0 l'autre, il n'y aura pas une unit\u00e8 \u00e0 dire \u00e0 la veritable mesure.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.480\">Mais je trouve que cette approximation n'est pas vraye dans le cercle, quoy qu'elle le soit dans l'Hyperbole; et que comme dans celle-cy il prend la plus grande des quatre moyennes Arithmetiques, il faut prendre la plus petite pour l'approximation du cercle.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.472\">Ainsi la moindre des quatre moyennes entre les termes susdits de la premiere approximation, sera 16 <span class=\"i\">c</span> + 2 <span class=\"i\">d</span> - 3 <span class=\"i\">a</span> / 15 comme il est ais\u00e8 de veoir par le calcul; et je puis prouver non seulement par experience, mais encore par la demonstration que les Polygones <span class=\"i\">a</span> et <span class=\"i\">d</span> s'accordant jusqu'au tiers de leurs chiffres, ce dernier terme ne peut differer au plus de la veritable grandeur du cercle, que dans les deux derniers chiffres; et que le plus souvent il doit avoir tous les mesmes et au del\u00e0; qu'il excede pourtant le cercle; et qu'au contraire la plus grande des quatre moyennes dont se sert Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> dans l'Hyperbole, est deficiente.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.435\">J'ay trouv\u00e8 de plus, que cette approximation pour le cercle n'est pas encore si precise que celle qui est dans mon Trait\u00e8 <span class=\"i\">de Circuli magnitudine</span>, suivant laquelle lors qu'<span class=\"i\">a</span>, <span class=\"i\">c</span> et <span class=\"i\">d</span> signifient les mesmes Polygones que dessus, le terme excedant le contenu du cercle est <span class=\"i\">a</span> + 10 <span class=\"i\">cc</span> - 10 <span class=\"i\">aa</span> / 6 <span class=\"i\">c</span> + 2 <span class=\"i\">a</span>. Et la demonstration n'en est pas difficile: parce que si l'on vouloit dire que ce terme n'est pas moindre, ny par consequent plus precis que le precedent 16 <span class=\"i\">c</span> + 2 <span class=\"i\">d</span> - 3<span class=\"i\">a</span> / 15, il s'en suivroit que le cube\nde <span class=\"i\">c - a</span> ne seroit pas plus grand que rien, et <span class=\"i\">c</span> pas plus grand que <span class=\"i\">a</span>, contre ce qui est suppos\u00e8, comme il est ais\u00e8 de voir par le calcul analytique en prenant garde que <span class=\"i\">d</span> est esgal \u00e0 <span class=\"i\">a</span> / <span class=\"i\">cc</span>.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.403\">On peut aussi prendre <span class=\"i\">a</span> et <span class=\"i\">c</span> pour les circonferences des Polygones inscrits dont l'un a la moiti\u00e8 autant de costez que l'autre. Et alors le terme <span class=\"i\">a</span> + 10 <span class=\"i\">cc</span> - 10 <span class=\"i\">aa</span> / 6 <span class=\"i\">c</span> + 9 <span class=\"i\">a</span> est la longueur de la circonference du cercle ou de l'arc du Secteur, l'excedant de si peu, que si le tiers des chiffres en <span class=\"i\">a</span> et <span class=\"i\">c</span> est le mesme, il ne peut jamais estre different de la veritable longueur que dans le dernier chiffre, et le plus souvent il la doit suivre encore dans quatre ou cinq chiffres outre le nombre de ceux qui composent <span class=\"i\">a</span> ou <span class=\"i\">c</span>.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.453\">Mais afin que ceux qui n'entrent pas dans toutes ces speculations, ne laissent pas de tirer quelque profit de nostre dispute; j'ajouteray icy une construction Geometrique tir\u00e9e de cette derniere approximation, pour trouver la longueur d'un arc de cercle donn\u00e8, aussi pres que l'on peut souhaiter pour l'usage.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.257\">Soit l'arc de cercle, qui n'excede point la demi-circonference, ABC, dont la soutendante soit AC; et l'un et l'autre soit divis\u00e8 en deux parties esgales par la ligne BD.</p>\n<p n=\"p14\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill60.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill60.gif\"/></div></p>\n<p lang=\"fr\" n=\"p15\" r=\"1.262\">Ayant tir\u00e8 la soustendante AB, il faut en prendte le \u2154, et les mettre depuis A jusqu'en E dans la ligne CA prolong\u00e9e. Puis ayant diminu\u00e8 la ligne DE de sa dixiesme partie EF, il faut mesner FB, et enfin BG, qui luy soit perpendiculaire: et l'on aura la ligne AG esgale \u00e0 l'arc AB; ou sa double, \u00e0 l'arc ABC, qui excedera de si peu, que lors mesme que cet arc sera esgal \u00e0 la demy-circonference du cercle, il n'y aura pas \u00e0 dire 1/1400 de sa longueur; mais s'il n'est que d'un tiers de la circonference, il n'y aura pas 1/13000 de difference; et s'il n'est que d'un quart, il ne s'en faudra pas 1/90000 de sa longueur.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.535\">Je pourrois ajouster une approximation et une construction toute semblable pour la quadrature de l'Hyperbole, un peu plus approchante de la veritable, que la moyenne Arithmetique de Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> dont j'ay parl\u00e8 cydessus: mais je craindrois de trop estendre cet escrit; et je suis persuad\u00e8 d'ailleurs qu'apres ce que\nMonsieur <span class=\"rpername\" title=\"Mercator, Nikolaus (1620-1687)\">Mercator</span> a depuis peu heureusement trouv\u00e8 touchant cette quadrature, et la reforme que Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> y a faite, ce que nous avons jusqu'icy trouv\u00e8 sur ce sujet, n'est plus gueres considerable.</p>\n</div>\n"
+}

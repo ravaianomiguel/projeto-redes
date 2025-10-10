@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "observatien",
+            "schrijvens",
+            "engelant",
+            "waar"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "88%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "88%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "88%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "87%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "86%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "86%",
+                "title": "1676-10-30 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0027"
+            },
+            {
+                "score": "86%",
+                "title": "1698-12-17 (Leeuwenhoek, Antoni van - Zoelen, Harmen van)",
+                "id": "leeu027/0196"
+            },
+            {
+                "score": "86%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0049"
+            },
+            {
+                "score": "86%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "4-108"
+        },
+        "date": "1683-09-02",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Heinsius, Antoni (1641-1720)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0074",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0074",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Dese 2<span class=\"sup\">e</span> 7mb<span class=\"sup\">r</span> 83. in Delft.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Sijn Ex<span class=\"sup\">e</span></p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.301\">Jk wil niet twijfelen of sijn Ex<span class=\"sup\">e</span> sal de mijne vanden 22<span class=\"sup\">e</span> Julij, met de copie van mijne observatien en stellingen (die ik aen de Co: Soc: heb gesonden) wel ontfangen hebben, en alsoo ik geen schrijvens uijt Engelant en bekome hoe dat mijne observatien en gedagten, aldaar werden op genomen; en sedert eenige jaren niet gerust en ben geweest, of sijn Ex<span class=\"sup\">e</span> oordeel heeft moeten gaan over mijne observatien en consideratien, soo heb ik te meer verlangt, omme te verstaan hoe deselve Sijn Ex<span class=\"sup\">e</span> bevallen. Sedert het afgaan van mijne verhaalde observatien, heb ik weder twee saaken ontdekt, waar van ik niet en twijffel, of de werelt sal met verwondering toe hooren, als ik deselve bekent kome te make waar mede ik gereet ben, en verwagt alleen maar schrijvens uijt Engelant. Jk sal onder des blijven</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p4\" r=\"1.124\">Sijn Ex<span class=\"sup\">e</span>\n<br/>Seer onderdanigen Dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.212\">Omme\n<br/>Sijn Ex<span class=\"sup\">e</span> M<span class=\"sup\">r</span>\n<br/><span class=\"rpername\" title=\"Heinsius, Antoni (1641-1720)\">Antonj Heinsius</span>.\n<br/>Parijs.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.077\">[Ms.\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhouck</span> Delft\n<br/>2 Sept. 1683\n<br/>R. 19 dito]</p>\n</div>\n"
+}

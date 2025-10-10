@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "beuning",
+            "heinsius",
+            "paquet"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-08-12 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1596"
+            },
+            {
+                "score": "80%",
+                "title": "1664-08-06 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1249"
+            },
+            {
+                "score": "77%",
+                "title": "1656-04-08 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0278"
+            },
+            {
+                "score": "77%",
+                "title": "1660-11-04 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0800"
+            },
+            {
+                "score": "77%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-22 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0911"
+            },
+            {
+                "score": "76%",
+                "title": "1665-06-12 (Holles, Denzil - Huygens, Christiaan)",
+                "id": "huyg003/1418"
+            },
+            {
+                "score": "76%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "76%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "76%",
+                "title": "1667-04-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/1586"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-08-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/1596",
+        "language": "French"
+    },
+    "pid": "huyg003/1596",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.129\">Vendredy matin.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.525\">bien que j'espere d'auoir l'honneur de vous voir sur le Midy ch\u00e9s Monseigneur l'<span class=\"upername\">Euesque de Laon</span> je n'ay pas voulu attendre jusques la \u00e0 vous prier de vouloir mettre dans vostre paquet d'aujourdhuy la Response que je fais a Monsieur <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsius</span>, et que je vous enuoye. Si par hazard vous n'escriui\u00e9s point oblig\u00e9s moy de lenuoyer a Monsieur lAmbassadeur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">Beuning</span> de vostre part car je ne suis pas encore asses hardy pour la luy enuoyer de la mienne, afin qu'il luy plaise de la faire aller sous son enueloppe. I'accompagne cette lettre dvn autre grand paquet que ma adress\u00e9 Monsieur <span class=\"upername\">de la Mare</span> Conseiller au Parlement de Dijon pour nostre cher Monsieur <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsius</span>, o\u00f9 est renferme vn liure d'ouide quil luy auoit demand\u00e9. Vous aur\u00e9s la bont\u00e9 de le luy faire tenir par quelque seure occasion sil sen presente et\nnon par la poste et si vous n'en au\u00e9s point vous le pourres remettre entre les mains de Monsieur l'Ambassadeur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">Beuning</span> qui ne manquera pas doccasion pour cela et qui sera bien aise de faire cette faueur a son Amy et au nostre. Ie suis sans reserue</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n"
+}

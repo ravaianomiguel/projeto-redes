@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7018"
+            },
+            {
+                "score": "81%",
+                "title": "1644-11-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7148"
+            },
+            {
+                "score": "80%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "80%",
+                "title": "1640-05-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4640"
+            },
+            {
+                "score": "80%",
+                "title": "1641-04-06 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5130"
+            },
+            {
+                "score": "80%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "80%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "80%",
+                "title": "1640-08-18 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4787"
+            },
+            {
+                "score": "80%",
+                "title": "1644-12-31 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7222"
+            },
+            {
+                "score": "80%",
+                "title": "1642-06-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5739"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cramoisiacus",
+            "domino",
+            "vossio",
+            "editionem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7018",
+        "extra": {},
+        "date": "1644-08-27",
+        "language": "Latin"
+    },
+    "pid": "groo001/7018",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.336\">Misit <span class=\"rpername\" title=\"Cramoisy, S\u00e9bastien (1585-1669)\">Cramoisiacus</span> exempla Annotationum ad Vetus Testamentum in Hollandiam me non praemonito. Alioqui misissem in eodem fasce ad amicos. Nunc proficiscente\nhinc domino <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Isaaco Vossio</span> sarcinas eius duobus, non amplius exemplis ausus sum onerare. Ea compingi facies mea impensa. Retinebis unum tibi, alterum dabis domino <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossio</span> patri. Ubi alia se obtulerit commoditas, mittam et domino <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardo</span>.\nUbi sua vendiderit <span class=\"rpername\" title=\"Cramoisy, S\u00e9bastien (1585-1669)\">Cramoisiacus</span>, quod brevi futurum spero, si quis novam velit editionem adornare, potero et mittere exemplum asscripti[s] in margine versionibus Graecorum et Hebraeorum; paratum enim id habeo.\nTibi nostrorum librorum qui apud vos sunt editionem commendo, Anthologiae maxime.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.272\">Vale quam optime cum uxore et liberis,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, 27 Augusti 1644.</p>\n</div>\n</div>\n"
+}

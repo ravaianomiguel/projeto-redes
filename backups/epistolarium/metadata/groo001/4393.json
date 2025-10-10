@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-11-19 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4393"
+            },
+            {
+                "score": "92%",
+                "title": "1638-06-05 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3618"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-17 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4930"
+            },
+            {
+                "score": "92%",
+                "title": "1639-10-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4337"
+            },
+            {
+                "score": "91%",
+                "title": "1638-07-16 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3677"
+            },
+            {
+                "score": "91%",
+                "title": "1638-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3550"
+            },
+            {
+                "score": "91%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "91%",
+                "title": "1637-10-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3309"
+            },
+            {
+                "score": "90%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "90%",
+                "title": "1638-08-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3714"
+            },
+            {
+                "score": "90%",
+                "title": "1639-04-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4058"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "majestatis",
+            "voluntatem",
+            "vinariensi",
+            "vitam",
+            "vinariensis",
+            "rex",
+            "negotium",
+            "suam",
+            "regi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[V\u00e4ster\u00e5s (se)]",
+        "pid": "groo001/4393",
+        "extra": {},
+        "date": "1639-11-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/4393",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac potentissima regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.195\">Regi ab itinere reverso et literas augustae Majestatis tuae binas in Augusto mense scriptas tradidi et negotium utrumque comprehensum iis literis sedulo commendavi.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.422\">Et de exercitu quidem <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">ducis Vinariensis</span> non multum mihi laborandum fuit. Curat enim eum rex ut suum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.362\">De negotio D. <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescalli Hornii</span> rex prolixam voluntatem testatus cum concilio suo se acturum dixit. Praevideo difficultates, tum quia D. <span class=\"rpername\" title=\"Pas, Manass\u00e8s de (1590-1640)\">Feuquerius</span> adhuc in hostium est potestate, tum quia exercitus <span class=\"upername\">Vinariensis</span> per <span class=\"rpername\" title=\"Werth, Johann von (1591-1652)\">Johannem Waertium</span> et <span class=\"rpername\" title=\"Enkefort, Adriaen von (1603-1663)\">Enckefortium</span> libertatem <span class=\"rpername\" title=\"Taupadel, Georg Christoph von (1600-1647)\">Tubadelii</span> obtineri posse sperat et in id enititur. Ego regi ostendi captivos istos duos a <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duce Vinariensi</span>, qui eos ceperat, in id fuisse destinatos, ut <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescallo Hornio</span> eorum commutatione redderetur libertas. Credidisse ducem plurimum id ad suam pertinere gloriam; itaque hanc suam voluntatem significasse Majestati tuae, scripsisse eundem ac misisse ad regem saepius ad eam rem promovendam; in hac ipsa voluntate finisse eum dignissimam aeternis laudibus vitam. Non desistam apud ministros regis urgere hoc negotium.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.414\">Mitto et literas eorum, qui exercitui <span class=\"upername\">Vinariensi</span> praesunt; unde intelligat Majestas tua, quantum sibi jus in exercitum ipsum et in ejus tractus urbes rex sibi acquisiverit.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.172\">Deus, serenissima ac potentissima regina, domina clementissima, Majestatis tuae vitam, valetudinem ac res perpetuo prosperet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.278\">Augustae Majestatis tuae subditus obedientissimus ac submississimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, 9/19 Novembris 1639.</p>\n</div>\n</div>\n"
+}

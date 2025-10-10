@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11/1644-02 (Mersenne, Marin - Descartes, Ren\u00e9)",
+                "id": "desc004/6420"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "84%",
+                "title": "1612-01-11 (Groot, Hugo de - Walaeus, Antonius)",
+                "id": "groo001/0221"
+            },
+            {
+                "score": "84%",
+                "title": "1665-10-22 (Oldenburg, Henry - Spinoza, Baruch)",
+                "id": "huyg003/1483"
+            },
+            {
+                "score": "84%",
+                "title": "1623-11-07 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0858"
+            },
+            {
+                "score": "84%",
+                "title": "1635-10-13 (Groot, Hugo de - Cappel, Louis)",
+                "id": "groo001/2313"
+            },
+            {
+                "score": "84%",
+                "title": "1612-07-14 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0244"
+            },
+            {
+                "score": "84%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            },
+            {
+                "score": "84%",
+                "title": "1683 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/LXXIII"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lumine",
+            "illam",
+            "omnium",
+            "nomine"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "desc004/6420",
+        "extra": {
+            "alt_id": [
+                "AM6-089-420",
+                "AT334",
+                "EJB463"
+            ]
+        },
+        "date": "1643-11/1644-02",
+        "language": "Latin"
+    },
+    "pid": "desc004/6420",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.216\">Clarissimo nobilissimoque viro <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Renato Des Cartes</span>,\n<br/>Perronii Toparchae\n<br/>F. M. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersennus</span> \u03b5\u1f50 \u03c0\u03c1\u03ac\u03c4\u03c4\u03b5\u03b9\u03bd.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.279\">Cum plurimi synopsim nostram ad editionem revocari\ndesiderarint, Vir Nobilissime, partem illam subtiliorem, de\nConicis agentem, librisque doctissimis Clarissimi Viri Claudii\nMydorgii adauctam, Tuo nomine illustratam patiaris, obsecro, in lucem prodire, cum nullus sit cui justius quam Tibi\nnuncupari debeat, qui novas sectiones adinvenisti, Tuaque\nGeometria, utcunque brevi, scientiarum orbem adeo pro<span class=\"pageBreak\"/>movisti, ut hinc illam coeperis, ubi veteres desiisse videbantur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.102\">Quid vero commemorem Hyperbolas, Ellipsesque, quibus\njam possimus Tuo lumine non minus quam pila ludere,\nlucisque radios, quocumque libuerit, torquere, deducere\natque reducere: ut nunc habeatn qui magnum aliquid in\nmechanicis cum <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Keplero</span> praesagiebant, si vera Refractionum\nlex doceretur, quo plurimum gaudeant, Tibique imprimis\ngratulentur?</p>\n<p lang=\"la\" n=\"p4\" r=\"1.571\">Quibus omnibus cum audiam Te Physicam illam ab\neruditis viris adeo exoptatam propediem editurum, quae\nlonge perfectius cum nostrae fidei mysteriis, Theologicisque\ndogmatibus, quam Peripatetica conveniat, omnium Catholicorum nomine, Tibi maximas quas possum gratias hobeo,\nqui non solum Philosophicis, sed etiam Theologiae veritatibus\ntam foeliciter patrocinaris.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p5\" r=\"1.252\">Perge, Vir incomparabilis, ad Dei gloriam et bonorum\nomnium utilitatem, qui mecum venerantur Deum Opt. Max.,\nsua ut luce divina menti Tuae magis magisque affulgeat,\ndonec lumen illud aeternum et immensum, quo duce laboras,\ntandem in lumine Gloriae Beatissimus contempleris.</p>\n</div>\n"
+}

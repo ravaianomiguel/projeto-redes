@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "parabole",
+            "rectangle",
+            "hyperbole",
+            "cercle",
+            "rencontre",
+            "demontr\u00e8",
+            "ellipse",
+            "antiparalleles",
+            "rencontres",
+            "rencontrera",
+            "touchantes",
+            "evidente",
+            "axe",
+            "communs",
+            "sections",
+            "paralleles",
+            "egaux",
+            "egales",
+            "necessairement",
+            "point"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "79%",
+                "title": "1638-04 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/2153"
+            },
+            {
+                "score": "77%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "75%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "74%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "74%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            },
+            {
+                "score": "73%",
+                "title": "1693-09-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2825"
+            },
+            {
+                "score": "73%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            },
+            {
+                "score": "73%",
+                "title": "1661-12 (Fermat, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0949"
+            },
+            {
+                "score": "73%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680",
+        "extraFields": [],
+        "appendixOf": "huyg003/2220",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hire, Philippe de la (1640-1718)",
+        "pid": "huyg003/2222",
+        "language": "French"
+    },
+    "pid": "huyg003/2222",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.165\">Demonstration de Monsieur <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">De La Hire</span>.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill73.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill73.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.344\">Par les 3 points <span class=\"math\">F</span>, <span class=\"math\">A</span>, <span class=\"math\">B</span>, qui sont communs a l'hyperbole et \u00e0 la parabole soit descrit le cercle <span class=\"math\">FMAB</span>, qui rencontrera la <span class=\"i\">parabole</span> au mesme point <span class=\"math\">E</span> ou elle rencontre <span class=\"i\">l</span>'<span class=\"i\">hyperbole</span> ou bien qui la rencontrera en quelque autre point <span class=\"i\">e</span>.\nS'il la rencontre au point <span class=\"math\">E</span>, la propos. est evidente <span class=\"i\">par ce qui a est\u00e8 demontr\u00e8</span> des rencontres de la parabole et du cercle: mais s'il la rencontre en quelqu'autre point <span class=\"i\">e</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.472\">Ayant men\u00e8 <span class=\"math\">AB</span>, <span class=\"math\">Fe</span>, qui se rencontrent en quelque point <span class=\"math\">P</span>, ces lignes seront antiparalleles \u00e0 l'axe de la parabole, par ce qui a est\u00e8 demontr\u00e8 des rencontres de\nla parabole et du cercle. Mais puisque l'axe de la parabole est parallele \u00e0 l'un de ceux de l'hyperbole ou de l'ellipse ces mesmes lignes seront antiparalleles a l'axe de l'hyperbole.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.538\">C'est pourquoy si l'on mene deux touchantes \u00e0 l'Ellipse a une hyperbole <span class=\"i\">ou aux sections opposees</span>, qui soient paralleles a ces deux lignes <span class=\"math\">AB</span>, <span class=\"math\">FE</span>, elles se rencontreront necessairement sur l'un des axes, puis qu'elles font des angles egaux avec luy, c'est pourquoy elles seront egales et leurs quarrez egaux entre eux.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.359\">Mais a cause du cercle le rectangle <span class=\"math\">AP</span>, <span class=\"math\">PB</span>, est egal au rectangle <span class=\"math\">EP</span>, <span class=\"math\">Pe</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.455\">\nS'il est possible, que la ligne <span class=\"math\">Fe</span> rencontre l'hyperbole ou l'Ellipse en quelque autre point <span class=\"math\">E</span> que <span class=\"math\">F</span>: par la propriet\u00e9 des sections coniques le rectangle <span class=\"math\">AP</span>, <span class=\"math\">PB</span> sera au rectangle <span class=\"math\">EP</span>, <span class=\"math\">PF</span>, comme les quarrez des touchantes qui sont paralleles \u00e0 <span class=\"math\">AB</span> et \u00e0 <span class=\"math\">Fe</span>. les quelles sont egales comme il a est\u00e8 demontr\u00e8 cy dessus. donc le rectangle <span class=\"math\">AP</span>, <span class=\"math\">PB</span> sera egal au rectangle <span class=\"math\">EP</span>, <span class=\"math\">PF</span>, il seroit donc possible de descrire un cercle <span class=\"math\">ABFE</span> different du cercle <span class=\"math\">ABeF</span> ce qui est absurd, car ils auroient chacun les trois points <span class=\"math\">ABF</span> communs.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.381\">Il faut donc necessairement que le cercle <span class=\"math\">FMAB</span> rencontre l'Ellipse ou l'hyperbole au mesme point <span class=\"math\">E</span> ou la rencontre la parabole, et par les proprietez des rencontres de la parabole et du cercle la proposition est evidente.</p>\n</div>\n"
+}

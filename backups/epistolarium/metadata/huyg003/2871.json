@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "quadrature",
+            "transcendente",
+            "indice",
+            "bernoulli",
+            "tensions",
+            "evolution",
+            "elastique",
+            "rectification",
+            "transcendentes",
+            "dependent",
+            "theoremes",
+            "section",
+            "hyperbole",
+            "courbe",
+            "leipzig",
+            "construction",
+            "demandent",
+            "reussit",
+            "quadratures",
+            "sert"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-07-27 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2871"
+            },
+            {
+                "score": "85%",
+                "title": "1694-07-09 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2866"
+            },
+            {
+                "score": "85%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "85%",
+                "title": "1692-01-08 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2727"
+            },
+            {
+                "score": "85%",
+                "title": "1693-10-11 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2829"
+            },
+            {
+                "score": "85%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "84%",
+                "title": "1693-09-17 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2822"
+            },
+            {
+                "score": "84%",
+                "title": "1693-04-09 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2801"
+            },
+            {
+                "score": "84%",
+                "title": "1694-09-14 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2876"
+            },
+            {
+                "score": "84%",
+                "title": "1691-09-21 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2699"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-07-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hannover (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2871",
+        "language": "French"
+    },
+    "pid": "huyg003/2871",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.448\">Voicy un fragment des Actes de Leipzig du mois de juin, que vous ne serez peut estre point fach\u00e9 de voir de bonne heure. Et j'en souhaitte vostre jugement, aussi bien que sur les points de mes lettres precedentes. Comme je suis comme invit\u00e9 de dire quelque chose sur ce discours de Mons. le professeur <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">jacques Bernoulli</span> je ne scaurois me dispenser d'envoyer quelque chose au plustost \u00e0 Leipzig. Je croy qu'il est tousjours vray que les tensions sont proportionelles aux forces, mais qu'il ne faut pas tousjours prendre ses [sic] tensions dans le changement de la longitude du corps, puisqu'elles dependent plus tost des changemens du contenu solide; ainsi la figure d'une lame elastique ne me paroissant pas assez arrest\u00e9e, j'avois est\u00e9 d'autant moins port\u00e9 \u00e0 l'examiner. Les theoremes sur les cercles osculateurs (dont les centres sont dans vos courbes generatrices par evolution) que M. le professeur <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> considere comme des clefs, ne me paroissent point difficiles \u00e0 trouuer et sans aucune inspection de la figure, par le seul calcul des differences on en trouve, et des plus generaux; non seulement pour la grandeur du rayon de ce cercle, mais encor pour la position du centre car lors qu'on veut chercher la generatrice evolutive d'une ligne qui n'est donn\u00e9e que differentiellement, le calcul meme ordonne qu'on passe aux differentio-differentielles, et quand on n'auroit pas ces theoremes on les employe virtuellement et sans y penser. je remarque un peu d'emulation entre les deux freres, mais elle est louable et leur sert d'eguillon. Je n'entreray point dans l'examen des Elastiques et de leur propriet\u00e9s. Car je n'ose gueres m'enfoncer dans des nouueaux travaux qui demandent trop d'attachement, surtout quand la chose a est\u00e9 faite; car de pouuoir dire et nos hoc poteramus, ce n'est pas une raison suffisante pour moy qui dois menager mon temps. Je n'ay pu\nm'empescher de sourire un peu, quand il dit que pour me faire honneur, il veut appeller les courbes ou grandeurs ordinaires, Algebraiques. Car je ne voy pas quel honneur m'en revienne. Je voudrois plus tost qu'il n'appell\u00e2t pas les autres Mecaniques.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.458\">Il dit p. 271, que la maniere de resoudre la Catenaire par des points (qui ne demandent qu'une seule grandeur constante transcendente, la quelle donn\u00e9e, on n'a plus besoin des quadratures) est veritablement la plus parfaite qu'on puisse employer pour les transcendentes, mais, que le mal est qu'elle n'est pas universelle, et n'a lieu qu'a l'egard de celles qui dependent de la quadrature de l'Hyperbole, et ne pouuant estre employ\u00e9e \u00e0 son avis pour ce qui depend de la quadrature du cercle, ny pour des quadratures plus compos\u00e9es. Mais je ne suis pas en cela de son sentiment, car la meme maniere reussit aussi pour la quadrature du cercle; se servant de la section des angles, comme pour l'hyperbole on se sert de la section des raisons. Et il y a une infinit\u00e9 d'autres constructions semblables qui pourront servir pour d'autres lignes transcendentes.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.279\">Il donne aussi p. 271. 272. un indice qui doit servir pour connoistre si une quadrature se peut reduire a celle de l'Hyperbole, mais cet indice n'est point universel, et on peut donner une infinit\u00e9 d'instances, ou la reduction reussit, sans que cet indice ait lieu.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.569\">Il prend les series de pag. 274 pour nouuelles, mais Mons. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> et moy, nous les avons employ\u00e9es il y a long temps.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.411\">Enfin je viens \u00e0 la construction que M. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> donne de mon probleme de la ligne isochrone paracentrique, comme je l'appelle, ou le mobile pesant s'approche ou s'eloigne egalement d'un m\u00eame point. Cela m'oblige de reprendre mes vieilles meditations la dessus, que j'auois presque oubli\u00e9es ou perdues. Il a trouu\u00e9 cette solution par un heureux hazard. Je donneray cependant ma Methode qui\nparoistra peut estre plus analytique, et moins dependante d'un secours exterieur. Je l'avois reduite autresfois \u00e0 la quadrature d'une figure, dont l'abscisse estant <span class=\"i\">x</span>, l'ordonn\u00e9e est <span class=\"figure\"><img alt=\"[huyg003oeuv10fi287.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi287.gif\"/></span> Mais Mons. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> ayant tach\u00e9 avec raison de construire la courbe demand\u00e9e non pas tant par une quadrature, que par l'extension ou evolution d'une autre courbe, je l'ay aussi voulu faire \u00e0 son exemple. La difference qu'il y a entre nous la dessus est qu'il se sert de la rectification d'une courbe qui est elle m\u00eame deja transcendente, scauoir de son Elastique, et qu'ainsi sa construction est transcendente du second genre, au lieu que me je sers seulement de la rectification d'une courbe ordinaire dont je donne la construction par la Geometrie commune. Au reste je me rapporte \u00e0 mes precedentes, sur les quelles je vous supplie de repasser et de me donner les lumieres que j'y souhaitte \u00e0 l'egard de plusieurs points qui ont est\u00e9 touch\u00e9s entre nous. En vous souhaittant une parfaite sant\u00e9 je suis avec zele</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.483\">Monsieur\n<br/>Vostre treshumble et tres obeissant serviteur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Hanover ce 7/27 Juillet 1694.</p>\n</div>\n</div>\n"
+}

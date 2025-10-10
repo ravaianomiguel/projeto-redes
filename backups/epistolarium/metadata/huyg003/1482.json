@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-22 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1482"
+            },
+            {
+                "score": "79%",
+                "title": "1661-08-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0881"
+            },
+            {
+                "score": "78%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "77%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "77%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "76%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "76%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "76%",
+                "title": "1668-08-31 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1658"
+            },
+            {
+                "score": "76%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "76%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Habert de Montmort, Henri Louis (1600-1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1482",
+        "language": "French"
+    },
+    "pid": "huyg003/1482",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">22 Octobre.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.467\">qu'il n'a que faire d'envoier une lettre de change. que mon Pere maintient tousjours que le microscope <span class=\"rpername\" title=\"Monconys, Balthasar de (1611-1665)\">de Monconis</span> estoit tres excellent et ajust\u00e8 d'une facon\nplus commode que les autres. mais qu'en ayant desia fait present il n'est pas juste qu'il se mette en peine pour le ravoir. bont\u00e8 et generosit\u00e8 extraordinaire. veu ses vers tres beaux de la Tubereuse.</p>\n</div>\n"
+}

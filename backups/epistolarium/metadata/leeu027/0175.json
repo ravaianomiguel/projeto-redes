@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "illustris",
+            "litteras",
+            "nominibus",
+            "citius",
+            "datas",
+            "vir",
+            "iter",
+            "accepi",
+            "loco"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1696-09-07 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0175"
+            },
+            {
+                "score": "89%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "88%",
+                "title": "1696-08-28 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0173"
+            },
+            {
+                "score": "87%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "87%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "87%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "87%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "87%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "87%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "87%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "12-64"
+        },
+        "date": "1696-09-07",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Firenze (it)",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0175",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0175",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.049\">Illustrissimo, Doctissimo, Celeberrimoque Viro D<span class=\"sup\">o</span>. <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabechi</span> Serenissimi Magnae Etruriae Ducis Bibliothecae Praefecto <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonius a Leeuwenhoek</span> S: D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.330\">Litteras Tuas, Vir Illustris, ad me datas VIII. Idus Julias per Reverendum Patrem <span class=\"rpername\" title=\"Papenbroek, Dani\u00ebl (1628-1714)\">Danielem a Papenbroek</span>, mihique gratissimas, justo debitoque tempore accepi; quoniam vero tum paratus eram ad iter in aliam regionem, hoc in causa fuit, cur non citius Tibi ad eas responderim quam A: D: V Kalendarum Septembris.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.238\">Post illud tempus accepi humanissimas Tuas litteras, datas Ipsis Nonis Junii, quas Celeberrimus <span class=\"rpername\" title=\"Gronovius, Jacobus (1645-1716)\">Gronovius</span> per Urbem Nostram iter faciens, quum ipsi non vacaret domum meam adire, per alium ad me misit. Atque adeo quia hae tam sero mihi ad manus venerunt, non citius ad eas respondere potui.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.239\">In utraque hac epistola, Vir Illustris, tam honorificis me cumulas titulis, ac tantopere extollis cum libri mei dedicationem, Illustri Tuo Nomini factam, tum res eo contentas, ut non sine pudore horum meminerim ego, ne millesimam quidem meritus partem eorum, quae Tu de me meisque praedicare non dedignaris.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.240\">Satis superque sane mihi Gloriae acquisitum censeo, si viles mei labores aliquo inter Eruditos habeantur loco, et multo adhuc magis si digni videantur, quibus in Instructissima Bibliotheca Serenis simi Ducis, nec non Eminentissimi Principis Cardinalis, locus concedatur, quod factum esse ex litteris Tuis didici.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.277\">Interim supplex te oro, ut, si quas in posterum ad me dederis litteras, tantis nominibus titulisque me extollere supersedeas, nec aliter ad me scribas, quam ad civem mediocri ex loco natum, atque adeo in quem honorifici illi tituli minime quadrant; et hoc pacto multis me nominibus Tibi obstrinxeris.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.250\">Nunc temporis 13 aut 14 Epistolae, a me scriptae post finitam versionem ac impressionem praeteritarum, in Latinam vertuntur Linguam ac imprimuntur; has ego impressas Tibi mittere denuo non dubitabo. Vale, Vir Illustris, et me ama.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.517\">Dabam Delfis Batavorum\n<br/>VII. Idus Septembris 1696.</p>\n</div>\n</div>\n"
+}

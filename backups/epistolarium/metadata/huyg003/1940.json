@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "celsitudinem",
+            "experimentorum",
+            "celsitudini",
+            "conatus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-05-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1940"
+            },
+            {
+                "score": "83%",
+                "title": "1660-08-13 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/0769"
+            },
+            {
+                "score": "83%",
+                "title": "1638-02 (Gronovius, Johannes Fredericus - Groot, Hugo de)",
+                "id": "groo001/3442A"
+            },
+            {
+                "score": "83%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "82%",
+                "title": "1660-09-30 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/0783"
+            },
+            {
+                "score": "82%",
+                "title": "1635-10-28 (Cappel, Louis - Groot, Hugo de)",
+                "id": "groo001/2324"
+            },
+            {
+                "score": "82%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "82%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "82%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "82%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "82%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-05-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "recipient": "Medici, Leopoldo de (1617-1675)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1940",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1940",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.137\">Serenissimo Principi <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo de Hetruri\u00e2</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.023\">Serenissime Princeps</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.259\">Rogavi Illustrissimum D. <span class=\"upername\">de Gondy</span> ut cum primum commodum esset, mitteret ad Celsitudinem Tuam exemplum libri mei de Pendulorum motu, quem post diutinas moras, partim ab advers\u00e2 valetudine, partim alijs ex rebus ortas, absolvi denique et in lucem edidi. Hunc non tantum probari optem Celsitudini Tuae, sed et patrocinio ipsius maxime commendatum cupiam si quos forte iniquiores lectores illic terrarum experietur. Scio enim non deesse, qui ipsum quod trado Horologij\noscillatorij inventum nobis adscribi nolint, inter quos Experimentorum Academiae Florentiae scriptor ita ad <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galileum</span> filiumque ejus illud refert, nostrosque conatus dissimulat ut non obscure plagij crimen mihi objecisse videatur. Optassem sane Celsitudinem Tuam pro affectu illo quo pridem nos nostraque prosequi dignata est, intercessisse ut ne illud fieret, cum certe bonam fidem a me non abesse, inventumque horologii istius typis descriptum ad Celsitudinem Tuam me misisse constaret, priusquam ulla tentaminis Galileani fama vulgata esset. Nunc vero hoc saltem boni consulet spero, quod ijs quibus potui argumentis causam meam agere, suspicionemque adeo iniquam depellere conatus sum. Caeterum et de illo experimentorum libro rebus utilissimis, egregie subtiliterque excogitatis pleno et de eximijs Cl. <span class=\"upername\">Redij</span> opusculis maximas Tuae Celsitudini gratias ago, utque similibus benevolentiae suae testimonijs ubi occasio feret me beare pergat enixe rogatum cupio</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.138\">Serenissimae Celsitudinis Tuae Devotissimus <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae Parisiorum 22 Maii 1673.</p>\n</div>\n</div>\n"
+}

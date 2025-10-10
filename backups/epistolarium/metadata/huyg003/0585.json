@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0585"
+            },
+            {
+                "score": "78%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "76%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "76%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "75%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "75%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "74%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0584"
+            },
+            {
+                "score": "74%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "74%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            },
+            {
+                "score": "74%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "somme",
+            "represent\u00e9e",
+            "droittes",
+            "diuisant",
+            "egales",
+            "demonstr\u00e9",
+            "jndefinies",
+            "efll",
+            "axe",
+            "perpendiculaires",
+            "dimension",
+            "surface",
+            "conoide",
+            "connoistre",
+            "rectangles",
+            "menant",
+            "parabolique",
+            "donn\u00e9e",
+            "sinus",
+            "portion"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0583",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Pascal, Blaise (1623-1662)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0585",
+        "extra": {},
+        "date": "1659",
+        "language": "French"
+    },
+    "pid": "huyg003/0585",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.257\">Resolution ou analise de la proposition de Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill125.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill125.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.233\">Soit vne parabole donn\u00e9e <span class=\"i\">b</span>IC, dont <span class=\"i\">b</span>C soit la base, <span class=\"i\">a</span>I l'axe.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.229\">Il faut trouuer la dimension de la surface du Conoide, descrit par la ligne parabolique tournant au tour de l'axe <span class=\"i\">a</span>I.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.392\">Soit vne parabole pareille <span class=\"i\">b</span>DC sur la mesme base et de l'autre part pour ne point brouiller la figure ayant le mesme axe <span class=\"i\">a</span>D quj est <span class=\"i\">a</span>I prolong\u00e9e.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.388\">Jl est demonstr\u00e9 dans le traitt\u00e9 des trilignes, que pour trouuer la dimension de la surface descritte par la ligne courbe <span class=\"i\">bm</span>D tourn\u00e9 autour de <span class=\"i\">a</span>D jl suffit de connoistre la somme des sinus sur <span class=\"i\">a</span>D; c'est a dire en diuisant la ligne <span class=\"i\">b</span>D en parties egales et jndefinies aux points <span class=\"i\">m</span>, et menant les perpendiculaires <span class=\"i\">mn.</span></p>\n<p lang=\"fr\" n=\"p7\" r=\"1.448\">Jl a est\u00e9 aussy demonstr\u00e9 dans le mesme traitte que pour connoistre la somme de ces sinus <span class=\"i\">mn</span> jl suffit (en diuisant <span class=\"i\">a</span>C en parties jndefinies et egales aux petits arcs egaux <span class=\"i\">mn</span> et menant les perpendiculaires <span class=\"i\">gh</span> jusqu'a la courbe) de connoistre la somme des courbes C<span class=\"i\">h.</span></p>\n<p lang=\"fr\" n=\"p8\" r=\"1.361\">Or Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span> a demonstr\u00e9 que la ligne courbe entiere C <span class=\"i\">h</span> D, est represent\u00e9e par la somme des droittes <span class=\"i\">b f</span> (en diuisant <span class=\"i\">a</span> E double de <span class=\"i\">a</span> I en vn nombre jndefiny de parties egales) ou a la somme des perpendiculaires <span class=\"i\">f</span> L, quj sont egales aux droittes <span class=\"i\">b f</span>, et lesquelles <span class=\"i\">f</span> L forment le dehors d'vne hyperbole.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.290\">Et de mesme chaque portion D <span class=\"i\">h</span> sera represent\u00e9e par la somme des droittes <span class=\"i\">b f</span> ou <span class=\"i\">f</span> L comprises entre le point I, et chacune des droittes <span class=\"i\">f</span> L c'est a dire que chaque D <span class=\"i\">h</span> sera represent\u00e9e par chaque espace I <span class=\"i\">f</span> L; Et partant chaque portion C <span class=\"i\">h</span> sera represent\u00e9e par chaque espace E<span class=\"i\">f</span>LL.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.264\">Donc la somme des C <span class=\"i\">h</span> est represent\u00e9e par la somme des espaces E<span class=\"i\">f</span>LL. c'est a dire par la somme triangulaire des droittes <span class=\"i\">f</span> L a commencer du cost\u00e9 de I. (comme il a est\u00e9 monstr\u00e9 dans la lettre a Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcauy</span> jmprim\u00e9e auec le traitte de la Roulette) c'est a dire a la somme des rectangles I <span class=\"i\">f</span> en <span class=\"i\">f</span> L:</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.418\">Or la somme de ces rectangles est donn\u00e9e puis que le solide de l'hyperbole toun\u00e9 au tour de l'axe est donn\u00e9. Donc la somme des arcs C <span class=\"i\">h</span> est donn\u00e9e. Et partant aussy la dimension de la surface du Conoide parabolique.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.424\">Je ne vous enuoye pas cela pour pretendre aucune part a cette admirable jnuention. Car ie scay trop combien c'est peu de chose de demonstrer ce qu'vn autre a enonc\u00e9, outre que cette analyse ne s'estand pas aux Conoides hyperboliques, ny aux spheroides ou la chose me paroist bien plus difficile, ainsy ie n'y penseray pas seullement car ie suis persuad\u00e9 qu'il y a plustost du blame que de l'honneur a accquerir en trauaillant sur les ouurages d'autruy et principalement quand ils sont traittez par des personnes excellentes comme Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugguens</span>.</p>\n</div>\n"
+}

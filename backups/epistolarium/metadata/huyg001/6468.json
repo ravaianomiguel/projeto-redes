@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "heeft",
+            "niet",
+            "ami",
+            "endroit",
+            "passe",
+            "cour",
+            "groeten"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-22 (Huygens, Constantijn - Girault)",
+                "id": "huyg001/6468"
+            },
+            {
+                "score": "65%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "65%",
+                "title": "1643-07-11 (Rivet de Montdevis, Claude - Huygens, Constantijn)",
+                "id": "huyg001/3310"
+            },
+            {
+                "score": "65%",
+                "title": "1663-12-29 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6205"
+            },
+            {
+                "score": "64%",
+                "title": "1662-08-01 (Huygens, Constantijn - Thou, Jacques Auguste de)",
+                "id": "huyg001/5874"
+            },
+            {
+                "score": "64%",
+                "title": "1661-11-12 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/5727"
+            },
+            {
+                "score": "64%",
+                "title": "1679-06-15 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/7121"
+            },
+            {
+                "score": "64%",
+                "title": "1636-01-14 (Huygens, Constantijn - Myle, Magdalena van der)",
+                "id": "huyg001/1338"
+            },
+            {
+                "score": "64%",
+                "title": "1664-11-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6350"
+            },
+            {
+                "score": "64%",
+                "title": "1651-08-17 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5169"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Girault (fl. 1665)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6468",
+        "language": "French"
+    },
+    "pid": "huyg001/6468",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.340\">Dank voor uw brief. Ik begrijp niet, waarom de heer <span class=\"rpername\" title=\"Lionne, Hugues de (1611-1671)\">de Lionne</span> mij nog niet geschreven heeft; ik wacht al vier maanden op antwoord. Dat heeft veel van hardheid of minachting. \u2018C'est donc icy la deuxiesme le\u00e7on qu'on m'apprend sur ce chapitre l\u00e0 en France. La premiere a est\u00e9 que vous autres Seigneurs introducteurs, qui avez coustume de tant dorer et diamanter les ministres estrangers, pour peu qu'ils ayent resid\u00e9 \u00e0 la cour, apres une si longue negociation, et apres tant de gracieux accueils dont vostre excellent Maistre a eu la bont\u00e9 de m'honorer, m'avez renvoy\u00e9 en <span class=\"i\">cuerpo</span>, de peur, je croy, de donner envie aux voleurs, de visiter mes hardes entre Paris et Orange. J'attens que vous me disiez, comme fit l'Empereur romain \u00e0 un ami: <span class=\"i\">Je ne s\u00e7avois pas que nous eussions tant de familiarit\u00e9 ensemble</span>. Mais souvenez vous, s'il vous plaist, que c'est vous mesme qui m'avez mis en train de ces libertez en vostre endroit, et souffrez une fois pour toutes que j'acheve ma ratele\u00e9. Ceux qui me connoissent vous tesmoigneront, peut estre, que je ne passe ni pour avaricieux ni pour trop indigent. Mais icy il y a de l'honneur, et je vous somme par l'amiti\u00e9 dont vous m'honorez, de me dire que c'est que vous voulez queje reponde \u00e0 ceux qui souvent me demandent pourquoy une chose coustumiere et en observance envers un chascun, a est\u00e9 obmise \u00e0 l'endroit de moy seul. Pourveu que vous m'armiez de quelque replique solide, et au moyen de laquelle il me soit tousjours permis de me vanter des bonnes graces du Roy, comme j'estime en avoir beaucoup de sujet, je me tiendray tres-satisfaict de vous,\nMonsieur, qui ne voudrez pas souffrir que vostre pauvre ami passe pour fourbe ou charlatan, quand il ose se glorifier icy, qu'il n'a pas est\u00e9 mal voulu en vostre cour\u2019.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.362\">Wilt gij den <span class=\"rpername\" title=\"Gramont, Antoine de (1604-1678)\">maarschalk de Grammont</span> van mij groeten? Heeft hij op mijne gezondheid gedronken, ik heb het gedaan op de zijne bij den <span class=\"upername\">Keurvorst van Mainz</span>. <span class=\"rpername\" title=\"Gramont, Antoine de (1604-1678)\">Graaf de Guiche</span> heeft mij, dadelijk na zijne komst, een bezoek gebracht; ik heb hem mijn huis tot zijn dienst aangeboden. Wilt gij de heeren <span class=\"rpername\" title=\"Lionne, Hugues de (1611-1671)\">de Lionne</span>, <span class=\"upername\">de Bonnueil</span> en <span class=\"rpername\" title=\"Nielle, de (fl. 1670)\">de Nielle</span> van mij groeten?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">A la Haye, ce 22<span class=\"sup\">e</span> Octob. 1665.</p>\n</div>\n</div>\n"
+}

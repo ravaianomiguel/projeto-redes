@@ -1,0 +1,98 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-05-03 (Nierop, Dirck Rembrantsz van - Huygens, Christiaan)",
+                "id": "huyg003/0610"
+            },
+            {
+                "score": "88%",
+                "title": "1659 (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0011"
+            },
+            {
+                "score": "82%",
+                "title": "1659-04-09 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0606a"
+            },
+            {
+                "score": "79%",
+                "title": "1659-05-10 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0612a"
+            },
+            {
+                "score": "71%",
+                "title": "? (Nierop, Dirck Rembrantsz van - Pyle, Cornelis)",
+                "id": "nier005/0049"
+            },
+            {
+                "score": "70%",
+                "title": "1675-07-12 (Pyle, Cornelis - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0048"
+            },
+            {
+                "score": "68%",
+                "title": "1659-01-20 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0007"
+            },
+            {
+                "score": "66%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "66%",
+                "title": "1659-05-19 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0013"
+            },
+            {
+                "score": "64%",
+                "title": "1656-10 (Nierop, Dirck Rembrantsz van - Reson, Focke Eltjes)",
+                "id": "nier005/0004"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gewicht",
+            "hoekmaet",
+            "hoeken",
+            "hangende",
+            "dbf",
+            "diens",
+            "zette",
+            "roeden",
+            "quadraet",
+            "hoek",
+            "gbd",
+            "bdf",
+            "dfg",
+            "bgf",
+            "fbg",
+            "maekende",
+            "evenwijdich",
+            "vergaert",
+            "lenkte",
+            "booge"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0611",
+            "huyg003/0612"
+        ],
+        "sender": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Nieuwe Niedorp (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0610",
+        "extra": {},
+        "date": "1659-05-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0610",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.443\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Hugens van Zuijlichem</span> zeer goede vrient</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.252\">Ick hebbe uwe schrijven van den 9 April wel ontfangen, en daer in enige woorden aldus luijden. <span class=\"i\">waer door dan het punt</span> B <span class=\"i\">lichtelijk gevonden wort</span>, <span class=\"i\">als men alleenlijk op</span> 2 <span class=\"i\">sijden des driehoeks</span> DFG <span class=\"i\">circelboogen beschrijft die de gevonden hoeken tot de sijden behoorende begrijpen. want de doorsnijding van sulke</span> 2 <span class=\"i\">boogen is het punt</span> B.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.372\">Om dit te ondersoeken hebbe ick gemaeckt dese figuer, alwaer op de zijde DF (tegen over het kleijnste gewicht G, maekende den grootsten hoek DBF) is beschreven met de grootste half midlijn CF, de kleijnste booge DBF 104-15 de helft is 52-7\u00bd diens hoekmaet is voor EF 78935 welke gestelt wort op 600 roeden.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill133.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill133.gif\"/></div></p>\n<p lang=\"it\" n=\"p5\" r=\"1.204\"><table>\n<tr>\n<td>CFE</td>\n<td>37-52\u00bd</td>\n</tr>\n<tr>\n<td>AFH</td>\n<td>18-26</td>\n</tr>\n<tr>\n<td>EFH</td>\n<td>60-0</td>\n</tr>\n<tr>\n<td/>\n<td>_____</td>\n</tr>\n<tr>\n<td>CFA</td>\n<td>116-18\u00bd</td>\n</tr>\n</table></p>\n<p lang=\"nl\" n=\"p6\" r=\"1.475\">Om nu ook de lenkte CF in de zelfde deelen te vinden men zette Choekmaet/78935 - EF/600 - hoekmaet E/100000. komt 760 voor CF.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.338\">Van gelijken is beschreven op de zijde GF (tegen over het grootste gewicht D) maekende den minsten hoek GBF 143-8 de helst is 71-34 diens hoekmaet is voor HF 94870 die ook gestelt is op 600 roeden, ende voort om AF te vinden men zette 94870-600-100000 komt AF 632 roeden.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.250\">Vergaert nu de hoeken als hier boven komt 116-18\u00bd voorden hoek CFA en de zijden CF 760 en AF 632 waer door men vint de hoeken C en A, als ook de rechtstandige FI 363\u00bd dat is voor FB 727 roeden, waer door dan de resterende licht te vinden zouden zijn.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.236\">Om dit nu voort met een proeve t ondersoeken heb ick gemaekt dese figuer, alwaer\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill134.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill134.gif\"/></div>\nDH evenwijdich getrocken is met BF, also dat de zijden des driehoeks DBH evenredich zijn met de gewichten, waer door dan de hoeken gevonden worden, als FBG 104-15 FBD 143-8 GBD 112-37 dese GBD trekt van 180 blijft 67-23 voor beijde hoeken als BDG en BGD dit van 120 graden blijft 52-37 voor beijde hoeken BDF en BGF.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.412\">De lenkte van BF nu hier voor gevonden zijnde 727 ick zette dan, gelijk DF 1200 tot hoekmaet van zijn over staende hoek DBF 59995, also de sijde BF 727 tot hoekmaet BDF 36347 diens booge is 21-19, ende gelijk FG 1200 tot hoekmaet FBG 96923 also BF 727 tot hoekmaet boge BGF 35-57, dese twe hoeken vergaert moeste komen 52-37 en komt nu 57-16. Also dat het op dese manier niet kan goet gemaekt worden, of ten waer dat ick uwe schrijven niet wel en verstonde: gelijk ook de volgende woorden van ue schrijven, die ick niet kan verstaen, aldus luijdende:</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.296\"><span class=\"i\">Den triangel</span> DFG <span class=\"i\">gelijksijdich zijnde</span>, <span class=\"i\">zo moet het getal van t swaerste gewicht gequadreert sijnde</span>, <span class=\"i\">niet grooter zijn</span>, <span class=\"i\">als de</span> 2 <span class=\"i\">quadraten van de kleijnder gewichten met te saemen het produckt van haer multiplicatie.</span> Ick wenschte wel breder bescheijt hier van te sien bij gelegener tyt.</p>\n<p n=\"p12\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill135.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill135.gif\"/></div></p>\n<p lang=\"nl\" n=\"p13\" r=\"1.365\">Wat voort aengaet de ontbindinge van ue voorgestelde vrage, hier toe heb ick dese figuer AK evenwijdich getrocken met CB, en AI met DB, als ook de hangende IKLCD. Als nu heeft de linie CK tot CA gelijk het gewicht C tot het gewicht hangende onder A dat is alhier als 2 tegen 4.</p>\n<p lang=\"nl\" n=\"p14\" r=\"1.388\">Van gelijken heeft de linie DI tot DA gelijk het gewicht D tot het gewicht hangende onder A dat is alhier als 14 tegen 8, want DI is dubbelt van DL dat is 14. Ende het quadraet CL 1 trekt van 't quadraet CA 16 blijft voor AL \u221a15 hier toe het quadraet LD 49 komt 64 diens wortel is 8 voor DA.</p>\n<p lang=\"nl\" n=\"p15\" r=\"1.201\">Also dat het gewicht C tegen 't gewicht onder A hangende is als 14 tegen 8 ofte 7 tegen\n4, ende t gewicht C tegen t gewicht onder A hangende als 2 tegen 4: daerom t gewicht D tegen t gewicht C als 7 tegen 2 voor t begeerde. Hier op enich schrijven verwachtende, hoop ick ue wel-vaert en goede kennisse te verstaen.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p16\" r=\"1.471\">Bij mij Ue seer toegedaene vrient <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirck Rembrandtsz. van Nierop</span>.</p>\n<p lang=\"?\" n=\"p17\" r=\"1.000\">In nieu-nierop den derden maij 1659.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p18\" r=\"1.250\">Aan den wel edelen seer geleerden heer Jonck-heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Hugens van Zuijlichem</span> woonende bij het prinsenhof tot 's graevenhage loont.</p>\n</div>\n"
+}

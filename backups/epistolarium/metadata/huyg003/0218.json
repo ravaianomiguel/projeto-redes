@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-03-23 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0218"
+            },
+            {
+                "score": "86%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "86%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "86%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "85%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "85%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "85%",
+                "title": "1634-01-20 (Beverwijck, Johan van - Groot, Hugo de)",
+                "id": "groo001/1908"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "galilaei",
+            "magnitudine",
+            "oculis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Colvius, Andreas (1594-1671)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0218",
+        "extra": {},
+        "date": "1655-03-23",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0218",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.367\">Vna cum microscopio accepi binos tuos tractatus mathematicos de Circuli magnitudine et ejus quadratura. prius oculis inspexi illudque mira et stupenda\nmagnitudine\narenulas nobis ostendit. Revera illud <span class=\"rpername\" title=\"Plinius (23-79)\">Plinij</span> dictum: Natura nusquam magis tota quam in minimis, et in omnibus propemodum fidem superat. quis veterum vidit quae nos videmus. quis antiquorum Philosophorum in arcana naturae oculis corporis et mentis sic penetravit ut hujus saeculi sapientes? Jnter quos tu, Vir Praestantissime, merito haberis, et quem etiam, si fata supersint, posteritas admirabitur. Caeterum gratias tibi debeo ingentes pro dono praestantissimo: quod erit quasi anima et oculus musaei mei. Avid\u00e9 expectabo Jllustrissimum Dominum Legatum Galliae; ut post ipsius aspectum accedat aliquid ad Muselioli mei pretium.\n<span class=\"rpername\" title=\"Calthoff, Caspar (fl. 1639-1658)\">Kalthovius</span> noster post festum Paschatis sperat Hagam excurrere, tui praesertim caussa. ut videat et audiat, quae ipse magnus artifex ignorat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.453\">Mitto <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaei</span> tractatum, sed condonabis quod nec nitide scriptum sit, multisque erratis inspersum. Addidi etiam aliud manuscriptum ejusdem <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaei</span>, quod in compacto hoc libro circa finem invenies.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.383\">Deus, pater omnium scientiarum, summum illud tuum ingenium foveat lumine suo, ut serus coelum, quod nunc telescopijs vides, adeas. Summo parenti tuo, et meo et Domini <span class=\"upername\">Vivienni</span> nomine, salutem imperties.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.285\">Tuus omni officio et obsequio</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><span class=\"rpername\" title=\"Colvius, Andreas (1594-1671)\">Andreas Colvius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Dordrechti 9 Kal. Apr. 1655.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.335\">Mijn Heer, Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Hugens</span>, ten huijse van d'Ed. Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zulichom</span>\n<br/>s' Graven-hage.\n<br/>met een pacxken.</p>\n</div>\n"
+}

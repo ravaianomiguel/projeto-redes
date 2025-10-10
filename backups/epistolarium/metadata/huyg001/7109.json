@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "capere",
+            "videri"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-03-11 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7109"
+            },
+            {
+                "score": "86%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "86%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "86%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "86%",
+                "title": "1627-01-24 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1126"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-03-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Vianen (nl)]",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7109",
+        "language": "Latin"
+    },
+    "pid": "huyg001/7109",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.199\">Quando tam tui iniquus arbiter esse pergis, ut videri velis opus habere me consultore circa ipsam rem poeticam, cuius diu principatum tenes, etiam jure haereditario, ecce de epigrammate in Rutcrum decurtando quid sentiam.\nAperte loquar et qu\u00e2 me libertate uti pateris. Totis quinque postremis distichis carere posses non incommode, utpote anterioribus non usque paribus, nisi esset illud a fine tertium, <span class=\"i\">Naufragus hunc</span>, quod ego insertum velim ante quartum hoc, <span class=\"i\">In titulos</span>, ut isto, <span class=\"i\">Maxima quod</span>, totum poematium absolveres. <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">Zeelhemius</span> non paulo\nme morosior haesitat in quinto, et satis se capere negat qui dicantur sol et oceanus non capere manum palmis gravidam. Si hoc tibi <span class=\"i\"> \u03bc\u03b5\u03c4\u03b1\u03d5\u03bf\u03c1\u03b9\u03f0\u1f7d\u03c4\u03b5\u03c1\u03bf\u03bd</span> videri possit, tolli queat sine detrimento caeterorum. Sic nugati sumus. Tu de dictis nihil dictum puta, si qua deliravimus, et multum vale, vir amicissime.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae, XI Mart. CI\u0186I\u0186CLXXIX.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.185\">Libros duos de vita propria diu est quod ad umbilicum duxi; quantum limandis et poliendis otij et operae impendendum habeam, ut te lectorem ferant, vix video.</p>\n</div>\n"
+}

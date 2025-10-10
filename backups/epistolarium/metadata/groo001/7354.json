@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-03-09 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/7354"
+            },
+            {
+                "score": "88%",
+                "title": "1645-03-01 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/7341"
+            },
+            {
+                "score": "86%",
+                "title": "1644-12-15 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/7196"
+            },
+            {
+                "score": "85%",
+                "title": "1635-09-20 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2282"
+            },
+            {
+                "score": "85%",
+                "title": "1645-02-25 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7336"
+            },
+            {
+                "score": "85%",
+                "title": "1644-11-17 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/7147"
+            },
+            {
+                "score": "85%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            },
+            {
+                "score": "85%",
+                "title": "1621-10-23 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0702"
+            },
+            {
+                "score": "85%",
+                "title": "1645-01-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7274"
+            },
+            {
+                "score": "85%",
+                "title": "1642-06-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5762"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "servientus",
+            "propositionem",
+            "gallicis",
+            "prius"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Osnabr\u00fcck (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/7354",
+        "extra": {},
+        "date": "1645-03-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/7354",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.079\">Magnifice et generose domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.239\">Spero literas meas octiduo abhinc scriptas ante harum adventum redditas esse. Inde cognoscere licet, quid Monasterii a Gallicis plenipotentiariis actum sit. Scripsimus super ea re ad illos, prout hic inserta charta pluribus indicat. Interea venit in hanc urbem Servientus, qui quidem agnoscit non debuisse id, quod factum est, fieri nobis inconsultis; verum accidisse non sua culpa. Per alias occupationes non vacat nunc recensere allatae excusationis momenta. Hoc tamen Magnificentiae vestrae significandum duxi, utrumque legatorum\nGallicorum contestatum esse se quidem habuisse mandata extradendi propositionem, sed tamen cum hac conditione, ut prius nobiscum communicaretur nostrumque consilium audiretur. Id nos in commune contulimus et ab utraque parte auditis primum ordinum deputatis unanimis conclusio facta. Per quem steterit quominus illa a Gallicis legatis fuerit observata, aut cur mutandi consilii rationes in tempore nobis non fuerint apertae, id nolo arbitrari. Sancte nobis asseveravit Servientus non velle eos ulterius procedere, nec agnoscere nuper exhibitum scriptum pro propositione, sed in ampliorem explicationem prioris illius esse traditum; quin imo velle se pari passu et communicato prius nobiscum consilio principalem propositionem, absoluto termino hic decreto, mediatoribus exhibere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.107\">Audimus in itinere esse multos eorum qui huc cogitant. Itaque spes est propositiones illas reales brevi posse produci. Exigua illa controversia quae erat inter Servientum et Hanseatici foederis deputatos interventu <span class=\"upername\">Hassiaci</span> ablegati hic est sopita et exinde visitationes mutuae factae. Heri hinc recessit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.173\">Quibus Magnificentiam vestram divino favori quam diligentissime commendo maneoque,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.152\">Magnificentiae vestrae ad officia amica paratissimus,\n<br/><span class=\"rpername\" title=\"Oxenstierna, Johan Axelsson (1611-1657)\">J.O. Axelii</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.004\">Osnabrugis, die 27 Februarii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p7\" r=\"1.068\"><span class=\"i\">In dorso staat:</span> Osnabrugis, die 27 Feb. anno 1645. Ad dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>. J.O. A[xel]ii.</p>\n</div>\n"
+}

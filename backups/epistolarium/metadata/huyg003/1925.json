@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "mones",
+            "hugeni"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-03-02 (Wall, Hadrianus van der - Huygens, Christiaan)",
+                "id": "huyg003/1925"
+            },
+            {
+                "score": "84%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "84%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "84%",
+                "title": "1632-05-07 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1763B"
+            },
+            {
+                "score": "84%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "84%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "83%",
+                "title": "1606-11-11 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0087"
+            },
+            {
+                "score": "83%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "83%",
+                "title": "1615-08-25 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/0415"
+            },
+            {
+                "score": "83%",
+                "title": "1635-09-28 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/2293"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-03-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Wall, Hadrianus van der (fl. 1665-1673)",
+        "pid": "huyg003/1925",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1925",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Wall, Hadrianus van der (fl. 1665-1673)\">Hadrianus van der Wall</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>. S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.233\">Post dierum aliquot absentiam commodum mihi Delphos reverso, eadem ipsa hora, Nobiliss. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>, tradebantur in manum litterae, gratissimae quod tuae, gratiores etiam quod bonae nunciae primo in limine significarent vivere te et valere, qui pulchrum opus ad finem jam perduxisses. Cui quoniam hederam nostram, qua tamen haud indiget, appendere omnino visum, eximiae benignitatis fuit, et plane tuae, studio haud vulgari curare, majorique quam vel ego, ut ea tota munda et, quantum pote, compta esset. Eadem humanitate petis instrui, et subministrari tibi arma quibus propugnes nostra atque defendas; quod onus profecto impositum tibi minime velim, cum mage promptum sit et justius literulam unam mutasse, prout eam mutari oportere judicasti. Hoc igitur non in e\u00e2 tantum facere malui, sed et circa alia quaedam diligentiam adhibere, uti representata cernes chart\u00e2 singulari. Tria verba cedere duobus jussi: quae enim de istis mones, magna mones ratione. Novi planetae, tuusque ille, hactenus <span class=\"i\">\u1f00\u03bd\u03cc\u03bd\u03c5\u03bc\u03bf\u03c2</span>, ut Borbonij appellentur Gallicae gloriae quadamtenus interesse jure dici queat. Dilati enim in hoc aevum videntur et servati apud summum planetam, ut fierent munus regi summo; nomenque Borbonium\nimmitteretur in possessionem vacuam siderei nominis quod esse voluit antiquitas sijmbolum perennitatis: ac veluti eadem stella terminus est sijstematis et quodammod\u00f2 mundi nostri, atque sortita inter hebdomadis dies diem qui olim fuit quietis, ita tandem Augustissimus Monarcha post tot victorias suaviter conquiescat, et</p>\n<p lang=\"la\" n=\"p3\" r=\"1.358\">famam terminet astris.</p>\n\n<p lang=\"la\" n=\"p4\" r=\"1.187\">Finio, amicissime <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>, in hoc voto, cujus pars aliqua ut ad aures Christianissimae Majestatis referatur non ventis committam, sed prudentiae tuae cum mollia fandi tempora.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Dabam Delphis Batavorum. 2 Martij, 1673.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Huijghens de Zulichem</span>\n<br/>A Paris.</p>\n</div>\n"
+}

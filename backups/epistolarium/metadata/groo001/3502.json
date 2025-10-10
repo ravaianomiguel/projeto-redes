@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03-21 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3502"
+            },
+            {
+                "score": "92%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "92%",
+                "title": "1639-01-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3910"
+            },
+            {
+                "score": "92%",
+                "title": "1637-02-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2973"
+            },
+            {
+                "score": "92%",
+                "title": "1637-03-07 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/2982"
+            },
+            {
+                "score": "92%",
+                "title": "1637-01-22 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2929"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-24 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4944"
+            },
+            {
+                "score": "92%",
+                "title": "1636-12-18 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2893"
+            },
+            {
+                "score": "92%",
+                "title": "1637-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3185"
+            },
+            {
+                "score": "92%",
+                "title": "1637-04-10 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3022"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mandatis",
+            "multo",
+            "hostium"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "M\u00fcller, Georg (-1639)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/3502",
+        "extra": {},
+        "date": "1638-03-21",
+        "language": "Latin"
+    },
+    "pid": "groo001/3502",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.019\">Nobilissime et amplissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.243\">Postquam priores meas ad te literas Litzavio dederam, quem tunc discessurum illico putabam, retentus autem is fuit multo ultra speratum lentitudine ac tepore hujus regiae circa res Germanicas, accepi tuas 21 Feb. vet. Cal. datas, neque multo post per <span class=\"rpername\" title=\"Epstein, Johann (-1644)\">Ebstenium</span> historiam felicissimi praelii, quo hostium duces et tot hostium in manus venere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.172\">Habeo gratias pro sumpto labore neque multum, quod reponam, habeo, nisi auditum me a rege ante hos dies sex. Cum ei ostenderem, quam necessarium esset duci auxilia neque pauca neque tarda mitti: id ni fieret, cuncta parta esse in periculo multumque id difficultatis ad ambiguas hoc tempore Suedorum consultationes allaturum. Contra si properaretur, magnas spes bonorum successuum turbidis Hungariae Poloniaeque rebus nec citra metum belli etiam externi. Adjeci et alia, quae movere poterant, non immemor et Palatinae domus misere oppressae et Hassiae lapsantis, ni sustentetur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.146\">Dixit rex id jam se agere, ut augeatur dux VI M sub <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">Guebriano</span> partim Gallis partim Germanis et inter hos Smitsbergio. Ego metuo, ne, ut hic fieri solet, multum de eo numero decedat: deinde ne minus festinetur quam poscunt tantorum rerum momenta. Itaque non desino quoscunque video incitare aut etiam impellere.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.165\"><span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalchius</span> Hamburgi est cum plenis mandatis ad res Gallicas et Britannicas. Novos nodos nectit <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">Davausius</span> nec de pecunia tantum, sed et de bello Caesari indicendo. Et non desunt a Caesare novae Suedis ad pacem incitamenta. Putat ille tamen venturos ad aequa Gallos et iter ipse in Galliam ita ferentibus, ut ait, mandatis meditatur; quae mandata habeat, ubi venerit, videbimus.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.253\">Nostri omnes Tuam Amplitudinem tuosque omnes amantissime salutant.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.386\">Tuae nobilitati amplissimae addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">11/21 Martii 1638.</p>\n</div>\n</div>\n"
+}

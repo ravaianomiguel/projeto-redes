@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-05-16 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/6215"
+            },
+            {
+                "score": "77%",
+                "title": "1651-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5165"
+            },
+            {
+                "score": "77%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            },
+            {
+                "score": "77%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "77%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "77%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "77%",
+                "title": "1672-11-06 (Huygens, Constantijn - Tour d'Auvergne, Henri de la)",
+                "id": "huyg001/6863"
+            },
+            {
+                "score": "77%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "77%",
+                "title": "1673-02-08 (Huygens, Constantijn - Waldeck, Georg Friedrich von)",
+                "id": "huyg001/6880"
+            },
+            {
+                "score": "77%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellence",
+            "oblig\u00e9",
+            "fils",
+            "comte"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/6215-01"
+        ],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Horn, Gustav Karlsson (1592-1657)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/6215",
+        "extra": {},
+        "date": "1643-05-16",
+        "language": "French"
+    },
+    "pid": "groo001/6215",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.370\">Cognoissant la promtitude de vostre Excellence \u00e0 obliger toutes sortes de gens et\nprincipalement ceux qui sont de la qualit\u00e9 de monsieur le <span class=\"upername\">comte de Wertheim-Rochefort</span>, je la supplie de m'aider \u00e0 faire avoir audict comte une sauvegarde de la forme qu'il m'a envoy\u00e9 ou bien la plus favorable que se pourra obtenir. Il m'a tant oblig\u00e9, aiant receu chez lui et traitt\u00e9 avecq des courtoisies tres grandes le dernier de mes fils, qui est aide de camp de l'arm\u00e9e du <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">marescal de Guebrian</span>, en une occurrence bien facheuse de mon fils, qui avoit la jambe rompue, que je me sens oblig\u00e9 de faire les dernieres preuves de mon pouvoir pour le servir. Je prie vostre Excellence d'excuser la necessit\u00e9 qui me presse en cecy de l'importuner et me commander tout ce de quoi elle me trouvera capable.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.589\">Car je suis, monsieur, \u00e0 jamais, de vostre Excellence,\n<br/>le tres humble et tres obeissant serviteur,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. de Groot</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.455\">16 May 1643, troisieme jour du regne de Louis XIV<span class=\"sup\">me</span>, <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">roi de France</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.493\"><span class=\"i\">Adres:</span> Au tres illustre seigneur/le seigneur <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span>, etc.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.157\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Horn</span>:</span> Monsieur <span class=\"upername\">de Groot</span>, ambassadeur pour sa Majest\u00e9 et la couronne de Suede en France, de Paris du 16 May 1643.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.179\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> A mons. le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Hoorn</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "mistriss",
+            "enhaut",
+            "lilly",
+            "ombres",
+            "ressemble",
+            "couper",
+            "original",
+            "copie",
+            "reste"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-09-14 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1148"
+            },
+            {
+                "score": "64%",
+                "title": "1663-08-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1140"
+            },
+            {
+                "score": "63%",
+                "title": "1663-08-31 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1145"
+            },
+            {
+                "score": "59%",
+                "title": "1666-02-25 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1523"
+            },
+            {
+                "score": "59%",
+                "title": "1663-06-29 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1125"
+            },
+            {
+                "score": "59%",
+                "title": "1663-10-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1151"
+            },
+            {
+                "score": "59%",
+                "title": "1665-03-10 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1349"
+            },
+            {
+                "score": "58%",
+                "title": "1669-11-14 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1774"
+            },
+            {
+                "score": "58%",
+                "title": "1667-12-02 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1612"
+            },
+            {
+                "score": "58%",
+                "title": "1669-02-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1710"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-09-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1148",
+        "language": "French"
+    },
+    "pid": "huyg003/1148",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 14 Septembre 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.586\">Voicy vostre Mistriss <span class=\"upername\">Tufton</span> que je vous renvoie apres l'avoir monstr\u00e9e a Monsieur <span class=\"upername\">Couper</span> et a <span class=\"rpername\" title=\"Faes, Pieter van der (1618-1680)\">Lilly</span>, qui tous deux aussi bien que moy y trouuent a redire que vous y avez mis des couleurs trop fortes, tant aux ombres qu'au reste du teint. ce rouge des joues et ce jaune si eclatant en gastant toute la delicatesse. Dans le portrait de Mistriss <span class=\"upername\">Limmon</span> vous l'aviez mieux menag\u00e8, et il n'y avoit de l'exces que dans les ombres. deplus vous avez fait le nez trop gros vers enhaut et trop bossu, les yeux un peu trop rudes, parce que la paupiere d'enhaut s'ouure trop, ce qui tout ensemble fait que vostre copie ne ressemble pas fort a l'original.\nLes cheveux, habits et tout le reste sont tres bien faits. Monsieur <span class=\"upername\">Couper</span> m'a donn\u00e8 une adresse pour avoir du Carmin, mais estant sur nostre depart et ayant encore\nbeaucoup de choses a faire je ne scay si j'auray le temps d'y aller. J'ay corrig\u00e8 ma copie d'apres <span class=\"rpername\" title=\"Faes, Pieter van der (1618-1680)\">Lilly</span> par 2 ou 3 fois sur l'original, apres quoy il ressemble beaucoup mieux maintenant que le sien. Je vous recommande cette lettre a la Cousine <span class=\"rpername\" title=\"Leu de Wilhem, Constance le (1633-)\">Constancia</span>, qui vient de Mistriss <span class=\"upername\">Faris</span>.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p3\" r=\"1.240\">Mijn Heer\n<br/>Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">van Zeelhem</span>\n<br/>In sgrauenhage.</p>\n</div>\n"
+}

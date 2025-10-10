@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6487"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "79%",
+                "title": "1643-11-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6513"
+            },
+            {
+                "score": "78%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "77%",
+                "title": "1643-10-10 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6474"
+            },
+            {
+                "score": "77%",
+                "title": "1643-11-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6526"
+            },
+            {
+                "score": "77%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "76%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "76%",
+                "title": "1643-11-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6548"
+            },
+            {
+                "score": "76%",
+                "title": "1643-07-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6319"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "veuille",
+            "parlement",
+            "france",
+            "ambassadeur",
+            "angleterre",
+            "receu"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6487",
+        "extra": {},
+        "date": "1643-10-20",
+        "language": "French"
+    },
+    "pid": "groo001/6487",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.567\">J'ay receu la vostre du 21 de Septembre, address\u00e9 vos pacquets et escrit fort serieusement \u00e0 monsieur le baron ambassadeur extraordinaire [<span class=\"i\">sic</span>], afin qu'[il] veuille pourvoir \u00e0 vos necessit\u00e9s pressantes.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.297\">Icy tout demeure en mesme estat. La reyne me promet de faire partir monsieur <span class=\"rpername\" title=\"Servien, Abel (1593-1659)\">Servien</span>; car monsieur <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">d'Avaux</span> est parti. Le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> est venu en Angleterre et sera bien receu par le parlement, passant par Londres. Mais il y a eu un mauvais incident; c'est que monsieur <span class=\"upername\">de Montaigue</span>, qui estoit condemn\u00e9 par le parlement [et] s'estoit retir\u00e9 en France, esperant de pouvoir seurement aller vers le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span> en la suitte de l'ambassadeur de France a est\u00e9 retenu par les parlamentaires. Il semble qu'icy on le veuille dissimuler pour ne s'aheurter \u00e0 l'entr\u00e9e de la negotiation.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.325\">On m'asseure aussi que l'arm\u00e9e qui est en Alsace passera le Rin. Les remuemens en Rouargue continuent. <span class=\"rpername\" title=\"Mothe-Houdancourt, Philippe de la (1605-1657)\">La Motte d'Odincourt</span> est revenu \u00e0 Barcelone et s'y repose. Nos\nambassadeurs sont encore \u00e0 Minde et ne passeront \u00e0 Osnabrug que premierement ceux de la France ne soyent \u00e0 Munster, o\u00f9 ceux-cy auront auparavant \u00e0 traicter avecq les Provinces-Unies.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.605\">Je demeure, monsieur,\n<br/>vostre tres humble serviteur.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">20 Octobre 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

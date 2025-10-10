@@ -1,0 +1,98 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f4b"
+            },
+            {
+                "score": "77%",
+                "title": "1631-10-07 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0023"
+            },
+            {
+                "score": "75%",
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0015"
+            },
+            {
+                "score": "74%",
+                "title": "1630-04-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0019"
+            },
+            {
+                "score": "74%",
+                "title": "1629-03 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0013"
+            },
+            {
+                "score": "74%",
+                "title": "1633-05-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0026"
+            },
+            {
+                "score": "73%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f4c"
+            },
+            {
+                "score": "73%",
+                "title": "1629-10-01 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0018"
+            },
+            {
+                "score": "72%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "72%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "70%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "duodecimam",
+            "octavam",
+            "tremoris",
+            "tremores",
+            "chordarum",
+            "supponit",
+            "qu\u00e0m",
+            "efficere",
+            "intelligere",
+            "plus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f4b",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-410-f4b",
+                "AT476ter"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f4b",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.232\">Mittis in ali\u00e2 tu\u00e2 epistol\u00e2 Meditationes D. B.*** de\nchordarum tremoribus, quas tecum fateor me nequaquam\nintelligere. Sed facile est judicare verborum ejus obscuritatem nil tegere quod nos non intelligere poeniteat. Primo\nenim falso fundamento superstruit, dum supponit duodecimam plus tremoris efficere qu\u00e0m octavam; quod ipsi forte\negomet c\u00f9m super testudine observassem, dixerim; sed hoc\nproficiscebatur ex chordae, quae duodecimam faciebat, crassitie, quaeque a\u00ebrem magis quatiebat, qu\u00e0m minores aliae,\nex quibus octavam explorabam; certum autem est, si,\ncaeteris paribus, consideretur tant\u00f9m motus chordarum,\noctavam plus tremoris efficere qu\u00e0m duodecimam. Praeterea\ntremores hos trifariam dividit, quod plane imaginarium\nest. Denique inter duos tremores quietem supponit, quod\ncertissime falsum est.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0206",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1633-03-04",
+        "language": "Latin"
+    },
+    "pid": "barl001/0206",
+    "keywords": {
+        "words": [
+            "horatio",
+            "gestas",
+            "seculo",
+            "principe"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1633-03-04 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "barl001/0206"
+            },
+            {
+                "title": "1633-03-04 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "97%",
+                "id": "huyg001/0765"
+            },
+            {
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "score": "81%",
+                "id": "groo001/0195"
+            },
+            {
+                "title": "1631-08-20 (Groot, Hugo de - Barlaeus, Caspar)",
+                "score": "80%",
+                "id": "groo001/1668"
+            },
+            {
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "score": "80%",
+                "id": "huyg003/1577"
+            },
+            {
+                "title": "1615-05-15 (Thou, Jacques Auguste de - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0403"
+            },
+            {
+                "title": "1607-11-19 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "80%",
+                "id": "groo001/0108"
+            },
+            {
+                "title": "1610-10-14 (Cunaeus, Petrus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0200"
+            },
+            {
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "80%",
+                "id": "groo001/0086"
+            },
+            {
+                "title": "1614-04-10 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "80%",
+                "id": "groo001/0322"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Hugeni</span>,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.240\">Intellexi ex praestantissimo viro <span class=\"rpername\" title=\"Burgh, Jacob van der (1599-1659)\">Iacobo vander Burch</span>, desiderari scriptorem, qui res superiore anno ab Illustrissimo Principe ad Mosam praeclare gestas, seculo donet. Quod ut fiat necessarium prorsus arbitror, ne tantum facinus nesciant ii, quorum bono illud susceptum, confectumque est. Me quod attinet, istiusmodi Spartam nactus sum, quae lectionibus publicis privatisque adeo me fatigat, ut vix in ullum amoenioris studii diverticulum deflectere liceat. Etiam interpellationes amicorum eas mihi horas suffurantur, quae magis seriis meditationibus largiri cuperem. Quod si Atlantis est, humeros prius suos explorare, priusquam eos coelo fulciendo commodet, sane sentio ego, quam sim isti oneri impar. Mediocre poema pangere concessum mihi, sed historici laudem plane refugio. Prudentia hic opus & stylo ad res istas idoneo, & hoc cavendum quam maxime, ne poetam in historia agamus, quod <span class=\"upername\">Floro</span> multis locis contigit. Etiam <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">D. Heynsii</span> exemplo didici, quam difficile sit res gestas enarrare gravi oratione, assuetis canere. Forte unus hoc dissimulare potest <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>. Et quis ego, qui illud argumentum tractare audeam, hoc seculo, quod vel ob leviter male sectum unguem stomachatur. Nec est cujusvis Iovem effingere, aut Principe nostra digna loqui. Non haec mihi vis, aut tantarum rerum capax animus. Loquar cum <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Horatio</span>: mihi nulla rura, at spiritum parvae tenuem Camoenae Parca non mendax dedit. Hoc demenso contentus, statui me meo pede metiri. Non omnibus omnia concessere Dii, aliis \u03c0\u03bf\u03bb\u03b5\u03bc\u03b9\u03ba\u1f70 \u1f14\u03c1\u03b3\u03b1 [<span class=\"i\">bellica facinora</span>], aliis \u03ba\u03b9\u03b8\u03b1\u03c1\u1f74\u03bd [<span class=\"i\">citharam</span>] inquit <span class=\"rpername\" title=\"Homerus (800 BC-750 BC)\">Homerus</span>, & \u1f00\u03bf\u03b9\u03b4\u1f74\u03bd. [<span class=\"i\">cantum</span>] Petiit olim ab <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Horatio</span> <span class=\"upername\">Agrippa</span>, uti sua & Caesaris bella scriberet. sed excusavit se prudenter <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Flaccus</span>; illa Oda, cui initium: Scriberis Vario fortis. quanto magis nos, vir magne,</p>\n<div class=\"poem\" lang=\"la\">\n-- neque haec dicere, nec gravem<br/>\nPelidae stomachum cedere nescii,<br/>\nNec cursus duplicis per mare Ulyssei,<br/>\nNec saevam Pelopis domum<br/>\nConamur, tenues grandia. dum pudor<br/>\nInbellisque lyrae Musa potens vetat<br/>\nLaudes egregii Principis & ducum<br/>\nCulpa deterere ingeni, &c.<br/>\n</div>\n<p lang=\"?\" n=\"p3\" r=\"1.022\">Certe alium vocat iste labor, cui pectore pleno defluit historicae felix opulentia venae. Non deero meis partibus, sive belli portas claudent Induciae, sive eas claudi non sinet publica Federati Belgii prosperitas.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Vale. 3 Febr. 1633.</p>\n</div>\n</div>\n"
+}

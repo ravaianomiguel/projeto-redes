@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/4472"
+            },
+            {
+                "score": "91%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "91%",
+                "title": "1638-12-02 (Groot, Hugo de - Gardie, Jacob Pontusson de la)",
+                "id": "groo001/3870"
+            },
+            {
+                "score": "91%",
+                "title": "1633-06-01 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1846"
+            },
+            {
+                "score": "90%",
+                "title": "1640-12-15 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4974"
+            },
+            {
+                "score": "90%",
+                "title": "1641-07-06 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5264"
+            },
+            {
+                "score": "90%",
+                "title": "1639-07-30 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4230"
+            },
+            {
+                "score": "90%",
+                "title": "1639-03-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4028"
+            },
+            {
+                "score": "90%",
+                "title": "1643-02-28 (Groot, Hugo de - ?)",
+                "id": "groo001/6112-01"
+            },
+            {
+                "score": "90%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "toti",
+            "domui"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/4472",
+        "extra": {},
+        "date": "1640-01-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/4472",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.336\">Pridem nihil mihi laetius accidit quam quod Magnitudinem vestram in summum ordinem regni Suediae senatorum allectam intelligo. Scio quid Excellentissimo parenti, quid toti domui debeam, nec oblitus sum benevolentiae maximae, quam mihi Magnitudo vestra non verbis, sed rebus ostendit. Quare omnia vestra bona meas esse felicitates interpretor pro meis habens, quae eis contingunt, quibus plurimum debeo. De Suedia autem ita merita est domus <span class=\"upername\">Oxenstierna</span>, tanta in omnibus ejus nominis est virtutum seges, ut ei regno nihil optari possit prosperius, quam ut plurimi ejus stirpis, non navi tantum Suedicae, sed et gubernaculis admoveantur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.094\">Ego si qua re possim ostendere, quantum me hic nuntius delectet, nulli parcam operae, quippe qui sim, Illustris domine, domui vestrae toti, praecipue vero.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.094\">Illust. vestrae omni jure addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 14 Ianuarii 1640.</p>\n</div>\n</div>\n"
+}

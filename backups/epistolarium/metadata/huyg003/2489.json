@@ -1,0 +1,94 @@
+{
+    "keywords": {
+        "words": [
+            "egalement",
+            "descente",
+            "chute",
+            "courbe",
+            "acquiert",
+            "ligne",
+            "horizon",
+            "pesant",
+            "corps",
+            "egal",
+            "probleme",
+            "trouver",
+            "plan",
+            "hauteur",
+            "longueur",
+            "haut"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-10-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2489"
+            },
+            {
+                "score": "83%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "83%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "83%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "82%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "82%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "81%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "81%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3176"
+            },
+            {
+                "score": "81%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "81%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-10-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2490",
+            "huyg003/2491"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2489",
+        "language": "French"
+    },
+    "pid": "huyg003/2489",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">8 Oct. 1687.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.632\">Solution du Probleme propos\u00e8 par M. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> dans les nouvelles de la Republique des Lettres du Mois de Septembre 1687.</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.090\">Trouver une ligne de descente, dans la quelle le corps pesant descende uniformement et approche egalement de l'horizon en temps egaux.</p>\n<div class=\"section\">\n<h4 lang=\"?\">Solution.</h4>\n<p lang=\"fr\" n=\"p4\" r=\"1.409\">Si l'on vouloit que le corps pesant commencast a se mouvoir dans cette ligne depuis le repos; elle seroit impossible. Mais si le corps est suppos\u00e8 avoir quelque mouvement, quelque petit qu'il soit, comme par exemple celuij qu'il acquiert en tombant de la hauteur perpendiculaire <span class=\"math\">AB</span> alors la ligne courbe <span class=\"math\">BC</span>, qui est telle que le cube de <span class=\"math\">BD</span> prise dans le diametre depuis le sommet <span class=\"math\">B</span>, soit egal au solide du quarr\u00e8 de l'appliqu\u00e9e <span class=\"math\">DC</span> et de la hauteur de <span class=\"math\">9/4 AB</span> satisfera au probleme.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.493\">Mais outre cette ligne <span class=\"math\">BC</span> il y a une infinit\u00e8 d'autres du mesme genre et ais\u00e9es a trouver, [comme <span class=\"math\">BE</span>, <span class=\"math\">BF</span>, <span class=\"math\">BG</span> par les quelles ce mesme corps, tomb\u00e8 du point <span class=\"math\">A</span>, approchera encore egalement de l'horizon ainsi qu'il est requis, mais plus lentement que par <span class=\"math\">BC</span>].</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.244\">Que si <span class=\"math\">BD</span> est double de <span class=\"math\">BA</span>, le temps de la descente par l'espace <span class=\"math\">BC</span> sera egal a celuy de la chute par <span class=\"math\">AB</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">H.D.Z.</p>\n</div>\n<p lang=\"fr\" n=\"p8\" r=\"1.347\">Ces autres sont aisees a trouver, parce que par ex. si le poids tombe du point\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill51.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill51.gif\"/></div>\n<span class=\"math\">K</span> egalement haut avec <span class=\"math\">A</span>, sur le point <span class=\"math\">H</span> de la courbe <span class=\"math\">BHC</span>, il est certain qu'il continuera d'approcher egalement du plan horizontal moiennant pourtant qu'il reflechisse en <span class=\"math\">H</span> contre un plan <span class=\"math\">LM</span>. Car il acquiert la mesme vitesse par <span class=\"math\">KH</span> que par <span class=\"math\">ABH</span>. Placant donc le point <span class=\"math\">H</span> en <span class=\"math\">B</span> et <span class=\"math\">HK</span> depuis <span class=\"math\">B</span> en haut, on aura une descente egale par <span class=\"math\">HC</span> transpos\u00e9e. Mais a fin que la chute viene de <span class=\"math\">A</span>, il ne faut que placer une courbe proportionelle qui ait le mesme raport \u00e0 la longueur <span class=\"math\">AB</span>, que la courbe <span class=\"math\">HC</span> a la longueur <span class=\"math\">KH</span>.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "myld",
+            "brouncker",
+            "montre",
+            "mylord",
+            "voulez",
+            "matiere",
+            "vouloir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-11-11 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2072"
+            },
+            {
+                "score": "81%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "80%",
+                "title": "1675-07-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2043"
+            },
+            {
+                "score": "79%",
+                "title": "1675-12-26 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2082"
+            },
+            {
+                "score": "79%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "78%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "78%",
+                "title": "1675-04-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2020"
+            },
+            {
+                "score": "78%",
+                "title": "1675-10-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2068"
+            },
+            {
+                "score": "77%",
+                "title": "1675-09-23 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2056"
+            },
+            {
+                "score": "77%",
+                "title": "1675-11-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2071"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-11-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2072",
+        "language": "French"
+    },
+    "pid": "huyg003/2072",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 1 Nov. 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.359\">J'ay receu vostre derniere, o\u00fa il y auoit iointe celle a Myl<span class=\"sup\">d</span> <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>, qui vous rend graces tres humbles pour le soin que vous voulez bien prendre en luy envoiant auec la premiere bonne commodit\u00e9 vne seconde montre, qu'il aimera bien qu'elle soit d'or, pourv\u00fb qu'elle aye des minutes. Ne faitez donc, ie vous prie, aucun scrupule d'en envoier vne telle le plustost que vous pourrez auec suret\u00e9. Vous m'auez fait justice en ce que vous auez escrit audit Mylord touchant mon integrit\u00e9 en matiere de la controverse qui est entre vous et <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> touchant la nouuelle montre. Mais c'est vn homme (ce dernier) qui abonde tant de son sens propre, que c'est <span class=\"i\">laterem lavare</span>, de le vouloir detourner de l'opinion, dont il s'est preoccup\u00e9, principalement en matiere de la priorit\u00e9 de quelque invention. Je verray pourtant ce qu'il dira l\u00e0 dessus, et vous en donneray advis, comme</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.429\">Monsieur\n<br/>Vostre tr\u00e8shumble et tr\u00e8sobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.613\">Myl<span class=\"sup\">d</span> <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> vous prie de vouloir assigner la maniere de la quelle vous voulez que l'argent soit pay\u00e9 pour la montre que vous luy envoierez. il ne manquera pas de l'observer punctuellement.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.638\">Monsieur, vous vous pouvez servir, s'il vous plait, pour l'envoy de la montre du pacquet qu'on envoye par la poste \u00e0 Monsieur <span class=\"upername\">de Ruvigni</span>, son secretaire m'ayant promis de me faire tenir ce qu'on y aura renferm\u00e9 pour Myl<span class=\"sup\">d</span> <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> ou moy.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.183\">Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> vous respondra par la prochaine ordinaire.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.429\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>, \u00e0 la bibliotheque du Roy \u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

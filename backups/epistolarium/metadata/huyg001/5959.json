@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "salaris",
+            "peage",
+            "gehoord",
+            "koning",
+            "zaak",
+            "brief"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-11-11 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5959"
+            },
+            {
+                "score": "63%",
+                "title": "1664-04-11 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6247"
+            },
+            {
+                "score": "62%",
+                "title": "1662-11-12 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5960"
+            },
+            {
+                "score": "61%",
+                "title": "1663-04-26 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6073"
+            },
+            {
+                "score": "59%",
+                "title": "1662-11-05 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5958"
+            },
+            {
+                "score": "59%",
+                "title": "1664-04-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6246"
+            },
+            {
+                "score": "59%",
+                "title": "1662-08-30 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5902"
+            },
+            {
+                "score": "58%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            },
+            {
+                "score": "58%",
+                "title": "1662-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5796"
+            },
+            {
+                "score": "58%",
+                "title": "1641-06-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5233"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-11-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/5959",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5959",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.237\">De ongeloofelijke dingen, die hier gebeurd zijn, zult gij uit den brief van den heer <span class=\"rpername\" title=\"Langes de Montmirail, Fr\u00e9d\u00e9ric de (1630-1697)\">Lubieres</span> hebben gehoord. De heer <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">de Beauregard</span> spreekt op zeer hoogen toon over het Parlement en alle andere machten; hij schijnt in eene zeer voordeelige positie te verkeeren, dat hij alles kan trotseeren. Hierbij gaan\nstukken over de \u2018peage\u2019. Ik heb niet kunnen verhinderen, dat het Hof het besluit nam, dat aan zijne leden het salaris moest worden uitbetaald. En inderdaad kan men toch ook moeilijk vorderen, dat wij ons ambt bekleeden, zonder salaris te ontvangen. Ik ben naar Pesenas geweest, om den brief van den heer <span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> aan den heer <span class=\"rpername\" title=\"Bazin, Claude de (1617-1684)\">de Besons</span> te overhandigen, die zeide, dat de Koning boos was, omdat men in die zaak van de \u2018peage\u2019 zoo was opgetreden zonder zijn bevel. Ik heb gehoord, dat de Koning den intendant heeft opgedragen, om de zaak der ongelukkige gevangenen te berechten, en er is kans, dat dat slecht voor hen afloopt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce XI<span class=\"sup\">e</span> Novembre 1662.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "horologe",
+            "maens",
+            "wendelinus",
+            "stellen",
+            "beyde",
+            "plaets",
+            "langer",
+            "gevonden"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "82%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "82%",
+                "title": "1682-04-23 (Lantschot, Hendrik van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0071"
+            },
+            {
+                "score": "81%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "81%",
+                "title": "1690-09-28 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2621"
+            },
+            {
+                "score": "81%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "80%",
+                "title": "1671-10-02 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1844a"
+            },
+            {
+                "score": "80%",
+                "title": "1690-12-26 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2650"
+            },
+            {
+                "score": "80%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "80%",
+                "title": "1669-12-06 (Nierop, Dirck Rembrantsz van - Huygens, Constantijn)",
+                "id": "huyg003/1782"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Nieuwe Niedorp (nl)]",
+        "recipient": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0943",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0943",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"nl\" n=\"p1\" r=\"1.161\">Aen <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirck Rembrandtsz.</span> Wiens bries dat in sijn antwoort aan <span class=\"upername\">Cocceius</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.318\">niet eer geantwoordt omdat beproeven wilde. middel eerst gevonden om 't horologe net op sijn maet te stellen. wat geobserveert heb, sal het uijtgeven. sijn redenen en van <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelinus</span> seer los. kan hem nu verseeckeren dat soo wel de experientie als de reden de aequatie confirmeert, soodanigh als bij d'oude en <span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolemaeus</span> en <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Copernicus</span> is beschreven. Te weten uijt beyde d'oorsaecken, Eccentriciteyt en obliquiteit van de Ecliptica. Hoe die gereeckent wert uyt Ephemerides, verklaring door t horologe. Waer 't meest verschil. exempel. Epocha te stellen en hoe het in de maens plaets te nemen verschelen soud. wat dagen langer of korter als middelmatige, wanneer de langste en kortste. Van <span class=\"rpername\" title=\"Brahe, Tycho (1546-1601)\">Ticho Brahe</span> is 't belachelijck die d'eene oorsaeck wil overgeslagen hebben sonder nochtans iets te stellen dat deselve compensere ende te niet doe, ende meent dat in t rekenen van de maens Plaets een besondere effening des tijts magh gemaeckt werden. Aengaende d'observatie van 't pendulum van <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelinus</span> is valsch, soude 1/70 langer moeten wesen 's winters.\nBeyde sijn boecken hebbe met vermaeck gelesen oock sijn andere boek soude te veel van te seggen hebben. dat hij eens hier komt, en mijn naem oock somtijts daer in gespelt gevonden en veeltijts met onverdiende lof, hoor niet dat <span class=\"upername\">Cocceius</span> noch antwoordt. Van wie den brief is die hij in sijn refutatie bijbrenght.</p>\n</div>\n"
+}

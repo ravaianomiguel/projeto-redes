@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-01-26 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0577"
+            },
+            {
+                "score": "85%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "81%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "81%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "80%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            },
+            {
+                "score": "80%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "80%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0992"
+            },
+            {
+                "score": "79%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "79%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "79%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "jndefinit\u00e8",
+            "chordarum",
+            "aequales",
+            "radius",
+            "semicirculi",
+            "rectae",
+            "siue",
+            "singulae",
+            "quadrantis",
+            "cycloidem",
+            "cycloidis",
+            "sinuum",
+            "ducantur",
+            "tangentium",
+            "summa",
+            "sumptus",
+            "semicycloidem",
+            "aim",
+            "diuisi",
+            "correspondentibus"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0576",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0577",
+        "extra": {},
+        "date": "1659-01-26",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0577",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.435\">Propositio Domini <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> Angli. Demonstrata a <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Claudio Mylon</span> die 26. Januarii 1659.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill121.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill121.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.172\">Cyclois quadrupla est diametri Circuli genitoris.</p>\n\n<p lang=\"la\" n=\"p4\" r=\"1.062\">Diuidatur semicirculus primus A<span class=\"i\">bc</span> jn partes aequales jnter se, numero ver\u00f2 jndefinitas vt jn <span class=\"i\">b. f</span> &caet et \u00e0 punctis diuisionum <span class=\"i\">b</span>, <span class=\"i\">f</span>, ducantur totidem rectae <span class=\"i\">b</span> I, <span class=\"i\">f t</span> basi LA parallelae vsque ad Cycloidem jn I et <span class=\"i\">t.</span> tum ab jisdem punctis <span class=\"i\">b</span> ducantur aliae <span class=\"i\">b</span> E retro circulum tangentes, quae fiant singulae aequales arcui jntercepto <span class=\"i\">b f.</span> sumantur jn singulis <span class=\"i\">b</span> I rectae <span class=\"i\">b h</span> aequales rectae <span class=\"i\">b</span> E, et compleantur totidem Rhombi <span class=\"i\">h</span> E, quorum ducantur Diametri <span class=\"i\">b g</span>, siantque rectae IK parallelae singulae singulis <span class=\"i\">b g</span> correspondentibus. Patet ex doctrina motuum compositorum, rectas IK tangere Cycloidem jn punctis I. sumantur IK singulae aequales correspondentibus <span class=\"i\">bg.</span></p>\n<p lang=\"?\" n=\"p5\" r=\"1.038\">facillim\u00e9 demonstrabitur angulos <span class=\"i\">b h g</span> ab A jncepiendo per singula diuisionis puncta <span class=\"i\">b</span>, <span class=\"i\">f</span> et aliis vsque ad C, crescere (?) quantitate anguli diuisionis ad centrum <span class=\"i\">dbf.</span> quare singulae rectae <span class=\"i\">bg</span> erunt Chordae semicirculi (vt in figura N) radio <span class=\"i\">h b</span> descripti et jn totidem partes diuisi jn quot diuisus est semicirculus A <span class=\"i\">b c.</span></p>\n<p lang=\"la\" n=\"p6\" r=\"1.114\">Manifestum quoque est summam tangentium <span class=\"i\">b</span> E aequalem esse semircircumferentiae A <span class=\"i\">b c</span>, quia singulae <span class=\"i\">b</span> E singulis arcubus diuisionis <span class=\"i\">b f</span> positae sunt aequales.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.148\">Sed et rectae IK Cycloidem tangentes vt jn I, aequales quoque sunt portionibus Cycloidis I <span class=\"i\">t</span> quae jpsis sunt contiguae. Nam ob diuisionem semicirculi A <span class=\"i\">b c</span> jndesinitam, portiones Cycloidis jnter duas proximas parallelas <span class=\"i\">b</span> I, <span class=\"i\">f t</span> jnterceptae, rect\u00e9 sumuntur pro Lineis rectis crescentibus ab A per I, <span class=\"i\">t</span>, vsque ad M, similiter ac crescunt jpsae tangentes IK, si quidem motus puncti I Cycloidis portionem I <span class=\"i\">t</span> describentis, aequalis est motui ejusdem puncti I, rectam IK eodem tempore percurrentis. hoc que facil\u00e9 concedetur ab jis qui doctrinae Jndiuisibilium et motuum compositorum non sunt Ignari.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.012\">Quare omnes tangentes IK simul sumptae aequales sunt semicycloidi A I M.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.395\">Est ergo semicircumferentia A <span class=\"i\">b c</span> ad semicycloidem AIM, vt summa tangentium <span class=\"i\">b</span> E ad summam tangentium I K. siue vt radius <span class=\"i\">h b</span> indefinit\u00e8 sumptus ad summam Chordarum semicirculi jndefinit\u00e8 diuisi, vt jn figur\u00e2 N. siue vt radius rotae A<span class=\"i\">d</span> toties sumptus ad summam Chordarum semicirculi A <span class=\"i\">b c.</span></p>\n<p lang=\"la\" n=\"p10\" r=\"1.279\">Sed summa Chordarum semicirculi A <span class=\"i\">b c</span> aequalis est duplae summae sinuum rectorum quadrantis ejusdem rotae jn totidem partes jndefinit\u00e8 diuisi, jn quot nemp\u00e8 semirota A <span class=\"i\">b c</span> diuisa est.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.318\">Et Radius est ad Quadrantem (siue diameter AC est ad semicircumferentiam A<span class=\"i\">bc</span>) ut summa sinuum rectorum ejusdem quadrantis, ad duplum radii A<span class=\"i\">d</span> toties sumpti. quod facil\u00e8 demonstrabitur. et hoc quidem jam pridem a <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">Roberuallio</span> demonstratum est.\nQuare ex aequo et jn ratione perturbat\u00e2. Diameter AC est ad semicycloidem AIM, vt Radius A<span class=\"i\">d</span> jndefinities sumptus, ad duplum ejusdem radii A <span class=\"i\">d</span> toties sumpti hoc est vt 1. ad 2.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.175\">Igitur jntegra Cyclois est Quadrupla diametri AC quod erat demonstrandum.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.093\"><table>\n<tr>\n<td>Diameter AC</td>\n<td>Semicircumferentia A B C</td>\n<td>Semicyclois A I M</td>\n<td>Radius jndefinit\u00e8 A <span class=\"i\">d</span></td>\n<td>Summa chordarum siue dupla summa Sinuum quadrantis</td>\n<td> Duplum radii A <span class=\"i\">d</span> jndefinit\u00e8.</td>\n</tr>\n</table></p>\n</div>\n"
+}

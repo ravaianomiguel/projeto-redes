@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "cric",
+            "cylindre",
+            "planche",
+            "pouce",
+            "cost\u00e8",
+            "attach\u00e8",
+            "epesseur",
+            "ciment",
+            "fer",
+            "robinet",
+            "bacquet",
+            "anses",
+            "platine",
+            "tuyau",
+            "cuivre",
+            "trou",
+            "empescher",
+            "pouces",
+            "piece",
+            "haut"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-07 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1139a"
+            },
+            {
+                "score": "71%",
+                "title": "1663-02-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1097"
+            },
+            {
+                "score": "71%",
+                "title": "1672 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1872"
+            },
+            {
+                "score": "70%",
+                "title": "1673-07-08 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1958"
+            },
+            {
+                "score": "69%",
+                "title": "1659-03-05 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0593"
+            },
+            {
+                "score": "69%",
+                "title": "1691-08-16 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2691"
+            },
+            {
+                "score": "69%",
+                "title": "1662-02-03 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0963"
+            },
+            {
+                "score": "68%",
+                "title": "1683-08-04 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2310"
+            },
+            {
+                "score": "68%",
+                "title": "1683-08-05 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2309"
+            },
+            {
+                "score": "68%",
+                "title": "1662-02-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0977"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Habert de Montmort, Henri Louis (1600-1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1139a",
+        "language": "French"
+    },
+    "pid": "huyg003/1139a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.409\">la hauteur de toute la machine AB 2 pieds 9 pouces. CD l'un des costez de la planche superieure 1 pied. TV le cost\u00e8 du quarr\u00e8 attach\u00e8 7 pouces. EF et GH qui font la croix d'en bas. chacun de 2 pieds. la distance entre la planche CD et NM est determin\u00e9e par le cylindre de cuivre, car il faut que les 2 soustiens du cylindre P et Q appuient sur la planche NM, et que le dessus du cylindre entre dans la planche CD environ un quart de pouce. l'epesseur des planches CD et NM soient d'un pouce et trois quarts et qu'elles soient de bois de chesne.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.507\">MQ et NP sont deux barres de fer de l'epesseur d'environ un demi pouce, les quelles l'on passe par dessous les 2 anses du cylindre apres qu'on l'a mis en sa place. Le trou de la planche NM, est fait comme dans la figure a cost\u00e8, afin que le cylindre avec ses anses et la piece du robinet y puissent passer.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.314\">Il faut tellement attacher le pignon L et le fer K, que le cric y passe juste entre deux. le fer K est attach\u00e8 sur la planche N, pour empescher que le cric ne puisse aucunement reculer.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.442\">R est un bacquet pour recevoir le peu d'huile et d'eau qui passent par le petit trou S, que l'on ferme avec un morceau de cuir huil\u00e8 lors que l'on tire le cric vers en haut: et il faut que ce bacquet se puisse oster pour quand l'on veut retirer et remettre le cylindre.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.401\">Pour empescher que le piston attach\u00e8 au cric ne puisse monter jusqu'au haut du tuyau (car il faut qu'il y reste 2 ou 3 doigts pour contenir de l'eau), il faut boucher avec du plomb une dent du cric.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.290\">le petit tuyau par lequel l'air du Recipient s'ecoule dans le cylindre, est soud\u00e8 d'un cost\u00e8 a la platine de cuivre rebordee qui contient le ciment, et de l'autre cost\u00e8 a un \u00bd pouce du bout il a une petite platine quarr\u00e9e qui se colle avec du ciment mol contre la piece du robinet. Ce tuyau est de la grosseur d'environ 3 lignes.</p>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill130.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill130.gif\"/></div></p>\n</div>\n"
+}

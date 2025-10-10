@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-12 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0569"
+            },
+            {
+                "score": "68%",
+                "title": "1664 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1302"
+            },
+            {
+                "score": "63%",
+                "title": "1665-04 (Bertet, Jean - Huygens, Constantijn)",
+                "id": "huyg003/1376"
+            },
+            {
+                "score": "62%",
+                "title": "1665-09-15 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1459"
+            },
+            {
+                "score": "59%",
+                "title": "1659 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0682"
+            },
+            {
+                "score": "58%",
+                "title": "? (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0734"
+            },
+            {
+                "score": "57%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "55%",
+                "title": "1677-12-30 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2114"
+            },
+            {
+                "score": "55%",
+                "title": "1658-10-26 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0540"
+            },
+            {
+                "score": "54%",
+                "title": "1683-02-06 (Huygens, Christiaan - Alberghetti, Sigismondo)",
+                "id": "huyg003/2289"
+            },
+            {
+                "score": "53%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fixa",
+            "australi",
+            "venus",
+            "latitudine",
+            "stella",
+            "graduum",
+            "gradus",
+            "tunc",
+            "temporis"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0568",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0569",
+        "extra": {},
+        "date": "1658-12",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0569",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.178\">Anno 1658. Decembris 17. die \u2642 Hora 5.\u203230 vesperi Venus distabat a stella 5<span class=\"sup\">ae</span>. magnitudinis quae est sequens in dorso \u2643.\u203233. erat Venus in latitudine meridionaliori quam fixa, & in azimutho occidentaliori \u20328. Stella fixa altior erat Venere supra horizonten \u203231. erat tunc temporis fixa in \u2652 gradus 12.\u203256. Australi graduum. 1.\u203216\u00bd. Calculum ex Philolaicis nondum deduxi, sed tunc temporis habet <span class=\"rpername\" title=\"Eichstadt, Lorenz (1596-1660)\">Eichstadius</span> ex Rudolphinis \u2640 in \u2652 gradus 12.25 cum latitudine Australi graduum 1.\u203228. optime cum coelo congruentem.</p>\n</div>\n"
+}

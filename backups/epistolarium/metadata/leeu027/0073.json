@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "stellingen",
+            "verstaen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-07-22 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0073"
+            },
+            {
+                "score": "84%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "84%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "84%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "84%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "83%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "83%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "82%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "82%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "82%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "4-104"
+        },
+        "date": "1683-07-22",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Heinsius, Antoni (1641-1720)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0073",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0073",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">dese 22<span class=\"sup\">e</span> Julij 1683. jn Delft.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.269\">Sijn Excellentie d'Heere\n<br/>M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Heinsius, Antoni (1641-1720)\">Antonj Heijnsius</span>.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.589\">Hoog geeerde Heere.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.238\">Jn Sijn Exc<span class=\"sup\">e</span> aen genamen vanden 7<span class=\"sup\">e</span> Junij was mij aengenaem te verstaen, dat Sijn Exc<span class=\"sup\">e</span> een wel gevallen had in mijne speculatien en onder soekingen. alleen ben ik bedugt, dat Sijn Exc<span class=\"sup\">e</span> een grooter gevoelen van mijne stellingen sal gehad hebben als die wel inder daat sijn.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.280\">Jk heb de klerk <span class=\"upername\">Lansvelt</span> van mijne laaste stellingen die ik aende Coni: Soci: in Engelant heb gesonden laten maken, die hier nevens gaen.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.240\">Jk sal gaerne verstaen hoe dese mijne ondersoekingen en gedagten Sijn Exc: en andere, waer aen Sijn Exc<span class=\"sup\">e</span> die mogt communiceren sullen bevallen, en sal na presentatie van mijn onderdanigste dienst, en wenschende dat Sijn Exc<span class=\"sup\">e</span> met gesontheijt in ons Vaderlant mag arriveren blijven</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p7\" r=\"1.104\">Sijn Exc<span class=\"sup\">e</span>\n<br/>Dienstwilligen Dienaer\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.052\">[Ms.}\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhouck</span> 22 July } 1683]\n<br/>R10 Sept.}</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-02-19 (Groot, Hugo de - Junius, Franciscus)",
+                "id": "groo001/3982"
+            },
+            {
+                "score": "86%",
+                "title": "1638-09-23 (Groot, Hugo de - Junius, Franciscus)",
+                "id": "groo001/3772"
+            },
+            {
+                "score": "86%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3016"
+            },
+            {
+                "score": "85%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "85%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "84%",
+                "title": "1617-09-28 (Groot, Hugo de - Cunaeus, Petrus)",
+                "id": "groo001/0536"
+            },
+            {
+                "score": "84%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "84%",
+                "title": "1623-06-21 (Groot, Hugo de - Hotman de Villiers, Jean)",
+                "id": "groo001/0839"
+            },
+            {
+                "score": "84%",
+                "title": "1629-12-06 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1456"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "patricio",
+            "lectionum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Junius, Franciscus (1591-1677)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "London (gb)",
+        "pid": "groo001/3982",
+        "extra": {},
+        "date": "1639-02-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/3982",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.141\">Vir eruditissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.224\">Plurimum Iuniis duobus Patricio Franciscoque debeo pro datis liberaliter,\ntransmissis diligenter lectionum discrepantiis. Sunt in illis observatu digna non pauca, quibus suus erit usus, sed nunc maxime evangelia me occupant; quare si cumulare beneficium beneficio velis et me earum lectionum, quae ad Marcum, Lucam, Ioannem pertinent, compotem facere, felicem me tanto munere judicabo. Rogo autem, ut tua comitate et gratiae agantur D. Patricio, quod haec mihi praestiterit, et D. <span class=\"rpername\" title=\"Selden, John (1584-1654)\">Seldeno</span>, quod vir meo judicio maximus, mei vivat memor. Exspectabimus ejus quicquid est. Non potest enim non egregium esse, quod ab ipso proficiscitur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.102\">De loco <span class=\"upername\">Claudiani</span> et mihi in mentem venerat posse defendi, si animantium, non quae conspiciuntur, sed quae finguntur formas velis impressas intelligamus.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.099\">Vale, <span class=\"rpername\" title=\"Junius, Franciscus (1591-1677)\">Iuni</span> optime.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.007\">Tuus jure veteri\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.455\">Scribebam Lutetiae IX/XIX Februarii MDCXXXIX.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.200\">Res Scotiae si in melius procedant laetus id intelligam.</p>\n</div>\n"
+}

@@ -1,0 +1,92 @@
+{
+    "keywords": {
+        "words": [
+            "epicyclo\u00efde",
+            "cercle",
+            "raion",
+            "circonference",
+            "generateur",
+            "bhg",
+            "bif",
+            "correspondantes",
+            "roule",
+            "rou\u00ebs",
+            "rou\u00eb",
+            "paralleles",
+            "grosseur",
+            "meme",
+            "lignes",
+            "centre",
+            "point"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1686 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2449"
+            },
+            {
+                "score": "72%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "69%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "69%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "69%",
+                "title": "1637-10-05 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2122"
+            },
+            {
+                "score": "68%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            },
+            {
+                "score": "68%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "66%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "66%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "66%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1686",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fatio de Duillier, Nicolas (1664-1753)",
+        "pid": "huyg003/2449",
+        "language": "French"
+    },
+    "pid": "huyg003/2449",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill11.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill11.gif\"/></div></p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">de Duillier</span></p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.354\"><span class=\"i\">ab</span> raion d'une des rou\u00ebs. <span class=\"i\">bd</span> raion de l'autre rou\u00eb. <span class=\"i\">cb</span> raion d'un cercle dont le centre est <span class=\"i\">c</span>. Si le cercle <span class=\"i\">cb</span> roule sur la circonference <span class=\"i\">bf</span>, et que par le point attach\u00e9 <span class=\"i\">b</span> hors de sa circonference si l'on veut il decrive une epicyclo\u00efde interieure <span class=\"i\">bif</span>. Et si le meme cercle <span class=\"i\">cb</span> roule sur la circonference <span class=\"i\">bg</span> et que par le m\u00eame point <span class=\"i\">b</span> il d\u00e9crive l'epicyclo\u00efde <span class=\"i\">bhg</span>. Les deux epicyclo\u00efde <span class=\"i\">bhg</span>, <span class=\"i\">bif</span>, agiront l'une contre l'autre avec une meme force, lors que l'une ou l'autre des rou\u00ebs sera meu\u00eb egalement.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.482\">Au lieu du point generateur <span class=\"i\">b</span> pris au dedans ou dehors de la circonference et qui est sans grosseur on peut prendre pour generateur des figures correspondantes, un cercle decrit du centre <span class=\"i\">b</span> de quelque diametre que ce soit, et ce cercle alors\nest comme un point generateur qui a quelque grosseur. Les bords du cercle decrivent pendant le mouvement deux lignes paralleles pour une rou\u00eb et deux lignes paralleles pour l'autre; les deux interieures sont correspondantes entrelles et les deux exterieures le sont aussi entr'elles.</p>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "comete",
+            "trouuer",
+            "pensees",
+            "chemin",
+            "observation",
+            "long",
+            "pere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1327"
+            },
+            {
+                "score": "83%",
+                "title": "1665-01-29 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1317"
+            },
+            {
+                "score": "83%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "81%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "79%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "79%",
+                "title": "1665-07-09 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1428"
+            },
+            {
+                "score": "79%",
+                "title": "1665-01-15 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1310"
+            },
+            {
+                "score": "78%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "78%",
+                "title": "1661-06-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0868"
+            },
+            {
+                "score": "78%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1327",
+        "language": "French"
+    },
+    "pid": "huyg003/1327",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">le 12 f\u00e9vrier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.315\">Ne m'avoit pas demand\u00e8 les copies de sa lettre. je la luy envoie et les autres aussi, tout ce qu'il y a du comete, n'ayant pu trouuer de copiste qui put lire vostre escriture. la comete a asseurement pass\u00e8 par dessus le bec du corbeau, et mon observation est tres certaine. J'ay dit que le chemin du comete continu\u00e8 retrorsum coupoit l'Ecliptique au 4<span class=\"sup\">o</span>. de \u264e. c'est a dire en continuant ce chemin comme si c'estoit un grand cercle dont il differe peu.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.437\">Je ne m'estonne pas que le Jesuite de Bordeaux soit tomb\u00e8 dans la mesme hypothese de la ligne droite puis qu'elle est dans le trait\u00e8 de <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Kepler</span> de Cometis qui donne la methode.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.305\">point pri\u00e8 de ne comuniquer a personne vos pensees.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.375\">de trouuer la trajectoria recta de la comete en appliquant la regle sur les lignes qu'il appelle visorias, et il tache aussi de la poser tellement que le mouuement de la comete soit tousjours egal, mais quand il ne le peut trouuer il prend par contrainte le mouvement acceler\u00e8 ou retard\u00e8, au lieu du quel et mieux a mon avis l'on pourroit courber un peu le chemin de la comete pour satisfaire aux lieux observez. J'attens aussi des observations exactes, et l'on m'en a promis de Leyden il y a long\ntemps. mes pensees a <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span>. Succes des pendules a Mon Pere et Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.092\">Il y a long temps que j'ay mand\u00e8 la retractation du Pere <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabri</span>. derniere observation du Comete. en..</p>\n</div>\n"
+}

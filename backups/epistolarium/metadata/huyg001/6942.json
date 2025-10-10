@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-05-24 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6942"
+            },
+            {
+                "score": "52%",
+                "title": "1637-05-24 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/1555"
+            },
+            {
+                "score": "52%",
+                "title": "1673-03-16 (Huygens, Constantijn - Leiden van Leeuwen, Dirck van)",
+                "id": "huyg001/6888"
+            },
+            {
+                "score": "51%",
+                "title": "1687 (Huygens, Christiaan - Boudaen, Susanna)",
+                "id": "huyg003/2508"
+            },
+            {
+                "score": "51%",
+                "title": "1621-08-08 (Haen, Johan de - Groot, Hugo de)",
+                "id": "groo001/0674"
+            },
+            {
+                "score": "50%",
+                "title": "1641-04-05 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/2683"
+            },
+            {
+                "score": "50%",
+                "title": "1691-01-01 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2656"
+            },
+            {
+                "score": "50%",
+                "title": "1639-05-21 (Groot, Hugo de - Salm-Kyrburg, Johann Kasimir von)",
+                "id": "groo001/4120"
+            },
+            {
+                "score": "50%",
+                "title": "1659-01-19 (Huygens, Constantijn - Aerssen, Cornelis van)",
+                "id": "huyg001/5599"
+            },
+            {
+                "score": "49%",
+                "title": "1637-10-02 (Groot, Hugo de - Cloeck, Pieter)",
+                "id": "groo001/3278A"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-05-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Beringhen, Henri de (1603-1692)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6942",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6942",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.224\">Van ganscher harte deel ik in uwe droefheid bij het verlies van uw zoon.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 24<span class=\"sup\">e</span> May 1674.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-07-01 (Huygens, Constantijn - Guiran, de)",
+                "id": "huyg001/6571"
+            },
+            {
+                "score": "40%",
+                "title": "1665-11-20 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/6475"
+            },
+            {
+                "score": "40%",
+                "title": "1644-12-23 (Hoefnagel, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/3856"
+            },
+            {
+                "score": "38%",
+                "title": "1644-09-16 (Lansame, Marie - Huygens, Constantijn)",
+                "id": "huyg001/3758"
+            },
+            {
+                "score": "34%",
+                "title": "1646-08-24 (Dauber, Johann Henryk - Huygens, Constantijn)",
+                "id": "huyg001/4431"
+            },
+            {
+                "score": "33%",
+                "title": "1627-03-15 (Huygens, Constantijn - Noot, Louise van der)",
+                "id": "huyg001/0346"
+            },
+            {
+                "score": "33%",
+                "title": "1666-05-27 (Huygens, Constantijn - Milet, Etienne de)",
+                "id": "huyg001/6559"
+            },
+            {
+                "score": "31%",
+                "title": "1660-04-12 (Huygens, Constantijn - Pelnitz, Gerardt Bernard von)",
+                "id": "huyg001/5642"
+            },
+            {
+                "score": "31%",
+                "title": "1622-03-11 (Groot, Hugo de - ?)",
+                "id": "groo001/0730A"
+            },
+            {
+                "score": "31%",
+                "title": "1624-03-05 (Edmond, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/0217"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-07-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Guiran, de (fl. 1665-1668)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6571",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6571",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.272\">Het verheugt mij, dat gij uw braven vader als raadsheer zijt opgevolgd.....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce prem.<span class=\"sup\">r</span> de Juillet 1666.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "livre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-08 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1477"
+            },
+            {
+                "score": "77%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "76%",
+                "title": "1665-07-09 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1428"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            },
+            {
+                "score": "75%",
+                "title": "1687-05-01 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2455"
+            },
+            {
+                "score": "75%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "75%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "75%",
+                "title": "1692-10-09 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2767"
+            },
+            {
+                "score": "75%",
+                "title": "1632-05-10 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1051"
+            },
+            {
+                "score": "75%",
+                "title": "1656-08 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0329"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Petit, Pierre (1598-1677)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1477",
+        "language": "French"
+    },
+    "pid": "huyg003/1477",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">8 Octobre.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Petit, Pierre (1598-1677)\">Petit</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.442\">Observation de l'ombre du satellite. Ecrit doctement et de la fa\u00e7on quil faut pro captu lectorum qu'il s'estoit destin\u00e8. Diray mes pensees sur son livre quand je le verray. sa maniere de calculer la parallaxe ne vaut rien. Periode de 46 ans. il faudroit que les routes fussent parallelles.\nNe scavois pas qu'il n'estoit que demi <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Coperniciste</span>. Nous verrons ce que dira <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span>. Il est bon que ces observations du mouuement courbe de la comete soient transmises a la posterit\u00e8. C'est ce qu'il y a de plus remarquable, a cause de l'argument qu'on en peut tirer pour <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Copernic</span>. que je m'estonne que vous n'avez pas veu si vous auez leu le livre de <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Cepler</span> des Cometes. l'Opinion de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> en cecy ne m'a jamais pleu. mon pere revenu.</p>\n</div>\n"
+}

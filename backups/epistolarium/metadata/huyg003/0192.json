@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "87%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            },
+            {
+                "score": "87%",
+                "title": "1659-07-29 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0643"
+            },
+            {
+                "score": "87%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "87%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "87%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "86%",
+                "title": "1656-03-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0269"
+            },
+            {
+                "score": "86%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "86%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "circulo",
+            "exemplar"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Gent (be)]",
+        "pid": "huyg003/0192",
+        "extra": {},
+        "date": "1654-07-03",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0192",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Patri <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio \u00e0 Sancto Vincentio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.253\">Cum in aestimandis lucubrationibus meis aequissimum te judicem antehac expertus fuerim Vir Clarissime non committendum putavi ut non haec quoque inventa examini tuo subjicerem. Iam ante certiorem te feci in circulo occupatum me teneri, e\u00e2dem illa epistola in qua brevem reprehensionem scripseram circa Nobilissimi <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinneri</span> Elucidationem. quae utrum perlata fuerit nec ne adhuc mihi incertum est. Quae igitur promisi hic tenes, et puto non levis momenti proprietates in circulo nobis animadversas reperies, sed quas potius miraberis non ante \u00e0 veteribus geometris aut \u00e0 te ipso quoque inspectas fuisse. Aliquas etiam Problematum compositiones una prodire sivi, ut simul omnibus amicis impertiri possem quas separatim aliquibus antea descripseram. In his aliam invenies ad sphaerae sectionem et meliorem puto e\u00e2 quam olim tibi ostendi. De medijs proportionalibus item diversas constructiones offendes; sed has fortasse magni non facies, quod de plana constructione nondum desperes, quae nobis quidem impossibilis videtur. Caeterum an adhuc in ea inquisitione persistas ignoro, atque \u00e8 proximis tuis intelligere cupio, uti et judicium tuum circa reliquas istas quas mittimus demonstrationes. Ad <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinnerum</span> si qua sese offert occasio exemplar ut deferri cures etiam atque etiam te rogo. Epistolam ipsi misi solita vi\u00e2 et libellum expectare illum jussi.\nAlterum quoque ad Dominum <span class=\"rpername\" title=\"Sarasa, Alfonse Antonio (1618-1667)\">Sarasam</span> exemplar curae tuae commendo, cui meo nomine excusationem quoque si placet adscribes, prae magna temporis angustia impediri me quo minus ipsum quoque nunc compellare queam, quod alioqui nunquam facere omisissem. Ad fontes Spadanos nimirum iter auspicamur crastino uti arbitror, vixque \u00e0 Typographis hesterno die exemplaria prima nactus sum, quibus nunc quoquo versus destinandis aegre sufficio. Itaque nec ad te pluribus nunc agere mihi conceditur. Vale.</p>\n</div>\n"
+}

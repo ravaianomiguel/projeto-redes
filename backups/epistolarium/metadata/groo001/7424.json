@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-04-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7424"
+            },
+            {
+                "score": "88%",
+                "title": "1644-10-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7068"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "88%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "88%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "88%",
+                "title": "1636-02-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2475"
+            },
+            {
+                "score": "87%",
+                "title": "1637-02-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2955"
+            },
+            {
+                "score": "87%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "87%",
+                "title": "1635-10-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2298"
+            },
+            {
+                "score": "87%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "87%",
+                "title": "1644-12-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7208"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "miror",
+            "dominus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7424",
+        "extra": {},
+        "date": "1645-04-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/7424",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.020\">Parlamentum Parisiense ad labores suos rediit, sed non sine sensu accepti doloris. In aliis quoque parlamentis magni questus. Barillonus Lugduni manet; caeteri senatores in agris suburbanis. Pecuniae difficillime expediuntur et Languedocia aegre paret. Rosae strenue obsidentur a Gallis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.176\">Miror circa res Indicanas tam diu haesitari. Tempus appropinquat rerum Monasterii et Osnabrugi, quare non est quod qui mittere eo volunt, diutius id differant. Esse in Graecia quosdam calvinisantes non mirum est: Graeculus esuriens. Sed maior pars, ut audio, veteres sententias ac ritus defendit. Dominus\n<span class=\"rpername\" title=\"Haga, Cornelis (1578-1654)\">Haga</span> instat veteri suo instituto. Quod principem in senatu venire sperat, miror.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.080\">Comoedias et tragoedias quae sunt optimae huius temporis etiam me absente uxor et filia bene indicare poterunt et per idoneos homines transmittere. Dominus <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufdius</span>\nnunc ruri est. Ubi redierit, consilium, eius de meo itinere explorabo, Deo interim supplicans nos omnes ut sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 22 Aprilis 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.125\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmo Grotio</span>, iurisconsulto.</p>\n</div>\n"
+}

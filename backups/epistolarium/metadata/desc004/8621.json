@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-02-07 (Brasset, Jean - Descartes, Ren\u00e9)",
+                "id": "desc004/8621"
+            },
+            {
+                "score": "79%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "78%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8677"
+            },
+            {
+                "score": "78%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "78%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "78%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "77%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/6459"
+            },
+            {
+                "score": "77%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8667"
+            },
+            {
+                "score": "77%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "france",
+            "jour",
+            "mal"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Brasset, Jean (1591-)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Egmond-Binnen (nl)",
+        "pid": "desc004/8621",
+        "extra": {
+            "alt_id": [
+                "AM8-009-621",
+                "AT506",
+                "EJB680"
+            ]
+        },
+        "date": "1648-02-07",
+        "language": "French"
+    },
+    "pid": "desc004/8621",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.490\">J'envie \u00e0 cette lettre le bonheur qu'elle aura de vous\nvoir \u00e0 Egmond, apr\u00e8s en avoir \u00e9t\u00e9 priv\u00e9 \u00e0 La Haye par le\nprompt passage que vous y f\u00eetes l'autre jour. Les outrages\nque font les amis doivent toujours \u00eatre support\u00e9s, puisque\nleur contentement est pr\u00e9f\u00e9rable au n\u00f4tre propre. Voici\nce qui vient du fond du Nord vous visiter \u00e0 son entr\u00e9e. Il\nme semble que M. <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span> serait bien aise d'avoir votre\nconversation dans le climat plus temp\u00e9r\u00e9 de la France;\nmais ses d\u00e9sirs sont sujets \u00e0 d'autres dispositions, et l'utilit\u00e9\nde ses services exige de lui l'ob\u00e9issance, au lieu d'une satisfaction qui lui serait bien douce. Il a du moins le plaisir\nd'\u00eatre en lieu o\u00f9 il ne voit que des sentiments unanimes\npour une fermet\u00e9 d'union avec la France. Nous ne pouvons\npas dire le m\u00eame ici. J'esp\u00e8re n\u00e9anmoins qu'enfin un mal\nqui ne corrompt pas toute la masse de l'\u00e9tat se rendra\nrem\u00e9diable. Dieu merci, nous sommes en posture en France\nde continuer la guerre, si la duret\u00e9 de nos ennemis nous y\noblige. Ce n'est pas qu'en se disposant \u00e0 nous faire raison,\n<span class=\"pageBreak\"/>\nnous ne soyons pr\u00eats de la recevoir. M. le <span class=\"upername\">duc de Longueville</span>\nest parti de Munster le 3 pour la Cour. Il y a laiss\u00e9 son train\navec intention d'y retourner, si une meilleure constitution\nd'affaire le redemande. Je crois que, dans un jour ou deux,\nnous <l'> irons voir passer \u00e0 Dordrecht et de l\u00e0 en\nZ\u00e9lande. Les choses vont toujours tr\u00e8s mal \u00e0 Naples pour\nles Espagnols, et sont bien \u00e9loign\u00e9es de l'accommodement\nque leurs partisans publient ici. Tout l'Abruzzo et la Pouille\nsont dans le soul\u00e8vement, et le Milanais fort \u00e9branl\u00e9. Pour\nmoi, je demeure constamment...</p>\n</div>\n"
+}

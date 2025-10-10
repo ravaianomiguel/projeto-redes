@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "u\u00f3tre",
+            "yci",
+            "enuoier",
+            "libert\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-10-26 (Borghese, Giovanni Battista - Huygens, Christiaan)",
+                "id": "huyg003/2282"
+            },
+            {
+                "score": "81%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "81%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "81%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "80%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "80%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "80%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "80%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "79%",
+                "title": "1640-08-14 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4256"
+            },
+            {
+                "score": "79%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-10-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Rotterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Borghese, Giovanni Battista (1639-1717)",
+        "pid": "huyg003/2282",
+        "language": "French"
+    },
+    "pid": "huyg003/2282",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Rotterdam ce 26 Oct. 1682.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.475\"> Je ne suis \u00e9t\u00e9 point surpris d'aprendre de u\u00f3tre lettre la bont\u00e9, auec la quelle, uous auez pardonez la libert\u00e9, que je pris de uous enuoier la lunette d'approche,\ndont je vous parla \u00e0 la Haye, parceque l'esperience que j'auois de uos graces, mauoit conseill\u00e9 de menager un rencontre si heureux comme de uous la pouuoir enuoyer par Monsieur <span class=\"rpername\" title=\"Leu de Wilhem, Maurits le (1643-1724)\">de Vilm</span> u\u00f3tre cousin, qu'il n'at infinimant diminu\u00e9e la honte, que j'auois de uous enuoier une piece touste gat\u00e9e par le voiage, et qui n'auoit rien de bon en soi m\u00e9me, que la renom\u00e9e du maitre qu'il l'ut trauaill\u00e9e. Quand je n'ay autre sujet de retourner yci, uous y continuant u\u00f3tre sejour comme uous me faites la grace de m'\u00e9crire jy repasserai expres pour auoir le bonheur de m'approfiter de u\u00f3tre tres agreable conuersation. Cepandant Monsieur uous receuray la reponse de Monsieur <span class=\"upername\">Matari</span> (?) lui aiant desja \u00e9crit il y a quince jours. Je suis \u00e9t\u00e9 contraint de m'arreter yci plus longtems que je n'auois pens\u00e9 \u00e0 cause d'attendre la commodit\u00e9 pour passer en Angleterre. Je uous prie \u00e0 pardonner les fautes de ma plume qui n'at point de connoissance dans la langue, dans la quelle je prend la libert\u00e9 de uous repondre en me disant Monsieur que je suis</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.294\">vostre affect servr.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

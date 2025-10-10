@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-04-17 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7530"
+            },
+            {
+                "score": "81%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "81%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "81%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "80%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "80%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "80%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "80%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "80%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "80%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "adresse"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Utrecht (nl)",
+        "pid": "desc004/7530",
+        "extra": {
+            "alt_id": [
+                "AM7-039-530",
+                "AT428",
+                "EJB586"
+            ]
+        },
+        "date": "1646-04-17",
+        "language": "French"
+    },
+    "pid": "desc004/7530",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.610\">Puisque vous avez une cause entre les mains, en laquelle\non fait souvent mention de moi, et o\u00f9 il peut arriver plusieurs incidents que j'ai int\u00e9r\u00eat de savoir, je vous supplie\nde trouver bon que je m'adresse \u00e0 vous, pour en apprendre\nle succ\u00e8s et les particularit\u00e9s qui me concernent. La profession d'Avocat que vous faites, et l'\u00e9quit\u00e9 de ma cause m'assurent que vous ne refuserez pas de me recevoir ici au\nnombre de vos clients, outre que la connaissance que j'ai\nde votre courtoisie, et l'amiti\u00e9 que les Math\u00e9matiques m'ont\nfait autrefois avoir avec M.<span class=\"sup\">r</span> votre fils, qui les savait en perfection, et e\u00fbt pu y surpasser tous les autres, s'il e\u00fbt v\u00e9cu,\nme promettent que cette occasion de m'obliger ne vous sera\npas d\u00e9sagr\u00e9able. Je n'eusse toutefois os\u00e9 vous supplier de la\nprendre, crainte qu'elle ne vous fasse acqu\u00e9rir les mauvaises\ngr\u00e2ces de Monsieur <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Voetius</span>, si je n'\u00e9tais assur\u00e9 que vous les\navez d\u00e9j\u00e0, autant que vous les sauriez jamais avoir, puisque\nvous d\u00e9fendez celui qu'il poursuit; et il est si violent, en\ntout ce qu'il fait, que je ne puis croire que le pouvoir qu'on\n<span class=\"pageBreak\"/>\nlui a laiss\u00e9 usurper en votre ville, soit de dur\u00e9e;\nmais l'obligation que je vous aurai, sera \u00e9ternelle, et je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.433\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>tr\u00e8s acquis serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.200\">D'Egmond binnen, le 7/17 Avril 1646.</p>\n</div>\n<div class=\"postscriptum\">\n<p lang=\"fr\" n=\"p5\" r=\"1.176\">On adresse les lettres qu'on prend la peine de m'\u00e9crire\n<br/>aen M.<span class=\"sup\">r</span> <span class=\"upername\">Adam Sp\u00fccker</span>\n<br/>Meester int Weeshuys\n<br/>tot Alckmaer.</p>\n</div>\n</div>\n"
+}

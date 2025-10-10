@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Beeckman, Isaac (1588-1637)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1002",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "Middelburg (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-005-002",
+                "AT",
+                "EJB010"
+            ]
+        },
+        "date": "1619-03-26",
+        "language": "Latin"
+    },
+    "pid": "desc004/1002",
+    "keywords": {
+        "words": [
+            "solvi",
+            "qu\u00e0m",
+            "cubos",
+            "utr\u00f9m",
+            "quaestiones",
+            "instrumentis",
+            "absolutum",
+            "discedam",
+            "tant\u00f9m",
+            "ideoque",
+            "unaquaeque",
+            "imaginari",
+            "aequationum",
+            "redii",
+            "numerum",
+            "repperi",
+            "existimo",
+            "minuta",
+            "radices",
+            "aliae"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1619-03-26 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "desc004/1002"
+            },
+            {
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "score": "85%",
+                "id": "desc004/7520"
+            },
+            {
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "score": "84%",
+                "id": "huyg003/2452"
+            },
+            {
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "score": "84%",
+                "id": "huyg003/1927"
+            },
+            {
+                "title": "1657-10-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "score": "84%",
+                "id": "huyg003/0416"
+            },
+            {
+                "title": "1656-06-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "score": "84%",
+                "id": "huyg003/0307"
+            },
+            {
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "score": "84%",
+                "id": "huyg003/0438"
+            },
+            {
+                "title": "1658-06-07 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "score": "84%",
+                "id": "huyg003/0489"
+            },
+            {
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "score": "84%",
+                "id": "huyg003/0224"
+            },
+            {
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "score": "84%",
+                "id": "desc004/4234"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.144\">Licebit saltem, opinor, vale mittere per epistolam, quod\ntibi discedens dicere non potui. Ante 6 dies huc redii, ubi\nMusas meas diligentius excolui qu\u00e0m unquam hactenus.\nQuatuor enim \u00e0 tam brevi tempore insignes et plane novas\ndemonstrationes adinveni, meorum circinorum adjumento.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.312\">Prima est celeberrima de dividendo angulo in aequales\npartes quotlibet. Tres aliae pertinent ad aequationes\ncub(ic)as: quarum primum genus est inter numerum absolutum, radices, et cubos; alterum, inter numerum absolutum,\n<span class=\"pageBreak\"/>\nquadrata, et cubos; tertium denique, inter numerum absolutum, radices, quadrata, et cubos. Pro quibus 3 demonstrationes repperi, quarum unaquaeque ad varia membra\nest extendenda propter varietatem signorum + et -. Quae\nomnia nondum discussi; sed facile, meo judicio, quod in\nunis repperi ad alia applicabo. Atque hac arte quadruplo\nplures quaestiones et longe difficiliores solvi poterunt, qu\u00e0m\ncommuni Algebr\u00e2; 13 enim diversa genera aequationum\ncubicarum numero, qualia tant\u00f9m sunt tria aequationum\ncommunium: nempe inter <span class=\"math\">1<span class=\"figure\"><img alt=\"[cossic2.png]\" height=\"15\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/cossic2.png\" width=\"14\"/></span></span> et <span class=\"math\">O<span class=\"figure\"><img alt=\"[cossic1.png]\" height=\"15\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/cossic1.png\" width=\"13\"/></span> + ON</span>, vel <span class=\"math\">O<span class=\"figure\"><img alt=\"[cossic1.png]\" height=\"15\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/cossic1.png\" width=\"13\"/></span> \u2212 ON</span>,\nvel denique <span class=\"math\">ON \u2212 O<span class=\"figure\"><img alt=\"[cossic1.png]\" height=\"15\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/cossic1.png\" width=\"13\"/></span></span>. Aliud est quod jam quaero de radi<span class=\"pageBreak\"/>cibus simul ex pluribus variis nominibus compositis extrahendis; quod si reperero, ut spero, scientiam illam plane\ndigeram in ordinem, si desidiam innatam possim vincere, et\nfata liberam vitam indulgeant.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.223\">Et certe, ut tibi nude aperiam quid moliar, non <span class=\"rpername\" title=\"Llull, Ramon (1232-1315)\">Lullii</span>\n<span class=\"i\">Artem brevem,</span> sed scientiam penitus novam tradere cupio,\nqu\u00e2 generaliter solvi possint quaestiones omnes, quae in\nquolibet genere quantitatis, tam continuae qu\u00e0m discretae,\npossunt proponi, sed unaquaeque juxta suam naturam. Ut\nenim in Arithmetic\u00e2 quaedam quaestiones numeris rationalibus absolvuntur, aliae tant\u00f9m numeris surdis, aliae denique\nimaginari quidem possunt, sed non solvi: ita me demonstraturum spero, in quantitate continu\u00e2, quaedam problemata absolvi posse cum solis lineis rectis vel circularibus;\nalia solvi non posse, nisi cum aliis lineis curvis, sed quae\n<span class=\"pageBreak\"/>\nex unico motu oriuntur, ideoque per novos circinos duci\npossunt, quos non minus certos existimo et Geometricos,\nqu\u00e0m communis quo ducuntur circuli; alia denique solvi\nnon posse, nisi per lineas curvas ex diversis motibus sibi\ninvicem non subordinatis generatas, quae certe imaginariae\ntant\u00f9m sunt: talis est linea quadratrix satis vulgata. Et\nnihil imaginari posse existimo, quod saltem per tales lineas\nsolvi non possit; sed spero fore ut demonstrem quales\nquaestiones solvi queant hoc vel illo modo et non altero:\nade\u00f2 ut pene nihil in Geometri\u00e2 supersit inveniendum.\nInfinitum quidem opus est, nec unius. Incredibile qu\u00e0m\nambitiosum; sed nescio quid luminis per obscurum hujus\nscientiae chaos aspexi, cujus auxilio densissimas quasque\ntenebras discuti posse existimo.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.256\">Quod ad peregrinationes meas attinet, nupera fuit felix;\neoque felicior, quo visa est periculosior, praesertim in discessu\n<span class=\"pageBreak\"/>\nex vestr\u00e2 insul\u00e2. Nam prim\u00e2 die Vlessigam redii, cogentibus\nventis; sequenti ver\u00f2 die, perexiguo conscenso navigiolo,\nadhuc magis iratum mare sum expertus, cum majori tamen\ndelectatione qu\u00e0m metu. Probavi enim me ipsum, et\nmarinis fluctibus, quos nunquam antea tentaveram, absque\nnause\u00e2 trajectis, audacior evasi ad majus iter inchoandum.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.257\">Nec subitanei Galliae motus institutum meum mutarunt;\ntamen detinent aliquandiu. Non enim ante tres hebdomadas\nhinc discedam; sed spero me illo tempore Amsterodamum\npetiturum, inde Gedanum; postea per Poloniam et Ungariae\npartem ad Austriam Bohemiamque perveniam, quae via\ncerte longissima est, sed, meo judicio, tutissima. Praeterea\nfamulum mecum ducam, et fortasse comites mihi notos;\nquod scribo, ne pro me metuas, quia diligis. Pro certo autem\nante decimum quintum Aprilis hinc non discedam. Ipse\nvideris utr\u00f9m ante illud tempus \u00e0 te possim habere litteras;\nalioqui enim accepturus non sum forte \u00e0 longo tempore.\n<span class=\"pageBreak\"/>\nQuod si scribas, de Mechanicis nostris mitte quid sentias,\net utr\u00f9m assentiaris mihi.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.291\">Cogitavi etiam, Middelburgo exiens, ad vestram Navigandi Artem, et rever\u00e2 modum inveni quo possem, ubicunque\ngentium deferrer, etiam dormiens et ignoto tempore elapso\nin meo itinere, ex sol\u00e2 Astrorum inspectione agnoscere quot\ngradibus versus Orientem vel Occidentem ab ali\u00e2 regione\nmihi not\u00e2 essem remotus. Quod tamen inventum parum\nsubtile est, ideoque difficulter mihi persuadeo \u00e0 nemine\nhactenus fuisse excogitatum; sed potius arbitrarer propter\nus\u00fbs difficultatem fuisse neglectum. In instrumentis enim\nad id utilibus unus gradus major non est qu\u00e0m duo minuta\nin aliis instrumentis ad altitudinem poli indagandam;\nideoque tam exacta esse non possunt, c\u00f9m tamen etiam\nAstrologi minuta et secundas, atque adhuc minores partes,\ninstrumentis suis metiantur. Mirarer profecto, si nautis talis\ninventio videretur inutilis, in qu\u00e2 aliud nullum occurrit\nincommodum. Ideoque scire vellem exactius, utr\u00f9m simile\nquid non sit inventum; et si scias, ad me scribe: excolerem\n<span class=\"pageBreak\"/>\nenim confusam adhuc in cerebro meo speculationem illam,\nsi aeque novam suspicarer atque certa est.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.033\">Interim me ama, vive feliciter et vale. Adhuc \u00e0 me litteras\naccipies ante discessum.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Bredae Brab., 7<span class=\"sup\">o</span> Kal. Aprilis.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.209\">Tuus si suus\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Du Perron</span>.</p>\n</div>\n</div>\n"
+}

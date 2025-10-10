@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "sucre",
+            "les",
+            "huis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-09 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/x0026"
+            },
+            {
+                "score": "52%",
+                "title": "1623-01-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg001/0200"
+            },
+            {
+                "score": "52%",
+                "title": "1672-03-31 (Huygens, Constantijn - Leu de Wilhem, Maurits le)",
+                "id": "huyg001/6837"
+            },
+            {
+                "score": "51%",
+                "title": "1644-10-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3807"
+            },
+            {
+                "score": "51%",
+                "title": "1640-08-15 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2487"
+            },
+            {
+                "score": "50%",
+                "title": "1631-03-07 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1599"
+            },
+            {
+                "score": "50%",
+                "title": "1663-09-05 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6151"
+            },
+            {
+                "score": "50%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6496"
+            },
+            {
+                "score": "50%",
+                "title": "1644-07-04 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3581"
+            },
+            {
+                "score": "49%",
+                "title": "1638-06-14 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1849"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1642-05-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "pid": "huyg001/x0026",
+        "sender": "Nassau-Siegen, Johan Maurits van (1604-1679)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Recife (br)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "language": "?"
+    },
+    "pid": "huyg001/x0026",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.058\">Hartelijk dank voor uwe bemoeiingen met mijn huis; ik ben erg blij,\ndat het niet bedekt is met leien. Gij vindt het huis heel mooi; \u2018Messieurs les directeurs, \u00e0 ce qu'on m'a dit, la nomment <span class=\"i\">la maison de sucre</span>, \u00e0 laquelle neantmoins ils ont fort peu contribu\u00e9; a[u]ssi je ne les ay pas pri\u00e9 au comperage\u2019. Wilt gij op den bouw het oog blijven houden? \u2018Quant \u00e0 moy, je ne manqueray point d'envoyer de beau bois et sucre\u2019.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Antonivaz, ce 9 de May 1642.</p>\n</div>\n</div>\n"
+}

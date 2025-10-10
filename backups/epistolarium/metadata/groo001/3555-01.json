@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-04-29 (Bouthillier, L\u00e9on - Richelieu)",
+                "id": "groo001/3555-01"
+            },
+            {
+                "score": "70%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            },
+            {
+                "score": "69%",
+                "title": "1640-09-29 (Karl X Gustav, king of Sweden - Groot, Hugo de)",
+                "id": "groo001/4858"
+            },
+            {
+                "score": "69%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "68%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "68%",
+                "title": "1636-06-29 (Groot, Hugo de - Otto)",
+                "id": "groo001/2649"
+            },
+            {
+                "score": "68%",
+                "title": "1663-10-20 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1156"
+            },
+            {
+                "score": "68%",
+                "title": "1666-02-04 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1520"
+            },
+            {
+                "score": "68%",
+                "title": "1664-03-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1223"
+            },
+            {
+                "score": "68%",
+                "title": "1672-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1895"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "eminence",
+            "grossius",
+            "treve",
+            "smalz",
+            "huy",
+            "difficult\u00e9s",
+            "cas",
+            "ledit",
+            "propos",
+            "roy"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/3555",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bouthillier, L\u00e9on (1608-1652)",
+        "recipient": "Richelieu (1585-1642)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/3555-01",
+        "extra": {},
+        "date": "1638-04-29",
+        "language": "French"
+    },
+    "pid": "groo001/3555-01",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.320\">Je vis hier monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grossius</span>, \u00e0 qui je parlai conformement \u00e0 ce que vostre Eminence m'avoit command\u00e9 sur le sujet de l'argent que pretend la couronne de Suede en cas de treve. Il me dit que <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Smalz</span> et luy avoient eu ordre de demander la mesme assistance qu'elle tire du roy en temps de guerre pour des raisons qui seroient trop longues \u00e0 deduire, mais aussi de se relascher en cas que sa Majest\u00e9 ne s'y voulust pas porter, de sorte que je crois que cet article se pourra accommoder selon l'intention de vostre Eminence.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.485\">Ledit sieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grossius</span> m'a dit nettement que son pouvoir estoit general et tres ample, non seulement pour ajuster avec les ministres du roy les difficult\u00e9s qui se pourroient rencontrer sur la treve, mais mesme pour la conclure ici en cas qu'on la traittast avec ceux des rois d'Espagne et d'Hongrie.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.427\">Ledit sieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grossius</span> m'a pri\u00e9 de s\u00e7avoir de vostre Eminence, si elle trouvoit \u00e0 propos que luy et Smalz traitassent avec moy avant mon partement ou apr\u00e8s le retour du roy, parce qu'il dit que nous ne s\u00e7aurions vuider les difficult\u00e9s qu'en deux ou trois conferences. Je me faits seigner aujourd'huy. J'attendrai les commandemens de vostre Eminence, sinon je partirai Samedi.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.592\">Je parlerai aujourd'huy \u00e0 monsieur <span class=\"rpername\" title=\"Bullion, Claude de (-1640)\">de Bullion</span> de l'affaire des receveurs de Tours et Amiens.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.329\">J'envoie \u00e0 vostre Eminence l'instruction pour Saint-Georges. Je l'ay contresign\u00e9e; si vostre Eminence ne juge pas \u00e0 propos de la luy donner en cette forme, il n'en faudra que faire faire une copie.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Chavigny</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.004\"><span class=\"i\">Bovenaan de memorie schreef <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Chavigny</span>:</span> A Paris, ce 29 Avril 1638.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.207\"><span class=\"i\">In de marge staan enkele moeilijk leesbare aantekeningen in een onbekende hand:</span> Suede. ..... ce cah. p. 69 \u00e0 80. (Tre)fve. (Gro)ssius a pouvoir.</p>\n</div>\n"
+}

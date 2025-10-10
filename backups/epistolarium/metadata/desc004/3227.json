@@ -1,0 +1,111 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3227"
+            },
+            {
+                "score": "80%",
+                "title": "1632-01 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1047"
+            },
+            {
+                "score": "74%",
+                "title": "1661-12 (Fermat, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0949"
+            },
+            {
+                "score": "73%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "73%",
+                "title": "1632-06 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1053"
+            },
+            {
+                "score": "72%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "72%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            },
+            {
+                "score": "72%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "72%",
+                "title": "1638-03-01 (Descartes, Ren\u00e9 - Roberval, Gilles Personne de)",
+                "id": "desc004/2144"
+            },
+            {
+                "score": "71%",
+                "title": "1634-08-14 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1065"
+            },
+            {
+                "score": "70%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "hyperbole",
+            "nulles",
+            "intersections",
+            "ligne",
+            "figure",
+            "exemple",
+            "multipli\u00e9e",
+            "lignes",
+            "courbe",
+            "intersection",
+            "axe",
+            "chang\u00e9e",
+            "page",
+            "diam\u00e8tre",
+            "droits",
+            "emp\u00eache",
+            "angles",
+            "remarque",
+            "nomme",
+            "changer",
+            "canone"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_date",
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/3227",
+        "extra": {
+            "alt_date": "1639",
+            "alt_id": [
+                "AM3-315-227",
+                "AT171",
+                "EJB231"
+            ]
+        },
+        "date": "1648",
+        "language": "French"
+    },
+    "pid": "desc004/3227",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.436\">Je n'ai pas examin\u00e9 soigneusement ce que vous me\nmandez des <span class=\"i\">Notes de Monsieur <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>,</span> parce que je ne\ncrois pas qu'il en soit besoin, ni qu'il ait manqu\u00e9 dans son\ncalcul. Mais je me persuade que tout ce qui vous donne de la\ndifficult\u00e9, vient de ce qu'il nomme l'axe de l'hyperbole dans\nune figure la ligne <span class=\"math\">AY</span>, et dans l'autre la ligne <span class=\"math\">AN</span>, qui est\nla m\u00eame, ce qui est v\u00e9ritablement contre l'usage, et qui\ntoutefois se peut excuser. Car comme, dans l'hyperbole et\naux autres sections coniques, lorsqu'elles sont connues, on\nnomme leur axe la ligne qui rencontre \u00e0 angles droits les\nappliqu\u00e9es par ordre, ainsi dans cette ligne courbe, qu'il ne\nconsid\u00e8re pas encore comme une hyperbole, mais comme une\ncourbe dont il cherche la nature, il a pu appeler son axe la\nligne <span class=\"math\">AN</span> ou <span class=\"math\">AY</span>, pour ce qu'il y applique par ordre les\nlignes <span class=\"math\">LM</span> et <span class=\"math\">YX</span>, qui la rencontrent \u00e0 angles droits. Et cela\nn'emp\u00eache pas que, par apr\u00e8s, lorsqu'il reconna\u00eet que cette\nligne courbe est une hyperbole, dont <span class=\"math\">AL</span> est un diam\u00e8tre\nauquel <span class=\"math\">XL</span> est appliqu\u00e9e par ordre, il n'ait raison de dire\nque <span class=\"math\">AM</span> est son c\u00f4t\u00e9 traversant, au regard de ce diam\u00e8tre <span class=\"math\">AL</span>; car vous saviez qu'en une m\u00eame hyperbole\n<span class=\"pageBreak\"/>\nil y a autant de divers c\u00f4t\u00e9s traversants que de diam\u00e8tres.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.527\">Pour la remarque de N., elle est impertinente, encore\nqu'elle ne soit pas tout \u00e0 fait fausse. Car on sait bien que,\nles m\u00eames lignes droites \u00e9tant pos\u00e9es et la question n'\u00e9tant\npoint chang\u00e9e, le lieu ne peut pas \u00eatre tout ensemble au\ncercle et \u00e0 l'hyperbole. Et il ne faut pas aussi avoir grande\nscience pour conna\u00eetre que la ligne courbe doit passer en\ncet exemple par les quatre intersections qu'il remarque.\nCar, dans la figure de la page 325 <span class=\"i\">(VI, 398),</span> on voit \u00e0 l'oeil\nque, puisque <span class=\"math\">CB</span> multipli\u00e9e par <span class=\"math\">CF</span> doit produire une\nsomme \u00e9gale \u00e0 <span class=\"math\">CD</span> multipli\u00e9e par <span class=\"math\">CH</span>, le point <span class=\"math\">C</span> se rencontre\nn\u00e9cessairement aux quatre intersections susdites, \u00e0 savoir:\nen l'intersection <span class=\"math\">A</span>, pour ce qu'alors les lignes <span class=\"math\">BC</span> et <span class=\"math\">CD</span>\nsont nulles, et par cons\u00e9quent, \u00e9tant multipli\u00e9es par les\ndeux autres, elles composent deux riens, qui sont \u00e9gaux\nentre eux; tout de m\u00eame, en l'intersection <span class=\"math\">G</span>, les lignes <span class=\"math\">CH</span>\net <span class=\"math\">CB</span> sont nulles; et ainsi, en l'une des deux autres intersections qui ne sont pas marqu\u00e9es dans la figure, <span class=\"math\">CD</span> et <span class=\"math\">CF</span>,\net dans l'autre, <span class=\"math\">CH</span> et <span class=\"math\">CF</span> sont nulles. Mais on peut changer\nla question, en sorte que le m\u00eame n'arrive point; et cela\nn'emp\u00eache pas que, voulant user de bri\u00e8vet\u00e9 et rapporter\ntous les cas \u00e0 un seul exemple, comme j'ai fait (\u00e0 savoir, je\nles ai tous rapport\u00e9s \u00e0 l'exemple propos\u00e9 dans la figure de la\n<span class=\"pageBreak\"/>\npage 311 <span class=\"i\">(VI, 384)</span>), je n'aie eu raison, apr\u00e8s avoir donn\u00e9\nle vrai lieu de cet exemple, qui est un cercle, d'y appliquer\naussi l'hyperbole, afin que, toutes les lettres <span class=\"math\">IKLBCD</span> etc.\ns'y trouvant aux m\u00eames lieux qu'auparavant, on put\nentendre le peu que j'en voulais dire, plus facilement qu'on\nn'e\u00fbt fait si la figure e\u00fbt \u00e9t\u00e9 chang\u00e9e. Il me semble donc\nque vous ne devez point y mettre d'autre figure; car il\nfaudrait aussi changer le discours, et la solution en serait\nplus embrouill\u00e9e. Mais vous pourrez mettre cet avertissement\ndans la page 331 <span class=\"i\">(VI, 403),</span> ou quelqu'autre semblable.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.363\"><span class=\"i\">Notandum hic applicatam esse hyperbolam ei positioni\nlinearum, cui solum circulum quadrare paulo post ostendetur; quod perspicuitatis et simul brevitatis studio factum;\nfacilius enim est quae hic scripta sunt intelligere, cum\nnotae <span class=\"math\">ABCD</span> etc. in iisdem omnium figurarum locis reperiuntur, quam si nunc in uno, nunc in alio essent quaerendae.\nNec etiam hinc sequitur ullus error; tota enim quaestio nondum\nest determinata, sed in pagina 333 demum determinatur;\npotestque fieri, paucis ex ea mutatis, ut eidem positioni\nlinearum, cui competit circulus, quadret hyperbola, et quidem\nhyperbola quae non transeat per ullas intersectiones datarum\nlinearum, quemadmodum hic representatur: ut, exempli causa,\nsi rectangulum ex <span class=\"math\">FC <span class=\"i\">in</span> CD</span> debeat esse majus quam rectangulum ex <span class=\"math\">CB <span class=\"i\">in</span> CH</span> quadam data quantitate, vel quid simile.\nEjusdem brevitatis studio, nulla etiam hic mentio fit oppositarum hyperbolarum, non quod ab authore ignorentur, utpote\nqui paulo post, in pagina 336, quatuor lineas hyperbolae\naffines inter se oppositas exposuit. Sed notandum est illum\nfaciliora fere semper in hac Geometria neglexisse, nihil autem\nex difficilioribus, inter ea quae tractanda suscepit, omisisse;\natque idcirco ipsum maluisse hic exhibere positionem linearum,\ncui quadrat circulus, quam alias, quibus quadrent ellypses\naut hyperbolae, quia ejus inventio peculiarem habet difficultatem.</span></p>\n<p lang=\"la\" n=\"p5\" r=\"1.110\">Pour l'Annotation de Monsieur <span class=\"rpername\" title=\"Haestrecht, Godefridus van (1593-1659)\"><span class=\"corr\">Haestrech</span></span> \u00e0 la page 378\n<span class=\"pageBreak\"/>\n<span class=\"i\">(VI, </span>451-2), elle ne me semble pas assez claire; mais vous\nla pourriez mettre en cette sorte: <span class=\"i\">Notandum est nos uti\nposse hoc exemplo tanquam regula vel canone ad quantitatem,\nqua radices augendae sunt, inveniendam. Si enim proposita\nsit, exempli causa, haec aequatio:\n<span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span> + <span class=\"i\">ax</span><span class=\"sup\">5</span> + <span class=\"i\">bx</span><span class=\"sup\">4</span> \u2212 <span class=\"i\">cx</span><span class=\"sup\">3</span> \u2212 <span class=\"i\">dxx</span> + <span class=\"i\">ex</span> + <span class=\"i\">f</span> = 0</span>,\nneglectis omnibus iis terminis in quibus notae + et - aliae\nsunt quam in canone, nempe hic neglectis terminis <span class=\"math\"><span class=\"i\">b</span></span>, <span class=\"math\"><span class=\"i\">c</span></span> et f,\noportet tantum considerare omnes alios ut <span class=\"math\"><span class=\"i\">a</span></span>, <span class=\"math\"><span class=\"i\">d</span></span> et <span class=\"math\"><span class=\"i\">e</span></span>, quia hic\nhabetur <span class=\"math\">+ <span class=\"i\">ax</span><span class=\"sup\">5</span></span>, ut in canone <span class=\"math\">+ <span class=\"i\">nx</span><span class=\"sup\">5</span></span>; et <span class=\"math\">\u2212 <span class=\"i\">dxx</span></span>, ut in\ncanone <span class=\"math\">\u2212 216 <span class=\"i\">n</span><span class=\"sup\">4</span><span class=\"i\">xx</span></span>; et <span class=\"math\">+ <span class=\"i\">ex</span></span>, ut in canone <span class=\"math\">1296 <span class=\"i\">n</span><span class=\"sup\">5</span><span class=\"i\">x</span></span>.\nOportet autem singulos ex his terminis considerare seorsim,\net quoerere quantitatem n, quae non sit minor quam a, quia\nin canone habetur n, ubi in data aequatione est <span class=\"math\"><span class=\"i\">a</span></span>. Item cujus\nquadrato-quadratum non sit minus quam <span class=\"figure\"><img alt=\"[AM3L227F043.gif]\" height=\"26\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM3L227F043.gif\" width=\"38\"/></span>, quia in\ncanone habetur <span class=\"math\">216 <span class=\"i\">n</span><span class=\"sup\">4</span></span>, ubi in data aequatione est <span class=\"math\"><span class=\"i\">d</span></span>. Item\ndenique cujus supersolidum (vel, ut <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vieta</span> nominat, quadratocubus) non sit minus quam <span class=\"figure\"><img alt=\"[AM3L227F046.gif]\" height=\"26\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM3L227F046.gif\" width=\"45\"/></span>, quia in canone habetur <span class=\"math\">1296 <span class=\"i\">n</span><span class=\"sup\">5</span></span>, ubi in data aequatione est <span class=\"math\"><span class=\"i\">e</span></span>. Quantitate <span class=\"math\"><span class=\"i\">n</span></span> ita\ninventa, manifeste demonstratur ex ipsa operatione, faciendo\n<span class=\"math\"><span class=\"i\">y</span> \u2212 6<span class=\"i\">n</span> = <span class=\"i\">x</span></span>, prodire aequationem in qua nulla radix falsa\nesse potest. Hocque authori tam facile visum est, ut fusius\nexplicare neglexerit.</span></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.381\">Au reste, j'ai vu depuis peu une affiche du sieur <span class=\"rpername\" title=\"Stampioen, Jan Janszn. (1610-1653)\">S(tampioen)</span>, qui contient trois questions propos\u00e9es \u00e0 sa fa\u00e7on\nordinaire; il y aurait bien moyen de le confondre, s'il m\u00e9ritait qu'on en prit la peine, mais il ne le m\u00e9rite pas. Je suis,</p>\n</div>\n"
+}

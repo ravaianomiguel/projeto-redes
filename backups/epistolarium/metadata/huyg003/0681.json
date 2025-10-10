@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-11-07 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0681"
+            },
+            {
+                "score": "73%",
+                "title": "1659-10-10 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0674"
+            },
+            {
+                "score": "64%",
+                "title": "1658-02-28 (Habert de Montmort, Henri Louis - Chapelain, Jean)",
+                "id": "huyg003/0471"
+            },
+            {
+                "score": "63%",
+                "title": "1648-05-02 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0049"
+            },
+            {
+                "score": "62%",
+                "title": "1684-08-01 (Cassini, Giovanni Domenico - Huygens, Christiaan)",
+                "id": "huyg003/2358"
+            },
+            {
+                "score": "62%",
+                "title": "1632-01 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1047"
+            },
+            {
+                "score": "61%",
+                "title": "1659-06-06 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0623"
+            },
+            {
+                "score": "60%",
+                "title": "1661-11-23 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0920"
+            },
+            {
+                "score": "60%",
+                "title": "1659-11-21 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0684"
+            },
+            {
+                "score": "60%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "eclipse",
+            "obseruation",
+            "systeme",
+            "faicte",
+            "lune",
+            "graduum",
+            "linea",
+            "recta"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0682"
+        ],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0681",
+        "extra": {},
+        "date": "1659-11-07",
+        "language": "French"
+    },
+    "pid": "huyg003/0681",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 7. Nouembre 1659.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.472\">Je vous enuoye auec la presente l'obseruation que j'ay faicte de la derniere Eclipse de Lune, qui n'a pas tant dur\u00e9 que mes Tables la representent. ce qui m'oblige a mettre les diametres de la Lune & de l'ombre de la Terre plus petits que je n'ay faict dans mon Astronomie Philolaique.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.524\">Vous mobligerez aussi de me communicquer ce que vous aurez obseru\u00e9 a la Haye, ou a Leiden & ailleurs.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.398\">J'adjousteray icy l'obseruation que j'ay faicte de \u2642.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.382\">Octobris 28. Hora 11. \u2642 in eadem recta linea cum cornibus \u2649 videbatur. Tabulae Philolaicae exhibent tunc locum \u2642 in \u264a. graduum. 19.\u203222. Borealem Latitudinem \u203219. adhibita latitudine ex Tabulis & posito in recta linea fixarum \u2642 longitudo ejus obseruata. cadit in \u264a. graduum. 19.\u203217. excedens Tabularum \u20325.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.295\">J'ay commenc\u00e9 a lire vostre Systeme de Saturne lors que jauray tout leu je vous en diray ingenuement ce que j'en pense.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.506\">J'attends auec impatience l'horologe & les exemplaires de vostre Systeme pour les distribuer selon vos ordres. Je suis tresveritablement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p9\" r=\"1.428\">Monsieur\n<br/>Vostre treshumble & tresobeissant seruiteur, <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Boulliau</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p10\" r=\"1.177\">S'il fait beau d'aujourdhuy en 8 jours j'obserueray l'Eclipse de Soleil.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p11\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

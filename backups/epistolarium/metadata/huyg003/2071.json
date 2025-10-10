@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "brouncker",
+            "quelcun",
+            "voul\u00fbt",
+            "montre",
+            "mylord",
+            "paris",
+            "pacquet"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-11-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2071"
+            },
+            {
+                "score": "77%",
+                "title": "1675-11-11 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2072"
+            },
+            {
+                "score": "76%",
+                "title": "1675-12-26 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2082"
+            },
+            {
+                "score": "73%",
+                "title": "1675-09-23 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2056"
+            },
+            {
+                "score": "73%",
+                "title": "1675-10-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2068"
+            },
+            {
+                "score": "72%",
+                "title": "1675-07-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2043"
+            },
+            {
+                "score": "72%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "72%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "71%",
+                "title": "1675-10-07 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2061"
+            },
+            {
+                "score": "71%",
+                "title": "1675-04-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2020"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-11-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2071",
+        "language": "French"
+    },
+    "pid": "huyg003/2071",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 25 oct. 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.487\">Venant d'entendre de Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>, qu'il y a presentement plusieurs gentilshommes Anglois \u00e0 Paris, prests de faire le traject \u00e0 Londres, et desquels on pourroit trouuer quelcun, qui se voul\u00fbt charger de la montre que nous attendons de vous, ie n'ay pas voulu manquer de vous en advertir, \u00e0 fin que vous prenniez toutes les occasions de vous enquerir de quelcun, qui en voul\u00fbt prendre soin. Si cela vous manque, Myl<span class=\"sup\">d</span> <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> vous conseille de faire mettre ladite montre dans le premier pacquet que l'on addressera de Paris \u00e0 Monsieur <span class=\"upername\">de Ruvigny</span> icy, faisant l'inscription du pacquet \u00e0 Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> o\u00fa \u00e0 moy, qui ne manqueront pas d'en payer le port comme il faut. Si vous eussiez sceu la commodit\u00e9 de l'envoyer par Monsieur <span class=\"upername\">Godolphin</span>, qui est nouuellement arriv\u00e9 icy de Paris auec vn livre pour moy, nous eussions eu la montre auec suret\u00e8. Je demeure</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la bibliotheque du roy \u00e0 Paris.</p>\n</div>\n"
+}

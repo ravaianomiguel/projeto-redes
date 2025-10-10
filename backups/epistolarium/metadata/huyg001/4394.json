@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-07-07 (Brasser, W. - Huygens, Constantijn)",
+                "id": "huyg001/4394"
+            },
+            {
+                "score": "75%",
+                "title": "1629-09-20 (? - Huygens, Constantijn)",
+                "id": "huyg001/0470"
+            },
+            {
+                "score": "66%",
+                "title": "1640-09-08 (Capellen, Alexander van der - Huygens, Constantijn)",
+                "id": "huyg001/2529"
+            },
+            {
+                "score": "66%",
+                "title": "1639-09-28 (Essen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2248"
+            },
+            {
+                "score": "64%",
+                "title": "1648 (Tegneius, Tobias - Huygens, Constantijn)",
+                "id": "huyg001/4801"
+            },
+            {
+                "score": "62%",
+                "title": "1639-04-28 (Liefhebber, Jasper - Huygens, Constantijn)",
+                "id": "huyg001/2084"
+            },
+            {
+                "score": "61%",
+                "title": "1640-01-31 (Gent, Barthold van - Huygens, Constantijn)",
+                "id": "huyg001/2308"
+            },
+            {
+                "score": "61%",
+                "title": "1636-04-15 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/1375"
+            },
+            {
+                "score": "61%",
+                "title": "1639-07-04 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2153"
+            },
+            {
+                "score": "60%",
+                "title": "1646-05-06 (Haersolte, Rutger van - Huygens, Constantijn)",
+                "id": "huyg001/4334"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "kapitein"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Brasser, W. (fl. 1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Breda (nl)]",
+        "pid": "huyg001/4394",
+        "extra": {},
+        "date": "1646-07-07",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4394",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.202\">Kunt gij iets doen voor mijn neef <span class=\"upername\">Reverchon</span>, luitenant van <span class=\"upername\">kapitein Perponcher</span>, die kapitein wenscht te worden?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">7 July 1646, tot Utrecht.</p>\n</div>\n</div>\n"
+}

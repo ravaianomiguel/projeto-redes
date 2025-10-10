@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-04-19 (Perrault, Claude - Huygens, Christiaan)",
+                "id": "huyg003/2021"
+            },
+            {
+                "score": "74%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "70%",
+                "title": "1687-09-09 (Huygens, Christiaan - Chapelle Bess\u00e9, Henri de la)",
+                "id": "huyg003/2484"
+            },
+            {
+                "score": "70%",
+                "title": "1675-04-21 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2022"
+            },
+            {
+                "score": "69%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "69%",
+                "title": "1669-07-10 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1749"
+            },
+            {
+                "score": "69%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "69%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "69%",
+                "title": "1660-08-08 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0768"
+            },
+            {
+                "score": "69%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-04-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Perrault, Claude (1613-1688)",
+        "pid": "huyg003/2021",
+        "language": "French"
+    },
+    "pid": "huyg003/2021",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.656\">Je vous enuoye Monsieur, le projet de lettre que le Sr. <span class=\"rpername\" title=\"Thuret, Isaac (1630-1706)\">Thuret</span> propose d'escrire a Monsieur le <span class=\"rpername\" title=\"Albert de Luynes, Charles Honor\u00e9 d' (1646-1712)\">duc de cheureuse</span>, pour scauoir si vous en estes content.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Perrault, Claude (1613-1688)\">Perrault</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Ce 19 avril 1675.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-17 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6400"
+            },
+            {
+                "score": "85%",
+                "title": "1642-10-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5357"
+            },
+            {
+                "score": "84%",
+                "title": "1646-12 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7572"
+            },
+            {
+                "score": "84%",
+                "title": "1638-01-25 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2133"
+            },
+            {
+                "score": "84%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "84%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "84%",
+                "title": "1642-09-01 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5350"
+            },
+            {
+                "score": "83%",
+                "title": "1644-01-15 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6424"
+            },
+            {
+                "score": "83%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "83%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reste"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Egmond aan den Hoef (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/6400",
+        "extra": {
+            "alt_id": [
+                "AM6-036-400",
+                "AT",
+                "EJB443"
+            ]
+        },
+        "date": "1643-10-17",
+        "language": "French"
+    },
+    "pid": "desc004/6400",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.431\">En repensant de sens froid \u00e0 l'invention de la vis, je\nne la trouve plus si bonne que je faisais \u00e0 l'abord, car encore\nqu'elle tourne fort vite, elle ne fera monter l'eau que lentement, et la fera beaucoup tournoyer; c'est pourquoi j'ai\npeur qu'elle ne vaille moins que l'autre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.361\">Au reste, on m'apprend que mon affaire d'Utrecht est\nen pire \u00e9tat que je n'eusse pu imaginer, et je vois que les\nformes du droit peuvent souvent aussi bien servir \u00e0 faire\ninjustice qu'\u00e0 l'emp\u00eacher. J'en \u00e9cris \u00e0 M.<span class=\"sup\">r</span> l'Ambassadeur et\n\u00e0 M. <span class=\"rpername\" title=\"Graswinckel, Dirck (1601-1666)\">de Graswinckel</span> que je prie d'en vouloir dire son opinion\n\u00e0 son Altesse, suivant l'avis de M. <span class=\"rpername\" title=\"Pollotti, Alfonso (1603-1668)\">de Pollot</span>, lequel vous\npourra dire le reste. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>tr\u00e8s ob\u00e9issant serviteur.\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.340\">Du Hoef, le 17 Octobre 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.172\">A Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuyiichem</span>\n<br/>Chevalier, Conseiller et\n<br/>Secr\u00e9taire de son Altesse\n<br/>A la Haye.</p>\n</div>\n"
+}

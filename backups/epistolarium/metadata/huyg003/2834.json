@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "tunc",
+            "zdx"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2834"
+            },
+            {
+                "score": "53%",
+                "title": "1693-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2821"
+            },
+            {
+                "score": "46%",
+                "title": "1690-12 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2644"
+            },
+            {
+                "score": "43%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "43%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "43%",
+                "title": "1691-05-05 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2681"
+            },
+            {
+                "score": "42%",
+                "title": "1652-12-02 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0137"
+            },
+            {
+                "score": "42%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "42%",
+                "title": "1653-02-10 (Gutschoven, Gerard van - Huygens, Christiaan)",
+                "id": "huyg003/0151"
+            },
+            {
+                "score": "42%",
+                "title": "1691-10 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2713"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-09",
+        "extraFields": [],
+        "appendixOf": "huyg003/2833",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2834",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2834",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill187.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill187.gif\"/></div></p>\n<p lang=\"de\" n=\"p2\" r=\"1.066\">AG=<span class=\"i\">x</span>; DG=<span class=\"i\">z</span>. AG:GC=1:<span class=\"i\">\u03b8</span>; Bernoulio AG est <span class=\"i\">n</span>. GC est 1</p>\n<p lang=\"de\" n=\"p3\" r=\"1.239\"><table>\n<tr>\n<td>CG</td>\n<td/>\n<td>DG</td>\n<td/>\n<td>FG</td>\n<td/>\n<td>GH</td></tr>\n<tr>\n<td><span class=\"i\">\u03b8x</span></td>\n<td>:</td>\n<td><span class=\"i\">z</span></td>\n<td>=</td>\n<td><span class=\"i\">dx</span></td>\n<td>:</td>\n<td><span class=\"i\">zdx</span>/<span class=\"i\">\u03b8x</span></td></tr>\n</table></p>\n<p lang=\"nl\" n=\"p4\" r=\"1.163\"><table>\n<tr>\n<td/>\n<td><span class=\"i\">\u03b8x</span> GC</td></tr>\n<tr>\n<td/>\n<td><span class=\"i\">\u03b8dx</span> \u00bd FG</td></tr>\n<tr>\n<td/>\n<td>- - - - -s.</td></tr>\n<tr>\n<td/>\n<td><span class=\"i\">\u03b8x</span>-<span class=\"i\">\u03b8dx</span> FB vel HB.</td></tr>\n<tr>\n<td/>\n<td><span class=\"i\">zdx</span>/<span class=\"i\">\u03b8x</span> GH</td></tr>\n<tr>\n<td/>\n<td>- - - - -a.</td></tr>\n<tr>\n<td/>\n<td><span class=\"i\">\u03b8x</span>-<span class=\"i\">\u03b8dx</span>+<span class=\"i\">zdx</span>/<span class=\"i\">\u03b8x</span>GB, ex <span class=\"i\">\u03b8x</span>=GC, BC=<span class=\"i\">\u03b8dx</span>-<span class=\"i\">zdx</span>/<span class=\"i\">\u03b8x</span></td></tr>\n<tr>\n<td>CG GD</td>\n<td>BC</td></tr>\n<tr>\n<td><span class=\"i\">\u03b8x</span>:<span class=\"i\">z</span></td>\n<td>=<span class=\"i\">\u03b8dx</span>-<span class=\"i\">zdx</span>/<span class=\"i\">\u03b8x</span>:<span class=\"i\">\u03b8zdx</span>/<span class=\"i\">\u03b8x</span>-<span class=\"i\">zzdx</span>/<span class=\"i\">\u03b8\u03b8xx</span>BN=DE=0</td></tr>\n</table></p>\n<p lang=\"la\" n=\"p5\" r=\"1.244\"><span class=\"i\">zdx</span>/<span class=\"i\">x</span>=<span class=\"i\">zzdx</span>/<span class=\"i\">\u03b8\u03b8xx</span>; <span class=\"i\">\u03b8\u03b8xx</span>=<span class=\"i\">zx</span>; <span class=\"i\">\u03b8\u03b8x</span>=<span class=\"i\">z</span>. Cum hoc ita est, tunc DE=0; hoc est inde tunc retrograditur curva per CV; quod semper fit cum ratio abscissae AG ad tangentem GC est majoris ad minus. Nunquam si contra.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.173\"><span class=\"i\">\u03b8x</span> tangens:<span class=\"i\">\u03b8\u03b8x</span> sive <span class=\"i\">z</span> subtangens=1:<span class=\"i\">\u03b8</span>.</p>\n</div>\n"
+}

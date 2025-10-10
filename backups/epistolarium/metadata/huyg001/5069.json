@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-09-24 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/5069"
+            },
+            {
+                "score": "64%",
+                "title": "1662-07-27 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/5872"
+            },
+            {
+                "score": "61%",
+                "title": "1634-07-23 (Junius, Odilia - Huygens, Constantijn)",
+                "id": "huyg001/0962"
+            },
+            {
+                "score": "61%",
+                "title": "1627-08-13 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/1164"
+            },
+            {
+                "score": "61%",
+                "title": "1621-05-16 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0643"
+            },
+            {
+                "score": "60%",
+                "title": "1627-06-05 (Groot, Hugo de - Reigersberch, Johan van)",
+                "id": "groo001/1152"
+            },
+            {
+                "score": "60%",
+                "title": "1628-05-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1263"
+            },
+            {
+                "score": "60%",
+                "title": "1641-06-08 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5222"
+            },
+            {
+                "score": "60%",
+                "title": "1631-11-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1692"
+            },
+            {
+                "score": "60%",
+                "title": "1646-10-09 (Vosbergen, Caspar van - Huygens, Constantijn)",
+                "id": "huyg001/4468"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gen\u00e8ve",
+            "vertrek",
+            "vader"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Calandrini, Jean Louis (fl. 1650-1656)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5069",
+        "extra": {},
+        "date": "1650-09-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5069",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.227\">Van mijn vader ontvang ik den bijgaanden brief uit Gen\u00e8ve aan uw adres. Gij zult daarin hooren van het vertrek van uw zoon; mijn vader betreurt dat vertrek zeer. Hierbij gaan ook de quitanties uit Gen\u00e8ve en Rome. Mijn broeder is op dit oogenblik voor zaken in Zeeland.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D' Amst[erdam], ce 24 Sept.<span class=\"sup\">bre</span> 1650.</p>\n</div>\n</div>\n"
+}

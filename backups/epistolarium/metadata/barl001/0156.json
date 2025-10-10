@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Uytenbogaert, Johannes (1557-1644)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0156",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1630-12-01",
+        "language": "Latin"
+    },
+    "pid": "barl001/0156",
+    "keywords": {
+        "words": [
+            "collegarum",
+            "specimen",
+            "dixisse",
+            "responso"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-12-01 (Barlaeus, Caspar - Uytenbogaert, Johannes)",
+                "score": "100%",
+                "id": "barl001/0156"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "85%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "score": "83%",
+                "id": "groo001/0277"
+            },
+            {
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "score": "83%",
+                "id": "groo001/6171"
+            },
+            {
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "83%",
+                "id": "groo001/0668"
+            },
+            {
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "83%",
+                "id": "groo001/2025"
+            },
+            {
+                "title": "1638-05-01 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/3556"
+            },
+            {
+                "title": "1642-01 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "score": "82%",
+                "id": "desc004/5325"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "82%",
+                "id": "groo001/0724A"
+            },
+            {
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/1513"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Reverende Vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.244\">Sparsus hic fuit per urbem nostram rumor, D. <span class=\"rpername\" title=\"Polyander van Kerckhoven, Johannes (1568-1646)\">Polyandrum</span> nonnulis intimae admissionis (uti putabant) amicis dixisse: <span class=\"i\">Quicquid mollius leniusque scriptum reperitur in specimine, a se profectum esse, reliqua asperiora collegarum esse</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.214\">Hoc an verum, an falsum sit, non attinet dicere. Illud certum, collegis ejus hoc ipsum innotuisse, qui hasce ejus artes acerbius inclementiusque perstrinxere, quasi hoc ageret, ut scripti istius invidiam a se in collegas suos derivaret, & Remonstrantium gratiam aucuparetur. Rogavit itaque me obnixe, per D. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossium</span> internuncium, vobis uti scriberem, ne, si sorte haec res ad aures vestras pervenerit, ejus in responso vestro meminisse velitis, ne collegarum suorum invidiae ac odiis, quorum jam semina jacta, miser objiciatur. <span class=\"i\">Negat se ita dixisse.</span> Nec quid momenti ad causam istam, quam agitis, adferre possint vanae istae voces, video. Putat D. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossius</span> recte vos facturos, si hac parte ipsi parcatis. In ceteris nihil praescribit. Nostis <span class=\"upername\">Pamphili</span> mores indolemque. Videtur mitescere, & magnatum consiliis nonnihil attendere. Hoc scio, non bene ipsi cum tetrico ac ferreo professore convenire. Velim, nisi molestum fuerit <span class=\"i\">tribus te verbis rescribere</span>, an quid inaudiveris de <span class=\"upername\">Polyandrico</span> isto malagmate, & an metuere debeat, ut ejus mentionem sitis facturi in responso vestro. Me judice, digna non sunt, quae in serio scripto locum inveniant. Cum legissem Specimen, vix prurientem calamum continere potui, quin margines harum pagellarum his lineis extemporaneis conspurcarem. Utinam tutiore loco viverem. Forte & hoc propediem dabitur. En, in ipso limine speciminis impingunt, quod inauspicatum. Quam improbe aut imperite detorquent ilia verba <span class=\"i\">hoc Socinianum, hoc Pelagianum est,</span> & plura istiusmodi.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\">Vale Vir ampliss. & doctissime. Lugd. Bat. Kal. Decemb. 1630.</p>\n</div>\n<p lang=\"la\" n=\"p5\"><span class=\"i\">Specimen paucis his placet plures exsibilant & merito.</span></p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "reponce",
+            "principe",
+            "endroit",
+            "laisser"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-06-02 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2594"
+            },
+            {
+                "score": "91%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "86%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "84%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "84%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            },
+            {
+                "score": "84%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "83%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "83%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "83%",
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7552"
+            },
+            {
+                "score": "83%",
+                "title": "1694-11 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2882"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-06-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2594",
+        "language": "French"
+    },
+    "pid": "huyg003/2594",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 2<span class=\"sup\">e</span> juin.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span> a <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.578\"> J'ay receu, Monsieur, vostre reponce, et Mr. <span class=\"rpername\" title=\"Hire, Philippe de la (1640-1718)\">de la Hire</span> qui m'est venu voir m'a montr\u00e9 vne lettre o\u00fa vous luy mandez \u00e0 peu pr\u00e9s les mesmes choses ce qui m'a donn\u00e9 occasion d'\u00e9crire ce que je vous ay enuoy\u00e9 sur les centres d'oscillation est la reponce que Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullj</span> fait \u00e0 Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> jnser\u00e9e dans les journaux de lipsic vous y verrez, Monsieur si uous vous donnez la peine de le lire qu'il conclut \u00e0 la fin, de son principe qui paroist assez naturel, que vostre hypothese n'est pas vraye puisque selon son raysonnement le centre de grauit\u00e9 ne remonte pas au mesme endroit d'o\u00f9 il etoit descendu et comme j'ay cr\u00fb que cela pouroit faire quelque peine aux personnes qui liroient cet endroit et mesme leur laisser quelque doutte j'ay tach\u00e9 d'\u00e9claircir la chose autant qu'il m'a ete possible afin que la mesme verit\u00e9 etant prouu\u00e9e par des voyes differentes parut encore plus dans son jour. je vous seray tres oblig\u00e9 si vous voulez bien m'enuoyer vos remarques vous deuez conter que je n'appelleray point de vostre jugement car je scais fort bien que vous pouuez d\u00e9cider en juge souuerain sur toutes ces matieres je croirois seulement qu'il ne faudroit pas laisser sans replique ce que dit Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoully</span> & qu'il seroit avantageux de luy faire voir que son principe bien entendu confirme ce que vous auez auanc\u00e9 et prouu\u00e9 d'une maniere sans comparaison plus sauante & plus geometrique. je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.519\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur\n<br/>Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.560\">mon adresse est chez Mr. le <span class=\"upername\">Comte de Ste. Mesme</span> ru\u00eb neuve des bons enfans proche la place des Victoires.</p>\n</div>\n"
+}

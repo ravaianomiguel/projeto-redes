@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "comete",
+            "ecliptique",
+            "viste",
+            "cercle",
+            "cours",
+            "observations",
+            "diametre",
+            "methode",
+            "doute",
+            "mouvement",
+            "crois"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-15 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1310"
+            },
+            {
+                "score": "80%",
+                "title": "1665-01-29 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1317"
+            },
+            {
+                "score": "80%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "79%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "79%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            },
+            {
+                "score": "79%",
+                "title": "1665-02-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1327"
+            },
+            {
+                "score": "79%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "78%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "78%",
+                "title": "1691-11-02 (Huygens, Christiaan - Gousset, Jacques)",
+                "id": "huyg003/2708"
+            },
+            {
+                "score": "78%",
+                "title": "1692-03-15 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2744"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1310",
+        "language": "French"
+    },
+    "pid": "huyg003/1310",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">15 Janvier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.482\">Son pronostic fond\u00e8 sur les remarques de l'acceleration et retardation qu' enseignent les observations, car en ayant quelques unes on peut non seulement suppleer celles qu'on n'a pu faire entre deux, mais aussi predire les futures. Je luy envoie mes observations par les quelles il verra comme ses dernieres predictions que je viens de recevoir s'accordent assez bien mais non pas encore tout a fait avec le cours de la comete. passage de l'equateur et de l'ecliptique quand. ne decrit pas justement un grand cercle. preuve. En escrivant a Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> en Angleterre j'avois escrit que je crois qu'elle ne passeroit pas l'ecliptique, ce qui ne sera point vray, quoy qu'il ne la passera que peu de degrez. J'avois aussi remarqu\u00e8 dans la mesme lettre comme vous que le mouvement de la comete avoit est\u00e8 le plus viste lors qu'elle estoit opposee au soleil et dans sa plus grande latitude, et j'adjoutay que pour cela croiois que c'estoit le mouvement de la terre in orbe magno qui faisoit paroistre la comete si viste et d'un cours si inegal, et je n'en doute presque point.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.454\">Lettre de <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Campani</span> avec l'observation corrigee. quant au diametre des planetes vous differez non seulement de moy mais aussi de <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolus</span>, <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> et autres. je crois que vostre methode est la mesme dont j'ay mesur\u00e8 le diametre de\nmars depuis, qui s'accordoit pourtant parfaitement avec ma premiere dimension. de sorte que je ne doute point qu'il ny ait quelque mesconte dans les vostres. methode du cercle. qu'il n'importe pas quoyque le verre deviene de plus grande sphere et que la forme estant donnee imparfaite se perfectionne necessairement par le cercle. Sa dioptrique. je l'.</p>\n</div>\n"
+}

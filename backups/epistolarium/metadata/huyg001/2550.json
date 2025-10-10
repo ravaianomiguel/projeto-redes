@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-10-01 (Holtzem, Johann von - Huygens, Constantijn)",
+                "id": "huyg001/2550"
+            },
+            {
+                "score": "65%",
+                "title": "1670-06-16 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/6758"
+            },
+            {
+                "score": "64%",
+                "title": "1634-05-11 (Pompei, Lelio - Huygens, Constantijn)",
+                "id": "huyg001/0909"
+            },
+            {
+                "score": "64%",
+                "title": "1627-08-13 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/1164"
+            },
+            {
+                "score": "63%",
+                "title": "1662-03-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5775"
+            },
+            {
+                "score": "63%",
+                "title": "1633-08-06 (Wijts, Jacques - Huygens, Constantijn)",
+                "id": "huyg001/0811"
+            },
+            {
+                "score": "63%",
+                "title": "? (Hill, Catharina - Huygens, Constantijn)",
+                "id": "huyg001/x0043"
+            },
+            {
+                "score": "62%",
+                "title": "1638-09-25 (Calandrini, Guillelmo - Huygens, Constantijn)",
+                "id": "huyg001/1964"
+            },
+            {
+                "score": "62%",
+                "title": "1641-01-23 (Bauterne, Lus - Huygens, Constantijn)",
+                "id": "huyg001/2619"
+            },
+            {
+                "score": "62%",
+                "title": "1649-04-02 (Foscarini, Giovanni Paolo - Huygens, Constantijn)",
+                "id": "huyg001/4933"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "prins"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Holtzem, Johann von (fl. 1639-1640)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Duisburg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2550",
+        "extra": {},
+        "date": "1640-10-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2550",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.201\">Gij zult u zeker herinneren, wat te Duisburg door den Prins en den heer <span class=\"upername\">Norpraat</span> besproken is.\nDe laatste schrijft nu uit Dusseldorf en ik heb zijn brief, omdat ik geen Hollandsch ken, in het Latijn doen vertalen.\nIk hoop, dat de Prins spoedig zal antwoorden, want mijn verblijf hier kost veel geld.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Dusburgi, 1 Octob. Anno 1640.</p>\n</div>\n</div>\n"
+}

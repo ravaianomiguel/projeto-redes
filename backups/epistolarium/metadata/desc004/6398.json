@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-17 (Descartes, Ren\u00e9 - Graswinckel, Dirck)",
+                "id": "desc004/6398"
+            },
+            {
+                "score": "79%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "78%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "78%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "78%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "78%",
+                "title": "1648-10 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8645"
+            },
+            {
+                "score": "78%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/4272"
+            },
+            {
+                "score": "78%",
+                "title": "1644-10 (Descartes, Ren\u00e9 - Dinet, Jacques)",
+                "id": "desc004/6449"
+            },
+            {
+                "score": "78%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "78%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Fl\u00e9celles, Nicolas de)",
+                "id": "desc004/8702"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ambassadeur",
+            "altesse"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Graswinckel, Dirck (1601-1666)",
+        "senderLoc": "Egmond aan den Hoef (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/6398",
+        "extra": {
+            "alt_id": [
+                "AM6-031-398",
+                "AT318",
+                "EJB444"
+            ]
+        },
+        "date": "1643-10-17",
+        "language": "French"
+    },
+    "pid": "desc004/6398",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.474\">Je vous consid\u00e8re comme un bon Ange, que Dieu a\nenvoy\u00e9 du ciel pour me secourir; et pource que c'est votre\nseule vertu qui vous a fait avoir piti\u00e9 de mon innocence,\n<span class=\"pageBreak\"/>\navant m\u00eame que vous m'eussiez jamais vu, je me tiens plus\nassur\u00e9 de votre bienveillance, que si je l'avais acquise d'autre\nfa\u00e7on. C'est pourquoi je prends ici la libert\u00e9 de vous supplier tr\u00e8s humblement, puisque vous jugez qu'il n'y a que\n<span class=\"pageBreak\"/>\nl'autorit\u00e9 de son Altesse, mue par l'intercession de M. l'Ambassadeur, qui me puisse tirer hors des pi\u00e8ges qu'on m'a\ntendus, de me vouloir tant obliger que d'en parler \u00e0 l'un\net \u00e0 l'autre, pour leur faire entendre l'\u00e9tat de l'affaire et\nle grand besoin que j'ai de leur aide, et aussi combien il\nest \u00e9quitable qu'ils me secourent. J'en \u00e9cris particuli\u00e8rement\n\u00e0 M. l'Ambassadeur, et lui mande que vous le verrez, et\nirez avec lui, s'il lui pla\u00eet, chez son Altesse;\ncar M. <span class=\"rpername\" title=\"Pollotti, Alfonso (1603-1668)\">de Pollot</span> m'a fait esp\u00e9rer que vous ne me refuserez pas cette\nfaveur. Et je serai toute ma vie, Monsieur, etc.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.314\">Du Hoef en Egmond, le 17<span class=\"sup\">e</span> Octobre 1643.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-11-04 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0134"
+            },
+            {
+                "score": "85%",
+                "title": "1652-11-04 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0131"
+            },
+            {
+                "score": "84%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            },
+            {
+                "score": "84%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2119"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0142"
+            },
+            {
+                "score": "83%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            },
+            {
+                "score": "83%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "83%",
+                "title": "1654-12-23 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0209"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "falsis",
+            "quale",
+            "clarissime",
+            "vir"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0133",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Tacquet, Andr\u00e9 (1612-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "huyg003/0134",
+        "extra": {},
+        "date": "1652-11-04",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0134",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.195\">Unum est in Thesibus tuis Vir Clarissime de quo <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenium</span> interrogavi, quale esset, nimirum quod ex falsis verum direct\u00e8 elici posse asseris.\nIlle autem prolixe super his mihi rescribens Regulam falsi in exemplum proposuit atque ipsam algebram.\ndein Astronomorum variantes hypotheses et dialecticum Syllogismum quendam ubi ex antecedentibus falsis vera conclusio deducitur.\nQuae omnia cum mihi non facere ad propositum videantur, quod et ostendere ipsi decrevi, summopere desidero ut hac in parte tu mihi ipse satisfacias, atque una saltem aliqua re Geometrica locum id habere ostendas quod posuisti.\nego etenim plane aliter sentio, neque unquam tale quid animadvertere potui.\nVerum tu diutius in ea Scientia versatus cum sis non mirum si plura detexeris, eo praesertim judicio omnia examinans, quale in scriptis tuis ubique acre et defaecatissimum elucet.\nItaque quod facile potes voti compotem hic me facito, Vir Clarissime et Vale.</p>\n</div>\n"
+}

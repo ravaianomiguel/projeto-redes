@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "elzeuier",
+            "horloge",
+            "maistre",
+            "retour",
+            "paris"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-06-23 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0753"
+            },
+            {
+                "score": "87%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "84%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "83%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "83%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "83%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "83%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            },
+            {
+                "score": "82%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "82%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "82%",
+                "title": "1662-12-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1086"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-06-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gast, du (fl. 1659-1660)",
+        "pid": "huyg003/0753",
+        "language": "French"
+    },
+    "pid": "huyg003/0753",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.377\">De dix lieues de Paris ce 23 Juin 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.520\">J'ay est\u00e9 pri\u00e9 par une personne de condition de mes amis de luy faire auoir une horloge a pendule qui sonne les heures. Comme au retour d'un voyage de 4. mois que je viens de faire j'ay appris que le Maistre que vous auiez choisy pour ce trauail et qui y reussissoit fort bien, estoit mort, j'ay jug\u00e9, Monsieur, par vostre maniere d'agir precedente si pleine de generosit\u00e9 et de courtoisie, que vous n'auriez pas desagreable, la tres humble priere que je prens la libert\u00e9 de vous faire en cette rencontre, qui est de vouloir bien commander une horloge de cette sorte au maistre qui aura succed\u00e9 au desunt. L'on ne se soucie pas que ce soit a poids ou a ressort, vous en jugerez s'il vous plaist pour le mieux; et il suffira aussy que les minutes soient marqu\u00e9es, sans qu'il y ait de secondes. Si vous me faites cette grace, vous me ferez scauoir dans le temps par la voye de Monsieur <span class=\"upername\">Elzeuier</span> par laquelle je vous escris quelle somme il faudra pour cette horloge, afin que la fasse toucher quand vous l'ordonnerez. Ce sera, Monsieur, une obligation tres partic\u00faliere que vous vous acquierrerez sur une personne qui en vaut la peine, et sur moy, qui tascheray toute ma vie de la reconnoistre comme estant parfaitement et auec toute sorte de respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Gast, du (fl. 1659-1660)\">Du Gast</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.343\">Si vous m'honnorez d'une reponse vous prendrez la peine ou de la donner \u00e0 Monsieur <span class=\"upername\">Elzeuier</span>, ou de l'addresser <span class=\"i\">a Monsieur <span class=\"rpername\" title=\"Petit, Pierre le (1617-1687)\">Petit</span></span> <span class=\"i\">marchand libraire a la croix d'or rue St. Jacques a Paris pour me la faire tenir.</span></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.503\">Sur ce que l'on m'a dit que vous faisiez estat de venir bientost a Paris, je croy vous deuoir dire que j'aurois quelque douleur que ce fust dans le temps de l'absence de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span>, qui est depuis 2. ou 3. mois en sa prouince d'Auuergne. Je ne scay pas bien le temps de son retour.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

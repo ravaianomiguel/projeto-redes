@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "hobbs",
+            "wallis",
+            "lecture",
+            "donner"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-01-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1792"
+            },
+            {
+                "score": "78%",
+                "title": "1670-02-10 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1794"
+            },
+            {
+                "score": "78%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            },
+            {
+                "score": "78%",
+                "title": "1668-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1675"
+            },
+            {
+                "score": "77%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "77%",
+                "title": "1673-08-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1969"
+            },
+            {
+                "score": "77%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "77%",
+                "title": "1670-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1820"
+            },
+            {
+                "score": "77%",
+                "title": "1669-10-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1767"
+            },
+            {
+                "score": "76%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-01-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1792",
+        "language": "French"
+    },
+    "pid": "huyg003/1792",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.559\">J'espere que vous ayez receu toutes les miennes, que ie vous ay escrites de puis vostre derniere, et ie ne doubte point, que vous n'ayez v\u00fb les 2 livres que i'ay depuis peu envoyez \u00e0 Monsieur <span class=\"rpername\" title=\"Justel, Henri (1620-1693)\">Justel</span>, pour vous en donner la lecture, ascavoir de Messieurs <span class=\"rpername\" title=\"Barrow, Isaac (1630-1677)\">Barrow</span> et <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>., le dernier ayant est\u00e9 derechef provoqu\u00e9 par M. <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbs</span> sur la matiere de Quadratura, duplicatione etc. luy a desia respondu par vn inprim\u00e9 d'une seule page, y ruinant le fondement sur lequel Monsieur <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbs</span> bastit sa replique \u00e0 Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>. Ie ne scay, s'il vaut la\npeine de vous envoyer ces papiers l\u00e0, et non plus, si ie dois continuer de vous donner l'ennuy de la lecture de nos Transactions Philosophiques.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.344\">Il fait icy un froid extraordinaire, ce qui m'oblige d'estre court pour cete fois, mais tousiours sans faintise</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.539\">Monsieur\n<br/>Vostre tres humble serviteur\n<br/><span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A Londres le 27. decembre 1667.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.429\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>\u00e0 la Bibliotheque du Roy \u00e0 Paris.\n<br/>34</p>\n</div>\n"
+}

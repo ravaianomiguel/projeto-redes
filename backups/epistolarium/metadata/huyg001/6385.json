@@ -1,0 +1,89 @@
+{
+    "keywords": {
+        "words": [
+            "venes",
+            "sentier",
+            "appres",
+            "monarque",
+            "domination",
+            "obeissance",
+            "pauvre",
+            "souverain",
+            "longue",
+            "heureuse",
+            "respect",
+            "estat",
+            "nouvelle",
+            "kasteel"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-05 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6385"
+            },
+            {
+                "score": "51%",
+                "title": "1651-08-22 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/5170"
+            },
+            {
+                "score": "50%",
+                "title": "1641-05-28 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg001/2721"
+            },
+            {
+                "score": "49%",
+                "title": "1664-03-04 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6232"
+            },
+            {
+                "score": "49%",
+                "title": "1664-12-03 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6363"
+            },
+            {
+                "score": "48%",
+                "title": "1676-02-27 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2088"
+            },
+            {
+                "score": "48%",
+                "title": "1651-08-17 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5169"
+            },
+            {
+                "score": "48%",
+                "title": "1658-01-30 (Huygens, Constantijn - Swann-Ogle, Utricia)",
+                "id": "huyg001/5568"
+            },
+            {
+                "score": "48%",
+                "title": "1659-02-07 (Huygens, Constantijn - Vic, de)",
+                "id": "huyg001/5601"
+            },
+            {
+                "score": "48%",
+                "title": "1676-07-30 (Huygens, Constantijn - Menjot, Antoine)",
+                "id": "huyg003/2092"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6385",
+        "language": "French"
+    },
+    "pid": "huyg001/6385",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.415\">\u2018Appres vous avoir souhaitte une bonne annee, une longue et heureuse vie accompagnee de parfaitte sante, je vous dirai comme nous avons receu par les lettres que Messieurs <span class=\"upername\">Delanges</span> et <span class=\"rpername\" title=\"Charas, Moise (1618-1698)\">Charras</span> nous ont escriptes, ceste tant souhaittee et tant desiree nouvelle de la restitution qu'il plaist a Sa Maj.<span class=\"sup\">te</span> tres Chrestienne de faire a S.A. de son Estat sans condition. Certainement, Monsieur, je ne vous scaurois pas descripre le transport de joye qu'une si importante nouvelle a produict dans les coeurs de tant de bons serviteurs de Son Altesse qui souspiroyent despuis un trop long temps appres un si grand bien, ni les accroissememens que nous en concevons par le moyen de vostre tant desir\u00e9e venue en ce pauvre Estat. Venes y donques, Monsieur, pour appliquer sur ceste playe le dernier baume qui doibt luy donner son entiere guerison, venes y restablir l'authoritte de nostre bon et souverain monarque, et ranges un chascun dans le debvoir du respect et de l'obeissance qui lui est deube, venes, Monsieur, restaurer ce pauvre Estat entierement dechir\u00e9 par les divisions et mesintelligences qui s'i sont fourr\u00e9es par nos malheurs et que sa trop longue duree ont fomentees, venes, comme nostre Dieu tutellaire faire revenir les temps de jadis que nous avons passe sous les sages et tres heureuses dominations de vos Princes d'immortelle memoire, venes nous mettre dans le sentier de la douce et de la tant souhaittable domination et conduitte de ceste haute et incomparable Princesse qui a employe tant de soings et tant de veilles pour nous procurer un si grand bonheur et pour laquelle nous sommes obliges d'avoir tous les sentiments d'amour, de respect et d'obeissance imaginables, venes, dis je, Monsieur, nous mettre dans un sentier qui nous conduira jusques a ce que nostre grand et souverain monarque soit en aage de prendre lui\nmesme le gouvernail de ce pauvre vaisseau qui a este si longuement battu de l'orage pour le conduire heureusement durant le calme d'une longue et heureuse domination\u2019.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.166\">Wilt gij melden, wanneer gij komt? Dan zullen wij zorgen voor logies. Op het kasteel zal dat moeilijk gaan. De slechtgezinden willen blijkbaar een of ander onvoorzichtig woord uitlokken; zij hebben, toen het nieuws bekend werd, vuren aangestoken op het kasteel en zingen spotliedjes. Maar wij houden, ons erg kalm, om de zaak niet te bederven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">A Orange, ce 5<span class=\"sup\">e</span> (Janv.) 1665.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.219\">Onze Kerk is er slecht aan toe. <span class=\"rpername\" title=\"Sylvius, Johannes (1608-1673)\">Sylvius</span> kan niets meer doen, omdat hij zoo oud is, en <span class=\"rpername\" title=\"Chambrun, Jacques Pineton de (-1689)\">de Chambrun</span> is den laatsten tijd steeds ziek.</p>\n</div>\n"
+}

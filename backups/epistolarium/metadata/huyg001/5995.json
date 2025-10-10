@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "sauzin",
+            "beauregard",
+            "zegt",
+            "zaak",
+            "brengen",
+            "geschreven"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-13 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5995"
+            },
+            {
+                "score": "72%",
+                "title": "1662-12-13 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5997"
+            },
+            {
+                "score": "72%",
+                "title": "1663-10-09 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6161"
+            },
+            {
+                "score": "72%",
+                "title": "1662-03-01 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5769"
+            },
+            {
+                "score": "72%",
+                "title": "1663-03-01 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6035"
+            },
+            {
+                "score": "71%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "71%",
+                "title": "1662-11-05 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5958"
+            },
+            {
+                "score": "71%",
+                "title": "1631-02-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1590"
+            },
+            {
+                "score": "70%",
+                "title": "1664-05-11 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6268"
+            },
+            {
+                "score": "70%",
+                "title": "1662-11-01 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5953"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Langes de Montmirail, Fr\u00e9d\u00e9ric de (1630-1697)",
+        "pid": "huyg001/5995",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5995",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Gisteren was er vergadering van het Bureau; de zaak met de \u2018fermiers\u2019\nzal nu toch in orde komen. De heer <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">de Beauregard</span> vertelt, dat het onderhoud, dat gij met den heer <span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> hebt gehad, heel anders was dan gij den 21<span class=\"sup\">sten</span> aan <span class=\"rpername\" title=\"Sauzin, Jean (fl. 1637-1682)\">Sauzin</span> hebt geschreven, en dat hij, <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span>, geheel in het gelijk is gesteld door den minister.\nDeze heeft hem dat zelf geschreven, zegt hij. Maar hij wil er niet over praten, om u niet in ongelegenheid te brengen.\nHij zegt, dat de Koning hem toestaat de zaak voor den heer <span class=\"rpername\" title=\"Bazin, Claude de (1617-1684)\">de Bezons</span> te brengen.\nOp welke wijze moeten de tractementen betaald worden, met geld van hier, of uit Holland?\nDat de neef van den heer <span class=\"rpername\" title=\"Sauzin, Jean (fl. 1637-1682)\">Sauzin</span> zich ongunstig zou hebben uitgelaten over de regeering van den Prins, is zeker een praatje.\nDe heer <span class=\"rpername\" title=\"Bouc, Pierre de (fl. 1661-1665)\">de Gaut</span> is voor acht of tien dagen op reis gegaan.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orenge, ce 13<span class=\"sup\">e</span> de Dec.<span class=\"sup\">bre</span> 1662.</p>\n</div>\n</div>\n"
+}

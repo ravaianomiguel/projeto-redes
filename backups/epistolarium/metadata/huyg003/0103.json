@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-11-11 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0103"
+            },
+            {
+                "score": "88%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "86%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "86%",
+                "title": "1651-10-06 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0096"
+            },
+            {
+                "score": "85%",
+                "title": "1673-07-10 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/1960"
+            },
+            {
+                "score": "85%",
+                "title": "1656-07-21 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0316"
+            },
+            {
+                "score": "85%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            },
+            {
+                "score": "85%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1638-08 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/3175"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cumque",
+            "quoniam",
+            "alterum",
+            "opus",
+            "ipsum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0103",
+        "extra": {},
+        "date": "1651-11-11",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0103",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christ. Hugenius</span> Clarissimo viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.390\">Figuras eas quas <span class=\"upername\">Sichemio</span> faciendas locavi quotidi\u00e8 nunc expecto, cumque advenerint festinabo ut gemini tractatus mei praelo committantur. Alterum nuper legisti, proque ea lectione gratias tibi semper debebo. Alterum nunc mitto leviter tibi, si placet, percurrendum, maxim\u00e8 ut judices de argumentis meis, num quid \u00e0 peritis ea satis intellectum iri credas. Mihi quidem nihil nunc est manifestius, neque magis dubito errasse in quadratura sua Patrem <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorium</span>, quam de ulla propositione Elementorum <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclidis</span> dubitare queam.\nPostquam theoremata mea nonnulla ad ipsum perscripsissem eorum quae ad liquido supernatantia spectant, visus mihi est humanius rescripsisse, quam primis literis fecerat; videbimus autem quid ipsi animi futurum sit ubi refutationem suorum inventorum perlegerit. Neminem credo melius eam percepturum, (neque hoc mirandum esset) adeo ut sperem atque omnino existimem nihil ipsum repositurum. Nihil tibi intellectu difficile occurret puto, quoniam jam pridem\nscivisti quid ductus plani in planum significet. Proportionalitatum materiam devitavi quantum potui, quoniam obscuram disputationem nostram factura videbatur. atque hoc quoque conatus sum ut quam minimum fieri posset Opus Patris <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorij</span> inspicere opus foret. Tuum de omnibus judicium multum apud me ponderis habebit; cumque hanc mihi operam dederis, diu non ero molestus. Vale, et necessariam hanc importunitatem meam excusatam habe.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">die 11 Nov. 1651.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.251\">Mijn Heer Mijn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>. Professor der Mathematijcken inde Universiteijt.\n<br/>Jnde Heeresteegh Tot Leyden.\n<br/>Franq.</p>\n</div>\n"
+}

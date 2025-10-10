@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "scribis",
+            "ait",
+            "observationibus",
+            "equidem",
+            "ipsum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-15 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1458"
+            },
+            {
+                "score": "86%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "86%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "86%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "86%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "86%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            },
+            {
+                "score": "86%",
+                "title": "1635-10-28 (Cappel, Louis - Groot, Hugo de)",
+                "id": "groo001/2324"
+            },
+            {
+                "score": "86%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "86%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1459"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Stockholm (se)",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1458",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1458",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.500\">Sicut omnibus rebus ita et amicitiae officijs a te superor <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsi</span> Clarissime, qui nimis diuturnum silentium literis tuis interpellandum censueris. Video equidem quam non validam excusationem hic mihi suppeditent in Galliam Brittanniamque nuperi excursus, cum jam diu inde domum reversus hoc ipsum tibi significare debuerim. Verum utcunque ad haec segnis ac negligens, illud tamen tibi persuadeas velim, neminem vivere tui amantiorem aut qui istud ingenium tuum ac praeclara in rem literariam merita pluris aestimet.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.195\">De Elegijs duabus fratris mei una cum poematis tuis praelo committendis quod scribis, consului ipsum quid ijs fieri vellet. qui priorem illarum, quam puerili pene aetate se condidisse ait, omnino premendam censet, idque adeo a te postulat: alteram qualis est edi patitur, quippe quam alioqui non nisi una litura ait emendari posse. <span class=\"upername\">Claudiani</span> tui exemplar ab <span class=\"upername\">Elsevirijs</span> non accepi, sed quia ut daretur te mandasse scribis, prima quaque occasione ab illis exigam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.171\">De cometis nihil ego quod publicari mereatur conscripsi, neque observationes meas tanta cura peractas dicere ausim, quam sunt aliorum quorundam jam editae ut <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelij</span> in Prodromo Cometico, ac praesertim <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzotij</span> Galli, qui duo nunc inter se de palma hac in re decertant, etsi vereor ne inferior discedat <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span>. Caeterum quia scribis amicos te istic habere astronomiae studijs deditos, pauca haec, quae ex qualibuscunque observationibus meis colligere haud incerto ratiocinio licuit, adjungere visum est, quae chartae huic seorsum inscripsi. Haec si videbitur illis imperties, ac mihi vicissim quae de eodem argumento illi commentati sunt. De Pareliorum observationibus non opus ut denuo te admoneam, video enim meminisse ac gaudeo.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.263\">Vellem Nasonianas pro his tibi me rependere posse, sed nihil habet frater meus quod non jam ante tu habueris, uti, instituta notularum suarum quas ex Hispania reportavit cum tuis notis collatione, se comperisse ait.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.250\">Non ita pridem intellexi <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesianae</span> Philosophiae addictos, qui Lutetiae Parisiorum haud exiguo sunt numero, in honorem magistri sui marmoreum tumulum in locum lignei, quem olim <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanutus</span> sieri curarat, construendum decrevisse, jamque in eam rem sumtus contulisse, imo opus ipsum jam Holmiae faciendum locasse, quod an ita sit \u00e0 nemine melius quam a te resciri posse credidi. Equidem gloriae tanti viri faveo, licet opiniones ejus non omnes, ut isti, amplectar, gaudeoque cum eximijs ingenijs quoquo modo \u00e0 posteris gratia refertur. Vale Vir Praestantissime et me ama.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Dabam Hagae Comitis 15 Septembris 1665.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.264\">Myn Heer\n<br/>Myn Heer <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nic. Heinsius</span>.\n<br/>Residerende van Wegen Haer Hoog Mogenden aen 't Hof van Sweden Tot Stockholm.</p>\n</div>\n"
+}

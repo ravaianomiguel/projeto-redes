@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "92%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "92%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "91%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "89%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "88%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "86%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "86%",
+                "title": "1678 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/LXVI"
+            },
+            {
+                "score": "85%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0992"
+            },
+            {
+                "score": "85%",
+                "title": "1653-10-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0165"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aequalis",
+            "parabolae",
+            "dimidio",
+            "lateri",
+            "duplam",
+            "lateris",
+            "recti",
+            "recto",
+            "rectos",
+            "angulos",
+            "quadruplam",
+            "perpendicularis",
+            "ducatur",
+            "ostendendum",
+            "secet",
+            "parabolam",
+            "bifariam",
+            "rectum",
+            "axis",
+            "axem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0365",
+        "extra": {},
+        "date": "1656",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0365",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">Problema.</h4>\n<p lang=\"?\" n=\"p1\" r=\"1.026\">Parabola data et puncto ducere ab eo rectam quae parabolae ad rectos angulos occurrat.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.208\">Sit data parabola BA et punctum C, sit autem non in axe datum, nam in eo si fuerit satis nota est constructio. Ducatur ex C in axem parabolae BG perpendicularis CF, et \u00e0 vertice B sumatur BH dimidio recti lateris aequalis, et dividatur HF bifariam in K, sitque KL ad axem BK perpendicularis et aequalis quartae parti CF. tum centro L circumferentia describatur quae transeat per verticem parabolae B, ea parabolam secabit. secet igitur in A, et jungatur CA. dico hanc parabolae occurrere ad angulos rectos. Sit intersectio rectae CA et axis parabolae in puncto G, et ducatur AE quae sit dicto axi ad angulos rectos. Ostendendum est igitur\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill174.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill174.gif\"/></div>\ninterceptam EG dimidio lateris recti aequalem esse: Hinc enim facile colligitur rectam per A ductam, quae cum CA rectos faciat angulos, parabolam contingere. Ducatur LS ipsi AE perpendicularis, occurrat autem eadem AE circumferentiae circuli in V; axis ver\u00f2 parabolae dictam circumferentiam secet in O. Constat igitur et AV bifariam dividi in S, et BO in K. Sed et KF ipsi KH aequalis est ex constructione. ergo et FO ipsi HB, quae dimidium est lateris recti. Quamobrem sumpt\u00e2 FR aequali FO, erit\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill175.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill175.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill176.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill176.gif\"/></div>\ntota OR aequalis recto lateri. Quia autem ex circuli proprietate rectangulum BEO aequale est rectangulo AEV, erit sicut BE ad EA ita VE ad EO, sed ut BE ad EA ita est EA ad latus rectum. Ergo ut EA ad latus rectum, hoc est, ad OR, ita VE ad EO; et permutando ut AE ad EV ita RO ad OE. Unde sicut OR ad RE ita AE ad duplam ES; apparet enim duplam ES prout requiritur acquari differentiae duarum AE, EV vel carundem summae. Ergo sumptis consequentium duplis, sicut AE ad quadruplam ES, sive quadruplam KL, hoc est, ad FC, ita OR ad duplam RE, hoc est FR ad RE. Est autem ut AE ad FC, sic GE ad GF. Ergo GE ad GF ut RF ad RE. Ac proinde GE ad EF ut RF ad FE. Itaque GE ipsi FR aequalis est. Haec autem aequalis est dimidiae OR, hoc est, dimidio lateri recto. Ergo et GE dimidio lateri recto aequalis erit. Quod erat ostendendum.</p>\n</div>\n</div>\n"
+}

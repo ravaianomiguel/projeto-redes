@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-10-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0165"
+            },
+            {
+                "score": "87%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "85%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "85%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "84%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "84%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "83%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "83%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "83%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parallela",
+            "conchoide",
+            "conchoidis",
+            "flexus",
+            "secet",
+            "describatur",
+            "aequalis",
+            "anguli",
+            "planum",
+            "problema",
+            "punctum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0166"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0165",
+        "extra": {},
+        "date": "1653-10-23",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0165",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> Viro Clarissimo S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.081\">Pro diligentia in comparanda Astronomia Belgica gratiam habeo.\n<span class=\"rpername\" title=\"Duyk, Adriaan (1628-)\">Ducquius</span> eam mihi reddidit, simulque binas constructiones ad inveniendam Conchoidis\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill111.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill111.gif\"/></div>\nsimplicissimae tangentem exhibuit, quas ingeniose san\u00e8 excogitasti, unam ex alia deducendo. Nam diverso quam ego calculo te usum animadvertere non potui. In Conchoide altera, quam primam vocamus, flexus punctum sequenti modo invenitur. Esto Conchoides QCN, descripta polo G et asymptoto AB; quam secet GAQ ad angulos rectos. Sit GR parallela AB, et aequalis duplae GA. Et vertice R axe RG parabola describatur RO cujus latus rectum ipsi GA aequale sit. Porro sumpt\u00e2 ad duas AG, AQ tertia proportionali AE, posit\u00e2que GF ipsi GE aequali, centro F, radio FR, circumferentia describatur quae parabolam secet in O. Atque hinc educta OC ipsi AB parallela ostendet in conchoide flexus punctum C. In quo si tangens ducatur LCZ ea ibidem secabit quoque conchoidem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.370\">Haec universalis est constructio. at quando AQ non major est quam ut duplum possit ipsius AG, per trisectionem anguli expediri potest. Trisectio autem anguli ipsius <span class=\"corr\">ope</span> Conchoidis quae proposita est. Adeo ut tunc quodammodo planum fiat Problema. Est autem omnino planum infinitis numero casibus quorum duos notabo. Nimirum cum AQ potentia dupla est ad AG, sumenda tantum est AM ipsi AG aequalis, et ducenda MC parallela AB. Rursus cum AG ipsi AQ aequalis est oportet sumere GM aequalem lateri trianguli aequilateri in circulo cujus radius AG.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.206\">Quali consideratione fuerim usus cum hoc Problema resolverem opinor me tibi subindicasse cum hic adesses. Non repetam itaque, sed alterius Problematis Constructionem tibi exscribam, de linea intra Rhombi angulum accommodanda quam te desiderare dicebas. Novam autem demonstrationem eamque optimam hisce demum diebus adinveni. Vale.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.185\">Domino <span class=\"rpername\" title=\"Berckel, Abraham van (1630-1688)\">Berckelio</span> salutem dices meo nomine atque haec si visum fuerit imperties.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae. 23 Oct. 1653.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.249\">Aen Mijn Heer De Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>, Professor der Mathematijquen inde Universiteijt\n<br/>Inde Heeresteeg.\n<br/>Tot Leijden.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "croix",
+            "centre",
+            "horizontal",
+            "gravit\u00e9",
+            "lunette",
+            "suspensions",
+            "angle",
+            "poids",
+            "ligne",
+            "angles",
+            "point",
+            "suspendu\u00eb",
+            "fil",
+            "object",
+            "direction",
+            "objectif",
+            "droite",
+            "\u00e9gaux",
+            "axe",
+            "perpendiculaire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-02 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2216"
+            },
+            {
+                "score": "81%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "80%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "80%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "79%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "79%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2489"
+            },
+            {
+                "score": "77%",
+                "title": "1646-05 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7538"
+            },
+            {
+                "score": "77%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "76%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2216",
+        "language": "French"
+    },
+    "pid": "huyg003/2216",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.304\">Demonstration de la justesse du Niveau dont il a est\u00e9 parl\u00e9 dans le II. Journal.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.379\">Le premier point de la Rectification \u00e9toit de faire en sorte que le centre de gravit\u00e9 de la croix suspendu\u00eb f\u00fbt dans la ligne droite qui joint les points o\u00f9 les\nfilets sont attachez aux deux branches. Afin que l'on comprenne la necessit\u00e9 de cette preparation, il faut s\u00e7avoir qu'il ne suffit pas que la Lunette suspendu\u00eb par l'une & l'autre des branches consecutivement vise \u00e0 un mesme point de l'object; parce que cela peut arriver, & que pourtant ce point de l'object soit beaucoup\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill62.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill62.gif\"/></div>\nau-dessus ou au-dessous du plan Horizontal. Car soit <span class=\"math\">AB</span> l'axe du cylindre de la Lunette: <span class=\"math\">CI</span> la ligne des suspensions ou attaches des filets, desquels on ne considere icy aucune longueur, parce qu'il est constant que quelque grande ou petite qu'elle soit, cela ne fait rien \u00e0 la situation du corps suspendu: Et que <span class=\"math\">AB</span>, <span class=\"math\">CI</span>, se couppent \u00e0 angles parfaitement droits au point <span class=\"math\">H</span>. Soit de plus suppos\u00e9 le centre de gravit\u00e9 de la croix en <span class=\"math\">E</span>, dans l'axe <span class=\"math\">AB</span>, mais plus vers <span class=\"math\">B</span> que n'est le point <span class=\"math\">H</span>. La croix \u00e9tant donc suspendu\u00eb par <span class=\"math\">C</span>, la ligne de direction, qui de <span class=\"math\">C</span> tend au centre de la Terre, sera <span class=\"math\">CE</span>, de sorte que <span class=\"math\">AB</span>, baissera au-dessous du Plan Horizontal, auquel <span class=\"math\">CE</span> est perpendiculaire, d'un angle \u00e9gal \u00e0 <span class=\"math\">HCE</span>. Et si le rayon visuel <span class=\"math\">AB</span>, passant par le fil Horizontal & par le centre du verre objectif <span class=\"math\">B</span>, continu\u00eb d'aller en ligne droite jusqu'au point de l'object, il est evident que ce point sera donc au dessous du plan Horizontal. Cependant en renversant la lunette et la suspendant par <span class=\"math\">I</span>, mais en sorte que le bout <span class=\"math\">B</span> demeure du c\u00f4t\u00e9 o\u00f9 il \u00e9toit, il est ais\u00e9 de voir qu'elle doit prendre la m\u00eame situation qu'elle avoit estant suspendu\u00eb par <span class=\"math\">C</span>, parce que la ligne de direction passera derechef par le point <span class=\"math\">E</span>. Donc le fil Horizontal visera comme devant au m\u00eame point de l'object, & le niveau ne laissera pas d'\u00eatre faux.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.284\">Or par la premiere partie de la rectisication, l'on d\u00e9couvre ce d\u00e9faut & on le corrige. Car premierement si le centre de gravit\u00e9 de la croix est en <span class=\"math\">H</span>, la ligne de direction sera <span class=\"math\">CI</span>, & il est certain qu'en attachant du poids en <span class=\"math\">I</span>, cela ne doit point changer la situation de la croix, & partant la Lunette visera au mesme point qu'auparavant. Mais le centre de gravit\u00e9 de la croix estant en <span class=\"math\">E</span>, si l'on attache un poids en <span class=\"math\">I</span>, le bout <span class=\"math\">B</span> doit s'\u00e9lever, & par consequent la Lunette doit viser plus haut qu'elle ne faisoit. Ce qui se voit en tirant la ligne <span class=\"math\">IE</span>, & la divisant en <span class=\"math\">K</span>, en sorte que la partie <span class=\"math\">IK</span> soit \u00e0 <span class=\"math\">KE</span> comme la pesanteur de la croix est au poids attach\u00e9 en <span class=\"math\">I</span>, car le centre de gravit\u00e9 commun sera <span class=\"math\">K</span>, & <span class=\"math\">CK</span> la ligne de direction: Et l'angle <span class=\"math\">KCE</span> sera \u00e9gal \u00e0 celuy dont s'\u00e9levera l'axe <span class=\"math\">AB</span>; puisque la ligne <span class=\"math\">CE</span> est \u00e9lev\u00e9e sur <span class=\"math\">CK</span> de cet angle, & que <span class=\"math\">AB</span> fait to\u00fbjours les mesmes angles qu'auparavant avec <span class=\"math\">CE</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.356\">Et afin qu'on ne doute point qu'en mettant le poids en <span class=\"math\">I</span>, l'on d\u00e9couvre assez quand le centre de gravit\u00e9 de la croix est hors de la ligne des suspensions, je dis que si ce poids est \u00e9gal \u00e0 celuy de la croix, l'angle <span class=\"math\">KCE</span> sera sensiblement \u00e9gal aux \u2154 de l'angle <span class=\"math\">ICE</span>, qui est celuy dont l'axe <span class=\"math\">AB</span>, & partant aussi le rayon visuel, baissoit plus du c\u00f4te <span class=\"math\">B</span>, qu'il n'auroit fait si le centre de gravit\u00e9 de la croix e\u00fbt est\u00e9 en <span class=\"math\">H</span>. Car en menant <span class=\"math\">KL</span> parallele \u00e0 <span class=\"math\">EH</span>, elle divisera <span class=\"math\">IH</span> par le milieu, & <span class=\"math\">HN</span> fera \u2154 de <span class=\"math\">LK</span>; mais <span class=\"math\">LK</span> est la moiti\u00e9 de <span class=\"math\">HE</span>. Donc <span class=\"math\">HN</span> fera \u2153 de <span class=\"math\">HE</span>, & <span class=\"math\">NE</span> par cons. \u2154 de <span class=\"math\">HE</span>. Mais comme <span class=\"math\">EN</span> est a <span class=\"math\">EH</span>, ainsi sensiblement l'angle <span class=\"math\">ECN</span> est \u00e0 <span class=\"math\">ECH</span>, \u00e0 cause de leur petitesse, c'est \u00e0 dire <span class=\"math\">ECK</span> \u00e0 <span class=\"math\">ECI</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.360\">Comme donc l'angle <span class=\"math\">ECK</span> est celuy dont la lunette \u00e0 hauss\u00e9 en adjo\u00fbtant du poids en <span class=\"math\">I</span>, il faut en reculant le petit poids <span class=\"math\">P</span> vers <span class=\"math\">H</span>, la faire hausser encore la moiti\u00e9 autant puis que l'angle <span class=\"math\">KCI</span> est la moiti\u00e9 de <span class=\"math\">KCE</span>, & alors la ligne de direction sera <span class=\"math\">CI</span>, dans laquelle sera necessairement le centre de gravit\u00e9 de la croix, puisque le centre de gravit\u00e9 du poids en <span class=\"math\">I</span> s'y trouve, & aussi le centre de gravit\u00e9 du compos\u00e9 de ce poids & de la croix, dont on entend que le petit poids <span class=\"math\">P</span> fait partie. Si la Lunette baissoit en mettant le poids en <span class=\"math\">I</span>, il faudroit la faire baisser encore de la moiti\u00e9 autant; dont la demonstration est la mesme. Cette connoissance de la quantit\u00e9 des angles peut servir \u00e0 rendre la premiere preparation du Niveau plus ais\u00e9e.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.465\">Quant \u00e0 l'autre point de la verification, il est \u00e9vident par les choses cy-devant expliqu\u00e9es, que quand le centre de gravit\u00e9 de la croix est dans la droite des suspensions <span class=\"math\">CI</span>, cette ligne sera perpendiculaire \u00e0 l'Horizon, soit que l'on suspende la croix par <span class=\"math\">C</span> ou par <span class=\"math\">I</span>, & soit qu'on y attache du poids par en bas, ou qu'on y laisse pendre la croix seule. De plus il est certain, suppos\u00e9 la longueur \u00e9gale de ses branches & des filets, que le centre du cylindre de la Lunette, qui soit au point <span class=\"math\">H</span>, sera \u00e0 la m\u00eame hauteur dans les deux suspensions. Soient donc <span class=\"math\">DHM</span>, <span class=\"math\">EHP</span>, les axes du cylindre dans l'une & l'autre suspension, supposant premierement qu'ils ayent des positions differentes. Soit <span class=\"math\">O</span> le point de l'objet o\u00f9 vise le fil Horizontal: Et <span class=\"math\">OM</span>, <span class=\"math\">OP</span>, les rayons de lumiere qui du point <span class=\"math\">O</span> tendent au centre de l'ouverture\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill63.gif\"/></div>\ndu verre objectif, & qui de l\u00e0, de m\u00eame que tous les autres rayons qui du point <span class=\"math\">O</span> tombent sur le verre objectif, vont rencontrer le fil Horizontal; soit que ce fil passe dans l'axe de la Lunette on non. Car cela s'ensuit par les loix de la Dioptrique, puisque le sil paro\u00eet couvrir le point <span class=\"math\">O</span>, & que l'un et l'autre sont v\u00fbs distinctement.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.447\">Ayant men\u00e9 les droites <span class=\"math\">HO</span>, <span class=\"math\">MP</span>; cette derniere sera parallele \u00e0 <span class=\"math\">CI</span>, puisque <span class=\"math\">HM</span>, <span class=\"math\">HP</span> sont \u00e9gales & \u00e9galement inclin\u00e9es sur <span class=\"math\">CI</span>. Les angles <span class=\"math\">M</span>, <span class=\"math\">P</span>, du triangle <span class=\"math\">MHP</span>, sont donc \u00e9gaux. Mais il est constant que les angles <span class=\"math\">HMO</span>, <span class=\"math\">HPO</span> sont aussi\n\u00e9gaux, sans qu'il soit besoin d'avoir \u00e9gard \u00e0 ce qui arrive aux rayons <span class=\"math\">OM</span>, <span class=\"math\">OP</span> au dedans de la lunette, ny si le verre objectif est bien centr\u00e9, c'est \u00e0 dire s'il a sa plus grande epaisseur au centre. Donc les angles <span class=\"math\">M</span>, <span class=\"math\">P</span>, du triangle <span class=\"math\">MOP</span> sont \u00e9gaux de m\u00eame, & ce triangle est Isoscele, comme <span class=\"math\">MHP</span>. Partant la droite <span class=\"math\">HO</span> coupera <span class=\"math\">MP</span> \u00e0 angles droits. Mais <span class=\"math\">MP</span> \u00e9stoit parallele \u00e0 <span class=\"math\">CI</span>: donc <span class=\"math\">OH</span> est perpendiculaire \u00e0 <span class=\"math\">CI</span>; & partant le point <span class=\"math\">O</span> dans le plan Horizontal du centre de la Lunette <span class=\"math\">H</span>. Ce qui \u00e9toit \u00e0 prouver.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.335\">Que si les centres du verre objectif <span class=\"math\">M</span> & <span class=\"math\">P</span>, sont co\u00efncidents dans un m\u00eame point, comme en <span class=\"math\">S</span>; la droite <span class=\"math\">HS</span> sera perpendiculaire \u00e0 <span class=\"math\">CI</span>, puisque les angles <span class=\"math\">CHS</span>, <span class=\"math\">IHS</span> sont alors \u00e9gaux, attendu le renversement de la Lunette. Mais puisque <span class=\"math\">SO</span> tend au m\u00eame point <span class=\"math\">O</span> dans les deux suspensions, elle sera necessairement en ligne droite avec <span class=\"math\">HS</span>, parce que si elle faisoit angle, cet angle seroit vers le haut en l'une des suspensions, & vers le bas en l'autre, & ainsi le fil viseroit \u00e0 deux points differens, contre ce que l'on suppose. Donc toute la ligne <span class=\"math\">OSH</span> est perpendiculaire \u00e0 <span class=\"math\">CI</span>, & partant le point <span class=\"math\">O</span> est dans le plan Horizontal du centre <span class=\"math\">H</span>.</p>\n</div>\n"
+}

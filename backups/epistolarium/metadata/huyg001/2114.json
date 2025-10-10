@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-06-07 (Cracas - Huygens, Constantijn)",
+                "id": "huyg001/2114"
+            },
+            {
+                "score": "57%",
+                "title": "1639-05-10 (Cracas - Huygens, Constantijn)",
+                "id": "huyg001/2090"
+            },
+            {
+                "score": "53%",
+                "title": "1635-08-17 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1207"
+            },
+            {
+                "score": "53%",
+                "title": "1644-06-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3560"
+            },
+            {
+                "score": "53%",
+                "title": "1662-12-20 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6000"
+            },
+            {
+                "score": "52%",
+                "title": "1663-01-11 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6008"
+            },
+            {
+                "score": "52%",
+                "title": "1662-10-18 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5935"
+            },
+            {
+                "score": "52%",
+                "title": "1641-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5414"
+            },
+            {
+                "score": "52%",
+                "title": "1663-11-15 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6183"
+            },
+            {
+                "score": "52%",
+                "title": "1636-08-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2705"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "kosten",
+            "commandeur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Cracas (fl. 1639)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Heerewaarden, Fort Voorne (nl)]",
+        "pid": "huyg001/2114",
+        "extra": {},
+        "date": "1639-06-07",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2114",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.227\">De commandeur heeft <span class=\"rpername\" title=\"Willem II, prins van Oranje (1626-1650)\">Prins Willem</span> en de jonge prinsessen van Oranje en Portugal begroet, die hem aan de Prinses zullen voorstellen.\nDaarna zal hij haar zijne geschenken overhandigen, die, op raad van Mevr. <span class=\"rpername\" title=\"Beringhen, de (fl. 1636)\">van Beringhen</span>, wat meer geld kosten dan eerst was afgesproken.\nDe commandeur logeert in uwe buurt, nl. in de Cour de l'Empereur.\nWilt gij mij aanwijzen, hoe de kosten daarvan moeten worden gedragen en ook die van zijne reis naar het leger?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, le 7<span class=\"sup\">e</span> de Juin 1639.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-05-30 (Huygens, Constantijn - Wendelinus, Godfried)",
+                "id": "huyg001/4821"
+            },
+            {
+                "score": "80%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "80%",
+                "title": "1632-02-06 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1739"
+            },
+            {
+                "score": "80%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "80%",
+                "title": "1632-05-07 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1763B"
+            },
+            {
+                "score": "80%",
+                "title": "1615-03-05 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0390"
+            },
+            {
+                "score": "80%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "80%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "79%",
+                "title": "1615-04-19 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0397"
+            },
+            {
+                "score": "79%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "videbitur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Wendelinus, Godfried (1580-1667)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Belgium]",
+        "pid": "huyg001/4821",
+        "extra": {},
+        "date": "1648-05-30",
+        "language": "Latin"
+    },
+    "pid": "huyg001/4821",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.240\">\u2018Ecce quem tantopere expetisti Frisicarum legum interpretem, <span class=\"rpername\" title=\"Siccama, Sibrandus (-1622)\">Sibrandum Siccamam</span>, scriptorem eruditum, sed a quo non id omne perdoceberis, quod fortasse sperasti. Est iste amici codex, non meus; restituendus proinde mox atque nulli amplius usui futurus videbitur. Succedet olim alius, quem plane tui juris faciam, si tanti videbitur.\u2019 Ik heb het druk, want Z.H. zendt mij naar Bourgondi\u00eb.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., III Cal. Jun. 48.</p>\n</div>\n</div>\n"
+}

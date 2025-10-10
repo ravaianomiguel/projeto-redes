@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-04 (Huygens, Christiaan - Brunetti, Cosimo)",
+                "id": "huyg003/0608"
+            },
+            {
+                "score": "86%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "86%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "86%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "86%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "86%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "86%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "86%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "86%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "86%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bouillaut",
+            "perpetuel",
+            "scaurois",
+            "anvers",
+            "livre",
+            "cost\u00e8",
+            "chose",
+            "plustost",
+            "croire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Brunetti, Cosimo (-1680)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "pid": "huyg003/0608",
+        "extra": {},
+        "date": "1659-04",
+        "language": "French"
+    },
+    "pid": "huyg003/0608",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.617\">Un voyage que j'ay fait a Anvers est cause que je responds plus tard a celle par la quelle il vous a pleu me faire scavoir vostre heureuse arriv\u00e9e a Paris. Si elle a donn\u00e8 de la joye a Monsieur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaut</span>, vous devez croire que la miene a este bien plus grande, puis que lui n'a est\u00e8 en peine que pour des verres qui vous estoient commis, mais moy touchant vostre personne mesme que j'estime insiniment. Je ne doute pas que Monsieur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaut</span> ne vous ayt fait tous les remerciments que\nmerite le soin que vous avez pris a luy conserver ce fragile present, et qu'il ne l'ait fait de meilleure grace que je ne scaurois faire, cest pourquoy je vous prieray seulement de croire que je ne vous en doibs pas moins que luy et que plustost la plus grande partie de cette obligation est de mon cost\u00e8. Mais que ne suis je si heureux Monsieur que ou Monsieur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaut</span> ou Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> puisse rencontrer quelque pelerin fidelle comme vous qui m'apporte ces excellentes oeuures de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Detonville</span> des quelles je n'ay veu jusqu'icy que les titres. Cest chose estrange qu'en tout ce temps il ne s'est point offert d'occasion pour cela, je vous supplie de tesmoigner a ces Messieurs, quand vous les verrez mon impatience, comme je ne cesseray aussi de faire de mon cost\u00e8.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.346\">Touchant le mouuement perpetuel dont vous m'ecrivez je ne scaurois vous en dire autre chose, sinon que l'on m'a monstr\u00e8 a Anvers un livre d'un Pere <span class=\"upername\">Schottus</span> Jesuite, qui traitte de plusieurs inventions mechaniques et Hydrauliques, dans le quel il est rapport\u00e8 une lettre d'un nouueau inventeur du mouvement perpetuel dont j'ay oubli\u00e8 le nom. Toutefois il n'y avait aucune description de cette invention, mais seulement il donnoit a entendre que son principe ne procedoit pas de la seule mechanique, mais plustost de quelque chose ou propriet\u00e8 physique. Il y avoit dans ce mesme livre une nouuelle maniere de tirer tout l'air hors d'un grand vase de verre par le moyen de certaines pompes, et estoit appell\u00e9 Experimentum Magdeburgicum. le reste du livre estoit fort peu de chose.</p>\n</div>\n"
+}

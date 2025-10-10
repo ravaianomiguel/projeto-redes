@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "linien",
+            "conchoides",
+            "kromme",
+            "puncten",
+            "geometrisch",
+            "geometrische",
+            "constructien",
+            "equatie",
+            "center",
+            "problemata",
+            "conische",
+            "keerpunct",
+            "gesochte",
+            "beschrijft",
+            "deese",
+            "constructie",
+            "quadraet",
+            "beschrijven",
+            "hiertoe",
+            "dewijl"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-08-27 (Huygens, Christiaan - Coets, H.)",
+                "id": "huyg003/2477"
+            },
+            {
+                "score": "76%",
+                "title": "1691-04 (Huygens, Christiaan - Graaf, Abraham de)",
+                "id": "huyg003/2679"
+            },
+            {
+                "score": "72%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0435"
+            },
+            {
+                "score": "69%",
+                "title": "1658-01-24 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/0453"
+            },
+            {
+                "score": "68%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "67%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "67%",
+                "title": "1661-11-21 (Schryff, Philips - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0023"
+            },
+            {
+                "score": "67%",
+                "title": "1660-04-30 (Huygens, Christiaan - Stevin, Hendrik)",
+                "id": "huyg003/0749"
+            },
+            {
+                "score": "65%",
+                "title": "1659-01-20 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0007"
+            },
+            {
+                "score": "64%",
+                "title": "1652-12-30 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0147"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-08-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2478"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Arnhem (nl)",
+        "recipient": "Coets, H. (fl. 1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2477",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2477",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.539\">A Mr. <span class=\"rpername\" title=\"Coets, H. (fl. 1687)\">Henr. Coets</span>. Sa methode est bonne pour representer a l'oeil la figure de ces courbes. Elle seroit plus considerable si elle pouvoit servir aussi dans des courbes dont l'Equation consiste en plusieurs termes.\n<br/>Mais je ne croy pas qu'elle y aille bien loin, parce que dans ces sortes l'une des inconnues <span class=\"i\">x</span>,<span class=\"i\">y</span> peut avoir plusieurs valeurs.\n<br/>Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> lettre 5e du 3 vol. donne a entendre qu'il faut une equation cubique pour trouver <span class=\"i\">tous</span> les points de cette courbe qu'on nommoit le galand.\n<br/>L'on ne peut pas dire que vostre maniere de trouver les points des courbes ne soit geometrique ni qu'elles ne soient geometriques au sens de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> mais l'on n'avoue pas pour cela que vous ayez une methode geometrique de decrire ces courbes ni qu'estant decrites ainsi par des points elles puissent servir a la construction geometrique des problemes. Car a cela selon moy il n'y a point de courbe qui puisse servir si non celles qu'on peut decrire entieres par le moyen de quelque machine ainsi que le cercle par le compas et les sections coniques par les instruments qu'on a inventez pour cela. Car les courbes decrites a la main et menees par des points ne donnent que des solutions approchantes, et qui ne se peuvent pas dire parfaites ni par consequent geometriques.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hage den 27 Aug. 1687.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Mr. <span class=\"rpername\" title=\"Coets, H. (fl. 1687)\">H. Coets</span> tot Arnhem.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Mijn Heer</p>\n</div>\n<p lang=\"nl\" n=\"p5\" r=\"1.281\">Ick ben tot nu toe belet geworden, soo door indispositie als daer nae door eenighe andere occupatien van UE antwoordt te laeten toekomen op sijn schrijvens van den 20 Julij. Ick sende dan UE sijn Tractaet van het beschrijven der kromme linien wederom, en wat aengaet die van de Equatie <span class=\"i\">a</span><span class=\"sup\">14</span><span class=\"i\">y</span><span class=\"sup\">3</span> \u211e <span class=\"i\">x</span><span class=\"sup\">17</span> houde mij voldaen door UE solutien daer op gegeven; die mij als in deese materie weynigh geoeffent niet te vooren en was [ge]komen. Ick geloove dat oock noch wel andere van UE problemata even soo veel difficulteyt hebben, die UE ongesolveert gelaeten heeft, als <span class=\"i\">q</span><span class=\"sup\">6</span><span class=\"i\">x</span><span class=\"sup\">6</span> \u211e <span class=\"i\">qqry</span><span class=\"sup\">9</span> + <span class=\"i\">ry</span><span class=\"sup\">11</span>. Alwaer mij nu niet anders voorkomt om te moghen stellen als <span class=\"i\">qqry</span><span class=\"sup\">9</span> + <span class=\"i\">ry</span><span class=\"sup\">11</span> \u211e <span class=\"i\">p</span><span class=\"sup\">3</span><span class=\"i\">y</span><span class=\"sup\">9</span>. Waer uyt komt <span class=\"i\">yy</span> \u211e <span class=\"i\">p</span><span class=\"sup\">3</span> - <span class=\"i\">qq</span><span class=\"sup\">r</span> / <span class=\"i\">r</span>, en <span class=\"i\">xx</span> \u211e <span class=\"i\">py</span><span class=\"sup\">3</span> / <span class=\"i\">qq</span>. Voorts wat aengaet de utiliteyt van UE methode, die bestaet soo mij dunckt meest hierin om de gedaente van seeckere linien daer van UE de Equatie voorstelt uyt te beelden, en het waer te wenschen dat de methode om sulcx in alle Equatien te doen bekent waer. Het waer oock wel noodigh UE constructien hiertoe te doen dienen om de geheele gestalte der kromme linien voor ooghen te stellen. Als bij exempel in de Equatie <span class=\"i\">aay</span> \u211e <span class=\"i\">x</span><span class=\"sup\">3</span>, te doen sien dat de Paraboloides deese figuer heeft en\ndaerom A geen eygentlijck\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill45.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill45.gif\"/></div>\nvertex en is. Het is voorts niet te twijffelen of UE manier in 't vinden der puncten is geometrisch, ende oock UE kromme linien alle van die soort die <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> voor Geometrische erkent. doch soo en kan men niet seggen dat het beschrijven van een kromme linie door gevonden puncten geometrisch ofte volkomen sij, of dat sulcke beschreven linien konnen dienen tot geometrische constructie van eenighe problemata, dewijl hiertoe, nae mijn opinie, geen kromme linien en konnen dienen als die door eenigh instrument vervolgens beschreven konnen worden, gelijck den Cirkel door een passer; en de Conische Sectien, Conchoides en andere door de instrumenten daertoe geinventeert. Want de linien met de handt van punt tot punt getrocken alleenlijck de gesochte quantiteyt ten naesten bij konnen geven en dienvolgens niet naer de Geometrische perfectie. Want wat helpt het sooveel puncten te vinden als men wil, indien men dat eene punct dat gesocht\nwerdt niet en vindt? Ende indien dese beschrijvingh door puncten tot de constructie der problemata goedt gekeurt wierdt, waerom en soude oock de deelingh van een circkelboogh in een gegeven reden, door de Quadratix van <span class=\"upername\">Dinostratus</span>, niet voor geometrisch gehouden werden? dewijl men van deese oock sooveel puncten, en soo nae aen 't begeerde vinden kan als men begeert.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.295\">De constructien van het Problema van 't keerpunct in de Conchoides soo wel de uwe als de mijne en moghen voor de rechte niet gehouden worden, dewijl het selve punct kan gevonden worden, sonder eenige conische sectie te gebruycken, als <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuraet</span> over langh getoont heeft. Ick vinde onder mijne papieren eenighe diergelijcke constructien, die ick eertijds gesocht heb, nae dat de sijne was uijtgekomen,\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill46.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill46.gif\"/></div>\nen onder anderen een die redelijk kort is, sijnde als volght. CE is de Conchoides. G het center. AC een diameter. AB de Asymptotos. Vindt een vijfde proportionael tot de linien 3 GA en 2 AC. welkers Proportionaels helft\ngenomen van G tot F, soo beschrijft uyt het center F met den halven diameter FK diens quadraet gelijck is aen de quadraten AF en AC min het quadraet GA, de circumferentie HK snijdende de Conchoides in K, waer van daen zij getrokken KM parall. met AB. en gelijck 3AG tot 2AC, soo sij AM tot AN. Voorts uyt het center G met den radius GE gelijk aen NC, beschrijft een circumfer. die de Conchoides doorsnijdt in E, soo is E het gesochte keerpunct.</p>\n</div>\n"
+}

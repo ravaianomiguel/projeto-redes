@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-11-14 (Huygens, Christiaan - Burgh, Jacob van der)",
+                "id": "huyg003/0426"
+            },
+            {
+                "score": "80%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "79%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "78%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "78%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            },
+            {
+                "score": "78%",
+                "title": "1669-09-20 (Nonancourt, Franciscus de - Huygens, Christiaan)",
+                "id": "huyg003/1762"
+            },
+            {
+                "score": "77%",
+                "title": "1657-04-27 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0387"
+            },
+            {
+                "score": "77%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1665-10-29 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1488"
+            },
+            {
+                "score": "77%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "quant",
+            "tost",
+            "van",
+            "pere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Burgh, Jacob van der (1599-1659)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "huyg003/0426",
+        "extra": {},
+        "date": "1657-11-14",
+        "language": "French"
+    },
+    "pid": "huyg003/0426",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a <span class=\"rpername\" title=\"Burgh, Jacob van der (1599-1659)\">Vander Burgh</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.508\">Je receus hier celle dont il vous a pleu accompagner les beaux vers de Monsieur <span class=\"rpername\" title=\"Vos, Jan (1610-1667)\">Vos</span>, lesquels j'ay est\u00e8 aussi tost presenter \u00e0 mon Pere. Il avoit esper\u00e8 de vous\npouvoir remercier bientost, et de ceux que vous luy avez procurez, et sur tout de ceux dont vous l'avez honor\u00e8 vous mesme; en vous envoyant quant et quant ses oeuures imprim\u00e9es. Mais voyant et \u00e0 regret qu'il s'ecoulera encore quelques jours devant que tout s'acheve, il veut que je vous asseure cependant du ressentiment qu'il a eu en recevant ces nouuelles marques de vostre anciene affection.\nJe n'entreprendray pas, Monsieur, d'emettre icy les louanges qui sont deues a vos vers et a ceux de ces autres rares personnages, qui ont suivy vostre exemple, mais en laisse le soing \u00e0 mon Pere, qui au moins s'en scaura mieux acquiter que moy, et ne differera pas de vous faire response et a Monsieur <span class=\"rpername\" title=\"Vondel, Joost van den (1587-1679)\">Van Vondel</span> aussi tost que ses forces le luij permettront.\nJe vous prieraij seulement de croire que je vous demeure fort oblig\u00e8 d'avoir satisfait si promptement et si amplement a la requeste dont il a fallu que je vous importunasse.\nJ'en suis de mesme redevable a Monsieur <span class=\"rpername\" title=\"Vondel, Joost van den (1587-1679)\">Van Vondele</span>, et en outre de ce qu'en s'adressant \u00e0 moy par ses vers, il m'a fait de l'honneur que je n'avois ny merit\u00e8 ny attendu.\nQuand vous le verrez je vous supplie de le luy tesmoigner de ma part, et de l'asseurer que je luy suis comme a vous</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.469\">Monsieur\n<br/>Le treshumble serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huygens de Zulichem</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">14 Novemb. 1657.</p>\n</div>\n</div>\n"
+}

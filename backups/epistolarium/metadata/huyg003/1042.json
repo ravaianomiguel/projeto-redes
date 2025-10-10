@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "ouidium",
+            "contuli",
+            "aliquot",
+            "editione",
+            "occasionem",
+            "librum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-08-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1042"
+            },
+            {
+                "score": "86%",
+                "title": "1658-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0514"
+            },
+            {
+                "score": "85%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "84%",
+                "title": "1622-06-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0761"
+            },
+            {
+                "score": "84%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            },
+            {
+                "score": "84%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "84%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "84%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "84%",
+                "title": "1607-06-08 (Groot, Hugo de - Scriverius, Petrus)",
+                "id": "groo001/0103"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-08-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1042",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1042",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.223\">Studia tua inuitus interpello, parabilem tamen apud te veniam habiturum me confido cum occasionem intelliges, quae mihi quandam scribendj necessitatem imposuit. Meministj opinor me ab aliquot annis ex tua et Clarissimi <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsij</span> voluntate Monachorum Domini Jacobj Bibliothecam adijsse vt Manuscriptum Metamorphoseon Ouidij Codicem inuestigarem. Atque tum id quidem frustra: sed cum ante aliquot dies apud illos essem, vnus ex senioribus ad me, Reperi, inquit, Ouidium quem olim quaesiuisti, et librum protulit in quo Commentarij in Psalmos aliquot et precatiunculae continebantur, ad calcem vero adiectae erant membranae in quibus non Metamorphosin sed Remedium Amoris descriptum inueni. Arbitror in vnum societate tam dissimili compactas, ne omnino perirent, vsu enim et vetustate admodum detritae sunt, et molis adeo exiguae vt seorsim compingi potuisse non videantur. Jnterim laudaui Monachi humanitatem, et cum scirem Ouidium integrum a Clarissimo <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsio</span> recenseri, librum commodat\u00e8 acceptum contuli cum editione quam eodem accurante nobis anno 1652 dederunt <span class=\"upername\">Elzeuirij</span>, discrepantesque lectiones adnotaui. Fateor plerasque leuis esse momenti, sed non putaui omittendas vt diligentiam et fidem meam probarem. Ostendere tamen possum non paucas ex quibus\nmens auctoris commodius quam ex editione quam contuli, explicetur. Has, qualescumque sint, officij mej esse duxj ad te mittere, vt videres num viro doctissimo vsui esse possint. Et vereor quidem ne <span class=\"i\">\u03bc\u03b5\u03c4\u1f70 \u03c4\u1f78\u03bd \u03c0\u03bf\u03bb\u03b5\u03bc\u1f78\u03bd \u1f21 \u03c3\u03c5\u03bc\u03bc\u03b1\u03c7\u03af\u03b1</span>, maluj tamen operam perdere quam occasionem qua testarer desiderium pro modulo meo bene merendi de literis, virisque qui eas indefesso labore promovere satagunt. Haec itaque boni consule, Vir praestantissime, meque ama, quem constanti semper affectu esse nostj</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.711\">Tuum tuique obseruantissimum\n<br/><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatum Franciscum Slusium</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Leodij XI Augusti MDCLXII.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-09 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6252"
+            },
+            {
+                "score": "85%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "84%",
+                "title": "1643-06-13 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6260"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6273"
+            },
+            {
+                "score": "82%",
+                "title": "1643-07-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6307"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-30 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6240"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            },
+            {
+                "score": "80%",
+                "title": "1643-07-04 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6300"
+            },
+            {
+                "score": "79%",
+                "title": "1643-07-25 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6336"
+            },
+            {
+                "score": "78%",
+                "title": "1643-05-23 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6228"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "finances",
+            "duc",
+            "regente",
+            "reine",
+            "cardinal",
+            "paix",
+            "pris"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6252",
+        "extra": {},
+        "date": "1643-06-09",
+        "language": "French"
+    },
+    "pid": "groo001/6252",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.562\">J'ai receu la vostre du 20 de May et voy que les affaires icy prennent le ply que vous desirez, c'est-\u00e0-dire vers la paix generale. La reine, le <span class=\"upername\">duc d'Orleans</span> et l'<span class=\"upername\">evesque de Bauvais</span>, qui asteure partage[nt] l'autorit\u00e9 avecq le <span class=\"rpername\" title=\"Mazarin, Jules (1602-1661)\">cardinal Mazarin</span>, la desirent en sauvant l'honneur de la France et les interests des alliez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.302\">La guerre ne va pas mal. Le <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">duc d'Anguien</span> apr\u00e8s la victoire de Rocroy a pris les chasteaux de Barlemont et Esmery et les villes de Binche et Maubuge. Le <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duc Charles</span> a des gens icy pour se raccommoder. Le <span class=\"rpername\" title=\"Tour d'Auvergne, Fr\u00e9d\u00e9ric Maurice de la (1605-1652)\">duc de Bouillon</span> redemande Sedan; la reine-regente le differe jusqu'\u00e0 la majorit\u00e9 du roy. Don <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melos</span> est pr\u00e8z de Mons en Hainault.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.408\">Toute l'industrie de la cour travaille icy \u00e0 cercher des finances; le feu cardinal et les siens ont tant pris qu'on n'y trouve rien de reste. On ne s\u00e7ait pas encore qui iront \u00e0 la paix. Monsieur <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">d'Avaux</span> y avoit est\u00e9 destin\u00e9 par l'opinion du monde, mais il a trouv\u00e9 d'autre employ, les finances estants mises entre les mains du president <span class=\"rpername\" title=\"Bailleul, Nicolas de (1586-1652)\">Bailleul</span> depuis que monsieur <span class=\"upername\">de Boutiller</span> a demand\u00e9 et obtenu sa permission. La reine-regente asseure ceux de la religion par une declaration qui sera verifi\u00e9e, de les vouloir conserver en tout ce qui est contenu aux edicts jadis faicts sur cette matiere.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.574\">Je [demeure]\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">9 Iunii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

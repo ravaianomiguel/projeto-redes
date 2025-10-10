@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-05-22 (Lansame, Marie - Huygens, Constantijn)",
+                "id": "huyg001/3515"
+            },
+            {
+                "score": "49%",
+                "title": "1631-03-28 (Gruterus, Isaac - Huygens, Constantijn)",
+                "id": "huyg001/0593"
+            },
+            {
+                "score": "41%",
+                "title": "1636-09-10 (Huygens, Constantijn - Aubery du Maurier, Benjamin)",
+                "id": "huyg001/1440"
+            },
+            {
+                "score": "39%",
+                "title": "1667-11-04 (Huygens, Constantijn - Walta, Lucia)",
+                "id": "huyg001/6630"
+            },
+            {
+                "score": "36%",
+                "title": "1624-05-26 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0904"
+            },
+            {
+                "score": "36%",
+                "title": "1642-03-16 (Lansame, Marie - Huygens, Constantijn)",
+                "id": "huyg001/2965"
+            },
+            {
+                "score": "36%",
+                "title": "1639-07-16 (Huygens, Constantijn - Portugal, Anna Louise van)",
+                "id": "huyg001/2173"
+            },
+            {
+                "score": "34%",
+                "title": "1651-05-04 (Huygens, Constantijn - Manmaker, Charles van)",
+                "id": "huyg001/5137"
+            },
+            {
+                "score": "34%",
+                "title": "1663-07-13 (Pradines, de - Huygens, Constantijn)",
+                "id": "huyg001/6123"
+            },
+            {
+                "score": "33%",
+                "title": "1639-11-04 (Huygens, Constantijn - Castillejo)",
+                "id": "huyg001/2271"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "familie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Lansame, Marie (fl. 1614-1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Buren (nl)]",
+        "pid": "huyg001/3515",
+        "extra": {},
+        "date": "1644-05-22",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3515",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.231\">Mijn zoon heeft u dus opgezocht.\nIk wilde, dat wij u en uwe familie eens mochten zien.\nMijne schoondochter is familie van <span class=\"rpername\" title=\"Gleser, George (-1652)\">kolonel Gleser</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In Ghendt, desen 22 Maij 1644.</p>\n</div>\n</div>\n"
+}

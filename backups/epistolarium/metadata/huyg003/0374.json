@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657~ (Fermat, Pierre de - Mylon, Claude)",
+                "id": "huyg003/0374"
+            },
+            {
+                "score": "96%",
+                "title": "1658-02-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0462"
+            },
+            {
+                "score": "85%",
+                "title": "1657-02-17 (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0377"
+            },
+            {
+                "score": "74%",
+                "title": "1657-02-17? (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0378"
+            },
+            {
+                "score": "71%",
+                "title": "1658-02-26 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0466"
+            },
+            {
+                "score": "67%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "66%",
+                "title": "1661-12-20 (Fr\u00e9nicle de Bessy, Bernard - Wallis, John)",
+                "id": "huyg003/0972"
+            },
+            {
+                "score": "65%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "64%",
+                "title": "1658-02-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0458"
+            },
+            {
+                "score": "64%",
+                "title": "1661-12 (Wallis, John - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0971"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aliquotis",
+            "additus",
+            "cubum",
+            "conficiat",
+            "quaeritur",
+            "partibus"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0371",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0374",
+        "extra": {},
+        "date": "1657~",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0374",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.347\">Proposuit Dominus <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Defermat</span> omnibus Arithmeticis per Dominum <span class=\"rpername\" title=\"Digby, Kenelm (1603-1665)\">Digby</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.404\">Inuenire Cubum qui additus omnibus suis partibus aliquotis conficiat quadratum.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.024\">Vt numerus 343 est Cubns a latere 7. omnes ejus partes aliquotes sunt 1. 7. 49. quae adjunctae jpsi 343. conficiunt numerum 400. qui est quadratus a latere 20.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.371\">Quaeritur alius Cubus ejusdem naturae.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.593\">Quaeritur etiam numerus quadratus, qui additus omnibus suis partibus aliquotis conficiat numerum Cubum.</p>\n<p lang=\"fr\" n=\"p6\">Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Defrenicle</span> a resolu ces questions, et Monsieur <span class=\"upername\">Martin</span> qui en a les solutions les fait jmprimer a ce qu'on m'a dit.</p>\n</div>\n"
+}

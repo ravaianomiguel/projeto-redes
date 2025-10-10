@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-06-03 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/6561"
+            },
+            {
+                "score": "52%",
+                "title": "1681-04-16 (Huygens, Constantijn - Portugal, Emanuel van)",
+                "id": "huyg001/7171"
+            },
+            {
+                "score": "51%",
+                "title": "1641-02-15? (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/2639"
+            },
+            {
+                "score": "51%",
+                "title": "1641-02-15? (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/2637"
+            },
+            {
+                "score": "51%",
+                "title": "1650-11-27 (Dauber, Johann Henryk - Breda, curatoren der illustere school te)",
+                "id": "huyg001/5081"
+            },
+            {
+                "score": "49%",
+                "title": "1696-10-26 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0178"
+            },
+            {
+                "score": "49%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "49%",
+                "title": "1635-10-17 (Nassau, Emilia Secunda van - Huygens, Constantijn)",
+                "id": "huyg001/1261"
+            },
+            {
+                "score": "47%",
+                "title": "1624-04-09 (Edmond, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/0228"
+            },
+            {
+                "score": "47%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-06-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag, Ockenburgh (nl)]",
+        "recipient": "Westerbaen, Jacob (1599-1670)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6561",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6561",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.200\">Hierbij gaat het boekje, waarover ik u kort geleden schreef. Het is hier en daar nog al overdreven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">3 Jun. 1666.</p>\n</div>\n</div>\n"
+}

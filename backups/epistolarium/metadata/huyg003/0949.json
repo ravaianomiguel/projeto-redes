@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "cercle",
+            "asymptote",
+            "frenicle",
+            "courbe",
+            "wallis",
+            "infini",
+            "triangle",
+            "question",
+            "possible",
+            "lignes",
+            "laterum",
+            "rectum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-12 (Fermat, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0949"
+            },
+            {
+                "score": "79%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "77%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "76%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "76%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "76%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "75%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            },
+            {
+                "score": "75%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "75%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "75%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-12",
+        "extraFields": [],
+        "appendixOf": "huyg003/0948",
+        "appendices": [],
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "pid": "huyg003/0949",
+        "language": "French"
+    },
+    "pid": "huyg003/0949",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill06.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill06.gif\"/></div></p>\n<p lang=\"fr\" n=\"p2\" r=\"1.383\">Soit la courbe de <span class=\"upername\">Diocles</span> BCRG. et BDF, de l'autre cost\u00e9 du cercle, qui a cette propriet\u00e9 connu\u00e9, qu'en prenant quel conque point au cercle, comme N, ou Q, les quatre lignes AO, ON, OB, OM, sont continuellement proportionelles, et de mesme les quatre lignes AP, PO, PB, PR. or cette courbe s'estend de deux costes a l'infini et la droite HAE, qui touche le cercle en A, est son asymptote. la proposition est que tout l'espace GRBDF, compris entre la courbe et l'asymptote, estendue \u00e0 l'infini est triple du cercle generateur, ACBD. J'ay aussy la mesure des solides, des centres de grauite des portions et de tout le reste.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.771\">Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> auoit propos\u00e9 \u00e0 Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>.</p>\n<p lang=\"la\" n=\"p4\">Inuenire in numeris duo triangula rectangula ita constituta ut laterum circa angulum rectum differentia sit eadem, et quod in altero est maius duorum laterum circ\u00e0 rectum, sit in reliquo hypothenusa.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.470\">Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> respondit que la question se reduisoit a trouuer un certain triangle en nombres qu'il ne croyoit pas possible, Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> luy fist response que ce triangle estoit possible et le luy exhiba, mais que pour cela la question ne seroit pas resolue.</p>\n</div>\n"
+}

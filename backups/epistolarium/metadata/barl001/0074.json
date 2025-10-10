@@ -1,0 +1,92 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Buchelius, Arnoldus (1565-1641)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0074",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1627-12-28",
+        "language": "Latin"
+    },
+    "pid": "barl001/0074",
+    "keywords": {
+        "words": [
+            "characteribus",
+            "noctuam",
+            "alphabeto",
+            "annuli",
+            "linguarum",
+            "offendi",
+            "characteres",
+            "vocibus",
+            "voces",
+            "litterarum",
+            "scis",
+            "gratiam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1627-12-28 (Barlaeus, Caspar - Buchelius, Arnoldus)",
+                "score": "100%",
+                "id": "barl001/0074"
+            },
+            {
+                "title": "1629-08-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "74%",
+                "id": "groo001/1418"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "74%",
+                "id": "groo001/0724A"
+            },
+            {
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "73%",
+                "id": "groo001/0668"
+            },
+            {
+                "title": "1621-07-21 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "73%",
+                "id": "groo001/0667"
+            },
+            {
+                "title": "1602-09-04 (Groot, Hugo de - Bertius, Petrus)",
+                "score": "73%",
+                "id": "groo001/0036"
+            },
+            {
+                "title": "1639-06-11 (Groot, Hugo de - Graswinckel, Dirck)",
+                "score": "73%",
+                "id": "groo001/4156"
+            },
+            {
+                "title": "1617-09-28 (Groot, Hugo de - Cunaeus, Petrus)",
+                "score": "73%",
+                "id": "groo001/0536"
+            },
+            {
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "score": "73%",
+                "id": "huyg003/1927"
+            },
+            {
+                "title": "1640-08-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "73%",
+                "id": "desc004/4260"
+            },
+            {
+                "title": "1636-11-18 (Groot, Willem de - Groot, Hugo de)",
+                "score": "73%",
+                "id": "groo001/2844"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.018\">Reverendissime Bucheli,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.358\">Capsulam hanc, quam vides, ex Anglia ad me misit Secretarius <span class=\"rpername\" title=\"Herbert, William (1580-1630)\">Comitis Penbrociae</span>, summi litterarum & litteratorum Mecoenatis. In ea signum sive ectypum vides annuli antiqui: quem gestare ait Dominum suum, & habere in deliciis. Addit in tota Britannia tam litteratos oculos non reperiri, qui has litteras legant. Consulti sunt super his characteribus Antiquarii omnes, sed & illi ceu noctiae ad hanc noctuam coecutiunt. Itaque a me petit, ut doctorum hujus Academiae judicia inquiram, si forte Oedipum suum haec Sphynx invenire queat. Sed & nostri doctores, quotquot sunt litterarum, linguarum, & rei antiquariae studiosissimi ad sacrum ignorantiae asylum se conferunt. Excussi ego omnium fere linguarum alphabeta, quae in libro quodam, cui titulus, Bibliotheca Vaticana cum suis quaeque characteribus notata occurrunt. In Aegyptiaco Alphabeto (scis Aegyptos characteribus quam maxime arcana sua involvisse) offendi has imagines, <span class=\"figure\"><img alt=\"[bar_002.png]\" src=\"static/corpus/bar_002.png\"/></span> quae in hujus annuli adscriptis vocibus spectantur. In Alphabeto Marcomannico offendi itidem has voces <span class=\"figure\"><img alt=\"[bar_003.png]\" src=\"static/corpus/bar_003.png\"/></span>. Sed reliquos harum vocum characteres reperire non possum. Vocem \u03a0\u0391\u039d\u0394\u03a9\u03a1\u0391 nemo non legit, sed in reliquis vocibus crucem nobis fixit autor, quisquis fuerit. Voces ignotae ita se habent: <span class=\"figure\"><img alt=\"[bar_001.png]\" src=\"static/corpus/bar_001.png\"/></span> <span class=\"upername\">Pierius</span> in Hieroglyphicis docet, noctuam insidentem ramo laureo esse symbolum victoriae. Quare, cum & te, reverende Bucheli, rerum antiquarum sciam esse peritissimum, & cum Carmenta Euandri matre in gratiam rediisse, tuum tandem oraculum sciscitor. Tu tripodem Apollinis consule, & Sibyllinum concute pectus. Si divinaveris, gratiam inibis maximam. Ego arbitror characteres istos ex arbitrio authoris formatos esse, & abbreviationis quasdam continere, ideoque non facile futurum, ut sensum eorum quisquam expediat. Rogo te, juva nos, quantum potes. Poemata mea propediem videbis. Scis Typographos hominum genus esse ex lentulorum familia, jam a chartis, jam a pecuniis imparatum. Capsula haec cum signis cereis, ubi rem expenderis, ad me redeat.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.118\">Vale, Vir doctissime, & quem novum annum ingredimur, feliciter decurre. Ita vovet reverentiae tuae observantissimus. Lugd. Bat. 28 Decemb. 1627.</p>\n</div>\n</div>\n"
+}

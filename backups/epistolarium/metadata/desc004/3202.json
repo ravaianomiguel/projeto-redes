@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-05-15 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/3202"
+            },
+            {
+                "score": "73%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "73%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "73%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "73%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "73%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "73%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "73%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "72%",
+                "title": "1637-12-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2127"
+            },
+            {
+                "score": "72%",
+                "title": "1634-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1061"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "monde",
+            "public"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Santpoort (nl)]",
+        "pid": "desc004/3202",
+        "extra": {
+            "alt_id": [
+                "AM3-220-202",
+                "AT[163]",
+                "EJB222"
+            ]
+        },
+        "date": "1639-05-15",
+        "language": "French"
+    },
+    "pid": "desc004/3202",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.503\">Je ne m\u00e2che pas si lentement que peut-\u00eatre vous croyez,\nles bons morceaux qui partent de votre main. Il y a longtemps que j'ai aval\u00e9 ceux dont vous me redemandez les\nplats, que je vous renvoie. Mons.<span class=\"sup\">r</span> le R\u00e9sident d'Ang<span class=\"sup\">rre</span> a\nvoulu \u00eatre du festin, <span class=\"i\">cum tacitus pasci non possem corvus;</span>\net c'est la cause pourquoi je fais si tard ce que j'eusse eu\nmeilleure gr\u00e2ce de faire sans votre sommation. Mais comme\nj'ai bien accoutum\u00e9 de forfaire en votre endroit, je sais que\nvous \u00eates en habitude de me pardonner, et m'y repose, pour\ntout compliment.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.491\">Vous me chatouillez, au reste, de la mention que vous\nfaites, de vouloir arranger vos objections et solutions pour\nles donner au public; obligez-moi, sans le public, de ne\nbranler point de cette d\u00e9lib\u00e9ration. Et si c'est l'acheminement \u00e0 de plus fortes r\u00e9solutions, je dis \u00e0 mettre le <span class=\"i\">Monde</span> au\nmonde, sachez que tout le monde lettr\u00e9 en recevra des\nsatisfactions indicibles, et vous <span class=\"i\">rixae multo minus,</span> au contraire\nde ce qu'il semble que vous en imaginez. Il est vrai qu'autrefois je me suis avanc\u00e9 \u00e0 vous en presser, et que peut-\u00eatre\nmes lettres vous en auront \u00e9t\u00e9 moins bien venues; mais si\nvous saviez de combien d'endroits on me pousse \u00e0 rebattre\n<span class=\"pageBreak\"/>\ntoujours cette enclume, vous en agr\u00e9eriez l'importunit\u00e9\nencore pour cette fois, qui sera la derni\u00e8re, si vous me le\ncommandez avec ce que vous avez d'autorit\u00e9 sur moi,\nqui suis autant et plus que personne,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.433\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s acquis serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.456\">A La Haye, le 15<span class=\"sup\">e</span> de Mai 1639; au coeur des f\u00e2cheuses\noccupations que me donne la sortie de nos troupes en campagne.</p>\n</div>\n</div>\n"
+}

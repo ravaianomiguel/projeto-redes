@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "witsen",
+            "feuille",
+            "indes",
+            "societ\u00e9",
+            "escrire",
+            "envoyer",
+            "livre",
+            "honneur"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-04-05 (Swammerdam, Jan - Oldenburg, Henry)",
+                "id": "swam001/0032"
+            },
+            {
+                "score": "79%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "78%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "78%",
+                "title": "1675-08-09 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2046"
+            },
+            {
+                "score": "78%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "78%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "77%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "77%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-04-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0032",
+        "language": "French"
+    },
+    "pid": "swam001/0032",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Amst. le 5 d'Avril 1672</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.530\">Le soin que Vous prites de l'affaire dont Monsieur <span class=\"rpername\" title=\"Witsen, Nicolaas (1641-1717)\">Witsen</span> vous avoit parl\u00e9, m'a donn\u00e9 le coeur \u00e1 me servir de la permission que vous m'avez donn\u00e9e de vous escrire; si est ce que je vous prie instamment de presenter cette feuille de ma part \u00e1 la Societ\u00e9 Royalle; et de me vouloir aussi donner quelque adresse, pour vous envoyer en seuret\u00e9 l'admirable matrice, et les autres parties du corps humain, preparees, dont je parle dans la feuille. Cependant que j'attens que vous me fassiez l'honneur de faire reponse, je me recommande tres ardamment dans vostre bonne grace, en vous priant encore une fois, de me recommander \u00e0 la Societ\u00e9 R.,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.592\">de laquelle je demeure Monsieur\n<br/>le treshumble serviteur\n<br/><span class=\"rpername\" title=\"Swammerdam, Jan (1637-1680)\">Johannes Swammerdam</span></p>\n<p lang=\"?\" n=\"p5\" r=\"1.042\">Je demeure A Amsterdam\n<br/>Op de Verwers Graht.</p>\n</div>\n<div class=\"postscript\">\n<p lang=\"fr\" n=\"p6\" r=\"1.743\">P.S.\n<br/>Mons. <span class=\"rpername\" title=\"Witsen, Nicolaas (1641-1717)\">Witsen</span> m'a pri\u00e9 de vous faire scavoir que le vaisseau dans la quelle le livre des Indes fut envoy\u00e8 vers vous ayant des ja este devant la Tamise s'en retournast \u00e0 cause qu'il appercent le rumeur de la guerre. Apres donc que vous m'aurez fait l'Honneur d'escrire par quelle vois je vous dois envoyer les pieces anatomiques, il vous envoyera au mesme temps ce livre des Indes orientales, que vous desirez.</p>\n</div>\n</div>\n"
+}

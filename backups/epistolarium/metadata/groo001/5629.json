@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-03 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5629"
+            },
+            {
+                "score": "81%",
+                "title": "1636-08-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2702"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "81%",
+                "title": "1638-11-01 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3824"
+            },
+            {
+                "score": "81%",
+                "title": "1641-06-17 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5235"
+            },
+            {
+                "score": "80%",
+                "title": "1643-02-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6079"
+            },
+            {
+                "score": "80%",
+                "title": "1642-03-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5656"
+            },
+            {
+                "score": "80%",
+                "title": "1641-01-07 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4998"
+            },
+            {
+                "score": "80%",
+                "title": "1644-10-09 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7089"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rescribam",
+            "ventus",
+            "dogma"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/5629",
+        "extra": {},
+        "date": "1642-03-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/5629",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.287\">Vix quicquam hoc quidem tempore quod scribam habeo. Scribo tamen vel in hoc, ne me vestri immemorem putes.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.085\">Reginam Angliae in dies expectamus. <span class=\"upername\">Heenvlietius</span> scribit eam hesterno die, si ventus favisset, Dovera fuisse soluturam. Sed iam ventus plane est contrarius. De adventu tamen non dubitatur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.133\">Libros de Iure belli et pacis iam Amstelodamo accepi eosque per <span class=\"rpername\" title=\"Vosbergen, Caspar van (1613-1643)\">Vosbergium</span> legatum mittere cogitaveram. Sed is iam satis periculose aegrotat. <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavius</span> putat impressionem tui libelli de Antichristo occasionem dedisse comburendi ea, quae Amstelodamenses flammis dedere. Caeterum ego in istis socinianis audio esse quaedam catholicae ecclesiae plane contraria, ut cum dogma de Trinitate appellatur dogma satanae et alia eius generis.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.536\">Plura iam quidem non addam nec uxori rescribam, quia necdum quod rescribam habeo. Vale,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.393\">tibi obsequentissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"it\" n=\"p7\" r=\"1.115\">Hagae, III Martii 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.586\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, ambassadeur de Suede, \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.255\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 12 Martii.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.047\"><span class=\"i\">En in dorso:</span> 3 Martii 1642 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "telescope",
+            "trouuerez",
+            "transactions",
+            "newton",
+            "lumiere",
+            "envoier"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-03-21 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1873"
+            },
+            {
+                "score": "82%",
+                "title": "1672-04-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1881"
+            },
+            {
+                "score": "80%",
+                "title": "1673-08-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1969"
+            },
+            {
+                "score": "80%",
+                "title": "1673-04-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1930"
+            },
+            {
+                "score": "79%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "79%",
+                "title": "1670-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1820"
+            },
+            {
+                "score": "79%",
+                "title": "1673-03-20 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1926"
+            },
+            {
+                "score": "79%",
+                "title": "1672-07-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1896"
+            },
+            {
+                "score": "79%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "79%",
+                "title": "1672-02-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1866"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-03-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1873",
+        "language": "French"
+    },
+    "pid": "huyg003/1873",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A londres le 11<span class=\"sup\">me</span> Mars 1672.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.496\">Puisque vous le voulez ainsi, ie continue de vous envoier les Transactions. Dans cet inprim\u00e9 vous trouuerez vne theorie nouuelle de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, (l'Inventeur du telescope Cata-dioptrique) touchant la lumiere et les couleurs: ou il maintient, que la lumiere n'est pas vne chose similaire, mais vn meslange de rayons refrangibles differemment et comme vous verrez amplement dan le Discours mesme. vous aurez la bont\u00e9 de nous en dire vos pensees.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.468\">Monsieur <span class=\"upername\">de St. Hilaire</span>, qui est chez Monsieur l'Ambassadeur de France icy, fait estat, \u00e0 ce qu'on m'a dit, d'envoier promptement \u00e0 Paris vn Telescope de la facon de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>: que vous examinerez \u00e0 loisir. Peut estre que vous en trouuerez la charge trop grande ou le petit verre objectif trop espais, pour des objects bien esloignez; en ce cas la vous vous servirez du remede, que vous conoissez.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.651\">J'espere, que vous aurez receu ma longue lettre du 12 Fevrier auec le Nombre 79 des Transactions. C'est pourquoy ie seray plus court \u00e0 present, quoyque parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.372\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulechem</span>\n<br/>dans la Bibliotheque du Roy a Paris.\n<br/>46 \u03b2</p>\n</div>\n"
+}

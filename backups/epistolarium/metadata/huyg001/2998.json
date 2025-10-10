@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-20 (Volbergen, Thymen van - Huygens, Constantijn)",
+                "id": "huyg001/2998"
+            },
+            {
+                "score": "45%",
+                "title": "1642-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5770"
+            },
+            {
+                "score": "45%",
+                "title": "1642-03-24 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5653"
+            },
+            {
+                "score": "43%",
+                "title": "1664-02-07 (Huygens, Constantijn - Alibert, d')",
+                "id": "huyg001/6217"
+            },
+            {
+                "score": "42%",
+                "title": "1631-10-17 (Gruterus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0640"
+            },
+            {
+                "score": "42%",
+                "title": "1641-09-22 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5379"
+            },
+            {
+                "score": "42%",
+                "title": "1625-03-03 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0951"
+            },
+            {
+                "score": "42%",
+                "title": "1640-05-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4657"
+            },
+            {
+                "score": "42%",
+                "title": "1637-09-13 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/1693"
+            },
+            {
+                "score": "42%",
+                "title": "1642-07-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5784"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "diamant",
+            "uitgaven",
+            "gouden",
+            "karos",
+            "juweelen",
+            "betaald"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Volbergen, Thymen van (fl. 1638-1645)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2998",
+        "extra": {},
+        "date": "1642-05-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2998",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.197\">In 1641 hebben de uitgaven de inkomsten met \u0192 185.322 overtroffen. Er zijn nl. nog schulden van:</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.239\">\n<table>\n<tr>\n<td>een ameublement en een karos, te Parijs gekocht</td>\n<td>22.723</td></tr>\n<tr>\n<td>\u2018silvere baselles\u2019</td>\n<td>26.737</td></tr>\n<tr>\n<td>groote diamant met vier gouden kettingen</td>\n<td>16.909</td></tr>\n<tr>\n<td>moet nog betaald worden voor de hofhouding</td>\n<td>118.953</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>185.322</td></tr>\n<tr>\n<td>Bijzondere uitgaven voor dit jaar zijn: groote diamant</td>\n<td>80.000</td></tr>\n<tr>\n<td>\u2018coffer van fyn gout\u2019</td>\n<td>5.700</td></tr>\n<tr>\n<td>een diamant</td>\n<td>2.700</td></tr>\n<tr>\n<td>juweelen</td>\n<td>30.281</td></tr>\n<tr>\n<td>kuras voor den <span class=\"rpername\" title=\"Charles II, king of England (1630-1685)\">Prins van Wales</span></td>\n<td>3.200</td></tr>\n<tr>\n<td>karos voor de <span class=\"rpername\" title=\"Henrietta Maria, queen of England (1609-1669)\">Koningin van Engeland</span></td>\n<td>10.000</td></tr>\n<tr>\n<td>gouden bekken en lampet</td>\n<td>12.000</td></tr>\n<tr>\n<td>juweelen voor de <span class=\"upername\">gravin van Osborn</span></td>\n<td>6.000</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>149.881</td></tr>\n<tr>\n<td/>\n<td>185.322</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>\u0192 335.203</td></tr></table></p>\n<p lang=\"nl\" n=\"p3\" r=\"1.256\">Eenige van deze posten moeten dadelijk worden betaald. De Staten van Holland zijn nog \u0192 70.000 aan Z.H. schuldig van zijn militair tractement.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Hage, den XX<span class=\"sup\">en</span> Mey 1642.</p>\n</div>\n</div>\n"
+}

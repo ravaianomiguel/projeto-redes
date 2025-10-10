@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-09 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/3217"
+            },
+            {
+                "score": "55%",
+                "title": "1630-02-04 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0488"
+            },
+            {
+                "score": "54%",
+                "title": "1644-02-20 (Plasse, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/3470"
+            },
+            {
+                "score": "54%",
+                "title": "1663-10-09 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6161"
+            },
+            {
+                "score": "53%",
+                "title": "1641-01-14 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5009"
+            },
+            {
+                "score": "53%",
+                "title": "1642-07-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5794"
+            },
+            {
+                "score": "53%",
+                "title": "1627-12-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1207"
+            },
+            {
+                "score": "53%",
+                "title": "1644-09-17 (Pollotti, Alfonso - Huygens, Constantijn)",
+                "id": "huyg001/3759"
+            },
+            {
+                "score": "52%",
+                "title": "1640-03-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4556"
+            },
+            {
+                "score": "52%",
+                "title": "1638-12-17 (Plessis, Louis du - Huygens, Constantijn)",
+                "id": "huyg001/2010"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Nassau-Siegen, Hendrik van (1611-1652)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "K\u00f8benhavn (dk)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3217",
+        "extra": {},
+        "date": "1643-02-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3217",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.220\">Eindelijk zit ik hier na allerlei ontmoetingen, te veel om nu te vertellen. Als ik op mijn terugtocht van het keizerlijk hof door Duitschland reis, zal ik wel een paspoort van Z.H. noodig hebben. Wilt gij daarvoor zorgen en het zenden aan <span class=\"upername\">Wolff</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Copenhague, le 9 Fe. 1643.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.079\">Van avond neem ik afscheid van den Koning en reis morgen af naar Stockholm.</p>\n</div>\n"
+}

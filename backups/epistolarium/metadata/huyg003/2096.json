@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "werpen",
+            "logar",
+            "gebroocken",
+            "potestas",
+            "kanssen",
+            "deel",
+            "sessen",
+            "speelder",
+            "steenen",
+            "geeft",
+            "mael",
+            "neemt",
+            "kans",
+            "ooghen",
+            "wedt",
+            "weerd",
+            "minder",
+            "reysen",
+            "getal",
+            "ingeset"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676 (Huygens, Christiaan - Dierkens, Salomon)",
+                "id": "huyg003/2096"
+            },
+            {
+                "score": "78%",
+                "title": "1676 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2095"
+            },
+            {
+                "score": "71%",
+                "title": "1665-07-07 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1427"
+            },
+            {
+                "score": "70%",
+                "title": "1665-05-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1404"
+            },
+            {
+                "score": "70%",
+                "title": "1665-07-28 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1434"
+            },
+            {
+                "score": "69%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "68%",
+                "title": "1665-04-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1375"
+            },
+            {
+                "score": "67%",
+                "title": "1658-10-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0534"
+            },
+            {
+                "score": "66%",
+                "title": "1657-04-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0410"
+            },
+            {
+                "score": "66%",
+                "title": "1656 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0284"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676",
+        "extraFields": [],
+        "appendixOf": "huyg003/2094",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Dierkens, Salomon (1641-1703)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2096",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2096",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.125\">Voor de Hr. <span class=\"rpername\" title=\"Dierkens, Salomon (1641-1703)\">Dierkens</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.278\">Seecker getal van dobbelsteenen gegeven sijnde, te vinden van hoe veel reijsen men kan nemen die alle te gelyck op 6 ooghen te werpen, sonder sich te verongelijcken.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.324\">Bij exempel sijnde gegeven 3 steenen, van hoeveel reysen sal men konnen nemen daer mede 3 sessen te werpen, sonder aende quaetste koop te sijn?</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.433\">De beste manier van dese questie te solveren, is als men reeckent de kans van de gheene die dit geeft te werpen, ofte het deel 't gheen hem toekomt van 't geen is ingeset, waer uijt dan oock bekent is het deel van die het neemt te werpen, zijnde het geene resteert.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.291\">Laet de speelders sijn A en B. A die neemt te werpen, en B die geeft te werpen. en 't geen in staet of te winnen is sij C. daer sijn op 3 steenen 216 werpen, dat is 6 mael 6 mael 6.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.206\">Indien B geeft aen A drij sessen ten eersten te werpen soo heeft B 215 kansen om te hebben C en 1 kans om te hebben o te weten als A 3 sessen werpt. Ergo komt hem toe 215/216 C door mijn prop..</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.350\">Indien hij het van tween eens geeft, soo heeft hij 1 kans tot o en 215 kansen tot 215/216 C dat hem weerd is 215.215/216.216 C.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.295\">Indien hij 't van dryen eens geeft, soo heeft hij 1 kans tot 0 en 215 kanssen tot 215.215/216.216 C dat hem weerd is 215.215.215/216.216.216 C.</p>\n<p n=\"p9\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill05.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill05.gif\"/></div></p>\n<p lang=\"nl\" n=\"p10\" r=\"1.300\">Soo blyckt dat om te komen tot de solutie van de questie, alleen vereyscht werdt dat men de potestates van dit gebroocken soo veer continuere tot dat het beginne minder te sijn als \u00bd C. Want alsdan sal het deel van den speelder A eerst\nietwes grooter wesen als \u00bd C; en de potestas van de getallen sal uytwysen het getal der werpen die A van nooden heeft.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.295\">Maer om dat dit seer langh soude te reeckenen sijn, soo neem ik de logarithmi te hulp, door welcke seer licht gevonden werdt de hoeveelde potestas van een gegeven gebroocken, als hier 215/216 begint minder te sijn als \u00bd.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.339\">Men moet alleen soecken de logar. van 215 welcke is 2,3324385 en ook de logar. van 216 welcke is 2,3344537, en dese van de voorgaende aftrecken, komt - 0,0020152 welcke is de logar. van het gebroocken 215/216. Voorts moet men soecken hoe menighmael dese logar. - 0,002015 moet genomen werden om grooter getal te maecken (doch met het teycken - daer voor) als de logar. van \u00bd dewelcke is - 0,3010300, sijnde deselfde als de log. van 2, maer met het teicken - daer voor. Tot welcken eynde dan alleenlijck dese - 0,3010300 moet gedivideerd welcken door de voors. - 0,0020152; komt meer als 149 en min als 150, waer uyt blijckt dat de logar. van de 150<span class=\"sup\">ste</span> potestas van 't gebroocken 215/216 eerst grooter getal maeckt (doch met - daer voor) als de logar. van \u00bd en dat dien volgens deselfde 150<span class=\"sup\">ste</span> potestas een gebroocken is van minder valeur als \u00bd. soo dat als B geeft 3 sessen met 3 steenen te werpen in 150 reysen, soo is sijn deel iets minder als \u00bd C, en dienvolgens het deel van A iets meerder dan \u00bd C. Daerom als het A neemt van 150 reysen soo heeft hij eerst eenighe avantage.</p>\n<p lang=\"nl\" n=\"p13\" r=\"1.330\">Op dese manier kan men oock lichtelyck vinden het deel van de geene die dit geeft in seecker minder of meerder getal van werpen als bij ex. van 75. Want de logarith. van 215/216, sijnde als hier te voren, - 0,0020152 genomen 75 mael maeckt - 0,1511400. dit is de logar. van een gebroocken beteyckenende het gerequireerde deel, om welck gebroocken te vinden soo soeckt twee logarithmen welcker verschil is 0,1511400: de grootste sal wesen de logar. van den noemer en de minste van den teller. Ick neem 4,0000000 de logar. van 10000, voor de grootste. waer van treckende 0,1511400, soo resteert 3,8488600 voor de kleinste, zijnde logar. van 7061, soodat het gesochte deel is 7061/10000 C seer nae. Welck\nvan C getrocken, blijft seer nae 2939/10000 C yoor het deel van die neemt 3 sessen te werpen in 75. ofte men kan seggen dat haer kanssen staen tegens malkander seer nae als 2939 tot 7061.</p>\n<p lang=\"nl\" n=\"p14\" r=\"1.333\">Indien iemand neemt met 2 steenen 3 mael achter een boven de 5 ooghen te werpen, soo werdt sijn deel op de selfde manier gevonden als in de voorgaende questie. want daer sijn 36 werpen op de 2 steenen, waer van 26 sijn boven de 5 ooghen; ende hij wedt dat hij 3 mael boven de 5 sal werpen. Het bovenstaende Theorema nu generaelijck gestelt sijnde is aldus</p>\n<p lang=\"nl\" n=\"p15\" r=\"1.249\">Als'er, in als, <span class=\"i\">d</span> kanssen sijn, en daer van <span class=\"i\">e</span> kanssen, voor den speelder B, en de resterende voor den speelder A. Ende B wedt dat <span class=\"i\">f</span> mael achter een een van sijn kanssen sal gebeuren. soo is sijn deel <span class=\"i\">e<span class=\"sup\">f</span></span>/<span class=\"i\">d<span class=\"sup\">f</span></span> van 't geen ingeset is, dat is de potestas van het gebroocken <span class=\"i\">e</span>/<span class=\"i\">d</span> wiens exponens is <span class=\"i\">f</span>. Ergo is hier het deel van die werpt 26.26.26./36.36.36. van 't geen in staet, dat is 17576/46656.</p>\n</div>\n"
+}

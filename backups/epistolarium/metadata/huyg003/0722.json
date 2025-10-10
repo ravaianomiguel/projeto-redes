@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "inscrite",
+            "parabole",
+            "spirale",
+            "difference",
+            "circonscrite",
+            "moindre",
+            "fermat",
+            "adjoust\u00e8",
+            "escriray",
+            "sluse",
+            "figures",
+            "mechanique",
+            "pouuoit",
+            "inventions",
+            "nouueau",
+            "wallis",
+            "promet",
+            "invention",
+            "demonstration",
+            "pres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-02-26 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0722"
+            },
+            {
+                "score": "79%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "78%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            },
+            {
+                "score": "77%",
+                "title": "1659-01-31 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0576"
+            },
+            {
+                "score": "77%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "77%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "77%",
+                "title": "1656-07-06 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0310"
+            },
+            {
+                "score": "76%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "76%",
+                "title": "1673-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1923"
+            },
+            {
+                "score": "76%",
+                "title": "1646-12-23 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0023b"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-02-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0722",
+        "language": "French"
+    },
+    "pid": "huyg003/0722",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.144\">Perpetuum mobile. Pascalin. Horologe de Monsieur <span class=\"upername\">de Boismorand</span>.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">26 feb. 1660.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcavy</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.485\">Depuis que j'ay receu vostre derniere qui a est\u00e8 au mois de Decembre, j'ay escrit a Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> mon correspondant en Angleterre, sur le suject des Livres de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">d'Etonville</span>, et en attendant tousjours sa response pour vous pouuoir satisfaire, je suis demeur\u00e8 plus long temps qu'il ne faloit a vous en faire moymesme, de quoy je vous demande pardon. Je ne puis deviner la raison pourquoy il ne m'escrit point depuis tant de mois, scachant bien pourtant que les dits livres avec ceux de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> et depuis encore ceux de mon Systeme ont est\u00e8 delivrez au libraire a Londres a qui j'addresse tous mes pacquets. Peut estre que les siens se sont esgarez.\nJe luy escriray encore une fois et lorsqu'il me viendra response je ne manqueray pas de vous en faire part.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.443\">Je vous remercie beaucoup des extraits qu'il vous a pleu m'envoyer des lettres\nde Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>. Pource qui est de la demonstration de la spirale et parabole, je vous ay escrit que j'y trouuois de la difficult\u00e8, et que Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> non plus que moy ne la pouuoit resoudre, c'est a dire que selon nostre jugement il y avoit de la faute en cette demonstration, comme il y en a en effect. Mais j'ay bien veu d'abbord qu'en la changeant, l'on y pouuoit remedier. Et voicy comme je l'avois conc\u00fce, en gardant de plus pres ce me semble l'intention de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Dettonville</span> que n'a fait Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>. Si elles ne sont pas egales, soit X la difference et soit Z la cinquiesme partie de X, et soient inscrites et circonscrites les figures ainsi que dit l'autheur.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.173\">Maintenant puis que la difference entre l'inscrite en la spirale et l'inscrite en la parabole est moindre que Z: et que aussi la difference entre l'inscrite en la parabole et la circonscrite a la mesme parabole est moindre que Z; donc la difference entre l'inscrite en la spirale et la circonscrite a la parabole est moindre que deux Z. mais la difference entre la circonscrite a la parabole et la circonscrite a la spirale est aussi moindre que Z; donc la difference entre l'inscrite a la spirale et la circonscrite a la mesme spirale est moindre que 3 Z. Et a plus forte raison la difference entre la spirale mesme et le tour de sa figure inscrite sera moindre que 3 Z. Mais la difference entre l'inscrite en la spirale, et l'inscrite en la parabole est moindre que Z, donc la difference entre la spirale et l'inscrite en la parabole sera moindre que 4 Z. Enfin la difference entre l'inscrite en la parabole et la parabole mesme est aussi moindre que Z. donc la difference de la spirale et de la parabole sera moindre que 5 Z, c'est a dire que X, contre la supposition &c.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.504\">La comparaison des autres sortes de spirales avec les lignes paraboloides que donne Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> est veritable, mais non pas fort difficile a trouuer apres que la premiere est conn\u00fce. Et je m'estonne qu'il prend plaisir a inventer des lignes nouuelles, qui n'ont pas autrement des proprietez dignes de consideration.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.573\">Les propositions touchant les surfaces des Conoides et Sphaeroides comme aussi de la ligne parabolique sont les mesmes que je vous ay cydevant communiquees, et \u00e0 plusieurs autres de mes amis. Je croy bien pourtant que Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> n'en avoit veu aucune puis qu'il l'assure, mais d'autres peut estre seront plus incredules, si en les donnant au public il n'allegue celuy a qui il les aie fait veoir auparavant. La mesure de la superficie du conoide que fait la parabole autour de l'appliqu\u00e9e la quelle il promet en supposant la quadrature de l'hyperbole sera quelque chose de nouueau si elle est vraye.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.460\">Vous m'auriez fait grand plaisir si lors que Monsieur <span class=\"upername\">de Boismorand</span> vous parla de son horologe \u00e0 pendule, vous l'eussiez demand\u00e8 plus particulierement de quelle fa\u00e7on ce pendule est appliqu\u00e8, et s'il fait un bon effect. Il y a de l'apparence que non, parce qu'il n'auroit pas ainsi laiss\u00e8 se perdre une invention qu'il eust jug\u00e8 utile. C'est une chose estrange que personne devant moy n'ait parl\u00e8 de ces horologes, et qu'a cette heure il s'en decouvre tant d'autres autheurs. J'espere de vous faire voir bien tost ce que j'y ay adjoust\u00e8 de nouueau qu' est une invention que les Geometres estimeront infiniment plus que tout le reste de la fabrique.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.428\">Celle de la machine de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> pour supputer, que l'on m'a envoy\u00e8e de Paris, est certainement digne d'admiration, et contient plusieurs belles pensees. Je luy en escriray bientost puis que j'apprens qu'il commence a se porter mieux. Mais toutes nos inventions Monsieur vont estre peu considerables si celle de l'Allemand <span class=\"rpername\" title=\"Becher, Johann Joachim (1635-1682)\">Johannes Joachimus Becherus</span> s'effectue, ou s'il ne nous trompe pas, car il m'a assur\u00e8, m'ayant est\u00e8 veoir icy, qu'il a construit un mouuement perpetuel a Mayence, qui continue d'aller depuis six mois. Et hier il m'en envoya les figures qu'il a fait graver en deux grandes planches \u00e0 Amsterdam. L'on ne peut pas pourtant comprendre le secret de l'invention par ces figures, devant que de voir la description qu'il en promet, ayant par tout adjoust\u00e8 de lettres et des nombres. Seulement l'inscription tient, et l'on le voit a peu pres, que l'une des machines (car il a deux inventions diverses du perpetuum mobile) est purement mechanique et l'autre physico-mechanique. Pour celle cy la chose ne me paroit pas tout a fait impossible. mais de l'autre j'advoue qu'elle passe ma croyance.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.000\">Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p13\" r=\"1.631\">Monsieur\n<br/>Vostre tres humble &c.</p>\n</div>\n<p lang=\"fr\" n=\"p14\" r=\"1.598\">Le livre de Monsieur <span class=\"rpername\" title=\"Witt, Johan de (1625-1672)\">de Wit</span> n'est pas encore achev\u00e8 d'imprimer. Celuy de <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> que vous desirez de veoir ne se trouue pas icy chez les libraires, mais \u00e0 la premiere occasion qui s'offre je vous envoyeray mon Exemplaire. et seray tousjours.</p>\n</div>\n"
+}

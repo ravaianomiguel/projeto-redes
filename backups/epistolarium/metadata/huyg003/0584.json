@@ -1,0 +1,94 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0584"
+            },
+            {
+                "score": "83%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "81%",
+                "title": "1638-08-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3174"
+            },
+            {
+                "score": "81%",
+                "title": "1658-09-19 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0516"
+            },
+            {
+                "score": "80%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "80%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "80%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "80%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "80%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "79%",
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2166"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roulette",
+            "demj",
+            "grauit\u00e9",
+            "entiere",
+            "vguens",
+            "anonime",
+            "surfaces",
+            "dimension",
+            "problemes",
+            "proposez",
+            "centre",
+            "solide",
+            "base",
+            "article",
+            "mettre",
+            "trouuer",
+            "calcul",
+            "tour",
+            "belles"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0583",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Pascal, Blaise (1623-1662)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0584",
+        "extra": {},
+        "date": "1659",
+        "language": "French"
+    },
+    "pid": "huyg003/0584",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.574\">J'ay veu la lettre de Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Vguens</span> et ie vous y respondray article par article.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.616\">Je suis bien fasch\u00e9 que nous n'ayons poinct eu de connoissance de la lettre qu'il auoit escritte a Monsieur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Boullaud</span> et des belles choses qu'il luy auoit mandees et quj auroyent bien embelly l'hystoire de la Roulette, mais elles pourront trouuer leurs places ailleurs.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.503\">Le centre de grauit\u00e9 qu'il y donne du demj solide de la Roulette entiere tourn\u00e9 au tour de la base n'est pas des problemes proposez par l'anonime quj auoit propos\u00e9 seullement celuy de la demi Roulette, et de ses parties, tourn\u00e9es au tour de la base, ou de l'axe. Or quj a le centre de grauit\u00e9 de ces solides l\u00e0, \u00e0 aussy ceux de la Roulette entiere. Mais quand on les a dans ceux de la Roulette entiere, on ne les a pas pour cela dans ceux de la demj Roulette, car on n'a qu'vne des deux mesures necessaires, et c'est celle quj est la plus facile a trouuer.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.397\">C'est aussy precisement ce que Monsieur <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberual</span> en auoit trouu\u00e9, car il y a plus de deux mois qu'il donna cette mesure c'est a dire le centre de grauit\u00e9 du demj solide de la Roulette entiere, mais non pas de celuy de la demj Roulette, quj estoit vn des cas proposez par l'anonime.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.576\">Je vous diray neantmoins que le calcul de Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Vguens</span> n'est pas juste, mais ie m'assure que ce n'est qu'erreur de Calcul, jl faudroit au lieu de 133./216., comme il l'a mis, mettre 126./216. ou pour mettre au moindre nombre en diuisant le tout par 18. mettre 7./12..</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.675\">Pour ces autres problemes touchant la dimension des surfaces des conoides Je les admire au dela de tout ce que ie puis vous dire, ce sont certainement d'admirablement belles choses.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.257\">Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Detonuille</span> en a fait le mesme jugement, et comme jl auoit desja medit\u00e9 sur la dimension des surfaces Il a pens\u00e9 a celle du Conoide parabolique, Et voicy comme il en a fait l'analise.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-08-10 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6359"
+            },
+            {
+                "score": "82%",
+                "title": "1643-07-27 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6338"
+            },
+            {
+                "score": "80%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            },
+            {
+                "score": "80%",
+                "title": "1644-02-15 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6711"
+            },
+            {
+                "score": "80%",
+                "title": "1644-06-06 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6897"
+            },
+            {
+                "score": "80%",
+                "title": "1643-09-14 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6425"
+            },
+            {
+                "score": "80%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "80%",
+                "title": "1643-07-13 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6318"
+            },
+            {
+                "score": "79%",
+                "title": "1645-01-02 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/7228"
+            },
+            {
+                "score": "79%",
+                "title": "1643-11-07 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6522"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oxenstierna",
+            "occupatum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Appelboom, Harald Andersson (1612-1674)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/6359",
+        "extra": {},
+        "date": "1643-08-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/6359",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.161\">Illustrissime et excellentissime domine legate, domine et patrone magne,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.207\">Optatissimas literas Excellentiae vestrae 25 Iulii datas recte accepi. Hic Status Generales expendunt, annon circa Gronsfeldam neutralitas rupta sit. Princeps adhuc circa Essenedam detinet. In Mastrictiensi districtu a <span class=\"upername\">Cantelmo</span> 3 Statuum turmae caesae sunt, dum Jassum occupatum antea ab obsidione liberarent.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.341\">Danus adhuc continuat iniurias inferre illis qui Holmiam et Gedanum vela dirigunt. Caeterum Sueda iam et foris felicissima et domi satis fortis est. Multum enim militem in Danicis finibus tenet, nec Germanicas copias hoc anno supplet. <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Hornii</span>\net <span class=\"upername\">Erici Caroli Oxenstierna[e</span> nuptiae iam celebratae sunt, quas etiam regina clementissima invisit, quae in Svartsio, arce propinqua, venationibus indulserat.\n<span class=\"upername\">Halberstadium</span> a <span class=\"upername\">Koningsmarchio</span> stratagemate est occupatum. Illustrissimus legatus <span class=\"upername\">Oxenstierna</span> in Marchionatu Veteri haerebit et <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvius</span> Hamburgi, dum adhuc se non movent Dani.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.034\">Vale, illustrissime et excellentissime domine, et mihi semper fave, qui dum spiro, ero,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.190\">illustrissimae Excellentiae vestrae addictissimus servitor,\n<br/><span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Haraldus Appelboom</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Amstelodami, 10 Augusti 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p7\" r=\"1.061\"><span class=\"i\">Adres:</span> Sacrae regiae Maiestatis Sueciae apud christianissimum Galliarum regem legato ordinario, illustrissimo domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, domino meo observando.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.217\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 17 Aug.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.001\"><span class=\"i\">En in dorso:</span> 10 Aug. 1643 <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

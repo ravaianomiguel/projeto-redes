@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-12-20 (Fr\u00e9nicle de Bessy, Bernard - Wallis, John)",
+                "id": "huyg003/0972"
+            },
+            {
+                "score": "78%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "78%",
+                "title": "1657-02-17 (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0377"
+            },
+            {
+                "score": "77%",
+                "title": "1659-08-01 (Boddens, Abraham - Huygens, Christiaan)",
+                "id": "huyg003/0644"
+            },
+            {
+                "score": "74%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "74%",
+                "title": "1661-12 (Wallis, John - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0971"
+            },
+            {
+                "score": "73%",
+                "title": "1657-02-17? (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0378"
+            },
+            {
+                "score": "73%",
+                "title": "1656-08-22 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0325"
+            },
+            {
+                "score": "72%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "72%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-12-20",
+        "extraFields": [],
+        "appendixOf": "huyg003/0968",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "Wallis, John (1616-1703)",
+        "sender": "Fr\u00e9nicle de Bessy, Bernard (1605-1675)",
+        "pid": "huyg003/0972",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0972",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.239\">Ad Clarissimi Domini <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisij</span> Solutionem Responsum proponentis.</p>\n\n<p lang=\"?\" n=\"p2\" r=\"1.008\">Si absque alia conditione proponantur investigandi duo numeri <span class=\"i\">a</span>, <span class=\"i\">e</span>, ita constituti vt <span class=\"i\">a</span><span class=\"sup\">4</span> + 5 <span class=\"i\">e</span><span class=\"sup\">4</span> + 6 <span class=\"i\">a</span><span class=\"sup\">2</span><span class=\"i\">e</span><span class=\"sup\">2</span> + 8 <span class=\"i\">ae</span><span class=\"sup\">3</span> sit numerus quadratus; facillima erit hujus Problematis Solutio. Sit namque <span class=\"i\">a</span> quilibet numerus puta 2, <span class=\"i\">e</span> = 2 <span class=\"i\">a</span>, nempe 4. Erit <span class=\"i\">a</span><span class=\"sup\">4</span> + 5 <span class=\"i\">e</span><span class=\"sup\">4</span> + 6 <span class=\"i\">a</span><span class=\"sup\">2</span><span class=\"i\">e</span><span class=\"sup\">2</span> + 8 <span class=\"i\">ae</span><span class=\"sup\">3</span> = 2704, numero quadrato cujus radix 52.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.298\">Attamen non sufficit quaestioni ad quam solvendam numerus <span class=\"i\">a</span> excedere deberet numerum <span class=\"i\">e</span>, in quo casu non ita faciles sunt inventu hi duo numeri <span class=\"i\">a</span>, <span class=\"i\">e</span>. In his autem perquirendis stat omnis quaestionis nodus.</p>\n</div>\n"
+}

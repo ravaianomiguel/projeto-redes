@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Golius, Jacobus (1596-1667)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1047",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "extra": {
+            "alt_id": [
+                "AM1-212-047",
+                "AT039",
+                "EJB057"
+            ]
+        },
+        "date": "1632-01",
+        "language": "French"
+    },
+    "pid": "desc004/1047",
+    "keywords": {
+        "words": [
+            "pla\u00eet",
+            "d\u00e9sirez",
+            "franchement",
+            "exemples",
+            "lignes",
+            "courbes",
+            "ferez",
+            "question",
+            "\u00e9crire",
+            "faveur",
+            "aise",
+            "relationibus",
+            "qu\u00e0m",
+            "plures",
+            "simplicibus",
+            "rectae",
+            "describi",
+            "excludo",
+            "contingent",
+            "illas"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1632-01 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "score": "100%",
+                "id": "desc004/1047"
+            },
+            {
+                "title": "1648 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "score": "80%",
+                "id": "desc004/3227"
+            },
+            {
+                "title": "1641-03-04 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "73%",
+                "id": "desc004/4291"
+            },
+            {
+                "title": "1634-08-14 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "73%",
+                "id": "desc004/1065"
+            },
+            {
+                "title": "1648-05-02 (Mersenne, Marin - Huygens, Christiaan)",
+                "score": "72%",
+                "id": "huyg003/0049"
+            },
+            {
+                "title": "1672-06-20 (Oldenburg, Henry - Huygens, Christiaan)",
+                "score": "71%",
+                "id": "huyg003/1887"
+            },
+            {
+                "title": "1641-11 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "score": "70%",
+                "id": "desc004/5314"
+            },
+            {
+                "title": "1632-06 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "70%",
+                "id": "desc004/1053"
+            },
+            {
+                "title": "1648-12-18 (Descartes, Ren\u00e9 - Auzout, Adrien)",
+                "score": "70%",
+                "id": "desc004/8651"
+            },
+            {
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "score": "70%",
+                "id": "huyg003/0424"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.627\">Je me r\u00e9jouis extr\u00eamement de ce qu'il vous pla\u00eet prendre la\npeine d'examiner l'\u00e9crit que je vous ai envoy\u00e9; mais c'est\n\u00e0 condition, s'il vous pla\u00eet, que vous me ferez la faveur de\nm'avertir franchement de toutes les fautes que vous y\naurez trouv\u00e9es; car je ne doute point que vous n'y en trouviez plusieurs, vu qu'il y en a m\u00eame quelques-unes que je\nconnais: comme, en la description que j'ai faite des lignes\ncourbes dont il \u00e9tait question, desquelles j'ai seulement\nexpliqu\u00e9 quelques esp\u00e8ces, au lieu d'en d\u00e9finir les genres tous\nentiers, ainsi que j'eusse pu faire en cette sorte:</p>\n<p lang=\"la\" n=\"p3\" r=\"1.149\">Datis quotcunque rectis lineis, puncta omnia ad illas\njuxta tenorem quaestionis relata, contingent unam ex lineis\nquae describi possunt unico motu continuo, et omni ex parte\ndeterminato ab aliquot simplicibus relationibus: nempe, \u00e0\nduobus vel tribus ad summum, si rectae positione datae\n<span class=\"pageBreak\"/>\nnon sint plures qu\u00e0m quatuor; \u00e0 tribus vel quatuor relationibus ad summum, si rectae positione datae non sint plures\nqu\u00e0m octo; \u00e0 quinque vel sex, si datae rectae non sint plures\nqu\u00e0m duodecim, atque ita in infinitum. Et vice vers\u00e2 nulla\ntalis linea potest describi, quin possit inveniri positio aliquot\nrectarum, ad quas referantur in finita puncta, juxta tenorem\nquaestionis, quae illam contingent. Quae quidem rectae non\nerunt plures qu\u00e0m quatuor, si curva descripta non pendeat \u00e0\npluribus qu\u00e0m duobus simplicibus relationibus; nec plures\nqu\u00e0m octo, si curva non pendeat \u00e0 pluribus qu\u00e0m quatuor\nrelationibus; et sic consequenter.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.217\">H\u00eec autem simplices relationes illas appello, quarum singulae non nisi singulas proportiones Geometricas involvunt.\nAtque haec linearum quaesitarum definitio est, ni fallor,\nadaequata et sufficiens. Per hoc enim quod dicam illas unico\nmotu continuo describi, excludo Quadratricem et Spirales,\naliasque ejusmodi, quae non nisi per duos aut plures motus,\nab invicem non dependentes, describuntur. Et per hoc quod\ndicam illum motum ab aliquot simplicibus relationibus\n<span class=\"pageBreak\"/>\ndebere determinari, alias innumeras excludo, quibus nulla\nnomina, quod sciam, sint imposita. Denique per numerum\nrelationum singula genera definio: atque ita primum genus\nsolas Conicas Sectiones comprehendit; secundum ver\u00f4, praeter illas quas supra explicui, continet alias qu\u00e0m plurimas,\nquas longum esset recensere.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.583\">Je vous dirai aussi que j'y ai mis diverses choses, lesquelles\nje sais bien n'avoir pas suffisamment expliqu\u00e9es, comme\nlorsque j'ai parl\u00e9 des quatre moyens de pr\u00e9parer les \u00e9quations,\nafin de les comparer les unes aux autres, et g\u00e9n\u00e9ralement\ntout ce que j'ai dit de la fa\u00e7on d'appliquer les lignes courbes \u00e0\nquelques exemples donn\u00e9s, o\u00f9 je devais pour le moins\nmettre un exemple de cinq ou six lignes droites donn\u00e9es\npar position, auxquelles j'appliquasse la ligne courbe demand\u00e9e. Mais j'ai appr\u00e9hend\u00e9 la peine d'en faire le calcul.\nEt pour en parler franchement, il m'a sembl\u00e9 que je devais\nlaisser encore quelque chose pour exercer les autres, afin\nqu'ils \u00e9prouvassent si la question est difficile. Toutefois, si\nvous d\u00e9sirez savoir la m\u00e9thode dont je me voudrais servir\npour trouver tels exemples, je m'oblige ou de vous l'\u00e9crire,\nou plut\u00f4t de vous la dire, lorsque j'aurai l'honneur de vous\nvoir \u00e0 Leyde, ou ici; car on peut plus dire de telles choses en\nun quart d'heure, qu'on n'en saurait \u00e9crire en tout un\njour.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.528\">Au reste, pour ce que vous me mandez, et que M. <span class=\"rpername\" title=\"Hortensius, Martinus (1605-1639)\">Hortensius</span> me t\u00e9moigne que vous d\u00e9sirez voir de ma <span class=\"i\">Dioptrique,</span> je\nvous en envoie la premi\u00e8re partie, o\u00f9 j'ai t\u00e2ch\u00e9 d'expliquer\nla mati\u00e8re des r\u00e9fractions, sans toucher au reste de la Philosophie. Vous verrez que c'est fort peu de chose, et peut-\u00eatre\napr\u00e8s l'avoir lue, que vous en ferez beaucoup moins d'\u00e9tat que\nmaintenant. Mais je ne laisserai pas d'\u00eatre bien aise que vous\n<span class=\"pageBreak\"/>\nla voyiez, afin que vous me fassiez, s'il vous pla\u00eet, la faveur de\nm'en dire votre jugement et de me la renvoyer, parce que\nje n'en ai point du tout de copie; et de plus, je ne serais pas\nbien aise que personne la v\u00eet, autre que vous. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant\n<br/>serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

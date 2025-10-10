@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Morin, Jean-Baptiste)",
+                "id": "desc004/2163"
+            },
+            {
+                "score": "80%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "79%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "79%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "79%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "79%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "79%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "78%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3200"
+            },
+            {
+                "score": "78%",
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7583"
+            },
+            {
+                "score": "78%",
+                "title": "1644-02-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6429"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "faveur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Morin, Jean-Baptiste (1583-1656)",
+        "senderLoc": "[Santpoort (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/2163",
+        "extra": {
+            "alt_id": [
+                "AM2-328-163",
+                "AT128",
+                "EJB176"
+            ]
+        },
+        "date": "1638-07-13",
+        "language": "French"
+    },
+    "pid": "desc004/2163",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.506\">J'aurais us\u00e9 de la permission que vous m'avez fait la\nfaveur de me donner, de faire imprimer ma r\u00e9ponse \u00e0 vos\nobjections avant que vous l'eussiez vue, si j'en avais autant\nh\u00e2t\u00e9 l'impression que je m'\u00e9tais propos\u00e9 de faire quand je les\nre\u00e7us; mais ayant eu depuis quelque autre consid\u00e9ration\nqui m'emp\u00eache de rien publier si t\u00f4t, je croirais manquer\n\u00e0 mon devoir si je diff\u00e9rais plus longtemps \u00e0 vous l'envoyer;\nc'est pourquoi je la mets ici entre vos mains, et vous supplie,\ns'il y a quelque chose qui ne soit pas \u00e0 votre gr\u00e9, ou bien\nqui requiert plus ample explication, de me faire la faveur de\nm'en avertir, et je t\u00e2cherai en tout de vous t\u00e9moigner\nque je suis, etc...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Du 13 juillet 1638.</p>\n</div>\n</div>\n"
+}

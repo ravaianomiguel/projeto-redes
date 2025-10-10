@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-22 (Smetius, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/3705"
+            },
+            {
+                "score": "60%",
+                "title": "1656-06-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0307"
+            },
+            {
+                "score": "59%",
+                "title": "1656-05-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0288"
+            },
+            {
+                "score": "59%",
+                "title": "1698-08-14 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0194"
+            },
+            {
+                "score": "59%",
+                "title": "1656-10-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0340"
+            },
+            {
+                "score": "59%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "59%",
+                "title": "1686-04-12 (Huygens, Christiaan - Puy L\u00e9pinasse, Charles du)",
+                "id": "huyg003/2421"
+            },
+            {
+                "score": "58%",
+                "title": "1691-11-16 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2711"
+            },
+            {
+                "score": "58%",
+                "title": "1660-04 (Huygens, Constantijn - Graswinckel, Dirck)",
+                "id": "huyg001/5641"
+            },
+            {
+                "score": "58%",
+                "title": "1644-01-15/1644-01-22 (Descartes, Ren\u00e9 - Thuillerie, Gaspard Coignet de la)",
+                "id": "desc004/6425"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Smetius, Johannes (1590-1651)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Nijmegen (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3705",
+        "extra": {},
+        "date": "1644-08-22",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3705",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.250\">Ik dank u ten zeerste voor het zenden der <span class=\"i\">Momenta desultoria</span> en ben erg blij met het portret, dat er in staat. Spoedig zend ik u een proefblad van mijn boek, dat hij <span class=\"rpername\" title=\"Blaeu, Joan (1596-1673)\">Blaeu</span> gedrukt wordt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Noviomagi, XII VItilis Jul. A. CI\u0186I\u0186CXLIV.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.167\">\u2018<span class=\"i\">Magnetica</span> <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesii</span> tuo nuper beneficio Zutphaniae legi, seb ab illo tempore <span class=\"i\">Centuriam</span> vidi <span class=\"i\">Meditationum mathematico-physicarum</span>, A<span class=\"sup\">o</span> 1628 scriptam, recens hoc anno typis editam, Isaaci Beeckmanni, Dordraceni paedagogiarchae, in quibus, quae numero 36, 77, 81 et 83 est, ostendit non <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span> ista corpuscula primum in mentem venisse\u2019.</p>\n</div>\n"
+}

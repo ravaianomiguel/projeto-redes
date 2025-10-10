@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-02-08 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/5096"
+            },
+            {
+                "score": "57%",
+                "title": "1651-03-31 (Beringhen, Henri de - Huygens, Constantijn)",
+                "id": "huyg001/5129"
+            },
+            {
+                "score": "54%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "52%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "52%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "51%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "51%",
+                "title": "1665-07-28 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1434"
+            },
+            {
+                "score": "51%",
+                "title": "1649-12-13 (Willeborts Bossaert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/5014"
+            },
+            {
+                "score": "51%",
+                "title": "1696-10-26 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0178"
+            },
+            {
+                "score": "51%",
+                "title": "1697-02-12 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0181"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Beringhen, Henri de (1603-1692)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg001/5096",
+        "extra": {},
+        "date": "1651-02-08",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5096",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.202\">Wilt ge mij uw oordeel eens zeggen over de <span class=\"i\">Considerations pacifiques</span>, die ik aan lord <span class=\"rpername\" title=\"Jermyn, Henry (-1684)\">Jermyn</span> heb toegezonden? Als men aan beide zijden maar verstandig wilde zijn, was de quaestie in een kwartier uit.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, le 8<span class=\"sup\">e</span> Febvr. 1651.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.484\">\u2018Je vous ramentois tousjours un certain traict\u00e9 de la fum\u00e9e que m'avez promis, comme si n'en avions assez dans la maison.\u2019</p>\n</div>\n"
+}

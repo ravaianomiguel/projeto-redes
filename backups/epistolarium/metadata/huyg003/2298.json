@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "journaux",
+            "response",
+            "journal",
+            "erreur",
+            "centre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-04-01 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2298"
+            },
+            {
+                "score": "88%",
+                "title": "1682-05-20 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2266"
+            },
+            {
+                "score": "82%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "82%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "81%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "81%",
+                "title": "1682-04 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2264"
+            },
+            {
+                "score": "80%",
+                "title": "1684-08-10 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2359"
+            },
+            {
+                "score": "80%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2340"
+            },
+            {
+                "score": "80%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-04-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2298",
+        "language": "French"
+    },
+    "pid": "huyg003/2298",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.383\">A Monsieur l'<span class=\"rpername\" title=\"Roque, Jean-Paul de la (fl. 1678-1685)\">Abb\u00e9 de la Roque</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.454\">Le recueil de vos Journaux de l'annee derniere venant d'estre imprim\u00e8 par nos Mess.<span class=\"sup\">rs</span> d'Amsterdam, j'y trouve une seconde fois la Remarque de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">abb\u00e8 Catelan</span>, sur ma proposition 4<span class=\"sup\">e</span> du Centre de balancement, mais revue et corrig\u00e9e; et en suite son Examen Mathematique du Centre d'Oscillation aussi rajust\u00e8 tout cecy a l'entr\u00e9e du volume. De plus dans le Journal du 20 Juillet sa Replique a ma response, <span class=\"i\">Envoy\u00e9e</span> a ce qu'il dit <span class=\"i\">a l'autheur du Journal en ces termes &c</span>. Et enfin au Journal du 7<span class=\"sup\">e</span> Sept. il y a certaine objection qu'il fait contre le mouvement en Cycloide des pendules. Comme je me doubte, qu'il ne se soit servi de\nla mesme adresse que cy devant, je vous supplie de me mander s'il y a quelque chose de tout cela dans vos Journaux de l'ann\u00e9e pass\u00e9e, ou s'il n'y a rien du tout. Comme aussi si vous n'avez pas encore decouvert qui sont les correspondants de nos libraires qui leur envoient vos ouvrages ainsi changez et falsifiez.\nQuoy qu'il en soit vous ne me refuserez point de mettre dans uns des Journaux suivants une petite response que je vous envoieray sur tous ces differents chapitres, qui ne sera que de peu de lignes.\nMais il faudra faire ce que vous me proposiez du temps de ma premiere response, qui estoit d'imprimer une plus ample refutation dans un Extraordinaire, au quel vous renvoieriez les Lecteurs.\nCar Mr. l'Abb\u00e9 me fournit trop belle matiere cette fois par la multiplicit\u00e9 de ses erreurs, pour ne luy respondre qu'en une ou deux pages, et il ne faut pas occuper vos Journaux par des matieres qui sont au goust de si peu de personnes.\nIl me paroissoit d'abord, en voiant le nouvel artifice dont il se sert, et l'obscurit\u00e9 et l'embaras dans ce qu'il escrit, que ce qu'il en faisoit n'estoit que pour se faire honneur aupres de ceux qui n'entendent point les mathematiques ni le suject de nostre dispute, et que luy mesme connoissoit assez son erreur, ce qui estant je n'aurois fait qu'avertir le lecteur de cela mesme pour toute response. Mais y ayant pris garde de plus pres, je vois qu'il croit encore que par le rajustement qu'il apporte il pourra soustenir son erreur et qu'il s'embrouille de plus en plus. Ainsi il faut tascher de le ramener a la raison s'il est possible. Faites moy s'il vous plaist la grace de m'envoier un mot de response, et croyez que je suis parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.802\">Monsieur\n<br/>Vostre &c.</p>\n</div>\n</div>\n"
+}

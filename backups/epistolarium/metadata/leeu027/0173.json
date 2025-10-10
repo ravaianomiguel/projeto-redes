@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "litteris",
+            "liburnum",
+            "missorum",
+            "communicatione",
+            "amplissimum",
+            "librorum",
+            "litteras"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1696-08-28 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0173"
+            },
+            {
+                "score": "88%",
+                "title": "1696-09-07 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0175"
+            },
+            {
+                "score": "87%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "86%",
+                "title": "1636-08-26 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2727"
+            },
+            {
+                "score": "86%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            },
+            {
+                "score": "86%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "85%",
+                "title": "1695-08-16 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0153"
+            },
+            {
+                "score": "85%",
+                "title": "1643-08-10 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6360"
+            },
+            {
+                "score": "85%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "85%",
+                "title": "1635-10-16 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2315"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "12-46"
+        },
+        "date": "1696-08-28",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Firenze (it)",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0173",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0173",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.107\">Illustri, [Magnifico], ac Stupenda\n<br/>Eruditione Inclyto Viro\n<br/>D<span class=\"sup\">o</span> <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabechi</span>,\n<br/>Serenissimi Magnae Etruriae Ducis\n<br/>Bibliothecae Praefecto.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonius a Leeuwenhoek</span> S: D.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.186\">Ex litteris tuis, Vir Illustris, datis pridie Nonas Martias, et haud vulgaris erga me benevolentiae signis refertis, accepi libros meos, Nobilissimo Baroni <span class=\"rpername\" title=\"Ricasoli, Bettino Antonio (1652-1734)\">Bettino Ricaroli</span>, commissos, Tibi traditos esse, Teque exemplar Serenissimo Duci, Pisis Florentiam reduci facto, oblaturum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.176\">Ex eo tempore magno ductus fui desiderio sciendi, quo loco res meae sint habitae, cum apud Serenissimum Ducem, tum apud Principes.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.413\">Atque etiam scire desideravi, num fascis librorum, a me Liburnum, ad Amplissimum rerum Hollandicarum Procuratorem, missorum, ad Te pervenerit, simul etiam an non Theses meae multis obnoxiae sint oblocutionibus, quae communis omnium rerum novarum sors esse solet.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.265\">Paucis ab hinc diebus [ac]cepi humanissimas ac gratissimas mihi Litteras tuas, datas VIII. Idus Quintiles; atque etiam paginas Mutinae impressas; qua liberali communicatione me semper Illustri Tuo Nomini obstrictum, et gratissimum reperies.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.577\">Ex posterioribus hisce litteris Tuis, inter alia, didici, te jam antea litteris mihi significasse, fascem illum librorum, Liburnum ad Virum Amplissimum missorum, Tibi jam esse acceptum.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.170\">Quas litteras me non accepisse vehementer doleo. Quapropter obnixe rogatum Te velim, ut, si imposterum me litteris Tuis honorare Tibi placuerit, eas (hoc modo inscriptas</p>\n\n<p lang=\"nl\" n=\"p9\" r=\"1.202\">Aan <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonij van Leeuwenhoek</span>\n<br/>Tot Delft\n<br/>in Holland.)</p>\n\n<p lang=\"la\" n=\"p10\" r=\"1.288\">tantum ordinario committas veredario, non dubitans, quin sic mihi ad manus sint venturae, quoniam ex Urbe nostra litterae per universam Germaniam ac Italiam mittuntur, ac etiam secure ex iis regionibus eo transferentur.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.145\">Sed hisce finio, post actas denuo gratias cum pro singulari Tua erga me benevolentia, ac humanitate, tum pro paginarum illarum, caeterorumque ex Italia novorum communicatione.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.204\">Vale, Vir Illustris, et mihi meisque fave.</p>\n\n<p lang=\"la\" n=\"p13\" r=\"1.347\">Dabam Delfis Hollandorum\n<br/>Quinto Kalendas Septembris\n<br/>1696.</p>\n</div>\n"
+}

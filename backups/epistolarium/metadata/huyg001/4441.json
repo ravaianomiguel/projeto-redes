@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-09-05 (Doze - Huygens, Constantijn)",
+                "id": "huyg001/4441"
+            },
+            {
+                "score": "24%",
+                "title": "1634-07-11 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/0951"
+            },
+            {
+                "score": "23%",
+                "title": "1616-07 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0017"
+            },
+            {
+                "score": "22%",
+                "title": "1645-07-15 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/4024"
+            },
+            {
+                "score": "15%",
+                "title": "1640-12-13 (Pels, Paulus - Groot, Hugo de)",
+                "id": "groo001/4970"
+            },
+            {
+                "score": "15%",
+                "title": "1648-03-20 (Gerbier, Balthasar - Huygens, Constantijn)",
+                "id": "huyg001/4790"
+            },
+            {
+                "score": "15%",
+                "title": "1632-03-19 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/0671"
+            },
+            {
+                "score": "15%",
+                "title": "1643-11? (Loewenstein, Elisabeth von - Huygens, Constantijn)",
+                "id": "huyg001/3428"
+            },
+            {
+                "score": "14%",
+                "title": "1673-08-05 (Huygens, Christiaan - Rumph, Christiaan Constantijn)",
+                "id": "huyg003/LX"
+            },
+            {
+                "score": "14%",
+                "title": "1639-06-23 (Huygens, Constantijn - Loewenstein, Elisabeth von)",
+                "id": "huyg001/2136"
+            },
+            {
+                "score": "14%",
+                "title": "1657-03-02 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0371"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Doze (fl. 1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "[Sint-Gillis-Waas (be)]",
+        "pid": "huyg001/4441",
+        "extra": {},
+        "date": "1646-09-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4441",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.407\">Wilt gij bijgaand pakje bij het uwe insluiten?</p>\n</div>\n"
+}

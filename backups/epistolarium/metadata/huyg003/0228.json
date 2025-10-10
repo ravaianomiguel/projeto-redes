@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-07-01 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0228"
+            },
+            {
+                "score": "87%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "85%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "83%",
+                "title": "1659-09-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0663"
+            },
+            {
+                "score": "83%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "83%",
+                "title": "1658-03-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0475"
+            },
+            {
+                "score": "83%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "83%",
+                "title": "1656-08-22 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0325"
+            },
+            {
+                "score": "83%",
+                "title": "1651-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0098"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "methodum",
+            "juxta",
+            "igitur"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0227",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Wallis, John (1616-1703)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Oxford (gb)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0228",
+        "extra": {},
+        "date": "1655-07-01",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0228",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.407\">Postquam Epistolam absolveram, subijt animum, tibi forsan non ingratum fore si calculum illum apponerem cujus et supr\u00e0 et in nuperis meis ad Dominum\n<span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenium</span>\nmentio facta est, quo easdem ego me dixi juxta methodum meam rationes invenisse quas tu habes in \u1f18<span class=\"i\">\u03be\u03b5\u03c4\u03ac\u03c3\u03b5\u03b9</span> tua: adeoque libet illum breviter hic adjungere.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill134.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill134.gif\"/></div></p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill135.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill135.gif\"/></div>\n</p>\n<p lang=\"la\" n=\"p4\" r=\"1.092\">Retent\u00e2 igitur constructione tu\u00e2, e\u00e2que quam pagina 35, et alibi habes figur\u00e2: Placet quantitatem rectae CD, aliarumque ipsi aequalium, not\u00e2 <span class=\"i\">r</span> insignire. Erit igitur CR = \u00bc <span class=\"i\">r</span>, CO = \u00bd <span class=\"i\">r</span>, DO = CD - CO = <span class=\"i\">r</span> - \u00bd <span class=\"i\">r</span> = \u00bd <span class=\"i\">r</span>, DR = CD - CR = <span class=\"i\">r</span> - \u00bc <span class=\"i\">r</span> = \u00be <span class=\"i\">r</span>. Item R\u0398 = \u00bc <span class=\"i\">r</span>, O\u0393 = \u00bd <span class=\"i\">r</span>, OZ = <span class=\"i\">r</span> - \u00bd <span class=\"i\">r</span> = \u00bd <span class=\"i\">r</span>, R \u0394 = <span class=\"i\">r</span> - \u00bc <span class=\"i\">r</span> = \u00be <span class=\"i\">r</span>. Et proinde (juxta methodum nostram.)</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill136.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill136.gif\"/></div></p>\n<p lang=\"la\" n=\"p6\" r=\"1.551\">Quae est tuarum rationum altera.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.368\">Calculi fundamentum habetur in propositionibus 64, 66, 73, nostrae <span class=\"i\">Arithmeticae Infinitorum</span>.</p>\n</div>\n"
+}

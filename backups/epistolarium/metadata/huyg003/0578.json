@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-06 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0578"
+            },
+            {
+                "score": "71%",
+                "title": "1657~ (Fr\u00e9nicle de Bessy, Bernard - Mylon, Claude)",
+                "id": "huyg003/0384"
+            },
+            {
+                "score": "69%",
+                "title": "1657~ (Fermat, Pierre de - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0372"
+            },
+            {
+                "score": "69%",
+                "title": "1657~ (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0383"
+            },
+            {
+                "score": "67%",
+                "title": "1656 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0283"
+            },
+            {
+                "score": "65%",
+                "title": "1659~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0651"
+            },
+            {
+                "score": "64%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "64%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "64%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "63%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "somme",
+            "colonnes",
+            "quarr\u00e9",
+            "produits",
+            "colonne",
+            "naturels",
+            "cube",
+            "suite",
+            "cubes",
+            "homologue",
+            "nombre",
+            "jndefinie",
+            "quarr\u00e9quarr\u00e9",
+            "vnit\u00e9",
+            "ordonn\u00e9e",
+            "fois",
+            "ordonn\u00e9es",
+            "diuision",
+            "produit",
+            "huitieme"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0576",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0578",
+        "extra": {},
+        "date": "1658-06",
+        "language": "French"
+    },
+    "pid": "huyg003/0578",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.343\">La Quadrature des Perles. de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span>, par <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Cl. Mylon</span>. En Juin 1658.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill122.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill122.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.243\">Si la Courbe A C <span class=\"i\">h b</span> K, \u00e0 cette propriet\u00e9. A <span class=\"i\">b</span> estant son Axe, C <span class=\"i\">d</span>, <span class=\"i\">hg</span>, ses ordonn\u00e9es. si C <span class=\"i\">d</span> est \u00e0 <span class=\"i\">h g</span> comme le produit de A <span class=\"i\">d</span> en <span class=\"i\">d b</span> quarr\u00e9 au produit de A <span class=\"i\">g</span> en <span class=\"i\">gb</span> quarr\u00e9. Je Dis que l'Espace plan A C <span class=\"i\">h b</span> A, est au rectangle de l'axe A <span class=\"i\">b</span> et de l'ordonn\u00e9e du milieu <span class=\"i\">h g</span>, comme 2. \u00e0 3.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.304\">Soient diuis\u00e9es A <span class=\"i\">g</span>, <span class=\"i\">gb</span> en nombre egal et jndefini de parties egales aux points comme <span class=\"i\">d.</span> d'ou soient esleu\u00e9es autant d'ordonn\u00e9es <span class=\"i\">d</span> C.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.217\">A Cause de la proportion enonc\u00e9e par l'hypothese, quand la somme des ordonn\u00e9es <span class=\"i\">d</span> C (ou son homologue, la somme des produits A <span class=\"i\">d</span> en <span class=\"i\">d b</span> quarr\u00e9) representera l'espace plan A C <span class=\"i\">h b</span> A; Alors la somme d'autant de fois <span class=\"i\">h g</span> l'ordonn\u00e9e du milieu (ou son homologue, la somme des produits A <span class=\"i\">g</span> en <span class=\"i\">g b</span> quarr\u00e9 c'est a dire des A <span class=\"i\">g</span> Cubes) representera le rectangle AI.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.473\">Or les produits A <span class=\"i\">d</span> en <span class=\"i\">d b</span> quarr\u00e9 de suite sont les produits des termes qui sont vis a vis l'un de l'autre dans les deux progressions E, F, dont E contient les Nombres naturels depuis l'vnit\u00e9 jusques au plus grand nombre de la diuision jndefinie de A <span class=\"i\">b</span>, et la Colonne F contient leurs quarrez Naturels de suite d'un ordre retrograde.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.344\">Je separe ces produits et en faits les Colonnes O, P, Q, R, S, T, U, X. dont chaque nombre est le produit de l'vnit\u00e9 par chaque nombre de la progression F. ainsi en la Colonne O. le Nombre 64 est le produit de 1. en 64. et aux Colonnes O, P, les nombres 49. sont les produits de 1. en 49. et de 1 en 49 et ainsi de suite.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.227\">Alors chaque Colonne O, P, Q, R, T, U, X, sera compos\u00e9e d'vne suite retrograde des quarrez Naturels en descendant toujours d'un moins.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.530\">Donc les nombres de chaque Colonne O, P, Q, R, S, T, U, X, estant assembles, sont le tiers d'autant de fois le plus grand nombre de la mesme Colonne par la doctrine des Infinis. car la somme des quarrez est le tiers d'autant de fois le plus\ngrand quarr\u00e9. Et partant la somme de toutes ces Colonnes O, P, Q, R, S, T, U, X estant 2. la somme d'autant de fois leurs grands Nombres sera 6.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.500\">Mais chaque somme d'autant de fois le plus grand nombre en chaqu'une de ces Colonnes O, P, Q &caet. est vn plus grand Cube, et toutes ces sommes du plus grand Cube de suite depuis X jusques a O seront la suite des Cubes naturels depuis l'vnit\u00e9 jusques au plus grand de la diuision jndefinie. Et la somme de tous ces Cubes de suite est le quart d'autant de fois le plus grand, c'est a dire le quart du quarr\u00e9quarr\u00e9 du plus grand nombre de la diuision jndefinie, par la doctrine des Infinis. donc ce plus grand quarr\u00e9quarr\u00e9 sera 24.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.331\">Or la somme d'autant de fois A<span class=\"i\">g</span> Cube qui est la huitieme partie d'autant de fois le plus grand Cube A <span class=\"i\">b</span>, (c'est a dire la huitieme partie de A<span class=\"i\">b</span> quarr\u00e9quarr\u00e9) est 3.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.301\">Donc la somme de toutes ces Colonnes O, P, Q, R, S, T, U, X, c'est a dire des solides A <span class=\"i\">d</span> en <span class=\"i\">d b</span> quarr\u00e9, c'est a dire l'Espace plan A C <span class=\"i\">h b</span> A, estant 2. la somme d'autant de fois A <span class=\"i\">g</span> en <span class=\"i\">g b</span> quarr\u00e9, c'est a dire son homologue le rectangle AI est 3. donc jls sont entr'eux, comme 2. a 3. ce qu'il falloit demonstrer.</p>\n\n<p lang=\"?\" n=\"p13\" r=\"1.012\">Corollaire.</p>\n\n<p lang=\"fr\" n=\"p14\" r=\"1.145\">Par vne semblable methode on trouuera la quadrature de la perle en laquelle l'ordonn\u00e9e C <span class=\"i\">d</span> est a l'ordonn\u00e9e <span class=\"i\">h g</span> comme A <span class=\"i\">d</span> en <span class=\"i\">d b</span> Cube \u00e0 A <span class=\"i\">g</span> en <span class=\"i\">g b</span> Cube, car la figure A C <span class=\"i\">h b</span> A sera au \u25ad A I comme 8. a 10. ou comme 4. a 5. en faisant vne semblable construction en laquelle les Colonnes O, P, Q, R &caet. contiendront les Cubes naturels.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.372\">Et ainsi des autres perles a l'Infiny.</p>\n<p n=\"p16\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill123.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill123.gif\"/></div></p>\n</div>\n"
+}

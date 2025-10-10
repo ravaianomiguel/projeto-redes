@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "moray",
+            "offre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1323"
+            },
+            {
+                "score": "75%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "75%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "74%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "73%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "73%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "73%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "73%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "72%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "72%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1323",
+        "language": "French"
+    },
+    "pid": "huyg003/1323",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">a mon Pere</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">5 Febrier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.427\">De la lettre <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">de Moray</span> qu'il la fasse copier.\nqu'il demande le Privilege en France. que je m'offre de payer le sceau. que peut estre il pourra laisser commission a quelqu'un.\nce que <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> m'escrit et offre d'y emploier\nl'<span class=\"rpername\" title=\"Beaufort, Regnier de (-1722)\">abbe de Beaufort</span>.\nRemercie des 3 Journaux et du Projet, difficult\u00e8 de trouuer un fonds pour cela de 20 ou 30 mille escus de rente. Tresmarry de la mort de Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span> de qui j'attendois de belles choses.</p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "campani",
+            "pere",
+            "ouverture"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-11-27 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1276"
+            },
+            {
+                "score": "84%",
+                "title": "1664-11 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1273"
+            },
+            {
+                "score": "84%",
+                "title": "1664-10-31 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1266"
+            },
+            {
+                "score": "84%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "83%",
+                "title": "1666-07-22 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1553"
+            },
+            {
+                "score": "83%",
+                "title": "1666-11-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1563"
+            },
+            {
+                "score": "82%",
+                "title": "1664-12-11 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1283"
+            },
+            {
+                "score": "82%",
+                "title": "1662-10-05 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1067"
+            },
+            {
+                "score": "81%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "81%",
+                "title": "1668-04-06 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1633"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-11-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1276",
+        "language": "French"
+    },
+    "pid": "huyg003/1276",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">27 Novembre 1664.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.413\">Ce que j'ay trouu\u00e8 dans les lettres du Pere <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> touchant les Isochrones.\nA ce que mande mon Pere et Monsieur l'<span class=\"rpername\" title=\"Bryas, Charles (1625-1686)\">Abb\u00e8 Charles</span> a Bataille, la lunette de <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> n'est pas tout a fait inimitable. celle de mon pere de 20, la miene de 6 pieds, grossit 30 fois, ouverture d'un pouce et 4/10, ce qui vient de ce que j'ay taill\u00e8 ce verre fort grand. Je croy que la methode de <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> est avec le cercle. ce que j'en ay trouv\u00e8 apres que d'Angleterre on ma donn\u00e8 cette ouverture.\nTour de l'advocat de Nevers semble peu pratiquable. figure d'une lame pliante. je l'ignore jusqu'a cet heure. ce seroit merveille si c'estoit la hyperbole requise. du succes des pendules. Centre d'oscillation de la sphere.</p>\n</div>\n"
+}

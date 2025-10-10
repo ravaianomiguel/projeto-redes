@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-06-09 (Chabrey - Huygens, Constantijn)",
+                "id": "huyg001/4603"
+            },
+            {
+                "score": "53%",
+                "title": "1639-10-03 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2255"
+            },
+            {
+                "score": "52%",
+                "title": "1642-07-20 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/3066"
+            },
+            {
+                "score": "52%",
+                "title": "1631-07-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1654"
+            },
+            {
+                "score": "52%",
+                "title": "1635-12-18 (Baeckx van Baerlandt, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1331"
+            },
+            {
+                "score": "51%",
+                "title": "1631-09-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1678"
+            },
+            {
+                "score": "51%",
+                "title": "1631-07-03 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1652"
+            },
+            {
+                "score": "51%",
+                "title": "1637-10-19 (Groot, Hugo de - Sachsen-Weimar, Bernhard von)",
+                "id": "groo001/3304A"
+            },
+            {
+                "score": "50%",
+                "title": "1638-11-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3866"
+            },
+            {
+                "score": "50%",
+                "title": "1639-01-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3952"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "savoye"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Chabrey (fl. 1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Gen\u00e8ve (ch)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4603",
+        "extra": {},
+        "date": "1647-06-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4603",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.253\">De Senaat van Savoye heeft den heer <span class=\"upername\">Delafontaine</span>, \u00e9\u00e9n onzer predikanten, gevangen gezet. Wij zouden gaarne een aanbevelingsbrief hebben van den Prins aan de <span class=\"upername\">Hertogin van Savoye</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ce 9<span class=\"sup\">e</span> Juin 1647.</p>\n</div>\n</div>\n"
+}

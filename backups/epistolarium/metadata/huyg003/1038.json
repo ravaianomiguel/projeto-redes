@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "soeur",
+            "lettre",
+            "pass\u00e9e",
+            "pacquet",
+            "envoie",
+            "pere",
+            "voit",
+            "aujourdhuy",
+            "estes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-07-27 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1038"
+            },
+            {
+                "score": "84%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "83%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "82%",
+                "title": "1667-02-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1574"
+            },
+            {
+                "score": "82%",
+                "title": "1666-11-05 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1562"
+            },
+            {
+                "score": "82%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "82%",
+                "title": "1664-07-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1245"
+            },
+            {
+                "score": "81%",
+                "title": "1667-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1592"
+            },
+            {
+                "score": "81%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "81%",
+                "title": "1663-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1096"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-07-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1039"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1038",
+        "language": "French"
+    },
+    "pid": "huyg003/1038",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">le 27 Julii 1662.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.534\">Apres avoir escrit a Mon Pere et a vous je fus extremement fasch\u00e8 la sepmaine pass\u00e9e que mon pacquet arriva d'un moment trop tard a la Poste, et d'autant plus qu'il y avoit encore une lettre de ma soeur, la quelle grossira maintenant ce pacquet icy. J'y joins aussi celle que je vous escrivis apres y avoir effac\u00e8 un article qui n'estoit plus de saison. Pour celle de Mon Pere elle n'est pas a mon gr\u00e8 avoir est\u00e8 escrite trop a la haste, et je croiois aujourdhuy luy en faire une a loisir mais le temps m'a est\u00e8 derobb\u00e8 premierement par des gens qui me sont venu veoir le matin, et apres diner par le cousin <span class=\"upername\">Martin Zuerius</span> qui est arriv\u00e8 aujourdhuy et a disn\u00e8 ceans avec sa seur <span class=\"upername\">Hamel</span> et son mary. De plus j'ay escrit une longue lettre a Monsieur <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span> que je luy envoie icy avec l'Extrait de la\nrelation Chinoise. n'ayant donc point de temps de reste je suis bien aise qu'il n'y a pas des choses importantes dans vostre lettre sur les quelles il faille beaucoup raisonner ou mediter pour y respondre. Je vous remercie des nouvelles, des quelles celle de la soeur cach\u00e9e a Tours m'a le plus surpris. Mais dites moy un peu comment vous estes maintenant avec la Signora <span class=\"rpername\" title=\"Petit, Marianne (fl. 1661)\">Mar</span>. y allez vous encore ou estes vous exclus depuis que ce Seigneur Comte y regne.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.448\">Je scavois tresbien qui estoit Mademoiselle <span class=\"upername\">de l'Enclos</span>, et Monsieur <span class=\"upername\">de Boisrobert</span> m'a plus de trois fois promis de m'y mener, mais tousjours il y est venu quelque empeschement. Il me monstra un tableau ou elle estoit peinte toute nu\u00eb, lors qu'elle estoit encore raisonnable, mais a cet heure elle est pass\u00e9e,\net converse, \u00e0 ce qu'on dit, avec les femmes honnestes apres que l'age luy a fait quiter son premier mestier. Mon Pere la voit assurement pour l'amour de la musique et je n'en veux point avoir d'autre pensee.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.589\">Hier nous disnasmes chez la Tante <span class=\"rpername\" title=\"Huygens, Geertruyd (1599-1680)\">de St. Annalandt</span> ou ma soeur fit lecture de vostre lettre. Quand on y voit ces descriptions de beaux lieux que tous les jours vous allez visiter, l'on juge que vous passez le temps le plus agreablement du monde, et encore vous vous plaignez. Adieu, vous aurez de l'argent bientost puisque el Signor Padre nous envoie une lettre de change de 800 \u2114.</p>\n</div>\n"
+}

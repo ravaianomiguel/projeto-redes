@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "paquet",
+            "rue",
+            "este",
+            "estes",
+            "nom",
+            "haye",
+            "lettre",
+            "mis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-08-06 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1249"
+            },
+            {
+                "score": "82%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "80%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "80%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "80%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "80%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "80%",
+                "title": "1690-03-09 (Huygens, Christiaan - Vegelin van Claerbergen, Philip Ernst)",
+                "id": "huyg003/2571a"
+            },
+            {
+                "score": "80%",
+                "title": "1667-08-12 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1596"
+            },
+            {
+                "score": "80%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            },
+            {
+                "score": "80%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-08-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/1249",
+        "language": "French"
+    },
+    "pid": "huyg003/1249",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">De Paris ce 6. Aoust 1664.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.586\">je respondis il y a quinze jours a vostre lettre par la voye de la poste de Hollande et mis ladresse a la Haye ches vous sans marquer la rue que j'ignorois et qui ne me sembloit pas necessaire estant aussi connus que vous estes en ce pa\u00efs la. Je mis dans le paquet vne response a Monsieur <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsius</span> que je vous priois d'enuoyer a Messieurs <span class=\"upername\">Elzeuirs</span> a Amsterdam pour la luy faire tenir. Je suis en peine maintenant si vous aures receu ce paquet par lequel je vous donnois auis que sa Majest\u00e9 vous deuoit bien tost fauoriser d'vne nouuelle grace.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.512\">Depuis j'ay este consult\u00e9 par celuy qui en estoit charg\u00e9 de la suscription de la lettre qui accompagneroit la lettre de change et je ne doute point quelle nait este enuoy\u00e9e a la Haye par luy sous vostre nom. Mais comme vous ne m'en faites rien scauoir je crains ou que le paquet ne vous ait point est\u00e9 rendu ou que lon l'ait port\u00e9 a quelque autre du mesme nom. Ie vous prie de faire encore diligence pour cela dans vostre famille et de m'informer de tout par vn mot de vostre main que pour plus de seuret\u00e9 vous fer\u00e9s s'il vous plaist passer sous l'enueloppe de Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">van Beuning</span> \u00e0 Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> qui loge au Pau\u00efllon Royal dans la rue de\nla Monnoye pres <span class=\"upername\">du Pont</span> neuf. J'apprendray aussi volontiers ou vous en estes de vos Estudes. Je suis auec ma passion ordinaire</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.497\">Monsieur\n<br/>Vostre treshumble et tresobe\u00efssant seruiteur, <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">De Paris ce 6. Aoust 1664.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Huggens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

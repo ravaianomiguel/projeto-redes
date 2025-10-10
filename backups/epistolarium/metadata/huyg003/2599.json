@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "\u00e9tre",
+            "vtrecht",
+            "arr\u00eater",
+            "aurois",
+            "haye",
+            "hollande",
+            "dessein",
+            "ville"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-07-17 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2599"
+            },
+            {
+                "score": "83%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "82%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "82%",
+                "title": "1671-08-09 (Picard, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1838"
+            },
+            {
+                "score": "82%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "82%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "82%",
+                "title": "1689-02-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2531"
+            },
+            {
+                "score": "82%",
+                "title": "1690-08-07 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2607"
+            },
+            {
+                "score": "82%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-07-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fatio de Duillier, Nicolas (1664-1753)",
+        "pid": "huyg003/2599",
+        "language": "French"
+    },
+    "pid": "huyg003/2599",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">7 Juli 1690.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"> Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.539\">Quand je partis d'Angleterre je n'aurois pas cr\u00fb devoir \u00e9tre en Hollande plus d'un mois sans avoir l'honneur de Vous voir. Mais comme n\u00f4tre Compagnie avoit dessein de s'arr\u00eater \u00e0 Vtrecht et qu'au lieu de prendre terre a Rotterdam nous vinmes d\u00e9barquer \u00e0 Helvoetsluys, nous avons continu\u00e9 n\u00f4tre voiage directement ici sans nous arr\u00eater \u00e0 voir aucune ville de Hollande. J'ai demand\u00e9 en cette ville de vos nouvelles Monsieur autant que je l'ai p\u00fa; mais on m'a dit que Vous ne demeuriez pas \u00e0 la Haye presentement, mais dans quelque village qui n'en est pas bien \u00e9loign\u00e9. Cela m'a fait perdre la pens\u00e9e que j'avois d'aller pour quelques jours \u00e0 la Haye, o\u00f9 je ne pourrois \u00e9tre qu'assez tristement si vous n'y \u00e9tiez pas. Nous sommes dans le dessein de demeurer encore quelques mois \u00e0 Vtrecht. Il seroit difficile que pendant tout ce temps l\u00e0 je ne pusse pas trouver quelques jours Monsieur pour Vous aller assurer de mes respects. Si j'\u00e9tois plus libre il y a longtemps que cela seroit fait. Mais je suis charg\u00e9 de deux jeunes Anglois de qualit\u00e9, avec qui je dois voiager dans quelque temps, qui ne me laissent pas tout \u00e0 fait Maitre de moi m\u00eame. Je croi qu'il ne Vous est pas malais\u00e9 Monsieur de juger de l'impatience que j'aurois d'\u00e9tre prez de Vous: Assurement\nil ne tiendra pas \u00e0 moi qu'elle ne soit bientost satisfaite. Je suis avec un profond respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">N. Fatio de Duillier</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.405\">A Vtrecht chez Monsr. <span class=\"upername\">d'Uzy</span> Payeur des Cadets, tout joignant l'Eglise Fran\u00e7oise ce 7/17 Juillet 1690.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zeelhem</span> a la Haye.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-05-21 (Freminet - Huygens, Constantijn)",
+                "id": "huyg001/2095"
+            },
+            {
+                "score": "63%",
+                "title": "1669-10-31 (Huygens, Constantijn - Langes de Montmirail, Fr\u00e9d\u00e9ric de)",
+                "id": "huyg001/6729"
+            },
+            {
+                "score": "63%",
+                "title": "1641-11-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5460"
+            },
+            {
+                "score": "62%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            },
+            {
+                "score": "62%",
+                "title": "1610-11-01 (Groot, Hugo de - Colterman, David)",
+                "id": "groo001/0200A"
+            },
+            {
+                "score": "61%",
+                "title": "1642-01-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5549"
+            },
+            {
+                "score": "61%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, de)",
+                "id": "huyg001/6501"
+            },
+            {
+                "score": "61%",
+                "title": "1633-11-24 (Petersdorff, C.B. de - Huygens, Constantijn)",
+                "id": "huyg001/0850"
+            },
+            {
+                "score": "61%",
+                "title": "1643-07-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6332"
+            },
+            {
+                "score": "60%",
+                "title": "1626-02-20 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1058"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "zaak"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Freminet (fl. 1639)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2095",
+        "extra": {},
+        "date": "1639-05-21",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2095",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.318\">Ik ben druk bezig geweest met de zaak in quaestie, o.a. met den procureur van de dame. Te Grenoble heb ik iemand achtergelaten, om goed op de zaak te letten; het Parlement zal zeker spoedig uitspraak doen .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Paris, ce 21<span class=\"sup\">e</span> May 1639.</p>\n</div>\n</div>\n"
+}

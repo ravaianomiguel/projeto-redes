@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-06 (Plettenberch, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/2197"
+            },
+            {
+                "score": "68%",
+                "title": "1618-09-13 (Groot, Hugo de - Nassau, Maurits van)",
+                "id": "groo001/0583"
+            },
+            {
+                "score": "63%",
+                "title": "1618-08-30 (Groot, Hugo de - Vosbergen, Caspar van)",
+                "id": "groo001/0582"
+            },
+            {
+                "score": "62%",
+                "title": "1619-10-31 (Groot, Hugo de - Bie, Joris de)",
+                "id": "groo001/0592"
+            },
+            {
+                "score": "61%",
+                "title": "1629-03-10 (Hogerbeets, Adriaen - Groot, Hugo de)",
+                "id": "groo001/1375"
+            },
+            {
+                "score": "61%",
+                "title": "1621-01-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0614"
+            },
+            {
+                "score": "61%",
+                "title": "1618-09-13 (Groot, Hugo de - Staten-Generaal)",
+                "id": "groo001/0583A"
+            },
+            {
+                "score": "58%",
+                "title": "1624-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0876"
+            },
+            {
+                "score": "57%",
+                "title": "1622-06-07 (Groot, Hugo de - Staten van Holland)",
+                "id": "groo001/0763A"
+            },
+            {
+                "score": "57%",
+                "title": "1637-01-06 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2916"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "staten"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Plettenberch, Johan van (fl. 1639)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Culemborg (nl)",
+        "recipientLoc": "[Loon op Zand (nl)]",
+        "pid": "huyg001/2197",
+        "extra": {},
+        "date": "1639-08-06",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2197",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.278\">Wilt gij de hierbij gaande voorslagen van de Staten van Utrecht aan den <span class=\"rpername\" title=\"Waldeck, Philips Theodoor von (-1645)\">graaf van Culemborgh</span> aan Z.H. overhandigen en ons een stuk van dezen aan de Staten toezenden?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Culenborch, den 6<span class=\"sup\">en</span> Augusti 1639.</p>\n</div>\n</div>\n"
+}

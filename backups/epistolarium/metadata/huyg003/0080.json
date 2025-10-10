@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0080"
+            },
+            {
+                "score": "69%",
+                "title": "1644-08-01 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/6443"
+            },
+            {
+                "score": "69%",
+                "title": "1646-08-25 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/7546"
+            },
+            {
+                "score": "69%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "68%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Brasset, Jean)",
+                "id": "desc004/8668"
+            },
+            {
+                "score": "68%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/4272"
+            },
+            {
+                "score": "68%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            },
+            {
+                "score": "67%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "67%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "67%",
+                "title": "1646-12-01 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/7568"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "\u00e2me",
+            "descartes"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0079",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/0080",
+        "extra": {},
+        "date": "1650",
+        "language": "French"
+    },
+    "pid": "huyg003/0080",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.245\">Epitaphe de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> par <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Ch. Huygens</span>.</p>\n<div class=\"poem\">\n<div class=\"stanza\" lang=\"fr\">\nSous le climat glac\u00e9 de ces terres chagrines<br/>\nO\u00f9 l'hiver est suivi de l'arri\u00e8re-saison,<br/>\nTe voici sur le lieu que couvrent les ruines<br/>\nD'un fameux b\u00e2timent qu'habita la Raison.<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nPar la rigeur du sort et de la Parque inf\u00e2me,<br/>\nCy gist <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> au regret de l'univers<br/>\nCe qui servoit jadis d'interpr\u00eate \u00e0 son \u00e2me<br/>\nSert de mati\u00e8re aux pleurs et de p\u00e2ture aux vers.<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nCette \u00e2me qui tousjours, en sagesse f\u00e9conde,<br/>\nFaisoit voir aux esprits ce qui se cache aux yeux<br/>\nApr\u00e8s avoir produit le mod\u00e8le du monde<br/>\nS'informe d\u00e9sormais du myst\u00e8re des cieux.<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nNature, prends le deuil, viens plaindre la premi\u00e8re<br/>\nLe Grand <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, et monstre ton d\u00e9sespoir;<br/>\nQuand il perdit le jour, tu perdis la lumi\u00e8re,<br/>\nCe n'est qu'\u00e0 ce flambeau que nous t'avons pu voir.<br/>\n</div>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chris. Huygens</span>. 1650.</p>\n</div>\n</div>\n"
+}

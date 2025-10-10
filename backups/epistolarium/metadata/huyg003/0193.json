@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-07-04 (Huygens, Christiaan - Golius, Jacobus)",
+                "id": "huyg003/0193"
+            },
+            {
+                "score": "85%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "85%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "85%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "85%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            },
+            {
+                "score": "84%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "84%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "84%",
+                "title": "1657-07-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0396"
+            },
+            {
+                "score": "84%",
+                "title": "1657-10-23 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0417"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "clarissime",
+            "rerum",
+            "vir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Golius, Jacobus (1596-1667)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0193",
+        "extra": {},
+        "date": "1654-07-04",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0193",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.031\"><span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">J. Golio</span> Viro Clarissimo Eruditissimoque <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.266\">Praecedentes vigiliolas nostras probando effecisti Vir Clarissime ut hasce etiam luci committere auderemus. Quas tibi cum offerimus, coram aequissimo scilicet rerum geometricarum aestimatore sisti eas scimus, quique unus optim\u00e8 dijudicet quid dignum fit contemplatione quid secus. Theorema horum XI praesens tibi antehac si bene memini recitavi, in quo demonstrando quod solidorum considerationem usurpo, id vitare equidem potuissem; sed natura Theorematis ejusmodi argumentationem admittere imo postulare videbatur, omni alia multo intricatiore futura atque prolixiore. Simili usus est <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedes</span> in propositione penultima 2<span class=\"sup\">di</span> de Sphaera et Cylindro, quem ego autorem quacunque praeeuntem sequi non dubitem. Ergo ne hoc quidem miraberes quod rectas lineas circularibus aequales in Problematum inscriptione polliceor: legisti enim ubi ille rationem circuli ad comprehendens quadratum eam definit, quae est XI ad XIX. Vides ut minimarum quoque rerum excusationem adfero, quod non facerem profecto nisi apud censorem accuratum ac diligentem. Caeterum cum judicium tuum usque adeo reverear, facile inde conjicies Vir Clarissime quo loco habiturus sim approbationem. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">4 Jul. 1654.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "92%",
+                "title": "1657-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0430"
+            },
+            {
+                "score": "89%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "89%",
+                "title": "1658-01-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0451"
+            },
+            {
+                "score": "87%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "86%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "86%",
+                "title": "1657-09-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0403"
+            },
+            {
+                "score": "86%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "86%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "85%",
+                "title": "1658-06 (Pascal, Blaise - ?)",
+                "id": "huyg003/0494"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "curvae",
+            "slusius",
+            "dividit",
+            "ordinatim",
+            "applicata",
+            "inquirere",
+            "alijs",
+            "afd",
+            "curvam",
+            "applicetur",
+            "parallelogrammum",
+            "curva",
+            "gravitatis",
+            "tangere",
+            "lineae",
+            "aio",
+            "rationem",
+            "linea",
+            "centrum",
+            "dupla"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0431",
+        "extra": {},
+        "date": "1657-11-23",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0431",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.261\">Problemata circa curvas lineas quae Geometrae vestri mihi proposuere Domino <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span> communicanda existimavi; \u00e0 quo cum huc usque responsum expectaverim, nunc eo accepto, quid ille quidque ego invenerimus tibi exponam. Prius tamen hoc scito, cumulat\u00e8 satisfactum nobis esse ijs quas misisti solutionibus ut et expostulare tecum lubeat, quod eximiorum virorum, quibus discipulis gloriari debebas, ne nomina quidem scire me volueris.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.144\"><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusij</span> ipsissima verba tibi describam quae sic habent.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.170\">Recentius exemplum curvae non bene cohaerentis mihi subministras, in tertia illarum, quas ingeniosi viri Mathematici Leidenses nobis propositas voluerunt; eam enim ex aequatione ipsa sine ulla alia operatione deprehendi, (quod et te animadversurum suspico) componi ex partibus curvae, cujus dimensio, tangens, centrum gravitatis, dudum ab alijs ostensa sunt. Itaque nolui <span class=\"i\">\u03c0\u03bf\u03bb\u03c5\u03c0\u03c1\u03b1\u03b3\u03bc\u03c9\u03bd\u03b5\u1fd6\u03bd</span> in re jam peracta, et ad primam me contuli, in qua tangentem duci posse ostendi hac methodo.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.180\">Detur punctum F tangendum, et applicata FD, ducatur per A eidem parallela\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill42.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill42.gif\"/></div>\nIAC, ductaque FC parallela AD, sumatur AH aequalis AG, et HI dupla CA. Tum fiant quatuor proportionales IC, HC, AC, BC.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.219\">Aio junctam BF tangere curvam in F. Ejusdem dimensionem geometric\u00e8 inveni; habere nempe eam rationem ad parallelogrammum sibi circumscriptum, quam habeant inter se duo solida rationis notae. Sed quoniam res prolixa est, et eadem ratio continuo variat pro diversa longitudine axis, ut in Conoide hyperbolico et cylindro circumscripto accidit, contentus ero unico exemplo rem Arithmetic\u00e8 declarare. Intelligatur applicata FD esse subtripla AG, aio parallelogrammum AF habere ad trilineum AFD eam rationem quam 64 ad 37. Ulterius in hanc inquirere non vacavit, uti nec in secundam, long\u00e2 potestatum serie horridam: quam tamen arbitror detracta larv\u00e2 fore tractabiliorem: sed eam tibi relinquo, longiorem enim operam desiderare videtur quam ut ab homine varijs curis distracto explicari possit. In eo autem quod scribis te ijs Problematibus delectari in quibus inventio praecipua est, et calculus non difficilis plan\u00e8 tecum sentio; Ideoque tibi serio gratulor si quid non antea animadversum circa parabolam observasti. Gavisus sum interim Clarissimos viros ostendisse in quanam ratione curva mea secaretur \u00e0 maxima applicatarum. Idem praestare potuissent in ea quae axem bifariam dividit et in alijs, quod nullo negotio animadvertes.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.211\">Haec ille. Ego ver\u00f2 accepto hoc ipsius responso, eadem inquirere caepi, cum hactenus avelli non potuissem ab incepto opere, scribendarum videlicet demonstrationum novi illius circa parabolam inventi, cujus <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusius</span> mentionem facit.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.086\">Primae itaque lineae tangentem hoc modo ducendam invenio. Sit punctum in\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill43.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill43.gif\"/></div>\ncurva datum F. Et ordinatim applicetur FD product\u00e2que diametro GA, sint in continua proportione AG, FD, AC, CE Et fiat AH dupla AE. dico rectam ab H per F ductam contingere curvam in F. Ad quadraturam vero quod attinet. dico completo parallelogrammo ADFK, positaque AG \u221e <span class=\"i\">a</span>, DF \u221e <span class=\"i\">b</span>, esse \u25ad DK ad portionem comprehensam AFD ut <span class=\"i\">a</span> + <span class=\"i\">b</span> ad \u00bd <span class=\"i\">a</span> + \u00be <span class=\"i\">b</span> + 1/12 <span class=\"i\">ab</span>/<span class=\"i\">a</span> + <span class=\"i\">b.</span> Unde facile liquebit, rect\u00e8 <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusium</span> definivisse in illo casu suo rationem 64 ad 37. Centrum autem gravitatis quomodo in hac linea inveniri possit adhuc non video. Porro de tertia quoque rect\u00e8 <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusius</span> pronunciat esse eam ex curvae lineae, jam diu ante ab alijs expositae, partibus conflatam. Hoc enim et ipse perspexi haud difficulter. Tangens autem\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill44.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill44.gif\"/></div>\nhujus lineae sic ducetur. Esto datum in curva punctum F, unde ordinatim applicetur FD. Interceptae vero DA sit triens utraque harum AH, HK; quarum AH sit in producta diametro sumta; HK vero ordinatim applicata. Dico ducta KF, eam tangere curvam in F.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.130\">Rectangulum porro, spatio AFG<span class=\"i\">f</span> aequale habebitur, sumt\u00e2 septima parte quadrati axis AG. Centrum denique gravitatis E ita dividit AG, ut GE sit ad EA sicut 19 ad 14.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.313\">At de secunda illa linea vestra neque mihi inquirere libuit, quam opinor haud\nmult\u00f2 aliter ex segmentis alicujus simplicioris compactam esse. Neque ver\u00f2 difficile est eo modo obscuram atque intricatam reddere investigationem. Ejuscemodi vero problematis, quae prolixum calculum minantur neque egregiam prae se ferunt utilitatem, non libenter bonas horas impendo: Ideoque ea tantum mihi proponi velim quaerenda, quibus inventis operaepretium me facturum, atque aliquid scitu dignum consecuturum intelligam. Quanquam fateor non male me tempus collocasse,\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill45.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill45.gif\"/></div>\ndum hasce lineas ad examen revoco, siquidem ea occasione in aliam quandam deductus sum speculationem pulcherrimam, de qua alias pluribus. Caeterum id quod <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusius</span> submonet posse ostendi secundum quam rationem curvae suae spatium dividatur ab ea quae axem bifariam dividit, et ab alijs; adeo verum experior, ut in universum, qualitercunque sectum fuerit spatium curvae suae \u00e0 recta linea, partium inter se ratio exhiberi queat.</p>\n<p lang=\"it\" n=\"p11\" r=\"1.088\">Problemata <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Freniclij</span>, non dubito ad te quoque ab autore missa esse: Quae cum aspicio, demiror san\u00e8 diversa hominum studia. Vale Vir Clarissime.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p12\" r=\"1.000\">Hagae Com. 23 Nov. 1657.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p13\" r=\"1.185\">Aen Mijn Heer Mijn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>, Professor der Mathematiquen inde Universiteyt Tot Leyden.</p>\n</div>\n"
+}

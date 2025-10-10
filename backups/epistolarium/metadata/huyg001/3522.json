@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-05-27 (Leewarder, J.J. - Huygens, Constantijn)",
+                "id": "huyg001/3522"
+            },
+            {
+                "score": "51%",
+                "title": "1648-12-24 (Huygens, Constantijn - Mercator, Gerard)",
+                "id": "huyg001/4902"
+            },
+            {
+                "score": "48%",
+                "title": "1652-03-08 (Huygens, Constantijn - Schaep, Gerard)",
+                "id": "huyg001/5224"
+            },
+            {
+                "score": "48%",
+                "title": "1686-04-23 (Huygens, Christiaan - Helder, Thomas)",
+                "id": "huyg003/2423"
+            },
+            {
+                "score": "45%",
+                "title": "1630-12-20 (Reede, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/0569"
+            },
+            {
+                "score": "44%",
+                "title": "1658-01-23 (Coster, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/0452"
+            },
+            {
+                "score": "43%",
+                "title": "1635-11-13 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1290"
+            },
+            {
+                "score": "42%",
+                "title": "1629-07-15 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/0453"
+            },
+            {
+                "score": "41%",
+                "title": "1680-10-19 (Huygens, Constantijn - Santen, Fran\u00e7oise van)",
+                "id": "huyg001/7160"
+            },
+            {
+                "score": "40%",
+                "title": "1676-05-05 (Huygens, Constantijn - Roy, le)",
+                "id": "huyg001/7021"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leewarder, J.J. (fl. 1638-1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "[Buren (nl)]",
+        "pid": "huyg001/3522",
+        "extra": {},
+        "date": "1644-05-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3522",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.282\">Hierbij zend ik u uw horloge terug, \u2018twelck nu wel in sijn ganck\u2019 is.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">27 Meij Anno 1644.</p>\n</div>\n</div>\n"
+}

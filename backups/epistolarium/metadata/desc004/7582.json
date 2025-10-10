@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "89%",
+                "title": "1639-04-03 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3197"
+            },
+            {
+                "score": "89%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "89%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            },
+            {
+                "score": "88%",
+                "title": "1647-01-25 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7576"
+            },
+            {
+                "score": "88%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "88%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "88%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6414"
+            },
+            {
+                "score": "87%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "87%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "r\u00e8gle",
+            "s\u00e9cantes",
+            "calcul",
+            "intensive",
+            "degr\u00e9s",
+            "br\u00fble",
+            "total",
+            "somme",
+            "cubes",
+            "divis\u00e9",
+            "division",
+            "sinus",
+            "donne",
+            "lorsqu",
+            "triangles",
+            "envoy\u00e9e",
+            "persuader",
+            "vibrations",
+            "arc",
+            "produit"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7582",
+        "extra": {
+            "alt_id": [
+                "AM7-271-582",
+                "AT471",
+                "EJB638"
+            ]
+        },
+        "date": "1647-03-15",
+        "language": "French"
+    },
+    "pid": "desc004/7582",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.505\">Je vois, par votre lettre du dix-septi\u00e8me F\u00e9vrier, que\nvous supposez que je vous ai envoy\u00e9 une r\u00e8gle pour les\nVibrations des triangles suspendus \u00e0 votre fa\u00e7on, ce qui n'a\naucunement \u00e9t\u00e9 mon intention, mais seulement de vous\nfaire voir la fausset\u00e9 de celle que vous a donn\u00e9e Monsieur\n<span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberval</span>, en d\u00e9sembarrassant son calcul, et vous montrant que, lorsqu'on le prend juste, il est tout autre qu'il ne\nvous a voulu persuader. En sorte qu'au lieu qu'il dit que\nl'angle de 150 degr\u00e9s donne 4, il donne plus de 32 par son\ncalcul, lorsqu'il est fait justement en la fa\u00e7on qu'il veut\nqu'il soit fait, laquelle j'ai seulement r\u00e9duite \u00e0 une autre\nfa\u00e7on plus ais\u00e9e, afin de le pouvoir faire justement. Et\nce que je vous ai mand\u00e9, que je pouvais d\u00e9montrer, n'est\nautre chose, sinon que sa r\u00e8gle embarrass\u00e9e donne le m\u00eame\nnombre, lorsqu'on en fait bien exactement le calcul, que\ndonne l'autre r\u00e8gle que je vous ai envoy\u00e9e. Mais ni l'une ni\nl'autre n'ont aucun rapport avec les vibrations des triangles.\nEt afin qu'il ne puisse feindre que j'aie manqu\u00e9 en changeant quelque circonstance de sa r\u00e8gle, je la transcrirai\nici, de mot \u00e0 mot, comme vous me l'avez envoy\u00e9e dans une\nlettre du quinzi\u00e8me Septembre 1646; vous verrez, s'il vous\npla\u00eet, si elle est bien.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.446\">Soit divis\u00e9 l'arc <span class=\"math\">DI</span> en tant d'arcs \u00e9gaux qu'on voudra\n(le plus sera le meilleur, et la division infinie donnera le\n<span class=\"pageBreak\"/>\njuste). Pos\u00e9 qu'il soit divis\u00e9 par degr\u00e9s, soient prises les\ns\u00e9cantes d'un degr\u00e9, de deux, de trois, etc. De chacune de\nces s\u00e9cantes soit pris le cube, et tous ces cubes soient ajout\u00e9s\nensemble pour avoir leur somme. Puis soit prise la somme\ndesdites s\u00e9cantes, laquelle soit multipli\u00e9e par le sinus total,\npour avoir le produit de cette multiplication. Par ce produit\nsoit divis\u00e9e la somme des cubes susdits, pour avoir le quo<div class=\"figure\"><img alt=\"[AT4-622a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-622a.gif\"/></div>\ntient de cette division. Enfin, par une r\u00e8gle de trois, soit\nfait comme le sinus total \u00e0 ce quotient, ainsi les <span class=\"math\">3/4</span> de la ligne\n<span class=\"math\">BD</span> \u00e0 un quatri\u00e8me, qui sera la distance depuis <span class=\"math\">B</span> jusques\nau centre de percussion nomm\u00e9 <span class=\"math\">H</span>. Or je dis que, si un Ange\n(car ce n'est pas un travail dont un homme soit capable)\nveut prendre la peine de diviser l'arc <span class=\"math\">DI</span> en tant de parties\nqu'elles soient enti\u00e8rement insensibles, et d'achever ensuite\ntout le calcul qui est propos\u00e9 par cette r\u00e8gle, la somme qu'il\ntrouvera sera la m\u00eame que celle qui se trouve par l'autre\ncalcul que je vous ai envoy\u00e9: et ainsi, que l'angle <span class=\"math\">ABC</span>\n\u00e9tant de 150 degr\u00e9s, <span class=\"math\">BH</span> ne sera pas seulement quadruple\nde <span class=\"math\">BD</span>, comme il vous a voulu persuader, mais plus de trentedeux fois aussi longue. C'est de quoi je me suis offert d'envoyer la d\u00e9monstration. Je me suis sans doute m\u00e9pris, si\nj'ai \u00e9crit <span class=\"math\">BC</span> pour <span class=\"math\">DC</span>. Il suit de mes <span class=\"i\">Principes</span> que l'agita<span class=\"pageBreak\"/>tion de la mati\u00e8re subtile doit \u00eatre plus grande, au lieu o\u00f9\nest le point de r\u00e9flexion dans un miroir parabolique, \u00e0 raison\nde ce que la lumi\u00e8re y est plus grande. Et j'ai d\u00e9montr\u00e9,\ndans la <span class=\"i\">Dioptrique,</span> que lorsque deux miroirs sont d'in\u00e9gale\ngrandeur et de figure semblable, le plus grand ne br\u00fble pas\nplus fort que le petit <span class=\"i\">intensive,</span> mais seulement <span class=\"i\">extensive,</span>\nainsi qu'un petit charbon de feu br\u00fble autant <span class=\"i\">intensive,</span>\nqu'un plus gros de m\u00eame bois.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.289\">Mon R.P.,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant\n<br/>serviteur, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

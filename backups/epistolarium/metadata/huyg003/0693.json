@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-12-11 (Huygens, Christiaan - Duyk, Adriaan)",
+                "id": "huyg003/0693"
+            },
+            {
+                "score": "63%",
+                "title": "1659-08-01 (Boddens, Abraham - Huygens, Christiaan)",
+                "id": "huyg003/0644"
+            },
+            {
+                "score": "62%",
+                "title": "1635-06-14 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2144"
+            },
+            {
+                "score": "62%",
+                "title": "1673-03-02 (Wall, Hadrianus van der - Huygens, Christiaan)",
+                "id": "huyg003/1925"
+            },
+            {
+                "score": "61%",
+                "title": "1674-02-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1987"
+            },
+            {
+                "score": "61%",
+                "title": "1619-03-26 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "id": "desc004/1002"
+            },
+            {
+                "score": "61%",
+                "title": "1646-11-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0018"
+            },
+            {
+                "score": "61%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "61%",
+                "title": "1624-10-03 (Beeckman, Isaac - Rivet, Andr\u00e9)",
+                "id": "beec002/0012"
+            },
+            {
+                "score": "61%",
+                "title": "1651-10-06 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0096"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "miliaris",
+            "major",
+            "numerus",
+            "viator",
+            "horis",
+            "regreditur",
+            "miliaria",
+            "integrorum",
+            "miliare",
+            "dierum",
+            "conficit",
+            "numerum",
+            "integer",
+            "noctu",
+            "horarum",
+            "horae",
+            "adde",
+            "diebus",
+            "dies",
+            "die"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Duyk, Adriaan (1628-)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0693",
+        "extra": {},
+        "date": "1659-12-11",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0693",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.181\">Propositum \u00e0 le Duc ex libro quodam Arithmetico.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">11. Dec. 1659.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.186\">Est via 86 miliarium inter urbes A et B. Viator C proficiscitur ab A et conficit unoquoque die, gradu aequabili, miliare unum, sed noctu regreditur quarta parte miliaris; Alter viator D profectus eodem tempore \u00e0 B, conficit interdiu \u00be miliaris, et regreditur \u2153 miliaris noctu. Quaeritur quota die et qua hora diei sibi futuri sint obviam.</p>\n\n<p lang=\"la\" n=\"p4\" r=\"1.205\">Sit <span class=\"i\">y</span> numerus dierum integrorum, et <span class=\"i\">z</span> numerus horarum qui non potest esse major horis 12, quas nempe cuique luci damus.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.002\">Itaque quot sunt dies integri toties viator C progressus est \u00be miliaris, quia pergit de die miliare 1 et noctu redit \u00bc miliaris. Ergo \u00be <span class=\"i\">y</span> sunt miliaria quae confecit diebus integris <span class=\"i\">y.</span></p>\n<p lang=\"la\" n=\"p6\" r=\"1.098\">Similiter viator D quot sunt dies integri toties progressus est 5/12 miliaris. Ergo diebus <span class=\"i\">y</span> confecit miliaria 5/12 <span class=\"i\">y.</span> Ergo addendo utriusque miliaria diebus integris confecta fiunt 7/6<span class=\"i\">y.</span></p>\n<p lang=\"la\" n=\"p7\" r=\"1.445\">Porro quia horis <span class=\"i\">z</span> tantum in anteriora tendunt; ut sciam quantum viae his confecerint, ita rationem ineo. Horis 12 conficiunt un\u00e0 1 \u00be miliaris, nam alter 1 miliare alter \u00be miliaris quantum horis <span class=\"i\">z</span> fit 7/48 <span class=\"i\">z.</span> Haec adde 7/6<span class=\"i\">y</span>, fit</p>\n<ul lang=\"en\">\n<li>7/6<span class=\"i\">y</span> + 7/48 <span class=\"i\">z</span> \u221e 86.</li>\n<li>56<span class=\"i\">y</span> + 7<span class=\"i\">z</span> \u221e 4128.</li>\n<li>7<span class=\"i\">z</span> \u221e 4128 - 56<span class=\"i\">y.</span></li>\n<li><span class=\"i\">z</span> \u221e 589 5/7 - 8 <span class=\"i\">y.</span></li>\n</ul>\n<p lang=\"la\" n=\"p8\" r=\"1.470\">Si ergo haberem numerum <span class=\"i\">y</span> dierum integrarum, etiam numerum <span class=\"i\">z</span> horarum inde cognoscerem. Numerum autem <span class=\"i\">y</span> ex eadem hac aequatione fic invenio. Quia enim <span class=\"i\">z</span> est non major quam 12, Ergo et 589 5/7 - 8 <span class=\"i\">y</span> non major quam 12, aufer utrinque 12 et adde 8 <span class=\"i\">y.</span> Ergo 577 5/7 non major quam 8 <span class=\"i\">y.</span> multiplicatur per 7</p>\n<p lang=\"la\" n=\"p9\" r=\"1.401\">4044 non major quam 56 <span class=\"i\">y</span></p>\n<p lang=\"la\" n=\"p10\" r=\"1.433\">72 3/16 non major quam <span class=\"i\">y.</span></p>\n<p lang=\"?\" n=\"p11\" r=\"1.031\">Sed <span class=\"i\">y</span> est numerus integer ergo 73 non major <span class=\"i\">y.</span></p>\n<p lang=\"la\" n=\"p12\" r=\"1.197\">Sed quia 589 5/7 - 8 <span class=\"i\">y</span> non est minus nihilo, debet esse 589 5/7 non minus quam 8 <span class=\"i\">y</span>, quare 73 5/7 non minus quam <span class=\"i\">y.</span> Sed <span class=\"i\">y</span> est numerus integer. Ergo 73 non minus quam <span class=\"i\">y.</span></p>\n<p lang=\"la\" n=\"p13\" r=\"1.398\">Si 72 3/16 non habuisset fractionem sed fuisset numerus integer puta 72, tum fuisset <span class=\"i\">y</span> numerus dierum integrorum \u221e 72, et <span class=\"i\">z</span> \u221e 12 horae quae simul addita conficerent tempus itineri impensum donec sibi mutuo viatores occurrerent. Nunc autem cum sit <span class=\"i\">y</span> \u221e 73 et <span class=\"i\">z</span> \u221e 589 5/7 - 8 <span class=\"i\">y</span> fit <span class=\"i\">z</span> \u221e 5 5/7 horas.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.323\">Ergo totum tempus itineris, dies 73, horae 5 5/7.</p>\n</div>\n"
+}

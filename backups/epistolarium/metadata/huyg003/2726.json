@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "quadratures",
+            "methode",
+            "courbe",
+            "fatio",
+            "cherch\u00e9e",
+            "hyperbole",
+            "quadrature",
+            "soutangente",
+            "reduit",
+            "impossibles",
+            "considerant",
+            "calcul",
+            "construire",
+            "cycloide",
+            "equation",
+            "trouver",
+            "envoi\u00e8",
+            "joindre",
+            "probleme",
+            "faudroit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-01-01 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2726"
+            },
+            {
+                "score": "89%",
+                "title": "1692-02-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2732"
+            },
+            {
+                "score": "88%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "87%",
+                "title": "1693-09-03 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2819"
+            },
+            {
+                "score": "87%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "86%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "86%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "86%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "86%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-01-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2726",
+        "language": "French"
+    },
+    "pid": "huyg003/2726",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 1<span class=\"sup\">er</span> janvier 1692.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.517\">Vous aurez receu sans doute ma lettre du 16 novembre, puisque Mr. <span class=\"upername\">Meyer</span> m'a mand\u00e8 qu'elle avoit pass\u00e9e par ses mains. J'ay attendu jusqu'icy vostre response, mais songeant que vous attendez peut-estre ce que j'auray \u00e0 dire touchant vostre Escrit, qu'il m'a envoi\u00e8, je ne veux pas laisser une plus longue interruption \u00e0 nostre correspondance dont je tire du plaisir et de l'avantage. Vous scaurez donc touchant cet Escrit que j'ay eu de la peine d'abord \u00e0 l'entendre, estant encore peu accoutum\u00e9 \u00e0 vostre maniere de calcul et ne demeslant pas assez bien les constructions qui resultent de vos solutions. Pourtant y estant retourn\u00e8 avec plus de loisir j'en suis venu \u00e0 bout. Mais qu'ay je trouv\u00e8? J'ay vu qu'en reduisant le Probleme renvers\u00e8 des Tangentes aux quadratures, vostre methode ne me donnoit pas ce que j'en esperois d'avantage, qui estoit de m'en pouvoir servir pour trouver les quadratures. Je scavois fort bien celle de la Courbe que vous expliquez et demonstrez, et comment par l\u00e0 on pouvoit construire la courbe dont la soutangente est <span class=\"i\">yy</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>:<span class=\"i\">ax</span>, mais je croiois que par vostre methode ontrouveroit cette courbe independamment, et par elle la quadrature de l'autre, ce qui\nn'est point. J'ay vu de plus, en essaiant vostre methode sur plusieurs courbes connues, feignant qu'elles ne le fussent point, mais seulement les proprietez de leurs tangentes, que tousjours j'estois reduit \u00e0 des quadratures impossibles, comme de\nl'Hyperbole, du Cercle et autres, au lieu que par la methode de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> l'on trouve l'equation de la ligne cherch\u00e9e sans aucune necessit\u00e9 d'en quadrer d'autres. Vous n'enseignez donc pas \u00e0 discerner si la ligne cherch\u00e9e est geometrique ou non, et s'il faut ces quadratures de l'Hyperbole et autres pour la construire. Par exemple, si la soutangente est <span class=\"figure\"><img alt=\"[huyg003oeuv10fi438.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi438.gif\"/></span>, la construction de la courbe cherch\u00e9e se reduit par vostre methode \u00e0 la quadrature de l'Hyperbole et \u00e0 celle de la courbe <span class=\"figure\"><img alt=\"[huyg003oeuv10fi439.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi439.gif\"/></span>. Et de mesme si la soutangente est <span class=\"figure\"><img alt=\"[huyg003oeuv10fi440.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi440.gif\"/></span>, vous viendrez derechef \u00e0 la quadrature de l'Hyperbole et \u00e0 celle d'une autre courbe, au lieu que Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> n'a besoin d'aucune. On ne tient donc rien par vostre methode, si on ne scait trouver les quadratures quand elles sont possibles, et\nconnoitre quand elles sont impossibles, en quoy je scay par experience que vous avez quelque chose de beau, et cela paroit, dans l'exemple que vous avez mis \u00e0 la fin, o\u00f9 vous quadrez la courbe <span class=\"i\">aaxx</span>+<span class=\"i\">xxyy</span>-<span class=\"i\">aayy</span> \u221e 0. Je l'avois aussi trouv\u00e9e, comme j'ay dit, mais c'avoit est\u00e8 par rencontre, et mesme par cette quadrature que je donnay \u00e0 Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span>, il trouva l'equation de la courbe \u00e0 qui elle convenoit.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.563\">Considerant tout ce que je viens de dire, et voiant de plus, Monsieur, que vous appellez cette methode qui reduit aux quadratures la meilleure des vostres pour ce probleme, il m'est ais\u00e8 de conclure que vous ne m'en avez envoi\u00e8 qu'une petite partie, vous reservant d'y joindre par apres le reste, et qui fait presque le tout. Si je pouvois en faire de mesme en ce qui est de la methode de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span>, je vous imiterois, mais elle est telle que vous decouvrant une partie, ce seroit vous apprendre tout. Resolvez vous donc je vous prie \u00e0 m'envoier cette principale partie, a fin que Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> ne puisse pas me reprocher d'avoir trocqu\u00e9 <span class=\"i\">\u03c7\u03c1\u03cc\u03c3\u03b5\u03b1 \u03c7\u03ac\u03bb\u03f0\u03b5\u03af\u03c9\u03bd</span>, car vous voiez bien apres tout que je ne suis pas seul maitre de la chose.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.447\">En estudiant les exemples que vous donnez de vostre reduction, je me suis rendu vostre maniere de calcul un peu plus familiere qu'elle ne m'estoit, et je la trouve excellente pour representer avec facilit\u00e8 et clart\u00e8 ces <span class=\"i\">summas minimorum</span>, qui servent en beaucoup d'occasions. Mais je ne vois pas encore en considerant vostre equation de la Cycloide, de quel secours elle seroit pour en deduire <span class=\"i\">omnia circa Cycloidem inventa</span>, comme vous dites. Car quand ce ne seroit que pour trouver l'espace compris de cette ligne et sa base, ne faudroit il pas emploier \u00e0 peu pres les mesmes biais dont on s'est servi pour cette dimension. Et s'il faloit trouver le centre de gravit\u00e8 de la demie Cycloide, vostre calcul vous y meneroit il sans ces profondes speculations de Mr. <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> ou <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>? Vos expressions pourroient estre plus courtes, mais pour l'invention je crois qu'il faudroit passer \u00e0 peu pres par les mesmes chemins. Si cela est autrement, vous me ferez plaisir de me detromper, afin que j'aye toute la bonne opinion de vostre <span class=\"i\">calculus differentialis</span> qu'il merite.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.467\">Si vous lisez l'Histoire des ouvrages des Scavants qu'on publie icy de 3 en 3 mois, vous y trouverez quelque chose de moy en matiere de Musique et qui regarde\nun nouveau systeme des Tons. Si Mrs. de Leipsich avoient envie de le mettre dans leurs Acta, j'y pourray joindre quelques autres nouvelles considerations.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.475\">Je vous souhaite la nouvelle ann\u00e9e heureuse et suis etc.</p>\n</div>\n"
+}

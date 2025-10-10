@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-24 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/7111"
+            },
+            {
+                "score": "90%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "90%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "id": "groo001/2036"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/2166"
+            },
+            {
+                "score": "89%",
+                "title": "1637-07-03 (Groot, Hugo de - Witten, Johan)",
+                "id": "groo001/3148"
+            },
+            {
+                "score": "89%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "89%",
+                "title": "1634-08-21 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1949"
+            },
+            {
+                "score": "89%",
+                "title": "1634-08-11 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/1944"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sermonibus",
+            "dies",
+            "quantum",
+            "excellentiae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vossius, Gerardus Johannes (1577-1649)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/7111",
+        "extra": {},
+        "date": "1644-10-24",
+        "language": "Latin"
+    },
+    "pid": "groo001/7111",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.019\">Illustrissime et excellentissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.293\">De reditu Isaaci mei magnopere gaudeo; hodie dies est quartus decimus, quod primum amplecti datum fuit. Ex sermonibus quos interea commutavimus, plurimum cepi voluptatis, nec vel, quantum profecerit, paenitet, vel impensae. Facile etiam video, quantum Excellentiae tuae debeam pro honore quem filio ac familiae meae habuisti. Nec beneficium tantum, cuius et ipse e sermonibus eius fructum percipio, unquam excidet animo cuiusquam nostri.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.210\">Spero me paucos intra dies a iurisconsultissimo Excellentiae tuae fratre accepturum quae ad Veteris Instrumenti codicem annotasti. Nunc magnas ago gratias pro eo, quod tam praeclaro munere augere volueris bibliothecam nostram. Sed ubi licuerit ambrosia eius pascere animum diu noctuque, multis partibus amplius debebo, nec desinam profiteri. Nunc pauculi dies quibus careo totus mihi annus videntur. Scio aliter fore animatos, qui terris hisce succo turgent loliginis, sed oblatrent quantum volent: ubi multi numero mentes et operam coniunxerint, non decuma eruditionis pars exprimetur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.158\">Deus, excellentissime domine, vitam et valetudinem diu conservet terrarum atque\necclesiae bono. Illustrissimae dominae coniugi multam ego, uxor, filii salutem dicimus, pariterque nobilissimae filiae,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.271\">illustrissimae Excellentiae tuae obstrictissimus,\n<br/><span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Ger. Jo. Vossius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Amstelodami, 1644, IX Kalendas Novembris.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"de\" n=\"p7\" r=\"1.085\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> <span class=\"upername\">Gerardus Vossius</span>, XXIII [<span class=\"i\">sic</span>] Octobris 1644.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.257\"><span class=\"i\">In dorso staat in een onbekende hand:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">G.J. Vossius</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.248\"><span class=\"i\">Opschrift in de copie te Oxford, in de <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossii</span> Epist. en in de <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossii</span> Op. Epist.:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>. Lut(etiam) Paris(iorum).</p>\n</div>\n"
+}

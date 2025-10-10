@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f5"
+            },
+            {
+                "score": "81%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2150"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-15 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2139"
+            },
+            {
+                "score": "80%",
+                "title": "1643-06-19 (Descartes, Ren\u00e9 - Vorstius, Adolphus)",
+                "id": "desc004/5384"
+            },
+            {
+                "score": "79%",
+                "title": "1638-03 (Plempius, Vopiscus Fortunatus - Descartes, Ren\u00e9)",
+                "id": "desc004/2148"
+            },
+            {
+                "score": "79%",
+                "title": "1641-11 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5313"
+            },
+            {
+                "score": "78%",
+                "title": "1640-05-24 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4243"
+            },
+            {
+                "score": "77%",
+                "title": "1643-07-05 (Descartes, Ren\u00e9 - Beverwijck, Johan van)",
+                "id": "desc004/6389"
+            },
+            {
+                "score": "76%",
+                "title": "1638-01 (Plempius, Vopiscus Fortunatus - Descartes, Ren\u00e9)",
+                "id": "desc004/2132"
+            },
+            {
+                "score": "75%",
+                "title": "1641-12 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5316"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cor",
+            "arteriis",
+            "motus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f5",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-413-f5",
+                "AT476ter"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f5",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.231\">Non mirum est quod de ranis scribis. Motus enim fit ope\nspirituum, quorum satis magna copia in ventriculis cerebri\nexistens potest efficere ut duret aliquandiu, postquam cor\nexsectum est, et novi etiam e\u00f4 affluunt ex sanguine in\narteriis contento. Si autem caput exsecetur, quantumvis\ncor palpitet, nulli amplius nec ex eo nec ex arteriis in musculos transire possunt, nec proinde ulli motus perseverare,\niis exceptis qui \u00e0 spiritibus in ipsis musculis haerentibus\nperficiuntur, ut apparet in caudis lacertarum abscissis.\nNihilominus cor recte mihi videtur dici <span class=\"i\">primum vivens et\nultimum moriens;</span> neque enim vita in motu musculorum\nconsistit, sed in calore qui est in corde.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.025\">An ranae vivant vel non vivant, corde exsecto, est tant\u00f9m\nquaestio de nomine, quia de re constat: nempe in illis tunc\n<span class=\"pageBreak\"/>\nnon esse amplius nec principium \u00e0 quo calor vitalis ortus\nest, nec illud \u00e0 quo possit conservari; utrumque enim \u00e0 corde\npendet, qoque nomine <span class=\"i\">primum vivens et ultimum moriens</span>\naptissime <dici> mihi videtur.</p>\n</div>\n"
+}

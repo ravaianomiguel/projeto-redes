@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-10-15 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6505"
+            },
+            {
+                "score": "70%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8689"
+            },
+            {
+                "score": "66%",
+                "title": "1649-11-06 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/8693"
+            },
+            {
+                "score": "66%",
+                "title": "1649-05-07/1649-05-14 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8676"
+            },
+            {
+                "score": "66%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "65%",
+                "title": "1649-02-27 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/8659"
+            },
+            {
+                "score": "64%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "64%",
+                "title": "1649-12-25 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8699"
+            },
+            {
+                "score": "61%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "61%",
+                "title": "1647-09-21 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/7605"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "chanut",
+            "octobre",
+            "marge"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/6505",
+        "extra": {
+            "alt_id": [
+                "AM6-321-505",
+                "AT408",
+                "EJB556"
+            ]
+        },
+        "date": "1645-10-15",
+        "language": "French"
+    },
+    "pid": "desc004/6505",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.305\">\u00abM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> fut quatre jours avec M. <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span> dans\nAmsterdam <span class=\"i\">[en marge: Lett. MS. de <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span>],</span> et l'ayant\nlaiss\u00e9 le lundi au soir, 9 du mois d'Octobre, dans le navire\no\u00f9 il s'\u00e9tait embarqu\u00e9 pour la Su\u00e8de, il s'en retourna fort\nsatisfait \u00e0 Egmond <span class=\"i\">[en marge: Lettr. MS. de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Desc.</span> du\n15 Octobre 1645].</span>\u00bb</p>\n</div>\n"
+}

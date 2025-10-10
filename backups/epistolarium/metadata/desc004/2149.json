@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03 (Ciermans, Johannes - Descartes, Ren\u00e9)",
+                "id": "desc004/2149"
+            },
+            {
+                "score": "81%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Ciermans, Johannes)",
+                "id": "desc004/2151"
+            },
+            {
+                "score": "76%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "75%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "73%",
+                "title": "1670-11 (Leibniz, Gottfried Wilhelm - Oldenburg, Henry)",
+                "id": "huyg003/1821"
+            },
+            {
+                "score": "73%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "73%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "72%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fromondus, Libertus)",
+                "id": "desc004/2120"
+            },
+            {
+                "score": "72%",
+                "title": "1637-09-13 (Fromondus, Libertus - Descartes, Ren\u00e9)",
+                "id": "desc004/1117"
+            },
+            {
+                "score": "72%",
+                "title": "1677-12-03 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2110"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "corpusculorum",
+            "corpuscula",
+            "vitro",
+            "globus",
+            "trigono",
+            "color",
+            "fol",
+            "superficiem",
+            "corpusculis",
+            "colores",
+            "radii",
+            "meteor",
+            "oculum",
+            "agitatione",
+            "colorum",
+            "motum",
+            "umbrae",
+            "vitri",
+            "allabuntur",
+            "gyrantia"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Ciermans, Johannes (1602-1648)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "[Leuven (be)]",
+        "recipientLoc": "[Alkmaar (nl)]",
+        "pid": "desc004/2149",
+        "extra": {
+            "alt_id": [
+                "AM2-176-149",
+                "AT116",
+                "EJB157"
+            ]
+        },
+        "date": "1638-03",
+        "language": "Latin"
+    },
+    "pid": "desc004/2149",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.012\">Eruditissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.143\">Traditus est mihi liber Dominationis vestrae a Clariss.\nD. <span class=\"rpername\" title=\"Plempius, Vopiscus Fortunatus (1601-1671)\">Plempio</span> quem totum subsecivis horis evolvi, si pauca\ndemas quae in Methodo continentur; de quo quoniam,\nsicut ex ipso libro, tuique perstudioso D. <span class=\"rpername\" title=\"Plempius, Vopiscus Fortunatus (1601-1671)\">Plempio</span>, intelligo,\nnihil gratius D. vestrae accidere potest, quam diversorum\njudicia percipere, non possum non hisce animi mei sensum\nindicare.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.239\">Me amare, quod primum est, ingenium illud, quod,\nnotis quasi littoribus relictis, Novi Orbis periculum facere\naudeat: proscriptis enim qualitatibus, abstrusissima quaeque,\nper ea quae oculis manibusque subjiciuntur, explicare, quid\naliud est, quam novas terras detegere?</p>\n<p lang=\"la\" n=\"p4\" r=\"1.219\">Perpulchra certe habet quamplurima D. vestra; inter\n<span class=\"pageBreak\"/>\nhaec tamen Geometrica non numero, quae nullius laudis\nindiga, satis D. vestrae nomen, si hoc illis concredat, aeternitati\nconsecratura sunt. Librum haec merebantur singularem;\ninjuria est illis D. vestra, dum haec ad libri calcem relegat.\nMathematica tamen pura, potius quam Geometrica, dici\nmallem, quod non magis Geometricae, quam Arithmeticae,\ncaeterisque omnibus scientiis Mathematicis, communia sint.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.216\">Caetera vero, quae disputationibus magis opinionibusque\nsubjacent, talia sunt, ut nulla non ab inventionis amoenitate commendationem mereantur singularem; in multis\ntamen plus aliquid veritatis desiderari posse puto. Quae\nsingula hic prosequi longioris otii esset. Unum arripiam ex\n<div class=\"figure\"><img alt=\"[AT2-55a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-55a.gif\"/></div>\nTractatu de Iride, qui plus\ncaeteris ingenium redolet.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.401\">Statuit itaque D. vestra,\ntamquam totius istius capitis\nseu Discursus fundamentum,\nvitrum trigonum <span class=\"math\">NMP</span> (fol.\n259 <span class=\"i\">Meteor.</span>), per quod labuntur radii <span class=\"math\">DF</span>, <span class=\"math\">EH</span>, quorum\nhic caeruleus, ille ruber est.\nAssignat autem tanti discriminis rationem, quod isti radii\n(quos ex diversis quasi rotundis corpusculis materiae coelestis\ncomponit) diverso motu seu\ngyratione ad oculum allabantur; atque illud conformiter\nquam maxime suis principiis, quibus sensationem per\nhorum corpusculorum motum, aut inclinationem ad motum,\n<span class=\"pageBreak\"/>\nfieri vult: cum igitur rubri et caerulei diversa sit sensatio,\ndiversum quoque horum corpusculorum motum ibi reperiri\nnecesse est. In hoc itaque merito tota est D. vestra, ut\ncausam hujus tam diversi motus reperiat. Quare assumit\nglobulum 1 2 3 4 (fol. 258 <span class=\"i\">Meteor.</span>), qui ab aliis quatuor\n<div class=\"figure\"><img alt=\"[AT2-56a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-56a.gif\"/></div>\nstipatus, cum illis eadem\nceleritate fertur, quousque\nin aquae superficiem <span class=\"math\">YY</span>\nimpingant. Certum itaque\nest, quod ibidem contendit,\nglobulum medium rotaturum; idque tum ratio evincit, tum etiam experientia\ncommonstrari posset. Ex\nhoc ego duplex desumo\nargumentum; cum enim novam Philosophiam faciat,\nvix nisi a se admissis oppugnari potest. Unum, quod\ncontra naturam luminis vestri faciat, <span class=\"i\">visionem</span> scilicet <span class=\"i\">non\nrecte dici ab horum corpusculorum motu dependere.</span> Alterum,\n<span class=\"i\">non bene hinc inferri diversos in vitro trigono colores.</span></p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p7\" r=\"1.257\">Ad primum quod attinet, si corpusculum unum, eorum\nex quibus D. vestra lumen componit, aliud obvium aut ad\nlatus positum corpusculum impellere, retinere, aut rotare\npossit, et si in horum corpusculorum rotatione color consistat;\ndum ergo per unum eundemque a\u00ebrem a diversis partibus\n<div class=\"figure\"><img alt=\"[AT2-59a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-59a.gif\"/></div>\nad diversos oculos\nallabuntur diversorum colorum radii, qui sese in\nmedio decussent,\nnecessario mutuum in motu suo\nimpedimentum\nsortientur. Corpuscula enim <span class=\"math\">A</span>, quae\nse gyrantia ad oculum <span class=\"math\">B</span> veniunt\n(suppono autem <span class=\"math\">A</span>\nesse radios coloris\nrubri), impingent in alia <span class=\"math\">D</span> (quae etiam suppono esse\nradios alterius coloris), quando haec corpuscula tendent\nad oculum constitutum in <span class=\"math\">E</span>, seseque ambo reperient in\n<span class=\"pageBreak\"/>\npuncto <span class=\"math\">F</span>; ideoque oculi <span class=\"math\">E</span> et <span class=\"math\">B</span>, quoniam hos globulos suo\nin motu perturbatos excipiunt, alios colores etiam percipient,\nquam si solum color unus hoc in aere ab oculo uno videndus\nfuisset; quod manifestissime experientiae repugnat, nec\na D. vestra dici puto. Dicet itaque, quod mihi intelligere\nvisus sum, dum vas uvis plenum proponit (fol. 6 <span class=\"i\">Diopt.</span>),\nhaec corpuscula ultro citroque sine offensa commeare\nquod illis, cum quasi materiae coelestis sint, concedere\ninsolens non est. Sed tum ex horum corpusculorum mutua\ncollisione in vitro trigono colores mutari nequaquam contendere potest, quandoquidem unum alteri injurium esse\nnequeat, atque hisce argumentum concludo primum.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.250\">Quoniam tamen luminis vestri naturam tangere incepi,\n<span class=\"pageBreak\"/>\nhabeo quod circa hoc inquiram. Quomodo corpuscula haec\na Sole, astrisque, nec non aliis corporibus lucidis proseminentur? an quodam ipsorum corpusculorum profluvio,\nqualis sudor in animalibus esse solet? Deinde quis hujus tandem profluvii fons? Vereor enim ut omnes hic qualitates aut\nformas, a quibus D. vestra tantopere abhorrere videtur,\nprorsus effugere possit. Quomodo, post tot annorum spatia,\nSolis corpus tot a se emissis corpusculis non extenuatur?\nan forte, ut Philosophorum antiquorum aliqui fabulantur,\nterrae vaporibus reficitur? Deinde, quomodo, quanam innata\nvi, per tanta itineris spatia, haec corpuscula, sub certa\nquadam gyrationis specie, ab ipso summo coelo ad nos\nusque rapiuntur? Ut corpuscula, quae a sinistro humero\nOrionis, qui subrufus apparet, gyrantia, certa ratione ad\nnos penetrant (praecipue in sententia <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Copernici</span>, et, ut credo,\nvestra) per tanta aetheris intervalla; quae, si motus seu\ngyrationis, quam ab ipsa Stella acceperunt, tam tenacia sint,\nnon est quod vereamur ne illam ad vitrum aut aquae superficiem immutent.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p9\" r=\"1.177\">Ad alterum argumentum venio, et ostendere conabor\nnihil sphaerulis in aquam impingentibus confici.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.285\">Faciamus enim globulos qui lumen repraesentent a Sole\nproficiscentes <span class=\"math\">A</span>, <span class=\"math\">B</span>, <span class=\"math\">C</span> etc., qui secundum lineam <span class=\"math\">MO</span>\nferantur; hi pari omnes procedent passu, quousque eorum\nprimus <span class=\"math\">A</span> ultimam vitri superficiem <span class=\"math\">NP</span> praetervectus,\nliberiorem quasi campum nactus, celerius rapietur in <span class=\"math\">F</span>;\ncui cum adjunctus globus <span class=\"math\">B</span>, adhuc vitro implicitus, latere\n<div class=\"figure\"><img alt=\"[AT2-59b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-59b.gif\"/></div>\nsuo 3 resistat, vertetur globus <span class=\"math\">A</span> in gyrum ordine partium\n1 2 3 4. Nec hoc tantum, sed etiam ad motum impellet\nvicinum globum <span class=\"math\">B</span>, secundum ordinem partium 3 4 1 2,\nut rotari incipiat. Si hunc jam globum <span class=\"math\">B</span> vitrum etiam\ntransgressum fingamus, ita ut infima vitri superficies consis<span class=\"pageBreak\"/>tat in <span class=\"math\">OR</span>, similiter globus <span class=\"math\">B</span>, a globo <span class=\"math\">C</span> impeditus, tantummodo (jam enim sese a vitro expedivisse supponitur) in\norbem vertetur, majori tamen celeritate quam globus <span class=\"math\">A</span>,\ncum globus <span class=\"math\">B</span> insuper ad eamdem gyrationem jam ante a\nglobo <span class=\"math\">A</span> incitatus fuerit. Atque hoc modo globus <span class=\"math\">C</span>, a\nvitro liber, rotationem, eamque adhuc celeriorem, obtinebit.\nIdeoque habeo hic radios <span class=\"math\">DF</span>, <span class=\"math\">SG</span>, <span class=\"math\">TV</span>, <span class=\"math\">EH</span>, qui diversa\nomnes gyratione ad oculum aut parietem <span class=\"math\">HF</span> allabuntur.\nHuncque discursum me ex mente vestrae D. instituere\nputo; illa enim, quae globulis ad aquae superficiem allapsis\n(fol. 258 <span class=\"i\">Meteor.</span>) contingere dixerat, non enucleate vitro\ntrigono applicat; quomodo vero concinnius applicare posset\nnon video, etiamsi radius <span class=\"math\">EH</span> ruber appareret, aut si color\ncaeruleus, qui ibidem apparet, crebriori horum corpusculorum agitatione fieri dicatur; ex hoc enim solo experimento,\nquod a vitro trigono habet, videtur D. vestra definire colorem rubrum in frequentiori agitatione consistere, cum hoc\npotius caeruleo colori tribuendum videatur, majorque quies\n<span class=\"pageBreak\"/>\ncorpusculis quae colorem rubrum efficiunt; atque hic perpulchre explicatur, cur radio <span class=\"math\">EH</span> aliquis rubeus color adhaereat,\nquod circa umbrae confinia corpuscula aliqua a celeriori illa\nagitatione impediantur.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.233\">Verum, hoc adhuc posito, non satis ostenditur, horum ad\ncolorum generationem, necessitas umbrae; haec enim mutua\ncolorum allisio, diversaque agitatio, nequaquam ab umbra\ndescendet. Nec capio quid umbra conferre possit hac in\nsententia, quacumque tandem ratione horum globorum\nmotus per extremam vitri superficiem alterari dicatur.\nNon secus enim procul ab umbra, quam circa illam, radii per\nrefractionem alterantur. Deinde, ut demus aliquid, nempe,\numbrae limites circa, motum corpusculorum perturbari, cur\nad omnes refractiones, umbris terminatas, hos colores\nnon habemus? Sed haec sufficere arbitror; praecipue cum D.\nvestra non minus ea quae a me allata sunt, quam quae\nadferri possint, in considerationem advocatura sit. Hisce\n<span class=\"pageBreak\"/>\nitaque vale, novisque in dies ingenii tui monumentis mundum\nillustra, meque ac scientiae amatores oblecta.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.041\">Dominationis vestrae studiis devotus.</p>\n</div>\n"
+}

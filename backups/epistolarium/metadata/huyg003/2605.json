@@ -1,0 +1,100 @@
+{
+    "keywords": {
+        "words": [
+            "corps",
+            "pendule",
+            "compos\u00e9",
+            "mouvement",
+            "quantit\u00e9",
+            "vitesse",
+            "exc\u00e8s",
+            "fixe",
+            "simple",
+            "verge",
+            "vitesses",
+            "restant",
+            "isochrone",
+            "adb",
+            "poids",
+            "inflexible",
+            "\u00e9gaux",
+            "bernoulli",
+            "dacb",
+            "distrib\u00fce"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2605"
+            },
+            {
+                "score": "93%",
+                "title": "1690-04-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2581"
+            },
+            {
+                "score": "91%",
+                "title": "1690-07-06 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2598"
+            },
+            {
+                "score": "88%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "87%",
+                "title": "1690-08 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2604"
+            },
+            {
+                "score": "84%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "81%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            },
+            {
+                "score": "79%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "77%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "77%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "77%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6468"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-07-19",
+        "extraFields": [],
+        "appendixOf": "huyg003/2604",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2605",
+        "language": "French"
+    },
+    "pid": "huyg003/2605",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.349\">Lettre de Mr. le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span> \u00e0 Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>, dans laquelle il pretend demonstrer la regle de cet Auteur touchant le centre d'Oscillation du pendule compos\u00e9, par sa cause physique, & r\u00e9pondre en m\u00eame temps \u00e0 Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.518\">Il y a quelques ann\u00e9es, Monsieur, que j'ay leu avec admiration vostre s\u00e7avant Trait\u00e9 des centres d'Oscillations, & que j'ay est\u00e9 pleinement convaincu de la verit\u00e9 de vos demonstrations. Cependant les Journaux de Leipsic m'estant tombez depuis peu entre les mains, j'ay trouv\u00e9 dans celuy du mois de Juillet de l'ann\u00e9e 1686. le recit du differend que vous avez eu sur ce sujet avec Mr. l'Abb\u00e9 <span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Catelan</span>, rapport\u00e9 par Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> qui decide en vostre faveur, comme doivent faire assur\u00e9ment tous ceux qui pretendent tenir quelque rang parmi les Geometres. Mais j'ay est\u00e9 fort surpris de voir que la fin de son raisonnement se trouve contraire\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill80.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill80.gif\"/></div>\n\u00e0 vos demonstrations. Ce qui m'a donn\u00e9 lieu de l'examiner avec soin; & j'ay reconnu qu'il se sert d'un principe tr\u00e8s-veritable, quoy qu'il se trompe dans l'application qu'il en fait. Car ce principe conduit, comme je vais montrer, \u00e0 la m\u00eame verit\u00e9 que vous avez prouv\u00e9e dans vostre proposition V.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.342\">Soit la verge DAB inflexible, & sans pesanteur, mobile autour du point fixe D, dans laquelle soient enfilez les deux poids \u00e9gaux A & B, & soit la distance BD au point fixe, quadruple de AD, l'on demande la longueur DG du pendule simple\nisochrone, c'est-\u00e0-dire qui se meuve avec la m\u00eame vitesse que le pendule compos\u00e9.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.444\">Pour resoudre ce probleme, je considere les vitesses avec lesquelles les corps A & B commencent \u00e0 descendre dans le premier instant de leur ch\u00fbte, ou si l'on aime mieux, les espaces qu'ils parcourent 'dans un m\u00eame temps, quelque petit qu'on le prenne: & c'est dans ce sens que je mets 1 pour la vitesse avec laquelle tout corps pesant grand ou petit commence \u00e0 descendre sur des plans \u00e9galement inclinez. Car, comme l'on s\u00e7ait assez, cette vitesse est \u00e9gale dans tous les corps. Je con\u00e7ois aussi, que la quantit\u00e9 de mouvement d'un corps au commencement de sa descente, naist de sa masse multipli\u00e9e par cette premiere vitesse. Cecy suppos\u00e9, il est constant que le corps A tend \u00e0 descendre avec la m\u00eame vitesse que le corps B, & que ne le pouvant, parce qu'il est attach\u00e9 en A, dont la vitesse n'est que la quatri\u00e8me partie de celle de B, il doit haster le mouvement du corps B dans le pendule compos\u00e9; & toute la difficult\u00e9 consiste \u00e0 determiner au juste de combien ce mouvement doit estre augment\u00e9: & c'est ce que je fais en cette forte.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.405\">Soit <span class=\"i\">x</span> la quantit\u00e9 de mouvement du corps A dans le pendule compos\u00e9, l'exc\u00e8s restant de sa quantit\u00e9 de mouvement sera donc A - <span class=\"i\">x</span>, qui estant appliqu\u00e9 en A, fait effort sur le point fixe D, & sur le corps B, que l'on doit envisager comme estant immobile \u00e0 son \u00e9gard (puis qu'il est evident que le corps B doit estre cens\u00e9 sans mouvement par rapport \u00e0 cet exc\u00e8s) & par consequent la verge BD doit estre regard\u00e9e comme un levier appuy\u00e9 par les deux bouts en B & D. L'on aura donc BD, 4 est \u00e0 AD, 1 comme A - <span class=\"i\">x</span> est \u00e0 \u00bc A - \u00bc <span class=\"i\">x</span> portion de l'exc\u00e8s de la quantit\u00e9 de mouvement du corps A qui se distrib\u00fce en B: de sorte que la quantit\u00e9 de mouvement du corps B dans le pendule compos\u00e9, sera B + \u00bc A - \u00bc <span class=\"i\">x</span> c'est-\u00e0-dire 5/4 A - \u00bc <span class=\"i\">x</span>. Or \u00e0 cause de la verge inflexible DB, la vitesse du corps B dans le pendule compos\u00e9 doit necessairement estre quadruple de celle du corps A, & par consequent aussi sa quantit\u00e9 de mouvement, puis que ces corps sont \u00e9gaux: d'o\u00f9 il suit qu'il y aura \u00e9galit\u00e9 entre 4 <span class=\"i\">x</span>, & \u2158 A - \u00bc <span class=\"i\">x</span>, d'o\u00f9 l'on tire une valeur <span class=\"i\">x</span> = 5/17 A, qui exprime la quantit\u00e9 de mouvement du corps A dans le pendule compos\u00e9. Maintenant si l'on fait comme 5/17 vitesse du corps A dans le pendule compos\u00e9 est \u00e0 1 vitesse de tous les corps pesants au bout des pendules simples: de m\u00eame DA, 1 est \u00e0 DG, 17/5, ce sera la longueur du pendule simple isochrone; car les espaces estant entre eux comme les vitesses, le temps doit estre \u00e9gal.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.378\">Si l'on ajo\u00fbte au pendule compos\u00e9 DAB le nouveau poids C \u00e9gal \u00e0 chacun des poids A & B, en sorte que DC soit double de DA, l'on doit considerer les poids A & B comme estant attachez en G leur centre d'oscillation, au bout du pendule simple DG: & alors mettant <span class=\"i\">x</span> pour la quantit\u00e9 de mouvement du corps C dans le pendule compos\u00e9 DCG, l'on aura C - <span class=\"i\">x</span> pour l'exc\u00e8s restant de la quantit\u00e9 de mouvement du corps C, qui estant appliqu\u00e9 en C, fait effort sur le point fixe D, & sur le point G, que je regarde\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill81.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill81.gif\"/></div>\ncomme estant sixe \u00e0 son \u00e9gard. L'on aura donc DG, 17/5 est \u00e0 DC, 2 comme C - <span class=\"i\">x</span> est \u00e0 10C - 10 <span class=\"i\">x</span> / 17 portion de cet exc\u00e8s qui se distrib\u00fce en G: d'ou il suit que la quantit\u00e9 de mouvement des corps A & B dans le pendule compos\u00e9 DACB, sera 5/17 A + 20/17B + 10C - 10<span class=\"i\">x</span> / 17 c'est-a-dire 35C - 10<span class=\"i\">x</span> / 17. Or \u00e0 cause de la verge inflexible DB, la vitesse du corps A dans le pendule compos\u00e9 sera necessairement la moiti\u00e9 de celle du corps C, & celle du corps B sera double de celle du corps C; & de m\u00eame aussi leurs quantitez de mouvement, ces trois corps estant egaux. Il y aura donc egalit\u00e9 entre 2 <span class=\"i\">x</span> + \u00bd <span class=\"i\">x</span>, & 35C - 10<span class=\"i\">x</span> / 17, d'o\u00f9 l'on tire une valeur <span class=\"i\">x</span> = \u2154 C, qui exprime la quantit\u00e9 de mouvement du corps C dans le pendule compos\u00e9 DACB. Maintenant si l'on fait comme \u2154 vitesse du corps C dans le pendule compos\u00e9, est \u00e0 1. vitesse de tout corps pesant au bout d'un pendule simple de m\u00eame DC, 2 est \u00e0 DE, 3, ce sera la longueur du pendule simple isochrone. Si les poids A, B, C, \u00e9toient in\u00e9gaux, l'on trouveroit to\u00fbjours, en suivant ce raisonnement, le centre d'Oscillation, de sorte que cette methode est generale, quelque soit le nombre des poids, & quelque in\u00e9galit\u00e9 qu'ils ayent entre eux. Il faut maintenant faire voir qu'elle sert aussi, lors que les poids se trouvent de part & d'autre du point fixe.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.404\">Soit le pendule compos\u00e9 ADB mobile autour du point fixe D, & charg\u00e9 des deux poids \u00e9gaux A & B, & soit DB quadruple de DA, il est visible que le corps A doit retarder le mouvement du corps B dans le pendule compos\u00e9; & pour trouver precis\u00e9ment de combien, je nomme <span class=\"i\">x</span> la quantit\u00e9 de mouvement du corps B dans le pendule compos\u00e9 ADB: & par consequent l'exc\u00e8s restant de sa quantit\u00e9 de mouvement sera B - <span class=\"i\">x</span>. Or \u00e0 cause de la verge AB, la vitesse du corps A doit necessairement estre la quatri\u00e9me partie de celle du corps B. Donc sa quantit\u00e9 de mouvement dans le pendule compos\u00e9 sera \u00bc <span class=\"i\">x</span> (car les corps A & B estant \u00e9gaux, les quantitez de mouvemens sont proportion\u00e9es aux vitesses).</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.362\">Or cette quantit\u00e9 de mouvement ne peut avoir est\u00e9 produite que par l'exc\u00e8s restant de celle du corps B. Il est donc evident que cet exc\u00e8s B - <span class=\"i\">x</span> doit vaincre la quantit\u00e9 de mouvement du corps A vers le bas, & luy en imprimer de plus \u00bc <span class=\"i\">x</span> vers le haut; c'est-\u00e0-dire qu'il doit agir sur le corps A, comme si la force A + \u00bc <span class=\"i\">x</span> estant appliqu\u00e9e immediatement en A, le poussoit vers le haut. Mais la force B - <span class=\"i\">x</span>, \u00e0 cause\ndu point fixe D, agit sur le corps A, comme si la force 4 B - 4<span class=\"i\">x</span> \u00e9tant appliqu\u00e9e immediatement en A, poussoit ce corps vers le haut. Il y aura donc \u00e9galit\u00e9 entre 4B - 4<span class=\"i\">x</span>, & A + \u00bc<span class=\"i\">x</span>: d'o\u00f9 l'on tire une valeur <span class=\"i\">x</span> = 12/17B, qui exprime au juste la quantit\u00e9 de mouvement du corps B dans le pendule compos\u00e9 ADB. Maintenant si l'on fait comme 12/17 vitesse du corps B dans le pendule compos\u00e9 est \u00e0 1 vitesse de tout corps pesant au bout d'un pendule simple: de m\u00eame DB, 4 est \u00e0 DG, 17/3 ce sera la longueur du pendule simple isochrone.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.507\">Il est ais\u00e9 de conclurre de tout cecy, que le principe de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> est veritable, & qu'il se trompe dans la conclusion qu'il en tire: parce qu'il considere les vitesses acquises des corps A & B, au lieu de considerer, comme nous avons fait, leurs vitesses commen\u00e7antes, & de plus leurs quantitez de mouvemens. Car sans cela, on ne pourroit point appliquer ce principe, qui n'est autre que celuy du levier, lors que les corps sont in\u00e9gaux. De sorte que je croy avoir pleinement satisfait \u00e0 sa demande, <span class=\"i\">Rogantur hac occasione eruditi</span>, &c.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.660\">Vous voyez, Monsieur, comme differentes routes conduisent \u00e0 la connoissance de la m\u00eame verit\u00e9. Ce n'est pas que je veuille comparer celle-cy \u00e0 la vostre, qui est incomparablement plus s\u00e7avante & plus geometrique. Si vous jugez cependant qu'il ne soit pas inutile de faire voir, que les raisons physiques que j'apporte icy s'accordent parfaitement avec vos demonstrations, & qu'elles soient propres \u00e0 lever le doute de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, je consens que vous rendiez publique cette Lettre, & je vous prie de vouloir y ajo\u00fbter vos remarques, vous protestant que je n'appelleray point du jugement que vous porterez, qui ne peut estre que tr\u00e8s-\u00e9clair\u00e9 & tr\u00e8s-\u00e9quitable. Je suis tr\u00e8s-parfaitement, &c.</p>\n</div>\n"
+}

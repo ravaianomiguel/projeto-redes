@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-10 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1455"
+            },
+            {
+                "score": "52%",
+                "title": "1663-10-26 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1158"
+            },
+            {
+                "score": "50%",
+                "title": "1659-01-16 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0565"
+            },
+            {
+                "score": "49%",
+                "title": "1665-09-04 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1454"
+            },
+            {
+                "score": "48%",
+                "title": "1659-01-31 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0575"
+            },
+            {
+                "score": "47%",
+                "title": "1660-01-30 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0716"
+            },
+            {
+                "score": "44%",
+                "title": "1667-04-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/1586"
+            },
+            {
+                "score": "44%",
+                "title": "1670-05 (Huygens, Lodewijk - Huygens, Constantijn)",
+                "id": "huyg003/1806"
+            },
+            {
+                "score": "44%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "44%",
+                "title": "1658-12-13 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0554"
+            },
+            {
+                "score": "44%",
+                "title": "1664-07-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1243"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Habert de Montmort, Henri Louis (1600-1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1455",
+        "language": "French"
+    },
+    "pid": "huyg003/1455",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">10 Septembre.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.085\">le prix de son horologe marin 270 livres d'Hollande.</p>\n</div>\n"
+}

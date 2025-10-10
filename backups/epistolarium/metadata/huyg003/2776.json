@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "prion",
+            "milord",
+            "dame",
+            "parle",
+            "nom",
+            "homme"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-12-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2776"
+            },
+            {
+                "score": "78%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "78%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "78%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            },
+            {
+                "score": "78%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "77%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "77%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "76%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-12-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2776",
+        "language": "French"
+    },
+    "pid": "huyg003/2776",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Whitehall 2 Dec. 1692.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.446\">J'ay fait voir au Roy les lettres qui vous ont est\u00e9 address\u00e9es par le S.<span class=\"sup\">r</span> <span class=\"upername\">Prion</span> Secretaire de milord <span class=\"upername\">Dursley</span> et en mesme temps je luy ay monstr\u00e9 ce que vous me mandez la dessus, mais nous n'y avons rien p\u00fb connoitre ny l'un ny l'autre. Le Roy me dit de parler au dit milord ce que faute de temps je n'ay pas fait encore. Cependant resvant sur cette affaire, et cependant voyant clairement que cette\nbonne dame <span class=\"upername\">d'Alen\u00e7on</span> n'a pas eu dessein d'escrire a moy en escrivant cette lettre, car elle parle comme a une personne avec qui elle avoit correspondence, il m'est venu dans la pens\u00e9e, qu'il y a icy, ou du moins y a eu un petit Ecossois louche, qui se mesloit d'intrigues et fit il y a environ 18. mois un voyage en France soubs pretexte d'y accompagner une dame de ce Pays icy. Il se pourroit bien que ce seroit la l'homme dont <span class=\"upername\">Prion</span> dit que le nom estoit dans la superscription de la lettre qu'il a ouverte par megarde \u00e0 ce qu'il dit, car s'appellant <span class=\"upername\">Higgins</span> il affectoit de se faire appeller <span class=\"upername\">Huijgens</span> et auroit fort souhaitt\u00e9 que j'eusse voulu le faire passer comme ayant nostre nom. Mais je me mocquois toujours de luy. Voyez un peu si vostre Mr. <span class=\"upername\">Prion</span> ne peut pas vous donner un peu plus d'eclair\u00e7issement touchant ce petit homme, et s'il ne l'a pas jamais veu, et en cas que non, comment c'est luy qui a soin d'adresser ses lettres.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.350\">Je suis bien marry de ce que nous ayons tant de peine a trouver un Precepteur pour Tien et je crains qu'estant si long temps sui juris il n'abuse de cette libert\u00e9. Je vous prie d'assister ma femme pour en deterrer un quelque part. Tout le monde parle de la debauche qui regne entre ces escoliers a Leyde.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.265\">Pour mon Frere <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zeelhem</span>.</p>\n</div>\n"
+}

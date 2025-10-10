@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "horologiorum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-24 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1333"
+            },
+            {
+                "score": "78%",
+                "title": "1674-02-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1987"
+            },
+            {
+                "score": "78%",
+                "title": "1659-10-17 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0676"
+            },
+            {
+                "score": "77%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "77%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "76%",
+                "title": "1659-06-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0622"
+            },
+            {
+                "score": "76%",
+                "title": "1659-09-22 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0669"
+            },
+            {
+                "score": "76%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "76%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "76%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1333",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1333",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">24 Febrier 1665.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.131\">Observationes Leida expecto, non habeo alias quae dignae sint Principi <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo</span>. lateris dolor. quid de transitu et loco cometae invenerim idemque a <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wrennio</span> sic inveniri. Edo praecepta nautis de usu horologiorum, qui jam experimento conprobatus. mittam exemplar si linguam nostram intelligit. de sympathia mirabili horologiorum meorum recens detecta.</p>\n</div>\n"
+}

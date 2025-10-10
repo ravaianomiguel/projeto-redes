@@ -1,0 +1,91 @@
+{
+    "keywords": {
+        "words": [
+            "compas",
+            "iambes",
+            "objet",
+            "tuyau",
+            "pinnules",
+            "ais",
+            "observateur",
+            "branche",
+            "coule",
+            "pos\u00e9",
+            "correspondant",
+            "travers",
+            "miroir",
+            "tourner",
+            "machine",
+            "pieds"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-07-08 (Perrault, Claude - Huygens, Christiaan)",
+                "id": "huyg003/2348"
+            },
+            {
+                "score": "62%",
+                "title": "1659-03-05 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0593"
+            },
+            {
+                "score": "62%",
+                "title": "1678-08-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2133"
+            },
+            {
+                "score": "60%",
+                "title": "1664-11-04 (Hooke, Robert - Moray, Robert)",
+                "id": "huyg003/1271"
+            },
+            {
+                "score": "60%",
+                "title": "1683-03-25 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2292"
+            },
+            {
+                "score": "60%",
+                "title": "? (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2136"
+            },
+            {
+                "score": "59%",
+                "title": "1672-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1863"
+            },
+            {
+                "score": "59%",
+                "title": "1672 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1872"
+            },
+            {
+                "score": "59%",
+                "title": "1680-01 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2212"
+            },
+            {
+                "score": "59%",
+                "title": "1673-09-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1971"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-07-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/2347",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Perrault, Claude (1613-1688)",
+        "pid": "huyg003/2348",
+        "language": "French"
+    },
+    "pid": "huyg003/2348",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.073\">Machine de Mr. <span class=\"upername\">Boffat</span>.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.445\">On suppose vn verre objectif de 200 pieds par exemple au bout du tuyau AB. qui a enuiron six pieds de long. Ce tuyau est pos\u00e9 sur deux appuis CD sur les quels il se peut tourner lorsque le correspondant E de l'observateur F adresse vers l'objet G les pinnules HI. attach\u00e9es \u00e0 la jambe <span class=\"i\">h i</span> de la machine HIKLMN. que l'auteur apele compas Catoptrique, l'autre iambe estant inser\u00e9e dans le tuyau AB. dans lequel elle ne peut tourner parce quelle est quarr\u00e9e et qu'elle coule dans un canal quarr\u00e9.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.579\">Le Miroir K est pos\u00e9 sur un ais perc\u00e9 de deux mortaises dans lesquelles les deux iambes du compas sont pass\u00e9es et affermies par les ressorts LM. Cet ais a une branche KN, qui luy est fermement attach\u00e9e \u00e0 angles droits et cette branche passe et coule au travers de la charniere par laquelle les deux iambes du compas sont assembl\u00e9es. Il faut supposer que le correspondant ne peut voir l'objet au\ntravers des pinnules que le Miroir ne soit dispos\u00e9 comme il faut pour renvoyer l'image de l'objet dans le tuyau F et \u00e0 l'oeil de l'observateur.</p>\n</div>\n"
+}

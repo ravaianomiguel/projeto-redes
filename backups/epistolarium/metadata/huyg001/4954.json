@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-06-01 (Hamilton, Archibald - Huygens, Constantijn)",
+                "id": "huyg001/4954"
+            },
+            {
+                "score": "62%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "62%",
+                "title": "1681-05-23 (Huygens, Constantijn - Francius, Petrus)",
+                "id": "huyg001/7176"
+            },
+            {
+                "score": "61%",
+                "title": "1668-01-03 (Huygens, Constantijn - Claude, Jean)",
+                "id": "huyg001/6638"
+            },
+            {
+                "score": "61%",
+                "title": "1624-03-27 (Edmond, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/0224"
+            },
+            {
+                "score": "61%",
+                "title": "1642-12-18 (Bijler, Agnes van - Huygens, Constantijn)",
+                "id": "huyg001/3202"
+            },
+            {
+                "score": "59%",
+                "title": "1627-06-25 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0356"
+            },
+            {
+                "score": "58%",
+                "title": "1656-11 (Huygens, Constantijn - Henschen, Godofredus)",
+                "id": "huyg001/5516"
+            },
+            {
+                "score": "58%",
+                "title": "1641-11-12 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2907"
+            },
+            {
+                "score": "58%",
+                "title": "1639-01-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/2026"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "geschenk"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hamilton, Archibald (1580-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4954",
+        "extra": {},
+        "date": "1649-06-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4954",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.169\">Ik stel het zeer op prijs, dat ik u in uw huis heb gesproken en een geschenk van u heb <span class=\"corr\">ontvangen</span>.\nDat geschenk, een bundel gedichten, heb ik met groot genoegen gelezen en ik bewonder het zeer.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Cal. Jun. 1649.</p>\n</div>\n</div>\n"
+}

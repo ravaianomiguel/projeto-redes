@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657~ (Fr\u00e9nicle de Bessy, Bernard - Mylon, Claude)",
+                "id": "huyg003/0384"
+            },
+            {
+                "score": "98%",
+                "title": "1656 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0283"
+            },
+            {
+                "score": "81%",
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "desc004/3189"
+            },
+            {
+                "score": "78%",
+                "title": "1657~ (Fermat, Pierre de - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0372"
+            },
+            {
+                "score": "75%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "74%",
+                "title": "1657~ (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0383"
+            },
+            {
+                "score": "71%",
+                "title": "1658-06 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0578"
+            },
+            {
+                "score": "71%",
+                "title": "1638-05-24 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2158"
+            },
+            {
+                "score": "71%",
+                "title": "1633-12 (Descartes, Ren\u00e9 - Stampioen, Jan Janszn.)",
+                "id": "desc004/1060"
+            },
+            {
+                "score": "70%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nombre",
+            "somme",
+            "nombres",
+            "analogie",
+            "produit",
+            "double",
+            "parties",
+            "multiplie",
+            "triple"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0382",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fr\u00e9nicle de Bessy, Bernard (1605-1675)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0384",
+        "extra": {},
+        "date": "1657~",
+        "language": "French"
+    },
+    "pid": "huyg003/0384",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.683\">Des nombres Amiables par Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Defrenicle</span>.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.508\">On a donn\u00e8 le nom d'Amiable a certains nombres dont le 1<span class=\"sup\">er</span>. est la somme des parties du 2<span class=\"sup\">ond</span>. Et le 2<span class=\"sup\">ond</span> est la somme des parties du premier. Ainsi 284. est la somme des parties de 220. et 220 est la somme des parties de 284. Voicy comme on trouue ces nombres.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.396\">Il faut choisir vn nombre de l'Analogie de 2. [tels que sont 2. 4. 8. 16. 32. &caet.] dont le triple moins 1. soit nombre premier, le double plus 1 de celuy cy soit aussi nombre premier, et le produit de ces deux, plus leur somme soit encor nombre premier.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.332\">Si on multiplie ce dernier par le double du nombre de l'Analogie de 2. on aura vn des Cherchez; et le produit des deux moindres nombres premiers multipli\u00e8 par le mesme nombre de l'Analogie de 2. donne l'autre nombre.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.378\">Je prens par Exemple 8. son triple + 1. est 23. Le double + 1. de 23 est 47. Le produit de 23. par 47. est 1081. auquel joignant 70. qui est la somme de 23. et 47. on aura 1151. qui est encor nombre premier.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.394\">Si on multiplie 1151. par 16. double de 8. on aura 18416. qui est vn des nombres. L'autre se fait multipliant le produit susdit 1081. par le mesme 16. et on aura 17296.</p>\n<p lang=\"it\" n=\"p7\" r=\"1.074\">Si on prend 2. on aura 284. 220.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.011\">De 8. on aura 18416. 17296.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.011\">de 64. on aura 9437056. 9363584.</p>\n</div>\n"
+}

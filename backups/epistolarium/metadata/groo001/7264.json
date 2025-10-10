@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-01-21 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/7264"
+            },
+            {
+                "score": "88%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "88%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "87%",
+                "title": "1638-09-23 (Groot, Hugo de - Junius, Franciscus)",
+                "id": "groo001/3772"
+            },
+            {
+                "score": "87%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "87%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "87%",
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6375"
+            },
+            {
+                "score": "87%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "87%",
+                "title": "1622-06-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0761"
+            },
+            {
+                "score": "87%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reverendae",
+            "testamentum",
+            "vetus",
+            "quantum",
+            "vitae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/7264",
+        "extra": {},
+        "date": "1645-01-21",
+        "language": "Latin"
+    },
+    "pid": "groo001/7264",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.464\">Virorum praestantissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.344\">Non possum eloqui quantum me delectarit epistola reverendae Dominationis vestrae et quidem tam longa ab homine [tam] occupato. Constat nunc mihi ratio laboris mei ad Vetus Testamentum, cum lectorem habui dominum <span class=\"upername\">Vossium</span>; satis in eo uno est mercedis. Non ita sum Socraticus, ut dicere velim in eo opere nihil esse utile, non tamen tantum quantum velim. Et ne eius rei culpam omnem in me suscipiam, sciendum est nec tempora mihi fuisse libera, nec ad manum libros quos vellem. Tamen puto me fecisse rectius, quod eam sumserim operam quam si ea abstinuissem. Non dubito quin futuri sint obtrectatores, tum ex illis qui omnia improbant quae non didicere, tum ex illis etiam qui honorificum sibi putant fore et in quaestu habent <span class=\"upername\">Grotium</span> laedere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.329\">Vestra de passione et resurrectione Servatoris nostri velim videre quamprimum. Quodsi per ista quaedam nostrae sententiae firmabuntur, in eo non gaudium mihi erit, sed plane triumphus. Poetica iam multis hic promisi et pridem pro illis ex sponsu teneor. Rogo igitur reverendam Claritatem vestram ut fidem meam liberet. Incipiunt iam edi nostra ad Acta et Epistolas apostolicas et Apocalypsin. Urgebo operas quantum potero. Ubi Anthologia nostra\nprodierit, si volet <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavius</span> nostra ad Vetus Testamentum et ad Evangelia recudere, habebit accessionem non tantum ex versione Latina Graecorum et Hebraicorum, sed et ex aliis rebus quibusdam. Viro sane eximio <span class=\"upername\">Francisco Junio</span> multum debeo ob opera eius, multo plus ob vitae exemplum, quod mihi perpetuo ob oculos versatur. De glossematis et barbaris vocibus commentationem omnino et adolescentioribus\net provectioribus utilem futuram iudico, nec indignum sane quicquid posteros iuvare potest.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.051\">Deus, qui eo magis nobis obtestandus est quo propius ad vitae huius calcem accedimus, det reverendae Praestantiae vestrae uxorique Juniae mitem ac valentem senectam et liberos conspicere florentes utriusque stirpis virtutibus,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.053\">reverendae Praestantiae vestrae observantissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 21 Ianuarii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerardo Joanni Vossio</span>.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.301\"><span class=\"i\">Bovenaan de copie te Rotterdam:</span> D. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerrardo Johanni Vossio</span>.</p>\n</div>\n"
+}

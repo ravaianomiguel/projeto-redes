@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "ben\u00e8",
+            "omne",
+            "jure",
+            "feliciter",
+            "amicitiae",
+            "liceat",
+            "qu\u00e0m"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-27 (Lubienietzki, Stanislas - Heinsius, Nicolaas)",
+                "id": "huyg003/1487"
+            },
+            {
+                "score": "88%",
+                "title": "1627-10-23 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1190"
+            },
+            {
+                "score": "88%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "88%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "88%",
+                "title": "1607-11-19 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0108"
+            },
+            {
+                "score": "88%",
+                "title": "1608-03 (Groot, Hugo de - Jeannin, Pierre)",
+                "id": "groo001/0114"
+            },
+            {
+                "score": "88%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "88%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "87%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "87%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hamburg (de)",
+        "recipientLoc": "Stockholm (se)",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Lubienietzki, Stanislas (1623-1675)",
+        "pid": "huyg003/1487",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1487",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Hamburgo Holmiam die 27 Octobris 1665.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.209\">Pudorem mihi incutit tanta Tua humanitas & benevolentia, quae omne meum ben\u00e8 de Te merendi studium, alioquin officiosum, quod verbi sine ambitione usurpare apud Te liceat, superat qu\u00e0m longissim\u00e8. Undiqu\u00e8 enim profect\u00f2 commodis meis Te studere, testaris: dum & apud Ubsalienses, & apud Clarissimum <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenium</span> vota mea feliciter promoves. Carmen quoqu\u00e8 gratulatorium, quod \u00e0 Te petere nec ausus est, nec potuit pudor meus, Tu\u00e2 sponte offers. Quas Tibi pro tantis meritis possum rependere grates? Quicquid san\u00e8 in me virium est, hoc omne huc conferam. Sed quae deerunt mihi, Tua supplebit aequitas. In carmine\nillo, quod mihi pro jure amicitiae dicere liceat, vide ut modestiae & sorti meae ex aequo consulas. Ego ver\u00f2 illud bonae Tuae erga me voluntatis testimonium debito cultu prosequor & grato animo excipio, ut & aliorum Amicorum ultroneas gratulationes, quas merit\u00f2 pluris facio, qu\u00e0m alii emendicata suffragia. Redeunt en ad Te & <span class=\"upername\">Hugeniana</span> juxta ac nuper <span class=\"upername\">Schefferiana</span>. Decrevi ego apud me scripto illum ipsum adire, (cujus rei specimen his pro amicitiae jure adjunctum accipe) deque his quae ad Te misit gratias ei agere, ut si fieri possit, plura ab eo obtineam ejusdem notae. Video enim, quantum quidem de his judicare possum, Virum illum Eximium esse rebus Mathematicis non leviter imbutum. Accepi ego nuper literas ab ipso <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzotio</span>, in quibus de suo cum <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelio</span> certamine certiorem me reddit, & <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenii</span> meminit.\nBen\u00e8 vale, & illa inexpugnabilia vitia stomachi fortiter & feliciter supera.</p>\n</div>\n"
+}

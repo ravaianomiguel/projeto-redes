@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-09-02 (Huygens, Constantijn - Hooghenhuyse)",
+                "id": "huyg001/5506"
+            },
+            {
+                "score": "77%",
+                "title": "1648-03-05 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/4772"
+            },
+            {
+                "score": "35%",
+                "title": "1648-07-19 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/4843"
+            },
+            {
+                "score": "26%",
+                "title": "1670-09-03 (Chie\u0300ze, Sebastien - Huygens, Constantijn)",
+                "id": "huyg001/6767"
+            },
+            {
+                "score": "22%",
+                "title": "1648-07-30 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/4849"
+            },
+            {
+                "score": "22%",
+                "title": "1648-05-03 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/4812"
+            },
+            {
+                "score": "21%",
+                "title": "1677-04-08 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/7048"
+            },
+            {
+                "score": "18%",
+                "title": "1634-06-19 (Schenck, Conrad - Huygens, Constantijn)",
+                "id": "huyg001/0933"
+            },
+            {
+                "score": "18%",
+                "title": "1610-03-04 (Huygens, Constantijn - Vogelaer, Marcus de)",
+                "id": "huyg001/0009"
+            },
+            {
+                "score": "18%",
+                "title": "1675-11-14 (Swammerdam, Jan - Bourignon, Antoinette)",
+                "id": "swam001/0075"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Hooghenhuyse (fl. 1655-1656)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "pid": "huyg001/5506",
+        "extra": {},
+        "date": "1656-09-02",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5506",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.291\">Hierbij gaan de snaren.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 2<span class=\"sup\">e</span> Sept. 1656.</p>\n</div>\n</div>\n"
+}

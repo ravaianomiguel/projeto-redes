@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-04-05 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/3519"
+            },
+            {
+                "score": "89%",
+                "title": "1638-11-06 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3830"
+            },
+            {
+                "score": "88%",
+                "title": "1631-06-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1646"
+            },
+            {
+                "score": "88%",
+                "title": "1634-08-07 (Groot, Hugo de - Dupuy, Jacques)",
+                "id": "groo001/1943"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            },
+            {
+                "score": "88%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "88%",
+                "title": "1636-02-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2475"
+            },
+            {
+                "score": "88%",
+                "title": "1636-04-01 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2533"
+            },
+            {
+                "score": "88%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "88%",
+                "title": "1635-10-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2298"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mittit",
+            "protestantium",
+            "causae",
+            "germaniae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Sprecher von Bernegg, Fortunatus (1585-1647)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/3519",
+        "extra": {},
+        "date": "1638-04-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/3519",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.211\">Repetitum inter nos literarum commercium gaudeo neque id desinam mea ex parte colere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.291\">Rhaeticorum rerum mutationem doleo et Rhaetorum et communis rei causa. Minus tamen me feriit malum, praevisum pridem, haud obscure se ostendentibus causis. <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">Ducis Rohanii</span> virtutem semper sum admiratus, ad cujus veteres laudes non leve pondus adjectum est, cum priore ad Rijnfeldium praelio res protestantium Germaniae ultro ivit adjutum suoque periculo et vulneribus accendit socios. Captis jam hostium ducibus, signis, Rijnfeldio speramus fore, ut et Helvetii protestantes apertius faveant causae et Germanicae civitates sequantur Germanum principem Germaniae liberatorem.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.290\">Ego quae evenere memoriae recolens video nihil tantum nocuisse protestantium causae, quantum ipsorum inter se aperta nimis dissidia, quae cuncta pravitatibus et suspicionibus implerunt neque consilia tantum socialia corruperunt, sed et conspectu discordiarum audituque non paucos impulerunt in alios greges, nonnullos etiam tenuere velut in bivio <span class=\"i\">\u03b4\u03b9\u03b1\u03f0\u03f1\u03b9\u03bd\u03bf\u03bc\u03b5\u03bd\u03bf\u1f7b\u03c2</span>. Sed his malis humana ope validioribus Deus, ubi ipsi visum erit, medium adfert.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.095\">Galli multa se pecuniis suis sperant posse efficere, verum novit eas artes Hispanus.</p>\n<div class=\"poem\" lang=\"la\">\nNec si muneribus certes concedat Iolas.<br/>\n</div>\n<p lang=\"la\" n=\"p6\" r=\"1.096\">Aut si pro Maroniano versu Terentianum mavis</p>\n<div class=\"poem\" lang=\"?\">\nEt habet quod det, et dat nemo largius.<br/>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.326\">Verum ut ad Hispanum quoque po\u00ebtam, quando garrire tecum dulce est, veniam:</p>\n<div class=\"poem\" lang=\"la\">\nMunera magna quidem mittit, sed mittit in hamo<br/>\nEt piscatorem piscis amare potest?<br/>\n</div>\n<p lang=\"?\" n=\"p8\" r=\"1.020\">Sed ut puto concutiet aliquando aegida suam Pallas Rhetica.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.127\">Honorem tibi a rege christianissimo collatum gratulor neque deero, ubi se dabit occasio, virtutibus tuis dare testimonium, quippe Nobilitatis Tuae amans more veteri ac simplici.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p10\" r=\"1.493\">Tuae Nobilitatis observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p11\" r=\"1.000\">Lutetiae, 5 Aprilis 1638.</p>\n</div>\n</div>\n"
+}

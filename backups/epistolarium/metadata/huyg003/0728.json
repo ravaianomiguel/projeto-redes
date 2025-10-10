@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "vitrum",
+            "oculo"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-03-10 (? - Huygens, Christiaan)",
+                "id": "huyg003/0728"
+            },
+            {
+                "score": "78%",
+                "title": "1653-02-10 (Gutschoven, Gerard van - Huygens, Christiaan)",
+                "id": "huyg003/0151"
+            },
+            {
+                "score": "78%",
+                "title": "1683-12-12 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/2327"
+            },
+            {
+                "score": "77%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "77%",
+                "title": "1656-07 (Huygens, Christiaan - Paget, Robert)",
+                "id": "huyg003/0322"
+            },
+            {
+                "score": "77%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "77%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "77%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "76%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "76%",
+                "title": "1655-03-23 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0218"
+            },
+            {
+                "score": "76%",
+                "title": "1658-07-17 (Conradus, Balthasar - ?)",
+                "id": "huyg003/0498"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-03-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "?",
+        "pid": "huyg003/0728",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0728",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mars 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.013\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Juveni Eruditissimo. S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.253\">Quae de Marte et ejus asseclis indagavisti sane vidisse juvit et gaudeo de tam excellenti animi tui industria quae tibi ob illustrem tuum Parentem gemina est. Proderit hisce studiis tubus hic opticus quem tali modo adornabis. Tubum in tres partes aequales tribus vitris distinguis; Vitrum autem quod oculo admovetur sit sexta pars vitri intermedii, quae vitro intermedium scilicet ct oculo admouendum quinque tubulis vitreis quasi columellis in orbem retrat\u00e2 modica distinct\u00e2 compaictis proportionaliter conjungantur, ut quilibet radios suos ad acum oculi perducere possit. Vitrum extremo intermedio sit aequale. Reliqua curae Tuae committo nam plura scriberem sed plus otii jam jam discessurus non habeo. Vale <span class=\"sc\">vi</span> Id. Mart, <span class=\"sc\">cI\u0254 I\u0254 clx</span>.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>\n<br/>Hagam Comitis.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "wren"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-02-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1703"
+            },
+            {
+                "score": "76%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "75%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "74%",
+                "title": "1668-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1675"
+            },
+            {
+                "score": "74%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            },
+            {
+                "score": "73%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1716"
+            },
+            {
+                "score": "73%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "72%",
+                "title": "1659-01-31 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0576"
+            },
+            {
+                "score": "72%",
+                "title": "1669-06-10 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1742"
+            },
+            {
+                "score": "72%",
+                "title": "1669-06-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1746"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-02-14",
+        "extraFields": [],
+        "appendixOf": "huyg003/1702",
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1703",
+        "language": "French"
+    },
+    "pid": "huyg003/1703",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.535\">Voicy en eschange du cyphre, qu'il vous a pl\u00fb nous envoyer, vn autre de la part de Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span>, qu'il a ce jourdhuy communiqu\u00e9 \u00e0 la Societ\u00e9 Royale pour estre enregistr\u00e9 auec le vostre;</p>\n<p lang=\"?\" n=\"p2\"><table>\n<tr>\n<td><span class=\"i\">a</span></td>\n<td><span class=\"i\">b</span></td>\n<td><span class=\"i\">c</span></td>\n<td><span class=\"i\">d</span></td>\n<td><span class=\"i\">e</span></td>\n<td><span class=\"i\">f</span></td>\n<td><span class=\"i\">g</span></td>\n<td><span class=\"i\">h</span></td>\n<td><span class=\"i\">i</span></td>\n<td><span class=\"i\">l</span></td>\n<td><span class=\"i\">m</span></td>\n<td><span class=\"i\">n</span></td>\n<td><span class=\"i\">o</span></td>\n<td><span class=\"i\">p</span></td>\n<td><span class=\"i\">r</span></td>\n<td><span class=\"i\">s</span></td>\n<td><span class=\"i\">t</span></td>\n<td><span class=\"i\">u</span></td>\n<td><span class=\"i\">x</span></td>\n<td><span class=\"i\">y</span></td>\n</tr>\n<tr>\n<td>7.</td>\n<td>4.</td>\n<td>4.</td>\n<td>4.</td>\n<td>12.</td>\n<td>1.</td>\n<td>3.</td>\n<td>6.</td>\n<td>10.</td>\n<td>7.</td>\n<td>1.</td>\n<td>7.</td>\n<td>9.</td>\n<td>2.</td>\n<td>6.</td>\n<td>2.</td>\n<td>7.</td>\n<td>4.</td>\n<td>1.</td>\n<td>1.</td>\n</tr>\n</table></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.356\">Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> dit, qu'\u00e0 son advis, il n'y a point de demonstration de ce qu'il a advanc\u00e9 dans son escrit du mouuement, sans qu'on suppose un grand nombre d'autres postulata, qui demanderoient, peut estre, d'autres demonstrations. Cependant plusieurs de nos Messieurs, et particulierement nostre President Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> approuue fort vostre maniere d'esclaircir vos theoremes.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657~ (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0383"
+            },
+            {
+                "score": "85%",
+                "title": "1657~ (Fermat, Pierre de - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0372"
+            },
+            {
+                "score": "74%",
+                "title": "1657~ (Fr\u00e9nicle de Bessy, Bernard - Mylon, Claude)",
+                "id": "huyg003/0384"
+            },
+            {
+                "score": "73%",
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "desc004/3189"
+            },
+            {
+                "score": "72%",
+                "title": "1659~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0651"
+            },
+            {
+                "score": "72%",
+                "title": "1648-05-22 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0051"
+            },
+            {
+                "score": "72%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "71%",
+                "title": "1656 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0283"
+            },
+            {
+                "score": "71%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "69%",
+                "title": "1656-10-12 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0342"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "quarr\u00e8",
+            "nombre",
+            "nombres",
+            "proprietez",
+            "doublequarrez",
+            "qre",
+            "finales",
+            "frenicle",
+            "cube",
+            "racine",
+            "exclure",
+            "colonne",
+            "schoten",
+            "addition",
+            "lettres",
+            "progression",
+            "trouue",
+            "methode",
+            "seruir",
+            "vis"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0382",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0383",
+        "extra": {},
+        "date": "1657~",
+        "language": "French"
+    },
+    "pid": "huyg003/0383",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.737\">Voicy la Solution de Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Defrenicle</span> pour les nombres suiuants</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.700\"><table>\n<tr>\n<td/>\n<td>pour 13 c'est le quarr\u00e8 de</td>\n<td>649.</td>\n<td>180</td>\n</tr>\n<tr>\n<td/>\n<td>pour 19 c'est le quarr\u00e8 de</td>\n<td>170.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 17 c'est le quarr\u00e8 de</td>\n<td>33.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 21 c'est le quarr\u00e8 de</td>\n<td>55.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 23 c'est le quarr\u00e8 de</td>\n<td>24.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 29 c'est le q<span class=\"sup\">re</span>. q<span class=\"sup\">re</span>. de</td>\n<td>99.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 31 c'est le quarr\u00e8 de</td>\n<td>1520.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 33 c'est le quarr\u00e8 de</td>\n<td>0.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 37 c'est le quarr\u00e8 de</td>\n<td>73.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 41 c'est le quarr\u00e8 de</td>\n<td>2049.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 43 c'est le quarr\u00e8 de</td>\n<td>3482.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 47 c'est le quarr\u00e8 de</td>\n<td>48.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 53 c'est le quarr\u00e8 de</td>\n<td>66249.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 59 c'est le quarr\u00e8 de</td>\n<td>530.</td>\n<td/>\n</tr>\n<tr>\n<td/>\n<td>pour 61 c'est le quarr\u00e8 de</td>\n<td>1766319049. lequel</td>\n<td/>\n</tr>\n<tr>\n<td colspan=\"3\">quarr\u00e8 estant diminu\u00e8 de 1 donn\u00e8 le quarr\u00e8 de 226153980. or le quarr\u00e8 qui satisfait \u00e0 61. \u00e0 19 lettres. quoy qu'il n'estoit besoin pour le trouuer par la methode de Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> que de 5418. 11418. 23718 et 29718.\n<br/>pour 109 jl n'y en a point au dessous de 25 lettres.\n<br/>pour 127 - c'est le quarr\u00e8 de 4730624.</td>\n<td/>\n</tr>\n</table></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.589\">Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> trouue que c'est plustost fait d'examiner tous les Cubes de suitte pour voir ceux qui satisfont; qui est la question propose\u00e8 par Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Defermat</span>, que de seruir de la methode de Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span>. Neantmoins pour s'en seruir jl donne ce Theoreme.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.414\">Il n'y a aucune puissance dont la racine soit vn nombre premier, et l'exposant vn nombre jmpairement pair, qui puisse auoir vn quarr\u00e8 pour la somme de ses parties. Donc Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span> doit exclure ces nombres de sa methode.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.405\">Il en peut encor exclure beaucoup d'autres scauoir ceux ou les proportionelles sont en multitude jmpaire, car leur somme ne sera point vn quarr\u00e9, et n'a pas besoin d'estre examin\u00e9e. Si le nombre de la proportion n'est pareil \u00e0 79. 199. et autres dont il se trouue fort peu, se trouuant plusieurs milliers de nombres ou jl n'y en a que 5. ou 6.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.307\">D'auantage le second nombre de la proportion continuelle, doit estre vn de ceux de cette progression, et entre ceux la jl n'y aura que ceux qui auront ces deux proprietez.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.236\">La 1<span class=\"sup\">ere</span> que ce soit vn nombre premier.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.471\">La 2<span class=\"sup\">de</span> qu'il soit moindre de l'vnit\u00e9 qu'un double quarr\u00e8.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.597\">Or par les lettres finales et autres proprietez des doublequarrez on peut voir ais\u00e9ment qu'il n'y en a aucune qui puisse satisfaire outre 7. si le Cube n'a plus de 60. Lettres.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.552\">Il se trouue par ces deux proprietez qu'il n'y a que deux nombres a examiner s'ils sont doublesquarrez pour aller jusques a la racine de ce Cube de 60. Lettres. Et ce Examen est d'ajouster 1. et prendre la racine quarre\u00e8 de la moiti\u00e8, car les autres ou sont composees, ou leurs finales monstrent qu'ils ne sont pas doublequarrez - 1.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.311\">Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> propose ce probleme. Trouuer vn nombre triangulaire dont le sextuple + 1 soit nombre Cube.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.002\"><table>\n<tr>\n<td>1.</td>\n<td>En cette progression six fois <span class=\"i\">a</span> - 1. aequatur <span class=\"i\">b.</span></td>\n</tr>\n<tr>\n<td>7. <span class=\"i\">a.</span></td>\n<td>6 <span class=\"i\">b - a</span> aequatur <span class=\"i\">c.</span></td>\n</tr>\n<tr>\n<td>41. <span class=\"i\">b.</span></td>\n<td>6 <span class=\"i\">c - b</span> aequatur <span class=\"i\">d</span></td>\n</tr>\n<tr>\n<td>239. <span class=\"i\">c.</span></td>\n<td>& caet.</td>\n</tr>\n<tr>\n<td>1393. <span class=\"i\">d.</span></td>\n<td/>\n</tr>\n<tr>\n<td>8119.</td>\n<td/>\n</tr>\n<tr>\n<td>47321.</td>\n<td/>\n</tr>\n</table></p>\n<p lang=\"fr\" n=\"p13\" r=\"1.379\">Les nombres de la precedente progression se trouuent encor autrement par la seule addition comme en celle qui suit, en laquelle jl n'y aura que ceux de la colonne <span class=\"i\">h</span> qui sont vis a vis des jmpairs de la colonne <span class=\"i\">g</span> qui soient vtiles.</p>\n<p lang=\"fr\" n=\"p14\"><table>\n<tr>\n<td><span class=\"i\">g.</span></td>\n<td><span class=\"i\">h.</span></td>\n<td>La construction de cette table est aise\u00e8 par addition car 1 + 1 font 2. en <span class=\"i\">g.</span></td>\n</tr>\n<tr>\n<td>1.</td>\n<td>1.</td>\n<td/>\n</tr>\n<tr>\n<td>2.</td>\n<td>3.</td>\n<td>2 + 1 font 3. en <span class=\"i\">h.</span></td>\n</tr>\n<tr>\n<td>5.</td>\n<td>7.</td>\n<td>3 + 2 font 5. en <span class=\"i\">g.</span></td>\n</tr>\n<tr>\n<td>12.</td>\n<td>17.</td>\n<td>5 + 2 font 7. en <span class=\"i\">h.</span></td>\n</tr>\n<tr>\n<td>29.</td>\n<td>41.</td>\n<td>7 + 5 font 12. en <span class=\"i\">g.</span></td>\n</tr>\n<tr>\n<td>70.</td>\n<td>99.</td>\n<td>12 + 5 font 17. en <span class=\"i\">h</span> &caet.</td>\n</tr>\n<tr>\n<td>169.</td>\n<td>239.</td>\n<td/>\n</tr>\n<tr>\n<td>408.</td>\n<td>577.</td>\n<td/>\n</tr>\n<tr>\n<td>985.</td>\n<td>1393.</td>\n<td/>\n</tr>\n<tr>\n<td>2378.</td>\n<td>3363.</td>\n<td/>\n</tr>\n<tr>\n<td>5741.</td>\n<td>8119.</td>\n<td/>\n</tr>\n</table></p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-20 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/3322"
+            },
+            {
+                "score": "56%",
+                "title": "1642-12-17 (Duyck, Cornelia - Huygens, Constantijn)",
+                "id": "huyg001/3199"
+            },
+            {
+                "score": "54%",
+                "title": "1630-11-29 (Huygens, Constantijn - Aubery du Maurier, Benjamin)",
+                "id": "huyg001/0563"
+            },
+            {
+                "score": "53%",
+                "title": "1634-12-03 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1045"
+            },
+            {
+                "score": "52%",
+                "title": "1639-04-09 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2076"
+            },
+            {
+                "score": "52%",
+                "title": "1635-09-04 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1228"
+            },
+            {
+                "score": "52%",
+                "title": "1656-10-12 (Schurman, Johannes Godeschalk van - Huygens, Constantijn)",
+                "id": "huyg001/5510"
+            },
+            {
+                "score": "51%",
+                "title": "1645-10-25 (Caron, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/4172"
+            },
+            {
+                "score": "51%",
+                "title": "1641? (Callenfels, Hartmann Gottfried - Huygens, Constantijn)",
+                "id": "huyg001/2690"
+            },
+            {
+                "score": "51%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Doublet, Philips (1590-1660)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3322",
+        "extra": {},
+        "date": "1643-07-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3322",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.318\">Ik dank u voor de gebruiksaanwijzing van het instrument. <span class=\"upername\">Christiaan</span>, de zoon van zuster <span class=\"rpername\" title=\"Huygens, Geertruyd (1599-1680)\">Huygens</span>, heeft zijn arm gebroken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Haege, den 20<span class=\"sup\">en</span> July 1643.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.274\">Mijne vrouw en mijn broeder van S.<span class=\"sup\">t</span> Anneland laten u groeten.</p>\n</div>\n"
+}

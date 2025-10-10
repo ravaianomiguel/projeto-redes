@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-11 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/6996"
+            },
+            {
+                "score": "85%",
+                "title": "1644-08-08 (? - ?)",
+                "id": "groo001/6996-01"
+            },
+            {
+                "score": "85%",
+                "title": "1638-01-23 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3432"
+            },
+            {
+                "score": "84%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "84%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "84%",
+                "title": "1644-03-29 (Groot, Hugo de - Gyllenstierna, Sigismund)",
+                "id": "groo001/6790"
+            },
+            {
+                "score": "84%",
+                "title": "1645-04-01 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7395"
+            },
+            {
+                "score": "84%",
+                "title": "1644-09-18 (Rosenhane, Schering - Groot, Hugo de)",
+                "id": "groo001/7053"
+            },
+            {
+                "score": "84%",
+                "title": "1635-12-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2380"
+            },
+            {
+                "score": "84%",
+                "title": "1644-11-17 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/7147"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "literas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/6996-01"
+        ],
+        "sender": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Osnabr\u00fcck (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/6996",
+        "extra": {},
+        "date": "1644-08-11",
+        "language": "Latin"
+    },
+    "pid": "groo001/6996",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.079\">Magnifice et generose domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.286\">Intelligentes caesarianos ubique velificari favori causae suae et Sueciae moram protracti tractatus impingere, officii nostri esse duximus illis ipsis qui hic sunt, repraesentare actorum et consiliorum seriem. Hanc literis comprehensam internuntio huius urbis syndico ad illos misimus 29 Iulii/8 Augusti eo tenore quem addita hic charta indicabit. Verum dicti legati, subodorati materiam ipsam, literas nostras non modo ore et vultu sed corporum suorum declinatione aversati sunt. In sequentem tamen diem rem ad deliberandum sumserunt. Tum nihilo inclinatiores facti literas illas accipere plane recusarunt, iudicantes forte melius esse non admittere quam admissarum evidentissimis rationibus non respondere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.229\">Inter <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstensonium</span> et <span class=\"rpername\" title=\"Gallas, Matthias (1588-1647)\">Gallasium</span> nihil adhuc actum esse scimus, nisi quod Hamburgo scribunt dominum lantgravium Hassiae cecidisse 600 caesarianorum sub duce comite Broyo idque ad Oldenbourg in Holsati(a...) quoque nihil certi habe(mus...) in Misniam.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.012\">Velit Magnificentia vestra curare ut adiunctae literae in Gallia vulgari possint cum apposito titulo et appendice.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.052\">Osnabrug[ae], die 1/11 Augusti 1644.</p>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p6\" r=\"1.137\"><span class=\"i\">In dorso staat:</span> Osnabrugae, die 1/11 Augusti anno 1644. Ad legatum Suecicum dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>. J.O.A.</p>\n</div>\n"
+}

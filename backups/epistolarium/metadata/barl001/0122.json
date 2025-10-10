@@ -1,0 +1,83 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0122",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1629-11-12",
+        "language": "Latin"
+    },
+    "pid": "barl001/0122",
+    "keywords": {
+        "words": [
+            "imponet",
+            "historiae",
+            "nulli",
+            "votis",
+            "feci",
+            "manum",
+            "principi",
+            "maxime"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1629-11-12 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "barl001/0122"
+            },
+            {
+                "title": "1629-11-12 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "97%",
+                "id": "huyg001/0474"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "76%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "75%",
+                "id": "groo001/0864"
+            },
+            {
+                "title": "1640-07-07 (Groot, Hugo de - Dorislaus, Isaac)",
+                "score": "75%",
+                "id": "groo001/4725"
+            },
+            {
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "75%",
+                "id": "groo001/1097"
+            },
+            {
+                "title": "1630-06-01 (Groot, Hugo de - Mesmes, Henri de)",
+                "score": "75%",
+                "id": "groo001/1509"
+            },
+            {
+                "title": "1626-05-20 (Barlaeus, Caspar - Oldisworth, Michael)",
+                "score": "75%",
+                "id": "barl001/0042"
+            },
+            {
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "75%",
+                "id": "groo001/0086"
+            },
+            {
+                "title": "1632-02-12 (Groot, Hugo de - Cordes, Jean de)",
+                "score": "74%",
+                "id": "groo001/1742"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Hugeni</span>,</p>\n</div>\n<p lang=\"?\" n=\"p2\" r=\"1.037\"><span class=\"i\">Undique dum querulae rumpunt arbusta cicadae.</span></p>\n<p lang=\"la\" n=\"p3\" r=\"1.241\">Etiam mihi interstrependum fuit. Hylas est, quem canimus, & nulli non dictus <span class=\"upername\">Orestes</span>. Quod si vel quam maxime silere voluissem, non potui tamen per amicorum juges & pene importunas \u1f10\u03bd\u03c3\u03c4\u1f71\u03c3\u03b5\u03b9\u03c2. [<span class=\"i\">contentiones.</span>] Qui enim antehac ultro liberalis fui in depraedicandis heroum virtutibus, velut debito quodam me obstrinxisse videor, idem in posterum factitandi. Nec tamen illibenter feci id, quod feci, & publicis votis adjunxi non invitus benevoli in patriam animi testificationem. Iam septimanae sunt tres & ultra, ex quo inter praelum & manus haesit hic liber, maxime ob adversam valetudinem. Decreveram historica narratione persequi res gestas obsidionis istius, & jam pertexueram magnam historiae meae partem. Verum cum intellexissem summos viros, vel proprio motu, vel superiorum mandato manum huic operi admovisse, ego prudenter manum de tabula; veritus, ne idem mihi contingeret, quod <span class=\"upername\">Marsyae</span> apud <span class=\"rpername\" title=\"Ovidius (43 BC-17)\">Ovidium</span>. Satius itaque putavi, si meo me pede metirer, & intra carminum officia starem. Praemisi Panegyricum, quem ex iis, quae hic illic historiae meae insperseram, contexi. Sequitur carmen, in quo, praeter alia prolixitas displicet. Nisi sufflaminassem furorem meum, altera parte majus evasisset. Utinam ab A.T. impetrare possem, ut <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Principi Auriaco</span> exemplar a me offere velit. Nulli inscribere praeter morem videbatur, alteri praeterquam Principi nefas. Ego in maximis tuis erga me meritis hoc reponam. Iam Musas omnes, & <span class=\"upername\">Apollinem</span> cum toto Helicone valere jubeo. Furori bellico finem si non imponet Sylvaducis, imponet saltem insaniae meae. Pergat <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Princeps</span> Martem lacessere, ego <span class=\"upername\">Phoebo</span> posthac gravis non ero, & per me licebit illi, vel in Patara, vel in Claro, vel in Tenedo maneat, unde poetarum votis evocari solet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\">Vale <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Hugeni</span> doctissime, &, quod fecisti hactenus, de studiis meis benigne judica.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Scriverius, Petrus (1576-1660)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0982A",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1625-05-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/0982A",
+    "keywords": {
+        "words": [
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1625-05-20 (Scriverius, Petrus - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0982A"
+            },
+            {
+                "title": "1625-11-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "79%",
+                "id": "groo001/1029"
+            },
+            {
+                "title": "1625-08-01 (Groot, Hugo de - Groot, Willem de)",
+                "score": "77%",
+                "id": "groo001/0996"
+            },
+            {
+                "title": "1635-12-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "77%",
+                "id": "groo001/2407"
+            },
+            {
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "77%",
+                "id": "groo001/3016"
+            },
+            {
+                "title": "1608-03-03 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "77%",
+                "id": "groo001/0113"
+            },
+            {
+                "title": "1635-05-11 (Groot, Hugo de - Johnson, Samson)",
+                "score": "77%",
+                "id": "groo001/2092"
+            },
+            {
+                "title": "1628-02-02 (Groot, Hugo de - Holstein, Lucas)",
+                "score": "77%",
+                "id": "groo001/1217"
+            },
+            {
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "score": "76%",
+                "id": "groo001/3135"
+            },
+            {
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "76%",
+                "id": "groo001/0661"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.152\">Viro clarissimo <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> suo <span class=\"rpername\" title=\"Scriverius, Petrus (1576-1660)\">P. Scriveriu(s)</span> s[alutem] p[lurimam] d[icit].</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.366\">Mitto ad te, vir clarissime atque integerrime <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Groti</span>, notas tuas in <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Senecae</span> atque aliorum tragoedias. Has ut auctiores - emendatiores enim reddi non queunt - ad me remittas quam maturrime, etiam atque etiam rogo. Nam de nova editione illarum tragoediarum iam cum typographo egi promisique cum aliis eruditissimis viris, tum <span class=\"rpername\" title=\"Farnaby, Thomas (1575-1647)\">Thomae Farnabio</span> Anglo, nupero editori, amico meo, qui nobis nuper adfuit; meminitque vir candidus tuarum etiam animadversionum in praefatione.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.190\">Vale, vir summe, et me quod facis ama,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.643\">tuissimus - grammaticis omnibus invitis,\n<br/><span class=\"rpername\" title=\"Scriverius, Petrus (1576-1660)\">P. Scriverius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.019\">Raptissime. Lugduni Batavorum, XX Maii die 1625.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.236\"><span class=\"i\">Onderaan de brief staat, vermoedelijk in de hand van <span class=\"rpername\" title=\"Scriverius, Petrus (1576-1660)\">Scriverius</span>:</span> Inserendae suis locis emendationes illae <span class=\"upername\">Grotii</span>, quarum <span class=\"upername\">Heinsius</span> in Animadversionibus meminit.</p>\n</div>\n"
+}

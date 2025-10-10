@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-07-08 (Wachtendonck, A. van - Huygens, Constantijn)",
+                "id": "huyg001/2439"
+            },
+            {
+                "score": "47%",
+                "title": "1635-07-18 (Brederode, Nicolaas van - Huygens, Constantijn)",
+                "id": "huyg001/1174"
+            },
+            {
+                "score": "46%",
+                "title": "1639-06-24 (Huygens, Constantijn - Woodhouse, Mary)",
+                "id": "huyg001/2138"
+            },
+            {
+                "score": "45%",
+                "title": "1638-02 (Loewenstein, Elisabeth von - Huygens, Constantijn)",
+                "id": "huyg001/1806"
+            },
+            {
+                "score": "44%",
+                "title": "1638-05-02 (Bouckaert, Joost - Huygens, Constantijn)",
+                "id": "huyg001/1830"
+            },
+            {
+                "score": "44%",
+                "title": "1643-05-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6206"
+            },
+            {
+                "score": "43%",
+                "title": "1643-08-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6377"
+            },
+            {
+                "score": "42%",
+                "title": "1636-02-17 (Torck, Johan - Huygens, Constantijn)",
+                "id": "huyg001/1353"
+            },
+            {
+                "score": "42%",
+                "title": "1644-05-28 (Dodock, Jean Casimir - Huygens, Constantijn)",
+                "id": "huyg001/3523"
+            },
+            {
+                "score": "42%",
+                "title": "1632-01-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1726"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "wissen",
+            "baron",
+            "huis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Wachtendonck, A. van (fl. 1640)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Kranenburg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2439",
+        "extra": {},
+        "date": "1640-07-08",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2439",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.217\">Wilt gij aan brenger dezes, den ontvanger van den huize van Wissen Hoeckelum, uw vertrouwen schenken met betrekking tot hetgeen hij u zeggen zal over de sauvegarde voor <span class=\"rpername\" title=\"Hoensbroeck, Conrad Ulrich van (1590-1651)\">baron van Hoendsbroeck</span> voor zijn huis in den Haag en voor het huis Wissen van <span class=\"rpername\" title=\"Lo\u00eb, Degenhardt Bertram van (1610-1689)\">baron van Lo\u00eb</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Cranenburg, ce 8 de Julet 1640.</p>\n</div>\n</div>\n"
+}

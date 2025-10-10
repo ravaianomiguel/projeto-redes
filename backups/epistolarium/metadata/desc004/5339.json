@@ -1,0 +1,96 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "90%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "90%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "90%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "89%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "89%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "89%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "88%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "88%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "88%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6414"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "\u00e9quation",
+            "\u00e9quations",
+            "racines",
+            "bin\u00f4mes",
+            "fa\u00e7on",
+            "r\u00e9soudre",
+            "doute",
+            "r\u00e8gle",
+            "pens\u00e9es",
+            "r\u00e9pondre",
+            "quasi",
+            "\u00e9crire",
+            "reste"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Dotzen, Roderich (1618-1670)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "Utrecht (nl)",
+        "pid": "desc004/5339",
+        "extra": {
+            "alt_id": [
+                "AM5-181-339",
+                "AT275",
+                "EJB382"
+            ]
+        },
+        "date": "1642-03-25",
+        "language": "French"
+    },
+    "pid": "desc004/5339",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.512\">J'ai diff\u00e9r\u00e9 quelques jours \u00e0 r\u00e9pondre aux lettres que\nvous aviez pris la peine de m'\u00e9crire, afin de vous pouvoir\nmander particuli\u00e8rement en quelle fa\u00e7on les \u00e9quations de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span></span>\nse r\u00e9duisent \u00e0 <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>. Mais il me survient tous les jours tant de\ndiverses occupations, et j'ai si fort \u00e9loign\u00e9 mes pens\u00e9es de\nl'alg\u00e8bre, qu'il faut que je me contente de vous dire que tout\nce dont je me souviens sur ce fait, est que les m\u00eames lignes\ncourbes qui servent \u00e0 r\u00e9soudre g\u00e9om\u00e9triquement les \u00e9quations de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>, suffisent pour r\u00e9soudre celles de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span></span>, et qu'il me\nsemble avoir trouv\u00e9 quelque fa\u00e7on de diviser <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span></span>, pour l'invention de laquelle je n'avais besoin que d'une \u00e9quation de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>.\nMais comme je n'ai jamais fait beaucoup d'\u00e9tat de ces choses,\nje n'en ai rien gard\u00e9 par \u00e9crit, et n'en ai quasi plus de\nm\u00e9moire. Il me semble pourtant que c'\u00e9tait en cette fa\u00e7on.\nAyant l'\u00e9quation\n<span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span> \u2212 <span class=\"i\">ax</span><span class=\"sup\">5</span> + <span class=\"i\">bx</span><span class=\"sup\">4</span> \u2212 <span class=\"i\">cx</span><span class=\"sup\">3</span> + <span class=\"i\">dxx</span> \u2212 <span class=\"i\">ex</span> + <span class=\"i\">f</span> = 0</span>,\nje la divisais en deux parties, de chacune desquelles la\nracine se pouvait tirer; et ces parties \u00e9tant \u00e9gales l'une\n\u00e0 l'autre, leurs racines l'\u00e9taient aussi, \u00e0 savoir,\n<span class=\"figure\"><img alt=\"[AM5L339F008.gif]\" height=\"25\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM5L339F008.gif\" width=\"345\"/></span>,\n<span class=\"pageBreak\"/>\ndesquelles je cherchais les quantit\u00e9s <span class=\"math\"><span class=\"i\">p</span></span>, <span class=\"math\"><span class=\"i\">q</span></span>, <span class=\"math\"><span class=\"i\">r</span></span>, <span class=\"math\"><span class=\"i\">s</span></span> et <span class=\"math\"><span class=\"i\">n</span></span>, ou quelque\nautre au lieu de <span class=\"math\"><span class=\"i\">n</span></span>; car la cinqui\u00e8me quantit\u00e9 <span class=\"math\"><span class=\"i\">n</span></span> inconnue\npeut ici \u00eatre prise en plusieurs diverses fa\u00e7ons, et ma derni\u00e8re \u00e9quation ne montait qu'\u00e0 <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.565\">Au reste, cela ne regarde point la solution des \u00e9quations\nen nombres, et n'emp\u00eache aucunement que vous ne puissiez\nfaire une r\u00e8gle, pour trouver les racines de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">6</span></span>, quand elles\nsont de simples bin\u00f4mes, ainsi que vous en avez fait une\npour <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>. Et en cela je ne doute point que vous ne veniez \u00e0\nune \u00e9quation de <span class=\"math\"><span class=\"i\">y</span><span class=\"sup\">12</span></span> ou <span class=\"math\"><span class=\"i\">y</span><span class=\"sup\">10</span></span>. Et ce qui est digne ici d'\u00eatre\nexamin\u00e9, c'est qu'elles sont toutes les 10 ou 12 racines de\nces \u00e9quations. Comme, par exemple, en la v\u00f4tre,\n<span class=\"math\"><span class=\"i\">y</span><span class=\"sup\">10</span> + <span class=\"i\">ay</span><span class=\"sup\">8</span> \u2212 <span class=\"i\">by</span><span class=\"sup\">7</span></span>, etc.,\nvous pouvez premi\u00e8rement conna\u00eetre toutes les racines\nque vous donnera une \u00e9quation de <span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">5</span></span>, que vous aurez compos\u00e9e de plusieurs bin\u00f4mes connus, et apr\u00e8s avoir divis\u00e9 l'\u00e9quation <span class=\"math\"><span class=\"i\">y</span><span class=\"sup\">10</span></span>, etc., par toutes ses racines connues, je ne doute\npoint que vous ne puissiez aussi trouver les autres, et peut\u00eatre que cela vous fera voir un moyen pour abr\u00e9ger la r\u00e8gle.\nMais toutes ces choses ne se peuvent si bien \u00e9crire que dire,\nni aussi ce que je pourrais avoir \u00e0 r\u00e9pondre touchant le\nreste de votre lettre, ou vous usez d'une fa\u00e7on de raisonner\nqui est tr\u00e8s bonne et tr\u00e8s utile en math\u00e9matique, pourvu\nqu'on s'en serve seulement pour ouvrir les chemins \u00e0 chercher la v\u00e9rit\u00e9, et non pas pour se fier aux pens\u00e9es qui viennent en cette sorte, comme si elles \u00e9taient toutes certaines.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p4\" r=\"1.340\">Au reste, j'ai quasi appris en m\u00eame temps de vous et\nde M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>, combien vous vous plaisez en conversation l'un\nde l'autre. Je ne doute point que le temps n'augmente de\nplus en plus votre amiti\u00e9, et je tiendrai \u00e0 beaucoup d'heur,\ns'il vous pla\u00eet de m'y recevoir pour tiers, car je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.433\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s acquis serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.442\">D'Endegeest, ce 25 Mars 1642.</p>\n</div>\n</div>\n"
+}

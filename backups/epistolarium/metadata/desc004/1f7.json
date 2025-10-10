@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f7"
+            },
+            {
+                "score": "85%",
+                "title": "1623-11-03 (Cats, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/0210"
+            },
+            {
+                "score": "84%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4299"
+            },
+            {
+                "score": "84%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "83%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6488"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "83%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "83%",
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "id": "groo001/0181"
+            },
+            {
+                "score": "83%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "83%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "potenti\u00e2",
+            "actu",
+            "entis",
+            "quatenus",
+            "sensu",
+            "motum",
+            "actum",
+            "communi",
+            "ingenii",
+            "meas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f7",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-419-f7",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f7",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.240\">Nescio utrum fando acceperim, an vero divin\u00e2rim, D. N.\nScholae nugas non multum curare, hocque ingenii acumini\net perspicuitati adscribo, quam inter animi virtutes eundem\nlocum tenere existimo, ac Principes inter homines. Ausim\nvero animum inducere ut credam eandem hanc ingenii\nvim, quae vulgaris Philosophiae opinionum contemptum\napud illum parit, forte commendaturam meas, siquidem de\niis audivisset; meas enim cum sensu communi, qui cum recto\njudicio idem est, conciliare conor; contra ver\u00f2 Regentes, ut\ndoctiores videantur, multa dicere affectant cum sensu illo\ncommuni pugnantia.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.357\">Quantum ad definitionem mot\u00fbs, liquet eam rem, quae\ndicitur esse in potenti\u00e2, intelligi non esse in actu; adeo ut,\ncum quis dicit <span class=\"i\">motum esse actum entis in potenti\u00e2, quatenus\nin potenti\u00e2,</span> intelligatur motum esse actum entis, quod non\n<span class=\"pageBreak\"/>\nest in actu, quatenus non est in actu: quod aut apparentem\ncontradictionem, aut saltem multum obscuritatis includit.</p>\n</div>\n"
+}

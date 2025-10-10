@@ -1,0 +1,105 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Roberval, Gilles Personne de)",
+                "id": "desc004/7559"
+            },
+            {
+                "score": "89%",
+                "title": "1646-09 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7551"
+            },
+            {
+                "score": "87%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "87%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            },
+            {
+                "score": "86%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "84%",
+                "title": "1648-06/1648-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/8637"
+            },
+            {
+                "score": "84%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "84%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7561"
+            },
+            {
+                "score": "82%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "82%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "centre",
+            "agitation",
+            "perpendiculaire",
+            "aristarque",
+            "capitan",
+            "emp\u00eachement",
+            "rapport\u00e9e",
+            "exp\u00e9rience",
+            "corps",
+            "gravit\u00e9",
+            "conclusions",
+            "suspendus",
+            "nie",
+            "direction",
+            "puissances",
+            "bern\u00e9",
+            "soufflet\u00e9",
+            "pantoufle",
+            "renvoyai",
+            "nain"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id",
+            "intermediary"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Roberval, Gilles Personne de (1602-1675)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "desc004/7559",
+        "extra": {
+            "intermediary": "mersenne.marin.1588-1648",
+            "alt_id": [
+                "AM7-203-559",
+                "AT454",
+                "EJB612"
+            ]
+        },
+        "date": "1646-11-02",
+        "language": "French"
+    },
+    "pid": "desc004/7559",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.607\">Si ce que j'avais \u00e9crit de l'<span class=\"i\"><span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarque</span>,</span> dont vous m'avez\nenvoy\u00e9 les censures, n'e\u00fbt \u00e9t\u00e9 vrai, il ne serait pas si en col\u00e8re\nqu'il est. Mais c'est la v\u00e9rit\u00e9 qui l'a piqu\u00e9, et le d\u00e9pit de\nn'avoir point de bonnes raisons pour se d\u00e9fendre, qui le fait\npasser aux injures et aux calomnies.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.369\">Il dit, en l<span class=\"sup\">er</span> lieu, que je me suis contredit. Mais ses\npropres paroles suffisent pour faire voir l'impertinence de\nson accusation: ses paroles sont qu'<span class=\"i\">en ma deuxi\u00e8me lettre,\nje nie que, pour les vibrations r\u00e9ciproques d'un corps balanc\u00e9\nlibrement autour d'un essieu, il faille consid\u00e9rer la direction\nde chacun des points de ce corps, rapport\u00e9e \u00e0 une certaine\nperpendiculaire, comme celle qui est dress\u00e9e vers le centre de\nla terre, afin de d\u00e9terminer dans cette perpendiculaire le centre\nd'agitation, et que toutefois, en ma premi\u00e8re, j'avais assur\u00e9\nque ce centre est dans cette perpendiculaire.</span> En quoi il pr\u00e9tend\nqu'il y a une contradiction manifeste, et moi, je pr\u00e9tends\nqu'il n'y en a point. Car, quoique j'aie dit, en ma premi\u00e8re, que le centre d'agitation est en la perpendiculaire\ndress\u00e9e vers le centre de la terre, je n'ai pas dit pour cela\nque, pour trouver ce centre, il faille consid\u00e9rer la direction\nde chacun des points du corps balanc\u00e9, rapport\u00e9e \u00e0 une certaine perpendiculaire: qui est ce que je nie en ma seconde.\n<span class=\"pageBreak\"/>\nCar c'est autre chose de dire que le centre d'agitation est\nen cette perpendiculaire, ce qui est vrai, et autre chose de\ndire qu'il faille, pour trouver ce centre, rapporter la direction de tous les points \u00e0 cette perpendiculaire, ce que je nie,\nparce qu'il est faux et impertinent. Je nie aussi qu'au\nregard de l'agitation d'un corps suspendu, il y ait en lui\nquelque perpendiculaire plus consid\u00e9rable que les autres\nlignes: j'entends plus consid\u00e9rable, en telle sorte que la\ndirection de tous les points de ce corps doive \u00eatre rapport\u00e9e\n\u00e0 elle, ainsi que pr\u00e9tendait l'<span class=\"i\"><span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarque</span>.</span> Mais je ne laisse\npas d'accorder que le centre de cette agitation est dans la\nm\u00eame perpendiculaire, \u00e0 laquelle il a voulu que cette direction f\u00fbt rapport\u00e9e, et il n'y a en cela aucune apparence de\ncontradiction.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.320\">En second lieu, il dit qu'<span class=\"i\">il n'a point pens\u00e9 \u00e0 me donner\nsa d\u00e9monstration, ni \u00e0 faire passer son autorit\u00e9 pour objection.</span>\nEt ainsi, il avoue que le tiers de son premier \u00e9crit, qui ne\ncontient rien du tout que cela, est impertinent, \u00e0 savoir\ndepuis ces mots: <span class=\"i\">Nous convenons, etc.,</span> jusques \u00e0 ceux-ci:\n<span class=\"i\">Mais notre d\u00e9monstration est trop longue, etc.,</span> o\u00f9, par ces\n<span class=\"i\">nous et notre,</span> il joue le capitan de com\u00e9die assez plaisamment, et on lui peut dire, comme \u00e0 celui de <span class=\"upername\">T\u00e9rence</span>: <span class=\"i\">Labore\nalieno partam gloriam verbis soepe in se transmovet, qui habet\nsalem qui in te est.</span></p>\n<p lang=\"fr\" n=\"p5\" r=\"1.372\">En troisi\u00e8me lieu, il dit qu'il soutient diverses choses;\nmais pour ce qu'il n'en prouve aucune, on les peut joindre\navec sa d\u00e9monstration pr\u00e9tendue, qu'il r\u00e9serve <span class=\"i\">in pectore,</span>\net dire que ce sont des discours du Capitan.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.386\">En quatri\u00e8me lieu, il persiste dans l'erreur de son\npremier \u00e9crit, o\u00f9 il pr\u00e9tend que ce qu'on nomme le centre\nde gravit\u00e9 contribue \u00e0 la d\u00e9termination de ce que j'ai\nnomm\u00e9 le centre d'agitation. Et il la d\u00e9fend d'une fa\u00e7on\nfort magistrale, en forgeant un principe de M\u00e9canique,\nlequel il veut que je respecte comme un Oracle qui sort de\n<span class=\"pageBreak\"/>\nsa bouche. Son principe pr\u00e9tendu est que, <span class=\"i\">quand un m\u00eame\ncorps est port\u00e9 de deux diff\u00e9rentes puissances, chacune a son\ncentre particulier.</span> Ce que je maintiens n'\u00eatre pas g\u00e9n\u00e9ralement vrai; car, lorsque ces deux diff\u00e9rentes puissances sont\ntellement jointes que l'une d\u00e9pend enti\u00e8rement de l'autre,\ncomme ici l'agitation d\u00e9pend de la pesanteur, elles ne\npeuvent avoir qu'un m\u00eame centre. Et son erreur consiste\nen ce qu'il imagine que le point qu'on nomme le centre\nde gravit\u00e9 est quelque chose d'absolu, qui retient toujours\nune m\u00e8me force dans les corps pesants, au lieu qu'il est\nrelatif, et ne peut \u00eatre dit centre de gravit\u00e9, qu'en tant\nque toutes les parties du corps o\u00f9 il est sont \u00e9galement\nlibres \u00e0 descendre, ou en sont \u00e9galement emp\u00each\u00e9es. C'est\npourquoi ici, o\u00f9 le c\u00f4t\u00e9 du mobile par lequel il est suspendu\nest moins libre que les autres, ce centre de gravit\u00e9 change\nde place et n'est point diff\u00e9rent du centre d'agitation. Ce\nqu'on verra fort clairement, si on consid\u00e8re que la pesanteur\net l'agitation sont deux puissances, qui concourent \u00e0 faire\nque les corps descendent en ligne droite, quand ils sont\nlibres, aussi bien qu'\u00e0 faire qu'ils aillent et reviennent de\nc\u00f4t\u00e9 et d'autre, quand ils sont suspendus (ce qui para\u00eet en\nce que c'est l'agitation qui les fait descendre plus vite \u00e0 la\nfin qu'au commencement); mais n\u00e9anmoins que ces deux\npuissances n'ont qu'un m\u00eame centre. En sorte que le point\nqu'on nomme le centre de gravit\u00e9 dans un corps qui descend\nlibrement en l'air, est aussi le centre de l'agitation qu'il a\npour lors. Et le point que j'ai nomm\u00e9 le centre d'agitation\nen ceux qui sont suspendus peut aussi \u00eatre nomm\u00e9 le centre\nde leur gravit\u00e9, en tant qu'ils sont ainsi suspendus.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.453\">Au reste, ce qu'il dit, que l'exp\u00e9rience contredit constamment \u00e0 mes conclusions, est une calomnie tr\u00e8s fausse. Car\nen mes conclusions j'ai except\u00e9 ce que j'ai dit pouvoir \u00eatre\nnomm\u00e9 l'emp\u00eachement de l'air, ou la tardivet\u00e9 naturelle\ndes corps, ou bien, pour m'expliquer par circonlocution,\nl'emp\u00eachement que font les parties qui sont en \u00e9quilibre\nau mouvement de celles qui n'y sont pas. La quantit\u00e9 duquel\n<span class=\"pageBreak\"/>\nemp\u00eachement j'ai dit ne pouvoir \u00eatre d\u00e9termin\u00e9e que par\nl'exp\u00e9rience. Et m\u00eame j'ai employ\u00e9 toute la moiti\u00e9 de ma\npremi\u00e8re lettre adress\u00e9e \u00e0 M. <span class=\"rpername\" title=\"Cavendish, Charles (1594-1654)\">de Cavendish</span> \u00e0 donner le\nmoyen de faire cette exp\u00e9rience. Et enfin j'ai dit qu'il n'y\navait que les corps plats, suspendus en la fa\u00e7on que j'ai\nd\u00e9crite, o\u00f9 cet emp\u00eachement ne f\u00fbt point sensible. C'est\npourquoi, afin que l'exp\u00e9rience s'accorde enti\u00e8rement avec\nmes conclusions, il faut que le calcul que j'ai fait ne se\ntrouve vrai qu'aux cas o\u00f9 j'ai dit que cet emp\u00eachement\nn'est pas sensible, et qu'en tous les autres les vibrations\nsoient plus tardives. Et pour ce que cela se trouve par\nexp\u00e9rience, il est \u00e9vident que l'exp\u00e9rience s'accorde tr\u00e8s\nconstamment avec mes conclusions. Mais au contraire,\nl'<span class=\"i\"><span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarque</span>,</span> en se vantant d'avoir d\u00e9termin\u00e9 par son\nraisonnement ce qui ne le peut \u00eatre que par l'exp\u00e9rience,\nfait voir qu'il n'entend pas ce qu'il dit, et qu'il ne sait\nrien en cette mati\u00e8re, que ce qu'il en a pu apprendre de\nmes lettres; il est seulement habile en cela, qu'il retient\nses d\u00e9monstrations <span class=\"i\">in pectore,</span> afin que je n'en d\u00e9couvre\npas les d\u00e9fauts.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.408\">Pour ce qu'il ajoute \u00e0 la fin, que je lui ai reproch\u00e9 sa\nlongueur, je ne l'ai pu lire sans rire; car il m'a fait souvenir\nd'un petit nain, qui, ayant ou\u00ef que quelqu'un se moquait\nde sa grosse t\u00eate, pensait que cela f\u00fbt \u00e0 son avantage, et\nqu'on lui reprochait d'\u00eatre trop grand. J'ai dit, en passant,\nqu'il e\u00fbt pu \u00e9pargner beaucoup de paroles, s'il e\u00fbt fait consid\u00e9rer un secteur de cercle au lieu d'un secteur de cylindre,\npour l'avertir honn\u00eatement que tout ce qu'il avait \u00e9crit de\nce cylindre \u00e9tait superflu, et n'est bon qu'\u00e0 embarrasser\nles lecteurs. Et ainsi je me suis moqu\u00e9 de voir un \u00e9crit\nde trois petits feuillets, dont les pr\u00e9ambules inutiles en\ncontiennent plus de deux, \u00e0 savoir, jusques \u00e0 ces mots:\n<span class=\"i\">Le d\u00e9faut de ce raisonnement,</span> etc. En sorte que c'est un\nnain qui a une t\u00eate si monstrueuse, qu'elle est deux fois plus\n<span class=\"pageBreak\"/>\ngrosse que le reste du corps, et en laquelle il y a bien peu de\nsens. Voil\u00e0 ce qu'il nomme lui reprocher sa longueur.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.307\">Il m'a fallu rire aussi en voyant sa conclusion, en\nlaquelle il menace ma <span class=\"i\">G\u00e9om\u00e9trie,</span> et ce que j'ai \u00e9crit contre\n<span class=\"i\"><span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarque</span>;</span> car il m'a fait souvenir derechef du capitan,\nqui, apr\u00e8s avoir \u00e9t\u00e9 bern\u00e9 et soufflet\u00e9 d'une pantoufle, ne\nlaisse pas de continuer ses rodomontades, et demeure toujours victorieux et invincible.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.458\">La premi\u00e8re preuve qu'il a fait de ses armes contre moi\nfut lorsqu'il voulut maintenir une r\u00e8gle <span class=\"i\">ad inveniendam\nmaximam,</span> dans laquelle j'avais dit qu'il manquait quelque\nchose; et il y r\u00e9ussit si mal, que Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>, qui\n\u00e9tait auteur de cette r\u00e8gle, t\u00e9moigna le d\u00e9savouer, en ins\u00e9rant adroitement dans sa R\u00e9ponse les choses que j'avais\ndit manquer \u00e0 sa r\u00e8gle.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.420\">La seconde fut lorsqu'il pensait avoir trouv\u00e9 une omission et une faute dans ma <span class=\"i\">G\u00e9om\u00e9trie,</span> et que je fis voir tr\u00e8s\nclairement qu'il se trompait dans l'un et dans l'autre.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.565\">Je puis mettre pour la troisi\u00e8me un grand nombre de\nquestions de G\u00e9om\u00e9trie que vous m'envoy\u00e2tes par apr\u00e8s,\nde sa part, de toutes lesquelles je vous renvoyai les solutions telles qu'on les pouvait donner. Et en trouvant\nquelques-unes impossibles, je reconnus qu'il me proposait\ndes choses qu'il ignorait, afin de les apprendre sans m'en\nsavoir gr\u00e9. Ce qui m'obligea de vous prier que vous ne\nm'envoyassiez plus aucunes questions de sa part, s'il ne\nconfessait auparavant qu'il ne les pouvait soudre; et vous\nm'en envoy\u00e2tes trois de cette sorte, la solution desquelles\nje vous renvoyai sans aucun d\u00e9lai au voyage suivant. Et\npour voir jusques o\u00f9 allait sa science, j'y laissai deux calculs\n<span class=\"pageBreak\"/>\nsans \u00eatre achev\u00e9s, desquels il ne se put jamais d\u00e9m\u00ealer;\nmais il fallut que Monsieur <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span> lui enseign\u00e2t la fa\u00e7on\nde les achever.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.447\">La quatri\u00e8me preuve de ses armes est la question que le\nm\u00eame Monsieur <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">Debeaune</span> proposa par apr\u00e8s, \u00e0 lui et \u00e0\nmoi, laquelle je r\u00e9solus; mais pour lui, jamais il n'y a su\nmordre.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.544\">Apr\u00e8s ces divers essais, qui lui avaient tous tr\u00e8s mal\nr\u00e9ussi, s'il ne voulait pas me rendre la reconnaissance\nqu'il me devait, il m'aurait au moins laiss\u00e9 en paix, s'il\navait eu quelque jugement ou quelque pudeur; mais pour\nce qu'il s'est encore vant\u00e9 depuis, qu'il avait trouv\u00e9 quelque\nchose \u00e0 reprendre dans ma <span class=\"i\">G\u00e9om\u00e9trie,</span> j'ai voulu l'obliger \u00e0\ndire ce que c'est. Et pour cet effet, je vous ai mand\u00e9 ce que\nje trouvais \u00e0 redire dans les premi\u00e8res pages de l'<span class=\"i\"><span class=\"rpername\" title=\"Aristarchus (310 BC-230 BC)\">Aristarque</span>,</span>\no\u00f9 il y a tant de fautes et d'impertinences, que j'aimerais\nmieux \u00eatre bern\u00e9 ou soufflet\u00e9 avec une pantoufle que de\nvoir qu'on p\u00fbt dire de moi, avec autant de v\u00e9rit\u00e9, de telles\nchoses. Mais pour lui, encore qu'il y ait d\u00e9j\u00e0 sept ou huit\nmois que cela s'est pass\u00e9, il se contente toutefois de persister\ndans ses vanteries, et de menacer \u00e0 la fa\u00e7on du Capitan;\nce qui m'oblige aussi de persister \u00e0 faire si peu d'\u00e9tat de lui,\nque je ne daignerai pas m\u00eame lire dor\u00e9navant aucune chose\nde sa part, si ce n'est que vous, ou quelques autres qui s'y\nentendent, m'assuriez qu'elle m\u00e9ritera d'\u00eatre lue, et qu'il\naura mieux rencontr\u00e9 qu'il n'a de coutume. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p15\" r=\"1.289\">Mon R.P.,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant\n<br/>serviteur, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

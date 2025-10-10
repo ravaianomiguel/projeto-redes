@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "91%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "87%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "87%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "87%",
+                "title": "1646-05 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7538"
+            },
+            {
+                "score": "83%",
+                "title": "1646-09 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7551"
+            },
+            {
+                "score": "83%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "83%",
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2166"
+            },
+            {
+                "score": "83%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            },
+            {
+                "score": "82%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "centre",
+            "essieu",
+            "autour",
+            "diam\u00e8tre",
+            "meut",
+            "gravit\u00e9",
+            "agitation",
+            "divisent",
+            "solide",
+            "corps",
+            "d\u00e9crit",
+            "c\u00f4t\u00e9s",
+            "triangle",
+            "base",
+            "trap\u00e8ze",
+            "\u00e9gal",
+            "inscrites",
+            "divise",
+            "suppose",
+            "d\u00e9crive"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7523",
+        "extra": {
+            "alt_id": [
+                "AM7-019-523",
+                "AT423",
+                "EJB578"
+            ]
+        },
+        "date": "1646-03-02",
+        "language": "French"
+    },
+    "pid": "desc004/7523",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.520\">Or pour trouver ce centre d'agitation, je donne les\nr\u00e8gles suivantes:</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.280\">1. Si le corps n'a qu'une dimension sensible, comme\n<div class=\"figure\"><img alt=\"[AT4-367a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-367a.gif\"/></div>\n<span class=\"math\">AD</span>, que je suppose \u00eatre un cylindre\nqui a si peu de grosseur qu'il n'y a que\nsa largeur seule \u00e0 consid\u00e9rer, son centre\nd'agitation est en l'endroit de ce corps\nqui passe par le centre de gravit\u00e9 du\ntriangle <span class=\"math\">ABC</span>, lorsqu'il d\u00e9crit ce triangle\npar son mouvement, \u00e0 savoir qu point <span class=\"math\">E</span>\nqui laisse un tiers de la longueur <span class=\"math\">AD</span>\nvers la base.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.375\">2. Si ce corps a deux dimensions\nsensibles, comme le plan triangulaire <span class=\"math\">ABC</span>, dont je suppose\n<div class=\"figure\"><img alt=\"[AT4-367b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-367b.gif\"/></div>\nles c\u00f4t\u00e9s <span class=\"math\">AB</span> et <span class=\"math\">AC</span> \u00eatre \u00e9gaux, et\nqu'il se meut autour du point <span class=\"math\">A</span>, et\nensemble de l'essieu <span class=\"math\">FG</span>, en sorte\nque la ligne <span class=\"math\">BC</span> est toujours parall\u00e8le\n\u00e0 cet essieu, alors son centre d'agitation est dans le point de la ligne <span class=\"math\">AD</span>\nperpendiculaire \u00e0 sa base <span class=\"math\">BC</span>, lequel\npasse par le centre de gravit\u00e9 de la\npyramide que d\u00e9crit ce triangle, lorsqu'il se meut en cette fa\u00e7on, \u00e0 savoir\nau point <span class=\"math\">O</span>; en sorte que <span class=\"math\">OD</span> est un quart de la ligne <span class=\"math\">AD</span>.\nEt il est \u00e0 remarquer que, soit qu'on suppose la base de\n<span class=\"pageBreak\"/>\ncette pyramide (laquelle base est une partie quadrangulaire\nd'une superficie cylindrique) fort \u00e9troite, soit qu'on la suppose fort large, pourvu qu'aucun de ses c\u00f4t\u00e9s n'exc\u00e8de le\ndemi-cercle, le centre de gravit\u00e9 y divise toujours la perpendiculaire en m\u00eame fa\u00e7on.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.419\">3. Si ce plan triangulaire <span class=\"math\">ABC</span> se meut autour du point <span class=\"math\">A</span>\nen un autre sens, \u00e0 savoir autour de l'essieu <span class=\"figure\"><img alt=\"[AM7L523F018.gif]\" height=\"21\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM7L523F018.gif\" width=\"39\"/></span> perpendiculaire \u00e0 <span class=\"math\">FG</span>, en sorte que les points <span class=\"math\">B</span> et <span class=\"math\">C</span> s'entresuivent,\n<div class=\"figure\"><img alt=\"[AT4-368a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-368a.gif\"/></div>\nalors, pour trouver son centre d'agitation, je ne le cherche plus dans la\nligne <span class=\"math\">AD</span>, mais dans l'un des c\u00f4t\u00e9s <span class=\"math\">AB</span>\nou <span class=\"math\">AC</span>, et je d\u00e9cris le trap\u00e8ze <span class=\"math\">HIKL</span>,\ndont le diam\u00e8tre <span class=\"math\">HK</span> est \u00e9gal au\nc\u00f4t\u00e9 <span class=\"math\">AB</span> ou <span class=\"math\">AC</span>, et toutes les lignes\ndroites qu'on y peut inscrire en les\nordonnant \u00e0 angles droits \u00e0 ce diam\u00e8tre, comme 11, 22, 33 et 77, sont\n\u00e9gales \u00e0 autant de parties de circonf\u00e9rences de cercles ayant leurs\ncentres au point <span class=\"math\">A</span>, qui peuvent\n\u00eatre inscrites dans le triangle <span class=\"math\">ABC</span>, et qui divisent les c\u00f4t\u00e9s\nen m\u00eame raison que <span class=\"math\">HK</span>, comme font 11, 22, 33 et 77.\nPuis j'imagine que ce trap\u00e8ze, \u00e9tant m\u00fb quelque peu (c'est\u00e0-dire en sorte que chacun de ses points d\u00e9crive moins\nqu'un demi-cercle) autour du point <span class=\"math\">H</span> et de l'essieu <span class=\"math\">FG</span>,\nd\u00e9crit un solide qui a six faces, duquel solide je cherche le\ncentre de gravit\u00e9, et je dis que le point du diam\u00e8tre <span class=\"math\">HK</span>,\nqui passe par ce centre de gravit\u00e9 en d\u00e9crivant ce solide, est\nle centre d'agitation demand\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.503\">4. Enfin, si le corps duquel on demande le centre d'agitation a trois dimensions sensibles, de quelque figure qu'il\npuisse \u00eatre, comme <span class=\"math\">ABCD</span>, pour le trouver, je d\u00e9cris premi\u00e8rement une figure plate, comme <span class=\"math\">HIKLMN</span>, dont les deux\nmoiti\u00e9s <span class=\"math\">HIKL</span> et <span class=\"math\">HNML</span> doivent \u00eatre \u00e9gales et semblables,\n<span class=\"pageBreak\"/>\net le diam\u00e8tre <span class=\"math\">HL</span> \u00e9gal au diam\u00e8tre du plus grand cercle\nque d\u00e9crive ce corps <span class=\"math\">ADCB</span>, lorsqu'il se meut autour du\ncentre <span class=\"math\">A</span>: \u00e0 savoir, il doit \u00eatre \u00e9gal \u00e0 la ligne <span class=\"math\">AE</span>, si ce corps\nse meut autour de l'essieu <span class=\"math\">FG</span>, et il doit \u00eatre \u00e9gal \u00e0 la ligne\n<span class=\"math\">AC</span>, s'il se meut autour d'un autre essieu qui coupe <span class=\"math\">FG</span> \u00e0\nangles droits; et toutes les lignes droites qu'on peut d\u00e9crire\ndans cette figure <span class=\"math\">HIKLMN</span>, ordonn\u00e9es \u00e0 angles droits au\n<div class=\"figure\"><img alt=\"[AT4-369a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-369a.gif\"/></div>\ndiam\u00e8tre <span class=\"math\">HL</span>, comme <span class=\"math\">IN</span>, <span class=\"math\">KM</span>, etc., doivent avoir entre elles\nm\u00eame proportion que les superficies cylindriques qui sont\ndes sections de ce corps <span class=\"math\">ABCD</span>, faites par des cylindres\nd\u00e9crits autour du m\u00eame essieu, autour duquel il se meut,\net qui divisent son diam\u00e8tre en semblables parties: par\nexemple, si ce corps se meut autour de l'essieu <span class=\"math\">FG</span>, qu'il y\nait m\u00eame proportion entre les lignes <span class=\"math\">IN</span> et <span class=\"math\">KM</span>, qu'il y a\nentre les parties des superficies cylindriques repr\u00e9sent\u00e9es\npar les lignes <span class=\"math\">1B</span> et <span class=\"math\">D2</span> inscrites dans ce corps, et que <span class=\"math\">IN</span>\net <span class=\"math\">KM</span> divisent <span class=\"math\">HL</span> en m\u00eame raison que <span class=\"math\">1B</span> et <span class=\"math\">D2</span> divisent\n<span class=\"math\">AE</span>, et ainsi des autres. Puis j'imagine que cette superficie <span class=\"math\">HIKLMN</span>, \u00e9tant mue quelque peu (c'est-\u00e0-dire en sorte\nque chacun de ses points fasse moins qu'un demi-cercle)\nautour de l'essieu <span class=\"math\">FHG</span>, d\u00e9crit un solide, duquel solide je\ncherche le centre de gravit\u00e9, et je dis que le point du diam\u00e8tre <span class=\"math\">HL</span> qui passe par ce centre de gravit\u00e9 en d\u00e9crivant\nce solide, par exemple, le point <span class=\"math\">O</span>, divise <span class=\"math\">HL</span> en m\u00eame\n<span class=\"pageBreak\"/>\nraison que ce centre d'agitation demand\u00e9 divise <span class=\"math\">AE</span>, le diam\u00e8tre du corps donn\u00e9. Je n'ajoute point les raisons de tout\nceci, car il ne me reste ni temps ni papier. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.289\">Mon R.P.,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant\n<br/>serviteur, <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n\n</div>\n"
+}

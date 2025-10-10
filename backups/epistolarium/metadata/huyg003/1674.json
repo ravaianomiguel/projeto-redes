@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "platines",
+            "pendule",
+            "cycloides",
+            "adb",
+            "roulette",
+            "hka",
+            "hlb",
+            "rouleau",
+            "plomb",
+            "verge",
+            "poulie",
+            "hauteur",
+            "isochrones",
+            "vibrations",
+            "boule",
+            "propriet\u00e8",
+            "regle",
+            "divisions",
+            "platine",
+            "ais\u00e8"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-11-23 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1674"
+            },
+            {
+                "score": "87%",
+                "title": "1668-02-25 (Huygens, Christiaan - Combes, Francesco de)",
+                "id": "huyg003/1626"
+            },
+            {
+                "score": "84%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "83%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "81%",
+                "title": "1662-02-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0984"
+            },
+            {
+                "score": "81%",
+                "title": "1662-02-17 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0981"
+            },
+            {
+                "score": "81%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "81%",
+                "title": "1662-03-14 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0994"
+            },
+            {
+                "score": "80%",
+                "title": "1664-08-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1253"
+            },
+            {
+                "score": "80%",
+                "title": "1668-11-03 (Estienne - Huygens, Christiaan)",
+                "id": "huyg003/1667"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-11-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Chartres (fr)]",
+        "recipient": "Estienne (fl. 1668-1673)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1674",
+        "language": "French"
+    },
+    "pid": "huyg003/1674",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 23 Novembre 1668.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.632\">Si je ne vous fais pas response aussi tost que je devrois et que vous le souhaiteriez, je vous prie de n'en imputer pas la cause a ma seule paresse parce qu'assurement il y en a d'autres que je pourrois alleguer avec plus d'avantage pour moy. quand je vous expliquai dernierement la fabrique des pendules comme on les fait icy, je croiois et supposois que vous en aviez quelque fois consider\u00e8 par dedans et que la figure et l'usage des platines en cycloides vous estoient connus. Ce que n'estant pas, je ne m'estonne nullement qu'il y ait eu plusieurs endroits dans ma lettre que vous n'ayez pu entendre. Les quels donc je m'en vais icy vous eclaircir.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.425\">Et premierement quant aux <span class=\"i\">portions de Cycloides</span>, ce sont deux platines recourb\u00e9es suivant cette ligne courbe qui est la mesme que la roulette comme vous l'avez bien confirm\u00e9e. Cette ligne est fort connue parmi les geometres et j'ay trouv\u00e8 qu'entre beaucoup d'autres belles proprietes elle a encore celle de reduire le mouvement des pendules a l'esgalit\u00e8 en sorte que les grandes et petites vibrations d'un mesme pendule deviennent d'esgale dur\u00e9e. Et en voici l'origine et l'application.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill61.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill61.gif\"/></div></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.414\">Soit la regle AB contre laquelle roule un cercle ou rouleau AC sans glisser, comme il est ais\u00e8 de faire en y appliquant un ruban a l'entour dont un bout soit attach\u00e8 au rouleau et l'autre a la regle AB. Par ce mouvement si on fiche quelque pointe de fer au point de la circonference A, elle marquera sur la table, ou sur une platine couch\u00e9e contre la regle AB. le trait de la roulette ADB. Dont j'ay\npremierement decouvert et demontr\u00e8 cette propriet\u00e8, que si dans un creux ou\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill62.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill62.gif\"/></div>\ncanal qui ait cette forme de roulette ADB, dont les bouts A, B soient mis a esgale hauteur, l'on laisse rouler une petite boule depuis le point G pris en quelque part que l'on voudra, elle arrivera toujours en mesme temps au point D, le plus bas, et l'ayant pass\u00e8, et retournant, continuera a faire des all\u00e9es et venues toutes isochrones. L'autre propriet\u00e8 que j'ay trouv\u00e8 qui est merveilleuse aussi et tres utile a nostre sujet est que joignant ensemble deux platines HKA, HLB qui auroit chacune la figure des demies cycloides AGD, BD, en sorte que toute la hauteur HD devenue double de la hauteur de la cycloide DM, la boule attach\u00e8 au filet HD, en se pliant contre les platines HKA, HLB, parcourra avec son centre de gravit\u00e8 la roulette ADB, d'ou il est ais\u00e8 de voir que les vibrations d'un tel pendule doivent estre isochrones aussi bien que les rouleaux de la boule GG desquels cela est demonstr\u00e8.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.428\">Pour trouver donc les cycloides a un pendule de longueur donn\u00e9e, il faut prendre un rouleau dont le diametre soit la moiti\u00e8 de cette longueur, et la cycloide qu'il decrira sera celle qui est requise, de la quelle il n'est necessaire de prendre que les morceaux HK, HL, suivant que les vibrations du pendule seront amples. Et voila quant a cette premiere de vos difficultez.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.725\">La partie ABC marquoit ces platines cycloidales mais de cost\u00e8. Les voicy autrement\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill63.gif\"/></div>\npour vous les faire mieux comprendre. les lignes que j'y avois trac\u00e9es dessus vouloient dire qu'il y avoit de la courbure a cette platine et estoient au lieu d'une legere ombre.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.495\">Vous concevez bien naturellement que la figure \u00e0 la fin de ma precedente lettre estoit celle des cycloides pour le pendule de 3 pieds 8 lignes car je pense vous l'avoir envoi\u00e9e.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.500\">La partie D est le sommet de la verge du pendule par laquelle passe le fil de soye comme par une poulie, car ce filet est double comme vous voyez et s'attache ainsi entre les deux platines en haut. Les points E estoient aussi au lieu d'ombre pour marquer la partie EK de la petite main qui mesne la pendule, l'embrassant tout a l'entour, comme cette figure fait voir. Pour la grandeur des roues je crois vous l'avoir environ marqu\u00e9e comme elle est, la plus grande d'environ 2\u00bd pouces, mais ce n'est pas tant par ces grandeurs que doibt estre regl\u00e9e la quantit\u00e8 du contrepoids que par la hauteur de sa descente en 24 heures eu esgard \u00e0 la pesanteur du plomb du pendule, qui est dans mon horologe de plus d'une livre. Dans le dessein de vostre horologe, vous faites la poulie petite afin que vostre poids ne descende pas plus vite qu'il ne faut, mais les horologers ne jugent pas que cela soit bon, et c'est pourquoy ils ne font tourner la grande roue qu'en 2 heures plus tard, afin que la poulie ait plus de diametre. Enfin l'experience a fait voir que la forme dont je vous ai envoy\u00e8 le dessein reussit tres bien, et je vous conseillerois de la suivre; a quoy vous auriez bien plus de facilit\u00e8 si vous aviez la machine mesme devant vous.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.426\">La petite piece ronde sur la verge et les divisions servent a mettre la pendule au point qu'il faut sans qu'il soit besoin de hausser on baisser le plomb d'en bas qui demeure fixe. Mes divisions sont supput\u00e9es sur ces propositions icy, scavoir que le petit plomb coulant et la verge mesme de fer, qui est platte, pesent chacun 1/28 du grand plomb de pendule. Et si vous suivez cette proportion, ma division que je vous envoirray, conviendra \u00e0 vostre horloge. J'espere que tout ce que je vous viens d'escrire quoique a la haste, vous sera assez intelligible, si non vous n'aurez qu'a me le mander et trouverez toujours l'interprette en</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p12\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.</p>\n</div>\n</div>\n"
+}

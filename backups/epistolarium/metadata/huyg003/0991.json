@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "milieux",
+            "demonstration",
+            "mouvement"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0991"
+            },
+            {
+                "score": "82%",
+                "title": "1662-01-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0990"
+            },
+            {
+                "score": "79%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            },
+            {
+                "score": "78%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "78%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "77%",
+                "title": "1669-04-26 (Huygens, Christiaan - Nulandt, Franciscus Gulielmus de)",
+                "id": "huyg003/1728"
+            },
+            {
+                "score": "77%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "76%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "76%",
+                "title": "1692-04-11 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2751"
+            },
+            {
+                "score": "76%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-01",
+        "extraFields": [],
+        "appendixOf": "huyg003/0989",
+        "appendices": [],
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "?",
+        "recipient": "Cureau de la Chambre, Marin (1594-1669)",
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "pid": "huyg003/0991",
+        "language": "French"
+    },
+    "pid": "huyg003/0991",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.305\">Si vous persistez tousiours \u00e0 n'accorder pas un mouvement successif \u00e0 la lumiere et \u00e0 soustenir qu'il se fait en un instant, vous n'auez qu'\u00e0 comparer ou la facilit\u00e9, ou la fuitte et resistance plus ou moins grandes en differents milieux, et ce en une proportion diuerse, \u00e0 mesure que les milieux different d'auantage, elles pourront estre consider\u00e9es en une raison certaine et par consequent tomber dans le calcul aussi bien que le temps du mouvement. et ma demonstration y servira tousiours d'une mesme maniere.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.377\">Je n'ay pas estendu mon operation toute entiere et il n'a pas est\u00e9 necessaire puisque ma methode est imprim\u00e9e fort au long dans le 6<span class=\"sup\">me</span> tome du cours mathematique d'<span class=\"upername\">Herigone</span>, et que j'en ay assez dit pour estre entendu; si vous m'ordonnez de parcourir tous les destours de l'analyse en forme, je le feray; et je n'auray pas mesme beaucoup de peine \u00e0 faire la demonstration par composition, c'est a dire en parlant le langage d'<span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclide</span>.</p>\n</div>\n"
+}

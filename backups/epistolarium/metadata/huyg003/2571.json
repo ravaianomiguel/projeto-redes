@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "lack",
+            "vlacke",
+            "draeijen",
+            "bol",
+            "vat",
+            "glas",
+            "beter",
+            "waer"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-03-06 (Huygens, Christiaan - Leeuwenhoek, Antoni van)",
+                "id": "huyg003/2571"
+            },
+            {
+                "score": "86%",
+                "title": "1704-01-08 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0245"
+            },
+            {
+                "score": "86%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "85%",
+                "title": "1701-06-21 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0227"
+            },
+            {
+                "score": "85%",
+                "title": "1696-07-10 (Leeuwenhoek, Antoni van - Witsen, Nicolaas)",
+                "id": "leeu027/0168"
+            },
+            {
+                "score": "85%",
+                "title": "1700-07-27 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0216"
+            },
+            {
+                "score": "85%",
+                "title": "1700-01-02 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0207"
+            },
+            {
+                "score": "85%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "85%",
+                "title": "1702-04-28 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0237"
+            },
+            {
+                "score": "85%",
+                "title": "1705-03-03 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0254"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-03-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Delft (nl)]",
+        "recipient": "Leeuwenhoek, Antoni van (1632-1723)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2571",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2571",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Aen <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Ant. van Leeuwenhoeck</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">den 6 Mart. 90.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.304\">Sendt een Exemplaer van mijn boeck. Heb gedacht op sijn Experiment met den glasen bol in plaets van mijn vlacke cylindrische vat. Waerom dat sijn bol niet soo bequaem daertoe is. te weten om dat het lack in 't eerst van 't draeijen,\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill68.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill68.gif\"/></div>\nmoeijte heeft om naer AB op te klimmen. En daer nae als het glas vast gehouden werdt, soo is het lack genegen om nae C te trecken, waer door van het glas af gaet in E en F komt, en eerst weer op den grond moet sacken eer het nae 't midden D sich begeeft. daer om de vlacke bodem beter is. 't waer goet oock gewicht aen 't vat te voegen om in 't eerst beter te draeijen. Men kan een platte open doos van blick laeten maecken en met een glas toe decken. Ick send een stuckje Yslands Cristal om te sien of daar water uyt te halen is door sijn distillatie. sal bij gelegentheydt grooter senden.</p>\n</div>\n"
+}

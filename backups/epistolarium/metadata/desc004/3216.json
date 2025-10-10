@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-11-28 (Saumaise, Claude de - Descartes, Ren\u00e9)",
+                "id": "desc004/3216"
+            },
+            {
+                "score": "71%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "71%",
+                "title": "1640-11-22 (Courcelles, Etienne de - Episcopius, Simon)",
+                "id": "groo001/4935-02"
+            },
+            {
+                "score": "70%",
+                "title": "1655-06-02 (Huygens, Constantijn - Chamboni\u00e8res, Andre Champion de)",
+                "id": "huyg001/5412"
+            },
+            {
+                "score": "70%",
+                "title": "1674-08-03 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1996"
+            },
+            {
+                "score": "70%",
+                "title": "1684-05-29 (Bayle, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/2336"
+            },
+            {
+                "score": "70%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "70%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "70%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "70%",
+                "title": "1642-09-06 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5351"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "usures",
+            "second"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Saumaise, Claude de (1588-1653)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/3216",
+        "extra": {
+            "alt_id": [
+                "AM3-268-216",
+                "AT177",
+                "EJB242"
+            ]
+        },
+        "date": "1639-11-28",
+        "language": "French"
+    },
+    "pid": "desc004/3216",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.576\">Puisque vous avez eu le premier livre <span class=\"i\">des Usures,</span> il\nest raisonnable que vous ayez le second. Vous ne refuserez\ndonc pas \u00e0 celui-ci une place sur vos tablettes aupr\u00e8s de son\nfr\u00e8re. Si vous avez approuv\u00e9 la hardiesse que j'ai eue au\npremier, de d\u00e9fendre une opinion si particuli\u00e8re et qui\nchoque la commune, que direz-vous de ce second, o\u00f9 en\ncontinuant mes premiers errements, j'ai de plus os\u00e9 attaquer\nle ph\u00e9nix des lettr\u00e9s de tout ce pays et du monde entier,\nsi ses amis en sont crus? Cette libert\u00e9 ou plut\u00f4t t\u00e9m\u00e9rit\u00e9\nne m'a pas tant fait d'ennemis que les <span class=\"i\">Usures,</span> mais de plus\ngrands. Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span> entre autres, que vous connaissez,\na pris parti, et s'int\u00e9resse tout \u00e0 fait dans la cause d'<span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsius</span>.\nMais la v\u00e9rit\u00e9 m'est plus que tout et que toutes. Vous serez\nde mon avis, qui la maintenez en choses de grande importance, et moi en cette petite litt\u00e9rature qui n'est pas digne\nde d\u00e9chausser la v\u00f4tre. Vous recevrez donc, s'il vous pla\u00eet,\n<span class=\"pageBreak\"/>\nce petit pr\u00e9sent comme un gage du service que je vous ai\nvou\u00e9, et me croirez pour jamais,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.292\">Mons.<span class=\"sup\">r</span>,\n<br/>Votre tr\u00e8s humble et tr\u00e8s affectionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Saumaise</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Leyden, ce 22 Nov. 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.462\"><span class=\"i\">Adresse:</span>\n<br/>A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n"
+}

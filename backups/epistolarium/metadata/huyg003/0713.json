@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "hevelius",
+            "mittere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-01-27 (Boddens, Abraham - Huygens, Christiaan)",
+                "id": "huyg003/0713"
+            },
+            {
+                "score": "62%",
+                "title": "1628-06-10 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1272"
+            },
+            {
+                "score": "62%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "62%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "62%",
+                "title": "1662-08-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1042"
+            },
+            {
+                "score": "62%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "62%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "62%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "62%",
+                "title": "1627-07-10 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1156"
+            },
+            {
+                "score": "62%",
+                "title": "1659-06-07 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0624"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-01-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Boddens, Abraham (1638-1661)",
+        "pid": "huyg003/0713",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0713",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.149\">Egregii vestri Systematis Saturnii Exemplar, sese accepisse hac inclusa Clarissimus <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> mihi significavit, quam ut quid in ea contineatur scires, & ut candid\u00e8 meum officium praestarem Tibi mittere decrevi.\nId quod vides Calendarium Amici nostri <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Diderici Remberti filii</span> donum est.\nSyllogen illam <span class=\"rpername\" title=\"Brahe, Tycho (1546-1601)\">Tychonis</span> de qua Dominus <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span>, omnino mihi comparavi, quam cessante frigore Dantiscum mittere cogito, si quid autem una illic volueris mittere, vel curari, rogo demandes</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.349\">Nobilitatis Tuae Promptissimo <span class=\"rpername\" title=\"Boddens, Abraham (1638-1661)\">A. Boddens</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Dabam Lugduni Batavorum 27 Januarii 1660.</p>\n</div>\n<p lang=\"nl\" n=\"p5\" r=\"1.157\">Literas si quas digneris rescribere curabis deferri ten huijse van <span class=\"upername\">Elias Paulusz</span> over de Leege werf in de kalander moolen.</p>\n</div>\n"
+}

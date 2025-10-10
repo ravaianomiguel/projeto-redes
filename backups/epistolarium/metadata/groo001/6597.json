@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6597"
+            },
+            {
+                "score": "81%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "80%",
+                "title": "1643-10-10 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6474"
+            },
+            {
+                "score": "80%",
+                "title": "1643-12-19 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6604"
+            },
+            {
+                "score": "79%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "79%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "79%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "79%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "79%",
+                "title": "1643-10-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6508"
+            },
+            {
+                "score": "78%",
+                "title": "1642-11-25 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5970"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "coligni",
+            "guise",
+            "duc",
+            "bientost",
+            "cour",
+            "receu",
+            "mal"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6597",
+        "extra": {},
+        "date": "1643-12-15",
+        "language": "French"
+    },
+    "pid": "groo001/6597",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">[Monsieur,]</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.433\">J'ai receu la vostre sans date mais que je croi avoir est\u00e9 escrite environ le 8 Novembre. Icy la nouvelle va s'augmentant du mal receu par les Fran\u00e7oys en ces quartiers d'en haut. Mais on espere d'empescher la plus grande suitte par les gens et argent qu'on envoye soubs le <span class=\"rpername\" title=\"Tour d'Auvergne, Henri de la (1611-1675)\">viscomte de Turaine</span>. Cependant les dissensions de la cour, qui ont commenc\u00e9 \u00e0 paroistre avant l'emprisonnement du <span class=\"upername\">duc de Beaufort</span>, ne cessent point, mais ont produict un duel entre monsieur <span class=\"upername\">de Coligni</span>, fils du <span class=\"rpername\" title=\"Coligny, Gaspard de (1584-1646)\">marescal de Chastillon</span>, qui a est\u00e9 l'appellant, et le <span class=\"upername\">duc de Guise</span>, chacun assist\u00e9 d'un second. Le lieu du combat a est\u00e9 la Place Royale et monsieur <span class=\"upername\">de Coligni</span> est tomb\u00e9 deux fois; la seconde fois le <span class=\"upername\">duc de Guise</span> lui a est\u00e9 sur l'esp\u00e9 et l'a frapp\u00e9 avecq le plat. La reyne a commend\u00e9 \u00e0 toute quatre de se retirer de la cour.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">On croist que Monson s'est rendu ou se doibt rendre bientost et qu'il y a en Catalogne de nouvelles revoltes contre les Fran\u00e7ois. Monsieur Gorin, ambassadeur extraordinaire du roy de la Grand-Bretaigne, n'a pas faict encore son entr\u00e9e. Les affaires de ce roy ne vont pas mal et on croit que sa Majest\u00e9 aura bientost Plimuth. La maison du <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> \u00e0 Londres a est\u00e9 vol\u00e9e.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.574\">Je demeure\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">15 Decembre.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-08 (Huygens, Christiaan - Uylenburgh, Gerrit van)",
+                "id": "huyg003/1528"
+            },
+            {
+                "score": "45%",
+                "title": "1672-05-28 (Graaf, Reinier de - Swammerdam, Jan)",
+                "id": "swam001/0034"
+            },
+            {
+                "score": "45%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "43%",
+                "title": "1621-05-16 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0643"
+            },
+            {
+                "score": "43%",
+                "title": "1678-01-20 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0115"
+            },
+            {
+                "score": "42%",
+                "title": "1695-12-28 (Leeuwenhoek, Antoni van - Bleijswijk, Hendrik van)",
+                "id": "leeu027/0163"
+            },
+            {
+                "score": "42%",
+                "title": "1627-09-18 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/1173"
+            },
+            {
+                "score": "42%",
+                "title": "1637-12-14 (Spiring Silvercrona, Petter - Groot, Hugo de)",
+                "id": "groo001/3385"
+            },
+            {
+                "score": "42%",
+                "title": "1645-07-19 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/7448"
+            },
+            {
+                "score": "41%",
+                "title": "1676-02-05 (Baert, Pieter J. - Huygens, Christiaan)",
+                "id": "huyg003/2085"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "recipient": "Uylenburgh, Gerrit van (1625-1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1528",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1528",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Uylenburgh, Gerrit van (1625-1679)\">Ulenburg</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Eodem die.</p>\n</div>\n<p lang=\"?\" n=\"p3\" r=\"1.027\">of hij medailles te koop weet.</p>\n</div>\n"
+}

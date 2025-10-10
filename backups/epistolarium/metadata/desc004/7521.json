@@ -1,0 +1,94 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-02-23 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/7521"
+            },
+            {
+                "score": "73%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "69%",
+                "title": "1645-04-10 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6470"
+            },
+            {
+                "score": "67%",
+                "title": "1646-01-12 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/7517"
+            },
+            {
+                "score": "67%",
+                "title": "1645-12-20 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6510"
+            },
+            {
+                "score": "66%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "65%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "64%",
+                "title": "1643-12-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/6417"
+            },
+            {
+                "score": "63%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "63%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "60%",
+                "title": "1645-02-07 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6458"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "clerselier",
+            "f\u00e9vrier",
+            "descartes",
+            "gassendi",
+            "fois",
+            "lettre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Clerselier, Claude (1614-1684)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7521",
+        "extra": {
+            "alt_id": [
+                "AM7-016-521",
+                "AT422",
+                "EJB575"
+            ]
+        },
+        "date": "1646-02-23",
+        "language": "French"
+    },
+    "pid": "desc004/7521",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.286\">\u00abM. <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clerselier</span> obtint encore depuis, que non seulement\nle nom de M. <span class=\"rpername\" title=\"Gassendi, Pierre (1592-1655)\">Gassendi</span> para\u00eetrait partout par sa permission,\nmais qu'il adoucirait dans sa traduction certains termes de\nM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, qui, bien que tol\u00e9rables en latin, auraient \u00e9t\u00e9\ncapables de choquer en notre langue M. <span class=\"rpername\" title=\"Gassendi, Pierre (1592-1655)\">Gassendi</span>, qu'il\nvoulait raccommoder pour une bonne fois avec M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. Ce second service fut estim\u00e9 ce qu'il valait par\nM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, qui, par une lettre du 23 de F\u00e9vrier 1646\n<span class=\"i\">[en marge: Lettre MS. du 23 F\u00e9vrier],</span> remercia M. <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clerselier</span> de vouloir bien \u00eatre tout \u00e0 la fois son traducteur, son\napologiste et son m\u00e9diateur.\u00bb</p>\n</div>\n"
+}

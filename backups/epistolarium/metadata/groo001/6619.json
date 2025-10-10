@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-26 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6619"
+            },
+            {
+                "score": "90%",
+                "title": "1644-04-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6805"
+            },
+            {
+                "score": "89%",
+                "title": "1639-04-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4067"
+            },
+            {
+                "score": "89%",
+                "title": "1644-02-20 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6721"
+            },
+            {
+                "score": "89%",
+                "title": "1639-05-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4094"
+            },
+            {
+                "score": "89%",
+                "title": "1640-05-19 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4652"
+            },
+            {
+                "score": "89%",
+                "title": "1644-10-01 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7071"
+            },
+            {
+                "score": "89%",
+                "title": "1640-10-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4867"
+            },
+            {
+                "score": "89%",
+                "title": "1645-01-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7254"
+            },
+            {
+                "score": "89%",
+                "title": "1638-03-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3483"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ferme"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6619",
+        "extra": {},
+        "date": "1643-12-26",
+        "language": "Latin"
+    },
+    "pid": "groo001/6619",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.292\">Clades ad Danubium contrariis rumoribus augetur ab hostibus, minuitur a Gallis. In potestatem venere praeter ingentem militum numerum centuriones et alii provectioris militiae CXX, machinae XII, signa equestria et pedestria quinquaginta, equi et impedimenta ferme omnia. Tum vero cum Rothwila est reddita, ferme duo millia mutarunt militiam; praeda, quae magna illuc congesta erat, hosti obtigit. Galli omnibus in locis novum militem et pecunias colligunt.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.157\">Bene valere et reginam et proceres Suediae, et exercitus trans Albim in loca venisse opima et dominum <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvium</span> Osnabrugae pro regni suaque dignitate exceptum, est quod gaudeamus, nec minus, quod Danica illa controversia cum nostrorum honore ac commodo composita est.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.033\">Det Deus saepe audiamus talia idemque, clarissime domine, Claritatem vestram diu sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.209\">Claritati tuae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, XXVI Decembris 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"de\" n=\"p8\" r=\"1.058\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>:</span> 1643 - 26 Decembr.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.468\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelbomio</span>.</p>\n</div>\n"
+}

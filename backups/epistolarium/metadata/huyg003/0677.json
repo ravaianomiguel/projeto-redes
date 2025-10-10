@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-10-30 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0677"
+            },
+            {
+                "score": "72%",
+                "title": "1659-09-22 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0669"
+            },
+            {
+                "score": "71%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "71%",
+                "title": "1659-11-28 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0686"
+            },
+            {
+                "score": "71%",
+                "title": "1658-09-06 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0511"
+            },
+            {
+                "score": "71%",
+                "title": "1658-12-27 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0559"
+            },
+            {
+                "score": "71%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "70%",
+                "title": "1664-08-01 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1248"
+            },
+            {
+                "score": "70%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "70%",
+                "title": "1658-09-16 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0515"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "kinnerum",
+            "hodiernae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0678"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Gent (be)]",
+        "pid": "huyg003/0677",
+        "extra": {},
+        "date": "1659-10-30",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0677",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.325\">Epistola cum Systemate ad <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinnerum</span>. Alterum ad <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gottignium</span> Romam. Tertium ad <span class=\"rpername\" title=\"Hodierna, Giovanni Battista (1597-1660)\">Hodiernam</span> in Sicilia quod Caramuel curabit lubens. Theoremata de Superficie Conoidum et Sphaeroidum. Ut de suis inventis mittat quod promisit.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">30 oct. 1659.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Patri <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio a Sto Vincentio</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.015\">Vir Clarissime</p>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.206\">Mitto exemplaria Systematis Saturnij quae ad Dominos <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinnerum</span> et <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">de Gottignies</span> te curaturum suscepisti.\nFretus humanitate tua tertium quoque adjunxi, <span class=\"rpername\" title=\"Hodierna, Giovanni Battista (1597-1660)\">Johanni Hodiernae</span> destinatum, quod, si fieri possit, una cum altero illo Romam perferri optaverim, ubi si traditum fuerit Domino <span class=\"upername\">Caramueli</span> magno scientiarum atque ipsius <span class=\"rpername\" title=\"Hodierna, Giovanni Battista (1597-1660)\">Hodiernae</span> fautori, inde quin tuto in Siciliam perventurum sit, non est dubitandum. Quod scribis opusculum meum te cum voluptate percurrisse, gaudeo sane, num vero hypothesin istam plane approbes non addis, unde scrupulos fortasse aliquos tibi restare suspicor; quos tamen si mihi ostenderis, puto me non difficulter removere posse. Ecce tibi porro quae de Conoidum et Sphaeroidum superficiebus theoremata pollicitus sum quae eadem quoque literis ad Dominum <span class=\"rpername\" title=\"Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)\">Kinnerum</span> quas tibi commendo, inclusi. Memento autem quid vicissim mihi pro his rependere promiseris scitoque nec magis cupido ejusmodi rerum aut magis sincero aestimatori illa te mittere posse. Vale.</p>\n</div>\n"
+}

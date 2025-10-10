@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-12-29 (Boetzelaer, Assuerus van den - Huygens, Constantijn)",
+                "id": "huyg001/4508"
+            },
+            {
+                "score": "62%",
+                "title": "1646-11-07 (Plasse, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/4480"
+            },
+            {
+                "score": "61%",
+                "title": "1641-06-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5236"
+            },
+            {
+                "score": "61%",
+                "title": "1637-09-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3274"
+            },
+            {
+                "score": "59%",
+                "title": "1639-12-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4423"
+            },
+            {
+                "score": "59%",
+                "title": "1638-02-13 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3454"
+            },
+            {
+                "score": "59%",
+                "title": "1640-06-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4687"
+            },
+            {
+                "score": "59%",
+                "title": "1641-06-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5244"
+            },
+            {
+                "score": "59%",
+                "title": "1639-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4173"
+            },
+            {
+                "score": "59%",
+                "title": "1640-04-23 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/4616"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "troepen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boetzelaer, Assuerus van den (fl. 1637-1673)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Gennep (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4508",
+        "extra": {},
+        "date": "1646-12-29",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4508",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.195\">Men vertelt ten onrechte, dat ik aan de troepen van den <span class=\"rpername\" title=\"Brandenburg, Friedrich Wilhelm von (1620-1688)\">Keurvorst van Brandenburg</span> den toegang in Gennep geweigerd heb, en beschuldigt mij ook van andere dingen.\nHet zou echter beter zijn, dat die troepen er niet kwamen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ce 29 de Decembre 1646, Gennep.</p>\n</div>\n</div>\n"
+}

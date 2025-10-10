@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "verstaan"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-09-30 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0077"
+            },
+            {
+                "score": "85%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "82%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "82%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "82%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "81%",
+                "title": "1683-07-22 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0073"
+            },
+            {
+                "score": "81%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "81%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "81%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "81%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "4-156"
+        },
+        "date": "1683-09-30",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Heinsius, Antoni (1641-1720)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0077",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0077",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.321\">Sijn Exc<span class=\"sup\">e</span>: M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Heinsius, Antoni (1641-1720)\">Antonj Heinsius</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.302\">Hier nevens gaan mijne laaste observatien die ik aende aende (!) Co: Soc: heb gesonden, ik wil hoopen dat die Sijn Ex<span class=\"sup\">e</span>: sullen bevallen, dat ik gaarne tsijnder tijt sal verstaan. Gisteren heeft d' H<span class=\"sup\">r</span>: M<span class=\"sup\">r</span>: <span class=\"rpername\" title=\"Bleijswijk, Hendrik van (1640-1703)\">H: van Bleijswijk</span> mij bekent gemaakt dat Sijn Ex<span class=\"sup\">e</span>: sal thuijs komen, dat mij lief was te verstaan, en sullen met verlangen Sijn Ex<span class=\"sup\">e</span>: te gemoet sien, en sal onder des blijven Sijn Ex<span class=\"sup\">e</span>:</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p3\" r=\"1.143\">Onderdanigste Dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span></p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">dese 30. 7mb<span class=\"sup\">r</span>. 83. jn Delft.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">[Miss. <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhouck</span> Delft 30 Sept 1683 R. 8 Octob.]</p>\n</div>\n"
+}

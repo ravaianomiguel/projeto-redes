@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-17 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6541"
+            },
+            {
+                "score": "80%",
+                "title": "1643-06-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6273"
+            },
+            {
+                "score": "79%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "79%",
+                "title": "1643-07-25 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6336"
+            },
+            {
+                "score": "79%",
+                "title": "1643-11-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6548"
+            },
+            {
+                "score": "78%",
+                "title": "1643-11-24 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6554"
+            },
+            {
+                "score": "78%",
+                "title": "1643-03-17 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6136"
+            },
+            {
+                "score": "78%",
+                "title": "1643-05-09 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6209"
+            },
+            {
+                "score": "78%",
+                "title": "1643-04-11 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6169"
+            },
+            {
+                "score": "78%",
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5925"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "guerre",
+            "paix",
+            "marescal",
+            "suede"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6541",
+        "extra": {},
+        "date": "1643-11-17",
+        "language": "French"
+    },
+    "pid": "groo001/6541",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.537\">J'ay receu les vostres du 12 et du 19 d'Octobre. Il me semble que les forces de la Republique de Venise et du grand-duc ne sont pas moindres que celle des Barbarins et pourtant que la guerre pourroit bien durer en Italie, les roys qui se souloient entremettre n'ayant pas grande auctorit\u00e9 pour y procurer la paix tandis qu'eux-mesmes sont en guerre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.269\">Les conseils icy vont bien pour les alliez et [on] se rejouit en des progres de <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torsenson</span> et <span class=\"rpername\" title=\"K\u00f6nigsmarck, Hans Christoff von (1600-1663)\">Coningsmarc</span>, Eulemberg estant pris et Cracau chass\u00e9 de la Pomeranie. La maison de Brunswic demande la neutralit\u00e9 \u00e0 la Suede.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.386\">Ceux qui viennent de Suede nous rapportent la sant\u00e9 de la reine et de nos seigneurs les regens, et les nopces du <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span> avecq une Bielke.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.548\">On minute icy quatorze edicts pour trouver de l'argent. Les soldats sont en leurs quartiers exceptez ceux qui sont avecq le <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">marescal de Guebrian</span>, de qui vous aur\u00e9s plutost les nouvelles que nous. Le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte de Harcourt</span> va en Londres avecq quelques articles que le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span> lui a donn\u00e9s pour la paix. Les ambassadeurs de France pour la paix generale sont en Hollande et traisnent l'affaire tant qu'ils peuvent.\nMonsieur le <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> semble desirer la continuation de la guerre.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.789\">Monsieur, je suis\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">XVII Novembris 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1426A",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1629-09-24",
+        "language": "Latin"
+    },
+    "pid": "groo001/1426A",
+    "keywords": {
+        "words": [
+            "arabice",
+            "vidisse",
+            "plures",
+            "libros"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1629-09-24 (Groot, Willem de - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/1426A"
+            },
+            {
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/3135"
+            },
+            {
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "82%",
+                "id": "groo001/4301"
+            },
+            {
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/1189"
+            },
+            {
+                "title": "1643-01-24 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/6049"
+            },
+            {
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "81%",
+                "id": "groo001/0661"
+            },
+            {
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "score": "81%",
+                "id": "groo001/6486"
+            },
+            {
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "score": "81%",
+                "id": "groo001/5303"
+            },
+            {
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "score": "81%",
+                "id": "groo001/4367"
+            },
+            {
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "score": "81%",
+                "id": "groo001/3438"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.233\"><span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golius</span> ex oriente trecentos circiter libros bibliothecae publicae sibique advexit, plures empturus si plus pecuniae ad manum fuisset. Indiculum mihi promisit, quem ubi accepero transmittam. Ait ille habere se Avicennae philosophica opera magni pretii, vidisse\netiam Arabice octodecim Aristotelis de Animalibus libros, quorum octo posteriores nobis exciderunt, ex quibus ipse secum attulit 13<span class=\"sup\">um</span>, 14<span class=\"sup\">um</span>, 15<span class=\"sup\">um</span>. Vidisse etiam se multo plures in <span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristotelem</span> commentarios quam quorum nomina ad nos pervenerunt. Plurima denique e Graecis versa Arabice extare quae Graece deperdita comploramus. Alcoranum negat in nostris partibus unquam visum nisi qui supposititius fuerit,\neius versionem genuinam corrupto hoc saeculo edi minus e re christiana esse. Plura iam non addam,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Gul. Grotius</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.102\">XXIV Septembris 1629, Hagae Comitis.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p4\" r=\"1.032\"><span class=\"i\">In dorso staat in een andere, onbekende hand:</span> <span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golii</span> bibliotheca m[anu]s[criptorum]. Avicennae ph[ilosoph]ica. Ar[istote]lis de Animalibus 13, 14, 15<span class=\"sup\">us</span>. Arabicae versiones ex Graecis deperditis. Alcoranus.</p>\n</div>\n"
+}

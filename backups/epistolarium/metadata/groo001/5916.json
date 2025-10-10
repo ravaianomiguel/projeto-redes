@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-10-14 (Groot, Hugo de - Maisonblanche, de)",
+                "id": "groo001/5916"
+            },
+            {
+                "score": "76%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "75%",
+                "title": "1641-06-29 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5255"
+            },
+            {
+                "score": "75%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "75%",
+                "title": "1643-07-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6346"
+            },
+            {
+                "score": "75%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "75%",
+                "title": "1644-06-04 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6895"
+            },
+            {
+                "score": "75%",
+                "title": "1642-11-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5958"
+            },
+            {
+                "score": "75%",
+                "title": "1642-10-17 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5923"
+            },
+            {
+                "score": "74%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "siege"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Maisonblanche, de (fl. 1642)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "groo001/5916",
+        "extra": {},
+        "date": "1642-10-14",
+        "language": "French"
+    },
+    "pid": "groo001/5916",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.475\">Je vous suis bien oblig\u00e9 des novelles qu'il vous a pleu me mander du 18 du May. On dit icy qu'Asac est aux Turcqs et le temps entre la date de vostre lettre et la reception, qui est auduord'huy, est assez long pour avoir tel et autres changements.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.493\">Les amis en France vous manderont les malheureuses fins de messieurs <span class=\"rpername\" title=\"Coiffier de Ruz\u00e9, Henry (1620-1642)\">Cinq-Mars</span> et <span class=\"rpername\" title=\"Thou, Fran\u00e7ois Auguste de (1607-1642)\">de Thou</span>, comment le roy par la famine a pris Perpignan et mis guarnison dans Sedan sans coup ferir.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.356\">Je me contenteray de vous dire que noz Suedois continuent \u00e0 bien faire, que le <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescal Torstenton</span> a faict quitter le siege de Glogau et <span class=\"rpername\" title=\"K\u00f6nigsmarck, Hans Christoff von (1600-1663)\">Coningmarck</span> le siege de Zeist.\nOutre cela cestuy-l\u00e0 a battu l'arriere-guarde de l'arm\u00e9e imperiale \u00e0 la retraitte et cettuy-cy metz soubz contribution la Saxe et la Franconie et a donn\u00e9 telle peur aux electeurs, qu'ils se sont hastez tous pour s'assembler \u00e0 Francfort et faire venir l'empereur \u00e0 la paix.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.265\">L'<span class=\"rpername\" title=\"Brandenburg, Friedrich Wilhelm von (1620-1688)\">electeur de Brandenburg</span> a envoy\u00e9 une ambassade solennelle en Suede pour obtenir la neutralit\u00e9, ce que je croy que reussira. On commancera aussi \u00e0 parler de marier nostre reine, qui est parvenue \u00e0 l'aage d'entre seize et dix-sept ans.\nJe vien de la cour, o\u00f9 j'ay laiss\u00e9 le roy en bonne disposition et monsieur le cardinal en meilleure que cy-devant.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.522\">Je suis, monsieur,\n<br/>vostre tres humble serviteur,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le 14 d'Octobre 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Maisonblanche, de (fl. 1642)\">Maison Blanche</span>.</p>\n</div>\n"
+}

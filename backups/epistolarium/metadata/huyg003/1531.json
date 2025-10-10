@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "ens",
+            "existentiam",
+            "existere",
+            "necessariam",
+            "natura",
+            "perfectiones",
+            "involvit",
+            "conciperetur",
+            "imperfectionem",
+            "determinata",
+            "desinitioni",
+            "extra",
+            "demonstrare",
+            "existeret",
+            "deum",
+            "sufficientia",
+            "existens",
+            "praeditum",
+            "entis",
+            "naturam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-10 (Spinoza, Baruch - Huygens, Christiaan)",
+                "id": "huyg003/1531"
+            },
+            {
+                "score": "89%",
+                "title": "1666-05 (Spinoza, Baruch - Huygens, Christiaan)",
+                "id": "huyg003/1541"
+            },
+            {
+                "score": "85%",
+                "title": "1666-01-07 (Spinoza, Baruch - Huygens, Christiaan)",
+                "id": "huyg003/1513"
+            },
+            {
+                "score": "78%",
+                "title": "1648-06-04 (Descartes, Ren\u00e9 - Arnauld, Antoine)",
+                "id": "desc004/8633"
+            },
+            {
+                "score": "77%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "77%",
+                "title": "1641-08 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/5311"
+            },
+            {
+                "score": "76%",
+                "title": "1648-06-03 (Arnauld, Antoine - Descartes, Ren\u00e9)",
+                "id": "desc004/8632"
+            },
+            {
+                "score": "76%",
+                "title": "1648-07-29 (Descartes, Ren\u00e9 - Arnauld, Antoine)",
+                "id": "desc004/8641"
+            },
+            {
+                "score": "76%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f7"
+            },
+            {
+                "score": "76%",
+                "title": "1643 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6421"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Voorburg (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Spinoza, Baruch (1632-1677)",
+        "pid": "huyg003/1531",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1531",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.010\">Viro Amplissimo, ac Prudentissimo B.D.S.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.020\">Amplissime Vir,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.325\">Quod in tua epistola, 10 Februarii ad me data, aliquo modo mihi erat obscurum, in ultima, 30 Martii scripta, optime enucleasti. Quoniam igitur, quae propri\u00e8 tua sit sententia, novi, statum Quaestionis talem, qualem eum concipis, ponam; an scilicet non nisi unum sit Ens, quod sua sussicientia, vel vi subsistit; quod non tantum affirmo, sed etiam demonstrare in me suscipio, hinc nimirum, quod ejus natura necessariam involvit existentiam; licet hoc ipsum facillime ex Dei intellectu, (quemadmodum ego in Propositione II. Demonstrationum mearum Geometricarum in <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesii</span> Principia praestiti) aut ex aliis Dei attributis demonstrare licet. Rem ergo ut aggrediamur, in antecessum breviter ostendam, quas proprietates Ens, necessariam includens existentiam, habere debet: nimirum</p>\n<p lang=\"la\" n=\"p4\" r=\"1.210\">I<span class=\"sup\">o</span>. Id esse aeternum: si enim determinata duratio ei attribueretur, Ens istud, extra determinatam durationem, ut non existens, vel ut necessariam non involvens existentiam, conciperetur; quod desinitioni suae repugnat.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.248\">II<span class=\"sup\">o</span>. Id simplex, non vero ex partibus compositum esse. Partes namque componentes natura & cognitione priores sint oportet, qu\u00e0m id, quod compositum est: quod in eo, quod sua natura aeternum est, locum non habet.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.176\">III<span class=\"sup\">o</span>. Id non determinatum, sed sol\u00f9m infinitum posse concipi. Quippe si istius Entis natura determinata esset, & etiam determinata conciperetur, illa natura, extra eos terminos, ut non existens conciperetur; quod cum definitione sua quoque pugnat.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.180\">IV<span class=\"sup\">o</span> Id indivisibile esse. Si enim esset divisibile, in partes vel ejusdem, vel diversae naturae dividi posset; si hoc, destrui, & ita non existere posset, quod desinitioni adversum est. Et si illud, pars quaelibet necessariam per se existentiam includeret, & hoc pacto unum sine alio existere, & per consequens concipi, & propterea illa Natura, ut finita, comprehendi posset, quod, per antecedens, definitioni adversatur. Hinc videre est, quod, si ejusmodi Enti aliquam velimus adscribere imperfectionem, statim in contradictionem incidamus. Nam sive imperfectio, quam tali vellemus affingere Naturae, in quodam defectu, aut terminis quibusdam, quos istiusmodi Natura possideret, vel in aliqu\u00e0 mutatione, quas virium defectu \u00e0 causis externis pati posset, sita esset; e\u00f2 semper redigemur, eam Naturam, quae necessariam involvit existentiam, non existere, vel haud necessario existere; & idcirco concludo,</p>\n<p lang=\"la\" n=\"p8\" r=\"1.236\">V<span class=\"sup\">o</span>. Id omne, quod necessariam includit existentiam, nullam in se habere posse imperfectionem, sed meram debere exprimere perfectionem.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.179\">VI<span class=\"sup\">o</span>. Porro, quoniam non nisi ex perfectione provenire potest, ut aliquod Ens sua sufficientia, & vi existat, sequitur, si supponamus Ens, quod non omnes exprimit perfectiones, sua natura existere, etiam nos debere supponere illud quoque Ens existere, quod omnes comprehendit in se perfectiones. Si enim minori potentia praeditum sua sufficientia, quanto magis aliud majori potentia praeditum existit.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.246\">Ut denique ad rem accedamus, affirmo non nisi unicum posse Ens esse, cujus existentia ad suam naturam pertinet, illud nimirum Ens tantum, quod omnes in se habet perfectiones, quodque Deum nominabo. Quippe si aliquod ponatur Ens, ad cujus naturam existentia pertinet, illud Ens nullam in se continere imperfectionem, sed omnem exprimere debet perfectionem (per notam 5.); Et propterea natura illius Entis ad Deum, (quem (per notam 6.) etiam existere statuere debemus) pertinere debet, quia omnes perfectiones, nullas vero imperfectiones in se habet. Nec extra Deum existere potest: nam si vel extra Deum existeret, una eademque Natura, quae necessariam involvit existentiam, duplex existeret; quod, juxta antecedentem demonstrationem, est absurdum. Ergo nihil extra Deum, sed solus Deus est, qui necessariam involvit existentiam. Quod erat Demonstrandum.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.053\">Haec sunt, Amplissime Vir, quae hoc tempore ad hanc rem demonstrandam in medium proferre scio. Optem, ut tibi demonstrare liceat, me esse, &c.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p12\">Voorburgi, die 10 Aprilis 1666.</p>\n</div>\n</div>\n"
+}

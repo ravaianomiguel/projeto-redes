@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-04-19 (Descartes, Ren\u00e9 - Heereboort, Adrianus)",
+                "id": "desc004/7585"
+            },
+            {
+                "score": "77%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "77%",
+                "title": "1634-08-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1946"
+            },
+            {
+                "score": "76%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "76%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "76%",
+                "title": "1647-05-04 (Descartes, Ren\u00e9 - Leiden, Curators of the university)",
+                "id": "desc004/7588"
+            },
+            {
+                "score": "76%",
+                "title": "1631-11-21 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1697"
+            },
+            {
+                "score": "76%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "76%",
+                "title": "1640-04-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4589"
+            },
+            {
+                "score": "76%",
+                "title": "1615-06-05 (Groot, Hugo de - Walaeus, Antonius)",
+                "id": "groo001/0410"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "disputationibus",
+            "ideam",
+            "peto"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Heereboort, Adrianus (1614-1661)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "desc004/7585",
+        "extra": {
+            "alt_id": [
+                "AM7-280-585",
+                "AT474",
+                "EJB639"
+            ]
+        },
+        "date": "1647-04-19",
+        "language": "Latin"
+    },
+    "pid": "desc004/7585",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.014\">Clarissime vir, amice integerrime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.230\">Rogaveram nuper ut velles significare quid sit actum\nin desputationibus theologicis, die 27 Martii 1647 apud\nvos habitis, quod me scire mea intersit: nunc vero\nidem etiam peto de quibusdam aliis disputationibus, in\nquibus, ut audio, praetendebatur me scripsisse ideam nostrae libertatis majorem esse quam ideam Dei. Hoc, inquam,\n<span class=\"pageBreak\"/>\na te peto, si disputationibus istis interfueris; sin minus,\nut ab aliquo alio, qui fuerit auritus et oculatus testis, mihi\ncures significari. Vale, et amare perge.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.295\">Clarissime vir,\n<br/>Tibi addictissimum,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Egmundae, 19 Apr. 1647.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.210\"><span class=\"i\">Adresse:</span>\n<br/>Aen Myn Heer\n<br/>Myn Heer <span class=\"rpername\" title=\"Heereboort, Adrianus (1614-1661)\">Heereboor</span>\n<br/>Professor Philosophiae, etc.\n<br/>tot Leyden.</p>\n</div>\n"
+}

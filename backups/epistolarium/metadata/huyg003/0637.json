@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0637"
+            },
+            {
+                "score": "87%",
+                "title": "1659-02-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0582"
+            },
+            {
+                "score": "86%",
+                "title": "1657-09-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0408"
+            },
+            {
+                "score": "85%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "85%",
+                "title": "1651-10-25 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0100"
+            },
+            {
+                "score": "85%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "84%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "84%",
+                "title": "1658-02-15 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0460"
+            },
+            {
+                "score": "84%",
+                "title": "1659-07-15 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0638"
+            },
+            {
+                "score": "84%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parabolicae",
+            "hyperboles",
+            "basi",
+            "basin",
+            "portio",
+            "theorema",
+            "parabolae",
+            "rectae",
+            "lineae",
+            "aequalis",
+            "brevi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "pid": "huyg003/0637",
+        "extra": {},
+        "date": "1659-07",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0637",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.271\">Librum tuum quem jam ad umbilicum perductum existimo per Silvaducenses aurigas expectabo, quando alia opportunitas non datur. lubentissimeque quotquot exemplaria ejus miseris distribuam. In meo pauculae adhuc figurae imprimendae restant. Itaque brevi accipies <span class=\"i\">\u03c7\u1f71\u03bb\u03f0\u03b5\u03b1 \u1f00\u03bd\u03c4\u1f76 \u03c7\u03c1\u03c5\u03c3\u03b5\u1f77\u03c9\u03bd</span> videlicet. Quamquam tamen argumenti dignitate confisus Serenissimo Principi <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo</span> magni Etruriae Ducis fratri illum nuncupavi gratissimum mihi facies si ostenderis qu\u00e2 vi\u00e2 optime deferendum curem, namque et tua ad amicos Florentinos credo missurus est quibus utinam itineris socius accedam. <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Dettonvilij</span> inventa merito admiraris; sed et errorem in Theoremate omnium novissimo recte perspexisti, qui emendari tamen potest si unum hoc Theorema aliter concipiatur. admonui jam pridem ea de re autorem, sed <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcavium</span> ab urbe abesse opinor, ad quem literas meas inscripseram. Miror quod scribis te necdum illa vidisse, quae de Conoidum et sphaeroidum superficiebus inveni. Annus enim atque amplius est cum tibi omnia impertij teque ea accepisse\nsignificasti. Itaque in memoriam redi inveniesque proculdubio in aliqua\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill149.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill149.gif\"/></div>\nmea epistola si quas asservas. De Linea autem Parabolica hujusmodi Theorema est.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.051\">Sit Parabolae portio recta <span class=\"math\">ABC</span>, eamque ad terminos basis contingant rectae <span class=\"math\">AD</span>, <span class=\"math\">CD</span>, concurrentes in <span class=\"math\">D</span>. Esto item hyperboles portio <span class=\"math\">EFG</span>, cujus dimidius axis transversus <span class=\"math\">FH</span> aequalis sit basi parabolae <span class=\"math\">AC</span>; tota autem <span class=\"math\">HI</span> quae a centro sectionis ad basin usque portionis extenditur, aequet duas\nsimul <span class=\"math\">AD</span>, <span class=\"math\">DC</span>. Jam si <span class=\"math\">HK</span> aequalis fuerit curvae parabolicae <span class=\"math\">ABC</span>, et ducatur <span class=\"math\">LKM</span> parallela basi <span class=\"math\">EG</span> fiatque parallelogrammum <span class=\"math\">EM</span> eandem cum portione basin habens, cujusque latus basi oppositum transeat per <span class=\"math\">K</span>. Aio hoc \u25ad aequale esse hyperboles portioni <span class=\"math\">EFG</span>. Unde itaque connexio quadraturae hyperboles cum dimensione lineae parabolicae manifesta evadit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.337\">Quod si autem novam editionem Geometriae <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> quam <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenius</span> procuravit nondum vidisti est quod tecum communicem insigne inventum juvenis cujusdam nostratis <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratij</span> nomine. Hic investigans parabolicae lineae mensuram quam mihi inventam resciverat, hanc primum quidem assecutus est, deinde vero ulterius inquirens curvarum quoddam genus reperit (et quidem earum quae Geometricae censentur) quibus rectas lineas absolut\u00e8 aequales constitui posse docuit. prima earum et simplicissima est paraboloides illa in qua applicatarum ad axem cubi sunt inter se sicut quadrata abscissarum ad verticem. Exemplum adderem sed brevi quid rei sit e libro illo quem dixi addisces, nisi forte jam didicisti. Non est itaque quod ultra naturae repugnare existimes curvam rectae aequalem inveniri.</p>\n</div>\n"
+}

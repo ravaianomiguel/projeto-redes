@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "v\u00f3tre",
+            "derniere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-09-14 (Estienne - Huygens, Christiaan)",
+                "id": "huyg003/1760"
+            },
+            {
+                "score": "82%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "81%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "80%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/6459"
+            },
+            {
+                "score": "80%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "80%",
+                "title": "1659-08 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0649"
+            },
+            {
+                "score": "80%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "80%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "id": "desc004/8678"
+            },
+            {
+                "score": "80%",
+                "title": "1662-08-30 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1053"
+            },
+            {
+                "score": "79%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-09-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Chartres (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Estienne (fl. 1668-1673)",
+        "pid": "huyg003/1760",
+        "language": "French"
+    },
+    "pid": "huyg003/1760",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a Chartres ce samedy 14 Septembre 69</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.471\">Si j'auois employ\u00e9 toutte ma vie a m'acquerir L'honneur de v\u00f3tre Bienueillance ie ne pourois pas en souhaitter des marques plus sensibles et plus auantageuses que l'explication de vos Pendules. V\u00f3tre derniere me resoult entieremeut touttes les diflicultez que j'auois pris la libert\u00e9 de vous proposer; elle est en des termes si genereux et si particuliers, que ie vous auo\u00fce qu'elle m'estonne autant qu'elle\nm'oblige puis que ie n'en trouue aucune cause que dans la seule bont\u00e9 de v\u00f3tre naturel. Vous pouuez estre assur\u00e9, Monsieur, qu'il ne faut qu'vn coeur tel que ie l'ay pour publier hautement cette derniere obligation: Mais pour la mesurer par vn digne remerciment il me faudroit vn genie plus fort que le mien, et ainsy si ie suis peu eloquent a vous en faire vn compliment il me suffira de vous dire, s'il vous plaist, que ie perderay plutost mon nom que le ressentiment des faueurs dont vous m'auez combl\u00e9, apres lesquelles quoyque ie fasse, ie ne puis jamais estre tant que ie desire ni tant que ie dois</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Estienne (fl. 1668-1673)\">Estienne</span>.</p>\n</div>\n</div>\n"
+}

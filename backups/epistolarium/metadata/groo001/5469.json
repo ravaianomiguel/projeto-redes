@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-11-16 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/5469"
+            },
+            {
+                "score": "86%",
+                "title": "1638-12-04 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3877"
+            },
+            {
+                "score": "86%",
+                "title": "1640-09-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4815"
+            },
+            {
+                "score": "85%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "83%",
+                "title": "1641-05-04 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/5171"
+            },
+            {
+                "score": "83%",
+                "title": "1639-10-15 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4339"
+            },
+            {
+                "score": "83%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "83%",
+                "title": "1643-05-30 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6234"
+            },
+            {
+                "score": "83%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            },
+            {
+                "score": "83%",
+                "title": "1635-08-12 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2232"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "suediae",
+            "heufdio",
+            "mense",
+            "regno"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/5469",
+        "extra": {},
+        "date": "1641-11-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/5469",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.165\">Accepi ab <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufdio</span> quater mille thaleros imperiales deque iis apocham D. <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufdio</span> dedi. Eam quantitatem rogo Excellentia vestra velit in solutum imputari in id, quod <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">rex Galliae</span> mense Decembri regno Suediae ex federe debebit. Ego vicissim eam accepto feram in salarium semestre, quod mihi eodem mense debebitur a regno Suediae. Omnium rerum pretia tot novis oneribus hic plus tertia parte creverunt. Ad id si accederet solutionis dilatio, par oneri non essem. Ego Excellentiae vestrae in me bonitatem saepissime expertus ad eam non necessario tantum, sed et libenter confugio Deumque precor, ut diu ei et per eam Suediae ipsi res prosperas largiatur.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.294\">Exc. vestrae omni observantia et obsequio addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, 6/16 Novembris 1641.</p>\n</div>\n</div>\n"
+}

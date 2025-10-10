@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "librum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-03-19 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0731"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "80%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "80%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "80%",
+                "title": "1637-05-22 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3089"
+            },
+            {
+                "score": "80%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "80%",
+                "title": "1641-10-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5441"
+            },
+            {
+                "score": "80%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "80%",
+                "title": "1651-10-06 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0096"
+            },
+            {
+                "score": "80%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-03-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0731",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0731",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.112\">Remitto ecce volumen quod me perlegere voluisti doctum sane atque utile, de quo plurimum tibi debebunt Geometriae studiosi. Exercitationum novam editionem tuo nomine <span class=\"rpername\" title=\"Duyk, Adriaan (1628-)\">Ducquius</span> mihi attulit. Gratiam habeo pro munere, proque iterata cura in commentariolo meo adhibita. In praefatione vellem minus invidioso\ntitulo me ornasses, potiusque rei veritatem quam affectum erga me mum consuluisses. In propositione 4 verba illa <span class=\"i\">Om nu tot de eerst voor gestelde questien &c.</span> debuissent ipsam propositionem immediat\u00e8 praecessisse, atque ita me scripsisse opinor. Librum suum Dominus <span class=\"rpername\" title=\"Witt, Johan de (1625-1672)\">de Wit</span> mihi donavit, qui eleganter excusus est, atque ut decuit \u00e0 tali viro deque tali argumento conscriptum. Si quid ipse nunc agam quaeris, scito additamentum quoddam ad priorem horologij descriptionem me parare ubi demonstrationem de linea illa penduli moderatrice et alia quaedam exposita dabo. Vale.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.033\">In tractatu pauca quaedam annotasse me invenies plumbo hispanico, atque ea non admodum magni momenti. Properavi evolvere quia typographos moram non ferre significabas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.228\"><span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisij</span> librum credo \u00e0 Bibliopola <span class=\"upername\">Brounio</span> tibi missum.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">19 Martii 1660.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.147\">Myn Heer Myn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span> Professor der Mathematycken. In de Heeresteegh\n<br/>Tot Leyden.\n<br/>Cito\n<br/>Cito</p>\n</div>\n"
+}

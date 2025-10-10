@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "coelum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-08-27 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1452"
+            },
+            {
+                "score": "80%",
+                "title": "1656-03-08 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0267"
+            },
+            {
+                "score": "80%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "80%",
+                "title": "1665-12-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1506"
+            },
+            {
+                "score": "79%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "79%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "78%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "78%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "78%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "78%",
+                "title": "1660-08-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0770"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-08-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1452",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1452",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.396\">Epistolam Astronomicam hisce adiunctam Rom\u00e2 herj accepi a Clarissimo <span class=\"rpername\" title=\"Ricci, Michael Angelo (1619-1692)\">Riccio</span>.\nRogat autem, tam suo, quam amicorum qui illic coelestia curant, nomine, vt eam continu\u00f2 ad te transmittam, quo nimirum accuratis illis telescopijs tuis obseruare possis, num euentus, auctoris praedictionj responsurus sit.\nQuod ad me attinet, fateor me ijs instrumentis destitutum, quae tam prop\u00e8 coelum nobis admouent.\nAliorum itaque experimentis stabo lubens; sed tuis praesertim, quorum <span class=\"i\">\u1f00\u03f0\u03c1\u1f77\u03b2\u03b5\u03b9\u03b1</span> mihi iamdiu nota est.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.240\">Si quid igitur tibi otij erit, et si coelum faueat, quaeso vt hanc operam reliquis, quas Astronomiae promouendae hactenus impendistj, adiungere non graueris.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.076\">Vale Vir Clarissime meque perenni affectu crede</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.820\">Tuj Obseruantissimum <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatum Franciscum Slusium</span>.</p>\n<p lang=\"la\" n=\"p6\">Leodicj XXVII Augustj CI\u0186I\u0186CLXV.</p>\n</div>\n</div>\n"
+}

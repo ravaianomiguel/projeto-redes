@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-23 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6976"
+            },
+            {
+                "score": "89%",
+                "title": "1644-06-04 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6896"
+            },
+            {
+                "score": "89%",
+                "title": "1644-06-18 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6918"
+            },
+            {
+                "score": "88%",
+                "title": "1644-05-21 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6875"
+            },
+            {
+                "score": "88%",
+                "title": "1645-04-01 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7395"
+            },
+            {
+                "score": "87%",
+                "title": "1636-12-12 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2878"
+            },
+            {
+                "score": "87%",
+                "title": "1644-02-06 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6695"
+            },
+            {
+                "score": "87%",
+                "title": "1644-09-17 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7052"
+            },
+            {
+                "score": "87%",
+                "title": "1637-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3185"
+            },
+            {
+                "score": "87%",
+                "title": "1641-03-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5110"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "claritas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/6976-01"
+        ],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6976",
+        "extra": {},
+        "date": "1644-07-23",
+        "language": "Latin"
+    },
+    "pid": "groo001/6976",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.153\">Duo hic nos suspensa tenent, spes de Gravelinga, metus de Friburgo. Utrobique strenue ab obsidentibus res geritur. In negotio nostro cum Danis multum refert, quid dicturi facturique sint Batavi. Gallia quantocunque nostro cum damno velit istam pacem redimi. Interim manere in Germania bellum, et quidem ita ut culpa tardatae pacis sit penes imperatorem, nobis perutile est. Videbimus, quo iturae sint <span class=\"rpername\" title=\"Gallas, Matthias (1588-1647)\">Gallassii</span> et <span class=\"upername\">Hazfeldii</span> copiae et quid Zerinus effecturus sit Constantinopoli, unde multum pendent res <span class=\"upername\">Rakoczii</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.091\">Literae reginae quas mihi misit Claritas vestra mihi praecipiunt, ut, si quid offensae hic susceptum est de bello nostro Danico, id deleam, in quo laboro non infeliciter.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.100\">Deus, clarissime domine, Claritatem vestram servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">[Lutetiae,] XXIII Iulii 1644.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.154\">Rogo cognoscat Claritas vestra, an plane iidem honores a Gallicis exhibeantur Veneticis legatis qui Suedicis et contra, ut sequar quod ibi Suedici probaverint.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

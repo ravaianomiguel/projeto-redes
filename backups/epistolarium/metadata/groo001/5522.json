@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-12-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5522"
+            },
+            {
+                "score": "91%",
+                "title": "1641-12-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5524"
+            },
+            {
+                "score": "91%",
+                "title": "1641-12-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5525"
+            },
+            {
+                "score": "88%",
+                "title": "1642-01-04 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5538"
+            },
+            {
+                "score": "87%",
+                "title": "1642-03-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5659"
+            },
+            {
+                "score": "87%",
+                "title": "1642-11-15 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5957"
+            },
+            {
+                "score": "87%",
+                "title": "1641-04-13 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5142"
+            },
+            {
+                "score": "87%",
+                "title": "1641-11-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5476"
+            },
+            {
+                "score": "87%",
+                "title": "1641-10-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5438"
+            },
+            {
+                "score": "87%",
+                "title": "1642-04-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5687"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "portugallis",
+            "batavos"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5522",
+        "extra": {},
+        "date": "1641-12-26",
+        "language": "Latin"
+    },
+    "pid": "groo001/5522",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.142\">Advenit tempus, quo omnia hic perstrepent choreis, cantibus, comoediis.\n<br/>Hohentwila adhuc obsidetur eventu dubio. Bavarus copias suas auget. <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">Dux Carolus</span> cum <span class=\"rpername\" title=\"Cusance, Be\u0301atrix de (1614-1663)\">Cantecroia</span> Argentorati est; <span class=\"upername\">Guisius</span> inter <span class=\"rpername\" title=\"Gonzaga, Anna (1616-1684)\">Annam Mantuanam</span> et <span class=\"upername\">Boxuacam</span> iuris controversi. Boxuaca a sententia archiepiscopi Machliniensis contra se lata appellavit Romam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.282\">Hispani, qui in Ruscinonensi sunt tractu, novum militem et commeatus per Colubri portum accepere in navibus longis novem. Fama hic est de praelio navali ad promontorium Vincentii commisso inter Hispanos et Batavos cum Portugallis iunctos, sed Batavos a Portugallis desertos.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.121\">Romae episcopus Lamegae pro regio legato non agnoscitur.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.199\">Nos hic recte valemus optamusque tantundem tibi, uxori, liberis.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">Tibi obligatissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 26 Decembris 1641.</p>\n</div>\n</div>\n"
+}

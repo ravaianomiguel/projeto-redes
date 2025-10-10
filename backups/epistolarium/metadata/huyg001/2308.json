@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-31 (Gent, Barthold van - Huygens, Constantijn)",
+                "id": "huyg001/2308"
+            },
+            {
+                "score": "81%",
+                "title": "1639-07-04 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2153"
+            },
+            {
+                "score": "65%",
+                "title": "1629-09-20 (? - Huygens, Constantijn)",
+                "id": "huyg001/0470"
+            },
+            {
+                "score": "64%",
+                "title": "1639-04-28 (Liefhebber, Jasper - Huygens, Constantijn)",
+                "id": "huyg001/2084"
+            },
+            {
+                "score": "61%",
+                "title": "1646-07-07 (Brasser, W. - Huygens, Constantijn)",
+                "id": "huyg001/4394"
+            },
+            {
+                "score": "60%",
+                "title": "1636-10-27 (Oudewater, burgemeesters en regeerders van - Huygens, Constantijn)",
+                "id": "huyg001/1499"
+            },
+            {
+                "score": "60%",
+                "title": "1640-09-08 (Capellen, Alexander van der - Huygens, Constantijn)",
+                "id": "huyg001/2529"
+            },
+            {
+                "score": "60%",
+                "title": "1636-04-15 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/1375"
+            },
+            {
+                "score": "58%",
+                "title": "1641-10-29 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/2902"
+            },
+            {
+                "score": "58%",
+                "title": "1635-07-20 (Gent, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/1176"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lanscroon",
+            "kapitein",
+            "swart"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Gent, Barthold van (-1651)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Zaltbommel (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2308",
+        "extra": {},
+        "date": "1640-01-31",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2308",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.200\">Brenger dezes, de heer <span class=\"upername\">Lanscroon</span>, luitenant in de compagnie van\n<span class=\"upername\">kapitein Swart</span>, in garnizoen in den Tielerwaard, zou, nu <span class=\"upername\">Swart</span> door de Staten van Utrecht benoemd is, om <span class=\"upername\">kapitein Clinger</span> op te volgen, gaarne kapitein worden. Gij zult mij zeer veel genoegen doen, als gij <span class=\"upername\">Lanscroon</span> voorthelpt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Bommel, le 31 de Janvier 1640.</p>\n</div>\n</div>\n"
+}

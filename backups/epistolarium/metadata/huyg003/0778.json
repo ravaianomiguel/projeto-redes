@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "noble",
+            "annees",
+            "doubte"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-09-09 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0778"
+            },
+            {
+                "score": "57%",
+                "title": "1661-02-17 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/0842"
+            },
+            {
+                "score": "57%",
+                "title": "1670-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1820"
+            },
+            {
+                "score": "56%",
+                "title": "1665-12-17 (Huygens, Constantijn - Chie\u0300ze, Sebastien)",
+                "id": "huyg001/6486"
+            },
+            {
+                "score": "56%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "56%",
+                "title": "1656-02 (Huygens, Christiaan - Mocchi, T.B.)",
+                "id": "huyg003/0265"
+            },
+            {
+                "score": "55%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "55%",
+                "title": "1664-10-17 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1260"
+            },
+            {
+                "score": "55%",
+                "title": "1635-09-20 (Groot, Hugo de - Wied, Elisabeth van)",
+                "id": "groo001/2285"
+            },
+            {
+                "score": "55%",
+                "title": "1664-12-25 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6378"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-09-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Colvius, Andreas (1594-1671)",
+        "pid": "huyg003/0778",
+        "language": "French"
+    },
+    "pid": "huyg003/0778",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.423\">J'ai est\u00e9 en doubte si ie vous presenteroy cet Almanach cy ioinct; parce qu'il ne meritoit point vostre ve\u00fce. Mais parce que le compilateur d'icelui, s'est servy par\nmon adresse de vostre Systema Saturnium, et qu'il en faict mention, i'ai hazard\u00e9 de vous envoyer ceci. Ne fusse aussi que par cette occasion de vous offrir mon service. Je ne doubte que vostre esprit ne vole continuellement parmy les estoiles, et qu'avec le temps vous nous en donnerez plus claire ouverture. Ces vers d <span class=\"rpername\" title=\"Ovidius (43 BC-17)\">ovide</span> m'aggreent fort.</p>\n<div class=\"poem\" lang=\"?\">\nFaelices animae quibus haec cognoscere prima<br/>\nJnque domos super\u00fbm scandere cura fuit:<br/>\nCredibile est illos pariter vitijsque iocisque<br/>\nAltius humanis exeruisse caput.<br/>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.353\">Je trouve Manile en ces Astronomiques\nadmirable, notamment en ses prefaces et digressions. Mais en leur temps cette noble science estoit encore fort incogne\u00fce. Philosophia nunquam senescit, inquit <span class=\"upername\">Boethius</span>. <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Seneca</span>: Eleusis servat quod ostendat revisentibus. Praecipuum in rebus humanis omnia vidisse animo, et qua nulla major victoria, vitia domuisse. C'est ce que vous faites, par dessus le commun, surpassant en vos fleurissantes annees, tous les viellards, et les accomplis. Je prie Dieu de vous maintenir par longues annees en parfaicte sant\u00e9. Sal\u00fcant de singuliere affection Monsieur vostre tres-noble Pere ie demeure</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.451\">Vostre tres-oblig\u00e9 et tres-humble serviteur <span class=\"rpername\" title=\"Colvius, Andreas (1594-1671)\">A. Colvius</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.099\">De Dordrecht ce 9. de Septembre 1660.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.300\">Mijn Heer Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Huijgens van Zulichem</span>. s' Graven-Haghe. met een rolletien.\n<br/>Port.</p>\n</div>\n"
+}

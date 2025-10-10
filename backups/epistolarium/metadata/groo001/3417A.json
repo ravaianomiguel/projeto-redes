@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3417A"
+            },
+            {
+                "score": "84%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "83%",
+                "title": "1638-02-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3467A"
+            },
+            {
+                "score": "83%",
+                "title": "1636-08-23 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2724"
+            },
+            {
+                "score": "83%",
+                "title": "1621-10-23 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0702"
+            },
+            {
+                "score": "83%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Bouthillier, L\u00e9on)",
+                "id": "groo001/3417A-10"
+            },
+            {
+                "score": "83%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            },
+            {
+                "score": "83%",
+                "title": "1634-09-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1951"
+            },
+            {
+                "score": "82%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Bullion, Claude de)",
+                "id": "groo001/3417A-09"
+            },
+            {
+                "score": "82%",
+                "title": "1635-08-10 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2229"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "intentionibus",
+            "smalzium",
+            "rebus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/3417A-01",
+            "groo001/3417A-02",
+            "groo001/3417A-03",
+            "groo001/3417A-04",
+            "groo001/3417A-05",
+            "groo001/3417A-06",
+            "groo001/3417A-07",
+            "groo001/3417A-08",
+            "groo001/3417A-09",
+            "groo001/3417A-10"
+        ],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3417A",
+        "extra": {},
+        "date": "1638-01-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/3417A",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.815\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span>, etc., etc., etc., gratiam et favorem nostrum singularem.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.070\">Nobilis ac magnifice, nobis sincere fidelis,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.286\">Quae occasio et rationes nos suaserint ad secretarium nostrum, nobis sincere fidelem <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Petrum Smalzium</span>, in Galliam ablegandum, postquam Hamburgi foederis\nconclusioni\net ratificationum extraditioni interfuerit, quae negotia utriusque fidei peragenda committere praesens rerum status efflagitaverit, id partim ex ipso, partim ex datis et concreditis ipsi instructionibus cognoscere poteris. Aperient eae tibi totam voluntatem et intentionem nostram; de modo quem in rebus illis agendis servandum duximus, non adeo laboramus, ut aliquid occasione ita urgente immutari non possit, dummodo realia accuratius observentur. Informavimus <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Smalzium</span> plene de intentionibus et consiliis nostris, et si quid in memorialibus ipsis luce aliqua egeat, cum cuncta ita perscribi nequeant, non dubitamus quin per ipsius communicationes tibi explicari queat. Praecipue consilium nobis fuit de omnibus quae in toto hoc induciarum negotio caeterisque rebus incidant, discursibus exacte edoceri. Ea est ratio, cur velimus ut omnibus congressibus et cunctis quae agantur dictus secretarius noster interveniat, quo et tu rectius instrui et adsisti et nos circa illius reditum de negotii cursu ac Gallicorum ministrorum intentionibus plenius informari queamus.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.035\">De caetero divinae protectioni te benigne commendamus, etc.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.066\">G[abriel] O[xenstierna] G[ustavi filius], J[acobus] d[e] L[a] G[ardie], C[arolus] C[aroli\n<br/>filius] G[ylldenhielm], A[xelius] O[xenstierna], G[abriel] O[xenstierna] B[engt filius].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Sacrae regiae Maiestatis literae ad legatum dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>. Smaltz. 30 Decembris anno 1637.</p>\n</div>\n"
+}

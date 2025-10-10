@@ -1,0 +1,91 @@
+{
+    "keywords": {
+        "words": [
+            "gravit\u00e8",
+            "duilliers",
+            "fils",
+            "centre",
+            "methode",
+            "perpendiculaires",
+            "sinus",
+            "gravit\u00e9",
+            "ensuite",
+            "tangente",
+            "cost\u00e8",
+            "perpendiculaire",
+            "ligne",
+            "points",
+            "somme",
+            "lignes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "88%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "84%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "84%",
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2166"
+            },
+            {
+                "score": "84%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "84%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "83%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "83%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "83%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "83%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687",
+        "extraFields": [],
+        "appendixOf": "huyg003/2467",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2469",
+        "language": "French"
+    },
+    "pid": "huyg003/2469",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.419\">13 ou 14 Martii, Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">de Duilliers</span> me communiqua sa methode des Tangentes pour les lignes courbes de Mr. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span>, par laquelle il paroissoit que ce dernier s'estoit tromp\u00e8 dans une chose ou il se vante d'avoir merveilleusement reussi.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.264\">Le lendemain je luy montray ma demonstration exacte de sa methode et remarquay qu'on pouvait proceder de l'une ligne \u00e0 l'autre une \u00e0 une.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.435\">Dimanche le 16 je trouvay que la perpendiculaire \u00e0 la tangente devait passer par le centre de gravit\u00e8 de tous les fils qui servent \u00e0 la description de la courbe en portant sur elles des portions \u00e9gales depuis le point donn\u00e9 et le demontray dans le cas de deux et de trois fils.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.359\">Lundy 17 Je dis cela a Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">de Duilliers</span>, qui voulut le nier d'abord, ayant pourtant est\u00e8 fort pres de trouver la mesme chose, mais l'ayant ensuite rejett\u00e9e, et ayant escrit \u00e0 cost\u00e8 de son raisonnement <span class=\"i\">Cecy est fort douteux</span>, <span class=\"i\">et ainsi ma belle methode ou Theorie court grand risque d'estre fausse</span>. Cependant ce qu'il avoit trouv\u00e9 de la somme egale des sinus, servoit a demontrer facilement le Theor\u00e8me susdit du centre de gravit\u00e9 et estait tres beau. Voiez \u00e0 la page precedente.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.489\">Il avoit trouv\u00e8 le centre de gravit\u00e8 de tous les points N. Puis il considera que\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill42.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill42.gif\"/></div>\nla somme des perpendiculaires tir\u00e9es d'un point de la ligne AB si elle estoit perpendiculaire \u00e0 la tangente, devoit estre \u00e9gale d'un et d'autre cost\u00e9 de cette ligne. Ensuite il crut que ces distances depuis les centres de gravit\u00e9 des fils au point B estant egales d'un cost\u00e8 et d'autre, cela ne convenoit pas au centre de gravit\u00e8. Mais s'il avoit men\u00e8 des points D des sinus sur AB, il auroit vu qu'ils\nestoient chacun egaux aux perpendiculaires de B sur les lignes AN et qu'ainsi BA estoit le vray axe de pesanteur des fils.</p>\n</div>\n"
+}

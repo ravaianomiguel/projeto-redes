@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-04-28 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3244"
+            },
+            {
+                "score": "40%",
+                "title": "1643-02-25 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3228"
+            },
+            {
+                "score": "37%",
+                "title": "1641-03-15 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/2667"
+            },
+            {
+                "score": "36%",
+                "title": "1637-09-23 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1716"
+            },
+            {
+                "score": "36%",
+                "title": "1641-02-15? (Huygens, Constantijn - Vorstius, Adolphus)",
+                "id": "huyg001/2635"
+            },
+            {
+                "score": "35%",
+                "title": "1645-05-30 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3962"
+            },
+            {
+                "score": "34%",
+                "title": "1645-03-31 (Wendelinus, Godfried - Huygens, Constantijn)",
+                "id": "huyg001/3922"
+            },
+            {
+                "score": "33%",
+                "title": "1613-05-18 (Groot, Hugo de - Oldenbarnevelt, Johan van)",
+                "id": "groo001/0263"
+            },
+            {
+                "score": "32%",
+                "title": "1635-09-05 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/1230"
+            },
+            {
+                "score": "32%",
+                "title": "1645-01-31 (Huygens, Constantijn - Revius, Jacobus)",
+                "id": "huyg001/3887"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "werkje",
+            "zond",
+            "terwijl"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Puteanus, Erycius (1574-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leuven (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3244",
+        "extra": {},
+        "date": "1643-04-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3244",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.182\">Onlangs zond ik u mijne <span class=\"i\">Elogia</span> op de vier Philipsen en nu gaat hierbij mijn werkje <span class=\"i\">De anagrammatismo</span>. Ik heb daarin ook schuilnamen gebruikt.\nE\u00e9n mijner vijanden wordt <span class=\"upername\">Raselramius</span> genoemd, gij <span class=\"upername\">Hegynus</span>, terwijl <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasius</span>, <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsius</span>, <span class=\"rpername\" title=\"Scriverius, Petrus (1576-1660)\">Scriverius</span>, <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossius</span> en <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Barlaeus</span> worden aangeduid als <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Maliassus</span>, <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Hisenius</span>, <span class=\"rpername\" title=\"Scriverius, Petrus (1576-1660)\">Eriscurius</span>, <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Ovissus</span> en <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Arbelaus</span>.\nTerwijl het werkje gedrukt werd, zond <span class=\"rpername\" title=\"Lobkowitz, Caramuel von (1606-1682)\">Caramuel Lobkowitz</span> mij het <span class=\"i\">Brevissimum Cabalae Specimen</span>. <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelinus</span> heeft <span class=\"i\">Anagrammatismi arcanorum coelestium</span> geschreven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Lovanij, in Arce, IV Kal. Majas M.I\u0186C.XLIII.</p>\n</div>\n</div>\n"
+}

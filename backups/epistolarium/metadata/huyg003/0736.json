@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "telescopijs",
+            "cissoide",
+            "ipse",
+            "non",
+            "est"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-03-31 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0736"
+            },
+            {
+                "score": "31%",
+                "title": "1636-06-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2622"
+            },
+            {
+                "score": "30%",
+                "title": "1628-06-12 (Reigersberch, Nicolaas van - ?)",
+                "id": "groo001/1281-01"
+            },
+            {
+                "score": "30%",
+                "title": "1635-08-10 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2231"
+            },
+            {
+                "score": "29%",
+                "title": "1631-01-09 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1574"
+            },
+            {
+                "score": "29%",
+                "title": "1660-07-15 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0759"
+            },
+            {
+                "score": "29%",
+                "title": "1637-10-03 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1729"
+            },
+            {
+                "score": "28%",
+                "title": "1629-05-27 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1403"
+            },
+            {
+                "score": "28%",
+                "title": "1631-01-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1572"
+            },
+            {
+                "score": "28%",
+                "title": "1629-03-14 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0436"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-03-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Oxford (gb)]",
+        "recipient": "Wallis, John (1616-1703)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0736",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0736",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">31 Mart. 60.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ad. <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisium</span>.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.320\">20 Martis accepi.</p>\n\n<p lang=\"nl\" n=\"p4\" r=\"1.146\">Dat ick wel gedacht had dat hy niet gesien moet hebben l'examen &c. dat daer sijn fauten in staen. Sendt het hem. <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wrens</span> demonstratie elegans, ingeniosa, sed clarior potuisser esse in propositione. bedanck voor d'eer die hy my doet. mittat in Galliam. <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratius</span>. In Cissoide apparet vis methodi. Horologij mutatio quam dicit nova non est. talia multa hinc in Angliam missa. Additio mea tota constructione melior. Methodus Curvarum. Saturni Systema me misisse. <span class=\"rpername\" title=\"Ball, William (1627-1690)\">Balij</span> observationes frater ejus mihi communicavit ad Junii 17. 1659. Quomodo balteum \u2644 pingat. Exemplum ad <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenium</span> ipse <span class=\"upername\">Broun</span> misit. <span class=\"rpername\" title=\"Neile, Paule (1613-1686)\">Nelio</span> de Telescopijs. \u2642 diameter non eo modo qui est in systemate. Dicat et ipse de suis\nTelescopijs. Contigua vitra sunt ocularia. nulla nunc diaphragmata. dicuntur optima habere. nominatim <span class=\"upername\">Balius</span>. <span class=\"upername\">Guisonius</span> retulerit. <span class=\"upername\">Vlack</span> spreecken vande exemplaeren. Examinare <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisii</span> de Cycloide. De Cissoide more veterum demonstratio.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "haer",
+            "een",
+            "receu",
+            "escrit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-11-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1169"
+            },
+            {
+                "score": "62%",
+                "title": "1664-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1209"
+            },
+            {
+                "score": "62%",
+                "title": "1661-11-16 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0919"
+            },
+            {
+                "score": "61%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "61%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "61%",
+                "title": "1662-07-27 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1038"
+            },
+            {
+                "score": "61%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "61%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "61%",
+                "title": "1663-11-16 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1166"
+            },
+            {
+                "score": "60%",
+                "title": "1667-02-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1574"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-11-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1169",
+        "language": "French"
+    },
+    "pid": "huyg003/1169",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 23 Novembre 1663.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.220\">Je n'ay autre chose a vous dire, n'ayant rien receu de vostre part, sinon que je suis tres marry que vous n'ayez pas receu mon pacquet ou il y avoit vos tablettes avec mes lettres a vous et a Monsieur <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">van Leeuwen</span> et encore une de Monsieur <span class=\"rpername\" title=\"Chie\u0300ze, Sebastien (1625-1679)\">Chieze</span> au frere <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershil</span>. j'espere que depuis on vous l'aura apport\u00e8, car je ne puis m'imaginer comment il se seroit perdu. il estoit dans un couvert apart, avec l'inscription a Monsieur <span class=\"upername\">Vastric</span>. Quoyque vous ne m'ayez rien escrit de vostre perruque je ne doute pas pourtant que vous ne la portiez desia, parce que ma Cousine escrit entre autres choses al Signor Padre datter nu een nieuwe mode is dat de jongeluy al haer haer doen afsnijden en setten dan paruquen op die haer bijkans het heele aensicht bedecken, en achter op staet een hoedtie. Je voy par la que nous sommes tout de mesme.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p3\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span>\n<br/>A la Haye.</p>\n</div>\n"
+}

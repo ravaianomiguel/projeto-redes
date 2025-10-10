@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "kansen",
+            "werpt",
+            "zetten",
+            "trekken",
+            "quaestie",
+            "dewijl"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1423"
+            },
+            {
+                "score": "92%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1422"
+            },
+            {
+                "score": "92%",
+                "title": "1665-07-20 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1431"
+            },
+            {
+                "score": "91%",
+                "title": "1665-05-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1403"
+            },
+            {
+                "score": "90%",
+                "title": "1665-08-21 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1446"
+            },
+            {
+                "score": "88%",
+                "title": "1665-05-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1404"
+            },
+            {
+                "score": "86%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1449"
+            },
+            {
+                "score": "86%",
+                "title": "1665-04-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1384"
+            },
+            {
+                "score": "85%",
+                "title": "1665-04-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1375"
+            },
+            {
+                "score": "85%",
+                "title": "1665-07-07 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1427"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-06-29",
+        "extraFields": [],
+        "appendixOf": "huyg003/1422",
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hudde, Johannes (1628-1704)",
+        "pid": "huyg003/1423",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1423",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mijn Heer</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.233\">Dewijl ik in 't overlezen van uEdelheijts laatste zie, dat mijn voorgestelde quaestie (waar van ik had geschreven datter weijnig rekenings na mijn methode aan vast was) uEdelheijt in 't begin vrij swaar voorquam, zo zal ik hier noch bijvoegen, dat dezelve na mijn manier lichter valt te rekenen, en ook 't ontbinden, als uw Edelheijts eerste van kruijs en munt; en dat altijt zal zijn <span class=\"i\">ca</span> + <span class=\"i\">cb</span> \u221e <span class=\"i\">ad</span> namentlyk:</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.193\"><table>\n<tr>\n<td>zoo men de kansen die'er zijn { om alles te trekken noemt <span class=\"i\">a</span> } voor A, die eerst werpt.</td>\n</tr>\n<tr>\n<td>zoo men de kansen die'er zijn { om 1 bij te zetten.......<span class=\"i\">b</span> } voor A, die eerst werpt.</td>\n</tr>\n<tr>\n<td>zoo men de kansen die'er zijn { om alles te trekken.....<span class=\"i\">c</span> } voor B, die n\u00e1-werpt.</td>\n</tr>\n<tr>\n<td>zoo men de kansen die'er zijn { om 1 bij te zetten......<span class=\"i\">d</span> } voor B, die n\u00e1-werpt.</td>\n</tr>\n</table></p>\n<p lang=\"nl\" n=\"p4\" r=\"1.286\">Dewijl nu in de quaestie <span class=\"i\">a</span> is \u221e 2, <span class=\"i\">b</span> \u221e 1, zo is 3 <span class=\"i\">c</span> \u221e 2 <span class=\"i\">d</span>, en derhalven is de\nreden van de witte tot de swarte schijven als 2 tot 3, gelijk we hier boven hebben gezeijt.</p>\n<div class=\"comment\">\n<h4 lang=\"en\">Traduction</h4>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Monsieur</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.456\">Comme, en relisant votre derni\u00e8re, je vois que la question que j'avais propos\u00e9e (et dont j'\u00e9crivais qu'il y fallait peu de calcul suivant ma m\u00e9thode) vous avait paru d'abord assez difficile, j'ajouterai encore ici que, suivant ma mani\u00e8re, elle est plus facile \u00e0 calculer et \u00e0 r\u00e9soudre, que votre premi\u00e8re de croix ou pile; et qu'on aura toujours <span class=\"i\">ca</span> + <span class=\"i\">cb</span> \u221e <span class=\"i\">ad</span>, c'est-\u00e0-dire si pour les</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.316\"><table>\n<tr>\n<td>chances qu'il y a { de prendre tout, on nomme......<span class=\"i\">a</span> } celle de A, qui jette le premier.</td>\n</tr>\n<tr>\n<td>chances qu'il y a { de mettre 1...................<span class=\"i\">b</span> } celle de A, qui jette le premier.</td>\n</tr>\n<tr>\n<td>chances qu'il y a { de prendre tout...............<span class=\"i\">c</span> } celle de B, qui jette apr\u00e8s lui.</td>\n</tr>\n<tr>\n<td>chances qu'il y a { de mettre 1..................<span class=\"i\">d</span> } celle de B, qui jette apr\u00e8s lui.</td>\n</tr>\n</table></p>\n<p lang=\"fr\" n=\"p8\" r=\"1.475\">Comme dans la question on a <span class=\"i\">a</span> \u221e 2, <span class=\"i\">b</span> \u221e 1, on trouve 3 <span class=\"i\">c</span> \u221e 2 <span class=\"i\">d</span>, et par cons\u00e9quent\nla proportion des jetons blancs aux noirs est de 2 \u00e0 3, comme nous avons dit plus haut.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-09-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7047"
+            },
+            {
+                "score": "90%",
+                "title": "1644-03-26 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6784"
+            },
+            {
+                "score": "90%",
+                "title": "1644-02-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6731"
+            },
+            {
+                "score": "90%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "90%",
+                "title": "1644-10-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7068"
+            },
+            {
+                "score": "90%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "90%",
+                "title": "1642-07-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5775"
+            },
+            {
+                "score": "90%",
+                "title": "1644-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6813"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "utenbogardi",
+            "editio",
+            "domini",
+            "spero"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7047",
+        "extra": {},
+        "date": "1644-09-17",
+        "language": "Latin"
+    },
+    "pid": "groo001/7047",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.256\">Spero per diligentiam tuam fore ut arca e latebris redeat memoriamque maximi in nos beneficii divini ad posteros propaget. Spero autem et nostras editiones tibi curae fore. Hic adhuc trahitur editio Annotatorum ad Vetus Testamentum. Si id durat, non veto quin nova apud vos instituatur editio, sive ex eis exemplaribus quae ad vos adferet dominus <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span>, sive ex meo, cui versionem Graecorum et Hebraeorum in margine adscripsi et quod missurus sum si poscar et via mittendi tuta monstretur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.327\">Caesariani Osnabrugae spem faciunt mandata se brevi habituros quae ad pacem promovendam faciant. Det Deus. Etiam in Suedia legatis Gallicis et Batavis responsum\nest penes nostros non staturum, quominus Danica controversia sedetur; dominum <span class=\"upername\">marescallum Hornium</span>, qui in finibus est, dicturum locum conventui. Puto autem Batavos tandem intellecturos etiam suam rem agi.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.211\">Domini <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span>, quanquam valde senis, abitus ad vitam meliorem dolore me affecit, quod eum perdiderim cuius consiliis uti me posse speraveram. Parentavi ei hoc carmine:</p>\n<div class=\"poem\" lang=\"?\">\n<span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span> funus quae prima celebret<br/>\nVirtutum certat sancta frequensque cohors:<br/>\nPacis amor patriaeque, piae prudentia mentis,<br/>\nIngeniique ingens eloquiique vigor.<br/>\nAttamen has omnes sperat patientia laudes<br/>\nVincere, per Batavos si licet ista loqui.<br/>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.252\">Rogo inquiras ecquid ab ipso postumi sit exspectandum, praesertim de historia.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.099\">Pacis conciliatores inter Suedos et Danos erunt quos dixi; praeterea <span class=\"upername\">Brandeburgicus</span>. Bavaro nulla pars in hac fabula.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.041\">Deus te cum uxore, liberis et amicis servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Lutetiae, 17 Septembris 1644.</p>\n</div>\n<p lang=\"la\" n=\"p10\" r=\"1.178\">Difficultates quae hic meis editionibus obiiciuntur, audio venire ex Hollandia. Ex usu erit omnia domini <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span> opera in unum volumen contracta excudi. Philippiburgum Galli cepere, tenentque pleraque loca Palatinatus, Badensis terrae et Wittenbergensis. Etiam Spira et Wormatia praesidium a Gallis accepere.</p>\n</div>\n"
+}

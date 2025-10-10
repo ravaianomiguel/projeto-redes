@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Leu de Wilhem, David le (1588-1658)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1052",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-228-052",
+                "AT044",
+                "EJB063"
+            ]
+        },
+        "date": "1632-05-23",
+        "language": "French"
+    },
+    "pid": "desc004/1052",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1632-05-23 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "score": "100%",
+                "id": "desc004/1052"
+            },
+            {
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "86%",
+                "id": "desc004/1106"
+            },
+            {
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "score": "85%",
+                "id": "desc004/1068"
+            },
+            {
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/4276"
+            },
+            {
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "score": "85%",
+                "id": "desc004/2121"
+            },
+            {
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "score": "85%",
+                "id": "desc004/3201"
+            },
+            {
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "85%",
+                "id": "desc004/7610"
+            },
+            {
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/7555"
+            },
+            {
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "84%",
+                "id": "desc004/7552"
+            },
+            {
+                "title": "1648-10 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "84%",
+                "id": "desc004/8645"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.569\">J'ai re\u00e7u le contenu de la lettre de change qu'il vous\na plu m'envoyer, et vous en remercie. Je l'aurais gard\u00e9\nun peu plus longtemps, pour t\u00e2cher de vous le remettre avec\nquelque profit; mais je ne doute point qu'il ne profite davantage \u00e9tant entre vos mains, qu'il ne pourrait faire entre les\nmiennes, et je suis sur le point de partir d'ici. Je ne sais que\nr\u00e9pondre \u00e0 la courtoisie de M. <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Huygens</span>, sinon que je ch\u00e9ris\nl'honneur de sa connaissance comme l'une de mes meilleures\nfortunes, et que je ne serai jamais en lieu o\u00f9 je puisse avoir\nle bien de le voir, que je n'en recherche les occasions, ainsi\nque je ferai toujours celles de vous t\u00e9moigner que je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.347\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>tr\u00e8s affectionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">D'Amsterdam, ce 23 Mai 1632.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.445\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Leu de Wilhem, David le (1588-1658)\">de Wilhem</span>,\n<br/>Conseiller de Monsieur\n<br/>le prince d'Orange,\n<br/>\u00e0 La Haye.</p>\n</div>\n"
+}

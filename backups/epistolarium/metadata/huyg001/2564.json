@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-11-03 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg001/2564"
+            },
+            {
+                "score": "44%",
+                "title": "1680-05-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0058"
+            },
+            {
+                "score": "44%",
+                "title": "1631-03-06 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/0584"
+            },
+            {
+                "score": "44%",
+                "title": "1624-02-13 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0214"
+            },
+            {
+                "score": "43%",
+                "title": "1640-12-15 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/2597"
+            },
+            {
+                "score": "43%",
+                "title": "1641-02-15? (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/2639"
+            },
+            {
+                "score": "43%",
+                "title": "1641-02-15? (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/2637"
+            },
+            {
+                "score": "43%",
+                "title": "1676-01-22 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0020"
+            },
+            {
+                "score": "43%",
+                "title": "1638-01-04 (Chambrun, Jacques Pineton de - Huygens, Constantijn)",
+                "id": "huyg001/1781"
+            },
+            {
+                "score": "43%",
+                "title": "1639-03-21 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/2062"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "spreekt"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2564",
+        "extra": {},
+        "date": "1640-11-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2564",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.265\">De heer <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannius</span> vergist zich geheel, wanneer hij spreekt van de accenten in onze taal en spreekt dus geen billijk oordeel uit over de werken van den heer <span class=\"rpername\" title=\"Bo\u00ebsset, Antoine (1586-1643)\">Bo\u00ebsset</span>. Ik voeg een afschrift van zijne critiek hierbij. Wat zegt Juffr. <span class=\"rpername\" title=\"Schurman, Anna Maria van (1607-1678)\">Schurmans</span> wel van zijne opmerkingen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ce 3 Novembre 1640.</p>\n</div>\n</div>\n"
+}

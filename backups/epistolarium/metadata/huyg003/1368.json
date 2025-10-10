@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Wall, Hadrianus van der - Huygens, Christiaan)",
+                "id": "huyg003/1368"
+            },
+            {
+                "score": "85%",
+                "title": "1665-03-31 (Wall, Hadrianus van der - Huygens, Christiaan)",
+                "id": "huyg003/1367"
+            },
+            {
+                "score": "65%",
+                "title": "1659 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0630"
+            },
+            {
+                "score": "62%",
+                "title": "1635-11-11 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/2346"
+            },
+            {
+                "score": "62%",
+                "title": "1630-12-31 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/1570"
+            },
+            {
+                "score": "61%",
+                "title": "1638-09-24 (Huygens, Constantijn - Huygens, Constantijn)",
+                "id": "huyg003/0001"
+            },
+            {
+                "score": "61%",
+                "title": "1632-02-06 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1738"
+            },
+            {
+                "score": "61%",
+                "title": "1641-06-01 (Groot, Hugo de - Brahe, Per)",
+                "id": "groo001/5204"
+            },
+            {
+                "score": "61%",
+                "title": "1656 (Paget, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0274"
+            },
+            {
+                "score": "61%",
+                "title": "1638-02-19 (Groot, Hugo de - Reigersberch, Johan van)",
+                "id": "groo001/3463"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vers",
+            "gallia"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/1366",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Wall, Hadrianus van der (fl. 1665-1673)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/1368",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1368",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.018\">In Ecloga Daphni mutanda; et aliter legenda ac interpungenda.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.057\"><table>\n<tr>\n<td>Versu</td>\n<td>5.</td>\n<td>Navita, dicemus: vestro sic gurgite nunquam</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Pan lavet, aut turpes incestent aequora Fauni. etc.</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>Vers.</td>\n<td>38.</td>\n<td>Luminaque in caelo pecori debentia nomen</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Sunt hoedi, parvaeque sues, materque capella;</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Et fuse sparso quae candet semita lacte.</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Vestibulum servant, elucens vellere fulvo</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Dux aries, ingensque auratus cornua taurus.</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Bini cernunturque canes, etc.</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>Vers.</td>\n<td>51.</td>\n<td>Singula quae (carmen quia poscitis) ordine pandam.</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>Vers.</td>\n<td>58.</td>\n<td>Vos (nec enim rerum brevis hic mihi nascitur ordo)</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>Vers.</td>\n<td>66.</td>\n<td>Quae prius Olenijs balavit bestia campis;</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Sub pedibusque terat formosi limen Olympi.</td>\n</tr>\n<tr>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Astrorum caelique, suae qui sidera terrae:</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Inferior nullis ut item neque Gallia desit;</td>\n</tr>\n<tr>\n<td colspan=\"2\"/>\n<td>Gallia magnanimi etc.</td>\n</tr>\n</table></p>\n</div>\n"
+}

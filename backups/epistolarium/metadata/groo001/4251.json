@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-13 (Mersenne, Marin - Groot, Hugo de)",
+                "id": "groo001/4251"
+            },
+            {
+                "score": "78%",
+                "title": "1638-03 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/1811"
+            },
+            {
+                "score": "78%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "78%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "78%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            },
+            {
+                "score": "77%",
+                "title": "1668-07-11 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1650"
+            },
+            {
+                "score": "77%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "77%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "77%",
+                "title": "1646-03-11 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7527"
+            },
+            {
+                "score": "77%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "77%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - No\u00ebl, \u00c9tienne)",
+                "id": "desc004/7570"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "servir",
+            "envoyer"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4251",
+        "extra": {},
+        "date": "1639-08-13",
+        "language": "French"
+    },
+    "pid": "groo001/4251",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.620\">Il faut que je vous avoue que j'ay est\u00e9 si ayse de ce que l'on m'a asseur\u00e9 que vous nous allez donner vos notes sur le nouveau testament et vostre livre de la Verit\u00e9 de la religion amplifi\u00e9, que je n'ay pas voulu retarder plus longtemps sans vous envoyer un manuscrit d'un ancien jurisconsulte d\u00e9c\u00e9d\u00e9 depuis 10 ou 12 ans en\u00e7a, lequel vous pourez lire a vostre loisir, et voir s'il ne vous pourra servir pour ce sujet, car il refute par autorit\u00e9 quantit\u00e9 de mauvaises opinions des ath\u00e9es et des libertins. Vous le retiendrez tant qu'il vous plaira. Ce me seroit une gloire et une consolation fort particuli\u00e8re, si je vous pouvois servir en quelque chose de vos bons desseins. Si vous avez les \u00e9pistres de <span class=\"rpername\" title=\"Socinus, Faustus (1539-1604)\">Socinus</span> je vous prie de me les envoyer pour peu de jours. Je vous les renvoyray bien fidellement.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.183\">Je suis cependant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.333\">Vostre tr\u00e8s-humble et tr\u00e8saffectionn\u00e9 serviteur\n<br/>F. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">M. Mersenne</span> M.<span class=\"sup\">e</span></p>\n<p lang=\"?\" n=\"p5\" r=\"1.035\">Ce samedy matin.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.500\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.038\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> d'Aougst 1639, P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.157\"><span class=\"i\">Boven aan de brief in margine staat nog:</span> A Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de.</p>\n</div>\n"
+}

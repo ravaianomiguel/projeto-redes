@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "corps",
+            "rencontre",
+            "societ\u00e8",
+            "mouuement",
+            "repos",
+            "wren",
+            "generale",
+            "durs",
+            "v\u00eetesse",
+            "dur",
+            "cost\u00e8",
+            "quantit\u00e8",
+            "directe",
+            "mouuements",
+            "royale",
+            "regle",
+            "gravit\u00e8",
+            "mouvement",
+            "egal",
+            "theorie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            },
+            {
+                "score": "87%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "87%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "86%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "86%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1716"
+            },
+            {
+                "score": "85%",
+                "title": "1690-07-06 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2598"
+            },
+            {
+                "score": "85%",
+                "title": "1669-04-26 (Huygens, Christiaan - Nulandt, Franciscus Gulielmus de)",
+                "id": "huyg003/1728"
+            },
+            {
+                "score": "85%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "85%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            },
+            {
+                "score": "85%",
+                "title": "1693-01-12 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2785"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-03-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1716"
+        ],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Gallois, Jean (1632-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1715",
+        "language": "French"
+    },
+    "pid": "huyg003/1715",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.613\">A Monsieur <span class=\"rpername\" title=\"Gallois, Jean (1632-1707)\">Galois</span> pour le Journal.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">18 mars 1669.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.576\">Ie vous envoie dans le papier cy joint, comme j'avois promis, les propositions principales touchant la communication du mouuement qui se fait dans la rencontre des corps.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.260\">Vous verrez que celle qui sert en cecy de regle generale s'accorde en substance avec celle que Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> a donn\u00e9e au public dans le dernier Journal de la Societ\u00e8 Royale d'Angleterre, et c'est ce qui en doit confirmer la verit\u00e8, puis que l'on se rencontre bien plus facilement dans le vray chemin que dans les routes qui s'en escartent.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.363\">Ie scay qu'on pourroit douter si je n'ay pas form\u00e8 ma Theorie sur celle de Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> dont je viens de parler.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.553\">C'est pourquoy a fin d'oster ce scrupule je vous diray, qu'il y a environ 16 ans, que je trouvay ces theoremes, comme je vois par les lettres que j'escrivis alors la dessus a Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schooten</span> et par ses responses qu'il ma faites, qu'en 1660, estant \u00e0 Londres, je donnay a Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> et <span class=\"rpername\" title=\"Rooke, Lawrence (1622-1662)\">Rook</span> la determination qu'ils me demanderent de quelques cas de cette repercussion des corps, la quelle ils reconnurent avec plaisir qu'elle s'acordoit parfaitement bien avec leurs experiences, car pour de regle ils avouaient de n'en avoirpas encore pour ces sortes de mouuements.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.517\">Ie vous diray aussi que Messieurs de la Societ\u00e8 Royale m'ayant pri\u00e8 depuis peu de leur communiquer ce que je pourrois avoir medit\u00e8 touchant le sujet du\nmouvement, et ayant cnvoi\u00e8 la dessus a Monsieur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenbourg</span>, Secretaire de la Societ\u00e8, mes 4 premieres, dont la generale estoit une, propositions avec leur demonstrations, il me renvoya, aussi tost qu'il les eut receues une copie escrite de la Theorie de Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span>, telle que vous la voiez imprimee, et m'assura qu'elle avoit est\u00e8 present\u00e9e \u00e0 la Societ\u00e8 Royale il y avoit 15 jours, de sorte qu'il paroit assez que nous avons fait chacun a part nos recherches.</p>\n<div class=\"section\">\n<h4 lang=\"fr\">Regles du mouuement dans la rencontre des corps.</h4>\n<p lang=\"fr\" n=\"p9\" r=\"1.258\">1. Quand un corps dur rencontre directement un autre tel corps, egal a luy mesme qui est en repos, il luy transporte tout son mouvement, et demeure immobile apres la rencontre.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.327\">2. Mais si cet autre corps egal est aussi en mouuement, et qu'il chemine dans la mesme ligne droite, ils font un echange reciproque de leurs mouuements.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.401\">3. Un corps, quelque petit qu'il soit et quelque peu de vitesse qu'il ait, en rencontrant un autre plus grand qui soit en repos, luy donnera quelque mouuement.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.399\">4. La regle generale pour determiner le mouuement qu'acquierent les corps durs dans leur rencontre directe, est celle cy.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.484\">Soient les corps A et B, des quels A soit port\u00e8 avec la v\u00eetesse AD; et que B aille a sa rencontre, ou bien vers le mesme cost\u00e8 avec la v\u00eetesse BD, ou que mesme il soit en repos, le point D estant le mesme que B:</p>\n\n<p lang=\"fr\" n=\"p14\" r=\"1.434\">ayant trouv\u00e8 dans la\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill86.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill86.gif\"/></div>\nligne AB le point C centre de gravit\u00e8 des corps A, B, il faut prendre CE egale \u00e0 CD; et l'on aura EA pour la vistesse du corps A apres la rencontre, et EB pour celle du corps B, et l'une et l'autre vers le cost\u00e8 que montre l'ordre des points EA, EB. Que s'il arrive que le point E tombe en A ou B, les corps A ou B seront reduits au repos.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.428\">5. La quantit\u00e8 du mouvement qu'ont deux corps durs se peut augmenter ou\ndiminuer par leur rencontre, mais il y reste tousjours la mesme quantit\u00e8 vers le mesme cost\u00e8, apres qu'on a soustrait la quantit\u00e8 du mouvement contraire.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.497\">6. La somme des produits faits de la grandeur de chaque corps dur, multipli\u00e8 par le quarr\u00e8 de sa vitesse, est tousjours la mesme devant et apres leur rencontre.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.243\">7. Un corps dur qui est en repos recevra plus de mouuement d'un autre, plus grand ou moindre que luy, par l'interposition d'un tiers de grandeur moyenne, que s'il en estoit frapp\u00e8 immediatement: et le plus de tous par un qui soit moyen proportionel.</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.432\">Une loy admirable de la Nature, que je puis verifier en ce qui est des corps spheriques, et qui semble estre generale en tous les autres soit que la rencontre soit directe ou oblique, et que les corps soient durs ou mols, est que le centre commun de gravit\u00e8 de deux, trois ou tant qu'on voudra de corps, avance tousjours egalement vers le mesme cost\u00e8 en ligne droite, devant et apres leur rencontre.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "docteur",
+            "zeelhem",
+            "frere",
+            "histoire",
+            "eust",
+            "argent"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-02-11 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1576"
+            },
+            {
+                "score": "80%",
+                "title": "1669-11-14 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1775"
+            },
+            {
+                "score": "80%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "80%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "80%",
+                "title": "1667-01-14 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1571"
+            },
+            {
+                "score": "79%",
+                "title": "1664-03-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1221"
+            },
+            {
+                "score": "79%",
+                "title": "1667-02-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1574"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "79%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "79%",
+                "title": "1663-11-16 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1166"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-02-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1576",
+        "language": "French"
+    },
+    "pid": "huyg003/1576",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 11 Fevrier 1667.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.546\">Par ma precedente je vous donnay avis que vostre lettre esgaree avec l'enclose pour les 80 escus m'estoit rendue. J'en ay receu l'argent depuis.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.371\">Les particularitez touchant les affaires du Sieur d'O. n'y estoient point, et quand vous me les auriez mandees il n'en seroit arriv\u00e8 nul inconvenient. En omettant les noms je crois que vous me pourriez faire part de ces avantures sans rien apprehender, et je vous le recommande derechef.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.483\">Je vous remercie de l'histoire de la pierre philosophale sans pourtant y adjouter une foy entiere, par ce que je cognois ce petit docteur et scay qu'il n'est pas autheur fort authentique. Vous jugerez mieux de la verit\u00e8 de la chose quand vous l'aurez entendu luy mesme. Il ne me semble gueres vraisemblable que le menniste eust voulu advouer a un homme, qu'il ne connoissoit pas autrement, qu'il eust cette grande science, et qui ne peut estre possed\u00e9e sans danger si non estant tenue secrette. C'est ce que dirent aussi nos messieurs les chimistes quand je leur communiquay cette histoire.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.480\">J'ay donn\u00e8 ordre pour la perruque que demande le frere <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershil</span> et qu'elle fust un peu plus blonde que la vostre.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.505\">Mon Pere m'escrit par vostre suggestion ou celle du frere <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span> touchant le payement de <span class=\"rpername\" title=\"Oosterwijk, Severijn (fl. 1658-1685)\">Severyn</span> l'horologer de la pendule que je luy ay fait faire pour Monsieur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Morray</span>. Il y a un peu de ma faute, je l'avoue, de ce que je n'ay pas insist\u00e8 assez pour ledit paiement. mais j'auray soin qu'il n'y perde rien et vous pouvez luy dire que je luy feray avoir son argent ou que je luy paieray moy mesme. adieu.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.479\">Qu'estce que le frere <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span> juge des lunettes Campanines? est il d'accord que les nostres a miroir ne font pas lire de plus loin comme il Signor Padre me l'a assur\u00e8.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.428\">Voicy encore un mot de lettre pour le docteur Extravagant et ce sera peut estre pour la derniere fois car il ne me paye jusqu'icy que de galimatias et de visions.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.454\">Pour le frere <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Louis</span>.</p>\n</div>\n"
+}

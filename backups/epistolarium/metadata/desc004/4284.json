@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-01-15 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4284"
+            },
+            {
+                "score": "81%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "81%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4271"
+            },
+            {
+                "score": "80%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "80%",
+                "title": "1641-07-17 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5306"
+            },
+            {
+                "score": "80%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "80%",
+                "title": "1637-03-03 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1093ter"
+            },
+            {
+                "score": "80%",
+                "title": "1638-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2130"
+            },
+            {
+                "score": "80%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4273"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mersenne",
+            "p\u00e8re"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "desc004/4284",
+        "extra": {
+            "alt_id": [
+                "AM4-249-284",
+                "AT",
+                "EJB320"
+            ]
+        },
+        "date": "1641-01-15",
+        "language": "French"
+    },
+    "pid": "desc004/4284",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.561\">Voici une pi\u00e8ce imprim\u00e9e, et le commencement d'une\nautre \u00e9crite \u00e0 la main, que le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> me donne,\navec charge de vous les communiquer. La premi\u00e8re est\nm\u00e9taphysique, comme vous voyez, l'autre math\u00e9matique, et\nsemble en vouloir directement \u00e0 votre <span class=\"i\">Dioptrique.</span> J'en parle\nainsi, parce que je m'abstiens d'y mettre le nez, jusqu'\u00e0 ce\nque j'en aurai su votre jugement. Le paquet n'a pu tout\ntenir pour cette fois; au prochain ordinaire j'en aurai le\nreste; et vous l'enverrai \u00e0 mesure. Le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> m'\u00e9crit,\nqu'on vous fait, ou fera, quelques objections sur vos <span class=\"i\">M\u00e9ditations</span> m\u00e9taphysiques, avant que les imprimer. Je vous prie,\nque, cela arrivant, vous veuillez promptement satisfaire aux\ndoutes des honn\u00eates gens, afin que ne demeurions longtemps\nfrustr\u00e9s de la pleine jouissance de ce Tr\u00e9sor, que j'ai propos\u00e9\nd'\u00e9tudier s\u00e9rieusement pour \u00eatre des plus z\u00e9l\u00e9s sectaires de\nvotre philosophie en toutes ses parties, et d'ailleurs d'enti\u00e8re\naffection,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.421\">Monsieur,\n<br/>Votre tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.231\">A La Haye, le 15<span class=\"sup\">e</span> de Janvier 1641.</p>\n</div>\n</div>\n"
+}

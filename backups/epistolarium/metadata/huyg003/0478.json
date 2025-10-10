@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-03-28 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0478"
+            },
+            {
+                "score": "83%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "82%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "82%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "81%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "81%",
+                "title": "1658-04-18 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0482"
+            },
+            {
+                "score": "81%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "81%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            },
+            {
+                "score": "81%",
+                "title": "1661-07-15 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0874"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "chapelain"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Habert de Montmort, Henri Louis (1600-1679)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0478",
+        "extra": {},
+        "date": "1658-03-28",
+        "language": "French"
+    },
+    "pid": "huyg003/0478",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">28 Mars 1658.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.473\">La vostre du 8<span class=\"sup\">e</span> de ce mois m'a est\u00e8 rendue avecq celle de Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>. Et je ne tiens pas aussi sa precedente pour perdue, puis qu'il a eu la bont\u00e8\nde m'en envoyer la copie. Cependant je vous remercie bien fort de la peine que vous avez voulu prendre pour la recouurer en original et du soing que vous me promettez pour l'advenir. Je croy que les figures de Saturne que Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span> vous a fait veoir dans ma lettre, vous ont sembl\u00e8 bien extravagantes. Elles sont pourtant veritables, et dans celle que je luy envoye \u00e0 cet heure je luy decouure les raisons de ces estranges apparences. Mais il faut un peu d'estude pour les bien entendre. Je me recommande a vos bonnes graces et demeure de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.520\">Monsieur\n<br/>Vostre treshumble et tresaffectionn\u00e8 serviteur Chr.H. de Z.</p>\n</div>\n</div>\n"
+}

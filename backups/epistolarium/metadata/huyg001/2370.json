@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-05-19 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/2370"
+            },
+            {
+                "score": "74%",
+                "title": "1636-08-14 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/1418"
+            },
+            {
+                "score": "74%",
+                "title": "1641-08-13 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/2817"
+            },
+            {
+                "score": "73%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            },
+            {
+                "score": "73%",
+                "title": "1641-03-11 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/2663"
+            },
+            {
+                "score": "73%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "73%",
+                "title": "1640-06-26 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/2422"
+            },
+            {
+                "score": "73%",
+                "title": "1662-01-21 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0956"
+            },
+            {
+                "score": "73%",
+                "title": "1637-12-19 (Beverwijck, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/1775"
+            },
+            {
+                "score": "72%",
+                "title": "1639-10-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4325"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "musicos",
+            "moduli",
+            "suorumve",
+            "verbis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bannius, Johannes Albertus (1598-1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Haarlem (nl)",
+        "recipientLoc": "?",
+        "pid": "huyg001/2370",
+        "extra": {},
+        "date": "1640-05-19",
+        "language": "Latin"
+    },
+    "pid": "huyg001/2370",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.218\">Tertio nonas Majas, ser\u00e2 vesper\u00e2, a <span class=\"rpername\" title=\"Campen, Jacob van (1596-1657)\">Campenio</span> nostro accepi schedam tuam cum versibus Gallicis a M. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenno</span> transmissis, quibus ex tempore musicos modulos indidi, et die sequenti nitide descriptos ad <span class=\"rpername\" title=\"Campen, Jacob van (1596-1657)\">Campenium</span> remisi, tibi destinandos, ut ad <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersennum</span> redeant.\nNunc vero cum per <span class=\"rpername\" title=\"Post, Pieter (1608-1669)\">Postium</span> intelligam, eosdem adhuc a te expectari, iterum describendos curavi, additis moduli ejusdem <span class=\"i\">\u03c4\u03bf\u1fd6\u03c2 \u03bc\u03b9\u03bd\u03c5\u03c1\u03b9\u03c3\u03bc\u03bf\u1fd6\u03c2</span>. Videant <span class=\"upername\">Galli</span>, quid judicent de meo, quidque remittant de suo. Nescis quam avide utrumque expectem. Et quoniam apud te libere loqui mihi permissum esse non ambigo, dicere audeo, moduli mei rationem, tam quo ad circulum harmonicum, quam quo ad intervalla, numeros, accentusque, absolutam esse, talibusque verbis convenientissimam autumo, quod praecipue in verbis: <span class=\"i\">insensible, funeste plaisir, contenter, cruelle, malheureux</span> etc. poterit observari.\nNec enim aliter quispiam istos versus aut rectius legere, aut pronunciare poterit, quam modulus indicat, qui insuper verborum affectibus plenissimus est. Ad jussionem tuam paratus sum singula demonstrare. Porro Compendium Musicae, quod ex scriptis meis concinnandum tibi promisi, brevi absolvam, et prim\u00e2 occasione transmittam.\nTu vero, vir nobilissime Musisque sacratissime, non patere, <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannio</span> tuo a <span class=\"upername\">Gallis</span> imponi, ut vel <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersennus</span> judicium suum, suorumve potius, simulet, suorumve conceptus musicos in eadem materia subducat. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Datae Harlemi, XIV Kal. Junias CI\u0186.I\u0186C.XL.</p>\n</div>\n</div>\n"
+}

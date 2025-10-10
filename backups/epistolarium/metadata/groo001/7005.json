@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-20 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7005"
+            },
+            {
+                "score": "90%",
+                "title": "1644-06-25 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6929"
+            },
+            {
+                "score": "90%",
+                "title": "1644-08-20 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7008"
+            },
+            {
+                "score": "89%",
+                "title": "1644-10-15 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7095"
+            },
+            {
+                "score": "89%",
+                "title": "1645-02-04 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7296"
+            },
+            {
+                "score": "89%",
+                "title": "1644-10-01 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7071"
+            },
+            {
+                "score": "89%",
+                "title": "1644-07-02 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6941"
+            },
+            {
+                "score": "89%",
+                "title": "1645-01-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7254"
+            },
+            {
+                "score": "89%",
+                "title": "1644-09-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7028"
+            },
+            {
+                "score": "89%",
+                "title": "1644-10-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7117"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "italiae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7005",
+        "extra": {},
+        "date": "1644-08-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/7005",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.323\">Nihil nunc abs te habui, credo, quod in Transmosanis esses locis. De <span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">Diderico</span> nostro iterum captivo nihil habemus. Sed cum <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">dux Anguianus</span> et <span class=\"rpername\" title=\"Tour d'Auvergne, Henri de la (1611-1675)\">marescallus de Turena</span> plurimos Bavaricorum in proelio ceperint multis etiam occisis, facilis erit captorum redemtio. Papae mortuo quis successurus sit videbimus. Multae sunt factiones, quarum singulae milites ab Italiae principibus ad sui munimentum advocant. Cardinales novos papa mortem prospiciens, quamvis multum a gentilibus suis rogatus, facere noluit.\n<span class=\"rpername\" title=\"Gassion, Jean de (1609-1647)\">Gassio</span> castellum cepit ad Wattam inter Borborgum et Sancti Audomari urbem; creditur id aditum dare in Flandriae interiora. Turcica classis ad oram Italiae et Siciliae apparens metum incutit.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.047\">Rogo te de Anthologia negotium conficias.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.190\">Deus te coniugemque et liberos servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.012\">27 [<span class=\"i\">sic</span>] Augusti 1644.</p>\n</div>\n</div>\n"
+}

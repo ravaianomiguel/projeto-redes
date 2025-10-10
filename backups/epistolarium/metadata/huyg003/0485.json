@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-05-10 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0485"
+            },
+            {
+                "score": "77%",
+                "title": "1675-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2014"
+            },
+            {
+                "score": "77%",
+                "title": "1659-09 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0666"
+            },
+            {
+                "score": "75%",
+                "title": "1675-05-01 (Huygens, Christiaan - Justel, Henri)",
+                "id": "huyg003/2026"
+            },
+            {
+                "score": "75%",
+                "title": "1675-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2048"
+            },
+            {
+                "score": "72%",
+                "title": "1658-03-28 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0477"
+            },
+            {
+                "score": "71%",
+                "title": "1669-09-07 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1759"
+            },
+            {
+                "score": "71%",
+                "title": "1675-05-06 (Huygens, Christiaan - Contesse)",
+                "id": "huyg003/2027"
+            },
+            {
+                "score": "70%",
+                "title": "1669-03-13 (Estienne - Huygens, Christiaan)",
+                "id": "huyg003/1712"
+            },
+            {
+                "score": "69%",
+                "title": "1675 (Huygens, Christiaan - Contesse)",
+                "id": "huyg003/2029"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "balancier",
+            "horloge",
+            "poids",
+            "ligne"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0484",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Chapelain, Jean (1595-1674)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0485",
+        "extra": {},
+        "date": "1658-05-10",
+        "language": "French"
+    },
+    "pid": "huyg003/0485",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.065\">C'est icy la Figure d'vn balancier qui fera luy mesme aller son Horloge.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.457\">AB, est le Balancier horizontal charg\u00e9 de deux poids A B aux deux bouts. Ces poids seront dautant meilleurs qu'ils seront grands.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill95.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill95.gif\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.370\">C, est le milieu du Balancier, et CD est vne ligne \u00e0 plomb dans laquelle est le point D, d'o\u00f9 le Balancier est suspendu.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.263\">La Ligne, <span class=\"math\">DCE</span>, estant prolong\u00e9e au dessous du Balancier porte vne Languette E, laquelle a chacune vibration du mesme Balancier fait passer vne dent de l'Horloge.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.249\">Le reste ne represente que des Arc boutans, et il y aura des detentes de temps en temps pour remettre le Balancier en mouuement.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.227\">Le detail de cet Horloge n'est pas difficile, et il se peut diuersifier en mille sortes par celuy qui aura lintelligence de la Mechanique.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.094\">Copi\u00e9 exactement sur l'Original.</p>\n</div>\n"
+}

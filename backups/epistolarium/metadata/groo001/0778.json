@@ -1,0 +1,83 @@
+{
+    "meta": {
+        "sender": "Mod\u00e9, Dirck (fl. 1622)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0778",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Paris (fr)",
+        "extra": {},
+        "date": "1622-08-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/0778",
+    "keywords": {
+        "words": [
+            "liberius",
+            "petere",
+            "munus",
+            "loqui",
+            "clarissime",
+            "litteras",
+            "rogo",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-08-08 (Mod\u00e9, Dirck - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0778"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "89%",
+                "id": "groo001/0724A"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "88%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1623-06-21 (Groot, Hugo de - Hotman de Villiers, Jean)",
+                "score": "88%",
+                "id": "groo001/0839"
+            },
+            {
+                "title": "1609-12-24 (Groot, Hugo de - Gomarus, Franciscus)",
+                "score": "88%",
+                "id": "groo001/0181"
+            },
+            {
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "88%",
+                "id": "groo001/0864"
+            },
+            {
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "88%",
+                "id": "groo001/0668"
+            },
+            {
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "88%",
+                "id": "groo001/4301"
+            },
+            {
+                "title": "1615-04-19 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "88%",
+                "id": "groo001/0397"
+            },
+            {
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "88%",
+                "id": "groo001/0086"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.071\">Clarissime Domine.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.257\">S.P. Cum non ignorem apud viros praestantissimos quanti sit commendatio eorum, qui vel gratia vel authoritate aliove quovis nomine apud ipsos valent, volui in rebus momenti, quod fieri solet, auxilium petere ab ipso, quem non parum mihi profuturum scio, quemque tam amicum munus mihi non denegaturum spero. Cum itaque, vir clarissime, constituerim auxiliante Deo petere in coniugem filiam clarissimi D. <span class=\"rpername\" title=\"Hogerbeets, Rombout (1561-1625)\">Hogerbetii</span>, ipsam puto, cuius non semel cum apud vos essem meminimus, cuiusque gratiae impetrandae - <span class=\"i\">\u03c0\u03b1\u03c1\u03c1\u03b7\u03c3\u1f77\u03b1\u03bd</span> hanc boni consule - integrum pene quadriennium impendi: hoc munus ut mihi gratificeris rogo,\nnimirum\nut placeat in favorem meum tria tantum verba scribere ad Dominum <span class=\"upername\">Hogerbetium</span>, quo subsidio res meas feliciter cessuras fido, eoque beneficio quanquam iam diu, tuum aeternum me tibi adstringes. Doleo sane litteras liberius commeare non posse, verumenimvero malum quod nuper evenit non impedit quo minus hoc quod volo a te petam litteris; quomodo autem aliter? quando cum absente nisi per litteras loqui non possum; interim liberius et plenius hoc tempore tecum loqui vix audeo. Vale Vir Clarissime meque amare perge, ego dum vixero tuus ero.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Lugd. Bat. 8 Augusti 1622.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Mod\u00e9, Dirck (fl. 1622)\">Theod. Modaeus</span>\n<br/>1622.</p>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.111\">(Si) poteris ut respondeas rogo.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.441\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> au fauxbourg S<span class=\"sup\">t</span>. Germain \u00e0 Paris.</p>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-05-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4135"
+            },
+            {
+                "score": "80%",
+                "title": "1640-12-13 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4969"
+            },
+            {
+                "score": "80%",
+                "title": "1642-03-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5645"
+            },
+            {
+                "score": "79%",
+                "title": "1638-12-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3905"
+            },
+            {
+                "score": "79%",
+                "title": "1641-09-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5360"
+            },
+            {
+                "score": "79%",
+                "title": "1639-01-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3949"
+            },
+            {
+                "score": "78%",
+                "title": "1640-10-11 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4874"
+            },
+            {
+                "score": "78%",
+                "title": "1641-08-15 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5322"
+            },
+            {
+                "score": "78%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "77%",
+                "title": "1641-05-16 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5185"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "heuf",
+            "sant\u00e9",
+            "su\u00e8de",
+            "envoye",
+            "charge",
+            "argent",
+            "fin"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4135",
+        "extra": {},
+        "date": "1639-05-29",
+        "language": "French"
+    },
+    "pid": "groo001/4135",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.374\">Rien ne m'a tant pleu en vostre lettre du 24 finissant que ce que vous ditez du rescouvrement de la sant\u00e9 du roy auquel ait tant servy la nouvelle de la victoire obtenue par les nostres \u00e0 Chemniz, s\u00e7achant combien est ce quand l'homme se resiouit d'une chose qu'il attend avec gran d\u00e9sir.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.349\">Ie croy qu'il arriveroit de mesme \u00e0 moy, si vous me pouvi\u00e9s r\u00e9souir de ce que monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> me mande ordre pour recevoir l'argent deu depuis un an quasiment en \u00e7a et qu'oultre cela l'on y adjouste en Su\u00e8de le reste de ma paye qu'on me doit desi\u00e0 pour plus d'un an. Sans cela, monsieur, ie languiray mis\u00e9rablement et seray contant ou qu'on me donne mon cong\u00e9, ou que Dieu face quelque fin \u00e0 mes mis\u00e8res, plustost que de servir de telle fa\u00e7on vivant en deshonneur et pouvert\u00e9 que ie supporte \u00e0 cause de ma charge sans avoir aucun escard \u00e0 mes services que ie fais \u00e0 la Su\u00e8de et \u00e0 tant de dommages que me cause ma charge. Ie vous supplie, monsieur, d'y rem\u00e9dier et disposer ledit <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> \u00e0 l'envoye d'une partie de l'argent afin que ie puisse pourvoir \u00e0 ma sant\u00e9 et n\u00e9cessit\u00e9 domestique plus honorablement que ie ne fais jusques \u00e0 cest'heur. Il y a 4 mois qu'il m'a envoy\u00e9 les derniers deux cent dalers jug\u00e9s, s'il m'est possible de m'en passer par 4 mois, parmy tant de despences. Doleo meam sortem, quod adeo parum mei in Suecia habeatur ratio. On ne m'a promis tel traittement, que des gens riches ne s\u00e7auroyent supportez. I'en escris dereschef \u00e0 M. Heuef et ce qui se passe icy vous le verrez par cy-jonctes que i'envoye au gran chancelier qui \u00e0 la fin en sera esmeu \u00e0 quelque compassion de mon pauvre estat. Ie ne puis plus et demeure passion\u00e9ment, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.439\">Vostre redevable\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Zurig, ce 29 de May 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.206\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 23.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.002\"><span class=\"i\">In dorso:</span> 29 May 1639 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

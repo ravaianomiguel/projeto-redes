@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Verneuil, de - Huygens, Constantijn)",
+                "id": "huyg001/x0028"
+            },
+            {
+                "score": "48%",
+                "title": "1639-02-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3966"
+            },
+            {
+                "score": "48%",
+                "title": "1633-10-18 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1885"
+            },
+            {
+                "score": "47%",
+                "title": "1647-08-23 (Loeffelt, Erasmus van - Huygens, Constantijn)",
+                "id": "huyg001/4651"
+            },
+            {
+                "score": "47%",
+                "title": "1636-03-16 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2511"
+            },
+            {
+                "score": "47%",
+                "title": "1636-11-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2829"
+            },
+            {
+                "score": "46%",
+                "title": "1648-08-28 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4861"
+            },
+            {
+                "score": "46%",
+                "title": "1641? (Callenfels, Hartmann Gottfried - Huygens, Constantijn)",
+                "id": "huyg001/2690"
+            },
+            {
+                "score": "45%",
+                "title": "1663-07-18 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6130"
+            },
+            {
+                "score": "45%",
+                "title": "1636-07-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2663"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "luik"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Verneuil, de (fl. 1632-1667)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg001/x0028",
+        "extra": {},
+        "date": "?",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/x0028",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.343\">Z.H. heeft mij bevolen in garnizoen te gaan in Vertois.\nMaar dat hoort tot Luik, en Z.H. beveelt, niet naar het gebied van Luik te gaan.\nHoe moet ik nu handelen? 21 d'Aoust.</p>\n</div>\n"
+}

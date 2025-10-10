@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-08-19 (Moll, Christian - Huygens, Constantijn)",
+                "id": "huyg001/4648"
+            },
+            {
+                "score": "51%",
+                "title": "1643-11? (Loewenstein, Elisabeth von - Huygens, Constantijn)",
+                "id": "huyg001/3428"
+            },
+            {
+                "score": "50%",
+                "title": "1663-03-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6051"
+            },
+            {
+                "score": "50%",
+                "title": "1632-09-21 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/0713"
+            },
+            {
+                "score": "48%",
+                "title": "1639-07-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2188"
+            },
+            {
+                "score": "48%",
+                "title": "1658-08-27 (Goethals, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/5589"
+            },
+            {
+                "score": "48%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "47%",
+                "title": "1642-09-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/3152"
+            },
+            {
+                "score": "47%",
+                "title": "1638-09-25 (Calandrini, Guillelmo - Huygens, Constantijn)",
+                "id": "huyg001/1964"
+            },
+            {
+                "score": "47%",
+                "title": "1631-04-14 (Huygens, Constantijn - Cabeljauw, Johan)",
+                "id": "huyg001/0596"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "brussel",
+            "brief"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Moll, Christian (fl. 1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Spa (be)]",
+        "pid": "huyg001/4648",
+        "extra": {},
+        "date": "1647-08-19",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4648",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.248\">De Keurvorst zou gaarne willen, dat de hierbij gaande brief door een trompetter aan <span class=\"rpername\" title=\"Habsburg, Leopold Wilhelm (1614-1662)\">aartshertog Leopold</span> werd gebracht, die nu te Brussel is.\nDen brief van Z.H. aan den <span class=\"upername\">markies de Castelrodrigo</span> zal ik heden insluiten in het pakket aan onzen resident <span class=\"upername\">Staveren</span> te Brussel.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Haag, den 19 Augusti.</p>\n</div>\n</div>\n"
+}

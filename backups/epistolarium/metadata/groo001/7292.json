@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-04 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/7292"
+            },
+            {
+                "score": "91%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "91%",
+                "title": "1644-06-25 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6931"
+            },
+            {
+                "score": "90%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "90%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            },
+            {
+                "score": "90%",
+                "title": "1638-08-21 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3739"
+            },
+            {
+                "score": "90%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            },
+            {
+                "score": "90%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "90%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "90%",
+                "title": "1643-11-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6564"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "edictum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Rosenhane, Gustaf (1619-1684)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/7292",
+        "extra": {},
+        "date": "1645-02-04",
+        "language": "Latin"
+    },
+    "pid": "groo001/7292",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.359\">Gratias ago pro literis ad me datis postridie Calendas Novembris. Placent omnia praeter incommodam Nobilitatis vestrae valetudinem. Eam ut in optimum statum reponat Deum precor.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.286\">Accepi antehac edictum Latinum reginae nostrae ad reges et populos exteros de bello in Danum. Accipio nunc etiam responsum factum a nostris sermone Germanico contra edictum Danicum; per quae satis armatus sum ad tuendam causae nostrae\naequitatem.\nNec habent quod opponant qui hic res gubernant, sed velint nos quovis modo ab illis armis discedere, ut totis viribus in Germania utamur. Ego, ut meum est ingenium, pacem opto ubique. Caeterum puto bellum in Danos et utilius esse Suediae et causas habere magis necessarias.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.345\">Libri mei non tanti sunt, ut etiam in septentrione legantur, praesertim ab hominibus occupatis qualis est Nobilitas vestra. Quia tamen ipsa id expetit, mitto indiculum.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.109\">Cum nobilissimo domino <span class=\"rpername\" title=\"Rosenhane, Schering (1609-1663)\">Scheringio Rosenhanio</span> literarum commercium diligenter colo. Deus, nobilissime domine, Nobilitati vestrae semper sit propitius,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.074\">Nobilitati vestrae servire semper paratissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 4 Februarii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Rosenhane, Gustaf (1619-1684)\">Rosenhan</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.076\"><span class=\"i\">Adres volgens de brief in de copie\u00ebn te Dresden en Leipzig:</span> (Nobilissimo ac amplissimo domino/domino) <span class=\"rpername\" title=\"Rosenhane, Gustaf (1619-1684)\">Gustavo Rosenhanio</span>, rationali sacrae regiae Maiestatis (Suediae).</p>\n<p lang=\"la\" n=\"p10\" r=\"1.270\"><span class=\"i\">Bovenaan de brief in de copie te Leipzig:</span> Argumentum. Valetudinem eius adversam dolet. Iustitiam causae contra edictum Danicum ex parte Suecorum munitam gaudet. Bellum cum Danis Suedis magis proficuum existimat.</p>\n</div>\n"
+}

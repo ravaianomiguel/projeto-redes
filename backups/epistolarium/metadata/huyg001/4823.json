@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-06-04 (Schellart, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/4823"
+            },
+            {
+                "score": "67%",
+                "title": "1663-01-19 (Huygens, Constantijn - Raad van de Prins)",
+                "id": "huyg001/6015"
+            },
+            {
+                "score": "67%",
+                "title": "1636-07-28 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2689"
+            },
+            {
+                "score": "67%",
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3142"
+            },
+            {
+                "score": "66%",
+                "title": "1666-05-16 (Huygens, Constantijn - Solms-Braunfels, Louise Christina van)",
+                "id": "huyg001/6558"
+            },
+            {
+                "score": "66%",
+                "title": "1639-02-21 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3987"
+            },
+            {
+                "score": "66%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "66%",
+                "title": "1625-02-06 (Episcopius, Simon - Groot, Hugo de)",
+                "id": "groo001/0945"
+            },
+            {
+                "score": "66%",
+                "title": "1626-08-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1092"
+            },
+            {
+                "score": "66%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "eck"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schellart, Jan van (fl. 1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Doorwerth (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4823",
+        "extra": {},
+        "date": "1648-06-04",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4823",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.309\">De heer <span class=\"rpername\" title=\"Eck, Hendrik van (-1655)\">Eck</span>, met wien ik onderhandeld heb, heeft zijn ambt van groot jagermeester in handen gesteld van Z.H., die mij verzekerde, dat ik het zou krijgen. Ik hoop, dat gij de zaak tot een goed einde zult brengen en dat de heer <span class=\"rpername\" title=\"Eck, Hendrik van (-1655)\">Eck</span> zich tevreden zal stellen met de som, die hij zelf betaald heeft, nl. 14000 gld.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Dorewerdt, se 4 Juin 1648.</p>\n</div>\n</div>\n"
+}

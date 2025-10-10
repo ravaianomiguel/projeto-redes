@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "abb\u00e9",
+            "principe",
+            "somme",
+            "hauteurs",
+            "proposition",
+            "poids",
+            "parties",
+            "centres",
+            "divis\u00e9e",
+            "abb",
+            "centre",
+            "remontent",
+            "apr\u00e9s",
+            "ajo\u00fbte",
+            "balancement",
+            "catelan",
+            "aab",
+            "\u00e9gal",
+            "pendule",
+            "quarrez"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "90%",
+                "title": "1682-07 (Catelan, de - Roque, Jean-Paul de la)",
+                "id": "huyg003/2270"
+            },
+            {
+                "score": "90%",
+                "title": "1684-04 (Bernoulli, Jacques - Roque, Jean-Paul de la)",
+                "id": "huyg003/2332"
+            },
+            {
+                "score": "89%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            },
+            {
+                "score": "88%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "88%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "87%",
+                "title": "1684-09 (Catelan, de - ?)",
+                "id": "huyg003/2365"
+            },
+            {
+                "score": "87%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "85%",
+                "title": "1681 (Catelan, de - ?)",
+                "id": "huyg003/2260"
+            },
+            {
+                "score": "84%",
+                "title": "1690-08 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2604"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-06-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/2340",
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2341",
+        "language": "French"
+    },
+    "pid": "huyg003/2341",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.419\">Extrait d'une lettre de Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, \u00e9crite de la Haye le 8 Juin, 1684. \u00e0 l'Auteur du Journal, contenant sa r\u00e9ponse \u00e0 la replique de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span>, touchant les centres d'agitation.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.494\">J'ay differ\u00e9 jusqu'ici de vous envoyer ma r\u00e9ponse \u00e0 la replique de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span>, & j'avois presque oubli\u00e9 toute n\u00f4tre dispute, n'apprenant point qu'il y eut personne de ceux qui examinent ces sortes de choses qui se fut declar\u00e9 en sa faveur. Mais depuis peu quelques-uns de mes amis souhaitant que je rendisse cet examen plus ais\u00e9 aux Geometres, & que j'emp\u00eachasse en m\u00eame temps tous ceux qui s\u00e7avent notre differend de trouver \u00e0 redire \u00e0 mon silence, j'ay cru vous devoir prier d'inserer dans v\u00f4tre Journal, ce qui suit, que j'ay fait voir il y a longtemps \u00e0 des personnes que vous connoissez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.464\">Je dis donc que Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> ayant veu ma r\u00e9ponse \u00e0 sa premiere remarque & s'estant apperceu de son erreur, a cru la pouvoir dissimuler, en disant que cette remarque avoit est\u00e9 imprim\u00e9e sur une copie defectueuse, o\u00f9 il manquoit non seulement quelques mots, mais six ou sept lignes de suite; lesquelles estant suppl\u00e9es dans sa seconde Edition, o\u00f9 il ajo\u00fbte & <span class=\"i\">telles que les sommes</span>, avec ces six autres lignes, il arrive que son objection devient toute autre qu'elle n'estoit au commencement.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.413\">Il n'a pas trouv\u00e9 \u00e0 propos d'en avertir le Lecteur, non pas m\u00eame dans sa Replique, quoyque ce changement y soit suppos\u00e9; car la verit\u00e9 est qu'au lieu que cydevant il s'\u00e9toit engag\u00e9 \u00e0 montrer que ma proposition 4. des centres de Balancement, ne pouvoit estre vraye si la partie n'estoit \u00e9gale au tout, maintenant pour prouver la fausset\u00e9 de ma proposition, il ne suppose pas seulement cet axiome incontestable, que <span class=\"i\">le tout est plus grand que sa partie</span>, mais outre cela, la verit\u00e9 de certain principe qu'il s'est fait touchant le mouvement des pendules. Je feray voir que cela est ainsi, & pour resoudre son objection de la maniere qu'elle a est\u00e9 reform\u00e9e, je demonstrerai que ce principe qu'il suppose ne peut estre vray. Je feray voir de plus que son autre principe general dont il se sert dans sa <span class=\"i\">veritable resolution Mathematique du Probleme des Centres de balancement</span> l'est aussi peu; & qu'enfin ces deux principes sont contraires l'un \u00e0 l'autre. Je ne desespere pas que Monsr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> n'en convienne luy m\u00eame apr\u00e9s avoir consider\u00e9 ce qui s'en suit.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.409\">Nostre question selon luy, se reduit \u00e0 cette proposition. Ayant deux grandeurs inegales <span class=\"i\">aa</span> & <span class=\"i\">bb</span>. & la somme de leurs racines <span class=\"i\">a</span> + <span class=\"i\">b</span>, estant divis\u00e9e en deux parties qui soient entre elles, comme <span class=\"i\">aa</span> est \u00e0 <span class=\"i\">bb</span>, lesquelles parties sont par consequent quent <span class=\"i\">a</span><span class=\"sup\">3</span>+<span class=\"i\">aab</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, & <span class=\"i\">b</span><span class=\"sup\">3</span>+<span class=\"i\">abb</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, comme l'on trouve facilement par Algebre, demonstrer, que la somme des grandeurs <span class=\"i\">aa</span> & <span class=\"i\">bb</span>, qui representent les hauteurs d'o\u00f9 descendent deux poids \u00e9gaux attachez ensemble dans un m\u00eame pendule, ne peut estre \u00e9gale \u00e0 la somme des quarrez de <span class=\"i\">a</span><span class=\"sup\">3</span>+<span class=\"i\">aab</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, & de <span class=\"i\">b</span><span class=\"sup\">3</span>+<span class=\"i\">abb</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, <span class=\"i\">lesquels quarrez representent les hauteurs o\u00f9 ces deux poids remontent apr\u00e9s s'estre d\u00e9tachez par quelque choc</span>, si la partie <span class=\"i\">aa</span> n'est \u00e9gale \u00e0 <span class=\"i\">bb</span>, c'est \u00e0 dire (comme ces grandeurs sont in\u00e9gales dans la question propos\u00e9e) si la partie n'est aussi grande que le tout.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.317\">C'est l\u00e0 la proposition de Mr. l'Abb\u00e9, que j'ay seulement tach\u00e9 de rendre un peu plus claire; laquelle estant demonstr\u00e9e comme il est ais\u00e9, en comparant ensemble ces deux sommes par le calcul algebraique, il pretend que ma proposition fondamentale des centres d'agitation tombe en ru\u00efne.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.500\">Mais il n'est pas m\u00eame besoin d'Algebre pour cette demonstration; car posant <span class=\"i\">aa</span> \u00e9gal \u00e0 1, & <span class=\"i\">bb</span> \u00e9gal \u00e0 4; la somme des racines <span class=\"i\">a</span> + <span class=\"i\">b</span> est 3. & les parties proportionnelles de cette somme sont 3/5 & 12/5, car elles sont ensemble 15/5 ou 3, & elles sont entre elles comme 1 \u00e0 4. Les quarrez des m\u00eames parties sont 9/25 & 144/25. Il saudroit donc seulement demonstrer que la somme de 1 & 4, n'est point \u00e9gal \u00e0 la somme de 9/25 & 144/25, c'est \u00e0 dire que 5 n'est pas \u00e9gal \u00e0 6 3/25 ce qui est \u00e9vident de soy-m\u00eame.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.584\">Tout va donc bien dans la proposition de Mr. l'Abb\u00e9, si ce n'est quand il dit que les quarrez de <span class=\"i\">a</span><span class=\"sup\">3</span>+<span class=\"i\">aab</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, & de <span class=\"i\">b</span><span class=\"sup\">3</span>+<span class=\"i\">abb</span>/<span class=\"i\">aa</span>+<span class=\"i\">bb</span>, qui sont icy 9/25 & 144/25, representent les hauteurs o\u00f9 remontent les poids detachez. Il ne disconviendra pas, & je pourrois le faire voir facilement, qu'il a trouv\u00e9 cela par le Principe qu'il s'est fait et qu'il apporte pour fondement \u00e0 sa proposition, s\u00e7avoir <span class=\"i\">que la vitesse totale d'un pendule compos\u00e9</span>, <span class=\"i\">laquelle est repandu\u00eb dans ses parties proportionnellement aux arcs qu'elles descrivent</span>, <span class=\"i\">est to\u00fbjours \u00e9gale \u00e0 la somme des vitesses qui seroient acquises par les m\u00eames parties</span>, <span class=\"i\">si estant d\u00e9tach\u00e9es les unes des autres</span>, <span class=\"i\">elles descendoient separ\u00e9ment des m\u00eames hauteurs & dans les m\u00eames distances de l'axe qu'aupar avant</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.375\">Il suppose donc pour me refuter, la verit\u00e9 de ce Principe que je dis estre faux, & voici comme je le prouve en me servant du m\u00eame calcul qui vient d'estre fait. Monsr. l'Abb\u00e9 s\u00e7ait & avoue que si l'on divise la somme des hauteurs 1 & 4, (d'o\u00f9 les deux poids \u00e9gaux sont descendus estant attachez ensemble) par 2, nombre des poids, l'on aura la hauteur dont leur commun centre de gravit\u00e9 est descendu, s\u00e7avoir 5/2. Il avo\u00fce de m\u00eame que si l'on divise la somme des hauteurs 9/25 & 144/25, o\u00f9 remontent les poids, apr\u00e9s s'estre detachez par quelque choc, par leur nombre 2, l'on aura la hauteur \u00e0 laquelle monte leur commun centre de gravit\u00e9, s\u00e7avoir 153/50 ou 3 3/50. Donc ce centre de gravit\u00e9 montera plus haut que d'o\u00f9 il estoit descendu d'autant que 3 3/50 excede 2\u00bd, ce qui est contre le grand Principe des mechaniques; & si Mr. l'Abb\u00e9 peut faire en sorte qu'il soit vray, il aura trouv\u00e9 le mouvement perpetuel. Son Principe estant donc faux puisqu'il meine \u00e0 une fausse conclusion, il n'en peut rien inferer contre ma proposition qui ne soit faux aussi.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.428\">Pour son autre Principe qui sert de fondement \u00e0 sa regle generale des centres de balancement, l'on verra qu'il conduit \u00e0 la m\u00eame erreur. Ce Principe est <span class=\"i\">que le temps du balancement du pendule compos\u00e9</span>, <span class=\"i\">est moyen entre les temps des balancemens de ses parties</span>, <span class=\"i\">c'est \u00e0 dire qu'il est \u00e9gal \u00e0 la somme des temps divis\u00e9e par le</span>\n<span class=\"i\">nombre de ces parties</span>. Suivant cela, dans un pendule tel que nous avons consider\u00e9, o\u00f9 les distances des poids, depuis le point de suspension sont 1 & 4, si l'on pose le temps de la moindre des deux parties separ\u00e9es, estre 1. (d'ou s'ensuit que le temps de l'autre partie agit\u00e9e separ\u00e9ment sera 2.) suivant son Principe dis-je, la somme de ces temps, qui est 3, divis\u00e9e par 2. nombre des parties, sera le temps du pendule compos\u00e9, s\u00e7avoir 3/2 ce qui estant, on trouve en ne supposant rien dont Monsr. l'Abb\u00e9 ne tombe d'acord que les Hauteurs o\u00f9 remonteroient les poids apr\u00e9s s'estre d\u00e9tachez du pendule compos\u00e9, seroient 4/9 & 64/9; dont la somme 68/9 divis\u00e9e par 2, nombre des poids, donne 34/9 ou 3 7/9 pour la hauteur \u00e0 la quelle monteroit le centre commun de leur pesanteur, qui surpasse derechef de beaucoup 5/2 ou 2\u00bd, dont nous avons montr\u00e9 que ce centre est descendu. Je n'ajo\u00fbte point la maniere de ce calcul qui est assez ais\u00e9e. Monsieur l'Abb\u00e9 donc en cherchant un principe a mal devin\u00e9 par deux fois; car ce n'est proprement que deviner, que d'avancer des principes fondez sur quelque legere apparence: & il auroit raison en disant que la question du centre d'oscillation n'est pas difficile \u00e0 resoudre, si comme il fait, il ne falloit que supposer ce qui determine d'abord la chose que l'on cherche.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.468\">Au reste la contrariet\u00e9 de ses deux principes entre eux est manifeste par ce qui a d\u00e9ja est\u00e9 dit; puis qu'il paro\u00eet qu'ils menent \u00e0 des conclusions differentes, l'un donnant 3 3/50 & l'autre 3 7/9, pour la hauteur ou le centre commun de gravit\u00e9 monteroit.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.494\">J'ajo\u00fbte encore ce mot pour r\u00e9pondre \u00e0 la difficult\u00e9 que Monsr. l'Abb\u00e9 forme & qu'il a fait inserer dans le Journal du 7 Sept. 1682. Contrefait \u00e0 Amsterdam, contre le mouvement en cycloide, qu'il auroit p\u00fb voir que j'ay resolu cette difficult\u00e9 dans mon trait\u00e9 m\u00eame du centre d'oscillation; en montrant dans la propos. 24. comment on peut faire que tous les points du poids d'un pendule se meuvent dans des Cycloides \u00e9gales; quoy que dans la pratique cette correction ne soit point du tout necessaire.</p>\n</div>\n"
+}

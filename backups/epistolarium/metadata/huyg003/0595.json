@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-03-07 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0595"
+            },
+            {
+                "score": "77%",
+                "title": "1665-06-12 (Holles, Denzil - Huygens, Christiaan)",
+                "id": "huyg003/1418"
+            },
+            {
+                "score": "77%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "77%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "77%",
+                "title": "1659-08-07 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0648"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "76%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "76%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "76%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "76%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "carcaui",
+            "paschal",
+            "croire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0595",
+        "extra": {},
+        "date": "1659-03-07",
+        "language": "French"
+    },
+    "pid": "huyg003/0595",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 7 Mars 1659.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.648\">Je joins la presente a celle que Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcaui</span> vous escrit. par laquelle vous verrez qu'il ma mis entre les mains six exemplaires du liure de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Paschal</span> pour vous les faire tenir, afin que vous en faciez la distribution comme il le marque par sa lettre. Je vous les enuoyeray par vn marchand qui s'en doibt retourner bientost a la Haye & de la a Amsterdam. je les addresseray a Monsieur l'Ambassadeur afin quil vous les face rendre seurement.\nMonsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcaui</span> m'a communiqu\u00e9 celle que vous luy auez escrite dans laquelle sont les Theoremes touchant les superficies des Cono\u00efdes, qui sont beaux & la demonstration en doit estre tressubtile. Vous deuez ces belles inuentions au public, & ne les enuier pas aux Mathematiciens de ce siecle.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.654\">Je vous supplie de croire qu'il n'a pas tenu a moy que vostre lettre du mois d'Octobre que vous m'auez faict l'honneur de mescrire n'ayt est\u00e9 veue par Messieurs <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Paschal</span> & <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcaui</span>; Nous estions dans cette maison dans la plus grande calamit\u00e9 de maladie que vous puissiez vous imaginer.\nMonsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcaui</span> estoit a la campagne & Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Paschal</span> s'est confin\u00e9 je ne scay ou dans vn phrontistere de Jansenistes, que j'ignore encores, ainsi je ne pus la faire voir. Je vous prie de croire que je vous honore & que je vous estime trop pour vouloir rien faire a vostre prejudice. Je me deshonorerois moy mesme qui fais profession d'estre vostre seruiteur & admirateur. J'attends de vos nouuelles, des lunettes, & des horologes & je demeure</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.428\">Monsieur\n<br/>Vostre treshumble & tresobeissant seruiteur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Boulliau</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

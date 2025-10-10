@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0685"
+            },
+            {
+                "score": "83%",
+                "title": "1656 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0259"
+            },
+            {
+                "score": "76%",
+                "title": "1659 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0682"
+            },
+            {
+                "score": "73%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "73%",
+                "title": "1677-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2111"
+            },
+            {
+                "score": "73%",
+                "title": "1677-09-16 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2103"
+            },
+            {
+                "score": "72%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "72%",
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0015"
+            },
+            {
+                "score": "72%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "72%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dig",
+            "sol",
+            "digitos",
+            "centri",
+            "limbi",
+            "finis",
+            "verticali",
+            "obseruatio",
+            "lunae",
+            "latuit",
+            "oram",
+            "color",
+            "nubibus",
+            "phases",
+            "digitorum",
+            "tubum",
+            "altitudo",
+            "charta",
+            "circiter",
+            "solis"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0684",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0685",
+        "extra": {},
+        "date": "1659-11",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0685",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.278\">Obseruatio Eclipsis \u2609 facta Parisiis anno 1659 Nouembris 14.</p>\n\n<p lang=\"?\" n=\"p2\" r=\"1.000\">ab <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Ismaele Bullialdo</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.173\"><table>\n<tr>\n<th>Altitudo \u2609 obseruata.</th>\n<th>Altitudo centri \u2609 correcta.</th>\n<th>Tempus collectum.</th>\n<th>Phases.</th>\n<th>Partes \u2609 tectae</th>\n<th/>\n</tr>\n<tr>\n<td>Centri \u2609</td>\n<td colspan=\"4\"/>\n<td>Ingressus punctum dissitit a verticali ad Horizontem per \u2609 transeunte partibus circiter 124. ad occasum. Sol aegr\u00e8 visus.</td>\n</tr>\n<tr>\n<td>0 \u2032</td>\n<td>0 \u2032</td>\n<td>H. \u2032.</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>17<span class=\"sup\">o</span>. 54\u2032.</td>\n<td>17. 50.</td>\n<td>1. 58.</td>\n<td>Initium</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>17. 30.</td>\n<td>17. 26.</td>\n<td>2. 3.</td>\n<td>Dig. I</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>16. 30.</td>\n<td>16. 26.</td>\n<td>2. 14.</td>\n<td>Dig. II\u00bd</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>Limbi Inferioris.</td>\n<td colspan=\"5\"/>\n</tr>\n<tr>\n<td colspan=\"4\"/>\n<td>84. circumferentiae.</td>\n<td/>\n</tr>\n<tr>\n<td>15. 33.</td>\n<td>15. 45.</td>\n<td>2. 22.</td>\n<td>Dig. III.</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>15. 0.</td>\n<td>15. 12.</td>\n<td>2. 28.</td>\n<td>Dig. fere IV.</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>Limbi Superioris.</td>\n<td colspan=\"5\"/>\n</tr>\n<tr>\n<td>14. 45.</td>\n<td>14. 31.</td>\n<td>2. 34.</td>\n<td>Dig. V.</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>Centri.</td>\n<td colspan=\"4\"/>\n<td>\u263e itaque semidiameter tantillo major semidiametro Solis. Sol sub crassis nubibus latuit statim.</td>\n</tr>\n<tr>\n<td>13. 25.</td>\n<td>13. 19.</td>\n<td>2. 46.</td>\n<td>Dig. VI.</td>\n<td>121.</td>\n<td/>\n</tr>\n<tr>\n<td>11. 48.</td>\n<td>11. 41.</td>\n<td>3. 1.</td>\n<td>Dig. VII.</td>\n<td>135.</td>\n<td/>\n</tr>\n<tr>\n<td colspan=\"5\"/>\n<td>Sol iterum lucet & pingitur in charta post tubum. Finis punctum distitit a verticali ad ortum partibus circiter 77.</td>\n</tr>\n<tr>\n<td>5. 41.</td>\n<td>5. 30.</td>\n<td>3. 51.</td>\n<td>Dig. IV.</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>4. 30.</td>\n<td>4. 18.</td>\n<td>4. 0.</td>\n<td>Dig. II\u00bd</td>\n<td colspan=\"2\"/>\n</tr>\n<tr>\n<td>2. 17.</td>\n<td>2. 0.</td>\n<td>4. 16.</td>\n<td>Finis.</td>\n<td colspan=\"2\"/>\n</tr>\n</table></p>\n<p lang=\"la\" n=\"p4\" r=\"1.092\">Phases principii & finis, vt & digitorum 3. & 6. jtem decrescentiae IV & II\u00bd certae sunt.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.277\">Antequam digitos VII\u00bd attigisset nubibus transcurrentibus sol maculabatur, deinde sub densissimis latuit; ita vt medium & maximam obscurationem notare non potuerimus in charta post tubum. Sed per hiatus aliquos nubium paruo tubo optico judicare licuit non magno excessisse digitos VIII.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.005\">Tabulae Philolaicae sic illam repraesentant remoto Meridiano Parisiensi ab Vraniburgico \u203240. ad occasum.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.348\"><table>\n<tr>\n<td colspan=\"4\"/>\n<td colspan=\"4\">Obseruatio vero.</td>\n</tr>\n<tr>\n<td/>\n<td>H.</td>\n<td>\u2032.</td>\n<td>\u2033.</td>\n<td/>\n<td>H.</td>\n<td>\u2032.</td>\n<td/>\n</tr>\n<tr>\n<td>Jnitium</td>\n<td>2.</td>\n<td>17.</td>\n<td>22.</td>\n<td/>\n<td>1.</td>\n<td>58.</td>\n<td>Dig. IX.\u2032. <span class=\"sc\">xxi</span>.</td>\n</tr>\n<tr>\n<td>Visam \u260c.</td>\n<td>3.</td>\n<td>28.</td>\n<td>50.</td>\n<td/>\n<td>0.</td>\n<td>0.</td>\n<td/>\n</tr>\n<tr>\n<td>Finem</td>\n<td>4.</td>\n<td>30.</td>\n<td>6.</td>\n<td/>\n<td>4.</td>\n<td>16.</td>\n<td/>\n</tr>\n</table></p>\n<p lang=\"la\" n=\"p8\" r=\"1.160\">Ab Initio ad digitos VII circa Lunae oram color igneus, cui succedebat croceus, videbatur circa Solem columbineus.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.229\">Ante finem digitorum IV. residuis circa oram Lunae nullus fere color, vt nec circa Solis oram cernebatur.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.248\">Vel igitur aliqua in motu Lunae quarta inaequalitas inest, vel aequatio dierum aliter est adhibenda, quam hactenus ab omnibus adhiberi consueuit. fortasse etiam parallaxes \u2609 minores sunt, quam in Tabulis Philolaicis sunt a me determinatae.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p11\" r=\"1.048\">Illustrissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio Zulichemio</span>.</p>\n</div>\n"
+}

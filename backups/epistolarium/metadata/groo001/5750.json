@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-06-15 (Groot, Hugo de - Bouthillier, L\u00e9on)",
+                "id": "groo001/5750"
+            },
+            {
+                "score": "63%",
+                "title": "1639-02-28 (Groot, Hugo de - Bouthillier, L\u00e9on)",
+                "id": "groo001/3994"
+            },
+            {
+                "score": "61%",
+                "title": "1640-08-18 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4788"
+            },
+            {
+                "score": "61%",
+                "title": "1636-04-28 (Groot, Hugo de - Nassau-Saarbr\u00fccken, graven van)",
+                "id": "groo001/2568"
+            },
+            {
+                "score": "61%",
+                "title": "1636-06-05 (Groot, Hugo de - Otto)",
+                "id": "groo001/2621"
+            },
+            {
+                "score": "61%",
+                "title": "1640-09-29 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4857"
+            },
+            {
+                "score": "61%",
+                "title": "1636-06-29 (Groot, Hugo de - Otto)",
+                "id": "groo001/2649"
+            },
+            {
+                "score": "61%",
+                "title": "1635-05-09 (Groot, Hugo de - Otto)",
+                "id": "groo001/2081"
+            },
+            {
+                "score": "60%",
+                "title": "1636-02-10 (Groot, Hugo de - Johann Philipp)",
+                "id": "groo001/2473"
+            },
+            {
+                "score": "60%",
+                "title": "1642-08-09 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5827"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "egmond",
+            "madamoiselle",
+            "chancellier",
+            "hardiesse"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Bouthillier, L\u00e9on (1608-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/5750",
+        "extra": {},
+        "date": "1642-06-15",
+        "language": "French"
+    },
+    "pid": "groo001/5750",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.375\">Puisque ma recommendation de madamoiselle d'Egmond a est\u00e9 si heureuse qu'il vous a pleu d'en escrire \u00e0 monsieur le chancellier, je prendrai la hardiesse de vous importuner encore et prier de vouloir signer la lettre qui en est dress\u00e9e; ce qu'estant faict, monsieur le chancellier a promis de le sceller.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.303\">La naissance de madamoiselle d'Egmond, sa parent\u00e9e avecq la <span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">reine de Suede</span> et la compassion que j'ay d'une maison depuis longtemps malheureuse me font prendre cette hardiesse, estant, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.432\">vostre tres humble et tres obeissant serviteur,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. de Groot</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.604\">Le 15 de Juing 1642, \u00e0 Paris.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\"><span class=\"i\">Adres:</span> A monsieur/monsieur le <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">comte de Chavigny</span>, conseiller du roi en ses Conseils d'Estat et Priv\u00e9, secretaire d'Estat et des commandements de sa Majest\u00e9.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.073\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Chavigny</span>:</span> Monsieur Groot, ambassadeur de Suede, Paris 15 Juin 1642.</p>\n<p lang=\"de\" n=\"p8\" r=\"1.069\"><span class=\"i\">In dorso:</span> 15 Juin 1642.</p>\n</div>\n"
+}

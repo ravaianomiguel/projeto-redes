@@ -1,0 +1,95 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Uytenbogaert, Johannes (1557-1644)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0169",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1631-02",
+        "language": "Latin"
+    },
+    "pid": "barl001/0169",
+    "keywords": {
+        "words": [
+            "baptizatum",
+            "osium",
+            "arianorum",
+            "consensisse",
+            "baronius",
+            "constantino",
+            "fol",
+            "nicomediae",
+            "osii",
+            "nicenum",
+            "suburbiis",
+            "osio",
+            "perfidiam",
+            "eusebius",
+            "tomo",
+            "extremo",
+            "constantinum",
+            "lib",
+            "constantini",
+            "scribit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1631-02 (Barlaeus, Caspar - Uytenbogaert, Johannes)",
+                "score": "100%",
+                "id": "barl001/0169"
+            },
+            {
+                "title": "1631-01-27 (Barlaeus, Caspar - Uytenbogaert, Johannes)",
+                "score": "76%",
+                "id": "barl001/0166"
+            },
+            {
+                "title": "1612-06-06 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "74%",
+                "id": "groo001/0239"
+            },
+            {
+                "title": "1616-06-26 (Groot, Hugo de - Overall, John)",
+                "score": "73%",
+                "id": "groo001/0460"
+            },
+            {
+                "title": "1616-02-10 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "73%",
+                "id": "groo001/0447"
+            },
+            {
+                "title": "1615-11-29 (Walaeus, Antonius - Groot, Hugo de)",
+                "score": "72%",
+                "id": "groo001/0436"
+            },
+            {
+                "title": "1614-01-27 (Groot, Hugo de - Sande, Frederick van den)",
+                "score": "72%",
+                "id": "groo001/0312"
+            },
+            {
+                "title": "1614-06-06 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "score": "72%",
+                "id": "groo001/0345"
+            },
+            {
+                "title": "1620-04-12 (Groot, Hugo de - Groot, Willem de)",
+                "score": "72%",
+                "id": "groo001/0600"
+            },
+            {
+                "title": "1612-03-05 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "72%",
+                "id": "groo001/0229"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Reverende vir,</p>\n</div>div>\n<p lang=\"la\" n=\"p2\" r=\"1.102\">Quae de <span class=\"upername\">Constantino Imperatore</span>, & <span class=\"upername\">Osio</span>, post Concilium Nicenum, Arianismum amplexis, scire desideras, jam habe.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.274\"><span class=\"upername\">Constantinum Imperatorem</span>, extremo vitae suae tempore baptizatum fuisse in suburbiis Nicomediae, refert <span class=\"upername\">Eusebius</span> Pamphili lib. 4, c. 61, 62. At praeerat illis suburbiis, uti & Nicomediae <span class=\"upername\">Eusebius</span> Episcopus Nicomediensis, Arianorum antesignanus & fautor perpetuus. Unde colligunt Patres nonnulli, illum, utpote ab <span class=\"upername\">Ariano</span> baptizatum, in Arianorum perfidiam & dogmata consensisse.</p> <p lang=\"la\" n=\"p4\" r=\"1.174\"><span class=\"rpername\" title=\"Hi\u00ebronymus (347-420)\">Hieronymus</span> in Chronico suo ad ultimum annum Imperii <span class=\"upername\">Constantini</span>, ita scribit: <span class=\"upername\">Constantinus</span>, extremo vitae suae tempore ab <span class=\"upername\">Eusebio</span> Nicomediensi Episcopo baptizatus, in Arianum dogma declinat, a quo usque in praesens tempus Ecclesiarum rapinae, & totius orbis secuta est discordia.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.021\">Habet eadem fere <span class=\"upername\">Isidori</span> Chronicon. Vide etiam <span class=\"upername\">Theodoretum</span> lib. 2, cap. 32.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.289\"><span class=\"rpername\" title=\"Baronio, Cesare (1538-1607)\">Baronius</span> ipse consequens hoc admittit, <span class=\"upername\">Constantinum</span> in Arianorum perfidia baptizatum, siquidem constet ipsum ab Arianis baptizatum. Verum antecedens hoc negat, & ad loca supra adducta frivole respondet. Nempe, propugnat fabulam veterem de <span class=\"upername\">Constantino</span> a <span class=\"upername\">Silvestro Papa</span> baptismate tincto.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.169\">Vide plura in <span class=\"rpername\" title=\"Baronio, Cesare (1538-1607)\">Baronio</span>, tomo tertio ad Annum Christi 324. <span class=\"upername\">Constantini</span> 19. nec non locum egregium <span class=\"upername\">Luciferi Calaritani</span> Episcopi, qui lib. I. pro sancto <span class=\"upername\">Athanasio</span>, causam exilii <span class=\"upername\">Athanasii</span>, in quod conjectus fuit post Concil. Nicenum, a <span class=\"upername\">Constantino</span>, hanc dicit fuisse, quod noluerit esse <span class=\"upername\">Arianus</span>. Exstat locus tomo tertio <span class=\"rpername\" title=\"Baronio, Cesare (1538-1607)\">Baronii</span> fol. 445.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.184\">De <span class=\"upername\">Osio</span> haec scribit <span class=\"upername\">Sulpitius Severus</span>: <span class=\"upername\">Osium</span> quoque ab Hispania in eandem perfidiam consensisse, opinio fuit: quod eo mirum atque incredibile videtur, quia omni fere aetatis suae tempore constantissimus nostrarum partium, & Nicena Synodus illo auctore confecta habebatur: nisi satiscente aevo (etenim major centenario fuit, ut <span class=\"upername\">S. Hilarius</span> in epistolis refert) deliraverit. Haec <span class=\"upername\">Sulpicius</span>. Hinc & <span class=\"upername\">Hilarii</span> querela illa in <span class=\"upername\">Osium</span> est, quod sepulcri sui, nempe corporis, nimium amans fuerit.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.032\">Meminit & lapsus <span class=\"upername\">Osii</span> <span class=\"upername\">Soebadius</span> in libro contra Arianos scripto, de quo mentio est apud <span class=\"upername\">S. Hieronymum</span> de Scriptoribus Ecclesiasticis in <span class=\"upername\">Soebadio</span>. Locus est disertus, sed prolixior. Vide Baron, tom. 3. fol. 704. aut videatur, si libet, ipse <span class=\"rpername\" title=\"Hi\u00ebronymus (347-420)\">Hieronymus</span>.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.039\"><span class=\"upername\">Vigilius Martyr</span> contra Eutych. lib. 5. de ejusdem <span class=\"upername\">Osii</span> lapsu, & cum <span class=\"upername\">Valente</span>, & <span class=\"upername\">Ursacio</span> conspiratione ita scribit:</p>\n<p lang=\"la\" n=\"p11\" r=\"1.194\">Immenso sane luctu, & implacabilibus lamentis prosecuti sunt sancti Patres funus praeclarissimi viri, qui cum navem, qua tot tantaque maria navigaret inter Syrtes, scopulos, atque piratas, validis undique adversariis urgentibus ventis, jam ad portum salutis magna gloria perduxisset incolumem, ibi insperato naufragium fecit, universa Catholica Ecclesia expavescente. Ejusmodi <span class=\"upername\">Osii</span> plane miserabili casu Catholicus orbis contremuit, concussaeque sunt solidissimae Petrae, &c.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.182\"><span class=\"rpername\" title=\"Socrates (470 BC-399 BC)\">Socrates</span> lib. 2. cap. 26. Eccl. hist. fatetur illum fidei Arianae consensisse, sed vi compulsum, & tormentis.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.090\">Idem scribit <span class=\"upername\">Athanasius</span> epistola ad Solitarios. Digna lectu sunt, quae ex sua sententia subjungit <span class=\"rpername\" title=\"Baronio, Cesare (1538-1607)\">Baronius</span>, fol. 704.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.526\"><span class=\"i\">Superavit (inquit) sententia lapsus <span class=\"upername\">Osii</span> praeteritorum omnium casum, sive <span class=\"upername\">Origenis</span>, sive <span class=\"upername\">Tertuliani</span>, vel quorumvis aliorum dixeris, &c.</span></p>\n<p lang=\"la\" n=\"p15\" r=\"1.142\">Probat postea <span class=\"rpername\" title=\"Baronio, Cesare (1538-1607)\">Baronius</span> fol. 706 & 707. <span class=\"upername\">Osium</span> denuo resipuisse, sed argumentis stramineis prorsus & invalidis.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.124\"><span class=\"upername\">Aristarchus</span> legit responsum istud Anonymi, dicit se non responsurum. uti in magnis doloribus fieri solet, stupet, alii gratulantur vapulanti. Ad componendas controversias Ecclesiae Roterodamensis vocati sunt Hagam, ut audio, <span class=\"rpername\" title=\"Polyander van Kerckhoven, Johannes (1568-1646)\">Polyander</span>, <span class=\"rpername\" title=\"Walaeus, Antonius (1573-1639)\">Walaeus</span>, & <span class=\"upername\">de Dieu</span>. D. <span class=\"upername\">Vigilantium</span>, si Roterodami sit, velim moneri, uti curet exemplaria aliquot scripti Anti-Heynsiani mitti ad I.M.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p17\" r=\"1.000\">1631, mense Februario. .</p>\n</div>\n</div>\n"
+}

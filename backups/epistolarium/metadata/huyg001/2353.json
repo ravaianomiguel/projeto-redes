@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-04-28 (Metz, du - Huygens, Constantijn)",
+                "id": "huyg001/2353"
+            },
+            {
+                "score": "40%",
+                "title": "1640-12-14 (Bauterne, Lus - Huygens, Constantijn)",
+                "id": "huyg001/2596"
+            },
+            {
+                "score": "40%",
+                "title": "1658-03-20 (Cusance, Be\u0301atrix de - Huygens, Constantijn)",
+                "id": "huyg001/5577"
+            },
+            {
+                "score": "39%",
+                "title": "1642-06-18 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3032"
+            },
+            {
+                "score": "38%",
+                "title": "1663-07-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6118"
+            },
+            {
+                "score": "37%",
+                "title": "1637-10-06 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1735"
+            },
+            {
+                "score": "37%",
+                "title": "1631-03-07 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1599"
+            },
+            {
+                "score": "36%",
+                "title": "1679-03-07 (Huygens, Constantijn - Giffard, Martha)",
+                "id": "huyg001/7105"
+            },
+            {
+                "score": "35%",
+                "title": "1628-10-14 (Reigersberch, Maria van - Reigersberch, Nicolaas van)",
+                "id": "groo001/1322-01"
+            },
+            {
+                "score": "35%",
+                "title": "1649-10-26 (Kelffken, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4998"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Metz, du (fl. 1640)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2353",
+        "extra": {},
+        "date": "1640-04-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2353",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.262\">Wilt gij, \u2018lorsque l'on donnera les batot\u2019, eens denken om mijn neef <span class=\"upername\">de Haucourt</span> en om mij?</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.450\">De Hutvique (?), le 28 Avrille 1640.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "87%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "87%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "87%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "87%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "87%",
+                "title": "1658-09-19 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0516"
+            },
+            {
+                "score": "86%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "86%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            },
+            {
+                "score": "86%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "86%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "espaces",
+            "menue",
+            "trouve",
+            "cartes",
+            "carcavy",
+            "poinct",
+            "envoy\u00e8",
+            "droites",
+            "grosse",
+            "compris",
+            "premieres",
+            "lignes",
+            "angles",
+            "facon",
+            "hypothese",
+            "lieux",
+            "doibt",
+            "point"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Roberval, Gilles Personne de (1602-1675)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0319",
+        "extra": {},
+        "date": "1656-07-27",
+        "language": "French"
+    },
+    "pid": "huyg003/0319",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.475\">Remarques vrayes. deux espaces qui ne servent point. lieu entier peut estre une droite. <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelij</span> hypothesis. Des questions <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> par <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcavy</span>.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">Roberval</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.593\">Ayant examin\u00e8 vos remarques sur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> je les trouve tresbelles et veritables. Et je m'estonne qu'il s'est laisse eschapper des fautes si grossieres en une matiere ou il a voulu monstrer ce qu'il scavoit par dessus l'antiquit\u00e8. Je ne me suis pas donn\u00e8 la peine de faire le calcul selon l'algebre, mais en considerant seulement la figure avec attention, j'ay veu que si l'on distingue les 2 lignes <span class=\"math\">AB</span>, <span class=\"math\">CD</span>, sur lesquelles il faut mener les droites <span class=\"math\">CP</span>, <span class=\"math\">CO</span>, qui font l'un des rectangles, d'avec les 2 autres <span class=\"math\">AF</span>, <span class=\"math\">BF</span> sur lesquelles tombent les droites <span class=\"math\">CM</span>, <span class=\"math\">CN</span> qui font l'autre rectangle (j'ay fait icy les 2 premieres plus grosses que les 2 autres). J'ay doncveu, que par toutes les intersections d'une grosse et d'une menue, il doibt passer deux\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill159.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill159.gif\"/></div>\nlieux et que par consequent le point <span class=\"math\">C</span> se trouve dans tous les espaces ou il y a un angle compris d'une grosse et d'une menue. Et quelquefois aussi dans les autres, desquels il y en a pourtant deux dans ce cas propos\u00e8, \u00e0 scavoir les angles <span class=\"math\">KCL</span>, <span class=\"math\">GFH</span>, auxquels le dit poinct ne se trouve pas. Les angles d'incidence <span class=\"math\">M</span>, <span class=\"math\">P</span>, <span class=\"math\">O</span>, <span class=\"math\">N</span>, estant suppos\u00e8 droits. Et quand toutes les lignes donnees de position s'entrecoupent en un mesine point, il y peut avoir quatre espaces qui ne recoivent pas le poinct <span class=\"math\">C</span>. c'est pourquoij je ne comprens pas ce que vous dites que quand le point <span class=\"math\">C</span> ne se trouve pas dans l'un de ces espaces compris de deux lignes, il se trouve necessairement dans tous les autres. Quand aux 2 lieux entiers du point <span class=\"math\">C</span>, je croy qu'on le trouvera tousjours ainsi, pourvu que par un lieu entier on entende aussi quelquesfois une seule ligne droite; et c'est ce que fait un plan qui touche deux cones opposez. Vous voyez dans ma derniere figure un cas ou il doibt estre pris de cette facon. au reste la speculation de ce double lieu me semble tresexcellente. et j'ay escrit \u00e0 Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span>, en luy envoyant vostre lettre, qu'il seroit tresbien de la mettre dans ses commentaires, car il est apres \u00e0 faire imprimer de nouveau la Geometrie de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>. Quand il m'aura fait responce je vous la communiqueray aussitost.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.360\"><span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> m'a envoy\u00e8 son traict\u00e8 qu'il a mis au jour de Saturni nativa facie, son hypothese est que Saturne \u00e0 en effect 2 anses attachees aux cost\u00e8z de cette facon <span class=\"figure\"><img alt=\"[huyg003oeuv01fi63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi63.gif\"/></span> en quoy je ne pense pas qu'il ait trop bien rencontr\u00e8. Mais le pis est qu'avec cela il ne fait pas veoir la cause des diverses phases entre lesquelles il en marque une de cette forme <span class=\"figure\"><img alt=\"[huyg003oeuv01fi64.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01fi64.gif\"/></span> qui a mon advis ne scauroit estre deduite de sa dite hypothese.\nS'il avoit des meilleures lunettes d'approche il ne le verroit jamais trisphaericus, car c'est ainsi qu'il appelle cette derniere apparition.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.444\">Je vous ay pri\u00e8 dans ma precedente de me expliquer vostre opinion touchant ces estranges phaenomenes, la quelle sans doute sera plus vraysemblable. Je suis parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur\n<br/><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huygens de Zul.</span></p>\n</div>\n<p lang=\"fr\" n=\"p8\" r=\"1.551\">Il y a longtemps que je n'ay point eu de nouvelles de M.. Je ne scay ce que je doibs penser de ce que ny luy ny Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> ne me respondent point depuis que je leur ay envoy\u00e8 la solution de quelques questions en matiere des jeux de hazard, que Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span> m'avoit proposees. Entre autres il y avoit celle cy, de determiner quel est l'avantage de celuy qui jouant au piquet gage qu'il aura 3 as dans ses 12 premieres cartes, qui est assez dissicile.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.460\">Si vous connoissez <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> je vous prie de me dire a peu pres ce &c.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-10-12 (Huygens, Constantijn - Temple, William)",
+                "id": "huyg001/7158"
+            },
+            {
+                "score": "74%",
+                "title": "1675-05-17 (Huygens, Constantijn - Spanheim, Friedrich)",
+                "id": "huyg001/6973"
+            },
+            {
+                "score": "74%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "74%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "73%",
+                "title": "1637-07-25 (Nassau-Siegen, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/1588"
+            },
+            {
+                "score": "73%",
+                "title": "1622-04-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0750"
+            },
+            {
+                "score": "73%",
+                "title": "1679-09-09 (Hartsoeker, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/2194"
+            },
+            {
+                "score": "72%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "72%",
+                "title": "1639-03-29 (Oudart, Robert - Groot, Hugo de)",
+                "id": "groo001/4043"
+            },
+            {
+                "score": "72%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680-10-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Temple, William (1628-1699)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7158",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7158",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.180\">Ik wil u niet zoo ver weg laten gaan, zonder u mijne beste wenschen mee te geven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">12<span class=\"sup\">e</span> Oct. 1680.</p>\n</div>\n</div>\n"
+}

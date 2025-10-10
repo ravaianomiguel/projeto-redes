@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-08-30 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8684"
+            },
+            {
+                "score": "68%",
+                "title": "1649-08-30 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8685"
+            },
+            {
+                "score": "67%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4273"
+            },
+            {
+                "score": "65%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "65%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "65%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "65%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "65%",
+                "title": "1646-03-11 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7527"
+            },
+            {
+                "score": "65%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7569"
+            },
+            {
+                "score": "64%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bergen",
+            "seigneur",
+            "lettres"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/8684",
+        "extra": {
+            "alt_id": [
+                "AM8-268-684",
+                "AT567",
+                "EJB743"
+            ]
+        },
+        "date": "1649-08-30",
+        "language": "French"
+    },
+    "pid": "desc004/8684",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.482\">J'ai re\u00e7u deux contre-lettres de Monsieur <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Claude Picot</span>,\nprieur du Rouvre, etc., touchant le transport que je lui ai\nfait de trois contrats de rentes que j'avais en Bretagne.\nL'une de ces contre-lettres, qui est \u00e9crite de sa main, est\ndemeur\u00e9e entre mes papiers, et je d\u00e9clare, par le pr\u00e9sent\n\u00e9crit, qu'elle sera de nulle valeur,\nlorsque Monsieur <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">Antoine Studler van Zurich</span>, Seigneur de Bergen, lui aura renvoy\u00e9\nl'autre, qui est pass\u00e9e par devant notaire, et que j'ai donn\u00e9e\n\u00e0 garder aud(it) Seigneur <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">de Bergen</span>, pour ce que je suis\nassur\u00e9 qu'il ne lui renvoiera point qu'apr\u00e8s que j'aurai \u00e9t\u00e9\nenti\u00e8rement satisfait de ce qui est contenu en lad(ite) contrelettre.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.065\">En foi de quoi j'ai sign\u00e9 cet \u00e9crit \u00e0 Egmont, le trenti\u00e8me jour d'Ao\u00fbt, en l'an mil six cent quarante-neuf.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.688\">Sign\u00e9:\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Ren\u00e9 Descartes</span>.\n<br/>pour ce que dessus.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "celerius",
+            "celeritatis",
+            "motum",
+            "alterum",
+            "moueatur",
+            "corpora",
+            "mouetur",
+            "resilient",
+            "communicando",
+            "infinities",
+            "quiescet",
+            "ratione",
+            "alteri",
+            "duo",
+            "translata",
+            "totum",
+            "aequalia",
+            "celeritatem",
+            "maius",
+            "parte"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-05-23 (Nulandt, Franciscus Gulielmus de - Huygens, Christiaan)",
+                "id": "huyg003/1737"
+            },
+            {
+                "score": "88%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1734"
+            },
+            {
+                "score": "80%",
+                "title": "1670 (Huygens, Christiaan - Witt, Johan de)",
+                "id": "huyg003/1823"
+            },
+            {
+                "score": "79%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "79%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "78%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "78%",
+                "title": "1629-08-20 (Mersenne, Marin - Beeckman, Isaac)",
+                "id": "beec002/0016"
+            },
+            {
+                "score": "76%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "75%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "75%",
+                "title": "1641-02-07 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4289"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-05-23",
+        "extraFields": [],
+        "appendixOf": "huyg003/1736",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Nulandt, Franciscus Gulielmus de (fl. 1668-1669)",
+        "pid": "huyg003/1737",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1737",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.127\">Si duo corpora aequalia aequali celeritate mota, in eadem linea recta sibi mutuo occurrant resilient nulla celeritatis parte amissa.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.045\">Si vero inaequali celeritate moueantur id quod tardius mouetur alteri de sua celeritate nihil largiri potest.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.437\">Id autem quod celerius mouetur alteri totum suum motum communicare non potest.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.171\">Si duo corpora aequalia inaequali celeritate sibi mutuo occurrant resilient eritque motus quem celerius tardiori communicat, ad totum suum motum in ratione celeritatis ad celeritatem.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.377\">Si sint duo corpora aequalia quorum alterum infinities celerius moueatur postquam sibi occurrerunt illud quod celerius mouebatur quiescet omnem suum motum alteri communicando.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.117\">Si duo corpora sint inaequalia minus vero celerius moueatur in ratione qua alterum illo maius est, post occursum resilient nulla celeritatis parte amissa.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.251\">Si duo corpora sint in quauis ratione data alterum autem infinities celerius moueatur, si nempe alterum quiescat, etiamsi motum perexsiguum sit, alterum tamen loco mouebit.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.477\">Si ratio fuerit aequalitatis, corpus motum quiescet, totum suum motum alteri communicando.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.170\">Si vero id quod mouetur minus sit reflectetur parte sua celeritatis in alterum translata.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.214\">Si vero maius in eandem partem mouebitur parte quoque celeritatis in alterum translata.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.326\">Erunt autem celeritatis translatae ad priorem celeritatem in ratione molis ad molem.</p>\n</div>\n"
+}

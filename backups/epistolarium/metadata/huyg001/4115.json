@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-09-15 (Beverwijck, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/4115"
+            },
+            {
+                "score": "75%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "75%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "74%",
+                "title": "1635-08-14 (Barlaeus, Caspar - Myle, Cornelis van der)",
+                "id": "barl001/0301"
+            },
+            {
+                "score": "74%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "74%",
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3016"
+            },
+            {
+                "score": "74%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "74%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "74%",
+                "title": "1632-02-12 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1742"
+            },
+            {
+                "score": "74%",
+                "title": "1639-07-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4196"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "utinam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Beverwijck, Johan van (1594-1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "[Oosteeklo (be)]",
+        "pid": "huyg001/4115",
+        "extra": {},
+        "date": "1645-09-15",
+        "language": "Latin"
+    },
+    "pid": "huyg001/4115",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.150\">Gratulor ex animo paternum munus, ut intelligo, filio; mihi gaudeo, solum fuisse sycophantem - hic <span class=\"i\">Schuymer</span> audit - qui oppedere ausus fuit magno consuli et consultissimo syndico. Ego, <span class=\"i\">securus cadat</span>, <span class=\"i\">an recto stet fabula talo</span>. Utinam, utinam! me non obtulissem, quod etiam cum consule id volente expostulavi. Sed jacta est alea, et hero\u00ef vehementer dolet scurram omnibus nocere velle.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Dordrechti, 15 Sept. 1645.</p>\n</div>\n</div>\n"
+}

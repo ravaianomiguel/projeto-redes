@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-07-23 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4220"
+            },
+            {
+                "score": "92%",
+                "title": "1638-12-11 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3885"
+            },
+            {
+                "score": "92%",
+                "title": "1639-10-15 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4339"
+            },
+            {
+                "score": "91%",
+                "title": "1638-11-06 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3830"
+            },
+            {
+                "score": "91%",
+                "title": "1638-10-22 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3814"
+            },
+            {
+                "score": "91%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "91%",
+                "title": "1638-10-08 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3794"
+            },
+            {
+                "score": "91%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "91%",
+                "title": "1638-08-21 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3739"
+            },
+            {
+                "score": "91%",
+                "title": "1635-08-12 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2232"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nobilitas",
+            "nobilitatem",
+            "venisse",
+            "ejusdem",
+            "mitti",
+            "vestram"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "M\u00fcller, Georg (-1639)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/4220",
+        "extra": {},
+        "date": "1639-07-23",
+        "language": "Latin"
+    },
+    "pid": "groo001/4220",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.450\">Sicut cum dolore ex literis datis Lunaecopiae Maii 27 intellexi sequiorem Nobilitatis vestrae valetudinem, ita ex D. <span class=\"rpername\" title=\"Epstein, Johann (-1644)\">Epstenio</span>, qui recentiores acceperat,\ncum gaudio didici adventum ejusdem Hamburgum, certum argumentum ejusdem valetudinis in melius restitutae. Sicut autem illa sollicitudo ad preces me adegit, ita subsequens laetitia gratiarum ad Deum actionem secum trahit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.382\">Multum me obligavit Nobilitas vestra, quod causam meam, ut tam longis de meo prorogationibus liberer, egit apud magnum regni cancellarium et, quanquam jussa reginae dominorumque regentium ad me eo, quo par est, desiderio exspecto, tamen spero etiam literas ferre Nobilitatem vestram ad illustrissimum D. <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvium</span>, ut semissem ejus, quod mihi debetur, aut Hamburgi mihi aut Amstelodami numerari faciat. Satis enim intelligit Nobilitas vestra, nisi post tam longam noxiamque rebus meis moram nunc saltem mihi consulatur et in posterum constituatur aliquid, cui possum inniti, neque reditus meos impendiis neque animum curis publicis suffecturum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.309\">Ad <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">ducem Bernhardum</span> mitti Nobilitatem vestram intelligo plane persuasus neque alium mitti potuisse magis idoneum neque tempus eligi magis oportunum. Dux nondum quicquam agit causaturque auxilia hinc sibi promissa, quae duceret <span class=\"upername\">Villaregius</span>, necdum venisse. Sed de his rebus propinqua spes colloquii facit, ut scribendi compendium faciam.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.079\">Supplementa ex Suedia nostris exercitibus alia venisse, alia in itinere esse et ego gaudeo et mecum Galli. <span class=\"rpername\" title=\"Salles, Claude de (-1648)\">Rortaeum</span> huc venire audio. <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">Daniae regem</span> eo esse in nos animo, quem describit Nobilitas vestra credo credidique semper. Insidiosis interrogationibus conveniunt responsa ambigua.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.008\">Vale quam optime, vir amplissime.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.226\">Nobil. Ampl. vestrae addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"it\" n=\"p8\" r=\"1.239\">Lutetiae, 13/23 Iulii anni 1639.</p>\n</div>\n</div>\n"
+}

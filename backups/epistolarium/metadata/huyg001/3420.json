@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-09 (Tremouille, Henri de la - Huygens, Constantijn)",
+                "id": "huyg001/3420"
+            },
+            {
+                "score": "71%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "71%",
+                "title": "1639-12-15 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4429"
+            },
+            {
+                "score": "71%",
+                "title": "1644-03-12 (Tour d'Auvergne, Marie de la - Huygens, Constantijn)",
+                "id": "huyg001/3480"
+            },
+            {
+                "score": "69%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "69%",
+                "title": "1661-01-20 (Huygens, Constantijn - Tour d'Auvergne, Henri de la)",
+                "id": "huyg001/5676"
+            },
+            {
+                "score": "69%",
+                "title": "1663-12-03 (Huygens, Constantijn - Acoste, d')",
+                "id": "huyg001/6192"
+            },
+            {
+                "score": "69%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "69%",
+                "title": "1639-09-11 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2227"
+            },
+            {
+                "score": "69%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "subjet",
+            "bons"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Tremouille, Henri de la (1599-1674)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3420",
+        "extra": {},
+        "date": "1643-11-09",
+        "language": "French"
+    },
+    "pid": "huyg001/3420",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.482\">Envoiant le Sr. <span class=\"upername\">de Beaugendre</span> en vostre court pour le subjet que je luy ay donne charge de vous dire, avec la confiance que les bons offices receus de vous me font encor plus esperer en un subjet tres important, et qui regarde du tout l'honneur de ma maison, je vous suplie et conjure de tout mon coeur luy departir vos bons conseils, et croire que l'assistance qu'il recevra de vous me liera plus etroitement que toute autre obligation a un perpetuel resentiment, et a rechercher touts moyens de vous tesmoigner par mes services que je suis ....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, le 9<span class=\"sup\">e</span> Nov. 1643.</p>\n</div>\n</div>\n"
+}

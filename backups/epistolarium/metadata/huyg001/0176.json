@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "sender": "Ruinen, Claes van (fl. 1622)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0176",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[London (gb)]",
+        "extra": {},
+        "date": "1622-09-07",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0176",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-09-07 (Ruinen, Claes van - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0176"
+            },
+            {
+                "title": "1622-10-23 (Ruinen, Claes van - Huygens, Constantijn)",
+                "score": "44%",
+                "id": "huyg001/0191"
+            },
+            {
+                "title": "1628-07-15 (Huygens, Constantijn - Hooft, Pieter Cornelisz.)",
+                "score": "41%",
+                "id": "huyg001/0396"
+            },
+            {
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "score": "41%",
+                "id": "leeu027/0138"
+            },
+            {
+                "title": "1643-01-26 (Spiring Silvercrona, Petter - Groot, Hugo de)",
+                "score": "40%",
+                "id": "groo001/6058"
+            },
+            {
+                "title": "1643-08-05 (Campe, Petronella - Huygens, Constantijn)",
+                "score": "40%",
+                "id": "huyg001/3351"
+            },
+            {
+                "title": "1635-03-26 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "score": "40%",
+                "id": "groo001/2032"
+            },
+            {
+                "title": "1700-01-14 (Leeuwenhoek, Antoni van - Bogaert van Belois, Nicolaas)",
+                "score": "40%",
+                "id": "leeu027/0208"
+            },
+            {
+                "title": "1697-04-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "score": "40%",
+                "id": "leeu027/0184"
+            },
+            {
+                "title": "1696-07-30 (Rabus, Pieter - Leeuwenhoek, Antoni van)",
+                "score": "40%",
+                "id": "leeu027/0171a"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.256\">Gij hebt nu mijne obligatie ten laste van den heer <span class=\"upername\">Eglishem</span> in handen; wilt gij bij hem aandringen op betaling?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Haghe, den 7<span class=\"sup\">en</span> Sept. 1622.</p>\n</div>\n</div>\n"
+}

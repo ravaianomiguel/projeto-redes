@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "aan",
+            "een",
+            "dat",
+            "den",
+            "van"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-08-31 (Huygens, Constantijn - Schwerin, Otto von)",
+                "id": "huyg001/5904"
+            },
+            {
+                "score": "70%",
+                "title": "1645-10-25 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/4171"
+            },
+            {
+                "score": "70%",
+                "title": "1648-02-13 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/4756"
+            },
+            {
+                "score": "68%",
+                "title": "1661-04-13 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/5701"
+            },
+            {
+                "score": "68%",
+                "title": "1662-12-07 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5988"
+            },
+            {
+                "score": "67%",
+                "title": "1640-06-24 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/2421"
+            },
+            {
+                "score": "66%",
+                "title": "1661-05-14 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/5705"
+            },
+            {
+                "score": "66%",
+                "title": "1663-11-25 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6187"
+            },
+            {
+                "score": "66%",
+                "title": "1679-06-15 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/7121"
+            },
+            {
+                "score": "65%",
+                "title": "1680-09-04 (Huygens, Constantijn - Beuningen, Coenraad van)",
+                "id": "huyg001/7156"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-08-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Berlin (de)]",
+        "recipient": "Schwerin, Otto von (1616-1679)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5904",
+        "language": "French"
+    },
+    "pid": "huyg001/5904",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.064\">Ik schrijf aan den Keurvorst, die wel ingelicht wordt door de <span class=\"rpername\" title=\"Solms-Braunfels, Amalia van (1602-1675)\">Prinses Douariere</span>, maar uit een brief van den agent <span class=\"rpername\" title=\"Beeck, J. (fl. 1661)\">Beek</span> heeft begrepen, dat de Koning zelf een katholiek gouverneur van Oranje wil aanstellen.\nDat is gelukkig niet het geval. - \u2018Si vous avez la bonte de souffrir que par ceste occasion je puisse vous entretenir d'un mot de la musique, nostre commune maistresse, je vous advertiray, Monsieur, que le tres illustre Sieur <span class=\"rpername\" title=\"Chamboni\u00e8res, Andre Champion de (-1670)\">de Chamboniere</span>, qu'homme du monde n'esgale sur le clavecin, soit que vous consideriez la composition ou le beau toucher, se trouve icy si degoust\u00e9 de se veoir ost\u00e9e par le bas et mauvais menage qui regne en ceste cour, une pension d'environ mil escus par an, qu'il auroit moyen d'en chevir, s'il trouvoit un prince digne amateur de sa science, et capable de le faire vivre avec un peu d'honneur, comme il a tousjours faict icy\u2019. Zou er voor hem geen plaats zijn aan uw hof?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, ce dernier d'Aoust 1662.</p>\n</div>\n</div>\n"
+}

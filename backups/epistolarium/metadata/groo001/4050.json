@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-04-03 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4050"
+            },
+            {
+                "score": "80%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "80%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "80%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "79%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "79%",
+                "title": "1643-08-09 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/6358"
+            },
+            {
+                "score": "79%",
+                "title": "1639-11-25 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4403"
+            },
+            {
+                "score": "79%",
+                "title": "1633-04-09 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1833"
+            },
+            {
+                "score": "79%",
+                "title": "1633-03-25 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1827"
+            },
+            {
+                "score": "79%",
+                "title": "1629-12-06 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1456"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4050",
+        "extra": {},
+        "date": "1639-04-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/4050",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.411\">Habes harum latorem <span class=\"rpername\" title=\"Fabricius, Vincentius (1612-1667)\">Vincentium Fabricium</span>, virum, ut nosti, satis de studiis meritum, ut apud eorum amantes alicuius commendatione non indigeat. Ego eius laudibus non insistam, novisti enim et ex facie et ex scriptis hominem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.115\">Vixit ille aliquandiu Hagae; nunc in Galliam cogitans extorsit mihi pauca haec verba.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.250\">Plura non addo, tum quod ille per Angliam iter facturus nonnihil morae itineri suo addet, tum quod et crastino die per tabellarium scripturus sum.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.067\">Faxit Deus, venerande parens, ut omnia tibi procedan[t] felicissime.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Hagae Com., III April MDCXXXIX.</p>\n</div>\n</div>\n"
+}

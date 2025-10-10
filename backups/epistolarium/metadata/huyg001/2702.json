@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-05-07 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2702"
+            },
+            {
+                "score": "66%",
+                "title": "1641-04-21 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2695"
+            },
+            {
+                "score": "64%",
+                "title": "1630-06-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1519"
+            },
+            {
+                "score": "58%",
+                "title": "1628-08-02 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1294"
+            },
+            {
+                "score": "57%",
+                "title": "1630-09-23 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1543"
+            },
+            {
+                "score": "57%",
+                "title": "1628-04-10 (Brasser, Joost - Groot, Hugo de)",
+                "id": "groo001/1248"
+            },
+            {
+                "score": "57%",
+                "title": "1628-09-21 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1314"
+            },
+            {
+                "score": "55%",
+                "title": "1632-05-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1765"
+            },
+            {
+                "score": "55%",
+                "title": "1642-03-13 (Buerstede, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2964"
+            },
+            {
+                "score": "54%",
+                "title": "1628-12-18 (Brasser, Joost - Groot, Hugo de)",
+                "id": "groo001/1351"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "request"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Doublet, Philips (-1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2702",
+        "extra": {},
+        "date": "1641-05-07",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2702",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.305\">Hierbij gaat een request van mij aan de Gecommitteerde Raden; wilt gij Z.H. daarmede in kennis stellen?\nOver het request van den magistraat van den Haag schreef ik u reeds.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Den 7 May 1641.</p>\n</div>\n</div>\n"
+}

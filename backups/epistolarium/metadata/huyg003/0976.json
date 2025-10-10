@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "boule",
+            "egaux",
+            "egales",
+            "demonstr\u00e8",
+            "vistesse",
+            "cycloide",
+            "diametre",
+            "pendule",
+            "partie",
+            "temps",
+            "theoreme",
+            "prouuer",
+            "demonstration",
+            "suppose",
+            "descendant",
+            "hauteur",
+            "egalement",
+            "arriv\u00e8",
+            "s\u00e7aurois",
+            "consequence"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "89%",
+                "title": "1662-03-14 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0994"
+            },
+            {
+                "score": "87%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "87%",
+                "title": "1662-02-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0968"
+            },
+            {
+                "score": "87%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "86%",
+                "title": "1662-02-17 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0981"
+            },
+            {
+                "score": "86%",
+                "title": "1662-02-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0984"
+            },
+            {
+                "score": "86%",
+                "title": "1661-12-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0940"
+            },
+            {
+                "score": "85%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "85%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-02-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "London (gb)",
+        "recipient": "Moray, Robert (1610-1673)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0976",
+        "language": "French"
+    },
+    "pid": "huyg003/0976",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye le 10 Fevrier 1662.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.422\">Apres avoir examin\u00e8 la demonstration de Monsieur le Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>, je m'asseure qu'il ne m'en voudra point de mal si je dis ingenuement ce qui m'en semble, qui est qu'elle ne prouue nullement mon Theoreme de l'egalit\u00e8 des temps des descentes dans la Cycloide, et que tout son raisonnement qui tend a cela ne contient rien de vray. Car ayant construit sa courbe H<span class=\"i\">d</span>X des droites infinies egales\n<div class=\"figure\"><img alt=\"[huyg003oeuv04ill15.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill15.gif\"/></div> H<span class=\"i\">b</span>, <span class=\"i\">bd</span>, <span class=\"i\">df</span> &c. en sorte que les hauteurs perpendiculaires de leur inclinaisons soient en progression arithmetique, et laissant rouler sa boule depuis X, il veut que les lignes X<span class=\"i\">h</span>, <span class=\"i\">hf</span>, <span class=\"i\">fd</span>, <span class=\"i\">db</span>, <span class=\"i\">b</span>H soient parcourues toutes en temps egaux, ce qu'il n'a pas legitimement demonstr\u00e8, ny ne le pourra jamais faire, par ce qu'il est tres faux. Il en suivroit qu'ayant divis\u00e8 la courbe en deux parties egales comme en L, la boule emploieroit de temps egaux a parcourir XL, et LH en venant de X, la ou j'ay demonstr\u00e8 qu'en divisant egalement le diametre intercept\u00e9 OH en N et menant l'ordonn\u00e9e NM, les temps par XM, et MH seront egaux, dont la partie XM sera tousjours plus courte que MH. Mais pour vous faire veoir en quoy il s'est abus\u00e8, c'est qu'il suppose que le temps de la descente par le plan X<span class=\"i\">h</span>, a commencer de X, est la 5<span class=\"sup\">e</span> partie du temps par <span class=\"i\">b</span>H, \u00e0 commencer la\ncheute depuis <span class=\"i\">b</span>, par ce que la hauteur de la perpendiculaire X<span class=\"i\">j</span> est quintuple de <span class=\"i\">ba</span>, les lignes X<span class=\"i\">h</span> et <span class=\"i\">ba</span> estant egales. Il suppose cette consequence disje sans la prouuer, et aussi n'est elle point veritable. Quelque peu apres il conclud que la boule en descendant du point X, et estant arriv\u00e8 en <span class=\"i\">h</span>, elle y aura la mesme vistesse qu'elle avoit en X, ce que je n'entens pas comment il peut concevoir, puis qu'en X elle n'avoit nulle vistesse, et qu'en descendant de l\u00e0 elle passe par tous les degrez de tardit\u00e8, selon les principes que je suis. Desquels je voy qu'il tombe d'accord, \u00e0 s\u00e7avoir qu'en temps egaux les degrez de vistesse s'augmentent egalement, qui est la seule chose que je suppose, ou que je demonstre plustost, car ma premiere supposition est encore plus simple. Et voyla Monsieur, pour vous faire veoir que tout ce qui ressemble a des demonstrations mathematiques ne l'est pas pour cela. Lors que j'estois l'hyver pass\u00e8 a Paris, Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span> qui est fort bon geometre me donna aussi une demonstration du mesme Theoreme qui estoit pareillement fausse, de sorte que le Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> verra qu'il n'est pas le seul qui s'y soit tromp\u00e8, que s'il veut continuer a chercher la veritable il apprendra, soit qu'il la trouue ou non, qu'elle est assez mal ais\u00e9e. Quant \u00e0 l'autre partie de sa demonstration qui est pour prouuer que la ligne propos\u00e9e est une Cycloide il y a un endroit ou elle me semble defectueuse, ou il est dit, <span class=\"i\">and therefore</span> AH. HI\u2237\u0394 EMD. \u0394 E<span class=\"i\">\u03f0u</span>, car je ne scay pas d'ou il tire cette consequence. Pourtant je ne doute\npas que la proposition ne soit vraye. La propriet\u00e9 de la Cycloide, de ce que par son evolution, il se descrit une courbe pareille n'estoit pas difficile a demonstrer apres que Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> a decouuert la dimension de cette ligne, mais a trouuer methodiquement la dite propriet\u00e8 comme j'ay fait, il y avoit plus de peine. Il me fasche que je ne s\u00e7aurois encore donner au public le trait\u00e8 de l'horologe ou j'ay escrit de toutes ces choses.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.589\">Les experiences du vuide et la construction de la machine m'ont emport\u00e8 beaucoup de temps, comme encore plusieurs autres choses, pour vaquer a toutes les quelles il faudroit avoir plus d'un corps. J'espere que Monsieur <span class=\"upername\">Southwel</span> sera ensin arriv\u00e8 a Londres et que par luy vous aurez receu ma lettre ou j'ay rapport\u00e8 quelques unes des dites experiences. La plus considerable est celle que je vous envoyay l'autre semaine, de la quelle je ne s\u00e7aurois encore veoir la fin, d'autant que je n'ay pas des tuyaux de 4 pieds et d'avantage, et qu'il seroit mesme mal ais\u00e8, les ayant, de m'en servir, a faute de ceux la j'ay essay\u00e8 avec l'argent vif s'il demeureroit suspendu dans le tuyau comme l'eau apr\u00e8s que le recipient est vuide; mais tousjours je l'ay vu descendre mesme dans des tuyaux qui\nn'avoient que la hauteur de 2 pouces et moins. Je doute si ce n'est pas a cause que je ne le scaurois assez parfaitement purger d'air, encore qu'il n'y en reste point qui soit visible.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.381\">Pour establir la mesure universelle, il est superflu a mon avis de rechercher la puret\u00e8 de l'argent ou mesme de faire quelque difference des metaux, parce qu'il n'importe pas que par tout on se serve du mesme. Aussi n'est-il pas necessaire ou mesme expedient d'arrester une proportion precise entre le diametre de la boule et la longueur du pendule, (comme vous dites d'un a 54) cela ne pouuant seruir qu'a rendre la pratique de cette mesure plus difficile, car il faudra plus d'une fois refaire vostre boule. Et je scay par experience que pour avoir un pendule dont chaque vibration soit de demie seconde, il suffit de faire en sorte que le diametre de la boule soit moindre seulement que la 6<span class=\"sup\">e</span> partie de la hauteur du pendule, et qu'il est tout un si la boule est de plomb, d'yvoire ou de cristal, quand on ne prend que les petites vibrations. Ainsi ce seroit assez aussi de determiner pour la longueur du pendule de secondes que le diametre de la boule n'en excedast pas la 20<span class=\"sup\">me</span> ou peut estre le 10<span class=\"sup\">me</span> partie, et que d'autre cost\u00e8 il ne fut pas moindre que le 50<span class=\"sup\">me</span> ou 60<span class=\"sup\">me</span> partie, afin de prevenir qu'elle ne fut trop legere.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.485\">Si j'avois un copiste a la main je vous envoyerois maintenant la table pour l'equation du temps. Tous les jours y sont marquez ce qui fait qu'elle demande plus de loisir a estre copiee que je n'en ay a present. Ce sera donc pour l'ordinaire prochain s'il vous plaist, et alors je vous feray aussi part des divisions qu'il faut marquer sur la verge du pendule, pour en haussant ou baissant le petit plomb mobile accelerer ou retarder son mouuement d'une quantit\u00e8 donn\u00e9e, comme d'une minute ou 2, ou autant de secondes par jour, ce qui est si necessaire pour ajuster l'horologe que sans cela je le croy impossible. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant Seruiteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"en\" n=\"p8\" r=\"1.425\">For Mr. <span class=\"upername\">Blair</span>, Marchand at the Sign of S. Andreu in Rood Lane.\n<br/>To deliuer to Sir <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Robert Moray</span>.\n<br/>London.\n<br/>8 d.</p>\n</div>\n"
+}

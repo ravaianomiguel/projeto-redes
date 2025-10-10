@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5660"
+            },
+            {
+                "score": "97%",
+                "title": "1642-03-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5659"
+            },
+            {
+                "score": "94%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            },
+            {
+                "score": "94%",
+                "title": "1641-06-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5205"
+            },
+            {
+                "score": "94%",
+                "title": "1641-12-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5501"
+            },
+            {
+                "score": "94%",
+                "title": "1640-10-13 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4875"
+            },
+            {
+                "score": "94%",
+                "title": "1640-04-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4601"
+            },
+            {
+                "score": "94%",
+                "title": "1642-03-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5637"
+            },
+            {
+                "score": "93%",
+                "title": "1641-06-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5229"
+            },
+            {
+                "score": "93%",
+                "title": "1642-02-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5596"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tractum",
+            "suspicor",
+            "batavis",
+            "motus",
+            "reginae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Camerarius, Ludwig (1573-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "groo001/5660",
+        "extra": {},
+        "date": "1642-03-29",
+        "language": "Latin"
+    },
+    "pid": "groo001/5660",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.105\">Illustris domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.244\">Video nova nasci et acria satis dissidia inter regem Angliae et parlamentarios, ad quae cum accedat reginae non dissimulatus super ante actis dolor et concursus ad eam eorum, quibus cum parlamento male convenit, haud satis video quid hinc augurari debeam. Britonum Armoricorum quinque millia Caleti exspectantur. Itaque puto eos ad <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">comitem Guebrianum</span> ituros. Regi Galliae non probatur consilium quod regina cepit mare transeundi; quare omnia Anglis quieta a Gallis fore suspicor, quanquam non desunt qui hos concitent partim religionis partim regii nominis tuendi studio. Reginae matris adventum Batavis non valde gratum futurum facile praevideo. Sed qui impediri possit, non video.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.315\"><span class=\"rpername\" title=\"Felipe IV, king of Spain (1605-1665)\">Rex Hispaniae</span> in Catalaniam nondum pervenit. Praeterea motus magnus in Arragonia exortus hic dicitur. Saepe quidem nos talis rumor decepit, aut non tam nos quam credulam plebem. Sed nunc probabilem famam facit procerum quae detecta dicitur coniuratio, cuius qui participes fuere quaerent sua pericula turbae involvere. Caeterum in Ruscinonensi tractu <span class=\"rpername\" title=\"Porte, Charles de la (1602-1664)\">Millereius</span> exercitum habet ad XXV millia; cum eo obsidet Colubrum pervenitque ad fossam et eos qui eruperant repulit, ducentis ut hic dicitur interfectis, captis trecentis. At Hispani Constantinam recepere. In Catalania agunt pro lubitu, nisi eos iam ille Arragoniae motus ad se traxit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.359\">Videtur autem in illas partes incubitura maxima belli moles, quanquam et <span class=\"upername\">Harcurtii</span> et <span class=\"rpername\" title=\"Gramont, Antoine de (1604-1678)\">Guichii</span> exercitus crescunt et aliquid copiarum est in fine Burgundico. Et in Italiam it <span class=\"rpername\" title=\"Tour d'Auvergne, Fr\u00e9d\u00e9ric Maurice de la (1605-1652)\">dux Bulionius</span>, nam et ibi bellum Gallis cum Hispano mansurum videtur, etiamsi quae cum principibus <span class=\"upername\">Sabaudis</span> agi coepere rata sint, quorum cardinalis Romam misit, ut sibi fratris filiam in matrimonio habere liceat. Princeps autem Thomas adhuc Hispanos nonnihil respicit. Pontifex vix est ut diu vivat et multum laborabunt reges, ut aliquem habeant sibi addictum in ea sede.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.342\">Miror imperatorem paci moras iniicere. Videtur intumescere eo, quod Lunaeburgos a nostris abduxerit et quod ingentes brevi se habiturum copias speret. Si tamen Lauwenburgicus Wahlii locum implet, dabitur <span class=\"rpername\" title=\"St\u00e5lhandske, Torsten (1593-1644)\">Stalhansio</span> aliquid audendi occasio. Suspicor omnem a Turca\nmetum demptum imperatori tum pactis prorogatis, tum quia Asacum Turcae in animo manet. Classis Gallica quae Portugalliam versus itura est, partim adhuc Brestae, partim Rupellae se tenet. Interim naves longae sexdecim, viginti aliae portum Colubri occlusum tenent. <span class=\"upername\">Marescallum Hornium</span> Lindaviae esse audimus speramusque tandem bene successurum tractum tam diu negotium.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.386\">Deus pacem det bonam christianis, et illustrem Dominationem vestram cum omni eius domo praestet incolumem,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.032\">Ill. Dom. vestrae perpetuae observantiae debitor,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, 29 Martii 1642.</p>\n</div>\n<p lang=\"la\" n=\"p9\" r=\"1.310\">Dicitur <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">rex Britanniae</span> tutelam corporis sui mandare Scotorum sibi fidis. <span class=\"upername\">Mediolani</span> seditio fuit, item Nicaeae. <span class=\"rpername\" title=\"Haes, Gilles de (1597-1657)\">Gillo Hasius</span> cum militibus ter mille dilectis ex Cello vicinisque praesidiis it in tractum Coloniensem. Ex Anglia sunt literae quae dicunt a Batavis captam Ceilonem insulam in India.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.209\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Camerarius, Ludwig (1573-1651)\">Ludovico Camerario</span>, reginae regnique Sueciae consiliario.</p>\n</div>\n"
+}

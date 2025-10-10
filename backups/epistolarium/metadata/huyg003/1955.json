@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "escrit",
+            "lettre",
+            "heuratius",
+            "prius",
+            "curvae",
+            "qu\u00e0m",
+            "anno",
+            "factum",
+            "suam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-07-07 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1955"
+            },
+            {
+                "score": "75%",
+                "title": "1673-10-14 (Wallis, John - Oldenburg, Henry)",
+                "id": "huyg003/1961"
+            },
+            {
+                "score": "73%",
+                "title": "1673-06-09 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/1947"
+            },
+            {
+                "score": "68%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "68%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "68%",
+                "title": "1659-02-28 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0592"
+            },
+            {
+                "score": "68%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "67%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0085a"
+            },
+            {
+                "score": "67%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0641"
+            },
+            {
+                "score": "67%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-07-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1956",
+            "huyg003/1957"
+        ],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1955",
+        "language": "French"
+    },
+    "pid": "huyg003/1955",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.529\">Monsieur, ayant escrit ma lettre, ie receus la responce de M. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> \u00e0 deux ou trois des miennes, o\u00fa i'auois fait mention de quelques particularites que vous m'auiez mand\u00e9es sur la theorie des couleurs, et touchant l'aberration des rayons dans les verres. Je me trouve oblig\u00e9 de vous en donner la copie; ce que ie feray en Anglois, comme ie l'ay receu.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.289\">Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> estant de retour \u00e0 Oxford, m'en a escrit une lettre du 23 juin 1673 o\u00fa il dit entre autres chose:</p>\n<p lang=\"la\" n=\"p3\" r=\"1.393\">Cum in nupera mea ad Cl. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenium</span> epistol\u00e2, de <span class=\"rpername\" title=\"Neile, William (1637-1670)\">Nelio</span> nostro, curvam rectificante omnium primo, Annum 1658 signaverim; addidi, <span class=\"i\">si satis memini</span>, <span class=\"i\">chartis meis remotus</span>. Quod non temer\u00e8 adjectum video. Quippe domum reversus, id factum reperio A. 1657, toto anno prius qu\u00e0m ego signaveram; adeoque biennio prius qu\u00e0m A. 1659 id invenerit <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratius</span>. Et quidem (quod fecit ut annus ille animo meo occurrerit, c\u00fam id ex memoria scripserim) A. 1658 <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wrennius</span> suam Cycloidalis curvae rectificationem adinvenit; anno prius quam <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratius</span> suam alterius curvae: quod tamen <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenius</span> sub <span class=\"i\">idem tempus</span> factum insinuat (quasi nec hic fuerit <span class=\"upername\">Heuratio</span> prior).</p>\n</div>\n"
+}

@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-09-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0408"
+            },
+            {
+                "score": "89%",
+                "title": "1657-08-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0401"
+            },
+            {
+                "score": "88%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "88%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "88%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            },
+            {
+                "score": "87%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "86%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "86%",
+                "title": "1657-07-31 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0398"
+            },
+            {
+                "score": "86%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "86%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0637"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "petijt",
+            "poni",
+            "solidum",
+            "quadrato",
+            "inveni",
+            "pagina",
+            "gravitatis",
+            "linea",
+            "editione",
+            "rationem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0409",
+            "huyg003/0410"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0408",
+        "extra": {},
+        "date": "1657-09-28",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0408",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissimo Viro <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.194\">Petijt \u00e0 me tuo nomine Duquius, ut primo quoque tempore literas istas in vernaculam linguam conversas mitterem tibi. Itaque id amplius differre nolui, et\ngaudeo tandem aliquando procedere alteram tuorum editionem nomen meum quod prius epistolae Romano more praemittebatur, subscribere nunc visum est, quod si alio pacto tibi poni posse videbitur tui arbitrij facio.\nDe caetero si nihil immutaveris, gratissimum erit, saltem non me inscio. Illud vero quaeso ut in editione belgica corrigatur quod pagina 525 habetur <span class=\"i\">propositio iv</span>, ante ea verba <span class=\"i\">ut igitur aa</span> &c. cum debuerit poni ante illa, <span class=\"i\">sumpto itaque;</span> Et haec majusculis literis imprimi, illa vero minoribus. In latinis autem exemplaribus si quae adhuc distribuenda asservas, pagina 527 linea 21, pro <span class=\"i\">Horum</span> scribe <span class=\"i\">Hae.</span> Referebat mihi <span class=\"upername\">Ducquius</span> in editione Geometriae <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> jam ad commentaria tua perventum quae multis in locis auctiora essent proditura. Nam et conicarum sectionum proprietates praecipuas te addere constituisse, et alia quaedam quae noviter repereras circa gravitatis centra. Ita quidem tu Spartam illam quotidie magis ornas. A me vero si rationem exigas temporis, fatebor non multum egisse, neque tamen nihil.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.313\">Nuper a Domino <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span> hujusmodi mihi linea proposita fuit. Axis ejus est AB,\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill25.gif\"/></div>\nqui omnes in angulo recto applicatas bifariam dividit. Proprietas autem haec, quod applicatis quibuslibet CID, EVF, eam habeat rationem CD ad EF, quam solidum ex quadrato Al in IB, ad solidum ex quadrato AV in VB. Circa hanc tria \u00e0 me petijt, quadraturam scilicet, tangentem et centrum gravitatis. Quae quidem omnia inveni, ipsique edidi. Tu vero Geometris quos isth\u00ecc nosti proponas velim. Inveni item quomodo duae mediae proportionales inter duas datas constituantur per intersectionem circuli et Ellipsis cujuslibet datae, satis commoda constructione; sed tunc commodissima cum latus transversum triplum est recti lateris. Vale et si quid habes novi vicissima me imperties.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\">Hagae Com. 28 Sept. 1657.</p>\n</div>\n</div>\n"
+}

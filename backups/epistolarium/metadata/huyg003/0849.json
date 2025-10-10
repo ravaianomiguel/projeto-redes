@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "acp",
+            "aed",
+            "ocv",
+            "abd",
+            "cav",
+            "droitte",
+            "construction"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-03-19 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/0849"
+            },
+            {
+                "score": "53%",
+                "title": "1668 (Maubuisson, Louise de - Huygens, Christiaan)",
+                "id": "huyg003/LIII"
+            },
+            {
+                "score": "51%",
+                "title": "1638-08-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3174"
+            },
+            {
+                "score": "51%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "51%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "51%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "51%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "51%",
+                "title": "1661-12 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0950"
+            },
+            {
+                "score": "50%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "50%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-03-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Buot, Jacquet (-1675)",
+        "pid": "huyg003/0849",
+        "language": "French"
+    },
+    "pid": "huyg003/0849",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.453\">Probleme propose par Monsieur <span class=\"rpername\" title=\"Chauveau, Fran\u00e7ois (1621-1676)\">Chauueau</span> le 10. mars 1661. Resolu par <span class=\"upername\">Buot</span>.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.436\">Estant donn\u00e9 les 2 droittes ED. DB trouuer le point A dans la droitte BD. dou tirant la droitte AE, le \u25ad DBA soit au \u25ad AED \u2016 <span class=\"i\">r</span> | <span class=\"i\">s</span> ou BD. | DZ.</p>\n<p lang=\"it\" n=\"p3\" r=\"1.119\">Construction.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv03ill45.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill45.gif\"/></div></p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">EBV. ut -.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.220\">ED | DZ \u2016 BC | CE,</p>\n<p lang=\"la\" n=\"p7\" r=\"1.116\">EO | OB. et OP \u27c2 sur EB. OC | CB \u2016 EC | CV.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.152\">CAV est \u2609 descrit sur le diametre AV coupant DB en A.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.313\">Je dis que A est le point requis. du quel si on tire la - AE on aura le</p>\n<p lang=\"?\" n=\"p10\" r=\"1.026\">\u25ad DBA | \u25ad DEA \u2016 <span class=\"i\">r</span> | <span class=\"i\">s</span></p>\n<p lang=\"it\" n=\"p11\" r=\"1.196\">Preparation.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.105\">QEAB est \u2609 et ACP est -.</p>\n\n<p lang=\"de\" n=\"p13\" r=\"1.053\">Demonstration.</p>\n\n<p lang=\"fr\" n=\"p14\" r=\"1.094\">A cause de la ressemblance des \u2206 COP. CAV. CO | CP \u2016 AC | CV.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.282\">Donc le \u25ad OCV \u2016 \u25ad ACP. mais par construction OC | CB \u2016 EC | CV. donc le \u25ad OCV (ou ACP). \u2016 \u25ad BCE et par la. 35. 3. 3 les E.A.B.P. sont a la circonference du \u2609 qui a son centre dans la \u27c2 OP. et larc EP \u2016 \u25e0 BP. et \u2220 EAP \u2016 \u2220 BAC. et partant par la 3.6. BA | AE \u2016 BC | CE, mais par construction ED | DZ \u2016 BC | CE. donc BA | AE \u2016 ED | DZ. et le \u25ad BADZ \u2016 \u25ad AED Mais le \u25ad ABD | \u25ad AB. DZ \u2016 DB | DZ. 1.6. donc le</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.338\">\u25ad ABD | \u25ad AED \u2016 DB | DZ. ou <span class=\"i\">r</span> | <span class=\"i\">s.</span> ce quil fallait demontrer.</p>\n</div>\n"
+}

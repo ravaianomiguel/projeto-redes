@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "passeport",
+            "tellier",
+            "commandeur",
+            "audit",
+            "aujourdhuy",
+            "matiere",
+            "comte"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-06-09 (Huygens, Constantijn - Vial de Daillon, Matthieu)",
+                "id": "huyg001/5830"
+            },
+            {
+                "score": "80%",
+                "title": "1662-05-23 (Huygens, Constantijn - Vial de Daillon, Matthieu)",
+                "id": "huyg001/5816"
+            },
+            {
+                "score": "78%",
+                "title": "1662-11-21 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5969"
+            },
+            {
+                "score": "77%",
+                "title": "1662-07-09 (Huygens, Constantijn - Thou, Jacques Auguste de)",
+                "id": "huyg001/5861"
+            },
+            {
+                "score": "77%",
+                "title": "1665-03-10 (Huygens, Constantijn - Orange, bureau der Domeinen en Financi\u00ebn te)",
+                "id": "huyg001/6425"
+            },
+            {
+                "score": "77%",
+                "title": "1663-12-29 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6205"
+            },
+            {
+                "score": "76%",
+                "title": "1662-07-04 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5850"
+            },
+            {
+                "score": "76%",
+                "title": "1662-08-01 (Huygens, Constantijn - Thou, Jacques Auguste de)",
+                "id": "huyg001/5874"
+            },
+            {
+                "score": "76%",
+                "title": "1664-11-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6362"
+            },
+            {
+                "score": "76%",
+                "title": "1662-05-23 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5818"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-06-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Bagnols-sur-C\u00e8ze (fr)]",
+        "recipient": "Vial de Daillon, Matthieu (-1663)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5830",
+        "language": "French"
+    },
+    "pid": "huyg001/5830",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.512\">Par ma response du 23 May vous aurez veu le soin, que j'ay eu de faire dissiper la difficult\u00e9, qui vous a est\u00e9 me\u00fce au subject de vostre passeport, et je ne doubte pas que vous n'en ayez senti les effects, au moyen de ce que M. <span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> s'est charg\u00e9 des lors d'en mander \u00e0 M. le <span class=\"rpername\" title=\"Bouc, Pierre de (fl. 1661-1665)\">commandeur de Gaut</span>. Mais ce n'a pu estre que quelques jours apres celles que vous m'avez escrittes depuis vos premieres plaintes. Aujourdhuy me trouvant saisi du pacquet de Madame la Princesse qui va cy joinct, en vous l'envoyant, j'ay encor tant faict pour vostre pleine seuret\u00e9 que j'ay port\u00e9 M. le <span class=\"rpername\" title=\"Lom\u00e9nie, Henri Louis de (1635-1698)\">comte de Brienne</span> \u00e0 escrire la joincte audit S. commandeur, dans laquelle il luy dit que l'intention du Roy est, que le terme des deux mois que dure vostre passeport ne commencera \u00e0 courir que du jour que vons entrerez \u00e0 Orange pour en retirer vostre faict. Et ledit Sr. comte m'asseure qu'une autre depesche de M. <span class=\"rpername\" title=\"Tellier, Michel le (1603-1685)\">le Tellier</span> sera de la mesme teneur, comme il le luy a promis aujourdhuy. Vous ferez donc bien de depescher matiere autant qu'il vous sera possible, saus vous amuser \u00e0 autre chose, qu'\u00e0 celle qui est specifi\u00e9 audit passeport, pour ne donner aucune matiere d'offense parde\u00e7a, ou je ne seroy pas capable de vous soustenir, si on trouvoit tant soit peu \u00e0 redire \u00e0 l'observation des ordres du Roy. Je prie Dieu de vous ramener heureusement en Hollande, et demeure.....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, 9 Juin 1662.</p>\n</div>\n</div>\n"
+}

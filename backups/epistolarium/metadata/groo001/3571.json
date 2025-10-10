@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-10 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3571"
+            },
+            {
+                "score": "87%",
+                "title": "1626-04-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1071"
+            },
+            {
+                "score": "86%",
+                "title": "1639-11-11 (Groot, Hugo de - Oxenstierna, Gabriel Gabrielsson)",
+                "id": "groo001/4377"
+            },
+            {
+                "score": "86%",
+                "title": "1638-01-05 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/3412"
+            },
+            {
+                "score": "86%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "86%",
+                "title": "1635-07-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2167"
+            },
+            {
+                "score": "86%",
+                "title": "1638-05-17 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3581"
+            },
+            {
+                "score": "86%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "86%",
+                "title": "1639-10-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4357"
+            },
+            {
+                "score": "86%",
+                "title": "1639-11-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4366"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "accepero",
+            "successus",
+            "copias",
+            "nondum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3571",
+        "extra": {},
+        "date": "1638-05-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/3571",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.263\">Quis fuerit itineris nostri successus ex iis, quae ad matrem Flissinga scripsi,\nprocul dubio jam intellexeris. In Zelandia vidi amicos omnes valentes optime. Libros qui sub avunculo sunt Meyerosianos huc mitti curavi; ubi eos accepero, cathalogum ad te dabo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.381\">Nudiustertius huc veni, ubi praeter crescentem quotidie principis auctoritatem vix quicquam mutatum video. Ille exercitum nondum producit neque producturus adhuc videtur, antequam eas, quas in Hanoniam copias mittit <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">rex Galliae</span> processisse intellexerit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.132\">D. <span class=\"rpername\" title=\"Vosbergen, Caspar van (1593-1649)\">Vosbergius</span> filio suo petit legationem ad Venetos.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.280\"><span class=\"rpername\" title=\"Pfalz, Karl Ludwig von der (1617-1680)\">Princeps Palatinus</span> quas sibi parat copias videtur conjuncturus cum Hassiacis, qui altero post finitas inducias die imparatam adhuc imperatoris militem agressi sunt urbemque Paterbornium nomine obtinuere.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.234\">Scripta illa, quae ante discessum meum Parisiis in Holandiam miseram, nondum accepi; ubi vero ea accepero, Amstelodami cum <span class=\"rpername\" title=\"Blaeu, Willem Jansz. (1571-1638)\">Blawio</span> agam eademque opera videbo, num ex mercatoribus quibusdam illic res Germanicas earumque successus aliquando discere possim vobisque significare.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.006\">Deus, venerande parens, tibi, matri nostrisque omnibus adsit propitius 1/10 Maij 1638, Hagae Comitis.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.670\"><span class=\"i\">Adres:</span> A Monsieur Monsieur l'Ambassadeur de Su\u00e8de \u00e0 Paris.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.017\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 10 Maij 1638 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.178\"><span class=\"i\">En nogmaals:</span> 10 Maij 1638 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.285\"><span class=\"i\">En boven aan de brief:</span> Rec. 20 Maij.</p>\n</div>\n"
+}

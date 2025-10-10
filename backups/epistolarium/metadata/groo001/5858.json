@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-28 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/5858"
+            },
+            {
+                "score": "77%",
+                "title": "1639-10-11 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4334"
+            },
+            {
+                "score": "77%",
+                "title": "1636-07-09 (Oxenstierna, Axel - Chevri\u00e8res, Melchior Mitte de)",
+                "id": "groo001/2724-01"
+            },
+            {
+                "score": "77%",
+                "title": "1644-02-14 (Rosenhane, Gustaf - Groot, Hugo de)",
+                "id": "groo001/6710"
+            },
+            {
+                "score": "76%",
+                "title": "1643-10-12 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6476"
+            },
+            {
+                "score": "76%",
+                "title": "1643-11-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6538"
+            },
+            {
+                "score": "76%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "76%",
+                "title": "1643-09-20 (Mylonius von Bi\u00f6renklou, Matthias - Groot, Hugo de)",
+                "id": "groo001/6435"
+            },
+            {
+                "score": "76%",
+                "title": "1644-06-09 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/6901"
+            },
+            {
+                "score": "76%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "75%",
+                "title": "1635-08-04 (Groot, Hugo de - Colmar, regering van)",
+                "id": "groo001/2219"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "magnificentia",
+            "magnificentiam",
+            "favore",
+            "vestram"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Johan Axelsson (1611-1657)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Szczecin (pl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5858",
+        "extra": {},
+        "date": "1642-08-28",
+        "language": "Latin"
+    },
+    "pid": "groo001/5858",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.079\">Magnifice et generose domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.234\">Fretus mea commendatione et communi omnium popularium qui e Galliis in Sueciam redeunt rumore benevolentiae eius qua istic commorantes Magnificentia vestra prosequitur,\nme rogavit praesentium exhibitor <span class=\"upername\">Ericus Gabrielis Emporagrius</span> ut eunti sibi in Gallias literis meis facilem apud Magnificentiam vestram aditum pararem. Cuius petitioni tanto libentius hasce indulsi, quanto certior sum non falli eum qui hanc opinionem de Magnificentia vestra concepisset. Proinde eandem nunc studiose requiro, velit dictum Emporagrium favore suo et tutela complecti idque vel eruditionis et, in quo vivit, sacri ordinis caussa, vel quod sacrae regiae Maiestatis iussu testimonioque in exotica regna abierit et meis hisce non parum fidat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.134\">Quibus Magnificentiam vestram caelesti favore studiosissime commendo,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.126\">Magnificentiae vestrae ad officia paratus,\n<br/><span class=\"rpername\" title=\"Oxenstierna, Johan Axelsson (1611-1657)\">Johannes Oxenstirna Axelii</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.005\">Stetini, 18 Augusti 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p6\" r=\"1.125\"><span class=\"i\">In dorso staat:</span> Die 18 Augusti anni 1642 ad dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span> recommendatoriae pro mag[istro] Emporagrio. J.O.A.</p>\n</div>\n"
+}

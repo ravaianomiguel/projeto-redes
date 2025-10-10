@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-02 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0799"
+            },
+            {
+                "score": "67%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "66%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "66%",
+                "title": "1658-10-30 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0543"
+            },
+            {
+                "score": "66%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "66%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "66%",
+                "title": "1664-07-12 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1241"
+            },
+            {
+                "score": "66%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "66%",
+                "title": "1662-12-14 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1082"
+            },
+            {
+                "score": "66%",
+                "title": "1662-12-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1086"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/0799",
+        "language": "French"
+    },
+    "pid": "huyg003/0799",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mardy 2 Nouembre.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.282\">Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Monmor</span> ma fait scauoir quil attendra aujourdhuy Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens</span> a disner.\nJe le prie de me mander si sa sant\u00e9 luy permettra d'y venir afin que je luy en donne auis. En ce cas il se rendra ches moy sur les onze heures et demie afin que je luy face compagnie et luy serue de guide.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.292\">C'est son tres humble seruiteur\n<br/><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "espace",
+            "logarithmique",
+            "courbe",
+            "curuiligne",
+            "determiner",
+            "asymptote",
+            "cpm",
+            "quelconque",
+            "trouuer",
+            "position",
+            "soutangente",
+            "jmprimer",
+            "grauit\u00e9",
+            "aay",
+            "ligne",
+            "aayy",
+            "agn",
+            "jnfinit\u00e9",
+            "aady",
+            "lfh"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            },
+            {
+                "score": "90%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            },
+            {
+                "score": "89%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "87%",
+                "title": "1692-07-26 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2760"
+            },
+            {
+                "score": "87%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "86%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "84%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "84%",
+                "title": "1693-09-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2825"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-11-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2775",
+        "language": "French"
+    },
+    "pid": "huyg003/2775",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 23 Nov. 1692.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.553\">J'ay receu avec bien du plaisir Monsieur la lettre que vous me faites l'honneur de m'ecrire du 23 octobre, je ne scais comment repondre \u00e0 toutes vos honnestetez et je me trouve fort heureux que ma petite decouuerte merite vostre approbation. J'ay resolu pleinement tous les Problemes que vous me proposez, et comme vous me marquez auoir quelque enuie de voir le chemin, que j'ay tenu pour arriuer \u00e0 ma construction, je vous enuoye vne methode tres simple et generale pour les cas semblables. Je l'ay trouu\u00e9e en voulant mettre au net celle dont je m'etois serui qui est beaucoup plus embarass\u00e9e.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.432\">Pour reduire la somme des <span class=\"i\">aady</span>/<span class=\"i\">y</span>\u221a<span class=\"i\">aa</span>+<span class=\"i\">yy</span> \u00e0 la quadrature de l'hyperbole, j'oste les jncommensurables en suposant \u00e0 la maniere de <span class=\"rpername\" title=\"Diophantus (200-284)\">Diophante</span> <span class=\"i\">yz</span>/<span class=\"i\">a</span>-<span class=\"i\">a</span> \u221e \u221a<span class=\"i\">aa</span>+<span class=\"i\">yy</span>, ce qui donne <span class=\"i\">y</span> \u221e 2<span class=\"i\">aaz</span>/<span class=\"i\">zz</span>-<span class=\"i\">aa</span> et <span class=\"i\">dy</span> \u221e-2<span class=\"i\">aazzdz</span>-2<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">dz</span>/qu. <span class=\"i\">zz</span>-<span class=\"i\">aa</span>, et mettant \u00e0 la place de <span class=\"i\">y</span> et de <span class=\"i\">dy</span> leurs valeurs, l'on aura <span class=\"i\">aady</span>/<span class=\"i\">y</span>\u221a<span class=\"i\">aa</span>+<span class=\"i\">yy</span> \u221e <span class=\"i\">adn</span>/<span class=\"i\">n</span>. C'est l\u00e0 tout le mistere, qui reussit dans vne jnfinit\u00e9 de cas qu'on auroit beaucoup de peine \u00e0 reduire autrement. Jl est evident qu'il y a deux valeurs de <span class=\"i\">z</span>, l'vne vraye et l'autre fausse, dans l'egalit\u00e9 <span class=\"i\">zzy</span>-<span class=\"i\">aay</span> \u221e 2<span class=\"i\">aaz</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.331\">Je me suis servi des racines vrayes pour determiner la position de la courbe qui sert a rectifier la logarithmique, mais si l'on se seruoit des fausses, on trouueroit vne position de courbe qui me paroist plus propre pour la construction, la voicy:</p>\n<div class=\"section\">\n<h4 lang=\"?\">Probleme.</h4>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill87.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill87.gif\"/></div></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.221\">La logarithmique indefinie ABCD, qui a pour soutangente la droite donn\u00e9e <span class=\"i\">a</span>, et son asymptote SL, etant donn\u00e9es de position; trouuer geometriquement vne ligne droite egale \u00e0 vne portion quelconque CD de cette courbe.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">Solution.</h4>\n<p lang=\"fr\" n=\"p7\" r=\"1.461\">Soit menee par vn point quelconque L de l'asymptote SL la perpendiculaire LG, et soit decrite la courbe geometrique LFH, telle que (LE ou LG \u221e <span class=\"i\">y</span>, EF ou GH \u221e <span class=\"i\">z</span>) <span class=\"i\">aay</span>-<span class=\"i\">zzy</span> \u221e 2<span class=\"i\">aaz</span>, de sorte que l'on peut determiner par le cercle et la ligne droite la grandeur des ordonn\u00e9es EF, GH, en supposant que les distances sur l'axe LE, LG soient donn\u00e9es. Que l'on mene \u00e0 present les paralleles CEF, DGH, \u00e0 l'asymptote et ayant pris LT \u221e <span class=\"i\">a</span>, LK \u221e EF, LI \u221e GH, et men\u00e9 les droites TG, TE, et les paralleles KA, IB, qui rencontrent la logarithmique aux points\nA, B; je dis que la portion CD de la logarithmique \u221e TG-TE+AK-BI.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.050\">1<span class=\"sup\">o</span>. Si l'on mene TR parallele \u00e0 LG, elle sera asymptote de la courbe geometrique LFH.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.114\">2<span class=\"sup\">o</span>. Si l'on prent TR double de LT la ligne LR sera tangente au sommet L.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.290\">3<span class=\"sup\">o</span>. Si l'on decrit vn quart de cercle qui ait pour rayon LT et que l'on mene librement la droite FMN parallele \u00e0 LK, je dis que l'espace FLM est egal au rectangle fait de AK-BI par le double de LT; en supposant \u00e0 present que LK \u221e MN et LI \u221e LT.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.276\">4<span class=\"sup\">o</span>. Je puis d\u00e9terminer le centre de grauit\u00e9 de cette espace FLM en ne me seruant que de la logarithmique.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.413\">Vous auez fort bien remarqu\u00e9 que l'on peut determiner le bras de la portion CD sur l'asymptote en se seruant de la logarithmique, mais il n'est pas aussi facile de trouuer son bras sur la droite LG ce qui seroit neanmoins necessaire pour auoir le centre de grauit\u00e9.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.407\">Je trouue aussi comme vous Monsieur que le demi-diametre du cercle qui mesure la plus grande courbure \u221e 3\u221a\u00be <span class=\"i\">aa</span>, et generalement que, si l'on nomme vne ordonn\u00e9e quelconque AS, <span class=\"i\">y</span>, le rayon de la ligne euolu\u00eb au point A \u221e <span class=\"i\">aa</span>+<span class=\"i\">yy</span>\u221a<span class=\"i\">aa</span>+<span class=\"i\">yy</span>/<span class=\"i\">ay</span>; d'o\u00f9 jl suit que, pour determiner le point de la plus grande courbure jl faut prendre <span class=\"i\">y</span> \u221e \u221a\u00bd<span class=\"i\">aa</span>. Passons aux autres questions.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.379\">La jre est de determiner la nature de la ligne courbe qui a pour soutangente\n<span class=\"i\">aax</span>-2<span class=\"i\">xxy</span>/3<span class=\"i\">aa</span>-2<span class=\"i\">xy</span>. Je trouue trois courbes qui satisfont; la jre est l'hyperbole ordinaire <span class=\"i\">xy</span> \u221e <span class=\"i\">aa</span> et les deux autres sont <span class=\"i\">yyx</span>-<span class=\"i\">aay</span> \u2213 <span class=\"i\">x</span><span class=\"sup\">3</span> \u221e 0:</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.304\">La seconde et troisieme sont de trouuer la ligne courbe, qui a pour soutangente 2<span class=\"i\">x</span>-<span class=\"i\">yy</span>/2<span class=\"i\">x</span>, auec la quadrature de l'espace curuiligne. La ligne est <span class=\"i\">aayy</span>-2<span class=\"i\">aaxx</span> \u2213 2<span class=\"i\">y</span><span class=\"sup\">4</span> \u221e 0, et l'espace curuiligne \u221e \u2154 <span class=\"i\">xy</span>-<span class=\"i\">aax</span>/6<span class=\"i\">y</span>, lorsque <span class=\"i\">aayy</span>+2<span class=\"i\">y</span><span class=\"sup\">4</span> \u221e 2<span class=\"i\">aaxx</span>, mais lorsque <span class=\"i\">aayy</span>-2<span class=\"i\">y</span><span class=\"sup\">4</span> \u221e 2<span class=\"i\">aaxx</span>, la courbe a vne position telle que l'on voit\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill88.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill88.gif\"/></div>\ndans cette figure, ou AB \u221e <span class=\"i\">x</span>, BC \u221e <span class=\"i\">y</span>, AE \u221e \u221a\u00bd<span class=\"i\">aa</span> et l'espace</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.143\">ECD \u221e (<span class=\"i\">aa</span>-2<span class=\"i\">yy</span>)\u221a2<span class=\"i\">aa</span>-4<span class=\"i\">yy</span>/12<span class=\"i\">a</span> Si l'on prend AF \u221e \u00bd<span class=\"i\">a</span>, FG sera la plus grande des ordonn\u00e9es, et l'espace curuiligne EFG \u221e 1/24 <span class=\"i\">aa</span>.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.227\">La 4<span class=\"sup\">e</span> et 5<span class=\"sup\">e</span> consistent \u00e0 trouuer la ligne courbe qui a pour soutangente 2<span class=\"i\">x</span>+<span class=\"i\">x</span><span class=\"sup\">3</span>/<span class=\"i\">yy</span> et la quadrature de l'espace curuiligne.</p>\n<p n=\"p18\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill89.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill89.gif\"/></div></p>\n<p lang=\"fr\" n=\"p19\" r=\"1.400\">Soit decrit le quart de cercle CAB et soit prolong\u00e9e vne ordonn\u00e9e quelconque\nNP en M, de sorte que \u223a NP. CP. PM., le point M sera a la courbe requise. L'espace CPM est egal \u00e0 l'espace circulaire AGN le bras de l'espace CPM sur AC est double de celuy de l'espace AGN je puis aussi determiner le bras de l'espace CPM sur CB et partant le centre de grauit\u00e9 de cette espace.</p>\n<p lang=\"fr\" n=\"p20\" r=\"1.490\">A l'egard des Problemes du Sieur <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Viuiani</span>, jl y a pres de huit mois que Mr. l'Enuoy\u00e9 de Florence me proposa celuy dont vous me parlez qui estoit sur vne feuille volante en forme d'enigme. Je luy en donnay aussi tost trois solutions auec la demonstration et j'en aurois p\u00fc trouuer par ma methode vne jnfinit\u00e9 d'autres mais cela ne vaut pas la peine que je vous en fasse jcy le detail. Le Sieur <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Viuiani</span> m'a enuoy\u00e9 depuis peu l'imprim\u00e9 dont vous me parlez, qui ne renferme rien de considerable. Je n'ay point v\u00fb ce qui est dans les journaux de Leipsic de la figure d'une voile tendue par le vent car ces journaux ne viennent plus jcy depuis la guerre j'ay neanmoins donn\u00e9 ordre qu'on me fit venir ceux de cette ann\u00e9e qui me manquent et quand je les auray receus je vous en mandray librement ma pens\u00e9e puisque vous le souhaitez. Je vous prie de me faire sauoir s'il n'y a point de liures de mathematique nouueaux en angleterre, l'on m'a assur\u00e9 que Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span> faisoit jmprimer pour la 2<span class=\"sup\">e</span> fois ses principes mathematiques d'une maniere qui estoit plus \u00e0 la port\u00e9e de tout le monde, l'on m'a dit aussi de bonne part que Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> auoit vn traitt\u00e9 de la pesanteur tout prest \u00e0 jmprimer. Je voudrois bien sauoir aussi si Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span> fera jmprimer bientost ce qu'il a trouu\u00e9 sur la methode jnverse des tangentes et sur les quadratures je crois que Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span> a donn\u00e9 depuis peu quelque chose sur ces matieres. Je suis, Monsieur auec vne estime tres particuliere</p>\n\n<p lang=\"fr\" n=\"p21\" r=\"1.470\">Vostre treshumble et tres-obeissant serviteur Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>.</p>\n<p n=\"p22\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill90.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill90.gif\"/></div></p>\n<p lang=\"fr\" n=\"p23\" r=\"1.576\">Je vous prie d'essayer si vos regles s'etendent \u00e0 trouuer les lignes qui ont pour soutangentes \u221a<span class=\"i\">ay</span>+<span class=\"i\">xx</span> et 2<span class=\"i\">y</span><span class=\"sup\">3</span>/<span class=\"i\">yy</span>+2<span class=\"i\">yx</span>-<span class=\"i\">xx</span> vous me ferez plaisir de me faire part de quelques Exemples o\u00f9 elles ne peuuent servir.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p24\" r=\"1.002\">Holande\n<br/>A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Hugens</span> Segneur de Zeelhem\n<br/>jn 't noordeinde naast de crabbe\n<br/>A la Haye.</p>\n</div>\n</div>\n"
+}

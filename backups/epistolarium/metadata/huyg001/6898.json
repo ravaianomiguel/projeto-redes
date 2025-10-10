@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-05-11 (Huygens, Constantijn - Conrart, Valentin)",
+                "id": "huyg001/6898"
+            },
+            {
+                "score": "71%",
+                "title": "1644-04-22 (Huygens, Constantijn - Tuldenus, Diodorus)",
+                "id": "huyg001/3501"
+            },
+            {
+                "score": "68%",
+                "title": "1665-12-03 (Huygens, Constantijn - Julien, de)",
+                "id": "huyg001/6483"
+            },
+            {
+                "score": "63%",
+                "title": "1644-02-04 (Huygens, Constantijn - Puteanus, Maximiliaan)",
+                "id": "huyg001/3458"
+            },
+            {
+                "score": "61%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "61%",
+                "title": "1637-08-20 (Huygens, Constantijn - Ruppa)",
+                "id": "huyg001/1649"
+            },
+            {
+                "score": "60%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "60%",
+                "title": "1632-01-14 (Groot, Hugo de - Nassau, Frederik Hendrik van)",
+                "id": "groo001/1727"
+            },
+            {
+                "score": "60%",
+                "title": "1634-10-29 (Huygens, Constantijn - Salm, Frederik van)",
+                "id": "huyg001/1035"
+            },
+            {
+                "score": "60%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-05-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Conrart, Valentin (1603-1675)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6898",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6898",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.229\">Het spijt mij, dat de dienst, dien ik u kon bewijzen, zoo klein is.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">11<span class=\"sup\">e</span> May 73.</p>\n</div>\n</div>\n"
+}

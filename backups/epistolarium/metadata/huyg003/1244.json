@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "principis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-07 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1244"
+            },
+            {
+                "score": "45%",
+                "title": "1640-02-01 (Barlaeus, Caspar - Gulichius, G.)",
+                "id": "barl001/0408"
+            },
+            {
+                "score": "45%",
+                "title": "1626-06-28 (Groot, Hugo de - Hooft, Pieter Cornelisz.)",
+                "id": "groo001/1084"
+            },
+            {
+                "score": "45%",
+                "title": "1635-03-24 (Barlaeus, Caspar - Baugy, Nicolas de)",
+                "id": "barl001/0283"
+            },
+            {
+                "score": "44%",
+                "title": "1633-11-02 (Barlaeus, Caspar - Cats, Jacob)",
+                "id": "barl001/0228"
+            },
+            {
+                "score": "44%",
+                "title": "1638-05-14 (Barlaeus, Caspar - Hooft, Pieter Cornelisz.)",
+                "id": "barl001/0364"
+            },
+            {
+                "score": "44%",
+                "title": "1642-11-29 (Barlaeus, Caspar - Myle, Adriaan van der)",
+                "id": "barl001/0458"
+            },
+            {
+                "score": "44%",
+                "title": "1628-05-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1259"
+            },
+            {
+                "score": "44%",
+                "title": "1642-07-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5808"
+            },
+            {
+                "score": "44%",
+                "title": "1628-11-09 (Schottus, Andreas - Groot, Hugo de)",
+                "id": "groo001/1332"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-07",
+        "extraFields": [],
+        "appendixOf": "huyg003/1243",
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1244",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1244",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.326\">Epochae Celebriores, Astronomis, Historicis, Chronologis, Chataiorum, Syrograecorum, Arabum, Persarum, Chorasmiorum usitatae. Ex traditione Vlug Beigi, Indiae citra extraque Gangem Principis.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.357\">Chorasmiae et Nawaralnahrae, hoc est Regionum extra fluuium Oxum, descriptio, Ex Tabulis Abulfedae Ismaelis principis Hamah.</p>\n</div>\n"
+}

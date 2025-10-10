@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-02-13 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2630"
+            },
+            {
+                "score": "71%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "71%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "71%",
+                "title": "1641-02-10 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/2627"
+            },
+            {
+                "score": "70%",
+                "title": "1686-02-07 (Huygens, Constantijn - Blisson)",
+                "id": "huyg001/7237"
+            },
+            {
+                "score": "70%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "69%",
+                "title": "1684-09-06 (Huygens, Constantijn - Oudaen, Joachim)",
+                "id": "huyg001/7221"
+            },
+            {
+                "score": "69%",
+                "title": "1647-07-12 (Nannir, J. - Huygens, Constantijn)",
+                "id": "huyg001/4621"
+            },
+            {
+                "score": "69%",
+                "title": "1688-04-30 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/2521"
+            },
+            {
+                "score": "69%",
+                "title": "1622-04-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0750"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "schone",
+            "plaetse"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Doublet, Philips (-1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2630",
+        "extra": {},
+        "date": "1641-02-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2630",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.280\">Onder reverentie, in plaetse van <span class=\"i\">Dit schone dorp</span>, soude me konnen setten <span class=\"i\">Dese schone plaetse</span>, off <span class=\"i\">Dese schone plaetse van 's Graeven-Hage</span>; dit wordt noch voor 't beste gehouden.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.284\">Uwe Ed. grote affairen ende mijne cleynder laeten nijet alle uyren toe den anderen te connen spreecken; ondertusschen meent ons maegistraet, dat men 't soude mogen stellen als hyervoren.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Den 13 February 1641.</p>\n</div>\n</div>\n"
+}

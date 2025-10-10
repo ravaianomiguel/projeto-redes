@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "lettre",
+            "frere",
+            "affaire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1688-06-24 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2524"
+            },
+            {
+                "score": "79%",
+                "title": "1689-04-24 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2536"
+            },
+            {
+                "score": "79%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "79%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "78%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "78%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "78%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "78%",
+                "title": "1669-10-17 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1765"
+            },
+            {
+                "score": "78%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "78%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1688-06-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2524",
+        "language": "French"
+    },
+    "pid": "huyg003/2524",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 24 Juin 88.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.485\">Depuis mon arriv\u00e9e on m'a apport\u00e8 une lettre du receveur <span class=\"upername\">Verzijl</span> la quelle je vous envoie, et qui me sait croire qu'il aura commenc\u00e8 le travail du cost\u00e8 de la Meuse, quoyque vous m'ayez dit qu'en descendant la riviere vous n'en avez rien apper\u00e7u.\nVoicy une autre lettre de <span class=\"upername\">Wilm Matthijsz</span>, qui discourt touchant l'affaire de la digue a Zuylichem, mais <span class=\"upername\">Rademaecker</span> devant dans peu de jours estre icy de retour nous pourra mieux informer, et il sera bon en suite que nous parlions tous ensemble touchant cet ouvrage que l'on nous impose pour sauver la maison.\nNous esperons les sreres que je viens de voir et moy, que dans peu de jours vostre commodit\u00e8 vous permettra de faire un tour icy a la Haye.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.342\">Je viens de recevoir lettre de Mr. <span class=\"upername\">Duarte</span> avec le plaidoier tenu dans l'affaire de l'argent arrest\u00e8 dont l'issue luy paroit assez douteuse.\nMais le frere de Z. a fait prier Mr. l'Envoi\u00e8 <span class=\"upername\">Coloma</span> d'en escrire a son Ex.<span class=\"sup\">e</span> le <span class=\"rpername\" title=\"Agurto, Francisco Antonio de (1640-1702)\">marquis de Gastenaga</span>, dont il faut esperer le puissant secours.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.307\">Mon dit frere vous prie de renvoier la lettre de <span class=\"upername\">W. Matthyz</span> pour la faire voir a <span class=\"upername\">Rademaker</span> quand il viendra.\nJ'adjouteray ici pour nouuelle que la fille ainee du Seig.<span class=\"sup\">r</span> <span class=\"upername\">de Baerschot</span> s'en est all\u00e9e avec un Refugi\u00e8 nomm\u00e8 Mr. <span class=\"upername\">Madelinette</span> en l'absence de ses pere et mere. vignas y ninnas &c.</p>\n</div>\n"
+}

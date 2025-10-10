@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-02-12 (Herle, Jenne - Huygens, Constantijn)",
+                "id": "huyg001/4269"
+            },
+            {
+                "score": "58%",
+                "title": "1694-03-19 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0135"
+            },
+            {
+                "score": "54%",
+                "title": "1668-12-17 (Lionne, Hugues de - Huygens, Constantijn)",
+                "id": "huyg001/6683"
+            },
+            {
+                "score": "54%",
+                "title": "1665-03-18 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6428"
+            },
+            {
+                "score": "53%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "53%",
+                "title": "1634-10-29 (Huygens, Constantijn - Salm, Frederik van)",
+                "id": "huyg001/1035"
+            },
+            {
+                "score": "52%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "52%",
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2349"
+            },
+            {
+                "score": "52%",
+                "title": "1642-02-13 (Wachtendonck, Elisabeth van - Huygens, Constantijn)",
+                "id": "huyg001/2950"
+            },
+            {
+                "score": "52%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Herle, Jenne (fl. 1635-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Bergen op Zoom (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4269",
+        "extra": {},
+        "date": "1646-02-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4269",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.150\">Ik ben juist veertien dagen geleden getrouwd met <span class=\"rpername\" title=\"Battem, Hendrik (-1654)\">kapitein Batte</span> en nu worden wij naar het nest Steenbergen gezonden.\nKunt gij daar niets aan doen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Wt Bergen, den 12 Feber. 1646.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,99 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0011"
+            },
+            {
+                "score": "88%",
+                "title": "1659-04-09 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0606a"
+            },
+            {
+                "score": "88%",
+                "title": "1659-05-03 (Nierop, Dirck Rembrantsz van - Huygens, Christiaan)",
+                "id": "huyg003/0610"
+            },
+            {
+                "score": "81%",
+                "title": "1659-05-10 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0612a"
+            },
+            {
+                "score": "75%",
+                "title": "? (Nierop, Dirck Rembrantsz van - Pyle, Cornelis)",
+                "id": "nier005/0049"
+            },
+            {
+                "score": "73%",
+                "title": "1675-07-12 (Pyle, Cornelis - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0048"
+            },
+            {
+                "score": "71%",
+                "title": "1659-01-20 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0007"
+            },
+            {
+                "score": "71%",
+                "title": "1659-05-19 (Steenhuysen Boelens, Bartholt Dirksz van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0013"
+            },
+            {
+                "score": "68%",
+                "title": "1661-11-21 (Schryff, Philips - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0023"
+            },
+            {
+                "score": "65%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gewigt",
+            "hoek",
+            "hangende",
+            "hoeken",
+            "zyden",
+            "halfmiddellyn",
+            "hoekm",
+            "hoekmaat",
+            "driehoeks",
+            "kleynste",
+            "komt",
+            "dubbeld",
+            "volgt",
+            "evenwydig",
+            "zette",
+            "bogen",
+            "vraagstuk",
+            "gelyken",
+            "grootste",
+            "vind"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "recipient": "?",
+        "senderLoc": "[Nieuwe Niedorp (nl)]",
+        "recipientLoc": "?",
+        "pid": "nier005/0011",
+        "extra": {
+            "alt_id": "ML15"
+        },
+        "date": "1659",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0011",
+    "text": "\n<div class=\"letter\">\n\n\n\n<p lang=\"nl\" n=\"p1\" r=\"1.218\">Wat aangaat het 10e Vraagstuk in de Weegkonst, deze en vinde ik niet in wiskonstige getallen, maar door de grootheyd der hoeken als volgt; In het 7e Vraagstuk word bewezen uyt <span class=\"rpername\" title=\"Stevin, Simon (1548-1620)\">Symon Stevin</span>, dat, wanneer <span class=\"math\">PH</span> evenwydig getrokken is met <span class=\"math\">BF</span>, zoo hebben de zyden des Driehoeks <span class=\"math\">DBP</span> reden tot de gewigten, dat is, als <span class=\"math\">PH</span> is 13, dan is <span class=\"math\">PD</span> 20, en <span class=\"math\">DB</span> 21.\nHier door vind men den hoek <span class=\"math\">DBP</span> 67 Gr. 23 Min. dit halfrondschil is voor den hoek <span class=\"math\">DBG</span> 112 Gr. 37 Min. en voor den hoek <span class=\"math\">P</span> die gelyk is <span class=\"math\">PBF</span> 75 Gr. 45 M. daar by gedaan den hoek <span class=\"math\">DBP</span> 67 = 23, komt voor den hoek <span class=\"math\">DBF</span> 143 = 8, hier toe den hoek <span class=\"math\">DBG</span> 112 = 37, komt 255, 45, dit uyt 360, blyft 104 = 15, voor den hoek <span class=\"math\">GBF</span>.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.213\">Deze hoeken nu aldus bekent zynde, mits dat de zyden des Driehoeks <span class=\"math\">DFG</span> bekent zyn, die hier even zyn, en al warenze oneven, zoo vind men 't begeerde door Mr. <span class=\"rpername\" title=\"Wils, Pieter (1600-1647)\">P. Wils</span> Pag. 64, voor <span class=\"math\">BF</span> 673 36/100 enz.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Huygens van Zuylichem</span>.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.329\">Deze wil dat men alleen op de zyde des Driehoeks <span class=\"math\">DFG</span> Cirkelbogen beschryft die de gevonden hoeken tot de zyden behoorende begrypen, want de doorsnyding van zulke twee bogen (zegt hy) is het punt <span class=\"math\">B</span>.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.364\">Om dit te onderzoeken zoo heb ik gemaakt de volgende Figuur alwaar op <span class=\"math\">DF</span> (tegen over het kleynste gewigt <span class=\"math\">G</span>, maakende den grootsten hoek <span class=\"math\">DBF</span>) is beschreven met de grootste half middellyn <span class=\"math\">CF</span>, de kleynste booge <span class=\"math\">DBF</span> 104 = 15, de helft is 52 = 7 \u00bd, diens hoekmaat <span class=\"math\">EF</span> is 78935, die gesteld word op de 6 of 600.\nOm nu de lengte der halfmiddellyn <span class=\"math\">CF</span> in de zelfde deelen te vinden, zette dan als volgt; Hoekmaat <span class=\"math\">C</span> tot <span class=\"math\">EF</span>, alzoo Hoekm. <span class=\"math\">E</span> tot <span class=\"math\">CF</span>.\n78935 \u2013- 600 -- 100000? komt <span class=\"math\">CF</span> 760.</p>\n<div class=\"figure\"><img alt=\"[nier005-15-01.gif]\" height=\"202\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/nier005rijk/nier005-15-01.gif\" width=\"182\"/></div>\n<p lang=\"nl\" n=\"p6\" r=\"1.347\">Van gelyken is beschreven op de zyde <span class=\"math\">GF</span>, tegen over het grootste gewigt <span class=\"math\">D</span>, makende den minsten hoek <span class=\"math\">GBF</span>, en ook met de kleynste halfmiddellyn <span class=\"math\">AF</span>, de grootste bogen <span class=\"math\">GBF</span>  143 = 8, de helft is 71 = 34, dien Hoekmaat is 94870 voor <span class=\"math\">HF</span>, die gesteld is op 600.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.374\">Om nu ook de lengte der halfmiddellyn <span class=\"math\">AF</span> in de zelfde deelen te vinden, zette als volgt; Hoekm. <span class=\"math\">A</span> tot <span class=\"math\">HF</span>, alzoo Hoekm. <span class=\"math\">H</span> tot <span class=\"math\">AF</span>.\n94870 \u2013- 600 \u2013- 100000?\nKomt <span class=\"math\">AF</span> 632.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.308\">Vergaart nu de hoeken, als <span class=\"math\">CFE</span> 37 = 52 \u00bd, <span class=\"math\">AFH</span> 18 = 26, <span class=\"math\">EFH</span> 60 = 0,\nKomt 116 = 18 \u00bd voor den hoek <span class=\"math\">CFA</span>, en de zyden <span class=\"math\">CF</span> 760, en <span class=\"math\">AF</span> 632, waar door men vind voor de hoeken <span class=\"math\">FCA</span> 28 = 36, en <span class=\"math\">FAC</span> 35 = 6, ende voort voor <span class=\"math\">FA</span> 363 \u00bd, dat is voor <span class=\"math\">BF</span> 727, 't welk met de voorgaande Proef niet bestaan kan, alwaar <span class=\"math\">BF</span> gevonden is op 673; 't verschil is met deze 5 Roeden.</p>\n\n<p lang=\"?\" n=\"p9\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Huygens van Zuylichem</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.188\">een Vraage aan my gezonden, den 9 April 1659.</p>\n<div class=\"figure\"><img alt=\"[nier005-15-02.gif]\" height=\"237\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/nier005rijk/nier005-15-02.gif\" width=\"186\"/></div>\n<p lang=\"nl\" n=\"p11\" r=\"1.362\">In deze Figuur is <span class=\"math\">ACBD</span> een doorgaande Touw, glydende over de schyven <span class=\"math\">A</span> en <span class=\"math\">B</span>, in 't midden van welke hangt het gewigt <span class=\"math\">C</span>, en regt daar onder hangt het zwaarder gewigt <span class=\"math\">D</span>.\nAls nu <span class=\"math\">CL</span> (dat is van de knoop <span class=\"math\">C</span> tot de regte <span class=\"math\">AB</span>) is 1, en <span class=\"math\">LD</span> 7, <span class=\"math\">CB</span> of <span class=\"math\">AC</span> 4; De Vraag is wat rede de zwaarte <span class=\"math\">D</span> heeft tegen die van <span class=\"math\">C</span>.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.331\">Trekt <span class=\"math\">AK</span> evenwydig met <span class=\"math\">BC</span>, en <span class=\"math\">AI</span> met <span class=\"math\">BD</span>, als ook de hangende <span class=\"math\">IKLCD</span>, zoo is <span class=\"math\">CK</span> dubbeld met <span class=\"math\">D</span>, en <span class=\"math\">DI</span> dubbeld met <span class=\"math\">DL</span>.\nAls nu heeft de linie <span class=\"math\">CK</span> tot <span class=\"math\">AC</span> gelyk het gewigt <span class=\"math\">C</span> tot het gewigt, hangende onder <span class=\"math\">A</span>, dat is alhier als 2 tegen 4.\nVan gelyken heeft de linie <span class=\"math\">DI</span> tot <span class=\"math\">DA</span> gelyk het gewigt <span class=\"math\">D</span> tot het gewigt, hangende onder <span class=\"math\">A</span>, dat is alhier als 14 tegen 8, en het <span class=\"symbol\">\u25a1</span> <span class=\"math\">CL</span> 1 trekt van 't <span class=\"symbol\">\u25a1</span> <span class=\"math\">CA</span> 16, blyft 15 voor 't <span class=\"symbol\">\u25a1</span> van <span class=\"math\">AL</span>, hier toe het <span class=\"symbol\">\u25a1</span> <span class=\"math\">DL</span> 49, komt 64, den wortel is 8 voor <span class=\"math\">AD</span> als voren.\nAlzoo dat het gewigt <span class=\"math\">D</span> tegen 't gewigt hangende onder <span class=\"math\">A</span> is als 14 tegen 8, ofte 7 tegen 4, ende het gewigt <span class=\"math\">C</span> tegen 't gewigt, hangende onder <span class=\"math\">A</span>, als 2 tegen 4:\ndaarom het gewigt <span class=\"math\">D</span> tegen 't gewigt <span class=\"math\">C</span> als 7 tegen 2 voor 't begeerde.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p13\" r=\"1.000\"><span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirk Rembrantsz</span> 1659.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "serenissime",
+            "paris",
+            "bonheur",
+            "rendre",
+            "duc"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-11 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0804"
+            },
+            {
+                "score": "82%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "81%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "79%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "79%",
+                "title": "1660-08-08 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0768"
+            },
+            {
+                "score": "79%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            },
+            {
+                "score": "78%",
+                "title": "1643-07-11 (Rivet de Montdevis, Claude - Huygens, Constantijn)",
+                "id": "huyg001/3310"
+            },
+            {
+                "score": "78%",
+                "title": "1659-02-05 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0581"
+            },
+            {
+                "score": "77%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "77%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0805"
+        ],
+        "senderLoc": "Vaumurier (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Brunetti, Cosimo (-1680)",
+        "pid": "huyg003/0804",
+        "language": "French"
+    },
+    "pid": "huyg003/0804",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a Vaumurier le 11. 9bre 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.458\">Aussytost que ie suis arriu\u00e9 icy i'ay dit a Monseigneur le Duc le bonheur que i'ay eu de uous rendre mes tres humbles respects a Paris, et ie luy ay montr\u00e9 les papiers que uous auez eu la bont\u00e8 de me confier et que ie uous renuoye, auec un fragment de lettre que le Serenissime <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Prince Leopolde</span> m'a fait l'honneur de m'escrire sur uostre suiet par le quel uous ne uoirez pas moin que par celle que Son Altesse Serenissime uous a escrite a uous mesme l'estime toute particuliere qu'il fait de uostre merite. Monseigneur le Duc se porte mieux de sa goutte, c'est pourquoy il pourroit se rendre bientost a Paris; cependant il m'a ordonn\u00e8 de uous salo\u00fcer de sa part, e de uous tesmoigner la ioye qu'il aura de uous y uoir, et principalement si l'occasion se presentoit de uous y rendre quelque seruice. Je tacheray de faire s\u00e7auoir a Monsieur <span class=\"rpername\" title=\"Gast, du (fl. 1659-1660)\">du Gas</span> uostre arriu\u00e9e, et en attendant le bonheur de uous reuoir et seruir a Paris ie demeure a iamais et de cout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.521\">Monsieur\n<br/>Vostre treshumble et tres obeissant seruiteur l'<span class=\"rpername\" title=\"Brunetti, Cosimo (-1680)\">abb\u00e9 Brunetti</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.229\">Estant a Paris i'ay oubli\u00e9 a uous demander si l'on imprime en Hollande la nouuelle relation de la terre Australe et si c'est en fran\u00e7ois ou en autre langue.\nComme aussy si Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> a quelque chose de cela ou de la Chine, et quoy.</p>\n</div>\n"
+}

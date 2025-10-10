@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "gr\u00e2ns",
+            "pareil"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-04-10 (Peyr\u00e8re, Isaac la - Huygens, Christiaan)",
+                "id": "huyg003/1387"
+            },
+            {
+                "score": "71%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "71%",
+                "title": "1665-07-30 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/XLVI"
+            },
+            {
+                "score": "70%",
+                "title": "1669-09-20 (Nonancourt, Franciscus de - Huygens, Christiaan)",
+                "id": "huyg003/1762"
+            },
+            {
+                "score": "69%",
+                "title": "1643-07-11 (Rivet de Montdevis, Claude - Huygens, Constantijn)",
+                "id": "huyg001/3310"
+            },
+            {
+                "score": "69%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg003/0250"
+            },
+            {
+                "score": "69%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Christiaan)",
+                "id": "huyg003/0249"
+            },
+            {
+                "score": "69%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "69%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "69%",
+                "title": "1661-11-16 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0919"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-04-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Peyr\u00e8re, Isaac la (1596-1676)",
+        "pid": "huyg003/1387",
+        "language": "French"
+    },
+    "pid": "huyg003/1387",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">de Paris ce 10 Auril 1665.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.399\">Il y a trois jours que Monsieur le <span class=\"rpername\" title=\"Gramont, Arnaud de (1637-1673)\">Conte de Guiche</span> est parti de Paris pour aler en Holande. Et comme il m'honore de sa bienveuillance, je luy ay randu a son depart les tres humbles resp\u00eats que ie luy deuois. Il me parla de vous auec beaucoup d'estime. Et vous luy ferez, Monsieur vn singulier plaisir de le voir quand il sera ariu\u00e9 a la Haye. Vous serez raui de sa conuersation. Car il a vn fons merueilleux de vertu et de sauoir. Vous n'ignorez pas qu'il est d'vne Maison fertile en gr\u00e2ns Seigneurs, et en gr\u00e2ns Esprits. Et ce progrez de merite qui se trouue dans vne si illustre succession, <span class=\"i\">Vires aquirit eundo.</span> Vous en saurez bien t\u00f4t plus que ie ne vous en dy. Et i'ay creu estre oblig\u00e9 a vous donner cet auis, en me renouuelant dans l'honneur de v\u00f4tre souuenir et de vos bonnes graces. Il y a dix ans reuolus de n\u00f4tre connoissance. Et ce fut en cete saison que ie vous communiquay mes folies dans v\u00f4tre Vranisbourg. Je ne croy pas pouuoir faire vn complimant pareil a celuy cy en pareil jnteruale de t\u00e2ms. Ce seroit trop pour moy que d'y pret\u00e0ndre. <span class=\"i\">Tua Vit\u00e2 dignior aetas.</span> Je vous la souhaite jeune et longue, comme estant &c.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Monsieur &c.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.390\">Votre tres humble et tres obeissant seruiteur &c. <span class=\"rpername\" title=\"Peyr\u00e8re, Isaac la (1596-1676)\">La Peyrere</span>.</p>\n</div>\n</div>\n"
+}

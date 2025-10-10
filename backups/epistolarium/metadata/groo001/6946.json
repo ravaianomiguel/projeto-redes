@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-08 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6946"
+            },
+            {
+                "score": "79%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg003/0250"
+            },
+            {
+                "score": "78%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "77%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Christiaan)",
+                "id": "huyg003/0249"
+            },
+            {
+                "score": "77%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "77%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8667"
+            },
+            {
+                "score": "76%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "76%",
+                "title": "1659-08-06 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0647"
+            },
+            {
+                "score": "76%",
+                "title": "1655-12-30 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0251"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "honneur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Lyon (fr)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/6946",
+        "extra": {},
+        "date": "1644-07-08",
+        "language": "French"
+    },
+    "pid": "groo001/6946",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.454\">Me voicy par la grace de Dieu arriv\u00e9 icy en bonne sant\u00e9, d'o\u00f9 ayant pris un peu de repos ne manqueray pas de m'acheminer vers Paris pour vous y rendre mes devoirs et recevoir l'honneur de vos commandemans. Je suis d'advis de passer \u00e0 Roan et de l\u00e0 par l'eau jusques \u00e0 Orleans, \u00e0 cause de la chaleur excessive, qui fait languir les voyageans. Conserve[z]-moy cependant s'il vous plait l'honneur de vos bonnes graces que je cheris infiniment et me croyez veritablement, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.465\">vostre serviteur tres humble,\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Charles Marin</span> m.p.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.182\">De Lion, ce 28 de Juin style vieux, l'an 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.500\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"upername\">Hugo de Grot</span>, ambassadeur de la reine et couronne de Suede, \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.266\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 15 Iulii.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.023\"><span class=\"i\">En in dorso:</span> 28 Iunii 1644 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-04-03 (Huygens, Christiaan - Call, Jan van)",
+                "id": "huyg003/1372"
+            },
+            {
+                "score": "68%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "68%",
+                "title": "1694-09-14 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0139"
+            },
+            {
+                "score": "68%",
+                "title": "1700-01-02 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0207"
+            },
+            {
+                "score": "67%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "67%",
+                "title": "1701-04-15 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0224"
+            },
+            {
+                "score": "67%",
+                "title": "1700-12-25 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0220"
+            },
+            {
+                "score": "67%",
+                "title": "1697-02-12 (Leeuwenhoek, Antoni van - Velden, Maarten Etienne van)",
+                "id": "leeu027/0181"
+            },
+            {
+                "score": "66%",
+                "title": "1704-11-04 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0252"
+            },
+            {
+                "score": "66%",
+                "title": "1695-05-18 (Leeuwenhoek, Antoni van - Reede van Renswoude, Frederik Adriaan van)",
+                "id": "leeu027/0144"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-04-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Nijmegen (nl)",
+        "recipient": "Call, Jan van (fl. 1665)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1372",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1372",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.001\"><span class=\"rpername\" title=\"Call, Jan van (fl. 1665)\">J. van Call</span>, horologer tot Nimwege.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">3 Avril.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.253\">Bedancken voor sijn geluckwenschinge, dat hij syn inventie om de pendules tegen de beweging der schepen te voorsien mij wil communiceren om te sien waer in van de myne differeert.</p>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-02-01 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5390"
+            },
+            {
+                "score": "79%",
+                "title": "1655-01-17 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5387"
+            },
+            {
+                "score": "79%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "77%",
+                "title": "? (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/x0036"
+            },
+            {
+                "score": "77%",
+                "title": "1661-03-22 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0851"
+            },
+            {
+                "score": "77%",
+                "title": "1663-12-29 (Huygens, Constantijn - Brandt, M.)",
+                "id": "huyg001/6205"
+            },
+            {
+                "score": "77%",
+                "title": "1667-10-20 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6625"
+            },
+            {
+                "score": "77%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "76%",
+                "title": "1676-01-23 (Huygens, Constantijn - Menjot, Antoine)",
+                "id": "huyg003/2083"
+            },
+            {
+                "score": "76%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "76%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "kalthof",
+            "envoye",
+            "main",
+            "faict"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Colvius, Andreas (1594-1671)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Dordrecht (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5390",
+        "extra": {},
+        "date": "1655-02-01",
+        "language": "French"
+    },
+    "pid": "huyg001/5390",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.355\">J'ai tant faict comme un <span class=\"i\">\u1f10\u03c1\u03b3\u03bf\u03b4\u03b9\u03f0\u03ba\u03c4\u03b7\u03c2</span> envers le Sr. <span class=\"rpername\" title=\"Calthoff, Caspar (fl. 1639-1658)\">Kalthof</span> que j'ai obtenu de sa main ce que je vous envoye.\nLe fer du premier ouvrage n'estant assez ductile, il a faict un deuxiesme auquel il a mele de l'acier.\nJ'espere que Mr. vostre fils le trouvera \u00e0 son gr\u00e9, pour le mettre en oeuvre, afin de nous esclairer les yeux.\nJe m'estimeray heureux de voir un jour quelque chose de son esprit et de sa main.\nS'il trouve quelque manquement en cet engin que le Sr. <span class=\"rpername\" title=\"Calthoff, Caspar (fl. 1639-1658)\">Kalthof</span> envoye, je croy qu'il est homme pour le corriger.\nJe vous prie de m'honorer tousjours de vos commandemens .....</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.238\">En grande haste, le 1 de Fevr. 1655.</p>\n</div>\n</div>\n"
+}

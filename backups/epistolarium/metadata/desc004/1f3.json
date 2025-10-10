@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f3"
+            },
+            {
+                "score": "86%",
+                "title": "1646-08-29 (Descartes, Ren\u00e9 - Conte, Antoine le)",
+                "id": "desc004/7547"
+            },
+            {
+                "score": "84%",
+                "title": "1646-07 (Clerselier, Claude - Descartes, Ren\u00e9)",
+                "id": "desc004/7543"
+            },
+            {
+                "score": "79%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fromondus, Libertus)",
+                "id": "desc004/2120"
+            },
+            {
+                "score": "78%",
+                "title": "1646-04-20 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7532"
+            },
+            {
+                "score": "78%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Ciermans, Johannes)",
+                "id": "desc004/2151"
+            },
+            {
+                "score": "77%",
+                "title": "1629-08-20 (Mersenne, Marin - Beeckman, Isaac)",
+                "id": "beec002/0016"
+            },
+            {
+                "score": "75%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "75%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "75%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aqu\u00e2",
+            "qu\u00e0m",
+            "centro"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f3",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-407-f3",
+                "AT476ter"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f3",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.227\">Quantum ad distantiam Planetarum \u00e0 Sole, nihil minus\n<verisimile> mihi videtur, qu\u00e0m id quod scribis; sed quemadmodum varia corpora, quae in vase aqu\u00e2 pleno simul\ncum ips\u00e2 aqu\u00e2 rotarentur, talisque essent materiae, ut paulo\nmagis qu\u00e0m aqua quae maneret in centro, minus autem qu\u00e0m\nilla quae esset in circumferenti\u00e2, impulsum istius rotationis\nin se admitterent; quae plus haberent de isto impulsu magis\n\u00e0 centro removerentur; quae minus, minus: idem etiam de\nPlanetis in materi\u00e2 coelesti quasi natantibus existimo esse\nsentiendum.</p>\n</div>\n"
+}

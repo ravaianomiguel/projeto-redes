@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Dupuy, Pierre (1582-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0840",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Balagny-sur-Th\u00e9rain (fr)]",
+        "extra": {},
+        "date": "1623-06-23",
+        "language": "French"
+    },
+    "pid": "groo001/0840",
+    "keywords": {
+        "words": [
+            "honneur",
+            "faict"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1623-06-23 (Dupuy, Pierre - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0840"
+            },
+            {
+                "title": "1662-07-09 (Huygens, Constantijn - Thou, Jacques Auguste de)",
+                "score": "80%",
+                "id": "huyg001/5861"
+            },
+            {
+                "title": "1662-08-22 (Huygens, Constantijn - Fresne, du)",
+                "score": "80%",
+                "id": "huyg001/5895"
+            },
+            {
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0776"
+            },
+            {
+                "title": "1662-06-02 (Huygens, Constantijn - Sauzin, Jean)",
+                "score": "80%",
+                "id": "huyg001/5828"
+            },
+            {
+                "title": "1661-10-21 (Huygens, Constantijn - Jermyn, Henry)",
+                "score": "80%",
+                "id": "huyg001/5720"
+            },
+            {
+                "title": "1664-11-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "80%",
+                "id": "huyg001/6350"
+            },
+            {
+                "title": "1663-04-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "score": "80%",
+                "id": "huyg001/6074"
+            },
+            {
+                "title": "1644-01-04 (Huygens, Constantijn - Tour d'Auvergne, Marie de la)",
+                "score": "80%",
+                "id": "huyg001/3441"
+            },
+            {
+                "title": "1643-06-22 (Rivet de Montdevis, Claude - Huygens, Constantijn)",
+                "score": "80%",
+                "id": "huyg001/3287"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.619\">Je veu l'honneur qu'il vous plaist me faire d'avoir m\u00e9moire de moi en vos lettres. Je n'en ay pas moins de vous que je ch\u00e9ris et honore. Je me resiouis que vous soiez en un lieu o\u00f9 vous estes le bien venu. Monsieur le President <span class=\"rpername\" title=\"Mesmes, Henri de (-1650)\">de Mesme</span> m'a faict l'honneur de venir c\u00e9ans qui m'a tesmoign\u00e9 le contentement qu'il a de vous faire plaisir, et que vous luy aviez envoi\u00e9 une \u00e9l\u00e9gie, dont il faict grand cas. Obligez moi d'en faire faire une copie par votre homme. Je vous donne advis, que le Roy sera icy Lundy qui est le 26 de ce mois et y pourra estre quelques jours. Vous s\u00e7avez que vous avez affaire en Court que tout retourne icy. Je suis, Monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.252\">Votre tr\u00e8s bon et aff. Serviteur\n<br/><span class=\"rpername\" title=\"Dupuy, Pierre (1582-1651)\">Dupuy</span></p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Paris ce 23. juin 1623.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.847\">Mons. <span class=\"rpername\" title=\"Thou, Fran\u00e7ois Auguste de (1607-1642)\">de Thou</span> vous baise les mains.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.652\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.031\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 23 Iunii 1623 <span class=\"upername\">Du Puy</span>.</p>\n</div>\n"
+}

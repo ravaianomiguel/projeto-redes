@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "fabri",
+            "chang\u00e9",
+            "pere",
+            "place",
+            "dire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-03 (Gottignies, Gilles-Fran\u00e7ois de - Bertet, Jean)",
+                "id": "huyg003/1382"
+            },
+            {
+                "score": "79%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "78%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            },
+            {
+                "score": "78%",
+                "title": "1675-05-24 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2032"
+            },
+            {
+                "score": "77%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "77%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "77%",
+                "title": "1661-02-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0836"
+            },
+            {
+                "score": "77%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            },
+            {
+                "score": "77%",
+                "title": "1661-06-24 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0868"
+            },
+            {
+                "score": "76%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-03",
+        "extraFields": [],
+        "appendixOf": "huyg003/1376",
+        "appendices": [],
+        "senderLoc": "Roma (it)",
+        "recipientLoc": "?",
+        "recipient": "Bertet, Jean (1622-1681)",
+        "sender": "Gottignies, Gilles-Fran\u00e7ois de (1630-1689)",
+        "pid": "huyg003/1382",
+        "language": "French"
+    },
+    "pid": "huyg003/1382",
+    "text": "\n<div class=\"letter\">\n<div class=\"comment\">\n<p lang=\"fr\" n=\"p1\" r=\"1.370\">Extrait d'une Lettre escrite de Rome.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.519\">Le Pere <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gotignes</span> n'est pas de l'aduis du Reuerend Pere <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabri</span> sur lestoile 3<span class=\"sup\">e</span> boreale de la Ceinture d'Andromede, laquelle il dit se voir auec les lunettes de 4 pouces au mesme lieu ou elle estoit mais plus obscure, et que pour les autres deux dont l'vne a chang\u00e9 de place au dire du Pere <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabri</span>, et l'autre est nouuelle, il dit que ce sont deux Estoiles, auparauant obscures, qui sont a present plus lumineuses, et commencent a paroistre, trouuant en cela moindre inconuenient que de dire qu'elles sont nouuelles, ou ont chang\u00e9 de place chose inouie depuis le commencement du monde.</p>\n</div>\n"
+}

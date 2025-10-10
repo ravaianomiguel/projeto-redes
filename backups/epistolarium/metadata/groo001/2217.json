@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2217",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "extra": {},
+        "date": "1635-08-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/2217",
+    "keywords": {
+        "words": [
+            "amicos"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-08-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "100%",
+                "id": "groo001/2217"
+            },
+            {
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "85%",
+                "id": "groo001/2201"
+            },
+            {
+                "title": "1637-07-03 (Groot, Hugo de - Witten, Johan)",
+                "score": "85%",
+                "id": "groo001/3148"
+            },
+            {
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "85%",
+                "id": "groo001/2435"
+            },
+            {
+                "title": "1635-12-07 (Groot, Hugo de - Groot, Willem de)",
+                "score": "85%",
+                "id": "groo001/2381"
+            },
+            {
+                "title": "1634-09-07 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/1951"
+            },
+            {
+                "title": "1622-07-15 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "84%",
+                "id": "groo001/0772"
+            },
+            {
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "84%",
+                "id": "groo001/2274"
+            },
+            {
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "84%",
+                "id": "groo001/0686"
+            },
+            {
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "84%",
+                "id": "groo001/1839"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.021\">Vir praestantissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.149\"><span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaeus Galilaei</span>, de quo scripseram aliquoties, fessus senio constituit manere in quibus est locis, et potius quae ibi sunt incommoda perpeti quam malae aetati migrandi onus et novas parandi amicitias imponere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.407\">Interim in literis ad amicos perstat asseverare repertam sibi rationem certam designandi situm, quem locus quisque habet ad segmenta aequatoris, quod longitudinem vocant. Id cum norit ab omnibus quidem, maxime vero a Batavis navigatu caeteras gentes superantibus pridem optari, quin et honores propositos indicaturo, consilium cepit ipsis hoc repertum suum aperiendi, quod eum per amicos facturum brevi credo. Accepi laudes ......</p>\n<p lang=\"?\" n=\"p4\" r=\"1.021\">Vale ...... Salutant te V.A. <span class=\"rpername\" title=\"Bignon, J\u00e9r\u00f4me (1589-1656)\">Bignonius</span> et <span class=\"rpername\" title=\"Cordes, Jean de (1570-1642)\">Cordesius</span>.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.131\">Tuus ut semper\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 2 Augusti 1635.</p>\n</div>\n</div>\n"
+}

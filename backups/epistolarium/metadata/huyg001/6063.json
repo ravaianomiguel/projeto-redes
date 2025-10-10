@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "kasteel",
+            "zit",
+            "pachters",
+            "papieren"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-04-11 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6063"
+            },
+            {
+                "score": "56%",
+                "title": "1665-02-03 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6403"
+            },
+            {
+                "score": "54%",
+                "title": "1663-05-10 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6084"
+            },
+            {
+                "score": "53%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            },
+            {
+                "score": "52%",
+                "title": "1664-12-24 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6375"
+            },
+            {
+                "score": "51%",
+                "title": "1642-07-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5785"
+            },
+            {
+                "score": "51%",
+                "title": "1642-09-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5886"
+            },
+            {
+                "score": "51%",
+                "title": "1645-01-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7267"
+            },
+            {
+                "score": "51%",
+                "title": "1664-01-08 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6208"
+            },
+            {
+                "score": "51%",
+                "title": "1641-02-09 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5054"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-04-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Langes de Montmirail, Fr\u00e9d\u00e9ric de (1630-1697)",
+        "pid": "huyg001/6063",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6063",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.194\">Een ambtenaar der pachters is gevangen genomen en zit op het kasteel, hoewel de pachters zich wilden houden aan de clausule in het voordeel van <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span>, en in weerwil van het bevel van den Koning. Er moeten m.i. maatregelen worden genomen tegen de burgemeesters en de anderen, die het kasteel overal bij inhalen. Niet de particuliere papieren van den heer <span class=\"upername\">de Maucoil</span> zijn in beslag genomen, maar papieren uit het archief van Z.H., naar het heet. Ook hier zit het kasteel weer achter.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orenge, ce 11 d'Avril 1663.</p>\n</div>\n</div>\n"
+}

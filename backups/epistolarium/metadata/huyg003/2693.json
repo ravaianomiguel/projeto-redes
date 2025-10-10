@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "espace",
+            "bernouilly",
+            "catenaria",
+            "courbe",
+            "reduction",
+            "theoremes",
+            "egal",
+            "gravit\u00e8",
+            "ebf",
+            "trouv\u00e8",
+            "dimension",
+            "rectangle",
+            "cherch\u00e8",
+            "aurois",
+            "meditation",
+            "decrit",
+            "bernoully",
+            "fig",
+            "examinant",
+            "speculation"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-09-01 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2693"
+            },
+            {
+                "score": "88%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "88%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "87%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "87%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "87%",
+                "title": "1692-02-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2732"
+            },
+            {
+                "score": "87%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "86%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            },
+            {
+                "score": "86%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "86%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-09-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2694"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2693",
+        "language": "French"
+    },
+    "pid": "huyg003/2693",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.453\"> S'il l'a fait expres de ne marquer pas la raison de \u05d0 \u00e0 \u05d1, ni que A\u0398 est la soustangente de la Logarithmique? J'ay bien reconnu, en conferant vostre construction avec celle de Mr. <span class=\"upername\">Jo. Bernouilly</span>, que cela doit \u00eatre ainsi, mais comment avez vous cru que sans cela j'eusse pu le scavoir? ou vos autres lecteurs?\n<br/>Qu'il a merveilleusement reussi et aussi <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Jo. Bernouilly</span>!\n<br/>Ce que j'ay cherch\u00e9, c'estoit principalement de voir de quelle nature estoit la courbe propos\u00e9e, et si elle se pouvoit construire geometriquement ou s'il estoit besoin de supposer quelque quadrature d'une autre courbe. Ce qui s'est trouv\u00e8 ainsi. Dans cette recherche j'ay remarqu\u00e8 quelques unes des proprietez de cette Catenaire, qui se sont <span class=\"corr\">offertes</span>. Les autres que vous ou Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilli</span> avez decouvertes, je ne les ay point cherch\u00e9es, comme la dimension de l'espace entre la courbe et sa base, les centres de gr. de cet espace et celuy de la courbe, parce que je [les] croiois incomparablement plus difficiles a trouver qu'elles ne sont. Je n'ay point esper\u00e8 aussi que la quadrature de la courbe <span class=\"i\">xxyy</span>=<span class=\"i\">a</span><span class=\"sup\">4</span>-<span class=\"i\">aayy</span> dont j'ay dit que la construction de la chainette depend, estoit reduisible \u00e0 la quadrature de l'hyperbole, a la quelle vous et Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilly</span> avez reduit vostre construction, ce qui me paroit le plus beau de tout ce que vous avez tous deux decouvert.\n<br/>Il est a souhaiter ce que vous dites que Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilly</span> en fasse voir le rapport je voudrois aussi qu'il adjoutast les demonstrations, ou manieres de trouver.\n<br/>Bernoulii theorema 1, 3, 5, 6, 7, 8, 9, 10, 11 ex meis facile deducuntur et pleraque velut\ncorrolaria, quartum non inveni, sed quomodo inventum sit non difficulter perspexi. Illud vero ne quidem quaesiveram. Duodecimum ex eodem sundamento haberi poterat, cujus etiam constructio brevior Bernouliana erit, si tantum AL ponatur aequalis GK, sic enim fit L centr. gr. curvae EBF; quod se non puto ignorasse. Estque inventio centri gr. spatij CA (C) in tua figura. <span class=\"corr\">affinis</span> admodum isti. Spatii BAOE dimensionem non habet <span class=\"upername\">Bernoulius</span> ex qua etiam dimensio spatij MPO deducitur.\n<br/>Il n'a rien non plus de la surface du conoide.\n<br/>Je ne trouve aucune erreur ni dans vos inventions ni dans les sienes. apres les avoir toutes examin\u00e9es.\n<br/>Car horsmis la reduction de la construction a la quadrature de l'hyperbole, ou au Logarithmes, je vois les fondements de tout ce que vous et Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoully</span> avez de plus que moy; mais cette reduction, que j'estime fort, je ne vois pas jusqu'icy comment vous y estes parvenus, et vous me ferez plaisir de me l'apprendre. Quand je considere que vous avez tous deux rencontr\u00e8 cette reduction, je dis qu'il faut que ce soit ou quelque stupidit\u00e8 qui m'empesche de la voir, ou de ce que je suis beaucoup moins vers\u00e8 que vous et luy en ce qui regarde les quadratures, et comment les unes dependent des autres; ce qui est certain; ou de ce qu'on n'y peut arriver que par vostre nouveau calcul <span class=\"corr\">duquel</span> dans tout le reste je ne vois pas encore la necessit\u00e8; mais je veux croire qu'il sert a faire remarquer plus facilement les diverses proprietez des lignes qu'on examine, parce que je vois que Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoully</span> aussi bien que vous Mr. a deconvert des choses touchant cette chainette, que je ne me suis pas proposees \u00e0 chercher, parce que je les croiois trop eloign\u00e9es; mais a vous et luy il semble qu'elles se soient offertes.\n<br/>J'ay souvent consider\u00e8 que les lignes courbes que la nature presente souvent a nostre vue, et qu'elle decrit, pour ainsi dire, elle <span class=\"corr\">mesme</span>, renferment toutes des proprietez <span class=\"corr\">fort</span> remarquables. Telles sont le cercle que l'on rencontre partout. La parabole, que decrivent les jets d'eau. L'ellipse et l'hyperbole, que l'ombre du bout du stile parcourt et qu'on rencontre aussi ailleurs. La cycloide qu'un clou qui est dans la circonference d'une roue decrit. Et enfin nostre chainette qu'on a remarqu\u00e9e par tant de si\u00e8cles sans l'examiner. De telles lignes meritent \u00e0 mon avis qu'on se les propose pour exercice, mais non pas celles qu'on forge de nouveau seulement pour y emploier le calcul geometrique. C'est pourquoy je ne voudrais pas m'amuser \u00e0 poursuivre ces differentes natures de chaine que Mr. <span class=\"upername\">Jo. Bernouilly</span> propose, comme devant achever et pousser plus avant cette speculation.\n<br/>Pour ce qui est de la courbure du ressort dont Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">J. Bernoully</span> fait mention elle merite d'estre recherch\u00e9e, puis que c'est encore une des lignes que la Nature decrit. Mais malaisement trouvera 't on icy des principes aussi seurs, que ceux qui servent a la speculation de la chaine. Il parle en suite de la courbe que produit une voile tendue par le vent, comme estant d'une meditation tres sublime. Et il ajoute qu'une partie de la voile qui a sa soustendante perpend.re a la direction du vent doit se plier en arc de cercle, ce qui me paroit si faux que je veux plutost croire que je n'entens pas bien sa proposition que de luy imputer une erreur si grossiere.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">1 Septembre 1691.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.538\">Peu de jours apres que jeus receu vostre lettre du 24 Jul. l'on m'apporta les Acta de Leipzich de May et Juin, o\u00f9 je vis avec bien du plaisir outre vos inventions touchant la <span class=\"i\">Catenaria</span>, les quelles vous veniez de me communiquer, celles de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Jo. Bernouilly</span>. Je vous admiray tous deux, et vous, Monsieur, surtout, d'avoir si bien reussi \u00e0 decouvrir les proprietez de cette courbe, et ayant examin\u00e8 vos constructions et vos Theoremes, je trouvay que tout quadroit ensemble, comme aussi avec ce que j'ay donn\u00e8, en ce que nous avons de commun et qu'il n'y avoit aucune erreur. Je consideray ensuite pourquoy plusieurs de vos decouvertes m'estoient echapp\u00e9es, et je jugeay que ce devoit estre un effet de vostre nouvelle fa\u00e7on de calculer, qui vous offre, \u00e0 ce qu'il semble, des veritez, que vous n'avez pas mesme cherch\u00e9es, car je me souviens que dans une de vos lettres precedentes, vous m'aviez dit, en parlant de ce que vous aviez trouv\u00e8 touchant la <span class=\"i\">Catenaria</span>, que le calcul vous offroit cela comme de soy mesme, ce qui certainement est fort beau. Pour moy je puis dire que j'ay trouv\u00e8 tout ce que j'ay cherch\u00e8 et plus, mais je n'ay point cherch\u00e8 ni vostre dimension de l'espace,\nni les deux centres de gravit\u00e8, n'ayant pas esper\u00e8 qu'ils fussent trouvables. Ainsi ils me sont echappez, quoyque j'en aye est\u00e8 fort pres. Car j'ay assez reconnu, en examinant vos theoremes l\u00e0 dessus, par quelle voie j'y aurois pu parvenir et que ces theoremes ont une mesme origine. J'ay aussi remarqu\u00e8 en passant que Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilly</span>, pour avoir le\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill35.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill35.gif\"/></div>\ncentre de gravit\u00e8 L de la courbe EBF, au lieu qu'il prend BL egale \u00e0 IK, n'avoit qu'\u00e0 prendre AL egale \u00e0 GK, et qu'ainsi le rectangle de GA, AL est tousjours egal \u00e0 l'espace hyperbolique BGA. Par o\u00f9 il auroit encore facilement trouv\u00e8 le centre de gravit\u00e8 de l'espace EBF, ou, qui vaut autant, de vostre espace AONC.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.447\">Ses propositions 1, 3, 5, 6, 7, 8, 9, 10, 11 sont en partie les mesmes et en partie ais\u00e9es \u00e0 deduire des choses que j'avois trouv\u00e9es, en estant comme des corollaires, quoy qu'il y en ait de fort jolies, dont peut-estre je ne me serois jamais avis\u00e8. Pour ce qui est de la surface du Conoide, je vois qu'il n'en dit rien, ni vous, Monsieur, touchant la courbe dont la <span class=\"i\">Catenaria</span> s'engendre par evolution, apparemment parce que vous n'y avez pas song\u00e8. Apres ma dimension\nde l'espace BMOE, et la vostre de l'espace BEA dans la 2<span class=\"sup\">e</span> fig. de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoully</span> l'on peut aussi trouver celle de l'espace MOR, que la courbe MO retranche du rectangle MPOR, lequel espace devient egal au rectangle FC, lorsque BA est egal \u00e0 RM ou BC, mais qu'a-t-on \u00e0 faire, direz vous, de chercher si avant!</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.454\">J'avois fait tout cet examen, et les remarques dont je viens de parler sans beaucoup de peine, et d\u00e8s les premiers jours, mais je n'ay pu trouver la Reduction de la construction de la Courbe \u00e0 la quadrature de l'Hyperbole, et c'est ce qui m'a fait differer de vous faire response. Car cette reduction me paroissant fort belle, parce qu'elle donne la maniere de trouver avec facilit\u00e8 des points dans la courbe, j'aurois est\u00e8 bien aise d'en decouvrir auparavant la methode par ma propre meditation, qui, \u00e0 dire vray, a est\u00e8 interrompue par plusieurs affaires et distractions de\ntoute sorte. Ensin je n'y vois point de jour encore, et puisque Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> aussi bien que vous, a reussi en ce point, j'en conclus qu'il faut que vostre nouveau calcul vous ait conduit tous deux, ou bien une plus grande connaissance que vous vous estes acquise, l'un et l'autre, en ce qui est des quadratures et leurs relations et dependances mutuelles. J'ay recherch\u00e8 la dessus ce que je me souvenois d'avoir vu dans les oeuvres posthumes de Mr. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span>, mais ce Trait\u00e9 est imprim\u00e8 avec tant de fautes, et de plus si obscur, et avec des demonstrations suspectes d'erreur, que je n'en ay pas scu profiter. Vous me ferez donc tres grand plaisir, Monsieur, si vous me voulez donner quelque lumiere en cecy, ce que peut-estre vous pouvez en fort peu de paroles. J'avois reduit cette construction, comme vous scavez, \u00e0 la dimension de la Courbe <span class=\"i\">xxyy</span>=-<span class=\"i\">aayy</span>+<span class=\"i\">a</span><span class=\"sup\">4</span> et je vois maintenant quel espace hyperbolique est\negal \u00e0 un espace de cette courbe, mais je ne scay pas comment j'aurois pu trouver cela; et il se peut que vostre Reduction est fond\u00e9e sur autre chose, ce que je seray bien aise d'apprendre. Si Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoully</span> en examinant le raport entre nos inventions (ainsi que vous le souhaitez) vouloit en mesme temps expliquer les fondemens de ses decouvertes, il ne seroit pas besoin que vous prissiez la peine de m'instruire, et il m'aideroit par l\u00e0 a entendre vostre <span class=\"i\">calculus differentialis</span>, dont je commence avoir grande envie; mais peut-estre il nous fera attendre encore longtemps.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.486\">Je ne voudrois jamais m'amuser \u00e0 ces differentes natures de chaines, que Mr. <span class=\"upername\">Jo. Bernouilly</span> propose comme devant achever ou pousser plus avant cette\nspeculation. Il y a de certaines lignes courbes que la nature presente souvent \u00e0 nostre vue, et qu'elle decrit pour ainsi dire elle mesme, lesquelles j'estime dignes de consideration, et qui d'ordinaire renferment plusieurs proprietez remarquables, comme l'on voit au Cercle, aux Sections coniques, \u00e0 la Cycloide, aux premieres Paraboloides et \u00e0 cette <span class=\"i\">Catenaria</span>. Mais d'en forger de nouvelles, seulement pour y exercer sa geometrie, sans y prevoir d'autre utilit\u00e8, il me semble que c'est <span class=\"i\">difficiles agitare nugas</span>, et j'ay la mesme opinion de tous les problemes touchant les nombres. <span class=\"i\">Calculis ludimus</span>, <span class=\"i\">in supervacuis subtilitas teritur</span>, dit quelque part <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Seneque</span> en parlant de certaines disputes frivoles des philosophes Grecs.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.382\">Pour ce qui est de la courbure du Ressort, dont l'autre Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernouilly</span> fait mention, elle peut meriter quelque attention estant encore une de ces lignes que la nature decrit quoyque je doute fort si on trouvera des Principes aussi surs que ceux qui servent \u00e0 la speculation de la Chainette. Il parle outre cela de la courbe que produit une voile tendue par le vent, comme estant d'une meditation tres sublime. En quoy je veux croire que je n'entens pas ce qu'il veut dire, parce que cette courbure en arc de cercle, qu'il donne \u00e0 une partie de la voile, me paroist trop absurde (en l'interpretant simplement) pour qu'il se puisse estre tromp\u00e8 si grossierement.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.425\">Voicy a peu pres la fig. 2<span class=\"sup\">e</span> de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilly</span> \u00e0 laquelle se rapportent les 2 remarques precedentes. Vous avez fort bien fait de m'advertir dans vostre\nlettre que BC, ou bien AO dans vostre <span class=\"corr\">figure</span> doit estre la soutangente de la Logarithmique, car j'aurois eu de la peine \u00e0 le deviner, et il me semble que vous en deviez informer vos lecteurs dans les Acta. Dans cette construction par la Logarithmique, qui est fort ing\u00e9nieuse, la propriet\u00e8 de la soutangente, que j'ay remarqu\u00e9e pag. 179 de mon Trait\u00e8 de la Lumiere, est venue fort \u00e0 propos, car il a falu la supposer pour y parvenir si je ne me trompe.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.520\">J'espere que vous aurez trouv\u00e8 du temps pour achever ce que vous m'avez promis touchant les tangentes, et je l'attens avec impatience; mais je ne souhaite pas moins d'apprendre la Reduction dont je vous ay parl\u00e8, et dont je vous auray l'obligation toute entiere. Je suis avec infiniment d'estime etc.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.549\">P.S. Je ne scay pas pourquoy ces Mrs. de Leipsich m'ont donn\u00e8 cette fois le titre de Dynasta in Zulichem au lieu de Zeelhem, qu'ils ont mis cy devant et qui estoit comme il faut.\nOn pourroit croire qu'ils parlent de deux <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiani Hugenii</span>; vous pouvez par occasion, Monsieur, les detromper.</p>\n</div>\n"
+}

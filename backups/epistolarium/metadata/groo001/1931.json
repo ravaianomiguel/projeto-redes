@@ -1,0 +1,80 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Cordes, Jean de (1570-1642)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1931",
+        "senderLoc": "Frankfurt am Main (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1634-06-26",
+        "language": "Latin"
+    },
+    "pid": "groo001/1931",
+    "keywords": {
+        "words": [
+            "mense",
+            "demum",
+            "videre",
+            "accepi",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "score": "100%",
+                "id": "groo001/1931"
+            },
+            {
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "89%",
+                "id": "groo001/1932"
+            },
+            {
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "89%",
+                "id": "groo001/0686"
+            },
+            {
+                "title": "1637-04-08 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "score": "89%",
+                "id": "groo001/3016"
+            },
+            {
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/2025"
+            },
+            {
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "89%",
+                "id": "groo001/0661"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "89%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "89%",
+                "id": "groo001/6375"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "89%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "89%",
+                "id": "groo001/2701"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.217\">Epistolam meam, vir optime, quam mense Octobri scripseram, et recte ad te pervenisse et tibi sine taedio, cum longa plus satis esset, lectam ex literis tuis Aprili mense ad me datis, sed quas fine demum Iunii ab uxore Hamburgo huc Francofurtum missas accepi, laetus intelligo.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.142\">Ego sicut diligentiam tuam in disquirendis ecclesiae ritibus magni facio, ita plerosque illos ritus, de quibus agitur, non per omnes Ecclesias ab intio pari modo receptos videre satis mihi videor.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.254\">Hic extra mercatus tempora non credas, quanta sit librorum praesertim variorum inopia. Sed cum ante mercatum me arbitrer non abiturum, vult enim regni Suecici cancellarius opera mea ad res non leves uti; id tempus ubi venerit, labori non parcam, ut videre possim Dubia Euangelica <span class=\"rpername\" title=\"Spanheim, Friedrich (1600-1649)\">Spanhemii</span>, nam <span class=\"upername\">Usserii</span> librum jam vidi.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.172\"><span class=\"upername\">Clementis</span> ad Corinthios Epistolas nunc demum accepi. Volo eas legere saepius et aliorum quorundam lectionem adjungere; quo rectius judicem tandemque V.A.D. <span class=\"rpername\" title=\"Bignon, J\u00e9r\u00f4me (1589-1656)\">Bignonio</span>, cui pridem de hac re debitor sum, aliquid respondeam.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.099\">Vale, vir praestantissime, cum Thuanis, Puteanis amicisque aliis.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p6\" r=\"1.300\">Francofurti, 26 Iunii, 1634.</p>\n</div>\n</div>\n"
+}

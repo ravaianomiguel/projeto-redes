@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "tuyau",
+            "plaque",
+            "remuer",
+            "service",
+            "animaux",
+            "lumiere",
+            "ambassadeurs",
+            "temps",
+            "maniere",
+            "escrire",
+            "verre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-12-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2151"
+            },
+            {
+                "score": "86%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "86%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "85%",
+                "title": "1678-08-11 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2133"
+            },
+            {
+                "score": "85%",
+                "title": "1661-12-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0940"
+            },
+            {
+                "score": "85%",
+                "title": "1663-02-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1097"
+            },
+            {
+                "score": "85%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "85%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "85%",
+                "title": "1683-08-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2313"
+            },
+            {
+                "score": "84%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-12-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2151",
+        "language": "French"
+    },
+    "pid": "huyg003/2151",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 9 Dec. 1678.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.442\">Je vous prie de me mander s'il vous souvient qu'un certain M. <span class=\"upername\">Bardon</span>, du temps que les Francois estoient \u00e0 Bommel, nous a rendu service \u00e0 conserver la maison de Zulichem. Il vous a desia escrit une lettre et voicy une seconde par la quelle il vous sollicite en vertu de ce pretendu service d'escrire en sa faveur \u00e0 nos Ambassadeurs, ce que je ne crois pas que vous ferez. mais je voudrois seulement s\u00e7avoir s'il a merit\u00e8 que je parle pour luy, car il me persecute beaucoup et les Ambassadeurs aussi, aux quels il offre son service gratuitement, mais il espere d'y trouver fort son compte avec le temps.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.299\">Pour ce qui est de vos considerations et difficultez sur le microscope de la derniere maniere, j'ay a vous dire premierement que les petits trous excluent la lumiere de mesme que les grands plus esloignez, pourveu qu'ils soyent avec des embrasures en dedans, afin que leur bord ne reluise nullement, et pourvu qu'ils repondent directement a la lentille. La raison le veut et l'experience le confirme, et par ce moyen la machine devient moins embarass\u00e9e, n'ayant pas besoin de\ntuyau. Secondement si le tuyau incommode en empeschant de remuer la plaque mobile, on peut y remedier en le faisant moins gros, ou bien en l'ostant tout a fait, et pla\u00e7ant seulement le verre convexe sur un petit pied tenant a la branche du chandelier dans sa distance requise, car le soir on n'a que faire de tuyau pour exclure la lumiere.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.377\">J'ay au reste fort bien compris vostre maniere d'appliquer le verre porte-objectif, mais il y reste tousjours cet inconvenient qu'il faut porter les doigts entre le tuyau et la plaque pour remuer l'object. Vous ne me dites rien de toutes ces sortes d'animaux, et si vous n'en avez pas fait naistre. Il faut mettre le poivre entier dans l'eau et beaucoup, alors on a bientost des animaux mais ce n'est qu'avec bien du temps que ces grands y vienent. Scachons ce qu'en dira <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhoek</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.468\">Je suis tres fasch\u00e8 de la perte du bon M. <span class=\"upername\">Schuyl</span> que mon pere m'escrit estre presque certaine. J'avois creu luy escrire, mais l'on ne m'en a pas laiss\u00e8 le temps.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.662\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span> etc.</p>\n</div>\n"
+}

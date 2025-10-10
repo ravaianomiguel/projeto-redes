@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4461"
+            },
+            {
+                "score": "89%",
+                "title": "1640-09-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4815"
+            },
+            {
+                "score": "88%",
+                "title": "1639-10-15 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4339"
+            },
+            {
+                "score": "88%",
+                "title": "1645-04-01 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7395"
+            },
+            {
+                "score": "88%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "88%",
+                "title": "1644-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6813"
+            },
+            {
+                "score": "88%",
+                "title": "1644-10-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7074"
+            },
+            {
+                "score": "88%",
+                "title": "1639-09-03 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4281"
+            },
+            {
+                "score": "87%",
+                "title": "1639-08-13 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4252"
+            },
+            {
+                "score": "87%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "unde"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/4461",
+        "extra": {},
+        "date": "1640-01-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/4461",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.166\">Res exercituum nostrorum bene procedere laetus intelligo optoque eis ac rei Suediae Excellentiaeque vestrae felicem annum, quem inchoamus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.188\"><span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalchium</span> Amstelodami fuisse didici, sed dicebatur ab Excellentissimis regni rectoribus in gratiam receptus redire unde venerat. Ejus quid sit Excellentia vestra novit optime. Caeterum sapienter facient iidem domini rectores, si, quod facturos confido, curam gerant, ut legatis pecuniae, unde sumtus tanti sustinendi sunt, suis solvantur temporibus, ut eo melius externas, quae saepe offeruntur, liberalitates aspernari possint.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p4\" r=\"1.133\">Ego semper ero</p>\n<p lang=\"la\" n=\"p5\" r=\"1.115\">Excellentiae vestrae admancipatissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 7 Ianuarii 1640.</p>\n</div>\n</div>\n"
+}

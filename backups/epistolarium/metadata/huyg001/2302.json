@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-17 (Woltzogen, J. - Huygens, Constantijn)",
+                "id": "huyg001/2302"
+            },
+            {
+                "score": "60%",
+                "title": "1635-05-21 (Sluysken, Johan - Huygens, Constantijn)",
+                "id": "huyg001/1126"
+            },
+            {
+                "score": "45%",
+                "title": "1646-08-05 (Huygens, Constantijn - Vautier, Fran\u00e7ois)",
+                "id": "huyg001/4423"
+            },
+            {
+                "score": "43%",
+                "title": "1634-03-15 (Vossius, Gerardus Johannes - Huygens, Constantijn)",
+                "id": "huyg001/0885"
+            },
+            {
+                "score": "42%",
+                "title": "1656-01-13 (Huygens, Constantijn - Gobert, Thomas)",
+                "id": "huyg001/5448"
+            },
+            {
+                "score": "42%",
+                "title": "1675-05/1675-06 (Swammerdam, Jan - Wingendorp, Herman)",
+                "id": "swam001/0069"
+            },
+            {
+                "score": "41%",
+                "title": "1661-02-17 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5685"
+            },
+            {
+                "score": "41%",
+                "title": "1674-12-18 (Swammerdam, Jan - Genet, Hille)",
+                "id": "swam001/0064"
+            },
+            {
+                "score": "37%",
+                "title": "1636-03-28 (Specx, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/1367"
+            },
+            {
+                "score": "37%",
+                "title": "1655-10-28 (Huygens, Constantijn - Conrart, Valentin)",
+                "id": "huyg001/5435"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Woltzogen, J. (fl. 1640)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2302",
+        "extra": {},
+        "date": "1640-01-17",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2302",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.223\">Ik ben u ten zeerste dankbaar voor uw medelijden en voor uwe hulp in mijn ongeluk.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">d'Amsterd., ce 17 de Janvier 1640.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,88 @@
+{
+    "meta": {
+        "sender": "Oxenstierna, Axel (1583-1654)",
+        "recipient": "Louis XIII, king of France (1601-1643)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/9999-02",
+        "senderLoc": "Mainz (de)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1635-01-06",
+        "language": "Latin"
+    },
+    "pid": "groo001/9999-02",
+    "keywords": {
+        "words": [
+            "mai",
+            "maiestatis",
+            "sueciae",
+            "regiae",
+            "clementissimae",
+            "maiestati",
+            "reginae",
+            "amico",
+            "habeat",
+            "regni",
+            "suae",
+            "animo",
+            "nomine"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-01-06 (Oxenstierna, Axel - Louis XIII, king of France)",
+                "score": "100%",
+                "id": "groo001/9999-02"
+            },
+            {
+                "title": "1635-01-06 (Oxenstierna, Axel - Richelieu)",
+                "score": "93%",
+                "id": "groo001/1964A-02"
+            },
+            {
+                "title": "1635-01-06 (Oxenstierna, Axel - S\u00e9guier, Pierre)",
+                "score": "92%",
+                "id": "groo001/9999-03"
+            },
+            {
+                "title": "1635-01-06 (Oxenstierna, Axel - Orl\u00e9ans, Gaston van)",
+                "score": "90%",
+                "id": "groo001/1964A-03"
+            },
+            {
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "score": "90%",
+                "id": "groo001/6838"
+            },
+            {
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "score": "90%",
+                "id": "groo001/2010"
+            },
+            {
+                "title": "1638-05-16 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "score": "90%",
+                "id": "groo001/3579"
+            },
+            {
+                "title": "1644-03-05 (? - Duncan de Cerisantes, Marc)",
+                "score": "89%",
+                "id": "groo001/6715-04"
+            },
+            {
+                "title": "1640-03-03 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "score": "89%",
+                "id": "groo001/4539"
+            },
+            {
+                "title": "1644-02-06 (Duncan de Cerisantes, Marc - ?)",
+                "score": "89%",
+                "id": "groo001/6696-04"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.035\">Serenissime ac Potentissime Rex,</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.061\">Domine clementissime,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.088\">Quo magis constet de amico gratoque animo clementissimae Reginae meae rectorumque regni Sueciae pro hactenus praestito amico affectu ac benevolentia ac meo quoque pro Maiestatis Vestrae in me favente benignitate atque magis ac magis occasio detur eidem Vestrae Maiestati perstandi in tam amica ac benigna voluntate, e re existimavi legatum Suae Regiae Maiestatis Reginae meae regnique nomine ea potestate mihi concessa mittere magnificum et nobilem Dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span> dictae Suae Regiae Mai. consiliarium, quem multas ob causas acceptum fore Regiae Mai. Vestrae confido, rogoque, ut ei tanquam mihi aut ipsis regni Suedici rectoribus fidem habeat Vestra Maiestas amicoque in Reginam regnumque Sueciae animo, in me benevolente, audiat ea, quae nomine nostro dicturus sit et quae pro horum temporum ratione ostendenda habeat Vestrae Maiestati.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.097\">Illud spondere possum clementissimae meae Reginae rectoribusque regnoque Sueciae nunquam defore gratum mihique addictum et obsequentem in Majestatem Vestram animum neque passuros ullas abire occasiones, quibus id demonstrari possit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.269\">Quas exspectans Deum precabor, Rex Potentissime, ut paterna cura tueatur vitam, incolumitatem ac solium Vestrae Maiestatis, quippe qui sim haberique semper cupiam.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.081\">S.<span class=\"sup\">ae</span> Regiae Majestatis Vestrae</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.021\">Dabam Moguntiaci,\n<br/>die XXVII Decembris\n<br/>Anno MDCXXXIV.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.260\">Humillimus et obsequentissimus servitor\n<br/><span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelius Oxenstierna</span> m.p.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p9\" r=\"1.068\"><span class=\"i\">Adres:</span> Serenissimo ac Potentissimo Principi et Domino Domino <span class=\"rpername\" title=\"Louis XIII, king of France (1601-1643)\">Ludovico XIII</span>, Franciae et Navarrae Regi Christianissimo Domino Clementissimo.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.359\"><span class=\"i\">In dorso van de copie met de hand van <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 27 dec. 1634 Literae ad Regem Cancellarii.</p>\n</div>\n"
+}

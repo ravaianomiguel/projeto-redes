@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Voisin, Joseph de (1610-1685)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2495",
+        "senderLoc": "Bordeaux (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1636-03-01",
+        "language": "Latin"
+    },
+    "pid": "groo001/2495",
+    "keywords": {
+        "words": [
+            "libri"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-03-01 (Voisin, Joseph de - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/2495"
+            },
+            {
+                "title": "1620-04-12 (Groot, Hugo de - Groot, Willem de)",
+                "score": "86%",
+                "id": "groo001/0600"
+            },
+            {
+                "title": "1623-11-07 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "84%",
+                "id": "groo001/0858"
+            },
+            {
+                "title": "1634-07-17 (Groot, Hugo de - Bignon, J\u00e9r\u00f4me)",
+                "score": "83%",
+                "id": "groo001/1938"
+            },
+            {
+                "title": "1660-08-07 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "score": "83%",
+                "id": "huyg003/0767"
+            },
+            {
+                "title": "1616-05-29 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "83%",
+                "id": "groo001/0456"
+            },
+            {
+                "title": "1632-06-20 (Groot, Hugo de - Crell, Johann)",
+                "score": "83%",
+                "id": "groo001/1769"
+            },
+            {
+                "title": "1612-01-11 (Groot, Hugo de - Walaeus, Antonius)",
+                "score": "83%",
+                "id": "groo001/0221"
+            },
+            {
+                "title": "1620-11-01 (Groot, Hugo de - Groot, Willem de)",
+                "score": "83%",
+                "id": "groo001/0607"
+            },
+            {
+                "title": "1614-04-14 (Groot, Hugo de - Bertius, Petrus)",
+                "score": "83%",
+                "id": "groo001/0326"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.068\">Domine Illustrissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.202\">Humanitatis tuae fuit meas esse aliquid putare nugas; officii mei est tibi gratias agere, quas rependere non possum. Iudicii tui fuit Iudaicarum constitutionum editionem praescribere: meae erga te observantiae est voluntati tuae parere; si minus possim satisfacere, mitto itaque specimen lucubrationum mearum, quas a <span class=\"upername\">Maiemonis</span> metaphrasi inchoavi; cuius priores duos libros de scientia et amore latinos feci. Prolegomena describenda curavi, quae Talmudicam historiam continent; duo etiam priora capita primi libri, quorum primum, Deum esse unum et incorporeum probat, secundum docet mundani opificii contemplatione homines ad Dei amorem et reverentiam converti; deinde caput secundi libri, ubi agitur de ratione recitandae lectionis: Audi Isra\u00ebl etc. Adiiciendi videntur novi ritus, quibus in praesentiarum Iudaei utuntur. Tum collatis Christianis constitutionibus nostris Iudaica dogmata confutabo; si tamen operam hanc meam tibi probatam fore ausim sperare.</p>\n<div class=\"blockquote\">Pagina iudicium docti subitura movetur\n<br/>Legati, ut Clario missa legenda Deo.</div>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.090\">Vale et amare perge, Domine Illustrissime,\n<br/>addictissimum tibi\n<br/><span class=\"rpername\" title=\"Voisin, Joseph de (1610-1685)\">J. de Voysin</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Burdigalae, Cal. Mart. 1636</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p5\" r=\"1.203\"><span class=\"i\">Adres:</span> Illustrissimo Domino Domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotio</span>, Suedorum ad Regem Christianissimum legato.</p>\n<p lang=\"de\" n=\"p6\" r=\"1.107\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 1 Martii 1636 Voysin.</p>\n</div>\n"
+}

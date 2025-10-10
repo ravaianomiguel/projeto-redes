@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-04-09 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6808"
+            },
+            {
+                "score": "92%",
+                "title": "1644-04-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6805"
+            },
+            {
+                "score": "91%",
+                "title": "1640-04-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4601"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5659"
+            },
+            {
+                "score": "90%",
+                "title": "1642-11-15 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5957"
+            },
+            {
+                "score": "90%",
+                "title": "1641-09-21 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5374"
+            },
+            {
+                "score": "90%",
+                "title": "1644-02-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6693"
+            },
+            {
+                "score": "90%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6991"
+            },
+            {
+                "score": "90%",
+                "title": "1642-01-26 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5575"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5660"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sperat",
+            "alterum",
+            "dux"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6808",
+        "extra": {},
+        "date": "1644-04-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/6808",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.188\">Quo loco sint res nostrae in diversis mundi partibus, tum ex literis Claritatis vestrae datis XXVIII Martii, tum aliis paria significantibus cognovi. Magnae ubique res in partu sunt, sed praecipue intentos omnium animos habet exspectatio de Fionia Zelandiaque. Batavi sperant frui se posse Suedorum Danorumque discordiis. Gallia incrementa Suedica prospicit non aequis oculis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.225\"><span class=\"upername\">Vicecomes Turenae</span> in comitatu est Burgundico. <span class=\"upername\">Dux Aurelianensis</span> in Picardia habiturum se intra hunc mensem aut ineunte Maio sperat viginti quatuor peditum, septem equitum millia. <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">Dux Anguianus</span> in Campania erit cum iusto et ipse exercitu; minores exercitus huc illuc trahent, ut res ferat, alterum <span class=\"upername\">Villaregius</span>, alterum <span class=\"rpername\" title=\"Gassion, Jean de (1609-1647)\">Gassio</span>. Classis etiam mittitur in mare ad Catalaniam. <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">Princeps Thomas</span> aliquid sperat efficere se posse in agro Mediolanensi, ubi multa loca ob pecuniae defectum minus sunt munita ac custodita. Inter Romam et contra foederatos redardescit bellum. Uberlinga aegre se sustentat. Regis Angliae res retro labi videntur.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.138\">Deus, clarissime domine, Claritudini vestrae res det prosperas,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">IX Aprilis 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-10-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1743"
+            },
+            {
+                "score": "59%",
+                "title": "1671-08-18 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1839"
+            },
+            {
+                "score": "58%",
+                "title": "1693-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0129"
+            },
+            {
+                "score": "57%",
+                "title": "1677-11-04 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0110"
+            },
+            {
+                "score": "56%",
+                "title": "1701-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0232"
+            },
+            {
+                "score": "55%",
+                "title": "1693-10-15 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0126"
+            },
+            {
+                "score": "55%",
+                "title": "1693-10-27 (Leeuwenhoek, Antoni van - Rabus, Pieter)",
+                "id": "leeu027/0127"
+            },
+            {
+                "score": "55%",
+                "title": "1695-10-18 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0158"
+            },
+            {
+                "score": "54%",
+                "title": "1699-10-16 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0206"
+            },
+            {
+                "score": "54%",
+                "title": "1692-03-07 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0119"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda, Ginneken (nl)]",
+        "pid": "huyg001/1743",
+        "extra": {},
+        "date": "1637-10-15",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1743",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.189\">Het is toch maar goed, dat ik in den Haag ben gebleven. Voor u heb ik verscheidene boeken uit de verzameling van den heer <span class=\"rpername\" title=\"Girard, Hercule (1588-1637)\">de Charnac\u00e9</span> bij <span class=\"upername\">Elzevier</span> gekocht.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">15 d'8b 1637.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-04-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7422"
+            },
+            {
+                "score": "91%",
+                "title": "1645-04-22 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7423"
+            },
+            {
+                "score": "91%",
+                "title": "1644-04-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6830"
+            },
+            {
+                "score": "91%",
+                "title": "1642-11-08 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5947"
+            },
+            {
+                "score": "91%",
+                "title": "1645-01-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7254"
+            },
+            {
+                "score": "91%",
+                "title": "1642-11-15 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5957"
+            },
+            {
+                "score": "91%",
+                "title": "1645-04-22 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7427"
+            },
+            {
+                "score": "91%",
+                "title": "1640-09-22 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4847"
+            },
+            {
+                "score": "90%",
+                "title": "1643-10-31 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6506"
+            },
+            {
+                "score": "90%",
+                "title": "1645-04-08 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7411"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dux"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/7422",
+        "extra": {},
+        "date": "1645-04-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/7422",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.166\">Serenissima regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.273\">Cum ab Osnabruga nihil ad me pertinens acceperim, paro me itineri in Suediam, ut augustae Maiestati tuae ea quae in hac legatione gesta sunt, renuntiem. In Italia ab armis abstinetur arcana pactione. In Catalania bellum est ad Rosas, quas obsidio premunt Galli, dum\nHispanorum apud Siciliam et Neapolim naves metus a Turca detinet. Ad Rhenum iturus est cum novis copiis <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">dux Anguianus</span> exeunte, ut puto, Maio, nec ante <span class=\"upername\">dux Aurelianensis</span> in Flandriam. Cum pontifice Gallis male convenit; revocatur ob id inde legatus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.194\">Deus, serenissima ac potentissima regina, domina clementissima, vitam, valetudinem et res Maiestatis tuae prosperet,\n<br/>augustae Maiestatis tuae obedientissimus subditus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, XII/XXII Aprilis 1645.</p>\n</div>\n</div>\n"
+}

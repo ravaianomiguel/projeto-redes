@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-09-13 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/1693"
+            },
+            {
+                "score": "54%",
+                "title": "1667-10-27 (Huygens, Constantijn - Moinne, Pierre le)",
+                "id": "huyg001/6627"
+            },
+            {
+                "score": "52%",
+                "title": "1638-12-18 (Nassau, Frederik van - Huygens, Constantijn)",
+                "id": "huyg001/2012"
+            },
+            {
+                "score": "49%",
+                "title": "1648-06-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0055"
+            },
+            {
+                "score": "49%",
+                "title": "1631-01-06 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1573"
+            },
+            {
+                "score": "49%",
+                "title": "1628-02-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1231"
+            },
+            {
+                "score": "49%",
+                "title": "1628-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1240"
+            },
+            {
+                "score": "49%",
+                "title": "1666-07-01 (Huygens, Constantijn - Laurens, Philippe Guillaume de)",
+                "id": "huyg001/6570"
+            },
+            {
+                "score": "49%",
+                "title": "1678-01-20 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0115"
+            },
+            {
+                "score": "48%",
+                "title": "1641-05-31 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2723"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "karos"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Burgh, Jacob van der (1599-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Breda, Ginneken (nl)]",
+        "recipientLoc": "[Breda, Ginneken (nl)]",
+        "pid": "huyg001/1693",
+        "extra": {},
+        "date": "1637-09-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1693",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.203\">Mijn meester zal in elk geval zijn karos zenden naar het logies van Z.H.; als gij dezen op de reis gezelschap houdt, kunt gij van den karos gebruik maken voor den tocht naar Geertruidenberg.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">13 Sept. 1637.</p>\n</div>\n</div>\n"
+}

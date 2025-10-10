@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "abc",
+            "spatium",
+            "spatio",
+            "dba",
+            "afgd",
+            "spatii",
+            "compleatur",
+            "catenariae",
+            "bae",
+            "centr",
+            "curvam",
+            "applicata",
+            "spat",
+            "duplum",
+            "tangens",
+            "facit",
+            "proportionales",
+            "hyperbolae",
+            "axem",
+            "quandam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "86%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "85%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "83%",
+                "title": "1692-10~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2778"
+            },
+            {
+                "score": "82%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "82%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "81%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "81%",
+                "title": "1692-12-18 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2780"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "80%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2781"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-12",
+        "extraFields": [],
+        "appendixOf": "huyg003/2762",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2763",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2763",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill69.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill69.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.226\">AC=<span class=\"i\">x</span>; CB=<span class=\"i\">y</span>; CD=<span class=\"i\">z</span>; BH=<span class=\"i\">\u03f0</span>; HK=<span class=\"i\">\u03bb</span>. AB est curva. AC recta; ad quam ordinatim applicata BC ad ang. rectos. BD est tangens in B, occurrens CA productae in D. Si compleatur \u25ad BCDE erit punctum E ad curvam quandam AE, quae facit spatium BAE, aequale spatio BAC. Quod magni usus est.</p>\n<p lang=\"en\" n=\"p3\" r=\"1.910\"><table>\n<tr>\n<td>BH:HK=DC:CB</td></tr>\n<tr>\n<td><span class=\"i\">\u03f0</span>:<span class=\"i\">\u03bb</span>=<span class=\"i\">z</span>:<span class=\"i\">y</span></td></tr>\n<tr>\n<td><span class=\"i\">\u03f0</span>/<span class=\"i\">z</span>=<span class=\"i\">\u03bb</span>/<span class=\"i\">y</span></td></tr>\n<tr>\n<td><span class=\"i\">xy</span>=<span class=\"i\">\u03bbz</span>.</td></tr>\n</table></p>\n<p lang=\"?\" n=\"p4\" r=\"1.034\">Spat. HC=spat. BE; unde et summae aequales, hoc est spat. KAF=spat. KAM; vel etiam BAE=BAC.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.003\">Hinc quadratura parabolae. Nam quia ibi est CD seu <span class=\"i\">z</span>=2<span class=\"i\">x</span>, fit AD=<span class=\"i\">x</span>; estque DE=<span class=\"i\">y</span>. Itaque AE est parabola eadem ac AB, cumque spat. AEB sit=ABC vel AED, erit ergo ABC=\u2153 \u25ad CE seu \u2154 \u25ad<span class=\"sup\">i</span> CO ipsius CE dimidii.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.402\">[Spatium BAE circa axem DC facit duplum solidum ejus quod ex spat. ABC circa eundem axem, quia centr. gr. spatii FB duplo amplius distat ab AC, quam centr. gr. spat. HC].</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p n=\"p7\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill70.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill70.gif\"/></div></p>\n<p lang=\"la\" n=\"p8\" r=\"1.109\">Hinc et dimensionem curvae, ex qua pendet constructio lineae Catenariae, reducere poteram ad quadraturam hyperbolae.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.240\">Sit enim AC hyperbola aequilatera, cujus centrum D, axis DC applicata BC, tangens BE; et compleatur \u25ad EAHF. Jam erit F punctum ad curvam quandam AF, quae facit spatium FAB=spatio hyperb<span class=\"sup\">o</span> ABC, unde spatium AFGD dabitur si \u00e0 \u25ad<span class=\"sup\">o</span> CG auferatur duplum spatii hyperbolici ABC. Est autem curva AF ea ipsa cujus dimensione opus erat ad constructionem Catenariae, quandoquidem ducta AH parallela CB, proportionales sunt BG, HG, FG; propter proprietatem tangentis hyperbolae EB, quae invenitur faciendo proportionales DC, DA, DE. Curvam autem nostram ita construxeram, sumtis ubique proportionalibus BG, HG, FG vid. lib. G, pag. 20.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.106\">Patet ex jam dictis, duct\u00e2 recta DB, triangulum DCB ablato spatio hyp<span class=\"sup\">o</span>. ABC relinquere spatium DBA aequale dimidio spatii AFGD; est autem sp. DBA sector hyperb,<span class=\"sup\">s</span> aequalis spatio ABLK, ductis BL, AK ad asumptoton DL perpend<span class=\"sup\">bus</span>.</p>\n</div>\n</div>\n"
+}

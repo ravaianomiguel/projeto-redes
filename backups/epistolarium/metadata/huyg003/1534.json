@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "aij",
+            "moij",
+            "doibs",
+            "pere",
+            "parler"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-19 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/1534"
+            },
+            {
+                "score": "84%",
+                "title": "1666-04-19 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg003/1536"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-19 (Huygens, Constantijn - Gramont, Antoine de)",
+                "id": "huyg003/1535"
+            },
+            {
+                "score": "81%",
+                "title": "1666-01-21 (Huygens, Constantijn - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1516"
+            },
+            {
+                "score": "79%",
+                "title": "1668-12-20 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1680"
+            },
+            {
+                "score": "79%",
+                "title": "1649-10-09 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg003/XXVIII"
+            },
+            {
+                "score": "78%",
+                "title": "1667-01-06 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1570"
+            },
+            {
+                "score": "78%",
+                "title": "1660-12-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/0821"
+            },
+            {
+                "score": "77%",
+                "title": "1666-04-08 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1529"
+            },
+            {
+                "score": "76%",
+                "title": "1685-11-08 (Huygens, Constantijn - Mesmes, Jean Antoine de)",
+                "id": "huyg003/2409"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Beringhen, Henri de (1603-1692)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg003/1534",
+        "language": "French"
+    },
+    "pid": "huyg003/1534",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Beringhen, Henri de (1603-1692)\">De Beringhen</span>.</p>\n<p lang=\"fr\" n=\"p2\">A la Haije ce 19 Avril 1666.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur;</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.449\">Quelqu' asseurance et quelques preuues que j'aije de vostre bonne volont\u00e9 enuers moij et les miens, je ne puis m'empescher de vous recommander le Pelerin qui vous rendra ce mot. Il n'est pas le plus cher de mes enfants, car je les aijme esgalement: Mais j'aij accoustum\u00e9 de le nommer le plus precieux de touts, et je doibs croire que le Roij en ayant ouij parler ainsi a eu la bont\u00e9 de me le faire\ndemander\npar Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">de Colbert</span> en des termes si benings et si obligeants, que j'aij trouu\u00e9 ne m'ij pouuoir opposer de bonne grace. Cependant la tendresse de mon coeur est telle, que je doibs vous confesser \u00e0 vous, Monsieur, qui s\u00e7auez que c'est d'estre Pere, que c'est auec beaucoup de ressentiment que je me voij priu\u00e9 auant mourir de la conuersation de ce gar\u00e7on que j'aij subjet d'estimer \u00e0 un haut point, pour les excellentes qualitez dont Dieu l'a dou\u00eb, et qu'il couure toutes soubs une modestie qui ne vous deplaira pas. Je s\u00e7aij toutefois, qu'un vraij Pere doibt preferer le bien de ses enfans \u00e0 sa propre satisfaction, et tasche de prattiquer cela auec le plus de constance, que la Piet\u00e9 et la Philosophie me peuuent suggerer. Il me reste, Monsieur, de prier mes amis, de considerer ce jeusne estranger comme l'enfant d'un Pere qui est tout \u00e0 eux. J'ose vous en parler ainsi, \u00e0 Monsieur le Marechal <span class=\"rpername\" title=\"Gramont, Antoine de (1604-1678)\">de Grammont</span>, et a Monsieur <span class=\"rpername\" title=\"Lionne, Hugues de (1611-1671)\">de Lionne</span>.\nObligez moij, s'il vous plaist, de n'estre pas mal volontiers de la partie. Ce sera un grand surcroist des obligations que je vous aij, et dont je tascheraij tousiours de m'acquitter en vous tesmoignant par mes seruices et \u00e0 tous ceux qui ont l'honneur de vous appartenir que je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur</p>\n</div>\n</div>\n"
+}

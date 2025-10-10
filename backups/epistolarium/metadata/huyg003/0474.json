@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-03-14 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0474"
+            },
+            {
+                "score": "71%",
+                "title": "1656-09-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0334"
+            },
+            {
+                "score": "71%",
+                "title": "1660-12-03 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0819a"
+            },
+            {
+                "score": "70%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "69%",
+                "title": "1642-04-07 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5669"
+            },
+            {
+                "score": "69%",
+                "title": "1610-04-01 (Groot, Hugo de - Meursius, Johannes)",
+                "id": "groo001/0192"
+            },
+            {
+                "score": "69%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "69%",
+                "title": "1640-09-24 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4849"
+            },
+            {
+                "score": "69%",
+                "title": "1639-02-14 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3974"
+            },
+            {
+                "score": "69%",
+                "title": "1639-05-21 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4119"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mittere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "pid": "huyg003/0474",
+        "extra": {},
+        "date": "1658-03-14",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0474",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nic. Heinsio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.246\">En tibi tandem Declamationum <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Senecae</span>, \u00e8 <span class=\"rpername\" title=\"Lipsius, Justus (1547-1606)\">Lipsiano</span> scrinio exemplar manu scriptum id ipsum, ut opinor quod me quaerere jusseras. Nec cessassem hactenus mittere ni scivissem, ad Clarissimum <span class=\"rpername\" title=\"Gronovius, Johannes Fredericus (1611-1671)\">Gronovium</span> isthinc commod\u00e8 curari non posse, obstructis glacie itineribus. Cujusnam aetatis aut praetij sit liber non mihi liquet, nisi quod ex literarum forma, prout ex te didici, conjecturam capio, altero tertiove abhinc saeculo exaratum esse. Sed sic quoque probus erit fortasse, et ad emaculandum autorem disertissimum aliquid, ut spero, conferet. Heri mihi \u00e0 <span class=\"upername\">Capellanio</span> nostro literae allatae sunt, in quibus hae quoque inerant ad te scriptae. His ante diem jovis proximum responsum mittere non possumus. a casu nupero an plan\u00e8 convalueris facito quaeso me certiorem, et Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae 14 Mart 1658.</p>\n</div>\n</div>\n"
+}

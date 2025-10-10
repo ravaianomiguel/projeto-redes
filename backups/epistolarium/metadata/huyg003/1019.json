@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "ectypon",
+            "studijs",
+            "nobilissime"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-05-30 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1019"
+            },
+            {
+                "score": "81%",
+                "title": "1622-04-08 (Lummenaeus a Marca, Jacobius Cornelius - Groot, Hugo de)",
+                "id": "groo001/0739A"
+            },
+            {
+                "score": "81%",
+                "title": "1661-11-26 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0922"
+            },
+            {
+                "score": "81%",
+                "title": "1622-09-29 (Corvinus, Johannes Arnoldi - Groot, Hugo de)",
+                "id": "groo001/0789"
+            },
+            {
+                "score": "81%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "81%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "81%",
+                "title": "1662-12-02 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1081"
+            },
+            {
+                "score": "81%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "81%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "81%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-05-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/1019",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1019",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Viro Nobilissimo S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.202\">Alterius Phaenomeni ectypon, quale desiderabas, Martio mense ad te misi, Vir Nobilissime. nec tamen cognosse datur hactenus, an id in manus tuas pervenerit. quae res valde sollictium me habet, cum nihil optem impensius, quam studijs tuis prodesse. Quare aliud ectypon describi curabo, si eius, quod iam missum est, conspectu sinistra fortuna te fraudavit. <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij Pergaei</span> Arabici tria exemplaria Serenissimus Princeps <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldus ab Etruria</span> Amstelodamum ad <span class=\"upername\">Elzevirios</span> mitti curavit, quorum duo priora tibi et <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelio</span>, tertium mihi munus destinetur. Clarissimi <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossij</span> de Luce Commentarium ab ijsdem <span class=\"upername\">Elzevirijs</span> expecto: quapropter studijs Philosophicis iam nunc me coepi accingere. Mirum, ni crabones mox insurgant, et lucem hanc illi certatim involent infestis alis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.305\">Parentem tuum, Virum Illustrem, re feliciter confecta, brevi reducem vobis sistendum fore auguror.\nDomino <span class=\"upername\">Friqueto</span>, si etiamnum Hagae aetatem agit, plurimam meis verbis, ubi oportunum erit, salutem uti dicas obsecro, etiam amicissimo <span class=\"upername\">Wallio</span>. cui scribam proxime, si nunc id fieri per occupationes non licebit. Hinc quod nunciare possim nihil nunc occurrit. Vale, Nobilissime <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>.</p>\n<div class=\"closer\">\n<p n=\"p4\">Holmiae Suecorum CI\u0186I\u0186CLXII. a.d. XXX. maij Gregor.</p>\n</div>\n</div>\n"
+}

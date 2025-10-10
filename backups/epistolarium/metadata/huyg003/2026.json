@@ -1,0 +1,93 @@
+{
+    "keywords": {
+        "words": [
+            "ressort",
+            "balancier",
+            "incitation",
+            "pesanteur",
+            "horloge",
+            "pendule",
+            "inegalit\u00e8",
+            "dela",
+            "objection",
+            "spirale",
+            "roues",
+            "froid",
+            "vibrations",
+            "trouv\u00e8",
+            "repos",
+            "experience",
+            "passe",
+            "pere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-05-01 (Huygens, Christiaan - Justel, Henri)",
+                "id": "huyg003/2026"
+            },
+            {
+                "score": "83%",
+                "title": "1675-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2014"
+            },
+            {
+                "score": "83%",
+                "title": "1674-07-07 (Hautefeuille, Jean de - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/2028"
+            },
+            {
+                "score": "82%",
+                "title": "1675 (Huygens, Christiaan - Contesse)",
+                "id": "huyg003/2029"
+            },
+            {
+                "score": "80%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "80%",
+                "title": "1675-05-06 (Huygens, Christiaan - Contesse)",
+                "id": "huyg003/2027"
+            },
+            {
+                "score": "80%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "79%",
+                "title": "1675-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2048"
+            },
+            {
+                "score": "77%",
+                "title": "1672-08 (Huygens, Christiaan - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/1904"
+            },
+            {
+                "score": "77%",
+                "title": "1665-11-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1491"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-05-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "Justel, Henri (1620-1693)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2026",
+        "language": "French"
+    },
+    "pid": "huyg003/2026",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">1 May 1675.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Pour M. <span class=\"rpername\" title=\"Justel, Henri (1620-1693)\">Justel</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.331\">Quant a la premiere difficult\u00e9 que le P. <span class=\"upername\">Cherubin</span> propose il est vray qu'un ressort ayant est\u00e8 tir\u00e8 de son repos jusqu'a un certain terme passe en retournant au\ndela de son repos, car il passe autant au dela qu'il estoit en deca, mais c'est de quoy il faut plustost inferer l'egalit\u00e8 de ses vibrations que leur inegalit\u00e8, comme fait le pere. La seconde objection n'a pas plus de lieu contre ce balancier regl\u00e8 par un ressort que contre le pendule d'une horloge, par ce que l'un ne souffre pas plus que l'autre de l'inegale incitation de la roue de rencontre, la quelle incitation est tres petite en comparaison de celle du ressort spirale qui pousse le balancier, ou de la pesanteur qui fait aller le pendule.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.304\">Je ne crois pas que le Pere ait trouv\u00e8 par experience ce qu'il objecte en troisieme lieu touchant le roidissement du ressort par le froid. pour moy je n'ay point trouv\u00e8 qu'en chauffant considerablement le ressort aupres du feu, et laissant alors aller le balancier ses vibrations en fussent plus lentes, que lors qu'il estoit froid. Pour la rou\u00eflle il faut l'empescher en mettant de l'huile au ressort et en tenant l'horloge bien ferm\u00e9e et on la peut nettoier quand elle commence a venir.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.349\">A sa 4<span class=\"sup\">e</span> et cinq<span class=\"sup\">e</span> objection je dis que la pesanteur du balancier fait que la force des roues y fait moins d'impression, et ainsi cette pesanteur sert a la justesse de l'horloge de mesme que la pesanteur de la boule d'une pendule contribue be\u00e1ucoup a la faire mieux aller. Et comme l'inegalit\u00e8 des roues est corrig\u00e9e par le pendule, ainsi elle l'est par mesme raison par le ressort spirale joint au balancier et l'Experience le fait voir.</p>\n</div>\n"
+}

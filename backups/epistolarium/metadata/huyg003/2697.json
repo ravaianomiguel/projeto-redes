@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "pieces",
+            "recevoir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-09-18 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2697"
+            },
+            {
+                "score": "75%",
+                "title": "1691-09-25 (Huygens, Christiaan - Fatio de Duillier, Nicolas)",
+                "id": "huyg003/2700"
+            },
+            {
+                "score": "75%",
+                "title": "1691 (Huygens, Christiaan - Fatio de Duillier, Nicolas)",
+                "id": "huyg003/LXXVII"
+            },
+            {
+                "score": "74%",
+                "title": "1692-05-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXIX"
+            },
+            {
+                "score": "73%",
+                "title": "1688-05-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2523"
+            },
+            {
+                "score": "73%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "73%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "73%",
+                "title": "1629-07-18 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/1015"
+            },
+            {
+                "score": "73%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "73%",
+                "title": "1695-02-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2889"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-09-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2698"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fatio de Duillier, Nicolas (1664-1753)",
+        "pid": "huyg003/2697",
+        "language": "French"
+    },
+    "pid": "huyg003/2697",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">8/18 Sept. 1691.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.421\"> Je suis parti de la Haye avec une si grande precipitation que je n'ai p\u00fb trouver un moment pour aller \u00e0 Hoffwyck recevoir vos ordres pour l'Angleterre. Cela n'emp\u00eachera pas Monsieur que je ne puisse les recevoir ici. Monsieur le Docteur\n<span class=\"rpername\" title=\"Bernard, Edward (1638-1697)\">Bernard</span> a \u00e9t\u00e9 avanc\u00e9 \u00e0 un Benefice, qui lui vaut 300 pieces par an. Sa charge de Professeur d'Astronomie dont les appointements sont de 150 pieces est devenue vacante par l\u00e0; ceux qui se presentent pour la remplir sont Monsieur <span class=\"rpername\" title=\"Halley, Edmund (1656-1742)\">Halley</span> et Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span>. Je verrai bient\u00f4t Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, puis qu'il doit venir ici en fort peu de jours. Vous m'obligeriez sensiblement Monsieur de m'envoier les Errata de son livre que je Vous ai laissez et desquels malheureusement je n'ai point gard\u00e9 de Copie. Je suis avec beaucoup de respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">N. Fatio de Duillier</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.101\">A Londres chez Monsieur <span class=\"upername\">Tourton</span> & Compagnie, ce 8/18 7<span class=\"sup\">bre</span> 1691.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.676\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zeelhem</span> \u00e0</p>\n</div>\n"
+}

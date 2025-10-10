@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Sprecher von Bernegg, Fortunatus (1585-1647)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2700",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1636-08-04",
+        "language": "Latin"
+    },
+    "pid": "groo001/2700",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-08-04 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "score": "100%",
+                "id": "groo001/2700"
+            },
+            {
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "79%",
+                "id": "groo001/2037"
+            },
+            {
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "79%",
+                "id": "groo001/2701"
+            },
+            {
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "79%",
+                "id": "groo001/0686"
+            },
+            {
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "79%",
+                "id": "groo001/2274"
+            },
+            {
+                "title": "1632-02-06 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "score": "78%",
+                "id": "groo001/1739"
+            },
+            {
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "score": "78%",
+                "id": "groo001/2036"
+            },
+            {
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "78%",
+                "id": "groo001/0915"
+            },
+            {
+                "title": "1629-04-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "78%",
+                "id": "groo001/1390"
+            },
+            {
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "78%",
+                "id": "groo001/0864"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.322\">Per Rhaetos iter facienti <span class=\"upername\">Ioachimo</span> Gersdorpio, Dano praenobili meque roganti, ut quicquid possem ei conferrem, ut itineris sui fructum consequi posset, id est virorum excellentium rerumque egregiarum notitiam, non alterius magis amicitiam ei parandam censui, quam ejus, qui Rhaetiae veteris et recentis res aeternae memoriae tradidit, et quam manu consiliisque adjuvit patriam, eandem scriptis quoque suis illustravit.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.025\">Quare te rogo, ut ei de tuo lumine lumen commodes atque etiam iter ejus tuis monitis instruas.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.090\">Vale, vir nobilissime.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.564\">Tuae Nobilitatis studiosissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.060\">IV Augusti novi Calend. MDCXXXVI Lutetiae.</p>\n</div>\n</div>\n"
+}

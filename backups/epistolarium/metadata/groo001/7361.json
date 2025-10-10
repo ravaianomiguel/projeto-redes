@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-03-11 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7361"
+            },
+            {
+                "score": "92%",
+                "title": "1645-03-11 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7356"
+            },
+            {
+                "score": "91%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "91%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            },
+            {
+                "score": "90%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "90%",
+                "title": "1641-06-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5217"
+            },
+            {
+                "score": "90%",
+                "title": "1641-12-21 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5511"
+            },
+            {
+                "score": "90%",
+                "title": "1638-01-02 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/3403"
+            },
+            {
+                "score": "90%",
+                "title": "1641-02-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5072"
+            },
+            {
+                "score": "90%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "motta",
+            "bonam",
+            "domini",
+            "deus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/7361",
+        "extra": {},
+        "date": "1645-03-11",
+        "language": "Latin"
+    },
+    "pid": "groo001/7361",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.242\">Ex domini <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span> literis omnia bona intelligo praeter valetudinem non quam vellem bonam magni domini cancellarii, quem Deus regni rebus diu servet incolumem et florentem.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.037\">Eae sunt res et domini <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstensonii</span> et domini <span class=\"rpername\" title=\"K\u00f6nigsmarck, Hans Christoff von (1600-1663)\">Coningsmarckii</span>, ut liceat nobis utrinque prospera sperare atque interim gaudio frui ob res a domino <span class=\"upername\">Wrangelio</span> sane feliciter gestas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.183\">Doleo <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">principem Arausionensem</span> ita perpetuo se opponere causae nostrae et iustae et non infortunatae; spero Hollandorum monstratu consilia in melius referet. Verum non haec tantum disputatio, sed et illa de Asiatica societate ostendit privatas saepe cogitationes obstare publicis commodis, quod in omni quidem imperio periculosum est, in libero autem statu composito ex membris multis et validis periculosissimum. Ego ex animo eis opto bonam mentem.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.184\">Turca Melitensibus minatur advocatique sunt omnes, qui in aliis sunt locis, equites Melitenses. Veneti interim Cretae timent et mari vires suas augent. Marchio Sancti Chamontius huc venire non audet, quanquam edito scripto culpam non impeditae electionis <span class=\"upername\">Pamphylii</span> coniicit in <span class=\"rpername\" title=\"Barberini, Antonio (1608-1671)\">cardinalem Antonium</span>. <span class=\"rpername\" title=\"Mothe-Houdancourt, Philippe de la (1605-1657)\">Motta Odincurtius</span> in arce ad Lugdunum servatur honeste neque dantur ei iudices. Trevilla, unus centurionum praetorianorum, vir maioris animi quam ut potentibus placeat, in Bastiliam coniectus est. Ex Neapoli bis\nmille quingenti pedites, quatuor millia equitum in Hispaniam eunt. Motta propius obsidetur. Pax Angliae cessim it.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.270\">Deus Claritudinem vestram sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.141\">Claritudini vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, I/XI Martii [1645].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

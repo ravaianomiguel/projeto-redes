@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "ouurage",
+            "marque"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-04-28 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1933"
+            },
+            {
+                "score": "81%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "81%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "80%",
+                "title": "1659-07-04 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0633"
+            },
+            {
+                "score": "80%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "80%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "80%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "79%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "79%",
+                "title": "1690-06-18 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2595"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-04-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/1933",
+        "language": "French"
+    },
+    "pid": "huyg003/1933",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.368\">en attendant que je vous aille rendre graces de bouche du precieux Present de vostre liure o\u00f9 vous justifi\u00e9s la solidit\u00e9 Geometrique de l'Inuention de vostre Pendule je vous les rends icy infinies comme d'vne tres excellente Production de vostre admirable Genie et d'vne tres chere marque de vostre genereuse amiti\u00e9. Je souhaiterois que celuy que je vous enuoye pour marque de ma reconnoissance vous peut tenir lieu dvne telle retribution mais je suis bien eloigne de le pretendre et il me suffira que vous en agreies le mouvement et ne luy refusi\u00e9s pas vn coin en la moins riche de vos Tablettes.\nMon homme en vous le portant est charge de vostre propre Ouurage pour vous monstrer l'erreur du Relieur qui la rendu imparfait en y mettant deux fois la <span class=\"corr\">fueile</span> E et y ayant oublie a mettre celle de E2 de sorte que le plus accompli ouurage du Monde se trouue defectueux entre mes mains par sa faute. Vous me feres la faueur, Monsieur d'y remedier en obligeant <span class=\"upername\">Muguet</span> de vous enuoyer cette feuille de E2 afin que ie la puisse auoir par vostre moyen et la puisse inserer au lieu o\u00f9 elle manqua. Ce sera acheuer et donner le comble a vostre liberalit\u00e9 et me <span class=\"corr\">confirmer</span> dans la passion qui me attache \u00e0 vous il y a si longtemps en qualit\u00e9</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.463\">Monsieur, de\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">ce 28 Avril 1673.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.313\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens de Zulikem</span> Gentilhomme Hollandois.</p>\n</div>\n"
+}

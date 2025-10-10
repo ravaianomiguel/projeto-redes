@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "morgen",
+            "dagen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-07-25 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6978"
+            },
+            {
+                "score": "70%",
+                "title": "1648-06-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0055"
+            },
+            {
+                "score": "69%",
+                "title": "1668-03-14 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6654"
+            },
+            {
+                "score": "68%",
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3142"
+            },
+            {
+                "score": "68%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "68%",
+                "title": "1621-05-16 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0643"
+            },
+            {
+                "score": "68%",
+                "title": "1639-06-24 (Huygens, Constantijn - Woodhouse, Mary)",
+                "id": "huyg001/2138"
+            },
+            {
+                "score": "68%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "68%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "68%",
+                "title": "1643-06-24 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3288"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-07-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "[Hulst (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huybert, Justus de (1610-1682)",
+        "pid": "huyg001/6978",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6978",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.258\">Ik ben een paar dagen met mijne vrouw en kleinen zoon uit de stad geweest en hoor bij mijne t'huiskomst, dat gij aan mijn huis zijt geweest en morgen weer vertrekt. Kunt gij morgen niet komen, om \u2018een schooteltje spijs op zijn Zeeus met ons te eeten ende voorts naer desselfs gelegentheijt en genegentheijt eenige dagen verblijfs bij ons te houden?\u2019 Mijne dochter is uit Antwerpen terug.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Middelburch, den 25 Julij (1675).</p>\n</div>\n</div>\n"
+}

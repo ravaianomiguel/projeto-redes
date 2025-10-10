@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "steeds",
+            "secretaris"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-11-28 (Portugal, Ferdinand Alexander van - Huygens, Constantijn)",
+                "id": "huyg001/6479"
+            },
+            {
+                "score": "56%",
+                "title": "1672-10 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6858"
+            },
+            {
+                "score": "55%",
+                "title": "1639-05-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4106"
+            },
+            {
+                "score": "54%",
+                "title": "1669-05-23 (Huygens, Constantijn - Craven, William)",
+                "id": "huyg001/6710"
+            },
+            {
+                "score": "53%",
+                "title": "1644-02-12 (Gent, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/3463"
+            },
+            {
+                "score": "52%",
+                "title": "1640-03-24 (Dodock, Jean Casimir - Huygens, Constantijn)",
+                "id": "huyg001/2333"
+            },
+            {
+                "score": "52%",
+                "title": "1663-05-17 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6088"
+            },
+            {
+                "score": "51%",
+                "title": "1636-10-13 (Huygens, Constantijn - Honywood, Robert)",
+                "id": "huyg001/1476"
+            },
+            {
+                "score": "51%",
+                "title": "1634-07-23 (Junius, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/0961"
+            },
+            {
+                "score": "51%",
+                "title": "1637-03-22 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/1537"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-11-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Brussel (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Portugal, Ferdinand Alexander van (1634-1668)",
+        "pid": "huyg001/6479",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6479",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.222\">Nu ik mijn secretaris, <span class=\"upername\">Jean Jacques Godart</span>, tot u en de heeren van den Raad zend, om betaling van hetgeen de Prins mij schuldig is, wil ik niet nalaten u te schrijven, dat ik steeds gedachtig ben aan de welwillendheid, steeds door u aan mijn vader en aan mij bewezen.\nWilt gij mijn secretaris helpen bij zijne opdracht?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Brux.<span class=\"sup\">es</span>, ce 28<span class=\"sup\">me</span> Novembre 1665.</p>\n</div>\n</div>\n"
+}

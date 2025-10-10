@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "ceuillere",
+            "metail",
+            "rou\u00ebs",
+            "cheval",
+            "pres",
+            "experience",
+            "vouloir",
+            "aise"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-04-05 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1723"
+            },
+            {
+                "score": "82%",
+                "title": "1668-01-20 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1619"
+            },
+            {
+                "score": "81%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "80%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "80%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "80%",
+                "title": "1665-01-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1301"
+            },
+            {
+                "score": "79%",
+                "title": "1657-02-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0370"
+            },
+            {
+                "score": "79%",
+                "title": "1684-06-08 (Huygens, Christiaan - Hautefeuille, Jean de)",
+                "id": "huyg003/2339"
+            },
+            {
+                "score": "79%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "79%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-04-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1723",
+        "language": "French"
+    },
+    "pid": "huyg003/1723",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 5 Avril 1669.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.489\">Je suis bien aise que vous ayez contentement du verre que j'ay envoi\u00e8, quoyque je n'en aye pas si bonne opinion que de le vouloir egaler a celuy du frere et je m'assure qu'il n'aura pas avou\u00e8 cette identit\u00e8 d'effet que vous avez trouu\u00e9e.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.496\">Il est bien cruel de ne vouloir pas communiquer au bon <span class=\"upername\">van der Wal</span> la construction de ces Lunettes, qui sont tresconnues maintenant icy, mais tousjours moindres que l'original Italien parce que les ouvriers ne prennent pas le soin, qu'a pris <span class=\"rpername\" title=\"Campani, Giuseppe (1635-1715)\">Campani</span> et principalement aux oculaires.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.266\">J'ay veu et compris l'Invention du Consul qui me paroit bien jolie, mais pour bien juger de l'utilit\u00e8 il faut attendre qu'on en ait fait l'experience de toutes les manieres, qu'il a dessein de la faire servir. I'en raisonne amplement dans la lettre que je luy escris.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.550\">La facon des chaises roulantes que vous dites estre en usage a Brusselles est connue icy il y a longtemps et ces ais de derriere s'appellent des soufflets. Le cheval est soulag\u00e8 par cette maniere, mais l'homme en est moins a son aise, parce qu'estant assis pres des rou\u00ebs il hausse et baisse autant que l'aissieu, au lieu qu'estant qu milieu entre le cheval et les rou\u00ebs, il ne souffre que la moiti\u00e8 du chocq.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.366\">L'experience du mouchoir sur la ceuillere m'a bien reussi, et a l'estonnement des spectateurs. La raison semble estre que le froid ou le peu de chaleur de la ceuillere se repand dans l'air qui luy est joint de si pres, c'est a dire qu'il l'empesche de s'eschaufer assez pour brusler. Quand on approche du fer, de l'argent, ou autre metail a la flamme d'une chandelle, il devient aussi tost humide en cet endroit, ce qui peut empescher d'abord que le linge ne brusle, mais ce n'est pas l'unique raison pourtant, parce que cette humidit\u00e8 se dissipe bientost quand le metail est devenu un peu chaud.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.537\">Si quid novisti rectius istis &c.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.259\">Monsieur <span class=\"upername\">de la Lecque</span> et <span class=\"upername\">Gleser</span> sont de pauvres gens si vos histoires sont veritables. I'en ay fait part a nos Hollandoises qui en ont ry de bon coeur. Il ne fait que neiger et gresler icy depuis 3 jours.</p>\n</div>\n"
+}

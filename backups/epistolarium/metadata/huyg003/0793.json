@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "alteram"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-01 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0793"
+            },
+            {
+                "score": "87%",
+                "title": "1660-12-03 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0819a"
+            },
+            {
+                "score": "84%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "84%",
+                "title": "1660-11-19 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0809"
+            },
+            {
+                "score": "83%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "83%",
+                "title": "1639-01-24 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3944"
+            },
+            {
+                "score": "83%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "83%",
+                "title": "1613-06-23 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0274"
+            },
+            {
+                "score": "83%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "83%",
+                "title": "1659-08-14 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0652"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0794",
+            "huyg003/0796",
+            "huyg003/0798",
+            "huyg003/0795",
+            "huyg003/0797"
+        ],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0793",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0793",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">Nobilissime Vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.166\">Litteras cum acceperim diebus proxime elapsis Florentia a Serenissimo Principe <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo</span> tibi tradendas eas, ne quid in me morae esset, viro illustri Parenti tuo confestim credidi, quod iam hinc discessisses. Adjunxerat ijs duas dissertationes Mathematicas <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolus Datus</span>, alteram <span class=\"rpername\" title=\"Borelli, Giovanni Alfonso (1608-1679)\">Joannis Alphonsi Borelli</span>, <span class=\"rpername\" title=\"Magalotti, Lorenzo (1637-1712)\">Laurentij Magalotti</span> alteram. Utramque hic mitto, cum ipsa <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Dati</span> epistola ut intelligas,\nquid fieri ille de dissertationibus velit. Eam tamen ut mox ad me remittas rogo: ne responsione mea fraudetur vir amicissimus. Iter ex voto te confecisse spero. de quo proximos nuncios certiorem me facturos augurari licet. Amicos Parisienses meis verbis velim officiose salutes, Celeberrimum imprimis <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Capellanum</span>, quem ego virum in oculis assidue, ut scis, fero. Plura vellem, sed urgent abitum Oratores nostri, quibus hunc fasciculum commisi. Vale et me ama. Dabam Hagae Comitis Anno <span class=\"sc\">cI\u0254I\u0254clx</span>. Kal. Novembr.</p>\n\n<p lang=\"la\" n=\"p3\" r=\"1.166\">Tuus omni studio ac cultu <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-11-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0104"
+            },
+            {
+                "score": "87%",
+                "title": "1673-06-09 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/1947"
+            },
+            {
+                "score": "87%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2119"
+            },
+            {
+                "score": "86%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "86%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "86%",
+                "title": "1656-07-21 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0316"
+            },
+            {
+                "score": "86%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "85%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "85%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fort\u00e8",
+            "demonstrationes",
+            "qu\u00f2d",
+            "debeant",
+            "ideoque"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0104",
+        "extra": {},
+        "date": "1651-11-13",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0104",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span>, Clarissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.234\">Remitto scripta tua, \u00e0 me perlecta, quae, ut verum fatear, in difficili ade\u00f2 materia me san\u00e8 ubique attentum requisiverunt. Demonstrationes autem tuae mihi valde placent, tum qu\u00f2d sint breves et accuratae, tum qu\u00f2d Patris <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorij</span> multitudo propositionum, quarum plures, ut ipsemet fatetur, ad quadraturam nullo modo sunt requisitae, rem ita obscuram reddat, ut qui eam perspicere velit, id sine maximo labore assequi non posset, ideoque tuarum demonstrationum beneficio inutiles omnes eliminentur. Quae cert\u00e8 ratio est cur ab isthoc opere semper abhorruerim, neque tempus invenire potuerim, quod in illo examinando impenderem. Fateri debeo, demonstrationes tuas mihi multa haud dubi\u00e8 suggessisse, quae, si studio isti mihi incumbere animus fuisset, magno alioquin impendio inquirere debuissem, ista jam ita exposita sunt, ut et alij, qui idem fort\u00e8 olim verebantur, jam habeant, quo tibi plurimum debeant. Duo sunt quae deprehendi, nimirum quod tu respiciens, quo pacto ipsum facillim\u00e8 omnium \u00e0 scopo suo aberrasse convincas, demonstrata quaedam ejus alijs casibus applicueris. Ideoque suaderem, ne tibi refragari, ac ipsi refugium aliquod patere, posset, ut casuum, quos assumis, demonstrationem quaereres: siquidem tuum\nexistimo demonstrare illos. Et fort\u00e8 id facile assequeris, cum eodem ferm\u00e8 modo, quo suae (ut autumo) incedere debeant. Caeterum quae inter legendum \u00e0 me annotata sunt, in margine reperies. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Die 13 Novembris 1651.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.209\">Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Huijgens</span>, ten huijse van Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlechem</span>.\n<br/>in S'graven-hage op t'plein.\n<br/>Cito\n<br/>port.</p>\n</div>\n"
+}

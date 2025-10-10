@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676-12-19 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/7040"
+            },
+            {
+                "score": "53%",
+                "title": "1640-10-15 (Groot, Willem de - Reigersberch, Maria van)",
+                "id": "groo001/4897-01"
+            },
+            {
+                "score": "52%",
+                "title": "1638-07-31 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3699"
+            },
+            {
+                "score": "51%",
+                "title": "1652-11-14 (Blaeu, Joan - Huygens, Constantijn)",
+                "id": "huyg001/5253"
+            },
+            {
+                "score": "51%",
+                "title": "1665-03-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6427"
+            },
+            {
+                "score": "51%",
+                "title": "1637-05-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3090"
+            },
+            {
+                "score": "51%",
+                "title": "1644-11-08 (Hondius, Hendrik - Huygens, Constantijn)",
+                "id": "huyg001/3834"
+            },
+            {
+                "score": "51%",
+                "title": "1639-06-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4150"
+            },
+            {
+                "score": "51%",
+                "title": "1635-02-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1977"
+            },
+            {
+                "score": "51%",
+                "title": "1654-06-11 (Haersolte, Rutger van - Huygens, Constantijn)",
+                "id": "huyg001/5355"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676-12-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Willem III (1650-1702)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7040",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7040",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.269\">De heer <span class=\"upername\">Charas</span>, bekend apotheker en schrijver te Parijs, geboren te Oranje, biedt Uwe Hoogheid het hierbij gaande werk aan.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">19 Dec. 1676.</p>\n</div>\n</div>\n"
+}

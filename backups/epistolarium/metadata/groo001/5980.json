@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-12 (Groot, Hugo de - Goes, Willem van der)",
+                "id": "groo001/5980"
+            },
+            {
+                "score": "69%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "69%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "69%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "69%",
+                "title": "1655-03-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5397"
+            },
+            {
+                "score": "69%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "69%",
+                "title": "1645-05/1645-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6477"
+            },
+            {
+                "score": "69%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "68%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "68%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tesmoignages",
+            "grandement",
+            "hollande",
+            "livre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Goes, Willem van der (1613-1688)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5980",
+        "extra": {},
+        "date": "1642-12",
+        "language": "French"
+    },
+    "pid": "groo001/5980",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.380\">Je me resjouis de ce que mon dernier livre avecq les accessions est leu et approuv\u00e9 par ceux qui desirent la reunion des chrestiens, chose grandement redout\u00e9e par ceux qui ont beu beaucoup du calice de Calvin. Dieu veuille exciter de bonnes pens\u00e9es en ceux lesquels il appelle au gouvernement de l'eglise ou des royaumes.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.161\">Monsieur <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivet</span> avoit orn\u00e9 son livre par les tesmoignages des synodes. Je n'avois pas de tels tesmoignages, mais bien d'un grand nombre de personnages de qualit\u00e9 tant avant qu'apr\u00e8s mon desastre en Hollande. Je me suis content\u00e9 d'en mettre deux seulement, mais de grand prix \u00e0 cause de l'authorit\u00e9 que son Altesse a selon ses merites en Hollande et de la memoire du feu guarde de sceaux <span class=\"rpername\" title=\"Vair, Guillaume du (1566-1621)\">du Vair</span> grandement rever\u00e9e en France.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.645\">Je vous prieray de faire mes recommandations \u00e0 mes amis et demeure, monsieur,\n<br/>vostre serviteur.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat</span>: M. <span class=\"rpername\" title=\"Goes, Willem van der (1613-1688)\">Vergoes</span>.</p>\n</div>\n"
+}

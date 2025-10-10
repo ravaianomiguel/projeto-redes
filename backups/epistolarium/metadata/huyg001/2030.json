@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-01-26 (Bawyr, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/2030"
+            },
+            {
+                "score": "63%",
+                "title": "1641-11-14 (Valdez, Gaspar de - Huygens, Constantijn)",
+                "id": "huyg001/2908"
+            },
+            {
+                "score": "62%",
+                "title": "1644-02-20 (Plasse, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/3470"
+            },
+            {
+                "score": "60%",
+                "title": "1646-05-30 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/4365"
+            },
+            {
+                "score": "59%",
+                "title": "1644-08-01 (Liefvelt, Anna Maria van - Huygens, Constantijn)",
+                "id": "huyg001/3645"
+            },
+            {
+                "score": "59%",
+                "title": "1635-06-11 (Bouckaert, Joost - Huygens, Constantijn)",
+                "id": "huyg001/1142"
+            },
+            {
+                "score": "59%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "59%",
+                "title": "1634-10-02 (Huygens, Constantijn - Haestrecht, Karel Otto van)",
+                "id": "huyg001/1017"
+            },
+            {
+                "score": "58%",
+                "title": "1639-05-02 (Lopes, de - Huygens, Constantijn)",
+                "id": "huyg001/2086"
+            },
+            {
+                "score": "58%",
+                "title": "1637-10-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3282"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "paspoort"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bawyr, Johan van (fl. 1637-1645)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2030",
+        "extra": {},
+        "date": "1639-01-26",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2030",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.274\">Mijn neef <span class=\"upername\">Frideric de Bawir</span>, op het oogenblik kolonel in Zweedschen dienst, heeft bevel gekregen om terug te keeren naar het leger van <span class=\"rpername\" title=\"Ban\u00e9r, Johan Gustafsson (1596-1641)\">generaal Banir</span>, maar heeft geen paspoort, om met zijne paarden onze grenzen te passeeren. Kunt gij hem dat paspoort bezorgen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Le 26 de Janviay 1639.</p>\n</div>\n</div>\n"
+}

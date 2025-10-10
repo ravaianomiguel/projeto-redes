@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-11-14 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg001/x0024"
+            },
+            {
+                "score": "80%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "80%",
+                "title": "1661-02-18 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg003/0844"
+            },
+            {
+                "score": "80%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "80%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "80%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "80%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            },
+            {
+                "score": "80%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "79%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "79%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "scavoir",
+            "choses"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/x0024",
+        "extra": {},
+        "date": "1640-11-14",
+        "language": "French"
+    },
+    "pid": "huyg001/x0024",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.563\">\u2018Apres avoir examin\u00e9 la grande lettre, par laquelle Monsieur <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannius</span> pretend monstrer que son chant vaut mieux que celuy de Monsieur <span class=\"rpername\" title=\"Bo\u00ebsset, Antoine (1586-1643)\">Bo\u00ebsset</span>, dont il croit reprendre plusieurs fautes, et apres avoir consult\u00e9 les oreilles des bons maistres, afin d'estre asseur\u00e9 de ce que donne l'experience, j'ay enfin trouv\u00e9 et reconneu, que ce que je luy en ay escrit des la premiere fois, estoit veritable; \u00e0 scavoir que celuy de nostre Orf\u00e9e est beaucoup meilleur, et mieux conduict que le sien. Je ne veux pas dire la mesme chose que plusieurs de nos chantres, \u00e0 scavoir qu'un ange ne scauroit mieux faire que luy; car la theologie m'aprend que nous sommes bien au dessoubz de ces espritz celestes qui voient toutes choses en Dieu, selon leur essence et leur verit\u00e9, au lieu que nous ne connoissons icy que les effectz et l'escorce des choses, vivant en esperance de les voir dans la vie bienheureuse jusques au fond de leur propre nature, sans que rien nous demeure cach\u00e9\u2019.</p>\n<div class=\"summary\">\n<p lang=\"nl\" n=\"p2\" r=\"1.335\">Volgt eene zeer uitvoerige bestrijding van de kritiek van <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannius</span>.</p>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">De Paris, ce 14 Novembre 1640.</p>\n</div>\n</div>\n"
+}

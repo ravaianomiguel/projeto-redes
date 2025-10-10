@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07-15 (Mercier, Edmond - Groot, Hugo de)",
+                "id": "groo001/7446"
+            },
+            {
+                "score": "67%",
+                "title": "1645-07-29 (Mercier, Edmond - Groot, Hugo de)",
+                "id": "groo001/7454"
+            },
+            {
+                "score": "67%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "67%",
+                "title": "1648-08-31 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4863"
+            },
+            {
+                "score": "67%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "66%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "66%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "66%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "66%",
+                "title": "1664-11-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6362"
+            },
+            {
+                "score": "66%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "montpellier",
+            "excellence",
+            "dudit"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mercier, Edmond (fl. 1637-1645)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Stockholm (se)",
+        "pid": "groo001/7446",
+        "extra": {},
+        "date": "1645-07-15",
+        "language": "French"
+    },
+    "pid": "groo001/7446",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.303\">Monseigneur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.425\">Je n'ay rien \u00e0 adjouster aux gazettes icy incluses, sinon qu'il s'est esmeu une sedition \u00e0 Montpellier contre les collecteurs de quelques nouveaux imposts, si grande que la presence du gouverneur de la province n'a pas est\u00e9 capable d'empescher le meurtre de quelques-uns, ni le pillage et destruction de quelques maisons. Les habitans des villes circonvoisines tesmoignent estre dispos\u00e9s de mesme, ayans fait s\u00e7avoir \u00e0 ceux dudit Montpellier qu'ils tiennent bon et s'asseurent de leur secours en cas qu'on les veuille presser davantage. L'evesque dudit Montpellier, qui du temps de <span class=\"upername\">Henri IV</span> avoit la reputation d'estre un excellent predicateur, prescha Mardi dernier au Val-de-Grace devant la reine, et quoyqu'il soit septuagenaire, il ne laissa pas de remporter beaucoup de louange. Il est log\u00e9 chez moy, ou je luy ay prest\u00e9 les ouvrages sacrez de vostre Excellence, dont il fait grande estime.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.400\">Au reste, nostre imprimeur continue \u00e0 nous envoyer 9 espreuves par chaque semaine et nous promet de n'entreprendre aucun autre ouvrage avant que d'avoir entierement achev\u00e9 le vostre. S'il garde sa promesse, comme j'espere qu'il fera, nous en pourrons veoir la\nfin avant celle de cette ann\u00e9e. Dieu face que nous recevions bientost le reste de vostre coppie et que les premieres nouvelles qui nous viendront soyent celles de vostre heureux abord en Suede, afin d'en faire part aux amis de vostre Excellence, qui les attendent comme nous avec beaucoup d'impatience.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.553\">Voila (ce) que le temps me permet d'escrire, \u00e0 quoy j'adjousteray le voeu continuel que je fais pour le bon succes du voyage de vostre Excellence en qualit\u00e9, monseigneur, de son tres humble, tres obeissant et tres oblig\u00e9 serviteur,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\"><span class=\"rpername\" title=\"Mercier, Edmond (fl. 1637-1645)\">E. Mercier</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">De Paris, ce 15 Juillet 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.339\"><span class=\"i\">Adres:</span> A monseigneur/monseigneur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, conseiller de la <span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">reine de Suede</span> en ses conseils d'estat et priv\u00e9 et cy-devant son ambassadeur pr\u00e8s sa Majest\u00e9 tres chrestienne, \u00e0 Stockolme. 4. Port.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.359\"><span class=\"i\">Bovenaan de brief staat in een onbekende hand:</span> <span class=\"rpername\" title=\"Mercier, Edmond (fl. 1637-1645)\">E. Mercieri</span> ad <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>, 15 Iulii 1645.</p>\n</div>\n"
+}

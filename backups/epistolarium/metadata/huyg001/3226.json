@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-24 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/3226"
+            },
+            {
+                "score": "66%",
+                "title": "1639-07-04 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2153"
+            },
+            {
+                "score": "65%",
+                "title": "1636-03-13 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/1361"
+            },
+            {
+                "score": "63%",
+                "title": "1648-09-11 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/4870"
+            },
+            {
+                "score": "63%",
+                "title": "1636-05-23 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1388"
+            },
+            {
+                "score": "60%",
+                "title": "1624-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0876"
+            },
+            {
+                "score": "60%",
+                "title": "1641-05-28 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2720"
+            },
+            {
+                "score": "59%",
+                "title": "1646-09-07 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/4443"
+            },
+            {
+                "score": "58%",
+                "title": "1639-02-14 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3975"
+            },
+            {
+                "score": "58%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "kapitein"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hilten, Anthonie van (-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3226",
+        "extra": {},
+        "date": "1643-02-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3226",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.303\">Wilt gij zorg dragen voor de ingesloten brieven en mijne nicht, de weduwe van <span class=\"upername\">kapitein Schelkens</span>, helpen, wier zoon <span class=\"upername\">Jacob</span> nu voor de derde maal door de Staten van Holland op de nominatie is geplaatst voor vaandrig, thans bij de compagnie van wijlen <span class=\"upername\">kapitein Cruningen</span>?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Utrecht, le 14/24<span class=\"sup\">e</span> de Febvrier 1643.</p>\n</div>\n</div>\n"
+}

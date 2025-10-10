@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-12-27 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3904"
+            },
+            {
+                "score": "82%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "81%",
+                "title": "1642-12-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5981"
+            },
+            {
+                "score": "81%",
+                "title": "1645-01-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7274"
+            },
+            {
+                "score": "81%",
+                "title": "1645-01-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7229"
+            },
+            {
+                "score": "81%",
+                "title": "1636-08-26 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2727"
+            },
+            {
+                "score": "81%",
+                "title": "1642-07-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5813"
+            },
+            {
+                "score": "81%",
+                "title": "1640-01-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4453"
+            },
+            {
+                "score": "81%",
+                "title": "1640-10-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4897"
+            },
+            {
+                "score": "81%",
+                "title": "1644-05-23 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6877"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "consulatum",
+            "munus",
+            "alternis",
+            "munia",
+            "vicibus",
+            "fisci",
+            "quamprimum",
+            "interea",
+            "scripsi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3904",
+        "extra": {},
+        "date": "1638-12-27",
+        "language": "Latin"
+    },
+    "pid": "groo001/3904",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.307\">Scripsi nuper de Delfensibus senatoribus; nunc hoc addam amotos a consulatu omnes regendi veteres: <span class=\"upername\">Dussenum</span> et <span class=\"rpername\" title=\"Meerman, Dirk (1572-1647)\">Didericum Meermanum</span> specie thesaurariorum, quod munus huic sortito obtigit, et <span class=\"rpername\" title=\"Adrichem, Joost Jacobsz van (1574-1653)\">Adrichemum</span> praefectura pupillari. Ita nunc nominandi sex novi consulares, inter quos nemo erit, qui consulatum unquam gessit excepto Lodestenio; quo id fiat consilio ex proxima electione augurabimur. Ego cognatum Gravium consulatum adepturum puto, qui et novus et ambitiosus est, nequid ulterius dicam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.388\">Hollandi nostri super patrocinio fisci necdum quippiam constituere; ajunt sibi nominationem competere, quia verba Foederis ita habent fisci et procuratoris generalis munia in unum quamprimum conflanda idque munus - N.B. - vicibus alternis conferendum; quae indicare videntur id, quod de alternis vicibus dicitur, tunc primum locum habiturum cum duo ista munia in unum coaluerint, quod in <span class=\"rpername\" title=\"Kinschot, Nicolaes van (1585-1660)\">Kinschotio</span> primum evenit. Ille, quem id munus affectare antea scripsi, ambit Schiedamensem syndicatum, eum rursus relicturus, si alterius dignitatis potiatur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.388\">Nos interea quiescimus et foro, ut solemus, operam damus tantum de Brisaco et publico et privato tuorum nomine solliciti, cujus captae nuntius utinam quamprimum ad nos veniat.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.245\">Interea tibi, uxori, liberis omnia in proximum annum et sequentes fausta ac salutaria precamur.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Vale.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.434\">Tibi obseqentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Hagae, XXVII Decembris 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.433\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> Ambassadeur de la Reine et couronne de Su\u00e8de prez le Roy Tr\u00e8schrestien A Paris.</p>\n<p lang=\"?\" n=\"p10\" r=\"1.024\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 27 Dec. 1638 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.240\"><span class=\"i\">En boven aan de brief:</span> Rec. 8 Ian.</p>\n</div>\n"
+}

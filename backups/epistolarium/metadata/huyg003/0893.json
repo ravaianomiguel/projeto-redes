@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "enuoye",
+            "trouu\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-09-13 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0893"
+            },
+            {
+                "score": "84%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "83%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "83%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "82%",
+                "title": "1662-07-17 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1034"
+            },
+            {
+                "score": "82%",
+                "title": "1661-06-21 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0869"
+            },
+            {
+                "score": "82%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "82%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "81%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "81%",
+                "title": "1675-08-09 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2046"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-09-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0895",
+            "huyg003/0894",
+            "huyg003/0896"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/0893",
+        "language": "French"
+    },
+    "pid": "huyg003/0893",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 13. Septembre 1661.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.486\">Apres auoir enuoy\u00e9 ma derniere a la poste J'ay trouu\u00e9 ce billet cy ioint, dont elle parloit, sur ma Table parmy d'autres papiers. telles beueu\u00ebs me sont assez ordinaires comme vous s\u00e7auez. Je vous enuoye aussi ce que Je vous y ay promis.\nC'est une proposition de Monsieur <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbes</span>. Il pense auoir trouu\u00e9 la demonstration de deux moyennes proportionelles entre deux lignes donnees. Et a eu assez de confidence pour la mettre entre les mains du Roy.\nSa Majest\u00e9 l'a donnee a Monsieur le Cheualier <span class=\"rpername\" title=\"Neile, Paule (1613-1686)\">Neile</span> pour la faire examiner dans nostre Societ\u00e9.\nMais Monsieur le Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brunker</span> l'ayant veu\u00eb deuant qu'elle fut produite en public, en fit aussi tost une refutation, dont voycy la Copie escritte de sa main propre qu'il vous enuoye auec son treshumble seruice. Voyl\u00e0 tout ce que J'ay le loisir de vous dire a present, sinon que Je suis parfaitement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur, <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n</div>\n"
+}

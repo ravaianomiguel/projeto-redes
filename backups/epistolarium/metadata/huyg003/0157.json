@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-05-15 (Huygens, Christiaan - Lipstorp, Daniel)",
+                "id": "huyg003/0157"
+            },
+            {
+                "score": "83%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "82%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "82%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "82%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            },
+            {
+                "score": "82%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "82%",
+                "title": "1621-12-03 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0710"
+            },
+            {
+                "score": "82%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "82%",
+                "title": "1608-11-23 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0148"
+            },
+            {
+                "score": "82%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "febri",
+            "quum",
+            "dies"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Lipstorp, Daniel (1631-1684)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0157",
+        "extra": {},
+        "date": "1653-05-15",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0157",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.253\">Equidem merito febri meae irascor quae et literarum et literatorum consortio privat me penitus integrum jam fere mensem; at impensius quoque odisse coepi postquam iam me tuo conspectu Vir Clarissime prohibuisse intellexi.\nQuod si nunc etiam me invisere tibi cordi est, uti literis Tuis amantissimis significasti, scito ad confabulandum satis mihi virium suppetere atque animi, per eos dies quibus <span class=\"i\">\u1f00\u03c0\u03bf\u03c1\u03ae\u03c4\u03bf\u03c2</span> sum, uti hodie, et perendiu denuo et per alternos dies sequentes uti in tertiana febri contingere nosti.\nat profect\u00f2 mi <span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpi</span> operae praetium non tuleris, etiamsi sanum ac vegetum invisas, non morbo et macie attenuatum qualis nunc sum. Causam mali cum studijs meis et diligentiae imputas, novi ego hic errare te, quum sim optime mihi conscius, quam otiose totum trimestre spatium contriverim, unius valetudinis causa quam ne sic quidem mihi restituere potui.\nLibri isti in auctione empti, quod non \u00e0 <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span> mihi sed \u00e0 Te mitterentur demiratus fui, quum certo putarem ipsi me hoc negotij imposuisse pro familiaritate quae nobis pridem intercessit; verum si (quod suspicor) supino errore meo factum est ut Tuis literis librorum nomina <span class=\"corr\">insererentur</span>, quaeso ne meae inverecundiae impudentiaeve admissum imputes. Vix jam te rogare audeo ut venditorem admoneas de supplendis ijs quae desunt folijs, sine quibus tamen compingi volumen istud nollem. Argentum quod pro utroque expendisti ecce restituo, de caetero plurimum tibi debens gratiarum pro ea quam mihi dedisti opera. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">15 Maj. 1653.</p>\n</div>\n</div>\n"
+}

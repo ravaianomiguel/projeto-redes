@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "aliquot"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1695-08-16 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0153"
+            },
+            {
+                "score": "87%",
+                "title": "1696-09-07 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0175"
+            },
+            {
+                "score": "85%",
+                "title": "1696-08-28 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0173"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "84%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "84%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "84%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "84%",
+                "title": "1624-01-21 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0873"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "11-48"
+        },
+        "date": "1695-08-16",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Firenze (it)]",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0153",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0153",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Illustrissimo, Celeberrimo, Doctissimo Domino <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabechi</span>\n<span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span> S:P:D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.258\">Ante hac, Vir Illustris, Tibi, per R: P. Danielem a Papenbroek, e Societate Jesu Sacerdotem, misi litteras a me ad Regiam Societatem Londinensem datas, et Latine versas. Quum autem reliquae a me scriptae epistolae nunc etiam Latino idiomate sint impressae (ut Viri Docti, cum in Italia, tum alibi, participes reddantur vilium meorum laborum, qui in exteris regionibus pluris fiunt, quam sperare unquam sustinueram) mihique visum fuerit eas Celeberrimo Tuo nomini inscribere; statui hisce Te hujus rei certiorem facere. Quoniam vero sub finem Octobris navis Roterodamo Liburnum profectura est, ea occasione, nisi forte melior se mihi interim obtulerit, Tibi libros, in dedicatione memoratos, missurum me recipio.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.191\">Non possum quin his addam, ante aliquot hebdomadas serenissimum Electorem Palatinum, una cum Augustissima sua Conjuge et Genitrice, variisque Viris Illustribus, me eo inaltasse honore, ut domi meae se aliquot mearum detectionum contemplatione oblectare voluerint.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.082\">Denique, ut hisce meis conatibus, utpote a Celeberrimi Tui nominis devotissimo et obstrictissimo cliente profectis, aequi bonique consulere velis, etiam atque etiam rogo.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.084\">Vale Vir Illustris, ac mihi fave.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Dabam Delfis Batavorum XVII Kalendas Septembris. MDCXCV.</p>\n</div>\n<p lang=\"?\" n=\"p7\" r=\"1.039\">P: S. Si quas Tibi, Vir Illustris, ad me dare placuerit litteras, eas, hac inscriptione notatas:\n<br/>Aan <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonij van Leeuwenhoek</span>\n<br/>tot Delft\n<br/>in Holland.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.203\">ordinario tantum tradas veredario, nec dubites, quin mihi hoc pacto in manus sint venturae.</p>\n</div>\n"
+}

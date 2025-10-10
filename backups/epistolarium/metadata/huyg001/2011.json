@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-12-18 (Huygens, Constantijn - Reventlow, Ditlev)",
+                "id": "huyg001/2011"
+            },
+            {
+                "score": "50%",
+                "title": "1665-01-15 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6392"
+            },
+            {
+                "score": "49%",
+                "title": "1643-06-08 (Naerssen, Revixit van - Huygens, Constantijn)",
+                "id": "huyg001/3269"
+            },
+            {
+                "score": "49%",
+                "title": "1644-06-20 (Spiring Silvercrona, Petter - Groot, Hugo de)",
+                "id": "groo001/6922"
+            },
+            {
+                "score": "49%",
+                "title": "1638-09-25 (Calandrini, Guillelmo - Huygens, Constantijn)",
+                "id": "huyg001/1964"
+            },
+            {
+                "score": "49%",
+                "title": "1640-08-13 (Huygens, Constantijn - Beuninghausen en Dorwardt, van)",
+                "id": "huyg001/2484"
+            },
+            {
+                "score": "49%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            },
+            {
+                "score": "49%",
+                "title": "1666-04-08 (Huygens, Constantijn - Laurens, Philippe Guillaume de)",
+                "id": "huyg001/6542"
+            },
+            {
+                "score": "49%",
+                "title": "1666-10-14 (Huygens, Constantijn - B\u00e9ranger, Pierre de)",
+                "id": "huyg001/6584"
+            },
+            {
+                "score": "49%",
+                "title": "1630-11-20 (Nassau-Dietz, Ernst Casimir van - Huygens, Constantijn)",
+                "id": "huyg001/0558"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "noorwegen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Reventlow, Ditlev (1600-1664)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[K\u00f8benhavn (dk)]",
+        "pid": "huyg001/2011",
+        "extra": {},
+        "date": "1638-12-18",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2011",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.244\">Z.H. zou gaarne zien, dat het verbod aan den valkenier <span class=\"upername\">de Ghier</span>, om valken te vangen in Noorwegen, nadat eerst de toestemming was gegeven, weer werd ingetrokken. Noorwegen is immers groot genoeg, om er twee valkeniers heen te zenden met dat doel.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.218\">A la Haye, ce 18<span class=\"sup\">e</span> de Decemb. 1638.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Epstein, Johann (-1644)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2778A",
+        "senderLoc": "[Hamburg (de)]",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1636-10-15",
+        "language": "French"
+    },
+    "pid": "groo001/2778A",
+    "keywords": {
+        "words": [
+            "camp\u00e9es",
+            "portent",
+            "lettres",
+            "est"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-10-15 (Epstein, Johann - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/2778A"
+            },
+            {
+                "title": "1636-01-22 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "score": "60%",
+                "id": "groo001/2447"
+            },
+            {
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "score": "60%",
+                "id": "groo001/6134"
+            },
+            {
+                "title": "1637-08-20 (Marin, Charles - Groot, Hugo de)",
+                "score": "59%",
+                "id": "groo001/3214"
+            },
+            {
+                "title": "1635-11-07 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "score": "59%",
+                "id": "groo001/2348"
+            },
+            {
+                "title": "1635-11-27 (Groot, Hugo de - Marin, Charles)",
+                "score": "59%",
+                "id": "groo001/2367"
+            },
+            {
+                "title": "1635-12-18 (Groot, Hugo de - Peblicz, Hans Georg)",
+                "score": "58%",
+                "id": "groo001/2396"
+            },
+            {
+                "title": "1635-08-02 (Groot, Hugo de - Otto)",
+                "score": "58%",
+                "id": "groo001/2213"
+            },
+            {
+                "title": "1638-01~ (Epstein, Johann - Groot, Hugo de)",
+                "score": "58%",
+                "id": "groo001/3437A"
+            },
+            {
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "score": "58%",
+                "id": "groo001/5925"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.408\">Je viens cejourduy recevoir lettres de Hambou[r]g du 23 Septembre, qui portent qu'alors les arm\u00e9es, la suedoise et saxonne, estoient encor camp\u00e9es l'une contre l'aultre avec apparence d'une bataille. Lunebourg s'estoit joinct avec <span class=\"rpername\" title=\"Sachsen, Johann Georg von (1585-1656)\">Saxe</span>, lequel a receu un renfort de <span class=\"rpername\" title=\"G\u00f6tz, Johann von (1599-1644)\">Goez</span>. Led[it] Goz est retourn\u00e9 de de\u00e7a le Weser, a pris Soest, assieg\u00e9 Dortmund et defait les trouppes hessiennes, camp\u00e9es devant Ham. Le <span class=\"rpername\" title=\"Hessen-Kassel, Wilhelm V von (1602-1637)\">landgr[ave] de Cassel</span> est party fort content de La Haye le 29 du pass\u00e9; il a traitt\u00e9 en diligence avec monsieur <span class=\"rpername\" title=\"Girard, Hercule (1588-1637)\">Charnass\u00e9</span>. Les 1000 chevaux, levez au Li\u00e8ge pour France, marchent vers le Rhin; on croyt qu'ils iront au secours dud[it] langrave. Les dernieres lettres d'Holande sont du 5 du courrant; qui portent que le <span class=\"upername\">prince d'Orenge</span> est encor en campagne et qu'on y fait encor des preparatifs pour un grand exploict. Par l\u00e0 on peult juger que les nouvelles de la defaite des Saxons et la prise de Zel est faulse.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.127\">D[ominus] <span class=\"upername\">Lofler</span> s'est retir\u00e9 de Francfort et est arriv\u00e9 en Holande avec un grand hazard.</p>\n</div>\n"
+}

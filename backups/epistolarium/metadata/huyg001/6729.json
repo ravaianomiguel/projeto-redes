@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "adel",
+            "quaestie",
+            "parlement"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-10-31 (Huygens, Constantijn - Langes de Montmirail, Fr\u00e9d\u00e9ric de)",
+                "id": "huyg001/6729"
+            },
+            {
+                "score": "71%",
+                "title": "1642-03-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5648"
+            },
+            {
+                "score": "70%",
+                "title": "1641-09-14 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5366"
+            },
+            {
+                "score": "69%",
+                "title": "1640-12-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4990"
+            },
+            {
+                "score": "69%",
+                "title": "1642-12-13 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5999"
+            },
+            {
+                "score": "68%",
+                "title": "1641-02-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5077"
+            },
+            {
+                "score": "68%",
+                "title": "1642-11-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5962"
+            },
+            {
+                "score": "68%",
+                "title": "1640-05-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4666"
+            },
+            {
+                "score": "68%",
+                "title": "1637-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3073"
+            },
+            {
+                "score": "68%",
+                "title": "1641-03-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5113"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-10-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "Langes de Montmirail, Fr\u00e9d\u00e9ric de (1630-1697)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6729",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6729",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.260\">Ik heb wel dertig brieven uit Oranje liggen en kan niet alle dadelijk beantwoorden. Maar hierbij gaat een antwoord aan het Parlement. Z.H. schrijft naar Engeland over die quaestie van den adel, doch in Frankrijk is diezelfde\nquaestie opgeworpen, hoor ik. <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> heeft twaalf grieven tegen de uitspraak van het Parlement .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 31<span class=\"sup\">e</span> Octob. 1669.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.316\">De heer <span class=\"rpername\" title=\"Pomponne, Simon Nicolas Arbauld de (1618-1699)\">de Pomponne</span> zal zijn best doen voor de zaak van den adel.</p>\n</div>\n"
+}

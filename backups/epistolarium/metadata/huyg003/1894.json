@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "rhomboide",
+            "crystal",
+            "refractions",
+            "eau"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-07-08 (Pardies, Ignace-Gaston - Huygens, Christiaan)",
+                "id": "huyg003/1894"
+            },
+            {
+                "score": "77%",
+                "title": "1664-07-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1242"
+            },
+            {
+                "score": "77%",
+                "title": "1663-02-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1097"
+            },
+            {
+                "score": "77%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "76%",
+                "title": "1639-06-19 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3207"
+            },
+            {
+                "score": "75%",
+                "title": "1639-10-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3212"
+            },
+            {
+                "score": "75%",
+                "title": "1662-12-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1080"
+            },
+            {
+                "score": "75%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "75%",
+                "title": "1661-09-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0887"
+            },
+            {
+                "score": "75%",
+                "title": "1666-11-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1563"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-07-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Pardies, Ignace-Gaston (1636-1673)",
+        "pid": "huyg003/1894",
+        "language": "French"
+    },
+    "pid": "huyg003/1894",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.667\">Je vous envoye Monsieur les cayers que vous avez bien eu la bont\u00e9 de vouloir examiner.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.426\">En sortant de chez vous je vis chez Monsieur l'<span class=\"rpername\" title=\"Picard, Jean (1620-1682)\">abb\u00e9 Picard</span> le crystal qui fait deux refractions, et il me semble qu'il n'est pas si malais\u00e9 que je m'estois imagin\u00e9, d'expliquer c\u00e9t effet. Je suis fort tromp\u00e9 si l'on ne peut d\u00e9monstrer que si l'on taillait plusieurs pieces de verre en rhomboide et qu'on les mit simplement l'une sur l'autre pour en faire un rhomboide total, il s'y feroit deux refractions. Pour en faire l'experience plus ais\u00e9ment, j'ay mis deux glaces dans l'eau qui estoient inclin\u00e9es l'une vers l'autre a peu pres de l'angle aigu de ce crystal, et j'ay vu double un objet qui estoit au fond de l'eau. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.426\">Vostre treshumble serviteur <span class=\"rpername\" title=\"Pardies, Ignace-Gaston (1636-1673)\">Pardies</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Vendredy 8 Juillet 1672.</p>\n</div>\n</div>\n"
+}

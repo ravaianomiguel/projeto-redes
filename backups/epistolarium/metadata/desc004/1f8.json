@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f8"
+            },
+            {
+                "score": "82%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "81%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "81%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "81%",
+                "title": "1643 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6421"
+            },
+            {
+                "score": "81%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "80%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "80%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sarasa, Alfonse Antonio)",
+                "id": "huyg003/0117"
+            },
+            {
+                "score": "80%",
+                "title": "1607-01 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0093"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sanguinis",
+            "progredior",
+            "pede",
+            "cordis",
+            "qu\u00e0m",
+            "qu\u00e2",
+            "motu",
+            "melius",
+            "multo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f8",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-421-f8",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f8",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.307\">Parum quidem progredior, sed progredior tamen; sum\njam in describend\u00e2 nativitate mundi, in qu\u00e2 spero me\ncomprehensurum maximam Physicae partem. Dicam autem\nme, relegendo primum caput Geneseos, non sine miraculo\ndeprehendisse, posse secundum cogitationes meas totum\nexplicari multo melius, uti quidem mihi videtur, qu\u00e0m\nomnibus modis quibus illud interpretes explicuerunt, quod\nantehac nunquam speraveram; nunc ver\u00f2, post novae meae\nPhilosophiae explicationem, mihi propositum est clare ostendere illam cum omnibus Fidei veritatibus multo melius\nconsentire, qu\u00e0m <span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristotelicam</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.271\">Quantum ad illud, quo laboras, sanguinis per nares\nprofluvium, periculosum est, et praecavendum; praeter\nacetum, sinapi, sal et aromata, debes etiam abstinere vino,\n<span class=\"pageBreak\"/>\net maxime croco, atque omnibus violentis commotionibus\ntum animi tum corporis, necnon fugere rheumatisma;\nquae omnia si non sufficiant nec possint communia remedia\nmalum sistere, suadeo ut venae in pede sinistro sectionem\ntentes, siquidem sanguis per narem sinistram, aut etiam\nper ambas pariter effluat; in dextro autem pede, si potissimum per dextram; prim\u00e2 autem vice unum tant\u00f9m aut\nalterum cochleare sanguinis mittas, deinde post aliquod\nintervallum tantumdem iterum, atque ita deinceps usque\nad duas aut tres uncias, unius aut alterius horae spatio.\nTutissimum hoc est quod sciam remedium; sed nolim\ndicas \u00e0 me profectum esse, ne quis putet me velle Medicinam\ntractare.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.309\">Annon nosti Londini celebrem quendam Medicum nomine\nHervaeum qui librum <span class=\"i\">de Motu cordis et Circulatione sanguinis</span>\n<span class=\"pageBreak\"/>\nconscripsit? Quis homo est? Equidem de motu cordis nihil\ndicit, quod in aliis jam non extaret, neque illi per omnia\nassentior; sed quantum ad circulationem sanguinis triumphat, ipsique honor debetur quod fuerit primus inventor,\nin quo Medicina ei multum debet. Is promittebat alios quosdam Tractatus, sed nescio an quippiam postea ediderit;\ntalia enim opuscula magis digna sunt quae lucem aspiciant,\nqu\u00e0m magnus numerus crassorum voluminum, quibus\ncharta inutiliter commaculatur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.164\">Caveto tibi \u00e0 duobus praejudiciis: scilicet possibilitate\nvacui, et de vi qu\u00e2 lapis descendit, quam gravitatem ejus\nvocamus, quod ea aequalis semper permaneat in lapide;\nhaec enim talia sunt, quae vulgo aestimantur esse vera, licet\nsint falsissima.Sed esto certus quod sum etc.</p>\n</div>\n"
+}

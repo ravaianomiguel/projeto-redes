@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "ans",
+            "vescu",
+            "aage",
+            "meurent",
+            "reste",
+            "luij",
+            "personnes",
+            "bourgemestre",
+            "boiste",
+            "partagez",
+            "fiebure",
+            "annees",
+            "portant",
+            "pourquoij",
+            "residence",
+            "dessoubs",
+            "restent",
+            "quoij",
+            "moij",
+            "padre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-10-30 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1771"
+            },
+            {
+                "score": "79%",
+                "title": "1669-11-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1776"
+            },
+            {
+                "score": "76%",
+                "title": "1669-11-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1781"
+            },
+            {
+                "score": "75%",
+                "title": "1669-11-21 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1778"
+            },
+            {
+                "score": "74%",
+                "title": "1669-08-22 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1755"
+            },
+            {
+                "score": "73%",
+                "title": "1669-08-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1756"
+            },
+            {
+                "score": "64%",
+                "title": "1684-03-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2331"
+            },
+            {
+                "score": "64%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg003/0250"
+            },
+            {
+                "score": "64%",
+                "title": "1676-02-20 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg003/2087"
+            },
+            {
+                "score": "64%",
+                "title": "1641-09-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5360"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-10-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1772"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Lodewijk (1631-1699)",
+        "pid": "huyg003/1771",
+        "language": "French"
+    },
+    "pid": "huyg003/1771",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye le 30 octobre 1669.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.489\">J'aij receu depuis peu de jours deux de vos lettres la premiere vieille de 6. sepmaines l'autre de 15. jours. Tout ce que vous auez envoy\u00e9 \u00e0 Mon Pere je dis jeux de verre, verres pour la lunette, description de vostre clavier etc. est bien arriv\u00e9, comme vous aurez appris sans doute par luij mesme de temps en temps. Je ne scaij pourquoij Monsieur <span class=\"upername\">van der Mijle</span> a voulu ouvrir la boiste ou vous dites avoir mis la Perruque, car il me l'a baillee toute n\u00fce sans boiste ou enveloppe aucune. Il est vraij que les do\u00fcaniers la pourroijent avoir ouverte, mais aussi devroit il me l'auoir dit.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.401\">J'advo\u00fce que mon calcul des aages n'est pas tout \u00e0 fait juste mais il ij a si peu \u00e0 dire que cela n'est aucunement considerable, et d'autant moins que la table Angloise, sur laquelle nous nous fondons, n'est pas dans ceste derniere justesse aussi bien, mais comme dit cet Autheur, \u2018<span class=\"i\">those numbers are practically neere enough to the truth</span>, <span class=\"i\">for men doe not die in exact proportions nor in fractions</span>\u2019. Voijl\u00e0 donc la methode dont je me suis servij. Je compte premierement les annees que toutes ces 100. personnes ensemble doivent avoir vescu, qui sont en tout 1822. annees, ce que vous verrez prouv\u00e9 dans la page qui suit.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.446\"><table>\n<tr>\n<td>Les 36 personnes qui meurent au dessoubs de 6. ans ont vescu l'un portant l'autre 3. ans, qui fait</td>\n<td>108 ans.</td></tr>\n<tr>\n<td>Les 24. qui meurent entre 6. et 16. ont vescu l'un portant l'autre 11. ans, qui fait</td>\n<td>264.</td></tr>\n<tr>\n<td>Les 15. qui meurent entre 16. et 26. ont vescu 21. ans, qui fait</td>\n<td>315.</td></tr>\n<tr>\n<td>les 9. entre 26. et 36. ont vescu 31. ans, qui fait</td>\n<td>279.</td></tr>\n<tr>\n<td>les 6. entre 36. et 46. ont vescu 41. ans, qui fait</td>\n<td>246.</td></tr>\n<tr>\n<td>les 4. entre 46. et 56. ont vescu 51. ans, qui fait</td>\n<td>204.</td></tr>\n<tr>\n<td>les 3. entre 56. et 66. ont vescu 61. ans, qui fait</td>\n<td>183.</td></tr>\n<tr>\n<td>les 2. entre 66. et 76. ont vescu 71. ans, qui fait</td>\n<td>142.</td></tr>\n<tr>\n<td>Et l'un qui meurt entre 76. et 86. a vescu 81. ans</td>\n<td>81.</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>somma 1822 ans</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p5\" r=\"1.438\">Ces 1822. ans partagez esgalement entre 100. personnes il vient pour chacun 18. ans et environ 2. mois, qui est l'aage de chaque personne cr\u00e9ee ou conce\u00fce, l'une portant l'autre. Car notez en passant que c'est des personnes conce\u00fces que l'Anglois parle, et il en peut bien tenir registre aussi bien que de ceux qui sont n\u00e9z, parce que les fausses couches entrent aussi dans ses observations.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.126\">Or pour venir \u00e0 nostre compte et specifier combien il reste de vie \u00e0 chaque personne d'un tel ou d'un tel aage, voyla comme je faij.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.462\">J'oste premierement les 108. ans (qui est l'aage des 36. enfans qui meurent au dessoubs des 6. ans) de tout ce nombre de 1822. ans; reste 1714. ans, lesquels doivent estre partagez entre les 64. personnes qui restent, ce qui fait pour chacun, c'est \u00e0 dire pour chaque enfant de 6. ans, 26. ans et environ 10. mois de sorte qu'il leur reste encor \u00e0 vivre au susdit aage de 6. ans, 20. ans et 10. mois.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.484\">En suite ostez de ces 1714. ans, l'aage des 24. personnes qui meurent entre 6. et 16. (qui est 264. ans) il restera 1450. Lesquels se doivent partager entre les 40. personnes qui restent, ce qui fait pour chacun d'eux. c'est \u00e0 dire pour chaque per-</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.698\"><table>\n<tr>\n<th colspan=\"2\"/>\n<th>ans</th>\n<th>mois</th></tr>\n<tr>\n<td>sonne de 16. ans</td>\n<td>36. ans et 3. mois, de sorte qu'il leur reste de vie</td>\n<td>20.</td>\n<td>3.</td></tr>\n<tr>\n<td>Pour ceux de 26.</td>\n<td>il viendra 45. ans 4. mois, ou pour leur reste</td>\n<td>19.</td>\n<td>4.</td></tr>\n<tr>\n<td>Pour ceux de 36.</td>\n<td>53. ans 6. mois; pour leur reste</td>\n<td>17.</td>\n<td>6.</td></tr>\n<tr>\n<td>Pour ceux de 46.</td>\n<td>61. ans. Pour leur reste</td>\n<td>15.</td>\n<td>-.</td></tr>\n<tr>\n<td>Pour ceux de 56.</td>\n<td>67. ans et 6. mois. Pour leur reste</td>\n<td>12.</td>\n<td>8.</td></tr>\n<tr>\n<td>Pour ceux de 66.</td>\n<td>74. ans 4. mois. Pour leur reste</td>\n<td>8.</td>\n<td>4.</td></tr>\n<tr>\n<td>Pour ceux de 76.</td>\n<td>81. ans. Pour leur reste</td>\n<td>5.</td>\n<td>0.</td></tr>\n<tr>\n<td>Pour ceux de 86.</td>\n<td>Rien</td>\n<td>0.</td>\n<td>-.</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p10\" r=\"1.531\">Lors que je veux determiner l'aage d'une personne qui est entre 36. et 46. par exemple, comme vous et moij, je regle leur annees futures \u00e0 proportion de celle qu'ils ont exced\u00e9 plus ou moins ledit nombre de 36. et ainsi du reste.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.328\">En suite de ce que dessus je ne comprends pas la raison de vostre calcul de 4. contre 3. car \u00e0 mon advis la partie est environ esgale lors qu'on gage qu'une personne de 6. ou une de 16. vivront environ encor 20. ans. J'attends donc vos raisons comme je vous aij envoij\u00e9 les miennes.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.372\">Par mes dernieres vous aurez appris l'histoire de la brutalit\u00e9 du <span class=\"upername\">Comte de Rieux</span>. Il estoit cit\u00e9 pour le 28. de ce mois, mais n'estant pas comparu, le Fiscal a obtenu en vertu du defaut, prise de corps sur sa personne. Il est tousiours chez Monsieur l'Ambassadeur et passeroit apparemment son temps\nassez mal si on le pouvoit attrapper hors de l\u00e0. Il a fait offrir de nouveau de demander pardon, et mesme \u00e0 genoux, si on veut, aux dames, mais leurs meilleurs amis leur conseillent de laisser faire la Justice par laquelle il sera bannij sans contredit, et \u00e0 mon advis aussi c'est la meilleure satisfaction qu'elles puissent avoir. nous avons sceu aujourdhuij de France que sa mere qu'on dit estre une fort sage femme, est dans une colere terrible contre luij, et estant sur le point de traitter du Gouvernement de Saint Malo pour luij elle en a rompu le march\u00e9 tout net sur l'advis de cette vilaine action.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.373\">A leijde il n'ij a point de peste, mais c'est une espece de fiebure contagieuse qui ne vaut gueres mieux qui ij regne. Les Eglises sont fermees faute de ministres, et la maison de ville faute de Bourgemestre et Eschevins dont il n'ij en a plus gueres sur pied, nostre bon Amij <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">de Leeuwen</span> qui a este fait aussi Bourgemestre depuis peu, a eu sa bonne part de ceste maladie. un de ses enfans en est mort et presque tout le reste auec tous ses domestiqnes ont est\u00e9 ou sont encor malades. Pour luij il se porte beaucoup mieux qu'il n'a fait et semble hors de danger.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.297\">le Frere <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershill</span> a eu une forte fiebvre tierce aussi: mais est presque guerij, mais la pauvre Mademoiselle <span class=\"rpername\" title=\"Dorp, Ida van (1628-1681)\">Ida</span> est tousiours fort mal de sa fiebure quarte, qui luij a bien diminu\u00e9 sa belle humeur.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.433\">Le savoijard n'est pas encor arriv\u00e9.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.623\">Je vous felicite du bon succes de vos Longitudes mais il nous tarde bien de voir ces belles observations de Monsieur <span class=\"rpername\" title=\"Vend\u00f4me, Fran\u00e7ois de (1616-1669)\">de Beaufort</span> dont vous parlez. Je doute presque si vous ne les aurez pas envoij\u00e9es \u00e0 Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">van Beuningen</span> dans ceste lettre \u00e0 grand volume.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.495\">Mais pourquoij ne nous l'eussiez vous pas mand\u00e9s. Le Signor Padre ne manquera pas sans doute de vous mander comme il a compar\u00e9 vostre sejour en France et le credit que vous ij acquerrez, \u00e0 celuij de Joseph en Egijpte, et comme il fait estat que luij mesme a la teste de nous tous, vous ij irons trouver encor un de ces jours.</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.469\">On m'a propos\u00e9 ces jours passez la Residence \u00e0 la Cour d'Espagne, \u00e0 la place de feu Monsieur <span class=\"upername\">Rhede</span>, quoij que soubs caractere different, et je pense que j'en pourrois venir \u00e0 bout, mais le mal est que la plus grande partie des profits, qui estoit cette immunit\u00e9 d'Imposts, en est ostee. Je pense que je pourrois avoir de gages quelques 7. ou 8 mille livres, outre l'extraordinaire. Et je ne s\u00e7aij \u00e0 quoij je me resoudrois bien \u00e0 la fin; sur tout si une autre certaine affaire qui a est\u00e9 depuis peu en fort bon termes et n'est pas encor entierement desesperee, ne reussit pas. mandez moij un peu vostre aduis sur cette residence, une des plus grandes difficultez que j'ij trouve, c'est l'aage del Signor Padre que selon les apparences je ne devrois plus faire estat de revoir. Adieu.</p>\n</div>\n"
+}

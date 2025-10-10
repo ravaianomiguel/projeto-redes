@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-11-12 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7143"
+            },
+            {
+                "score": "92%",
+                "title": "1640-10-13 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4875"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "91%",
+                "title": "1639-11-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4366"
+            },
+            {
+                "score": "91%",
+                "title": "1641-06-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5229"
+            },
+            {
+                "score": "91%",
+                "title": "1641-03-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5101"
+            },
+            {
+                "score": "91%",
+                "title": "1637-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3185"
+            },
+            {
+                "score": "91%",
+                "title": "1641-02-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5072"
+            },
+            {
+                "score": "91%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "91%",
+                "title": "1644-02-06 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6695"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gallicis",
+            "minime"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/7143",
+        "extra": {},
+        "date": "1644-11-12",
+        "language": "Latin"
+    },
+    "pid": "groo001/7143",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.077\">Excusationes praetermitto; sunt enim eae comes quidem, sed apud me, qui de affectu Claritatis vestrae in me nec dubito nec dubitandi causas habeo, minime necessariae.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.196\">De classe Suedica, de <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescalli Hornii</span> rebus tempore aliquo opus est, ut ea quae per nebulam conspicimus, conspiciamus in apertiore luce. Et Blomii et Thyssonii\nlaudibus\nfaveo. Cum literis reperta sit per Lubecam via, speramus et ego et dominus <span class=\"upername\">Hambraeus</span> nos aliquid ex Suedia, quod ad nos pertineat, accepturos. Batavi hoc anno res Dani, quanquam ipsis infestissimi, magis quam suas egere. Utinam ne saepius peccent talia.\nDe domini <span class=\"rpername\" title=\"Wrangel, Helmut (1600-1647)\">Wrangelii</span> processibus gaudeo, nec minus de adventu in Suediam illustrissimi <span class=\"upername\">comitis de La Gardii</span> et cum eo Gerii et <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>. Omnia eis opto prosperrima.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.232\">Habemus hic reginam Angliae, quae res regis mariti sui commendat, sed exigua cum spe, quamdiu Gallia tam gravibus extra bellis occupatur. Mittuntur ad exercitum qui est ad superna Rheni, pecuniae et supplementa. Et quando controversiae istae Transamasianae iam temporariam transactionem recepere, speratur fore, ut <span class=\"upername\">Hassicae</span> copiae equestres et pedestres minime spernendae se Gallicis earum partium adiungant. Reginae Hispanicae mors luctum hic nobis indicit. Mittuntur in Catalaniam cohortes satis multae. <span class=\"upername\">Magalottius</span>, qui Gallicis copiis inter Saram et Mosellam praeest, Longuiacum obsedit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.117\">Deus, clarissime domine, Claritatem vestram servet ac prosperet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.293\">Claritatis vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, XII Novembris 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

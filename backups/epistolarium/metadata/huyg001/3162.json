@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-20 (Donia, Franciscus van - Huygens, Constantijn)",
+                "id": "huyg001/3162"
+            },
+            {
+                "score": "49%",
+                "title": "1637-09-18 (Liefhebber, Jasper - Huygens, Constantijn)",
+                "id": "huyg001/1702"
+            },
+            {
+                "score": "46%",
+                "title": "1637-09-16 (Zuidland, Iman van - Huygens, Constantijn)",
+                "id": "huyg001/1696"
+            },
+            {
+                "score": "46%",
+                "title": "1638-05-28 (Loenius, J. - Huygens, Constantijn)",
+                "id": "huyg001/1837"
+            },
+            {
+                "score": "44%",
+                "title": "1639-10-24 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4354"
+            },
+            {
+                "score": "44%",
+                "title": "1639-02-28 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3997"
+            },
+            {
+                "score": "44%",
+                "title": "1635-09-29 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2296"
+            },
+            {
+                "score": "44%",
+                "title": "1640-07-13 (Machwitz, M. von - Huygens, Constantijn)",
+                "id": "huyg001/2444"
+            },
+            {
+                "score": "43%",
+                "title": "1645-01-30 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/3885"
+            },
+            {
+                "score": "42%",
+                "title": "1637-10-29 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1753"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Donia, Franciscus van (fl. 1642)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Nijmegen (nl)",
+        "recipientLoc": "[Gennep (nl)]",
+        "pid": "huyg001/3162",
+        "extra": {},
+        "date": "1642-09-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3162",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.286\">Wilt gij uit mijn naam <span class=\"upername\">Marten Jansz Schaef</span> bij Z.H. recommandeeren, om <span class=\"upername\">kapitein Veen</span>, die gediend heeft onder <span class=\"rpername\" title=\"Tromp, Maerten Harpertsz. (1598-1653)\">admiraal Tromp</span>, op te volgen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Nimmegen, den 20/10 Sept. 1642.</p>\n</div>\n</div>\n"
+}

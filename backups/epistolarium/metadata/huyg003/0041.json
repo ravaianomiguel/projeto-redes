@@ -1,0 +1,90 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-01 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0041"
+            },
+            {
+                "score": "71%",
+                "title": "1648-01-04 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0040"
+            },
+            {
+                "score": "70%",
+                "title": "1648-01 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0042"
+            },
+            {
+                "score": "68%",
+                "title": "1647-12 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0038"
+            },
+            {
+                "score": "62%",
+                "title": "1646-10-13 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0013a"
+            },
+            {
+                "score": "61%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "61%",
+                "title": "1644-08-16 (Huygens, Constantijn - Mersenne, Marin)",
+                "id": "huyg003/0003g"
+            },
+            {
+                "score": "61%",
+                "title": "1647-01-08 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0025"
+            },
+            {
+                "score": "61%",
+                "title": "1661-09-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0887"
+            },
+            {
+                "score": "60%",
+                "title": "1648-05-15 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0050"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bruit",
+            "boulet",
+            "mtr",
+            "canonier",
+            "toises",
+            "arriu\u00e9",
+            "bale",
+            "port\u00e9e",
+            "degrez",
+            "entend",
+            "exemple",
+            "tost",
+            "croy"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0042"
+        ],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0041",
+        "extra": {},
+        "date": "1648-01",
+        "language": "French"
+    },
+    "pid": "huyg003/0041",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.295\">i'ay oubli\u00e9 dans mon memoire pour le Canon, qu'il faut scauoir du Mtr. Canonier en quel lieu il croid que son boulet est arriu\u00e9, lors que le bruit est ouy: par exemple, supos\u00e9 que le bruit se fasse en D, et que la port\u00e9e horizontale soit de 4 cent toises de D en B; pour moy ie croy que le boulet a du moins couru de D en C, euuiron \u00bc de\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill58.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill58.gif\"/></div>\nDB, quand le bruit s'entend en D: car sans doute la bale sort deuant le bruit fait.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.286\">Or il faudra que celuy qui sera \u00e0 cost\u00e9 de B, hors du hazard, conte auec son horlosge \u00e0 secondes de combien il entend plus tost le bruit, que le boulet ne frape B.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.407\">Et semblablement combien le bruit est plus tost arriu\u00e9 \u00e0 la port\u00e9e de 45 degrez que le boulet: ie croy qu'il y arrivera 2 fois plus viste; c'est \u00e0 dire que le boulet ne sera qu' \u00e0 moiti\u00e9 de chemin, quand le bruit arriuera \u00e0 l'oreille: i'entends du coup tir\u00e9 \u00e0 45 degrez.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.239\">J'ay experiment\u00e9 qu' \u00e0 cent toises de l'arquebuse, par exemple de D en B, la bale et le bruit arriuent justement ensemble: voyla le petit supplement de mon oubly. Mais vostre prudence, et industrie, et celle du Mtr. Canonier supleront le reste.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.349\">De rechef vostre tresoblig\u00e9 seruiteur\n<br/><span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.557\">Vous ne me parlez point des Climacteriques <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasienes</span> est ce qu'ils ne vous contentent pas?</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.411\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Huygens</span> Sieur de Zuyllichem et Secretaire de Monsieur le Prince d'Orange\n<br/>A la Haye.</p>\n</div>\n"
+}

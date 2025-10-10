@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "xmn",
+            "areae",
+            "terminum",
+            "area",
+            "subtractus",
+            "seriem",
+            "seriei",
+            "quotientem",
+            "quotiens",
+            "notatae",
+            "reducta",
+            "nota",
+            "dat",
+            "dividatur",
+            "intelligitur",
+            "notata",
+            "aequatur",
+            "ductus",
+            "series",
+            "quantitatem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-07~ (Gregory, David - Huygens, Christiaan)",
+                "id": "huyg003/2812"
+            },
+            {
+                "score": "67%",
+                "title": "1678-06 (Monforte, Antonio de - Huygens, Christiaan)",
+                "id": "huyg003/2128"
+            },
+            {
+                "score": "64%",
+                "title": "1658-03-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0472"
+            },
+            {
+                "score": "64%",
+                "title": "1663-02-25 (Huygens, Christiaan - Witt, Johan de)",
+                "id": "huyg003/1101"
+            },
+            {
+                "score": "63%",
+                "title": "1690-12 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2644"
+            },
+            {
+                "score": "63%",
+                "title": "1668-07-23 (Gregory, James - Oldenburg, Henry)",
+                "id": "huyg003/1653"
+            },
+            {
+                "score": "62%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "62%",
+                "title": "1658-03-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0475"
+            },
+            {
+                "score": "62%",
+                "title": "1651-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0098"
+            },
+            {
+                "score": "61%",
+                "title": "1655-07-01 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0228"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-07~",
+        "extraFields": [],
+        "appendixOf": "huyg003/2810",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gregory, David (1661-1708)",
+        "pid": "huyg003/2812",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2812",
+    "text": "\n<div class=\"letter\">\n<ul lang=\"la\">\n<li><span class=\"listLabel\">1.</span>Nota esse semper <span class=\"figure\"><img alt=\"[huyg003oeuv10fi196.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi196.gif\"/></span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi198.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi198.gif\"/></span>.</li>\n<li><span class=\"listLabel\">2.</span>Ergo si sit <span class=\"i\">l</span> applicata et <span class=\"i\">x</span> abscissa curvae, et <span class=\"i\">b</span>, <span class=\"i\">c</span> et <span class=\"i\">a</span> quantitates notae, <span class=\"i\">r</span>, <span class=\"i\">n</span> et <span class=\"i\">m</span> exponentes indeterminati, atque aequatio data <span class=\"i\">l</span>=<span class=\"i\">x<span class=\"sup\">r</span></span>\u00d7(<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span></span>, tum etiam <span class=\"figure\"><img alt=\"[huyg003oeuv10fi201.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi201.gif\"/></span>.</li>\n<li><span class=\"listLabel\">3.</span>Sive <span class=\"i\">ducendo terminos seriei singulos in x<span class=\"sup\">r</span> erit</span> <span class=\"figure\"><img alt=\"[huyg003oeuv10fi200.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi200.gif\"/></span>.</li>\n<li><span class=\"listLabel\">4.</span>Et juxta Canonem Gregorianum addendo cuique exponenti unitatem et dividendo quemque terminum per exponentem ita auctum erit\n<ul lang=\"?\">\n<li>Area <span class=\"figure\"><img alt=\"[huyg003oeuv10fi203.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi203.gif\"/></span></li>\n</ul></li>\n<li><span class=\"listLabel\">5.</span>Jam si haec area dividatur per hanc quantitatem (<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span> debet esse aequalis etiam areae.</li>\n<li><span class=\"listLabel\">6.</span>Atqui (<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span> reducta in seriem aequalis est <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">n</span></span>+(<span class=\"i\">m</span>+1)\u00d7<span class=\"i\">x<span class=\"sup\">mn</span></span> \u00d7 \u00d7<span class=\"i\">a</span>+&c.</li>\n<li><span class=\"listLabel\">7.</span>Dividatur ergo area notata sic 1<span class=\"sup\"><span class=\"i\">m\u016bs</span></span>, per <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">n</span></span>+(<span class=\"i\">m</span>+1)\u00d7<span class=\"i\">x<span class=\"sup\">mn</span></span>\u00d7<span class=\"i\">a</span>+&c. Nempe primus terminus areae per primum terminum hujus seriei; scilicet <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">r</span>+1</span>/<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1 per <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">n</span></span>, et erit quotiens <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">r</span>+1-<span class=\"i\">n</span></span>/<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1.</li>\n<li><span class=\"listLabel\">8.</span>Hic quotiens ductus in secundum terminum seriei in quam reducta est quantitas (<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span>, scilicet ductus in (<span class=\"i\">m</span>+1)\u00d7<span class=\"i\">x<span class=\"sup\">mn</span></span>\u00d7<span class=\"i\">a</span>, dat <span class=\"figure\"><img alt=\"[huyg003oeuv10fi205.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi205.gif\"/></span> qui subtractus a secundo termino Areae notatae hic 1<span class=\"sup\"><span class=\"i\">mus</span></span> nempe subtractus ab <span class=\"i\">m</span>\u00d7<span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span></span>/<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span> dat\n<ul lang=\"de\">\n<li>(<span class=\"i\">n</span>-<span class=\"i\">r</span>-1)\u00d7<span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span></span>\u00d7<span class=\"i\">a</span>/(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1)\u00d7(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span>.</li>\n</ul></li>\n<li><span class=\"listLabel\">9.</span>(Nempe quia <span class=\"i\">m</span>+1/<span class=\"i\">m</span>+<span class=\"i\">r</span>+1 subtractus \u00e0 <span class=\"i\">m</span>/<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span> aequatur\n<ul lang=\"de\">\n<li><span class=\"i\">n</span>-<span class=\"i\">r</span>-1/(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1)\u00d7(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span>).)</li>\n</ul></li>\n<li><span class=\"listLabel\">10.</span>Deinde rursus (<span class=\"i\">n</span>-<span class=\"i\">r</span>-1)\u00d7<span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span></span>/(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1)\u00d7(<span class=\"i\">mn</span>+<span class=\"i\">r</span>+1-<span class=\"i\">n</span>) divisus per primum terminum Areae notatae hic 1<span class=\"sup\">mus</span> scilicet per <span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">mn</span>+<span class=\"i\">n</span></span> dat pro Quotiente\n<span class=\"figure\"><img alt=\"[huyg003oeuv10fi206.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi206.gif\"/></span>.</li>\n<li><span class=\"listLabel\">11.</span>Quare tandem exurget series talis <span class=\"figure\"><img alt=\"[huyg003oeuv10fi208.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi208.gif\"/></span></li>\n<li><span class=\"listLabel\">12.</span>Unde patet hanc seriem vel hunc quotientem fore aequalem verae areae si singuli quotientis termini multiplicentur in quantitatem (<span class=\"i\">x</span><span class=\"sup\"><span class=\"i\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span> per quam Area vera (notata hic I<span class=\"sup\"><span class=\"i\">mus</span></span>) divisa dedit hunc quotientem, id est Areae verae aequalem fore seriem sequentem.</li>\n<li><span class=\"listLabel\">13.</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi217.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi217.gif\"/></span>\n<br/>Ubi nota quemque terminum duci intelligitur in (<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span>.</li>\n<li><span class=\"listLabel\">14.</span>Patet ver\u00f2 <span class=\"i\">etiam</span> hanc seriem semper abrumpi cum <span class=\"i\">r</span>+1=<span class=\"i\">n</span>, vel=2<span class=\"i\">n</span>, vel=3<span class=\"i\">n</span>, five <span class=\"i\">r</span>+1/<span class=\"i\">n</span> aequatur numero integro et positivo, et tum quadraturam curvae definitam exhibere.</li>\n<li><span class=\"listLabel\">15.</span>Et simili modi si aequatio sit <span class=\"i\">l</span>=<span class=\"i\">bx<span class=\"sup\">r</span></span>\u00d7(<span class=\"i\">sx</span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span></span>, series Aream exhibens</li>\n<li><span class=\"listLabel\">16.</span>Erit <span class=\"figure\"><img alt=\"[huyg003oeuv10fi220.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi220.gif\"/></span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi221.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi221.gif\"/></span>\n<br/>Ubi nota unumquemque terminum duci intelligitur in (<span class=\"i\">sx<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span>+1</span>.</li>\n</ul>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Schmalz, Peter Abel (fl. 1635-1638)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1996",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Worms (de)",
+        "extra": {},
+        "date": "1635-03-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/1996",
+    "keywords": {
+        "words": [
+            "conjectura",
+            "animo",
+            "cardinalis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-03-05 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "100%",
+                "id": "groo001/1996"
+            },
+            {
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "score": "89%",
+                "id": "groo001/6205"
+            },
+            {
+                "title": "1642-12-06 (Groot, Hugo de - Groot, Willem de)",
+                "score": "88%",
+                "id": "groo001/5984"
+            },
+            {
+                "title": "1631-06-19 (Groot, Hugo de - Groot, Willem de)",
+                "score": "88%",
+                "id": "groo001/1646"
+            },
+            {
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "score": "88%",
+                "id": "groo001/6509"
+            },
+            {
+                "title": "1635-07-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "88%",
+                "id": "groo001/2187"
+            },
+            {
+                "title": "1636-06-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "88%",
+                "id": "groo001/2629"
+            },
+            {
+                "title": "1639-01-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "88%",
+                "id": "groo001/3951"
+            },
+            {
+                "title": "1635-03-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "score": "88%",
+                "id": "groo001/1997"
+            },
+            {
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "score": "88%",
+                "id": "groo001/1666"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.313\">Scribo has tandem, mi <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalcki</span>, Lutetia, receptus ut legatis regiis mos est iturus cras hinc, ut perendie ad aulam perveniam inibique creditis mihi negotiis auspicium faciam. Didici hoc quoque experimento multa superari animo forti atque constanti, quem me in rebus omnibus praestiturum spero.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.149\">Rex Silvanecti est, quod vulgus Senlisium vocat: cardinalis adhuc Ruellae. Puylaurentio in carcere permissa est suppellex honoratior, unde conjectura nihil festini mali ipsi imminere. Senanti, duo amicorum ipsius ita torti sunt, ut alter ex quaestione mortuus dicatur. Haerent in crimine adulterati nummi, sed extra regnum. Ea labes aliquid notae inuret isti comitatui. In laudes cardinalis ducis effusa heic omnia ingenia; quippe et nova Academia Po\u00ebtarum atque Oratorum in id a cardinali instituta, quae operum suorum praecipuum credit celebrare sui coetus auctorem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.293\">Frater regius Blesam primum hinc abiit, inde in agrum Andegavensem proque cancellario habet <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Butillerium</span>, regis secretarium status, sperante aula ab eo adduci posse fratrem regium, ut ex animo abjiciat controversum hoc matrimonium. Caetera nugarum aulicarum e charta adjuncta disces.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.018\">Vale, <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalcki</span> doctissime mihique multis nominibus carissime.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae V Martii MDCXXXV.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.647\">Tui amantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span></p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.122\">Nisi me conjectura fallit, <span class=\"upername\">Heppius</span> id agit, ut Germanorum nomine in lactucis maneat.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae 12 Febr./5 Martii 1635.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.513\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">P. Abel Schmalckius</span> \u00e0 la suite de Monseigneur <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">le Grand Chancelier de Su\u00e8de</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.193\"><span class=\"i\">Met andere hand:</span> Worms den 12 Martii 635.</p>\n</div>\n"
+}

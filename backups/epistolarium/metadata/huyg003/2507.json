@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "maison",
+            "frere",
+            "hier"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-12-20 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2507"
+            },
+            {
+                "score": "73%",
+                "title": "1689-04-24 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2536"
+            },
+            {
+                "score": "71%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "71%",
+                "title": "1689-07-27 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2550"
+            },
+            {
+                "score": "71%",
+                "title": "1671-07-23 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1835"
+            },
+            {
+                "score": "70%",
+                "title": "1688-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2511"
+            },
+            {
+                "score": "70%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "70%",
+                "title": "1681-04-18 (Huygens, Constantijn - Huygens, Constantijn)",
+                "id": "huyg003/2245"
+            },
+            {
+                "score": "70%",
+                "title": "1670-05-29 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1808"
+            },
+            {
+                "score": "70%",
+                "title": "1689-02-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2531"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-12-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Rotterdam (nl)]",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2507",
+        "language": "French"
+    },
+    "pid": "huyg003/2507",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye le 20 Dec. 1687.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mon Frere</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.421\">Je crois que le mauvais temps vous retient chez vous, parce que j'appris hier chez le frere <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de S. Annelant</span> que vous vous portiez passablement bien. Je vous envoie la Procuration que <span class=\"upername\">Wiliet</span> a fait faire et qu'il m'envoia hier, Il avoit eu une atteinte de fievre, mais vers le soir il n'a pas laiss\u00e8 de sortir. Apres nostre derniere conference de mercredy, qui m'empescha de dormir la nuit ensuivante, comme \u00e0 l'ordinaire, j'ay pens\u00e8 et repens\u00e8 a l'affaire de Hofwijck, et le tout bien consider\u00e8, j'ay conclu de succeder au frere <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span> dans la possession usufruitiere, tant pour m'espargner le louage d'une maison ou d'un apartement a la Haye, que parce que je m'imagine qu'en adjoutant quelque peu de bastiment pour agrandir la maison et placer ma bibliotheque, j'y pourray demeurer assez agreablement. Je ne croy pas que vous deviniez facilement de quelle maniere j'ay conceu cette augmentation, dont nous conferons a la premiere entrevue.</p>\n</div>\n"
+}

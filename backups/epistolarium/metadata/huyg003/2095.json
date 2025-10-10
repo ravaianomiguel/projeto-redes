@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "calculatie",
+            "werpt",
+            "werpen",
+            "steenen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2095"
+            },
+            {
+                "score": "85%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1423"
+            },
+            {
+                "score": "83%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1422"
+            },
+            {
+                "score": "82%",
+                "title": "1665-05-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1403"
+            },
+            {
+                "score": "82%",
+                "title": "1665-05-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1404"
+            },
+            {
+                "score": "80%",
+                "title": "1665-07-20 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1431"
+            },
+            {
+                "score": "80%",
+                "title": "1665-08-21 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1446"
+            },
+            {
+                "score": "79%",
+                "title": "1665-04-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1375"
+            },
+            {
+                "score": "79%",
+                "title": "1665-07-07 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1427"
+            },
+            {
+                "score": "78%",
+                "title": "1665-07-28 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1434"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676",
+        "extraFields": [],
+        "appendixOf": "huyg003/2094",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Dierkens, Salomon (1641-1703)",
+        "pid": "huyg003/2095",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2095",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.302\"><table>\n<tr>\n<td>A</td>\n<td>B</td>\n<td> Volgens de Heer <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudde</span>s Reeckeningh soo geseght wert.</td></tr>\n<tr>\n<td>125</td>\n<td>152</td>\n<td/></tr>\n<tr>\n<td> die de steenen heeft</td>\n<td> die geeft te werpen</td>\n<td/></tr>\n</table></p>\n<p lang=\"nl\" n=\"p2\" r=\"1.416\"> die de steenen heeft heeft dese naevolgende kansen</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill03.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill03.gif\"/></div></p>\n<p lang=\"nl\" n=\"p4\" r=\"1.236\"> <span class=\"i\">als hij</span> 7. 8. 6. 10 <span class=\"i\">of</span> 4 <span class=\"i\">werpt</span>, <span class=\"i\">dat heet chance</span>, <span class=\"i\">en dan indien hij weder het selfde werpt eer hij</span> 5 <span class=\"i\">of</span> 9 <span class=\"i\">komt te werpen soo wint hij sanders verliest</span>.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill04.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill04.gif\"/></div></p>\n<p lang=\"?\" n=\"p6\" r=\"1.004\"> <span class=\"i\">minder als 7 tot</span> 8</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.361\"> Volgens mijn calculatie staet de kans van A tegen B. als 4189 tot 4820.</p>\n\n<p lang=\"nl\" n=\"p8\" r=\"1.602\"> <span class=\"i\">Calculatie van de Heer <span class=\"rpername\" title=\"Dierkens, Salomon (1641-1703)\">Dierkens</span></span>. 1676.</p>\n</div>\n"
+}

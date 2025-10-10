@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-03-15 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0272"
+            },
+            {
+                "score": "84%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "84%",
+                "title": "1656-03-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0269"
+            },
+            {
+                "score": "83%",
+                "title": "1658-06-07 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0489"
+            },
+            {
+                "score": "83%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "83%",
+                "title": "1658-10-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0533"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "83%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "83%",
+                "title": "1658-07-23 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0502"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "quadratura",
+            "expecto",
+            "idque"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Wallis, John (1616-1703)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Oxford (gb)]",
+        "pid": "huyg003/0272",
+        "extra": {},
+        "date": "1656-03-15",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0272",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.125\">Clarissimo Eruditissimoque Viro Domino <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">J. Wallisio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christ. Hug.</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.218\">Priores literas tuas Vir Praestantissime quibuscum una pagellam de Circuli Quadratura mittebas, Parisijs accepi, idque tibi pridem significassem.\nVerum usque adeo irrequietam atque occupatam ea in urbe vitam egimus ut non satis officij meminisse licuerit; multoque minus studiorum hujuscemodi quae otium et solitudinem poscunt.\nEodem ver\u00f2 tempore ab alio Viro Nobili eadem ista vestra pagella Londino mihi missa est, simulque <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbij</span> Philosophia nova quam ubi primum examinare concessum est continuo paralogismum eum animadverti quo parabolicae lineae rectam aequare contendit calculoque refutavi.\nDeinde alia quoque notavi quae nihilo rectius se habebant, autoremque ingenio minim\u00e8 defurato praeferebant.\nQuin te miror eum dignum judicasse quem tam prolix\u00e8 refelleres, etsi non sine voluptate elenchum tuum perlegi, doctum equidem atque acutum.\nAlteras \u00e0 te literas jam triduo habui verum libros de Quadratura quos adjunxisse scribis adhuc expecto idque supra quam credi possit mihi molestum est.\nCaeterum quia in superscriptione Epistolae nulla librorum mentio facta est credo fortasse alia via venturos. neque adhuc omnem spem deposui.\nSi accepero summa cum attentione evolvam, libereque tibi judicium perscribam meum hoc enim te expetere existimo.\nMitto cum his observationem nostram de Saturni noviter detecto comite, quam Astronomis vestris exhibeas velim; continet ea explicationem aenigmatis ejus quod praecedenti epistolac subjunxeram. litterae enim transpositac erant, <span class=\"i\">Admovere oculis distantia sidera nostris UUUUUUU</span>, <span class=\"i\">CCC RR HNBQX</span>,\nquae haec verba efficiunt: <span class=\"sc\">saturno lvna sva circunducitur diebus sexdecim horis quatuor</span>. sed has horas nunc comperi auferendas.\nQuid vero tuo anagramma significetur avid\u00e8 expecto. teque rogo ut explices. Vale.</p>\n</div>\n"
+}

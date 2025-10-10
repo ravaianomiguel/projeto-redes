@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-28 (Loenius, J. - Huygens, Constantijn)",
+                "id": "huyg001/1837"
+            },
+            {
+                "score": "62%",
+                "title": "1640-07-13 (Machwitz, M. von - Huygens, Constantijn)",
+                "id": "huyg001/2444"
+            },
+            {
+                "score": "61%",
+                "title": "1679-01-15 (Witsen, Nicolaas - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0060"
+            },
+            {
+                "score": "59%",
+                "title": "1645-01-30 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/3885"
+            },
+            {
+                "score": "58%",
+                "title": "1635-12-24 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2411"
+            },
+            {
+                "score": "58%",
+                "title": "1632-01-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1733A"
+            },
+            {
+                "score": "57%",
+                "title": "1628-06-09 (Brasser, Govert - Groot, Hugo de)",
+                "id": "groo001/1271"
+            },
+            {
+                "score": "57%",
+                "title": "1625-04-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0963"
+            },
+            {
+                "score": "57%",
+                "title": "1650-10-14 (Boreel, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/5073"
+            },
+            {
+                "score": "57%",
+                "title": "1624-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0893"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Loenius, J. (fl. 1638)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Heerewaarden, Fort Voorne (nl)]",
+        "pid": "huyg001/1837",
+        "extra": {},
+        "date": "1638-05-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1837",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.212\">De raden der admiraliteit van Amsterdam hopen, dat Z.H. <span class=\"upername\">Jacob Thomasz</span>, die het land 29 jaren ter zee gediend heeft, tot kapitein zal benoemen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In Amsterdam, den XXVIII May 1638.</p>\n</div>\n</div>\n"
+}

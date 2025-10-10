@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-01-30 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/3885"
+            },
+            {
+                "score": "64%",
+                "title": "1647-08-29 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/4653"
+            },
+            {
+                "score": "61%",
+                "title": "1640-10-16 (Hartaing, Maximiliaan de - Huygens, Constantijn)",
+                "id": "huyg001/2555"
+            },
+            {
+                "score": "61%",
+                "title": "1665-03-18 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6428"
+            },
+            {
+                "score": "60%",
+                "title": "1639-09-18 (Aiguebere, d' - Huygens, Constantijn)",
+                "id": "huyg001/2235"
+            },
+            {
+                "score": "60%",
+                "title": "1631-04-10 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1616"
+            },
+            {
+                "score": "59%",
+                "title": "1638-05-28 (Loenius, J. - Huygens, Constantijn)",
+                "id": "huyg001/1837"
+            },
+            {
+                "score": "59%",
+                "title": "1622-09-23 (Groot, Hugo de - Reigersberch, Suzanna van)",
+                "id": "groo001/0786"
+            },
+            {
+                "score": "59%",
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2349"
+            },
+            {
+                "score": "58%",
+                "title": "1631-03-21 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1606"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huyghens, Rutger (1586-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Arnhem (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3885",
+        "extra": {},
+        "date": "1645-01-30",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3885",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.303\">Kunt gij ook iets doen voor <span class=\"upername\">Jan de Voss</span>, die jaren lang in de compagnie van mijn broeder heeft gediend?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Arnhem, ce 30 Janvier 1645.</p>\n</div>\n</div>\n"
+}

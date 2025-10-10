@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "reponse",
+            "medecin",
+            "bernoulli",
+            "prendre",
+            "point"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1695-02-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2889"
+            },
+            {
+                "score": "85%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "85%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "85%",
+                "title": "1694-10-04 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2879"
+            },
+            {
+                "score": "84%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "84%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            },
+            {
+                "score": "84%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "84%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "84%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "83%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1695-02-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2889",
+        "language": "French"
+    },
+    "pid": "huyg003/2889",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.450\">Je n'ay receu qu'a mon arriv\u00e9e \u00e0 paris Monsieur v\u00f4tre lettre du 27<span class=\"sup\">e</span> janvier et comme il n'y a que peu de jours ayant \u00e9t\u00e9 longtemps en chemin je n'ai p\u00fb vous\nfaire reponse pl\u00fbtost. Je prens toute la part possible \u00e0 v\u00f4tre incommodit\u00e9 et je souhaiterois bien que cela ne retardast point l'impression de vos excellens ouvrages. Ne ferez vous point paro\u00eetre v\u00f4tre pendule? qui ne craint point les secousses de la mer, il me s\u00e9mble que cette invention meriteroit bien d'\u00eatre publi\u00e9e.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.497\">Je ne doute pas qu'autrefois Mr <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli le medecin</span> n'eust accept\u00e9 la proposition que vous me faites pour lui, mais a present qu'il est etabli \u00e0 Basle s'y estant mari\u00e9 et s'etant fait passer docteur en medecine je ne scais s'il voudra prendre ce parti. Il me sera cependant tres facile de vous eclaircir la-dessus car je n'ai qu'\u00e0 le lui mander et tans commettre en aucune sorte Mrs. les Curateurs je saurai positivement dans quel dessein il est: mais auparavant je crois qu'il seroit a propos que vous me fissiez s\u00e7avoir ce que vaut cette chaire de mathematique afin qu'il puisse prendre la-dessus de justes mesures ainsi j'attendrai v\u00f4tre reponse avant de rien faire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.300\">Je serois bien aise que v\u00f4tre derniere reponse par\u00fbt car Mr <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span> trouve toujours ici des partisans, et meme Mr <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli le medecin</span> m'a mand\u00e9 qu'il\netoit de son sentiment, et m'en a aport\u00e9 des raisons dont je vous ferai part si vous le souhaitez, je vous prie cependant de n'en point parler.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.474\">Monsieur\n<br/>tres veritablement v\u00f4tre treshumble et tres obeissant serviteur le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">A paris ce 21.<span class=\"sup\">e</span> fevrier.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.116\">Holande\n<br/>A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span> Seigneur de Zeelhem int noordeinde naast de Crabte A la Haye.</p>\n</div>\n"
+}

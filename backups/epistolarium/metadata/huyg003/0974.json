@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "culture",
+            "pere",
+            "mettre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-02 (Th\u00e9venot, Melchis\u00e9dec - Huygens, Lodewijk)",
+                "id": "huyg003/0974"
+            },
+            {
+                "score": "82%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "82%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "82%",
+                "title": "1661-12-11 (Th\u00e9venot, Melchis\u00e9dec - Huygens, Christiaan)",
+                "id": "huyg003/0926"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "80%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "80%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "80%",
+                "title": "1649-06-11 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8679"
+            },
+            {
+                "score": "80%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "80%",
+                "title": "1661-09-25 (Th\u00e9venot, Melchis\u00e9dec - Huygens, Christiaan)",
+                "id": "huyg003/0899"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0975"
+        ],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "pid": "huyg003/0974",
+        "language": "French"
+    },
+    "pid": "huyg003/0974",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.600\">Voyla ce que le Pere <span class=\"rpername\" title=\"Maignan, Emmanuel (1601-1676)\">Magnan</span> me rescrit sur vne question que Je luy auois faite de la part de Monsieur vostre frere. Je prens la libert\u00e9 de vous enuoier vne lettre pour Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> que Je vous prie de faire mettre dans vostre pacquet.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.549\">Je ne vous trouue point ches vous et je suis oblig\u00e9 par cette raison de mettre icy vn petit discours de la culture des plantes dont Jay pas parle \u00e0 Monsieur vostre\npere, Je ne lay point fait transcrire a cause que J'aprehende que mon copiste ny fasse trop de fautes.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.412\">J'y ay joint aussy le liure de <span class=\"upername\">Morin</span> de la culture des fleurs. Lon m'en cherche deus autres sur le mesine suiet que Je vous enuoiray bien t\u00f4t, continues moy Monsieur l'honneur de vostre et m'aides a me conseruer celle de la vostre maison que Je uouderois meriter par toute sorte de seruices.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-04-17 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5682"
+            },
+            {
+                "score": "78%",
+                "title": "1642-07-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5782"
+            },
+            {
+                "score": "78%",
+                "title": "1642-04-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5672"
+            },
+            {
+                "score": "77%",
+                "title": "1640-10-04 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4864"
+            },
+            {
+                "score": "77%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "77%",
+                "title": "1642-05-08 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5710"
+            },
+            {
+                "score": "76%",
+                "title": "1636-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2504"
+            },
+            {
+                "score": "76%",
+                "title": "1644-10-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/7101"
+            },
+            {
+                "score": "76%",
+                "title": "1645-01-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/7260"
+            },
+            {
+                "score": "76%",
+                "title": "1642-06-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5744"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reccommander",
+            "horn",
+            "advis",
+            "mareschal",
+            "donner"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5682",
+        "extra": {},
+        "date": "1642-04-17",
+        "language": "French"
+    },
+    "pid": "groo001/5682",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.514\">Estant d'advis d'aller trouver encor une fois monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span>, qui est \u00e0 ceste heure \u00e0 Colmar, \u00e0 cause de mes affaires particulieres, celle-cy ne sera que pour vous reccommander cy-joincte et vous supplier de me donner advis chasque sepmaine, si mes lettres vous sont bien rendues.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.437\">Monsieur <span class=\"upername\">Pepliz</span> me prie de vous asseurer et tous les amys, qu'il[s] ne se separeront jamais de nous de telle sorte qu'ils veuillent joindre ses forces contre nous, comme l'empereur s'en recerche l'ambassadeur d'Angleterre, et \u00e0 telle condition [a] offert la restitution du Bas-Palatinat, pour laquelle traitter la plenipotence d'Espagne est arriv\u00e9e \u00e0 Vienne, ce roy-l\u00e0 ne voulant pas avoir le blasme d'empecher la paix d'Allemagne. J'ay creu de vous avoir deu en donner advis, et au reste vous reccommander ma precedante requeste touchant monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span>, quand monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span> viendra \u00e0 Paris.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Je demeure, monsieur,\n<br/>vostre serviteur redevable,\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">C. Marin</span> m.p.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Zurig, ce 7 d'Avril l'an 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.277\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 29.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.047\"><span class=\"i\">En in dorso:</span> 7 April <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span> 1642.</p>\n</div>\n"
+}

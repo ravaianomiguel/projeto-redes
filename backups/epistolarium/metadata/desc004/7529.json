@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "91%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "91%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "90%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "88%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7561"
+            },
+            {
+                "score": "87%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            },
+            {
+                "score": "87%",
+                "title": "1646-09 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7551"
+            },
+            {
+                "score": "85%",
+                "title": "1646-05 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7538"
+            },
+            {
+                "score": "84%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Roberval, Gilles Personne de)",
+                "id": "desc004/7559"
+            },
+            {
+                "score": "84%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "essieu",
+            "centre",
+            "agitation",
+            "gravit\u00e9",
+            "corps",
+            "r\u00e9sistance",
+            "perpendiculaire",
+            "vibrations",
+            "base",
+            "b\u00e2ton",
+            "plomb",
+            "\u00e9galement",
+            "angle",
+            "parties",
+            "superficie",
+            "exp\u00e9riences",
+            "mouvoir",
+            "cylindre",
+            "autour",
+            "fun\u00e9pendule"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Cavendish, Charles (1594-1654)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "desc004/7529",
+        "extra": {
+            "alt_id": [
+                "AM7-032-529",
+                "AT427",
+                "EJB584"
+            ]
+        },
+        "date": "1646-03-30",
+        "language": "French"
+    },
+    "pid": "desc004/7529",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.659\">Je tiens \u00e0 beaucoup d'honneur qu'il vous ait plu me\nproposer une question, touchant laquelle quelques autres\nn'ont pu vous satisfaire. Mais j'ai bien peur de le pouvoir\nencore moins, pour ce que mes raisonnements ne s'accordent\npas avec les exp\u00e9riences que vous avez pris la peine de m'envoyer; et toutefois je vous avoue ing\u00e9nument que je ne\npuis encore apercevoir en quoi ils manquent. C'est pourquoi je les exposerai ici tels qu'ils sont, afin de les soumettre\n\u00e0 votre jugement, et que vous me fassiez, s'il vous pla\u00eet,\nla faveur de m'instruire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.382\">Il y a environ un mois que, le R.P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> m'ayant\npropos\u00e9 la m\u00eame difficult\u00e9, je lui fis r\u00e9ponse que, comme il\ny a un centre de gravit\u00e9 en tous les corps, selon lequel ils\ndescendent librement en l'air, ainsi ceux qui se meuvent\n\u00e9tant suspendus, ont un centre de leur agitation, lequel\nr\u00e8gle la dur\u00e9e de ce que vous nommez leurs vibrations, en\nsorte que tous ceux en qui ce centre d'agitation est \u00e9galement\ndistant de l'essieu autour duquel ils se meuvent, font leurs\nvibrations en temps \u00e9gal. Mais j'exceptais n\u00e9anmoins tr\u00e8s\nexpress\u00e9ment ce que la r\u00e9sistance de l'air peut changer en\ncette proportion. Puis, supposant qu'on avait soin, en\nfaisant les exp\u00e9riences, d'\u00e9viter cette r\u00e9sistance de l'air, en\nn'examinant que les figures o\u00fb elle n'est pas sensible, \u00e0\ncause que sa quantit\u00e9 ne peut \u00eatre d\u00e9termin\u00e9e par raison,\ne m'arr\u00eatais seulement \u00e0 chercher ce centre d'agitation par\n<span class=\"pageBreak\"/>\nles r\u00e8gles de la G\u00e9om\u00e9trie, lesquelles je pense infaillibles en\nce point; et voici celle que je donnais.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.454\">Ayant, par exemple, le corps <span class=\"math\">ABCD</span> tant irr\u00e9gulier\nqu'on le voudra supposer (ce qui s'entend toutefois en telle\nsorte que sa figure ne fasse point que la r\u00e9sistance de l'air\nsoit sensible, et que, par cons\u00e9quent, il n'ait pas beaucoup\nd'\u00e9paisseur), je d\u00e9termine, premi\u00e8rement, l'essieu <span class=\"math\">FG</span>, autour\nduquel je suppose qu'il fait ses vibrations, et la perpendi<div class=\"figure\"><img alt=\"[AT4-381a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-381a.gif\"/></div>\nculaire <span class=\"math\">AE</span>, qui rencontre\ncet essieu \u00e0 angles droits\net passe par le centre de\ngravit\u00e9 de ce corps. Puis,\nimaginant une infinit\u00e9 de\ncylindres de diverses grandeurs, qui ont tous pour\nessieu la ligne <span class=\"math\">FG</span> et qui\ncoupent ce corps, je d\u00e9cris\nune figure plate <span class=\"math\">AHEI</span>,\nqui a pour diam\u00e8tre la\nperpendiculaire <span class=\"math\">AE</span>, et\ndans laquelle toutes les\nlignes droites ordonn\u00e9es\nen m\u00eame fa\u00e7on des deux c\u00f4t\u00e9s \u00e0 angles droits \u00e0 cette perpendiculaire, comme sont 26 et 15, ont entre elles m\u00eame\nraison que les pyramides dont le sommet est au point <span class=\"math\">A</span>\net qui ont des bases \u00e9gales aux parties des superficies des\ncylindres susdits, lesquelles se trouvent dans ce corps. En\nsorte que, prenant \u00e0 discr\u00e9tion dans cette perpendiculaire <span class=\"math\">AE</span>\nles points 1 et 2, l'ordonn\u00e9e 15 ait m\u00eame raison \u00e0 l'ordonn\u00e9e 26 que toute la pyramide <span class=\"math\">A 73</span>, dont la base 73\nest partie d'une superficie cylindrique, \u00e0 la pyramide <span class=\"math\">A 44</span>,\nqui a aussi pour base la superficie commune \u00e0 ce corps et\nau cylindre qui le coupe aux points 4, 4. Puis enfin je cherche\nle centre de gravit\u00e9 de cette figure plate, et je dis que le\ncentre d'agitation du corps donn\u00e9 <span class=\"math\">ABCD</span> est dans la perpen<span class=\"pageBreak\"/>diculaire <span class=\"math\">AE</span>, au m\u00eame point o\u00f9 est ce centre de gravit\u00e9.\nDe quoi j'ajouterai ici la d\u00e9monstration.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.467\">Premi\u00e8rement, comme le centre de gravit\u00e9 est tellement\nsitu\u00e9, au milieu d'un corps pesant, qu'il n'y a aucune partie\nde ce corps qui puisse, par sa pesanteur, d\u00e9tourner ce\ncentre de la ligne suivant laquelle il descend, dont l'effet\nne soit emp\u00each\u00e9 par une autre partie qui lui est oppos\u00e9e et\nqui a justement autant de force qu'elle: d'o\u00f9 il suit que ce\ncentre de gravit\u00e9 se meut toujours, en descendant, par la\nm\u00eame ligne qu'il ferait s'il \u00e9tait seul, et que toutes les\nautres parties du corps dont il est le centre fussent \u00f4t\u00e9es;\nainsi, ce que je nomme le centre d'agitation d'un corps suspendu, est le point auquel se rapportent si \u00e9galement les\ndiverses agitations de toutes les autres parties de ce corps,\nque la force que peut avoir chacune d'elles \u00e0 faire qu'il se\nmeuve plus ou moins vite qu'il ne fait, est toujours emp\u00each\u00e9e par celle d'une autre qui lui est oppos\u00e9e; d'o\u00f9 il suit\naussi <span class=\"i\">(ex definitione)</span> que ce centre d'agitation se doit\nmouvoir autour de l'essieu auquel il est suspendu, avec la\nm\u00eame vitesse qu'il ferait si tout le reste du corps dont il\nest partie \u00e9tait \u00f4t\u00e9, et, par cons\u00e9quent, de m\u00eame vitesse que\nferait un plomb pendu \u00e0 un filet \u00e0 m\u00eame distance de l'essieu <span class=\"math\">FG</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.574\">Apr\u00e8s cela, je consid\u00e8re qu'il n'y a rien qui emp\u00eache\nque ce centre d'agitation ne soit au m\u00eame point auquel\nest le centre de gravit\u00e9, sinon que les parties les plus \u00e9loign\u00e9es de l'essieu, autour duquel ce corps se meut, sont plus\nagit\u00e9es que celles qui en sont plus proches; d'o\u00f9 je conclus\n<div class=\"figure\"><img alt=\"[AT4-383a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-383a.gif\"/></div>\nqu'il doit \u00eatre en quelque point de la perpendiculaire <span class=\"math\">AE</span>,\nen laquelle je suppose qu'est aussi le centre de gravit\u00e9,\npour ce qu'au regard des parties qui sont des deux c\u00f4t\u00e9s\nde cette perpendiculaire \u00e9galement distantes de l'essieu <span class=\"math\">FG</span>,\nil n'y a aucune diff\u00e9rence entre les propri\u00e9t\u00e9s de ces deux\ncentres; mais il doit \u00eatre en un point de cette perpendiculaire\nplus \u00e9loign\u00e9 de cet essieu que n'est celui de gravit\u00e9, pour ce\nque ce sont les parties qui en sont les plus \u00e9loign\u00e9es, qui ont\nle plus d'agitation.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p7\" r=\"1.556\">Enfin, je consid\u00e8re que toutes les parties de ce corps,\nqui sont \u00e9galement distantes de cet essieu <span class=\"math\">FG</span>, c'est-\u00e09dire qui sont en la superficie d'un m\u00eame cylindre, lequel\na aussi <span class=\"math\">FG</span> pour son essieu, sont \u00e9galement agit\u00e9es, et que\ncelles qui sont en la superficie d'un autre cylindre plus grand,\nou plus petit, qui a aussi <span class=\"math\">FG</span> pour essieu, sont plus ou moins\nagit\u00e9es, \u00e0 raison de ce que le diam\u00e8tre de leur cylindre est\nplus ou moins grand que le diam\u00e8tre du pr\u00e9c\u00e9dent, et par\ncons\u00e9quent qu'il y a m\u00eame raison entre la force de l'agitation qu'ont ensemble toutes les parties de ce corps, qui sont\nen la superficie du premier cylindre, et celle qu'ont toutes\nles parties du m\u00eame corps qui sont en la superficie du\nsecond, qu'il y a entre les pyramides, ou autres solides de\nm\u00eame esp\u00e8ce, quels qu'ils soient, qui ont leurs bases \u00e9gales\n\u00e0 ces superficies cylindriques, et leurs hauteurs \u00e9gales aux\ndiam\u00e8tres ou demi-diam\u00e8tres des m\u00eames cylindres. Car la\nforce de leur agitation ne se mesure pas seulement par\nleur vitesse, dont la diff\u00e9rence est repr\u00e9sent\u00e9e par les diff\u00e9rentes hauteurs de ces solides, mais aussi par la diverse\nquantit\u00e9 de leur mati\u00e8re, laquelle est repr\u00e9sent\u00e9e par les\ndiverses grandeurs des bases. D'o\u00f9 il suit \u00e9videmment que\nle centre de gravit\u00e9 de la figure plate d\u00e9crite ci-dessus\ntombe au m\u00eame point, dans la perpendiculaire <span class=\"math\">AE</span>, que\nle centre d'agitation demand\u00e9, qui est ce que j'avais \u00e0\nd\u00e9montrer.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.467\">Mais, pour ce que les exp\u00e9riences que vous m'avez fait\nla faveur de m'envoyer, semblent \u00eatre fort \u00e9loign\u00e9es de ce\ncalcul, il faut encore ici que je t\u00e2che d'en dire la raison,\nlaquelle je crois proc\u00e9der de ce que les figures des corps\nqu'on a examin\u00e9s rendent la r\u00e9sistance de l'air fort sensible.\nCar, pour les triangles isoc\u00e8les, je m'assure que, s'ils avaient\n\u00e9t\u00e9 suspendus par l'angle oppos\u00e9 \u00e0 leur base et qu'on les\ne\u00fbt fait mouvoir autour d'un essieu auquel cette base e\u00fbt\ntoujours \u00e9t\u00e9 parall\u00e8le, on e\u00fbt trouv\u00e9, aussi bien en ceux dont\nl'angle oppos\u00e9 \u00e0 la base est de 60 ou 90 ou 120 degr\u00e9s, qu'en\ncelui de 20, que la perpendiculaire tir\u00e9e de cet angle sur\nla base e\u00fbt toujours eu \u00e0 peu pr\u00e8s la proportion de 4 a 3,\navec le plomb, ou, comme vous le nommez, le fun\u00e9pendule,\ndont les vibrations sont isochrones, suivant ce que j'ai ci<span class=\"pageBreak\"/>devant \u00e9crit au R.P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>. Mais si on fait mouvoir\nces triangles en autre sens, en sorte que les angles \u00e0 la base\nse haussent et se baissent l'un apr\u00e8s l'autre, et non point\n\u00e9galement en m\u00eame temps(ce que je juge qu'on a fait en\nvos exp\u00e9riences), cette proportion entre la perpendiculaire\net le fun\u00e9pendule doit \u00eatre beaucoup plus grande que\nde 4 \u00e0 3, et elle doit \u00eatre d'autant plus grande que l'angle\noppos\u00e9 \u00e0 la base est plus obtus, comme j'avais aussi mand\u00e9\nau P. M. Et je pense que l'exp\u00e9rience qui suit peut suffire\npour d\u00e9montrer que cela ne vient que de la r\u00e9sistance de\nl'air.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.399\">Si un b\u00e2ton, ou autre corps long, comme <span class=\"math\">PQ</span>, \u00e9galement\ngros des deux c\u00f4t\u00e9s, est tellement suspendu par son milieu\nau point <span class=\"math\">A</span>, qu'il soit en parfait \u00e9quilibre, il n'y a personne\nqui n'avoue que la moindre force est suffisante pour faire\nhausser et baisser ses deux bouts <span class=\"math\">P</span> et <span class=\"math\">Q</span> \u00e0 toute sorte d'inclinations, et qu'il n'y a rien que la r\u00e9sistance de l'air qui\nemp\u00eache que cette m\u00eame force ne le puisse aussi hausser\net baisser avec la m\u00eame vitesse qu'elle se peut mouvoir\n\u00e9tant seule (car je comprends ici sous ce nom de r\u00e9sistance\n<div class=\"figure\"><img alt=\"[AT4-386a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-386a.gif\"/></div>\nde l'air ce que les autres\nappellent la tardivet\u00e9\nou l'inclination au repos\nqu'ils pensent \u00eatre naturelle \u00e0 tous les corps; et\nje lui donnerais encore\nun autre nom, si j'entreprenais d'expliquer toute\ncette mati\u00e8re suivant\nmes principes, mais cela requ\u00e9rerait beaucoup de temps), de\nfa\u00e7on que, puisque le plomb <span class=\"math\">B</span> attach\u00e9 au filet <span class=\"math\">AB</span>, que je suppose \u00e9gal \u00e0 la ligne <span class=\"math\">AP</span> ou <span class=\"math\">AQ</span>, fait ses vibrations en certain\ntemps, si on attache ce m\u00eame plomb <span class=\"math\">B</span> \u00e0 l'un des bouts du\nb\u00e2ton <span class=\"math\">P</span> ou <span class=\"math\">Q</span> (ou bien aussi en quelque autre endroit que ce\nsoit du demi-cercle <span class=\"math\">PBQ</span>, lequel je suppose si l\u00e9ger qu'il n'apporte en ceci aucun changement qui soit sensible), il n'y aura\nrien qui l'emp\u00eache de faire ses vibrations aussi vite qu'au<span class=\"pageBreak\"/>paravant, sinon la r\u00e9sistance que fait l'air au mouvement de\nce b\u00e2ton; mais on trouvera, par exp\u00e9rience, que si ce plomb\nn'est point fort gros et pesant, \u00e0 comparaison du b\u00e2ton,\nil fera ses vibrations beaucoup plus lentement, en le faisant\nainsi mouvoir avec soi, que s'il n'\u00e9tait attach\u00e9 qu'\u00e0 un filet.\nSi donc on fait exactement cette exp\u00e9rience, et qu'apr\u00e8s\ncela on consid\u00e8re le triangle <span class=\"math\">ACD</span>, tellement suspendu en <span class=\"math\">A</span>\nque, lorsque son angle <span class=\"math\">D</span> descend de <span class=\"math\">G</span> vers <span class=\"math\">E</span>, son autre\nangle <span class=\"math\">C</span> monte vers <span class=\"math\">F</span>, on verra clairement qu'il n'y a, la\nplupart du temps, qu'une petite partie de ce triangle qui\nait de la force pour le mouvoir, et que tout le reste ne sert\nqu'\u00e0 retarder ses vibrations, en m\u00eame fa\u00e7on que le b\u00e2ton <span class=\"math\">PQ</span>\nretarde celles du plomb <span class=\"math\">B</span>. Car, au point o\u00f9 il est maintenant,\ntoute sa partie <span class=\"math\">CAE</span>, qui est au del\u00e0 de la perpendiculaire <span class=\"math\">AE</span>,\net une autre partie de l'autre c\u00f4t\u00e9, qui lui est \u00e9gale, \u00e0 savoir\n<span class=\"math\">EAN</span>, sont en \u00e9quilibre, ainsi que les deux c\u00f4t\u00e9s du b\u00e2ton <span class=\"math\">PA</span>\net <span class=\"math\">AQ</span>, si bien qu'il ne reste que <span class=\"math\">DAN</span> qui agisse et repr\u00e9sente le plomb <span class=\"math\">B</span>. Et \u00e0 mesure que l'angle <span class=\"math\">D</span> descend vers <span class=\"math\">E</span>,\ncette partie <span class=\"math\">NAD</span> devient plus petite, et l'autre <span class=\"math\">NAC</span> devient\n<div class=\"figure\"><img alt=\"[AT4-387a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT4-387a.gif\"/></div>\nplus grande, ce qui \u00e9tant\ncalcul\u00e9 et ajout\u00e9 \u00e0 ce que\nj'avais ci-devant mand\u00e9\nau P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, je ne\ndoute point qu'il ne\ns'accorde avec toutes\nles exp\u00e9riences, pourvu\nqu'elles soient faites\nexactement.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.376\">Mais il y a beaucoup\nde choses \u00e0 observer, afin de ne se pas m\u00e9prendre en les faisant, et qu'il n'y ait point d'autres additions ou d\u00e9ductions\n\u00e0 faire en ce calcul. Car, premi\u00e8rement, la longueur du fun\u00e9pendule ne doit \u00eatre compt\u00e9e que depuis le principe de son\nmouvement <span class=\"math\">A</span> jusques au centre d'agitation du plomb <span class=\"math\">B</span>,\nlequel n'est pas sensiblement diff\u00e9rent de son centre de gravit\u00e9. Puis, il faut avoir soin que l'\u00e9paisseur des lames, dont\non fait ces triangles, soit fort \u00e9gale en toutes leurs parties; et\nque la pointe de l'angle, par lequel ils sont suspendus, se rapporte bien justement \u00e0 l'essieu autour duquel ils se meuvent.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p11\" r=\"1.498\">Au reste, Monsieur, j'ai bien peur que vous ne bl\u00e2miez\nma t\u00e9m\u00e9rit\u00e9, de ce que j'ose ainsi d\u00e9terminer des choses\nqui d\u00e9pendent de l'exp\u00e9rience, sans que j'en aie fait l'\u00e9preuve\nauparavant; mais je vous supplie de croire que c'est le z\u00e8le,\nque j'ai \u00e0 vous ob\u00e9ir, qui m'a port\u00e9 \u00e0 \u00e9crire ici mon sentiment sans aucune r\u00e9serve, comme je suis aussi sans r\u00e9serve,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p12\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>tr\u00e8s ob\u00e9issant serviteur\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.585\">D'Egmond, le 30 Mars 1646.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p14\" r=\"1.346\"><span class=\"i\">Adresse:</span>\n<br/>A Monsieur\n<br/>Monsieur le Chevalier de\n<br/><span class=\"rpername\" title=\"Cavendish, Charles (1594-1654)\">Cavendish</span>\n<br/>\u00e0 Paris.</p>\n</div>\n"
+}

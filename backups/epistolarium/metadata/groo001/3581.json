@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-17 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3581"
+            },
+            {
+                "score": "92%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "91%",
+                "title": "1639-01-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3951"
+            },
+            {
+                "score": "91%",
+                "title": "1639-11-11 (Groot, Hugo de - Oxenstierna, Gabriel Gabrielsson)",
+                "id": "groo001/4377"
+            },
+            {
+                "score": "91%",
+                "title": "1640-08-18 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4786"
+            },
+            {
+                "score": "91%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "91%",
+                "title": "1639-12-17 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4430"
+            },
+            {
+                "score": "91%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "91%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "91%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "princeps",
+            "regem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3581",
+        "extra": {},
+        "date": "1638-05-17",
+        "language": "Latin"
+    },
+    "pid": "groo001/3581",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.364\">Venit heri ad me Aquitanus poeta noster Peireretus. Ille ubi in Anglia non satis faventem sibi invenit sortem neque post praedicatum multo carmine regem, etiam reginam aliosque principes mercedem ullam aut aditum ad regem obtinere potuit, ad hasce regiones declinavit; et quam in regno mereri non potuit fortunam jam quaerit in republica. Fuit hic, ut ait, a quibusdam nostri nominis amicis praecipueque Amstelodami a D. <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span> liberaliter exceptus, edidit ibi carmina pauca satis dicta, ni fallor, Numina Bataviae. Sed istius generis hominum tam fertile hoc solum est, ut multum inde lucri ei nasciturum vix sperem. Credo itaque brevi ad vos rediturum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.431\"><span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Princeps Arausionensis</span> tria destinavit militi suo loca congregaturo ad diem XXV hujus mensis, quorum unus est in Zelandia, alter prope Silvam Ducis, tertius Nimmegae. Ipse hinc discessurus ante exactum hunc mensem putatur, quorsum adhuc incertum est. Meppenum oppidum, quod ad eundem finem sibi emerat centum millibus florenorum <span class=\"rpername\" title=\"Pfalz, Karl Ludwig von der (1617-1680)\">princeps Palatinus</span> Caesari alii armis, alii pecunia redemtum putant; sic</p>\n<div class=\"poem\" lang=\"it\">\nPretio parata solvitur pretio fides.<br/>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.374\">Brisacum <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duci Vinariensi</span> cessisse hic fama est, sed earum rerum certiores apud voc nuntii sunt.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.099\">Hodie dedi nomen meum curiae Hollandicae, supremae cras daturus.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.108\">Nihil adhuc accepi eorum, quae ante discessum meum ex Gallia miseram. Interim tamen non desinam operam dare, ne quid temporis inutile mihi transeat Deumque precari, venerande parens, ut omnibus consiliis tuis praesens adsit diuque te et nostro et publico bono conservet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.407\">(Ti)bi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.005\">Hagae Comitis, MDCXXXVIII, XVII Maij.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p9\" r=\"1.240\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 26 Maij.</p>\n</div>\n"
+}

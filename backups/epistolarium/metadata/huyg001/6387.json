@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-07 (Vichet - Huygens, Constantijn)",
+                "id": "huyg001/6387"
+            },
+            {
+                "score": "69%",
+                "title": "1641-05-09 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/2703"
+            },
+            {
+                "score": "65%",
+                "title": "1668-06-14 (Huygens, Constantijn - Estrades, Godefroi d')",
+                "id": "huyg001/6667"
+            },
+            {
+                "score": "65%",
+                "title": "1646-09-27 (Nassau-Siegen, Sophia Margaretha van - Huygens, Constantijn)",
+                "id": "huyg001/4460"
+            },
+            {
+                "score": "65%",
+                "title": "1649-05-09 (Nassau-Siegen, Ernestine van - Huygens, Constantijn)",
+                "id": "huyg001/4946"
+            },
+            {
+                "score": "65%",
+                "title": "1639-04-09 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2076"
+            },
+            {
+                "score": "65%",
+                "title": "1673-08-11 (Huygens, Constantijn - Chie\u0300ze, Sebastien)",
+                "id": "huyg001/6910"
+            },
+            {
+                "score": "64%",
+                "title": "1647-04-17 (Ploos van Amstel, Gerard - Huygens, Constantijn)",
+                "id": "huyg001/4578"
+            },
+            {
+                "score": "64%",
+                "title": "1636-10-14 (Huygens, Constantijn - Boswell, William)",
+                "id": "huyg001/1481"
+            },
+            {
+                "score": "63%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, de)",
+                "id": "huyg001/6501"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Vichet (fl. 1665)",
+        "pid": "huyg001/6387",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6387",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.215\">Ik dank u zeer voor uwe moeite; de zaak is nu in orde.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 7<span class=\"sup\">me</span> Janvier 1665.</p>\n</div>\n</div>\n"
+}

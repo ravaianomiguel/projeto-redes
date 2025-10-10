@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-10 (Groot, Hugo de - Labb\u00e9, Charles)",
+                "id": "groo001/6264"
+            },
+            {
+                "score": "57%",
+                "title": "1671-02-04 (Huygens, Christiaan - Hamel, Jean Baptiste du)",
+                "id": "huyg003/1824"
+            },
+            {
+                "score": "57%",
+                "title": "1670-05-22 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1807"
+            },
+            {
+                "score": "57%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "56%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "56%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "56%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "56%",
+                "title": "1690-06-18 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2595"
+            },
+            {
+                "score": "56%",
+                "title": "1687-05-01 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2455"
+            },
+            {
+                "score": "56%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "romanus",
+            "quiritium",
+            "dol",
+            "injustice",
+            "voye",
+            "s\u00e7avoir",
+            "cas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Labb\u00e9, Charles (1582-1657)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "groo001/6264",
+        "extra": {},
+        "date": "1643-06-10",
+        "language": "French"
+    },
+    "pid": "groo001/6264",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.393\">Je trouve vostre consultation extremement bien faicte et tous les passages employez desquels je me souviens en cette matiere. Pour confirmer ce que vous avez tres bien dit, j'adjousteray que \u2018conscire\u2019 ou \u2018consciscere\u2019 en latin, d'o\u00f9 vient nomen \u2018conscius\u2019, ne signifie pas s\u00e7avoir, mais consentir ou plus. Sic in indictione belli apud Livium: \u2018populus Romanus Quiritium bellum cum priscis Latinis iussit esse; senatusque Romanus Quiritium censuit, consensit, conscivit\u2019. Brutus in epistola ad <span class=\"upername\">Ciceronem</span>: \u2018neque incolumis fui Caesare vivo nisi postquam illud conscivi facinus\u2019. L'histoire de Marcellus est au troisiesme des Gotthiques de Procope, bien mieux au grecq que dans la version latine. Est monstr\u00e9 qu'au temps de Justinian la cognoissanse et reticence seule n'ont pas est\u00e9 tenues pour causes suffisantes \u00e0 condamner un homme, mais bien consider\u00e9ez avec des autres\ncircumstances\npour juger s'il y avoit du dol ou non. Tel a est\u00e9 aussi le cas de Philotas, car il n'a pas est\u00e9 condamn\u00e9 pour le simple s\u00e7avoir, mais ces choses avecq d'autres indices ont fait doubter s'il y avoit de dol et par cela il a est\u00e9 appliqu\u00e9 \u00e0 la torture, qui lui a fait confesser la mauvaise intention soit par force de la verit\u00e9, soit par celle de la douleur. La difference que mettent quelques-uns entre \u2018accuser\u2019 et \u2018denoncer\u2019 ne sert de rien en nostre cas, considerant les personnes contre lesquelles la delation fust all\u00e9e. Car qui doubte que qui sans preuve eut denonc\u00e9 une telle chose contre un frere du roy, n'eut courru risque de sa vie soit par voye de droit, soit par voye de fait? Or, de mettre les hommes en evident danger d'une mort ignominieuse, quoy qu'ils facent de deux choses desquelles ils sont forcez de choisir l'une, est manifestement injustice. Et pourtant il faut plustot cercher toutes autres explications des loix que d'admettre une injustice si evidente.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.451\">Vostre tres humble serviteur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">16 May [<span class=\"i\">sic</span>].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.238\"><span class=\"i\">Bovenaan de copie staat:</span> M. d'Abb\u00e9 [?].</p>\n</div>\n"
+}

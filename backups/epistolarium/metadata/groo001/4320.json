@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-10-03 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4320"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2167"
+            },
+            {
+                "score": "89%",
+                "title": "1635-10-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2299"
+            },
+            {
+                "score": "88%",
+                "title": "1636-07-17 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2673"
+            },
+            {
+                "score": "88%",
+                "title": "1635-08-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2248"
+            },
+            {
+                "score": "88%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "88%",
+                "title": "1639-01-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3927"
+            },
+            {
+                "score": "88%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "testatoris",
+            "naves",
+            "britanniae",
+            "magnam",
+            "militum",
+            "quomodo",
+            "interea",
+            "scripsi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4320",
+        "extra": {},
+        "date": "1639-10-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/4320",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.326\">Magna jam hic in expectatione sumus rerum ad oram Britanniae inter nostram hostilemque classem gerendarum. Multae magnaeque cum egregio paratu ad archithalassum missae naves, quarum quaedam e portu Texelio nondum solverunt; certe aliquas nitro et pulvere instructas, quasdam et incendio spargendo aptatas ad ipsum jam devenisse constat. Interea dolet, quod de Britannica hostium protectione intelligimus; multa enim sparguntur in vulgus, quae non nimis laeta augurari nos sinunt. Nam et Britanniae regem quascunque potest in portubus suis reperire naves insti(t)uere audio et jam septem e Biscaia naves cum quattuor militum milibus sub Anglicis vexillis auxilio venisse intelligo; tum et certum est aliquem militum numerum et magnam vim pecuniae a duodecim, quae effugere, navibus Dunkerkae expositam. Addunt et aliqui, si necessitas exigat, regem Britanniae Hispanicarum navium operam in tempus locaturum iisque insignia Anglica adaptaturum, ut eo stratagemate e nostrorum manibus eripiat. Rursus mirantur omnes boni nullas e Gallia naves, quae nostris suppetias ferant, adesse atque ideo verentur, ne magnis impensis nihil aut parum proficiamus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.144\">De lite filiae scripsi nuper. Eo jam processum est, ut regrediendi non detur locus. De Consuetudinis Parisienis verbis, ubi de aetate testatoris agitur, in quibus adversarii magnam reponunt fiduciam, etiam nonnihil subjunxi et, quanquam mihi satisfacere posse videor, tuum tamen judicium intelligere avebo. Illud interea addam scire me avere, quomodo apud Gallos holographa immissionem in possessionem inveniant et quomodo se res habeat, si testatoris manus non recognoscatur aut negetur. Ignorantia Gallicae praxeos facit, ut te consulere cogar.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.136\">De effigie Zenonis jam ante scripsi, quod si seni - quem nosti -\nexemplar tradam, ejus arbitrio excudendum. Ego typographum non novi, cui hac in parte fidere audeam.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotiu(s)</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.274\">Raptim. Hagae III Octobris 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.517\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de Su\u00e8de A Paris.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.235\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 12 Oct.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.108\"><span class=\"i\">En in dorso:</span> 3 oct. 1639 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

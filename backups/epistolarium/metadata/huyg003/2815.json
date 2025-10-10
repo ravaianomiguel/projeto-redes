@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "nombre",
+            "quadrature",
+            "suitte",
+            "leipsic",
+            "segment",
+            "suppose",
+            "paroist",
+            "solution",
+            "termes",
+            "regle",
+            "soutangente",
+            "inverse",
+            "destail",
+            "bernoulli",
+            "xdy",
+            "gregori",
+            "courbe",
+            "infini",
+            "espace",
+            "fini"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "91%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "90%",
+                "title": "1693-07-02 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2807"
+            },
+            {
+                "score": "89%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "89%",
+                "title": "1693-09-03 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2819"
+            },
+            {
+                "score": "88%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "87%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "87%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "87%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2813"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-08-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2815",
+        "language": "French"
+    },
+    "pid": "huyg003/2815",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">ce 10<span class=\"sup\">e</span> aoust A Paris 1693.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.555\">C'est avec bien de la joye Monsieur que j'ai appris par v\u00f4tre lettre du 23 juillet le retablissement de v\u00f4tre sant\u00e9. Je repondrai par articles \u00e0 ce que vous souhaitez de moi, me faisant un vrai plaisir de pouvoir vous satisfaire.</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.218\">1<span class=\"sup\">o</span>. Vous demandez comment l'equation differentielle <span class=\"i\">mdy</span>=\u00bd<span class=\"i\">ydm</span>+\u00bd<span class=\"i\">mdm</span> se change en cette autre <span class=\"i\">dn</span>=\u00bd<span class=\"i\">m</span><span class=\"sup\">-\u00bd</span><span class=\"i\">dm</span>, en supposant selon la regle <span class=\"i\">y</span>=<span class=\"i\">nm</span><span class=\"sup\">\u00bd</span>. Vous n'ignorez pas que si l'on suppose en general <span class=\"i\">y</span>=<span class=\"i\">n<span class=\"sup\">a</span>m<span class=\"sup\">b</span></span>, on aura en prenant les differences <span class=\"i\">dy</span>=<span class=\"i\">am<span class=\"sup\">b</span> n</span><span class=\"sup\"><span class=\"i\">a</span>-1</span><span class=\"i\">dn</span>+<span class=\"i\">bn<span class=\"sup\">a</span>m</span><span class=\"sup\"><span class=\"i\">b</span>-1</span><span class=\"i\">dm</span>. Les exposans des puissances, <span class=\"i\">a</span> et <span class=\"i\">b</span> peuuent estre des nombres entiers ou rompus, positifs ou negatifs; d'ou il suit que dans n\u00f4tre supposition on trouve <span class=\"i\">dy</span>=<span class=\"i\">m</span><span class=\"sup\">\u00bd</span><span class=\"i\">dn</span>+\u00bd<span class=\"i\">nm</span><span class=\"sup\">-\u00bd</span><span class=\"i\">dm</span> et substituant ensuite \u00e0 la place de <span class=\"i\">y</span> et <span class=\"i\">dy</span> ces valeurs dans la 1<span class=\"sup\">re</span> equation, il vient la 2<span class=\"sup\">e</span>.</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.338\">2<span class=\"sup\">o</span>. L'equation \u00e0 la courbe dont il s'agit de trouver la quadrature est <span class=\"i\">xx</span>=<span class=\"i\">aayy</span>\u22132<span class=\"i\">y</span><span class=\"sup\">4</span>/2<span class=\"i\">aa</span>. On aura par consequent <span class=\"i\">x</span>=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi165.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi165.gif\"/></span>, et multipliant de part et d'autre par <span class=\"i\">dy</span> on trouve <span class=\"i\">xdy</span>=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi160.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi160.gif\"/></span>. De sorte que la somme des <span class=\"figure\"><img alt=\"[huyg003oeuv10fi160.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi160.gif\"/></span>, qui m'est connu\u00eb par des regles particulieres, qu'il seroit trop long d'expliquer ici, me donne la somme des <span class=\"i\">xdy</span>, c'est-\u00e0-dire la quadrature de l'espace.</p>\n\n<p lang=\"fr\" n=\"p5\" r=\"1.383\">3<span class=\"sup\">o</span>. Vous demandez la construction de la courbe dont la soutangente est <span class=\"i\">x</span>-<span class=\"i\">y</span>. Solution. Soit une logarithmique quelconque ABC, qui a pour asymptote la ligne DK, et pour une de ses ordonnees la droite AD, et pour soutangente perpetuelle\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill150.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill150.gif\"/></div>\nla constante <span class=\"i\">a</span>. Soit men\u00e9e d'un de ses points quelconques B une parallele BF \u00e0 DK qui rencontre AD au point E, sur laquelle soit prise la partie EF=DE\u00d7EB/<span class=\"i\">a</span>. je dis que le point F est \u00e0 la courbe cherch\u00e9e. Jl est \u00e0 remarquer que si l'on mene les lignes AL, DL qui fassent sur AD des angles demi-droits; AL sera touchante en A, et DL coupera la courbe qui passe par tous les points F en deux portions HA, HD telles que la superieure HA a toutes ses soutangentes egales \u00e0 <span class=\"i\">y</span>-<span class=\"i\">x</span>, et l'inferieure HD les a egales \u00e0 <span class=\"i\">x</span>-<span class=\"i\">y</span>. Le segment DF est \u00e9gal au quart du quarr\u00e9 de DE, de sorte que l'espace entiere AHDA est \u00e9gal au quart du quarr\u00e9 de AD. La distance du centre de gravit\u00e9 du segment DF \u00e0 la droite DK=4/9 DE, et \u00e0 la droite DA==4/9EF+4/27 DE. Je puis aussi determiner les centres de gravit\u00e9 des solides faits par la revolution de ce segment tant autour de DK que de DA.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.625\">4<span class=\"sup\">o</span>. Comme je n'ai point vu ce que Mrs. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span> et <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregori</span> ont trouv\u00e9 pour les quadratures des lignes courbes, j'ai essay\u00e9 si je ne pourois point venir \u00e0 bout de celles qui sont comprises sous la formule que vous m'avez envoy\u00e9 <span class=\"i\">y</span>=<span class=\"i\">b x<span class=\"sup\">r</span></span>\u00d7(<span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>)<span class=\"sup\"><span class=\"i\">m</span></span>, et j'ay trouv\u00e9 deux suittes differentes qui donnent \u00e0 ce que je pense tout ce qu'on peut souhaitter la dessus.</p>\n\n<ul lang=\"?\">\n<li>1<span class=\"sup\">o</span>: Suitte:</li>\n<li><div class=\"figure\"><img alt=\"[huyg003oeuv10fi255.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi255.gif\"/></div><div class=\"figure\"><img alt=\"[huyg003oeuv10fi256.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi256.gif\"/></div></li>\n<li><div class=\"figure\"><img alt=\"[huyg003oeuv10fi257.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi257.gif\"/></div>&c.,</li>\n</ul>\n\n<p lang=\"fr\" n=\"p7\" r=\"1.321\">il est clair que le nombre des termes de cette suitte est infini lorsque <span class=\"i\">m</span> est un nombre rompu, et au contraire que le nombre en est fini c'est-\u00e0-dire que la suitte est interrompue lorsque <span class=\"i\">m</span> est un nombre entier. Or je dis que dans l'un et l'autre cas la somme de cette suitte exprime la quadrature de l'espace, qui a pour abcisse la ligne <span class=\"i\">x</span> que l'on suppose donn\u00e9e. Soit par exemple <span class=\"i\">m</span>=2, la quadrature sera</p>\n<ul>\n<li><div class=\"figure\"><img alt=\"[huyg003oeuv10fi258.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi258.gif\"/></div><div class=\"figure\"><img alt=\"[huyg003oeuv10fi259.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi259.gif\"/></div></li>\n</ul>\n\n<p lang=\"fr\" n=\"p8\" r=\"1.374\">Car tous les autres termes seront chacun egaux \u00e0 zero puisqu'ils se trouvent tous multipli\u00e9s par <span class=\"i\">m</span>-2=0. On suppose dans cette autre pour abbreger <span class=\"i\">x<span class=\"sup\">n</span></span>+<span class=\"i\">a</span>=<span class=\"i\">z</span> et <span class=\"i\">r</span>=<span class=\"i\">cn</span>-1</p>\n<ul lang=\"?\">\n<li>2<span class=\"sup\">e</span>. Suitte:</li>\n<li><div class=\"figure\"><img alt=\"[huyg003oeuv10ill226.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill226.gif\"/></div>.</li>\n</ul>\n\n<p lang=\"fr\" n=\"p9\" r=\"1.371\">Il est clair que le nombre des termes est infini lorsque <span class=\"i\">c</span> est un nombre rompu, et qu'il est fini lorsque <span class=\"i\">c</span> est un nombre entier. Or je dis que dans l'un et l'autre cas la somme de cette suitte exprime la quadrature de l'espace: mais il faut observer d'en retrancher cette autre suitte.</p>\n\n<ul lang=\"?\">\n<li>3<span class=\"sup\">e</span>. Suitte:</li>\n<li><div class=\"figure\"><img alt=\"[huyg003oeuv10ill227.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill227.gif\"/></div></li>\n</ul>\n\n<p lang=\"fr\" n=\"p10\" r=\"1.213\">Soit par exemple <span class=\"i\">c</span>=2, on aura pour la quadrature,</p>\n<ul lang=\"la\">\n<li><span class=\"i\">bz</span><span class=\"sup\"><span class=\"i\">m</span>+2</span>/<span class=\"i\">n</span>\u00d71/<span class=\"i\">m</span>+2-1/<span class=\"i\">m</span>+1<span class=\"i\">az</span><span class=\"sup\">-1</span> moins <span class=\"i\">ba<span class=\"sup\">m</span></span>+2/<span class=\"i\">n</span>\u00d71/<span class=\"i\">m</span>+2-1/<span class=\"i\">m</span>+1.</li>\n</ul>\n\n<p lang=\"fr\" n=\"p11\" r=\"1.481\">On peut faire ici une remarque fort curieuse, savoir que la 1<span class=\"sup\">re</span> suitte nous en fournit une infinit\u00e9, dont le nombre des termes est infini et dont on a la valeur par le moyen de la 2<span class=\"sup\">e</span> suitte ce qui est reciproque.\nMandez moi je vous prie si je suis tomb\u00e9 dans la regle de Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span>, ou si cela n'est pas laquelle des deux est la plus simple. On n'a point ici le livre de <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> de Algebra et ainsi vous me feriez un plaisir singulier si vous vouliez bien m'envoyer par la poste les inventions de Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span> copi\u00e9es de ce livre lorsque vous les aurez receu\u00ebs et que vous en aurez fait faire une copie.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.474\">5<span class=\"sup\">e</span>. La courbe de Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli</span> est geometrique lorsque la raison de BC \u00e0 AC est de nombre \u00e0 nombre, et elle est transcendentale lorsque cette raison n'est pas de nombre \u00e0 nombre. Ma construction suppose alors la quadrature de l'hyperbole, ce qui me paroist le plus simple dans ce genre. Je vous en ferai part quand vous le souhaiterez comme aussi de la maniere dont j'y suis parvenu ou vous verrez quelque chose d'assez curieux. Je n'avois point v\u00fb lorsque je vous ecrivis la derni\u00e8re fois le journal de Leipsic ou Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli</span> avoit propos\u00e9 son prob. Il l'avoit envoy\u00e9 ici \u00e0 un de ses amis pour en demander la solution \u00e0 nos mathematiciens. J'ai receu depuis ce journal qui est du mois de May et j'ay est\u00e9 surpris d'y trouver certaines choses touchant le probleme de Mr <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span> qui m'obligent \u00e0 vous faire ici un petit destail.\nLorsque Mr <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernouilli</span> \u00e9toit \u00e0 Paris il me vint voir et m'ayant dit qu'ils avoient fort travaill\u00e9 son frere et lui sur l'inverse des tangentes, je lui propos\u00e9 d'abord le probleme de Mr <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>, dont il est vrai qu'il m'apporta la solution quelque temps apr\u00e8s qui n'\u00e9toit pas beaucoup differente de la mienne que je fis inserer depuis dans le 34.<span class=\"sup\">e</span> journal des S\u00e7avans sous le nom de Mr G***, qui est la 1<span class=\"sup\">re</span> lettre de mon nom de baptesme m'appellant Guillaume et ayant des raisons alors pour cacher mon nom. Jl y a apparence que Mr. <span class=\"rpername\" title=\"Bernoulli, Johann (1667-1748)\">Bernoulli</span> ayant v\u00fb dans\nv\u00f4tre lettre que vous m'attribuyez cette invention et voulant avoir part \u00e0 la gloire qui me paroist tr\u00e8s petite, il s'est depesch\u00e9 de faire mettre dans les actes de Leipsic ce que vous y verrez. Mais ce qui m'a encore surpris davantage, ce sont ses parolles: curva autem AI &c. Car s'il a bonne memoire il doit se ressouvenir que je lui communiquai alors les dimensions de ces deux courbes en revanche de ce qu'il m'avoit communiqu\u00e9\ntouchant la funiculaire, la voiliere &c. Cela me rendra \u00e0 l'avenir plus circonspect \u00e0 l'egard de certaines gens. Je n'ai pourtant pas laiss\u00e9 de lui \u00e9crire depuis pour me plaindre de son proced\u00e9 qui me paroist fort irr\u00e9gulier, et pour lui envoyer ma solution de son probleme afin qu'il la fasse inserer lui mesme dans les journaux de leipsic, et qu'ainsi il ne s'avise pas d'insinuer qu'il m'en auroit fait part autrefois. En voila plus qu'il n'en faut sur ce sujet et si je n'etois persuad\u00e9 que vous me faites l'honneur d'estre de mes amis je ne vous aurois pas fait tout ce destail qui ne peut estre qu'ennuyeux \u00e9tant sur que ceux qui me connoissent sauront bien demesler la verit\u00e9. Je vous suis fort oblig\u00e9 Monsieur de la peine que vous avez prise de mettre par ordre la regle inverse des tangentes de Mr fatio. Je ne l'ai pas encore examin\u00e9e avec soin: mais \u00e0 la 1<span class=\"sup\">re</span> inspection elle me paroist fort born\u00e9e et bien moins \u00e9tendu\u00eb que celle dont je vous ai fait part car pour ce qui est de la soutangente de la concho\u00efde elle est si facile qu'il n'est besoin d'aucune methode pour la resoudre et\nd'ailleurs on suppose dans la mienne qu'on ait essay\u00e9 auparavant si on ne peut point rendre tous les termes purs. Vous ne me parlez point de la regle que vous avez de Mr leibnitz mandez moi je vous prie si elle est plus generale que la mienne, je serois bien aise aussi de voir de quel artifice vous vous servez pour rendre les soutangentes intraitables par nos methodes cela me serviroit peut-estre \u00e0 la rendre plus generale. Je suis Monsieur avec toute l'estime imaginable v\u00f4tre treshumble et tres obeissant serviteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p13\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p14\" r=\"1.237\">J'ai de quoi \u00e9claircir vos difficultez sur la feuille de Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> mais ce sera \u00e0 la 1<span class=\"sup\">re</span> occasion.</p>\n</div>\n"
+}

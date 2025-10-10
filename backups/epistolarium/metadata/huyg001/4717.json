@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-12-13 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/4717"
+            },
+            {
+                "score": "71%",
+                "title": "1638-08 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/3175"
+            },
+            {
+                "score": "71%",
+                "title": "1660-11-19 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0809"
+            },
+            {
+                "score": "70%",
+                "title": "1622-03-26 (Corvinus, Johannes Arnoldi - Groot, Hugo de)",
+                "id": "groo001/0736"
+            },
+            {
+                "score": "70%",
+                "title": "1617-12-20 (Elmenhorst, Gerhardus - Groot, Hugo de)",
+                "id": "groo001/0552A"
+            },
+            {
+                "score": "70%",
+                "title": "1640-04-16 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4604"
+            },
+            {
+                "score": "70%",
+                "title": "1624-01-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0870"
+            },
+            {
+                "score": "70%",
+                "title": "1612-02-27 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0228"
+            },
+            {
+                "score": "70%",
+                "title": "1623-06-21 (Groot, Hugo de - Hotman de Villiers, Jean)",
+                "id": "groo001/0839"
+            },
+            {
+                "score": "70%",
+                "title": "1627-10-23 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1190"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "salutem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Alkmaar (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4717",
+        "extra": {},
+        "date": "1647-12-13",
+        "language": "Latin"
+    },
+    "pid": "huyg001/4717",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.379\">\u2018Heri adfui Egmondae nobilissimo <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span> non ita pridem e Gallijs suis cum nobili quodam, qui et ipse obstemius et vinum odit <span class=\"i\">\u1f45\u03bc\u03c9\u03c2 \u1f00\u1fd3\u03b4\u03b1\u03bf \u03c0\u1f7b\u03bb\u1fc3\u03c3\u03b9</span>, reverso. Commodabam ipsi multum invitanti adnitentique operam dentium, ut soleo satis commodus atque impetrabilis esse convivator, praesertim apud istius farinae hospites, quorum coenae, ut Platonicae, etiam postridie sapiunt. Eramus, quod dies Veneris esset, <span class=\"i\">\u1f30\u03f0\u03d1\u03bd\u1f79\u03d5\u03b1\u03b3\u03bf\u03b9</span>, lanijs tum quidem frigere ac plorare jussis. Post haustam salutem tuam, quam ausus fuit et instituere et praelibare Cartessius, rogitabam discedens, si quid vel ipse scribere et mihi curandum committere, vel suis verbis scriptum vellet. Negabat tum quidem quicquam velle, nisi ut salutem tibi et suam observantiam [et] sua obsequia tibi adscriberem, sed propediem per nobilissimum Bergae dominum <span class=\"upername\">Hagitririentem</span> - ut ita loquar - prolixas literas exaraturum multum. Ridebat albis dentibus theologi Leidensis nuperum horribilem in te libellum, quem responso, imo risu suo vix dignabatur. Ego ad haec tacui, negabam enim mihi lectum quicquid hoc libelli tandem est, adeo ut calculum non possim interponere\u2019.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.231\">Kunt gij ook uw invloed aanwenden, dat <span class=\"upername\">Cornelis Rijp</span>, thesaurier van Alkmaar, die betrekking behoudt? Mijn vader sukkelt veel.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Alcmariae, ipsis Idib. Decembr. 1647.</p>\n</div>\n</div>\n"
+}

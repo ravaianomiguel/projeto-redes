@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0420"
+            },
+            {
+                "score": "74%",
+                "title": "1640-06-01 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4671"
+            },
+            {
+                "score": "74%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            },
+            {
+                "score": "74%",
+                "title": "1633-05-02 (Barlaeus, Caspar - Myle, Cornelis van der)",
+                "id": "barl001/0209"
+            },
+            {
+                "score": "73%",
+                "title": "1635-07-17 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/2186"
+            },
+            {
+                "score": "73%",
+                "title": "1639-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4069"
+            },
+            {
+                "score": "73%",
+                "title": "1635-08-14 (Barlaeus, Caspar - Myle, Cornelis van der)",
+                "id": "barl001/0301"
+            },
+            {
+                "score": "72%",
+                "title": "1636-08-26 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2727"
+            },
+            {
+                "score": "72%",
+                "title": "1629-05-09 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1394"
+            },
+            {
+                "score": "72%",
+                "title": "1636-02-21 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2485"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vitam",
+            "filius"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0420",
+        "extra": {},
+        "date": "1657-10",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0420",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.288\">In effigiem meam \u00e0 Filio <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chriano</span> delineatam.</p>\n<div class=\"poem\" lang=\"la\">\nVitam \u00e0 <span class=\"upername\">Parente</span> Filius leuem, breuem,<br/>\nFluxam, caducam cepit et fumo parem.<br/>\nVitam Parenti Filius non reddidit,<br/>\nSed cum papijro perpetem artifici manu<br/>\nIpsique fecit saeculo conterminam.<br/>\nMal\u00e8 sunt repensae, Lector, alternae vices?<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Octob. 1657. aeger.</p>\n</div>\n</div>\n"
+}

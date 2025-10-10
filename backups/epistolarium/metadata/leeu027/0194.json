@@ -1,0 +1,93 @@
+{
+    "keywords": {
+        "words": [
+            "illustrissime",
+            "solutio",
+            "rogatum",
+            "bruxellis",
+            "vir",
+            "impensis",
+            "tantopere",
+            "librum",
+            "utpote",
+            "prae",
+            "sese",
+            "viro",
+            "libro",
+            "summa"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1698-08-14 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0194"
+            },
+            {
+                "score": "88%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "88%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "88%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "88%",
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "id": "groo001/0469"
+            },
+            {
+                "score": "88%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "88%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "88%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "87%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "12-232"
+        },
+        "date": "1698-08-14",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Firenze (it)",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0194",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0194",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.178\">Illustrissimo, Clarissimo, Doctissimo Viro\n<br/>D<span class=\"sup\">o</span> <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabequio</span>\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonius van Leeuwenhoek</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.100\">Litteras Tuas humanissimas, Vir Illustrissime, ipsus mihi tradidit Reverendus <span class=\"rpername\" title=\"Papenbroek, Dani\u00ebl (1628-1714)\">Papenbrochius</span>, eo tempore, quo mihi nuper, Antverpiae degenti, ejus consortio, doctissimisque colloquiis, frui dabatur. Ex his video Te mihi minime suadere, ut Viro illi Bruxellis agenti ullo modo rependam quas, Libro (quo me beare nuper dignatus fuisti) acquirendo, impensas fecisse prae se fert.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.233\">Caeterum, Vir Illustrissime, obnixe rogatum Te velim, ne quem in posterum adhibeas laborem, ut in Libri ejus fata casusve ulterius inquiras. Satis equidem, omnibus rite consideratis, video eos, quibus haec res demandata fuit, non bona satis fide egisse, nec omnia sese uti illi ferunt habuisse: nec id me fugit antequam solutio nummi aurei, quem <span class=\"i\">Pistolet</span> vocant, per Nautam (qui Bruxellis simul apocham, ne solutio differretur, afferebat) a me exigeretur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.342\">Nihilominus tamen eam pecuniam, ubi hoc modo exigebatur, summa animi cum lubentia expendi, more eorum, qui pretiosum aliquod sibi comparaturi <span class=\"i\">\u03f0\u03b5\u03b9\u03bc\u1f75\u03bb\u03b9\u03bf\u03bd</span>, nullis parcunt impensis, quantumvis magnis, ut rem tantopere desideratam possidere queant.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.145\">Quid enim quaeso, hocce meo in casu, exigua haec argenti, (forte tantum fortuna a me expensi) summa est, prae Libro tam pretioso, utpote cujus perpauci dantur similes, eoque (quod summum est) dono mihi dato a Te, Vir Illustrissime, quo, omnium Bonorum consensu, Doctiorem non habet terrarum Orbis.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.239\">Quum igitur hicce casus plane dependerit ab illo Medico, qui Librum illum mihi sese traditurum sponte sua receperat, denuo Te etiam atque etiam rogatum velim, ne posthac cogites de impensis eam in rem adhibitis: summopere enim con-</p>\n<p lang=\"la\" n=\"p7\" r=\"1.328\">tentus sum munus illud, quod jam, ut perditum, deplorabam, tam facili negotio in meam venisse potestatem; mihique hoc pacto ansam datam coram omnibus gloriandi, tanti pretii Librum ab Tanto Viro mihi, licet plane immerito, Florentia missum.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.172\">Scias interim Librum hunc, tantopere, ac tamdiu jactatum, non nisi ex aliqua sui parte parumper laesum, ad me pervenisse.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.242\">Tandem maximopere me Illustri Tuo Nomini devinctum agnosco, cum ob omnia Tua beneficia et humanitates, tum ob communicatas tam benigne Doctorum Italorum recentes in re Litteraria foetus. Vale Vir Illustrissime et Doctissime,</p>\n<p lang=\"?\" n=\"p10\" r=\"1.040\">Vale Aeternum, et mihi fave.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p11\" r=\"1.517\">Dabam Delfis Batavorum.\n<br/>A.D. XIX Kalendarum Septembris. 1698.</p>\n</div>\n<p lang=\"la\" n=\"p12\" r=\"1.190\">Finitis jam hisce letteris accedit ad me <span class=\"upername\">A: Beusecom</span> inter Anabaptistas Doctor, agens Goerae in Zeelandia, qui, cum sciret mutuum aliquando inter nos intercedere litterarum commercium (quod, ut opinor, didicerat ex Bibliotheca, omnes libros recens editos recensente, quae unoquoque bimensi Rotterodami editur) me rogavit, ut res aliquot magna arte confectas, quas secum latas mihi exhibebat, Tibi, Vir Illustrissime, hisce notas facerem; ratus eas, utpote quas permagni faciebat (licet ego lubens fatear me ineptum esse ad judicium iis de rebus ferendum) Tua cognitione hand esse indignas. Earum Catalogum manu ejus exaratum hisce idcirco inclusam vides.</p>\n</div>\n"
+}

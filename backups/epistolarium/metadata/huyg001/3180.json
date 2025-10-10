@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-11-11 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/3180"
+            },
+            {
+                "score": "59%",
+                "title": "1663-11-20 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6184"
+            },
+            {
+                "score": "58%",
+                "title": "1634-08-21 (Huygens, Constantijn - Melander, Peter)",
+                "id": "huyg001/0989"
+            },
+            {
+                "score": "58%",
+                "title": "1664-11-27 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6361"
+            },
+            {
+                "score": "57%",
+                "title": "1663-07-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6122"
+            },
+            {
+                "score": "56%",
+                "title": "1664-05-19 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6276"
+            },
+            {
+                "score": "55%",
+                "title": "1641-08-31 (Wijts, Jacques - Huygens, Constantijn)",
+                "id": "huyg001/2841"
+            },
+            {
+                "score": "54%",
+                "title": "1664-11-06 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6346"
+            },
+            {
+                "score": "53%",
+                "title": "1663-10-25 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6174"
+            },
+            {
+                "score": "53%",
+                "title": "1663-11-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6185"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vous",
+            "que"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Burgh, Jacob van der (1599-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3180",
+        "extra": {},
+        "date": "1642-11-11",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3180",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.144\">Den brief van Z.H. aan den <span class=\"rpername\" title=\"Lorraine, Henri II de (1614-1664)\">hertog van Guise</span> en het paspoort heb ik verzonden. \u2018J'apprens que vous serez du synode \u00e0 Muyden, et en suis tres aise, esperant que vous y trouverez du suject de divertissement\u2019.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.245\">De Liege, ce 11 IXbre (Nov.) 1642.</p>\n</div>\n</div>\n"
+}

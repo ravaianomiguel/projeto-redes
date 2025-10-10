@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-03-04 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/6420"
+            },
+            {
+                "score": "32%",
+                "title": "1634-10-05 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1020"
+            },
+            {
+                "score": "32%",
+                "title": "1641-05-14 (Bawyr, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/2706"
+            },
+            {
+                "score": "31%",
+                "title": "1640-07-16 (Camerarius, Ludwig - Huygens, Constantijn)",
+                "id": "huyg001/2451"
+            },
+            {
+                "score": "30%",
+                "title": "1640-09-12 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2534"
+            },
+            {
+                "score": "30%",
+                "title": "1664-04-09 (Doubleth, Phil. - Huygens, Christiaan)",
+                "id": "huyg003/1225"
+            },
+            {
+                "score": "29%",
+                "title": "1660-12-09 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/0820"
+            },
+            {
+                "score": "29%",
+                "title": "1676-04-28 (Bourignon, Antoinette - Swammerdam, Jan)",
+                "id": "swam001/0090"
+            },
+            {
+                "score": "29%",
+                "title": "1644-06-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3529"
+            },
+            {
+                "score": "29%",
+                "title": "1644-07-17 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg001/3620"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-03-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Franeker (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Nassau-Siegen, Johan Maurits van (1604-1679)",
+        "pid": "huyg001/6420",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6420",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.173\">Wilt gij uw invloed aanwenden, dat een arme schipper, die met drie zijner zoons gevangen is genomen, maar door den <span class=\"rpername\" title=\"James II, king of England (1633-1701)\">hertog van York</span> weer vrijgelaten, voor een redelijken prijs zijn schip kan terugkoopen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Franequer, ce 4 de Mars 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.517\">\u2018Un furieux malheur m'est arriv\u00e9 icy, mais l'Eternel a miraculeusement sauv\u00e9 ma vie, comme vous [en] verres touttes les particularites par les joinctes\u2019.</p>\n</div>\n"
+}

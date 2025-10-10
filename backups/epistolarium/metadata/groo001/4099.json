@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-05-07 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4099"
+            },
+            {
+                "score": "90%",
+                "title": "1641-02-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5076"
+            },
+            {
+                "score": "90%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "90%",
+                "title": "1644-12-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7208"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-17 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4930"
+            },
+            {
+                "score": "90%",
+                "title": "1642-08-02 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5821"
+            },
+            {
+                "score": "90%",
+                "title": "1643-02-07 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6077"
+            },
+            {
+                "score": "89%",
+                "title": "1642-11-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5987"
+            },
+            {
+                "score": "89%",
+                "title": "1641-01-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5007"
+            },
+            {
+                "score": "89%",
+                "title": "1639-12-17 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4430"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "accidat",
+            "regimen",
+            "regi",
+            "regis",
+            "dies",
+            "cardinalis",
+            "pacis",
+            "pacem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/4099",
+        "extra": {},
+        "date": "1639-05-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/4099",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">Excellentissime atque illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.189\">Multus per urbem sermo est de conatu cardinalis, ut regimen Galliae\ndelphini parlamentario decreto accipiat, si quid regi, de cujus valetudine non quae vellemus judicant medici, humanitus evenerit. Aiunt adsensisse fratrem regium, opposuisse se reginam conquerentem, id si fiat, se vilem fore nec aliud sibi superfore quam reditum in Hispaniam. Haud dubium est, quin, si quid accidat tale, parlamentum Parisiense, cujus ab antiquo jus est regni regimen in pupillari regum aetate mandare, suffragaturum sit reginae odio rerum praesentium et ingenti pacis cupiditate.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.221\">Regis quoque animus per concionatorum orationes vehementer per hos dies ad pacis desiderium impulsus fuit. Dixit ei cardinalis, pacem si nunc velit rex, esse eam in regis potestate; ceterum si aliquantisper sustentet, obtineri pacem posse mansuram et regi et, si quid regi accidat, delphino. Id regis animum sedavit nonnihil.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.336\">Verum dici vix possit, quantopere et novorum, quae in dies crescunt, onerum et militaris licentiae omnium ordinum homines taedeat.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.202\">Deus, excellentissime et illustrissime domine, florentem servet tuam Sublimitatem.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.265\">Tuae Sublimitatis cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 7 Maii 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.031\"><span class=\"i\">Adres:</span> <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelio Oxenstiernae</span>, Sacrae Reg. Maj. Regnorumque Sueciae Senatori et Cancellario.</p>\n</div>\n"
+}

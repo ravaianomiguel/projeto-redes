@@ -1,0 +1,90 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-12-07 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8647"
+            },
+            {
+                "score": "77%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            },
+            {
+                "score": "75%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "74%",
+                "title": "1642-09-01 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5350"
+            },
+            {
+                "score": "74%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "74%",
+                "title": "1640-12-03 (Descartes, Ren\u00e9 - Descartes, Pierre)",
+                "id": "desc004/4278"
+            },
+            {
+                "score": "74%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "id": "desc004/8678"
+            },
+            {
+                "score": "74%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "74%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "73%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "plainte",
+            "fr\u00e8re",
+            "abb\u00e9",
+            "descartes",
+            "lorsqu",
+            "chose",
+            "affaires"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/8647",
+        "extra": {
+            "alt_id": [
+                "AM8-089-647",
+                "AT530",
+                "EJB706"
+            ]
+        },
+        "date": "1648-12-07",
+        "language": "French"
+    },
+    "pid": "desc004/8647",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.370\">\u00abM. <span class=\"upername\">du Crevis</span> son beau-fr\u00e8re et\nM. le <span class=\"upername\">Comte de la Villeneuve</span> son neveu n'y trouv\u00e8rent rien \u00e0 redire; mais il\nparut quelques mois apr\u00e8s, que M. <span class=\"rpername\" title=\"Descartes, Pierre (1591-1660)\">de la Bretailli\u00e8re</span> son a\u00een\u00e9\nn'en f\u00fbt pas si content et qu'il aurait souhait\u00e9 y avoir plus\nde part que M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> n'avait jug\u00e9 \u00e0 propos de lui en\ndonner. Il se plaignit m\u00eame que notre Philosophe e\u00fbt fait\nsavoir dans ces provinces qu'il l'avait dispens\u00e9 de toute\ncommission dans le soin de ses affaires. C'est ce qui porta\nM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> d'\u00e9crire depuis \u00e0 l'Abb\u00e9 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> en ces termes\n[en marge: le 7 de D\u00e9cembre 1648]\u00bb:</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.428\"><span class=\"i\">Pour la plainte de mon fr\u00e8re, elle me para\u00eet tr\u00e8s injuste.\nJe n'ai fait autre chose que mander en Poitou que je ne lui ai\ndonn\u00e9 aucune charge d'agir pour moi dans mes affaires, et que,\ns'il s'ing\u00e8re de faire quelque chose en mon nom, ou comme se\nfaisant fort de moi, il en sera d\u00e9savou\u00e9. Lorsqu'il se plaint\nque cela se fait \u00e0 son pr\u00e9judice, il t\u00e9moigne avoir encore envie\nde se faire mon procureur malgr\u00e9 moi, comme il a fait aux\npartages de la succession de mon p\u00e8re, pour me ravir mon bien\nsous ce pr\u00e9texte, et sur l'assurance qu'il a que j'aime mieux\nperdre que de plaider. Ainsi sa plainte est semblable \u00e0 celle\nd'un loup qui se plaindrait que la brebis lui fait tort de s'enfuir,\nlorsqu'elle a peur qu'il ne la mange. Mais la chose ne m\u00e9rite\npas que vous en parliez \u00e0 M. l'Abb\u00e9 <span class=\"upername\">Ferrand</span>, \u00e0 moins qu'il ne\nvous aille voir expr\u00e8s pour vous en demander des nouvelles.</span></p>\n</div>\n"
+}

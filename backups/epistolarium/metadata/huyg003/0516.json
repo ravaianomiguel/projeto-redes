@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-09-19 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0516"
+            },
+            {
+                "score": "88%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "87%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "87%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "85%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "85%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "85%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "85%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "85%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "84%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gravit\u00e8",
+            "solide",
+            "cycloide",
+            "problemes",
+            "centre",
+            "trouv\u00e8",
+            "scavoir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0516",
+        "extra": {},
+        "date": "1658-09-19",
+        "language": "French"
+    },
+    "pid": "huyg003/0516",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">19 Sept. 1658.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillau</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.413\">J'attens encore vostre responce a ma derniere lettre par la quelle je vous priay de me faire scavoir le nom de l'autheur des problemes de la Cycloide, ou qu'il me voulust au moins assurer que tous les dits problemes estoyent possibles. Il ne s'en faut guere que je ne croye le contraire, a cause de vostre silence, et partant je n'ay pas voulu m'y attacher d'avantage, auparavant que d'avoir este premierement tir\u00e8 de ce doubte. Seulement j'ay trouv\u00e8 outre ce que je vous communiquay par\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill106.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill106.gif\"/></div>\nma precedente, que le solide de la cycloide qui se fait en la tournant sur sa base AD, estant coup\u00e8 en deux par le plan AEDG passant par AD; le centre de gravit\u00e8 de l'une de ces moitiez, \u00e0 s\u00e7avoir du solide AEDGC se trouve dans la perpendiculaire FC en faisant comme AF \u00e0 FC ainsi cellecy \u00e0 FH, et prenant FK esgale 133/216 de FH. Car alors K est le dit centre de gravit\u00e8. D'ou il est evident que si on mesne KL parallele \u00e0 FA, le centre de gravit\u00e8 du solide AECG (qui est celuy que le dernier imprim\u00e8 nous propose) sera dans cette ligne KL. Mais je ne scay encore comment il la divise, et serois bien aise de scavoir si quelqu'un l'a trouv\u00e8. Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> vous pourra dire ce qui en est, a qui j'en.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.413\">J'accompagne cellecy du petit trait\u00e8 que j'ay fait de mon horologe du quel j'envoye une exemplaire apres avoir mis fin a cette invention. C'est a cest heure que\nje m'en vay travailler tout de bon a l'edition du systeme de Saturne, et de mesme aux lunettes que je vous doibs, desquelles vous vous puissiez promesner comme moy dans ce nouveau monde. Je suis</p>\n</div>\n"
+}

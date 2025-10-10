@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "betaling",
+            "pachters"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-06-06 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6103"
+            },
+            {
+                "score": "57%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "57%",
+                "title": "1643-11-09 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/6525"
+            },
+            {
+                "score": "57%",
+                "title": "1635-11-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2353"
+            },
+            {
+                "score": "56%",
+                "title": "1626-09-01 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1094"
+            },
+            {
+                "score": "56%",
+                "title": "1636-04-10 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2546"
+            },
+            {
+                "score": "56%",
+                "title": "1630-11-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1560"
+            },
+            {
+                "score": "56%",
+                "title": "1663-09-16 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6153"
+            },
+            {
+                "score": "55%",
+                "title": "1636-03-14 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2509"
+            },
+            {
+                "score": "55%",
+                "title": "1631-08-31 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1671"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-06-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Langes de Montmirail, Fr\u00e9d\u00e9ric de (1630-1697)",
+        "pid": "huyg001/6103",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6103",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.256\">Het is eene schandelijke zaak met dat proces. <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> heeft op de sommatie der pachters niet geantwoord. Het zou niet kwaad zijn, aan de pachters nu bevelen tot betaling te zenden; zij krijgen veel geld binnen. De heer <span class=\"rpername\" title=\"Cosans, de (fl. 1663)\">de Cosans</span> werkt hier voor een adres der katholieken. De heer <span class=\"upername\">de la Pize</span> vraagt betaling van 1000 livres.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.160\">A Orenge, ce 6<span class=\"sup\">e</span> de Juin 1663.</p>\n</div>\n</div>\n"
+}

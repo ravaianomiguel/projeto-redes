@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "classe",
+            "orange",
+            "fay",
+            "altesse",
+            "sorte",
+            "latin",
+            "prie",
+            "tirer",
+            "bonnes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-09-22 (Drapier - Huygens, Constantijn)",
+                "id": "huyg001/6581"
+            },
+            {
+                "score": "78%",
+                "title": "1630-09-23 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/0531"
+            },
+            {
+                "score": "77%",
+                "title": "1664-10-31 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6342"
+            },
+            {
+                "score": "77%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "76%",
+                "title": "1661-12-21 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5738"
+            },
+            {
+                "score": "76%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "76%",
+                "title": "1663-06-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6114"
+            },
+            {
+                "score": "76%",
+                "title": "1664-11-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6350"
+            },
+            {
+                "score": "76%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "76%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-09-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Drapier (fl. 1666)",
+        "pid": "huyg001/6581",
+        "language": "French"
+    },
+    "pid": "huyg001/6581",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.458\">Je vous prie d'excuser la hardiesse que j'ay prins de vous escrire ce petit mot de lettre, mais elle est excusable, puisque c'est pour un bon sujet, et puis d'ailleurs que j'ay eu le bien et l'honneur de vous faire un petit compliment en latin dans ma troisiesme classe, lorsque vous esties \u00e0 Orange, et qu'il vous pleut escouter deux epigrammes declamees par deux jeunes gentilshommes de madite classe, en sorte qu'estant sorti vous dites \u00e0 la troupe qui vous suivoit: Voila un homme qui parle bien latin, ainsi qu'il me fut raport\u00e9 par Monsieur <span class=\"rpername\" title=\"Chambrun, Jacques Pineton de (-1689)\">de Chambrun</span> et plusieurs conseillers du Parlement.\nJe vous ay donc fay ces lignes pour vous rafraichir la memoire des bonnes intentions et bonnes inclinations que j'ay eu pour vous, et surtont pour <span class=\"rpername\" title=\"Willem III (1650-1702)\">Son Altesse d'Orange</span>, comme je l'ay tousjours fay paroistre dans les troubles de l'Estat aussi bien\nque dans la paix.\nEt pour mieux confirmer ceste verit\u00e9, c'est qu'ayant jett\u00e9 les yeux sur les princes et monarques du siecle, je n'en voids point de si genereux, et de si bien eslev\u00e9 en toute sorte de vertus qui apartiennent \u00e0 un monarque.\nC'est pourquoy l'ayant choisi par dessus touts autres, je vous prie de l'asseurer de mes tres humbles services, qui sont de faire entrer tous les ans dans ses coffres dix ou douze mille pistoles, voire vingt ou trente mille si l'on double, ou si l'on triple le travail \u00e0 tirer l'or et l'argent des metaux par imitation de la nature, que Dieu m'a donn\u00e9 apres plusieurs erreurs ceste annee cy.\nSi Monsieur <span class=\"rpername\" title=\"Milet, Etienne de (-1669)\">Milet</span>, gouverneur de l'Estat et principaut\u00e9 d'Orange, est charg\u00e9 de tirer des preuves de ma proposition, j'en rendray des tres asseurees en temps et lieu.\nEt en cas que Son Altesse n'en soit pas curieuse, je vous prie de communiquer une affaire si importante \u00e0 Son Altesse de Brandebourg, ou \u00e0 quelque autre prince qui en soit digne, et de faire en sorte qu'approchant d'estre sexagenaire je n'emporte pas un si rare secret dans le tombeau, mais faites en sorte que moy ou les miens en puissent profiter avant que de mourir, quoy faisant vous obligeres infinement celuy qui se dit .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 22<span class=\"sup\">e</span> de Septembre 1666.</p>\n</div>\n</div>\n"
+}

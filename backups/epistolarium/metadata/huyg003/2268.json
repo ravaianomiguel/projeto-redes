@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "friponnerie",
+            "retrancher",
+            "journaux",
+            "hugens",
+            "amsterdam",
+            "livres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-06 (Roque, Jean-Paul de la - ?)",
+                "id": "huyg003/2268"
+            },
+            {
+                "score": "78%",
+                "title": "1682-05-20 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2266"
+            },
+            {
+                "score": "76%",
+                "title": "1683-04-01 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2298"
+            },
+            {
+                "score": "74%",
+                "title": "1682-04-23 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2262"
+            },
+            {
+                "score": "74%",
+                "title": "1682-04 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2264"
+            },
+            {
+                "score": "73%",
+                "title": "1683-05-01 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2302"
+            },
+            {
+                "score": "72%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "71%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "71%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "71%",
+                "title": "1682-07-11 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2269"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-06",
+        "extraFields": [],
+        "appendixOf": "huyg003/2266",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "pid": "huyg003/2268",
+        "language": "French"
+    },
+    "pid": "huyg003/2268",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.167\">FRIPONNERIE DE CERTAIN LIBRAIRE</p>\n<p lang=\"it\" n=\"p2\" r=\"1.056\">d'Amsterdam sur une insigne falsification.</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.607\">Ce devroit bien estre assez pour Messieurs les Libraires d'Amsterdam qu'il leur soit permis d'imprimer tout ce qui leur vient d'ailleurs, sans qu'ils osent retrancher ou ajo\u00fbter ce qui leur plaist dans les ouvrages suivant leur caprice ou leur interest. C'est une hardiesse ou pl\u00fbtost une friponnerie qui m\u00e9riteroit une punition exemplaire de Messieurs les Etats Generaux; & qui peut faire connoistre \u00e0 tout le monde le peu d'estime qu'on doit faire des livres qui nous viennent de ce paysl\u00e0, puis qu'on ne peut pas s'asseurer d'avoir les pens\u00e9es & les v\u00e9ritables sentimens d'un auteur. Nous en avons un exemple consid\u00e9rable dans l'impression qui a est\u00e9 faite \u00e0 Amsterdam de nos Journaux de l'ann\u00e9e derniere, dans lesquels l'Imprimeur s'est donn\u00e9 la libert\u00e9 de retrancher l'extrait de plusieurs livres pour inserer quelques reflexions contre la 4. proposition du trait\u00e9 des centres de balancement compos\u00e9 par M. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, \u00e0 l'insceu mesme de M. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> qui les avoit faites. C'est ce qui a oblig\u00e9 M. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> qui a v\u00fb depuis peu ces Journaux de nous \u00e9crire la dessus ce qui suit.</p>\n</div>\n"
+}

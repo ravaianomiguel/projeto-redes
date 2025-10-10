@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "invention",
+            "frere",
+            "livre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-04-02 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1370"
+            },
+            {
+                "score": "84%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "84%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            },
+            {
+                "score": "84%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "84%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "84%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "84%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "84%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "84%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "83%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-04-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1370",
+        "language": "French"
+    },
+    "pid": "huyg003/1370",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.028\">a Mon P\u00e8re</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">2 aprilis.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.327\">Attendrons ses hardes et en ferons comme il ordonne. le frere <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">de Zeelhem</span> avoit conseill\u00e8 de rabattre au frere <span class=\"upername\">de St. Annalant</span> quand on liquidera du revenu des terres qu'il n'a point tir\u00e8, ce qu'on a continu\u00e8 de paier au 200<span class=\"sup\">e</span> dernier pour la portion de Sus. <span class=\"upername\">Leeuwen</span> a est\u00e8 icy. Monsieur <span class=\"rpername\" title=\"Aubespine, Fran\u00e7ois d' (1584-1670)\">d'Hauterive</span> n'est pas mort ni malade que je scache, sinon 90 ans. adieu et qu'il se souviene de ce.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.491\">Je ne voy rien de deshonorable pour moy dans le journal. il n'y a pas de honte de retracter ce qu'on a mal entendu quoy quil en soit je reste assur\u00e8 que c'a est\u00e8 Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span> ou quelqu'un de mes bons amis qui a fait mettre la remarque, car il paroit par ce terme de <span class=\"i\">grands hommes</span> qui est a la sin. Pour les nouvelles pendules j'ay promis la preference a <span class=\"rpername\" title=\"Thuret, Isaac (1630-1706)\">Thuret</span> devant que d'avoir receu les recommandations de Monsieur <span class=\"upername\">de Brunet</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.279\">l'application de l'invention aux horologes de poche n'est pas tout a fait nouvelle parce que desia l'on en fait qui se remontent toutes les heures par une maniere semblable. L'on n'en donneroit jamais privilege en France parce que ce seroit ruiner les horologers en cas que l'invention succede bien et puis je ne dois pas m'embarasser de tant de choses a la fois.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.500\">le livre de 5 sous est du Pere <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> et je l'ay ailleurs.\nCeluy du Tricomete me semble parler serieusement et par consequent estre fou. livre <span class=\"rpername\" title=\"Westerbaen, Jacob (1599-1670)\">de Brandwijck</span>. Jay donn\u00e8 desia ordre pour l'horologe de Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span> et longtemps auparavant pour celles de l'ambassadeur et Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavi</span>.</p>\n</div>\n"
+}

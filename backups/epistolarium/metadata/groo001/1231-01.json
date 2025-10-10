@@ -1,0 +1,91 @@
+{
+    "meta": {
+        "sender": "?",
+        "recipient": "Louis XIII, king of France (1601-1643)",
+        "appendixOf": "groo001/1231",
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1231-01",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1627-11-11",
+        "language": "Latin"
+    },
+    "pid": "groo001/1231-01",
+    "keywords": {
+        "words": [
+            "virdunensem",
+            "imperii",
+            "regiam",
+            "episcopatum",
+            "imperialem",
+            "membrum",
+            "dignitati",
+            "maiestatem",
+            "dignitas",
+            "regia",
+            "regiae",
+            "eoque",
+            "imperio",
+            "minime",
+            "iure",
+            "vestram"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1627-11-11 (? - Louis XIII, king of France)",
+                "score": "100%",
+                "id": "groo001/1231-01"
+            },
+            {
+                "title": "1617-10-30 (Groot, Hugo de - Dominis, Marco Antonio de)",
+                "score": "79%",
+                "id": "groo001/0542"
+            },
+            {
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/0223"
+            },
+            {
+                "title": "1640-03-03 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "score": "79%",
+                "id": "groo001/4539"
+            },
+            {
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/0226"
+            },
+            {
+                "title": "1643-08-07 (Kristina, queen of Sweden - ?)",
+                "score": "79%",
+                "id": "groo001/6350-01"
+            },
+            {
+                "title": "1617-10-05 (Overall, John - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/0539"
+            },
+            {
+                "title": "1635-01-06 (Oxenstierna, Axel - Louis XIII, king of France)",
+                "score": "78%",
+                "id": "groo001/9999-02"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "78%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1613-12-19 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "78%",
+                "id": "groo001/0310"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.016\">Serenissime ac potentissime rex Christianissime, domine observantissime.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.210\">Regiam dignitatem vestram minime latet recenti facto regios ministros Virdunensem episcopatum, notabile imperii membrum, contra ius tentasse ab eodem imperio dismembrare eoque fine ad maximum imperii praeiudicium eiusque minime tolerandam iniuriam munitione ad illam urbem extructa eidem dominari praesumsisse, novo parlamento seu tribunali constructo appellationes ad cameram imperialem de iure pertinentes severissime inhibuisse, episcopi proventus ea de causa quod is uti verus vassallus ab Imp<span class=\"sup\">e</span>. se feudis investiri voluerit, filio addixisse, capitulares Ecclesiae et officiatos solam regiam maiestatem recognoscere iussisse et ad abrogandam imperialis iurisdictionis memoriam aquilam imperialem in insignibus publicis exstantem comminuisse. Haec vero et alia similia circa Virdunensem episcopatum attentata cum imperii quieti parum consentanee usurpata sint neque hactenus ad requisitionem sacrae caesareae maiestatis ulla satisfactio apparuerit, visum est electorali collegio in hac diaeta Mulhusana regiam maiestatem vestram his literis omnino requirere, ut regia vestra dignitas quae contra iura imperii circa Virdunensem episcopatum sunt innovata, retractari faciat et tum alia tum hoc etiam insigne imperii membrum pristinae libertati restituat eoque indubitato\nhactenus iure suo perfrui patiatur. Haec ut per se iusta sunt ita in effectum quamprimum deducta electorale collegium tuae regiae dignitati plurimum obligabunt et de eo pacis asserendae in imperio studio, quod per D. Marchecutte, oratorem suum, regia vestra dignitas tam liberaliter obtulit, severius reddent.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.269\">Et cum his pacis fovendae desideriis regiae dignitati vestrae nostra deferentes officia eidem a Deo longorum annorum regiam felicitatem precamur.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.062\">Datae Mulhusii XI Novembris anno domini 1627.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.094\">Regiae dignitati vestrae paratissimi</p>\n\n<p lang=\"en\" n=\"p6\" r=\"1.057\">Georg. Bid., arch. Moguntiae;</p>\n<p lang=\"la\" n=\"p7\" r=\"1.197\">Joh. Guil. Hosmans a Named. praepositus</p>\n<p lang=\"it\" n=\"p8\" r=\"1.140\">nomine ill<span class=\"sup\">mi</span> <span class=\"upername\">Elect. Trevirensis</span>;</p>\n<p lang=\"it\" n=\"p9\" r=\"1.243\">Franc. Guil. Episc. Osnabrug. loco ser<span class=\"sup\">mi</span>.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.108\">Elect. Colonensis;</p>\n<p lang=\"de\" n=\"p11\" r=\"1.106\">Paulus Andreas Baco in Volckenstein loco</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.112\">ser. Elect. Bavariae;</p>\n<p lang=\"?\" n=\"p13\" r=\"1.039\">Joh. Georgius Elector;</p>\n<p lang=\"it\" n=\"p14\" r=\"1.115\">Adam comes a Schwartsenberg loco ser<span class=\"sup\">mi</span>.</p>\n<p lang=\"nl\" n=\"p15\" r=\"1.115\">Electoris Brandenburg.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-01-09 (Oxenstierna, Axel - P\u00e8re Joseph)",
+                "id": "groo001/3417A-08"
+            },
+            {
+                "score": "82%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Bouthillier, L\u00e9on)",
+                "id": "groo001/3417A-10"
+            },
+            {
+                "score": "82%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Sachsen-Weimar, Bernhard von)",
+                "id": "groo001/3417A-05"
+            },
+            {
+                "score": "82%",
+                "title": "1635-01-06 (Oxenstierna, Axel - Richelieu)",
+                "id": "groo001/1964A-02"
+            },
+            {
+                "score": "81%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "81%",
+                "title": "1636-07-09 (Oxenstierna, Axel - Chevri\u00e8res, Melchior Mitte de)",
+                "id": "groo001/2724-01"
+            },
+            {
+                "score": "81%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "81%",
+                "title": "1635-01-06 (Oxenstierna, Axel - Louis XIII, king of France)",
+                "id": "groo001/9999-02"
+            },
+            {
+                "score": "81%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reverentiam",
+            "secretarium",
+            "vestram",
+            "galliam"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/3417A",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Axel (1583-1654)",
+        "recipient": "P\u00e8re Joseph (1577-1638)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "?",
+        "pid": "groo001/3417A-08",
+        "extra": {},
+        "date": "1638-01-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/3417A-08",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.082\">Reverendissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.232\">Cum in Galliam nunc sacra regia Maiestas clementissima mea regina ablegaverit secretarium suum <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Petrum Smalzium</span> et propter ma[ndata] quae ad legatum dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hug. Grotium</span> in pacis induciarumve nego[cio] eidem commiserit, etiam quaedam iniunxerit communicanda cum eminentissimo domino <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinali di Ricelieu</span>, Reverentia vestra aliisque coronae ministris, nolui omittere, quin hac occasione Reverentiam vestram officiosissime salutarem et dictum secretarium publicaque quae affert negocia recommendarem.\nSane transeunti mihi per Galliam gratissimum accidisset, si videre Reverentiam vestram ac tanti viri cum prudentiae gloria, tum loci, quem inter publicas curas tenet, authoritate usque adeo conspicui aspectu colloquioque frui licuisset; caeterum id quod tum angustia temporis negavit, imposterum literarum, si placet, commercio et mutua communicatione sarcire poterimus, non defutura materia inter coronas et commoda nupero foederi et caeteroquin tot nexibus implicata.\nA me si quid unquam officii et observantiae proficisci in Reverentiam vestram possit, prompte omnes occasiones amplexurus sum contestandi quam sim omni studio,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.144\">Reverentiae vestrae ad offica paratissimus servitor,\n<br/><span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelius Oxenstierna</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.142\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Ad patrem <span class=\"rpername\" title=\"P\u00e8re Joseph (1577-1638)\">Josephum</span> cappucinum. 30 Decembris anno 1637.</p>\n</div>\n"
+}

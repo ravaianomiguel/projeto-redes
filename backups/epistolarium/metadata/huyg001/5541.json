@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-05-15 (Westerbaen, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/5541"
+            },
+            {
+                "score": "85%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "84%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "84%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "84%",
+                "title": "1636-10-28 (Groot, Hugo de - Calixtus, Georg)",
+                "id": "groo001/2814"
+            },
+            {
+                "score": "84%",
+                "title": "1610-10-14 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/0200"
+            },
+            {
+                "score": "84%",
+                "title": "1642-11-29 (Barlaeus, Caspar - Myle, Adriaan van der)",
+                "id": "barl001/0458"
+            },
+            {
+                "score": "84%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "84%",
+                "title": "1641-12-30 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/2927"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Westerbaen, Jacob (1599-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag, Ockenburgh (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5541",
+        "extra": {},
+        "date": "1657-05-15",
+        "language": "Latin"
+    },
+    "pid": "huyg001/5541",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.083\">Uti te, vir nobilissime, inter poetas nostrates semper suspexi, ita etiam nunc non potui testari hisce versiculis, quo in pretio et honore apud me sit <span class=\"upername\">Hugenius</span>,</p>\n<div class=\"poem\" lang=\"la\">\n<span class=\"i\">cujus prudentia monstrat</span>,<br/>\n<span class=\"i\">Summos posse viros et magna exempla daturos</span><br/>\n<span class=\"i\">In Batavum patria crassoque sub a\u00ebre nasci</span>.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.182\">Si nihil hic te tuisque auribus dignum vides, non hoc tenuitati meae, sed tibi ipsi imputa; neque est quod culpam deprecetur qui non pro merito laudavit virum, qui supra omnem laudem est. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Ipsis Idibus Maij CI\u0186I\u0186CLVII.</p>\n</div>\n</div>\n"
+}

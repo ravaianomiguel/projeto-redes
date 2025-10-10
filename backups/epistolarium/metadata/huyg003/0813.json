@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "perperam",
+            "exar\u00e2sti",
+            "christiane",
+            "daniel",
+            "nicolaus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-24 (Bruno, Henrick - Huygens, Christiaan)",
+                "id": "huyg003/0813"
+            },
+            {
+                "score": "79%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "77%",
+                "title": "1627-07-10 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1156"
+            },
+            {
+                "score": "77%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            },
+            {
+                "score": "77%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "77%",
+                "title": "1636-07-31 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/2692"
+            },
+            {
+                "score": "77%",
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6375"
+            },
+            {
+                "score": "77%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "77%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "77%",
+                "title": "1637-07-12 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/3159"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-24",
+        "extraFields": [],
+        "appendixOf": "huyg003/0812",
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bruno, Henrick (1617-1664)",
+        "pid": "huyg003/0813",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0813",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.745\">Ad incomparabilem Mathematicum, Dominum <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianum Hugenium, Constantini Magni filium</span> etc. cum <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolao Heinsio</span> scribens, <span class=\"upername\">Danielem</span> eum nomin\u00e2sset.</p>\n<div class=\"poem\" lang=\"?\">\n<div class=\"stanza\" lang=\"la\">\nPraenomen Heinsi, Christiane, perperam<br/>\nCur exar\u00e2sti, qui facis nil perperam,<br/>\nSed cuncta scribis, tam stupenda gentibus<br/>\nQu\u00e0m praedicanda semper, at nunquam satis?<br/>\nNicolaus ergo est Daniel factus tibi?<br/>\nImm\u00f2 ille soli talis haud factus tibi est,<br/>\nSed et Camaenas illius legentibus,<br/>\nEt d\u00eea totum scripta quae spirant patrem.<br/>\nRect\u00e8 profect\u00f2, Christiane, haud perperam,<br/>\nSic exar\u00e2sti; nomen et famam patris<br/>\nEst consecutus, et tuetur filius.<br/>\nHallucinata penna, non mens, est tibi,<br/>\nFuitque dulcis error in praenomine.<br/>\nNicolaus ergo Daniel sit Heinsius,<br/>\nQuoniam superstes alter est in altero.<br/>\n</div>\n<span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Henricus Bruno</span>.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae-Comitis XXIV. Novembris CI\u0186I\u0186CLX.</p>\n</div>\n</div>\n"
+}

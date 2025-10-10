@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Sorbi\u00e8re, Samuel)",
+                "id": "huyg003/1365"
+            },
+            {
+                "score": "20%",
+                "title": "1644-08-20 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg001/3698"
+            },
+            {
+                "score": "19%",
+                "title": "1677-11-04 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0110"
+            },
+            {
+                "score": "18%",
+                "title": "1692-07-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2759"
+            },
+            {
+                "score": "17%",
+                "title": "1665-03 (Aix de la Chaise, Fran\u00e7ois d' - Bertet, Jean)",
+                "id": "huyg003/1383"
+            },
+            {
+                "score": "15%",
+                "title": "1621-12-18 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg001/0115"
+            },
+            {
+                "score": "15%",
+                "title": "1668-07-23 (Gregory, James - Oldenburg, Henry)",
+                "id": "huyg003/1653"
+            },
+            {
+                "score": "15%",
+                "title": "1640-06-02 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/2386"
+            },
+            {
+                "score": "14%",
+                "title": "1673-03-14 (Swammerdam, Jan - Oldenburg, Henry)",
+                "id": "swam001/0043"
+            },
+            {
+                "score": "14%",
+                "title": "1678-09-09 (Chie\u0300ze, Sebastien - Huygens, Constantijn)",
+                "id": "huyg001/7091"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-20",
+        "extraFields": [],
+        "appendixOf": "huyg003/1364",
+        "appendices": [],
+        "senderLoc": "[Li\u00e8ge (be)]",
+        "recipientLoc": "?",
+        "recipient": "Sorbi\u00e8re, Samuel (1615-1670)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1365",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1365",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.218\"><table>\n<tr>\n<th>Decembris die</th>\n<th colspan=\"2\">Motus diurnus</th>\n</tr>\n<tr>\n<td>5</td>\n<td>0</td>\n<td>23</td>\n</tr>\n<tr>\n<td>6</td>\n<td>0</td>\n<td>25</td>\n</tr>\n<tr>\n<td>7</td>\n<td>0</td>\n<td>27</td>\n</tr>\n<tr>\n<td>8</td>\n<td>0</td>\n<td>29</td>\n</tr>\n<tr>\n<td>9</td>\n<td>0</td>\n<td>32</td>\n</tr>\n<tr>\n<td>10</td>\n<td>0</td>\n<td>36</td>\n</tr>\n<tr>\n<td>11</td>\n<td>0</td>\n<td>39</td>\n</tr>\n<tr>\n<td>12</td>\n<td>0</td>\n<td>44</td>\n</tr>\n<tr>\n<td>13</td>\n<td>0</td>\n<td>48</td>\n</tr>\n<tr>\n<td>14</td>\n<td>0</td>\n<td>55</td>\n</tr>\n<tr>\n<td>15</td>\n<td>1</td>\n<td>1</td>\n</tr>\n<tr>\n<td>16</td>\n<td>1</td>\n<td>10</td>\n</tr>\n<tr>\n<td>17</td>\n<td>1</td>\n<td>20</td>\n</tr>\n<tr>\n<td>18</td>\n<td>1</td>\n<td>33</td>\n</tr>\n<tr>\n<td>19</td>\n<td>1</td>\n<td>48</td>\n</tr>\n<tr>\n<td>20</td>\n<td>2</td>\n<td>8</td>\n</tr>\n<tr>\n<td>21</td>\n<td>2</td>\n<td>32</td>\n</tr>\n<tr>\n<td>22</td>\n<td>3</td>\n<td>5</td>\n</tr>\n<tr>\n<td>23</td>\n<td>3</td>\n<td>46</td>\n</tr>\n<tr>\n<td>24</td>\n<td>4</td>\n<td>41</td>\n</tr>\n<tr>\n<td>25</td>\n<td>5</td>\n<td>53</td>\n</tr>\n<tr>\n<td>26</td>\n<td>7</td>\n<td>27</td>\n</tr>\n<tr>\n<td>27</td>\n<td>9</td>\n<td>21</td>\n</tr>\n<tr>\n<td>28</td>\n<td>11</td>\n<td>21</td>\n</tr>\n<tr>\n<td>29</td>\n<td>12</td>\n<td>56</td>\n</tr>\n<tr>\n<td>30</td>\n<td>13</td>\n<td>24</td>\n</tr>\n<tr>\n<td>31</td>\n<td>10</td>\n<td>30</td>\n</tr>\n</table></p>\n</div>\n"
+}

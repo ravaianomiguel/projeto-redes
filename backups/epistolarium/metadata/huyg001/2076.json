@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-04-09 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/2076"
+            },
+            {
+                "score": "68%",
+                "title": "1642-12-17 (Duyck, Cornelia - Huygens, Constantijn)",
+                "id": "huyg001/3199"
+            },
+            {
+                "score": "67%",
+                "title": "1671-01-29 (Huygens, Constantijn - Berckoffer, Jean Henri de)",
+                "id": "huyg001/6783"
+            },
+            {
+                "score": "65%",
+                "title": "1641-05-09 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/2703"
+            },
+            {
+                "score": "65%",
+                "title": "1676-02-20 (Huygens, Constantijn - B\u00e9ranger, Pierre de)",
+                "id": "huyg001/7008"
+            },
+            {
+                "score": "65%",
+                "title": "1665-01-07 (Vichet - Huygens, Constantijn)",
+                "id": "huyg001/6387"
+            },
+            {
+                "score": "65%",
+                "title": "1647-04-17 (Ploos van Amstel, Gerard - Huygens, Constantijn)",
+                "id": "huyg001/4578"
+            },
+            {
+                "score": "65%",
+                "title": "1645-08-24 (Stapele, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/4093"
+            },
+            {
+                "score": "65%",
+                "title": "1646-08-28 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/4435"
+            },
+            {
+                "score": "64%",
+                "title": "1665-12-17 (Huygens, Constantijn - Vaurose, de)",
+                "id": "huyg001/6488"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dank"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hilten, Anthonie van (-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2076",
+        "extra": {},
+        "date": "1639-04-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2076",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.465\">Ik dank u voor uw brief na den dood van mijne vrouw. Dank ook voor uwe moeite aangaande <span class=\"upername\">Wynckelman</span>.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.211\">A Utrecht, le 30<span class=\"sup\">e</span> de Mars 1639, st. vet.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-04-24 (Bauterne, Lus - Huygens, Constantijn)",
+                "id": "huyg001/3240"
+            },
+            {
+                "score": "47%",
+                "title": "1668-07-01 (Huygens, Constantijn - Craven, William)",
+                "id": "huyg001/6670"
+            },
+            {
+                "score": "47%",
+                "title": "1636-05-23 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1388"
+            },
+            {
+                "score": "47%",
+                "title": "1646-04-21 (Solms-Braunfels, Johann Albrecht van - Huygens, Constantijn)",
+                "id": "huyg001/4319"
+            },
+            {
+                "score": "47%",
+                "title": "1641-07-03 (Duyck, Cornelia - Huygens, Constantijn)",
+                "id": "huyg001/2760"
+            },
+            {
+                "score": "45%",
+                "title": "1630-11-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1560"
+            },
+            {
+                "score": "45%",
+                "title": "1622-03-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0727"
+            },
+            {
+                "score": "44%",
+                "title": "1670-06-16 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/6758"
+            },
+            {
+                "score": "44%",
+                "title": "1634-05-11 (Pompei, Lelio - Huygens, Constantijn)",
+                "id": "huyg001/0909"
+            },
+            {
+                "score": "44%",
+                "title": "1626-02-20 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1058"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bauterne, Lus (fl. 1640-1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3240",
+        "extra": {},
+        "date": "1643-04-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3240",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.154\">Brenger dezes, neef van Mad.<span class=\"sup\">elle</span> <span class=\"upername\">de la Garde</span>, wordt door den heer <span class=\"rpername\" title=\"Coligny, Maurice de (1618-1643)\">d Colligny</span> aanbevolen als vaandrig. Wilt gij over hem spreken met den Prins?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Delft, ce 24 Apvril 1643.</p>\n</div>\n</div>\n"
+}

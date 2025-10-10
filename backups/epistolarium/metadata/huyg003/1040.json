@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "veids",
+            "treshumble",
+            "enuoye",
+            "enuoyer",
+            "supplie",
+            "rendre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-08-08 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/1040"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "76%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "76%",
+                "title": "1661-04-09 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0853"
+            },
+            {
+                "score": "76%",
+                "title": "1691-10-25 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2702"
+            },
+            {
+                "score": "75%",
+                "title": "1657-04-27 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0387"
+            },
+            {
+                "score": "75%",
+                "title": "1659-08-07 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0648"
+            },
+            {
+                "score": "75%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            },
+            {
+                "score": "75%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "75%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-08-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "pid": "huyg003/1040",
+        "language": "French"
+    },
+    "pid": "huyg003/1040",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 8 Aoust 1662.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.627\">Je vous escris la presente pour vous renouueller les protestations de mon treshumble seruice, & pour vous donner aduis que j'ay mis entre les mains de Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zulichem</span> vostre pere vn petit pacquet, dans lequel il y a trois exemplaires du petit traict\u00e9 que j'ay autresfois fait de Natura lucis, dont je vous\npromis de vous en enuoyer vn, que je vous supplie d'accepter pour vne marque de l'estime singuliere que je fais de vostre personne & de vos merites. Je vous supplie aussi d'auoir la bont\u00e9 de me rendre ce bon office, que de rendre a Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> l'exemplaire que je luy enuoye, & de l'asseurer aussi que je suis son treshumble seruiteur. Le troisiesme est pour Monsieur <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudde</span> d'Amsterdam, que je vous enuoye tout cachett\u00e9 & enuelopp\u00e9, afin que vous n'ayez autre peine que de l'enuoyer a la poste sur le Viverberg ou par telle autre voye qu'il vous plaira qui soit seure.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.153\">Je veids hier a minuit la nouuelle estoile in Collo Ceti, qui est si belle & si lumineuse que la Lune ne mempescha point de la voir. elle dans la mesme situation que je la veids l'an pass\u00e9 a la fin d'Aoust.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.510\">Auec vostre permission je salueray de mes treshumbles baisemains Monsieur vostre frere a qui je suis & a vous aussi</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.428\">Monsieur\n<br/>Vostre treshumble & tresobeissant seruiteur\n<br/><span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">I. Boulliau</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>A la Haye.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "receu",
+            "lettre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-07 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0763"
+            },
+            {
+                "score": "81%",
+                "title": "1659-09-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0671"
+            },
+            {
+                "score": "80%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "79%",
+                "title": "1679-08-08 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2183"
+            },
+            {
+                "score": "79%",
+                "title": "1663-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1096"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "78%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "78%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "78%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0763",
+        "language": "French"
+    },
+    "pid": "huyg003/0763",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.599\">J'ay receu nouuelle de Monsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> qu'il a receu le pacquet ou estoyent les exemplaires de mon Systeme, et je croy que nous sommes tout a fait reconciliez a cet heure, depuis qu'il aura veu ma lettre. Je vous prie d'avoir\nsoin de cette lettre a Monsieur <span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>. Je vous ay escrit par l'ordinaire de l'autre sepmaine c'est pour quoy je n'adjoute plus rien a celle cy sinon que je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugens de Zulichem</span>.</p>\n</div>\n</div>\n"
+}

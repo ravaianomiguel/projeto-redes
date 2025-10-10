@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "conoissance",
+            "personnes",
+            "voir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-10-22 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2065"
+            },
+            {
+                "score": "77%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "76%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "76%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "76%",
+                "title": "1675-01-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2009"
+            },
+            {
+                "score": "75%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            },
+            {
+                "score": "75%",
+                "title": "1693-11-05 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2831"
+            },
+            {
+                "score": "75%",
+                "title": "1656-12-24 (Huygens, Christiaan - Bartholin, Erasmus)",
+                "id": "huyg003/0361"
+            },
+            {
+                "score": "75%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "75%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-10-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2067"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2065",
+        "language": "French"
+    },
+    "pid": "huyg003/2065",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 12 octob. 1675.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.563\">C'est le fils unique de monsieur <span class=\"rpername\" title=\"Evelyn, John (1620-1705)\">Evelyn</span> qui vous rendra celle-cy, venant \u00e0 Paris dans la suite de l'Ambassadeur du Roy, pour y faire conoissance auec des personnes de vostre merite. Vous aurez la bont\u00e9, Monsieur, de luy permettre qu'il vous vienne voir aux occasions, et profite de vostre science et vertu; et vous ne manquerez pas, ie suis persuad\u00e9, de luy faire voir toutes les curiositez de la Bibliotheque royale, et l'introduire dans la conoissance d'autres personnes d'honeur et de scavoir. Il vous porte les Transactions nouuellement imprimees ou vous trouuerez quelques positions de M. <span class=\"rpername\" title=\"Line, Francis (1595-1675)\">Linus</span> touchant l'Arc en ciel, sur lesquelles ie seray bien aise d'entendre vostre sentiment,\nqui suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.538\">Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.\n<br/>A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la bibliotheque du Roy \u00e0 Paris.\n<br/>p. amy.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-09 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0012"
+            },
+            {
+                "score": "70%",
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "desc004/3189"
+            },
+            {
+                "score": "69%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "69%",
+                "title": "1659~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0651"
+            },
+            {
+                "score": "69%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "69%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "68%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "68%",
+                "title": "1661-12 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0950"
+            },
+            {
+                "score": "67%",
+                "title": "1657~ (Fr\u00e9nicle de Bessy, Bernard - Mylon, Claude)",
+                "id": "huyg003/0384"
+            },
+            {
+                "score": "67%",
+                "title": "1640-09-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4262"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "difference",
+            "quarrez",
+            "racines",
+            "nombres",
+            "iointes",
+            "quadruple",
+            "somme",
+            "milieu",
+            "extremes",
+            "nombre",
+            "distant",
+            "different",
+            "entredeux",
+            "prochains",
+            "multipliez",
+            "desdits",
+            "aioutant",
+            "exemple",
+            "egalement",
+            "quarr\u00e9"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0012",
+        "extra": {},
+        "date": "1646-09",
+        "language": "French"
+    },
+    "pid": "huyg003/0012",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.489\">Puisque vous auez des enfans qui prennent plaisir aux Mathematiques. ie veux vous envoyer vn theoreme numerique par exemple.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Theoreme.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.329\">La difference des quarrez de 2 nombres, dont l'un est la somme, et l'autre la difference de deux quarrez, est necessairement vn quarr\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.487\">Sur quoy ie vous entretiendray vn peu, affin que vous scachiez que lors que 2 quarrez ne different que de l'unit\u00e9, ils ont pour difference la somme de leurs racines: par exemple 9 et 16 different de 7, qui est la somme de 3 et 4. Mais lors que les quarrez ne sont pas prochains, et que leurs racines different de plus de l'unit\u00e9, ils ont pour difference les sommes de chacune de leurs racines iointes auec les nombres prochains qui sont entredeux, et les sommes de chacun desdits nombres qui sont entredeux ioint auec leurs prochains. Exemple. les quarrez de 3 et de 6, ascauoir 9 et 36, different des sommes de 3 et 4, de 4 et 5, et de 5 et 6, qui sont 7. 9. 11. qui font ensemble 27. De plus, quand les racines, et les nombres qui sont entredeux sont ensemble en quotit\u00e9 jmpaire, la plus grande, et la moindre somme des 2 racines iointes chacune auec les nombres jntermediats qui leur sont prochaines estant iointes ensemble font le quadruple du nombre qui est au milieu des racines susdites. car chacune de ces 2 sommes contient 2 nombres: si donc on prend deux sommes, on aura 4 nombres, qui pris en distances egales, et correspondant tant dessus que dessous le nombre du milieu, la somme de ces nombres tera quadruple dudit nombre du milieu. Exemple pour scauoir la difference des quarrez de 5 et de 9, cest a dire de 25 et de 81, il faut assembler les racines 5, 6. 6, 7. 7, 8. 8, 9. et le nombre du milieu sera 7, et ces racines estant iointes ensemble deux \u00e0 deux, feront 11, 13. 15, 17. desquelles sommes si on assemble les plus eloign\u00e9es 11 et 17; et les suivantes 13 et 15, on aura 28 \u00e0 chaque addition, et cette somme 28 est quadruple de 7. qui est le nombre du milieu: et par ce que 7 est different de chacun des extremes 5 et 9 par 2, il s'ensuit qu'il faut faire 2 assemblages des sommes desdits nombres, scauoir de 11 et 17, et de 13 et 15, et partant il faut multiplier 28, qui est la somme des extremes 11 et 17, et le quadruple du\nmilieu 7, par la difference du nombre qui est au milieu \u00e0 l'un des extremes, qui est 2 en cet exemple, et on aura 56 difference de 25 et 81, quarrez de 5 et 9.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.390\">Donc pour auoir la difference des quarrez de 2 nombres de mesme ordre, il faut multiplier le quadruple du nombre esgalement distant des racines des quarrez susdits, par la difference dudit nombre egalement distant de l'un des extremes.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.448\">Vous aurez encore la difference des quarrez susdits, en aioutant les Racines desdits quarrez et multipliant la somme par leur difference, comme aioutant 5 et 9 vous aurez 14, qui multipliez par 4 difference de 5 et 9, donne 56 pour la difference des quarrez de 5 et 9.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.381\">Oubien si vous multipliez le nombre egalement distant des racines, par le double de la difference des mesmes racines, vous aurez la mesme difference, car multipliez 7, egalement distant de 5 et 9, vous aurez encore 56.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.479\">Ce qu'estant pos\u00e9, on peut monstrer que la difference des quarrez dont les racines sont differentes d'un double quarr\u00e9, est necessairement vn quarr\u00e9.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.532\">Mais que direz vous de moy qui ose entretenir vn Cavalier entre la poudre et le jeu des canons de ces petites gentillesses, vous me le pardonerez bien pour cette fois. Je ne vous entretiens point de 2 sauuages homme et femme qu'on a v\u00fbs et touchez \u00e0 3 lieues de Grenobles, parce que jls estoient fuis plus viste\nque la course ordinaire des hommes, iattends quon les prenne par vne chasse g\u00e9n\u00e9rale.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.469\">Au premier voyage, si vostre fils le desire, ie luy envoyeray le moyen de trouuer le centre de vertu, ou de percussion de toutes sortes d'ep\u00e9es, et dautres armes. Croyez vous que le Sr. <span class=\"rpername\" title=\"Regius, Henricus (1598-1679)\">Regius</span> explique les mouuements des plantes et des animaux sans leur donner des ames, comme il semble que veulent les principes de Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>? Je ne croy pas qu'il en vienne \u00e0 bout, Car les passions, et affections du seul chien auroit besoin d'une estrange multitude de ressorts pour pouuoir estre faites sans ame, et ie m'assure que vous estes de mon sentiment.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.644\">Avec cette lettre [?] vous receurez l'une des plus subtiles philosophies, qui ayent jamais est\u00e9 faites, auec ses decouuertes. On me dit que vous auez assieg\u00e9 vne place forte pour fauoriser la prise de Donkerke, et les autres le nient, vous m'apprendrez ce qui en sera. J'attends tousiours le retour de nostre Cour pour voir le Sr <span class=\"rpername\" title=\"Gobert, Thomas (fl. 1646-1657)\">Gobert</span>; ie le conuieray de venir disner chez moy, si tost qu'il sera revenu affin que toute laprezdisn\u00e9e nous chantions vos Airs, et que nous les baillions \u00e0 Mr. <span class=\"rpername\" title=\"Ballard, Robert (1610-1673)\">Ballard</span> pour jmprimer.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p13\" r=\"1.266\">En attendant, je suis tousjours\n<br/>Monsieur vostre tresobeissant serviteur <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p14\" r=\"1.459\">Vous aurez icy un mot ou 2 pour le sr <span class=\"rpername\" title=\"Sorbi\u00e8re, Samuel (1615-1670)\">sorbiere</span> ie vous prie de le luy faire tenir \u00e0 Leyden ou \u00e0 la Haye, o\u00f9 il est mari\u00e9 et medecin.\n</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p15\" r=\"1.433\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Huijgens</span> sieur de Zuijllichem, et Secretaire de Monsieur le Prince d'Orange au Camp.</p>\n</div>\n<p lang=\"fr\" n=\"p16\" r=\"1.331\">Recommand\u00e9 \u00e0 Monsieur <span class=\"rpername\" title=\"Tassin, A. (-1661)\">Tassin</span> au petit Bourbon.</p>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-10-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0533"
+            },
+            {
+                "score": "87%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "87%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "87%",
+                "title": "1658-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0514"
+            },
+            {
+                "score": "87%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "87%",
+                "title": "1658-06-07 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0489"
+            },
+            {
+                "score": "87%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "86%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "86%",
+                "title": "1657-08-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0401"
+            },
+            {
+                "score": "86%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "axis",
+            "dicam",
+            "librum",
+            "aliud"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0533",
+        "extra": {},
+        "date": "1658-10-11",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0533",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.322\">In aestu maximo sum, quem vt explices rogo: scripsi ad Te iam sunt dies quindecim, et epistolam remisj, quam ad Astronomum Siculum destinaueras, quod ita\ncorruptam in manus illius venire non debere iudicarem: maxime cum vererer, ne in numeris (quibus plenam arbitrabar) labes accidisset. Sperabam autem fore vt primo cursore vel aliam vel eandem (si consilium Tibi meum non probaretur) remitteres. Sed secus accidit. Hactenus enim siles, et silentio tuo (ver\u00e9 dicam) me maceras. Vereor enim ne vel meae perierint, vel aliorsum forsitan acceperis quod optimo consilio factum existimabam. Libera igitur me hac sollicitudine, et scito me ex animj tuj sententi\u00e2, et hoc negotium, et aliud quodlibet pro captu meo, sedulo curaturum. <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallisij</span> librum a triduo accepj, doctum sane et elegantem. De triumphis illis et <span class=\"i\">\u1f00\u03bb\u03b1\u03b6\u03bf\u03bd\u03b5\u1f77\u1fb3</span> quid dicam? Idem illud quod a Te scriptum inuenj, demirarj me diuersa hominum studia. Addam et aliud quo frequenter vti soleo <span class=\"i\">\u1f45\u03c3\u03bf\u03bd \u03c4\u1f78 \u03f0\u03b5\u03bd\u1f79\u03bd.</span> <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatij</span> Problema de circulo, ad calcem operis, generalius est, et porrigitur ad omnes Ellipses, dummodo quadrata aequalium erectarum simul sumpta ad quadratum axis, eandem habeant rationem quam idem axis, ad latus rectum. Sed de his alias. Librum prim\u00e2 commoditate recipies, cum gratiarum actione quam in antecessum ex nunc rependo. Vale Vir praestantissime meque ama</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.770\">Tui obseruantissimum <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatum Franciscum Slusium</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Dabam Leodij XI Octob. CI\u0186I\u0186CLVIII.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.228\">Nobilissimo et Clarissimo Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio de Zulichem</span>. A la Haye.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-02-06 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1701"
+            },
+            {
+                "score": "29%",
+                "title": "1669-02-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1707"
+            },
+            {
+                "score": "25%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "23%",
+                "title": "1691-04-21 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2677"
+            },
+            {
+                "score": "22%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "21%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "20%",
+                "title": "1635-02-08 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1973A"
+            },
+            {
+                "score": "20%",
+                "title": "1644-02-04 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/3459"
+            },
+            {
+                "score": "19%",
+                "title": "1658-08-17 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0507"
+            },
+            {
+                "score": "19%",
+                "title": "1645-08-26 (Boreel, Theodoor - Huygens, Constantijn)",
+                "id": "huyg001/4095"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-02-06",
+        "extraFields": [],
+        "appendixOf": "huyg003/1700",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1701",
+        "language": "French"
+    },
+    "pid": "huyg003/1701",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.384\">Le chifre estoit</p>\n<p lang=\"?\" n=\"p2\"><table>\n<tr>\n<td><span class=\"i\">a</span></td>\n<td><span class=\"i\">b</span></td>\n<td><span class=\"i\">c</span></td>\n<td><span class=\"i\">d</span></td>\n<td><span class=\"i\">e</span></td>\n<td><span class=\"i\">h</span></td>\n<td><span class=\"i\">i</span></td>\n<td><span class=\"i\">l</span></td>\n<td><span class=\"i\">m</span></td>\n<td><span class=\"i\">n</span></td>\n<td><span class=\"i\">o</span></td>\n<td><span class=\"i\">p</span></td>\n<td><span class=\"i\">r</span></td>\n<td><span class=\"i\">s</span></td>\n<td><span class=\"i\">t</span></td>\n<td><span class=\"i\">u</span></td>\n<td><span class=\"i\">y</span></td></tr>\n<tr>\n<td>5</td>\n<td>2</td>\n<td>2</td>\n<td>1</td>\n<td>4</td>\n<td>1</td>\n<td>2</td>\n<td>3</td>\n<td>3</td>\n<td>1</td>\n<td>3</td>\n<td>2</td>\n<td>2</td>\n<td>3</td>\n<td>2</td>\n<td>4</td>\n<td>1</td></tr>\n</table></p>\n</div>\n"
+}

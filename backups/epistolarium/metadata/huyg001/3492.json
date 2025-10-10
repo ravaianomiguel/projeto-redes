@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-04-05 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/3492"
+            },
+            {
+                "score": "54%",
+                "title": "1646-06-27 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/4384"
+            },
+            {
+                "score": "44%",
+                "title": "1646-08-24 (Huygens, Constantijn - Puteanus, Erycius)",
+                "id": "huyg001/4430"
+            },
+            {
+                "score": "34%",
+                "title": "1644-08-29 (Vries, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/3719"
+            },
+            {
+                "score": "33%",
+                "title": "1644-03-12 (Aiguebere, d' - Huygens, Constantijn)",
+                "id": "huyg001/3479"
+            },
+            {
+                "score": "32%",
+                "title": "1672-06-10 (Huygens, Constantijn - F\u00fcrstenberg, Ferdinand von)",
+                "id": "huyg001/6843"
+            },
+            {
+                "score": "30%",
+                "title": "1645-04-20 (Tuldenus, Diodorus - Huygens, Constantijn)",
+                "id": "huyg001/3936"
+            },
+            {
+                "score": "30%",
+                "title": "1641-11-22 (Conte, Robert le - Huygens, Constantijn)",
+                "id": "huyg001/2912"
+            },
+            {
+                "score": "27%",
+                "title": "1629-07-15 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/0453"
+            },
+            {
+                "score": "27%",
+                "title": "1644-07-02~ (Wicquefort, Joachim de - Huygens, Constantijn)",
+                "id": "huyg001/3580"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gedichten"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Puteanus, Erycius (1574-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leuven (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3492",
+        "extra": {},
+        "date": "1644-04-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3492",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.147\">Aan mijn vorigen brief moet ik nog iets toevoegen. Ik bewonder uwe gedichten <span class=\"i\">In natalem Principis</span>, <span class=\"i\">In incendium templi Gallici</span> en <span class=\"i\">De Titio sartore</span>. Gelukkig, dat <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Barlaeus</span> al uwe gedichten zal uitgeven. Mijn <span class=\"i\">Bruxella septenaria</span> en <span class=\"i\">Bivium vitae humanae</span> worden gedrukt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Lovanii, in Arce, Nonis Aprilis M.I\u0186C.XLIV.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-07/1639-08 (Chapelain, Jean - ?)",
+                "id": "groo001/4273-01"
+            },
+            {
+                "score": "51%",
+                "title": "1635-06-17 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/1148"
+            },
+            {
+                "score": "50%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            },
+            {
+                "score": "50%",
+                "title": "1651-08-13 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5168"
+            },
+            {
+                "score": "50%",
+                "title": "1689-09-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2545"
+            },
+            {
+                "score": "49%",
+                "title": "1642-07-19 (Wouw, Bartholomeus van - Huygens, Constantijn)",
+                "id": "huyg001/3064"
+            },
+            {
+                "score": "49%",
+                "title": "1649-03-02 (Brasset, Jean - Descartes, Ren\u00e9)",
+                "id": "desc004/8660"
+            },
+            {
+                "score": "49%",
+                "title": "1643-10-10 (Groot, Hugo de - Budes graaf van Gu\u00e9briant, Jean Baptiste)",
+                "id": "groo001/6465"
+            },
+            {
+                "score": "49%",
+                "title": "1664-03-04 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6232"
+            },
+            {
+                "score": "49%",
+                "title": "1636-11-05 (Courcelles, Etienne de - Groot, Hugo de)",
+                "id": "groo001/2826"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "empire",
+            "coeur"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/4273",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Chapelain, Jean (1595-1674)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "groo001/4273-01",
+        "extra": {},
+        "date": "1639-07/1639-08",
+        "language": "French"
+    },
+    "pid": "groo001/4273-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\">\n<div class=\"stanza\" lang=\"fr\">\nAprez que cent exploits d'Immortelle memoire<br/>\nEurent charg\u00e9 mon front de Lauriers toujours verds<br/>\nLutzen par la moisson des bataillons ouverts<br/>\nMe vid vanger <span class=\"upername\">Gustave</span> et gagner sa Victoire.<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nPuis avec cet Heros disputant de la Gloire<br/>\nMon coeur parut si grand dans mes combats divers<br/>\nQu'il passa pour prodige aux yeux de L'Vnivers<br/>\nEt dans ma perte mesme embellit mon histoire.<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nEnfin par un effort digne de ce grand coeur<br/>\nSe fonday sur le Rhin d'un bras trois fois vaincoeur<br/>\nVn empire nouveau contre le vieil Empire<br/>\n</div>\n<div class=\"stanza\" lang=\"fr\">\nEt l'Aigle alloit tomber soubs mes coups inovis<br/>\nQuand la Parque a mes ans vint des bornes prescrire<br/>\nPour guarder ce trophee aux armes de Lovis.<br/>\n</div>\n</div>\n</div>\n"
+}

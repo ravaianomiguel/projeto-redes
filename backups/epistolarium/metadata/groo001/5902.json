@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-30 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5902"
+            },
+            {
+                "score": "81%",
+                "title": "1642-10-24 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5933"
+            },
+            {
+                "score": "81%",
+                "title": "1642-09-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5874"
+            },
+            {
+                "score": "81%",
+                "title": "1642-11-04 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5942"
+            },
+            {
+                "score": "81%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "80%",
+                "title": "1642-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5909"
+            },
+            {
+                "score": "80%",
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5925"
+            },
+            {
+                "score": "80%",
+                "title": "1643-07-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6319"
+            },
+            {
+                "score": "80%",
+                "title": "1642-10-03 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5908"
+            },
+            {
+                "score": "80%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "pris",
+            "receu",
+            "roy"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/5902",
+        "extra": {},
+        "date": "1642-09-30",
+        "language": "French"
+    },
+    "pid": "groo001/5902",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.525\">J'ay receu la vostre de l'onziesme de Septembre. Les Fran\u00e7ois apr\u00e8s Perpignan ont pris Salce.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.492\">Le cardinal est \u00e0 Bourbon-Lancy aux bains. Le roy se faict porter \u00e0 la chasse autour de cette ville ou guerre loing. Don <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melos</span> et le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> ne font rien, ny aussi les arm\u00e9es au pays de Coulogne. Le parlement non sans contradiction de quelques-uns ont demis les evesques. On se bat par mer et par terre et les romanistes en Irlande ont pris Kinzal et quelques chasteaux. Nous attendons les nouvelles que Sedan aura pris garnison du roy pour rachetter la vie du <span class=\"upername\">duc de Boullon</span> et que <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstenson</span> aura receu le renfort et que <span class=\"rpername\" title=\"K\u00f6nigsmarck, Hans Christoff von (1600-1663)\">Coningmarck</span> aura faict encore quelque progres.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.287\">Les ambassadeurs de l'electeur de Brandenbourg sont arrivez en Suede, dont le roy de Poulonge ayant pris de la jalousie a envoy\u00e9 Bradiser en Danemarq. Les preliminaires de la paix commancent \u00e0 revivre, l'empereur y satisfaisant de son cost\u00e9, mais on n'avoit receu pas encore ce qu'il falloit de l'Espagne.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.686\">Je demeure, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">30 Septembre.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

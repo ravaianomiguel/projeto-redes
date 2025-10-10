@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-06-19 (Musch, Cornelis - Huygens, Constantijn)",
+                "id": "huyg001/3546"
+            },
+            {
+                "score": "65%",
+                "title": "1633-10-10 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/0835"
+            },
+            {
+                "score": "48%",
+                "title": "1636-07-02 (Huygens, Constantijn - Sciaglia, Alessandro)",
+                "id": "huyg001/1399"
+            },
+            {
+                "score": "48%",
+                "title": "1639-04-02 (Baeckx van Baerlandt, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/2071"
+            },
+            {
+                "score": "47%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "46%",
+                "title": "1632-06-27 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/0687"
+            },
+            {
+                "score": "45%",
+                "title": "1635-01-22 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1966"
+            },
+            {
+                "score": "45%",
+                "title": "1615-05-06 (Houven, Fran\u00e7ois van - Groot, Hugo de)",
+                "id": "groo001/0401A"
+            },
+            {
+                "score": "44%",
+                "title": "1640-03-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4556"
+            },
+            {
+                "score": "44%",
+                "title": "1635-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2310"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cijferschrift",
+            "waarvan"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Musch, Cornelis (1593-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3546",
+        "extra": {},
+        "date": "1644-06-19",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3546",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.264\">Ik heb geen ander cijferschrift dan dat, hetwelk ik u heb toegezonden en waarvan hierbij de kopie gaat. Misschien heeft de heer <span class=\"upername\">Boreel</span> gebruik gemaakt van het cijferschrift, waarvan hij zich bedient in zijne correspondentie met den heer <span class=\"rpername\" title=\"Polyander van Kerckhoven, Johannes (1594-1660)\">van Heenvliet</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hage, den 19<span class=\"sup\">e</span> Junij 1644.</p>\n</div>\n</div>\n"
+}

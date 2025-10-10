@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-10-28 (Descartes, Ren\u00e9 - Descartes, Joachim)",
+                "id": "desc004/4268"
+            },
+            {
+                "score": "69%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "68%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3179"
+            },
+            {
+                "score": "66%",
+                "title": "1647-02-27 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg003/0032"
+            },
+            {
+                "score": "66%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8677"
+            },
+            {
+                "score": "66%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            },
+            {
+                "score": "66%",
+                "title": "1648-12-07 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8647"
+            },
+            {
+                "score": "66%",
+                "title": "1689-09-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2545"
+            },
+            {
+                "score": "65%",
+                "title": "1639-12-03 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3219"
+            },
+            {
+                "score": "65%",
+                "title": "1690-07-17 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2599"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "descartes",
+            "philosophie",
+            "france",
+            "voyage"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Descartes, Joachim (1563-1640)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/4268",
+        "extra": {
+            "alt_id": [
+                "AM4-195-268",
+                "AT212",
+                "EJB304"
+            ]
+        },
+        "date": "1640-10-28",
+        "language": "French"
+    },
+    "pid": "desc004/4268",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.388\">\u00abCe fut <span class=\"i\">(l'impression qu'il fallut faire de l'histoire de la\ngageure entre <span class=\"rpername\" title=\"Waessenaer, Jacobus van (1607-1682)\">Waessenaer</span> et <span class=\"rpername\" title=\"Stampioen, Jan Janszn. (1610-1653)\">Stampioen</span>)</span> ce qui retarda ou\nqui fit rompre m\u00eame un voyage qu'il <span class=\"i\">(<span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>)</span> m\u00e9ditait\nde faire cette ann\u00e9e en France pour des affaires de famille,\net pour aller consoler M. son P\u00e8re dans son grand \u00e2ge et\nses infirmit\u00e9s.\u00bb</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.426\">\u00abDix ou douze jours apr\u00e8s la mort du Doyen du Parlement de Bretagne, M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> son fils qui n'avait re\u00e7u\naucun avis de tout ce qui \u00e9tait arriv\u00e9, lui \u00e9crivit de Leyde\npour lui marquer les obstacles qui s'\u00e9taient oppos\u00e9s au\nvoyage qu'il avait eu dessein de faire en France l'\u00e9t\u00e9 dernier.\nIl y r\u00e9it\u00e9rait tous les t\u00e9moignages du respect et de l'ob\u00e9issance qu'il lui devait. Il lui marquait la passion qu'il avait de\nle revoir pour lui demander ses ordres et sa b\u00e9n\u00e9diction. Et\nil n'oubliait pas de lui faire entendre les raisons qu'il avait de\ndemeurer en Hollande plut\u00f4t qu'en France, pour philosopher\n\u00e0 l'abri des intrigues de quelques P\u00e9ripat\u00e9ticiens qu'il\ncroyait mal intentionn\u00e9s pour lui, dans la cr\u00e9ance qu'il en\nvoulait \u00e0 leur Philosophie.\u00bb</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.589\">\u00abIl <span class=\"i\">(<span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>)</span> sentit rena\u00eetre les pens\u00e9es qu'il avait\neues autrefois de r\u00e9futer la philosophie qu'ils <span class=\"i\">(les J\u00e9suites)</span>\nenseignaient. Il vint \u00e0 bout n\u00e9anmoins de les \u00e9touffer.\u00bb</p>\n</div>\n"
+}

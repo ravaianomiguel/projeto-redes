@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-08 (Huygens, Christiaan - Elzevier, Lodewijk)",
+                "id": "huyg003/1527"
+            },
+            {
+                "score": "61%",
+                "title": "1647-02-01 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7578"
+            },
+            {
+                "score": "45%",
+                "title": "1646-04-25 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/7533"
+            },
+            {
+                "score": "45%",
+                "title": "1646-05 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7534"
+            },
+            {
+                "score": "44%",
+                "title": "1682-04-23 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2262"
+            },
+            {
+                "score": "43%",
+                "title": "1683-05-01 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2302"
+            },
+            {
+                "score": "43%",
+                "title": "1673-02-26 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1924a"
+            },
+            {
+                "score": "42%",
+                "title": "1646-12-01 (Chanut, Pierre - Descartes, Ren\u00e9)",
+                "id": "desc004/7568"
+            },
+            {
+                "score": "42%",
+                "title": "1663-11-29 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1173"
+            },
+            {
+                "score": "42%",
+                "title": "1678 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/LXIV"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "['s-Graveland (nl)]",
+        "recipient": "Elzevier, Lodewijk (1604-1670)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1527",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1527",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Elzevier, Lodewijk (1604-1670)\">L. Elsevier</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Eodem die.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.180\">om 3 exemplaren van 't Iournal de St. Amour 2<span class=\"sup\">e</span> partie.</p>\n</div>\n"
+}

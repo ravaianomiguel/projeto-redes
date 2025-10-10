@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0013"
+            },
+            {
+                "score": "68%",
+                "title": "1690-01-06 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2556"
+            },
+            {
+                "score": "66%",
+                "title": "1689-10-18 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2552"
+            },
+            {
+                "score": "66%",
+                "title": "1632-02-23 (Groot, Hugo de - Dupuy, Pierre)",
+                "id": "groo001/1747"
+            },
+            {
+                "score": "66%",
+                "title": "1690-05-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2586"
+            },
+            {
+                "score": "66%",
+                "title": "1690-02-28 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2567"
+            },
+            {
+                "score": "66%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8677"
+            },
+            {
+                "score": "66%",
+                "title": "1660-01-01 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0704"
+            },
+            {
+                "score": "66%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "65%",
+                "title": "1685-05-23 (Hamel, Jean Baptiste du - Huygens, Christiaan)",
+                "id": "huyg003/2386"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0013",
+        "language": "French"
+    },
+    "pid": "swam001/0013",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mons<span class=\"sup\">r</span></p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.549\">Sans mentir, comme je suis tout a fait oblig\u00e9 a vostre courtesie, si est ce que je prens pour la seconde fois la hardiesse de vous offrir une ou d[eux] exemplaires de mon livre: les quels il vous pl[ait] recevoir avec de mesme bienviellanse avec c[e que] vous avez receu un peu auparavant la pri[miere]</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.664\">Le porteur est monsieur le Docteur <span class=\"rpername\" title=\"Paysen, Matthias (1643-1670)\">Pays[en</span> tres] curieux docte et savant, il vous explicera [s'il] vous plais l'affaire de vos livres envoyes par d[...] vinge yl y a environ 10 mois. Je tacheray [au] plus court que je puis donner au publicq [mon] traite des insectes. Mons <span class=\"rpername\" title=\"Horne, Johannes van (1621-1670)\">van Horne</span> profe[sseur] dans l'anatomie vous baise les mains.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.524\">Mons.\n<br/>je demeure heureu[x]\n<br/>vostre tres obeissant s[erviteur]\n<br/><span class=\"rpername\" title=\"Swammerdam, Jan (1637-1680)\">J Swammerdam</span></p>\n</div>\n</div>\n"
+}

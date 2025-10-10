@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1605",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1631-03-21",
+        "language": "Latin"
+    },
+    "pid": "groo001/1605",
+    "keywords": {
+        "words": [
+            "quid",
+            "quae",
+            "frater"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1631-03-21 (Groot, Hugo de - Groot, Willem de)",
+                "score": "100%",
+                "id": "groo001/1605"
+            },
+            {
+                "title": "1631-02-27 (Groot, Hugo de - Groot, Willem de)",
+                "score": "80%",
+                "id": "groo001/1595"
+            },
+            {
+                "title": "1631-06-19 (Groot, Hugo de - Groot, Willem de)",
+                "score": "79%",
+                "id": "groo001/1646"
+            },
+            {
+                "title": "1643-05-16 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "79%",
+                "id": "groo001/6219"
+            },
+            {
+                "title": "1641-01-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "79%",
+                "id": "groo001/5007"
+            },
+            {
+                "title": "1643-05-16 (Groot, Hugo de - Groot, Willem de)",
+                "score": "79%",
+                "id": "groo001/6216"
+            },
+            {
+                "title": "1637-01-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "79%",
+                "id": "groo001/2917"
+            },
+            {
+                "title": "1636-12-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "79%",
+                "id": "groo001/2881"
+            },
+            {
+                "title": "1631-03-27 (Groot, Hugo de - Groot, Willem de)",
+                "score": "78%",
+                "id": "groo001/1609"
+            },
+            {
+                "title": "1642-08-02 (Groot, Hugo de - Oxenstierna, Axel)",
+                "score": "78%",
+                "id": "groo001/5821"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.055\">Quae miraris, mi frater, sane talia sunt, quae omnes mirari debeant, eoque magis quod tanta conversio in regni orbe facta est vix ullo hactenus strepitu.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.287\">Manet regina senior Compendii custodita. Frater regius non regi occurrit, ut rumorem sparserat, sed <span class=\"upername\">Aureliano</span> in Burgundiam elapsus est, si urgeatur, recessurus in illam Burgundiae partem, quae Hispano paret, multum testatus cogi se ad haec cardinalis injuriis.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.077\">De Lupesteinensibus quid futurum, exspectabimus. De <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsio</span> scire velim, quae sint quae maxime offendant. De Phaenissis quid?</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.116\">Omnes nostri te tuosque ac communes parentes, proximos, amicos salutant.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">21 Martii 1631.</p>\n</div>\n</div>\n"
+}

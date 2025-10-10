@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "ordres",
+            "satisfaction",
+            "venir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-02-04 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1520"
+            },
+            {
+                "score": "85%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "84%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "83%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "83%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "82%",
+                "title": "1689-02-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2531"
+            },
+            {
+                "score": "82%",
+                "title": "1665-08-20 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1444"
+            },
+            {
+                "score": "82%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "82%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "82%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-02-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1520",
+        "language": "French"
+    },
+    "pid": "huyg003/1520",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">Carcavy</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">4 fevrier.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.461\">que j'avois resolu de luy escrire quand je receus la siene pour demander une autre fois des nouuelles de mon afsaire. que je suis tousjours a la disposition du Roy. qu'il continue ses soins a fin que la chose s'acheue a mon honneur et satisfaction. que je feray en sorte que je ne tarde gueres a venir apres que j'auray receu les ordres de Sa Majest\u00e8, qu'il me conseille si je feray bien de venir, que je serois marry que ce fust comme a contretemps et n'estant appell\u00e8 que parce qu'on me l'auroit promis. qu'il m'a mand\u00e8 ce que estoit entendu par ces ordres du Roy. et que j'espere d'y trouuer son explication verifi\u00e9e non pas tant pour ma satisfaction que pour celle de mon Pere et du reste de mes parens, qui me reprennent &c. et nomment precipitation et imprudence ce que luy a voulu nommer generosit\u00e8.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "irrationales",
+            "quatuor",
+            "rectis",
+            "puncto"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-01-26 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2214"
+            },
+            {
+                "score": "86%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Colbert, Jean Baptiste)",
+                "id": "huyg003/1787"
+            },
+            {
+                "score": "85%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "85%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "85%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "84%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "83%",
+                "title": "1658-01-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0451"
+            },
+            {
+                "score": "83%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0144"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680-01-26",
+        "extraFields": [],
+        "appendixOf": "huyg003/2213",
+        "appendices": [],
+        "senderLoc": "[Hannover (de)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2214",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2214",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.513\">Exemplum ex Nova mea Tangentium Methodo ductum.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill60.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill60.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.142\">Sit curva EE talis naturae, ut datis in recta AD velut axe quatuor punctis constantibus A.B.C.D et puncto curvae E, ac junctis quatuor rectis AE, BE, CE, DE tunc summa quatuor solidorum sub ternis quibuslibet rectis praedictis aequetur solido ex omnibus quatuor invicem ductis et datae rectae G applicatis facto; His positis ex puncto dato E tangens ET axi occurrens in T. ita educetur: Ex E demittatur in axem perpendicularis EF ponamus autem (facilitatis causa, ne signa mutare necesse sit) punctum F cadere inter A et T.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv08ill61.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill61.gif\"/></div></p>\n<p lang=\"la\" n=\"p5\" r=\"1.188\">Hanc solutionem paucis calculi mei lineis invenio, per methodos autem publicatas quippe quibus irrationales tolli opus est, credo vix aliquot diebus inventum iri, et fortasse ne vix quidem. Tollendo enim irrationales assurgetur ad altissimos gradus quod non sine taedio fieri potest; et tamen postea, cum valores aut constructiones quaerimus, cogemur aequationis, inutiliter exaltatae, iterum depressiones investigare, qui labor in aequationibus decimum long\u00e8 gradum excedentibus (qualis ista foret) saepe immensus est.</p>\n</div>\n"
+}

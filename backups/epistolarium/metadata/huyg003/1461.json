@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-17 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1461"
+            },
+            {
+                "score": "76%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "76%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "76%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            },
+            {
+                "score": "76%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "76%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "76%",
+                "title": "1665-08-20 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1444"
+            },
+            {
+                "score": "75%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "75%",
+                "title": "1669-10-17 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1765"
+            },
+            {
+                "score": "75%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1461",
+        "language": "French"
+    },
+    "pid": "huyg003/1461",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.354\">a Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Eodem die.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.576\">que je suis satisfait touchant le stile de la precedente de Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>. que je le remercie des soins qu'il a pris dans cette affaire. que mon Pere viendra dans 1 jour ou 2. que je luy avois fait present de l'horologe baisemains a Monsieur l'<span class=\"upername\">abb\u00e8 Bourzeys</span>.</p>\n</div>\n"
+}

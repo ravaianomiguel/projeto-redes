@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "mea"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1681-11-13 (Huygens, Constantijn - Graevius, Joannes Georgius)",
+                "id": "huyg001/7183"
+            },
+            {
+                "score": "32%",
+                "title": "1646-02-04 (Kinschot, Lodewijk van - Huygens, Constantijn)",
+                "id": "huyg001/4266"
+            },
+            {
+                "score": "31%",
+                "title": "1633-02-05 (Wendelinus, Godfried - Huygens, Constantijn)",
+                "id": "huyg001/0759"
+            },
+            {
+                "score": "30%",
+                "title": "1629-01-08 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1363"
+            },
+            {
+                "score": "30%",
+                "title": "1631-01-09 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1574"
+            },
+            {
+                "score": "29%",
+                "title": "1621-05-23 (Hogerbeets, Rombout - Groot, Hugo de)",
+                "id": "groo001/0644"
+            },
+            {
+                "score": "29%",
+                "title": "1637-11-21 (Huygens, Constantijn - ?)",
+                "id": "huyg001/1765"
+            },
+            {
+                "score": "28%",
+                "title": "1631-12-13 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1710"
+            },
+            {
+                "score": "28%",
+                "title": "1622-04-13 (Hogerbeets, Rombout - Groot, Hugo de)",
+                "id": "groo001/0741"
+            },
+            {
+                "score": "28%",
+                "title": "1660-12-05 (Huygens, Constantijn - Schurman, Anna Maria van)",
+                "id": "huyg001/5667"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1681-11-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "recipient": "Graevius, Joannes Georgius (1632-1703)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7183",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7183",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.066\">Ik wil mij wel aansluiten bij hen, die den dood van ons beider vriend bezingen.\n\u2018De curta supellectile mea quid ipse contulerim, hic vides. Senilis Musae languorem facile agnosces, sed affectum, si te novi, et huius nunc vere dolentis animi <span class=\"i\">\u1f41\u03c1\u03bc\u1f74\u03bd</span> amabis, quo ego patrem <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsium</span> inde a prima adolescentia, filium adolescentem a juventute mea constantissime dilexi.\u2019</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hag., XIII Nov. CI\u0186I\u0186CLXXXI.</p>\n</div>\n</div>\n"
+}

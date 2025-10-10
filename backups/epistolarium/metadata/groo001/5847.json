@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-21 (Groot, Hugo de - Montigny, van)",
+                "id": "groo001/5847"
+            },
+            {
+                "score": "71%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "70%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "70%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "69%",
+                "title": "1641-08-11 (Innhausen und Knyphausen, Enno Wilhelm von - Groot, Hugo de)",
+                "id": "groo001/5317"
+            },
+            {
+                "score": "69%",
+                "title": "1641-08-18 (Polyander van Kerckhoven, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/2823"
+            },
+            {
+                "score": "69%",
+                "title": "1639-10-10 (Cappel, Louis - Groot, Hugo de)",
+                "id": "groo001/4330"
+            },
+            {
+                "score": "69%",
+                "title": "1622-06-20 (Groot, Hugo de - Oldenbarnevelt, Willem van)",
+                "id": "groo001/0769"
+            },
+            {
+                "score": "69%",
+                "title": "1664-03-04 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6232"
+            },
+            {
+                "score": "69%",
+                "title": "1636-09-02 (Groot, Hugo de - Sublet, Fran\u00e7ois)",
+                "id": "groo001/2742"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "compagnie",
+            "peust",
+            "filz",
+            "servi",
+            "partie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Montigny, van (-1658)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Dieppe (fr)]",
+        "pid": "groo001/5847",
+        "extra": {},
+        "date": "1642-08-21",
+        "language": "French"
+    },
+    "pid": "groo001/5847",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.291\"><span class=\"upername\">La Forest</span>, filz d'un tres honneste advocat au parlement, m'aiant tres bien servi comme page et depuis ayant bien et fidellement servi en la compagnie de mon filz qui estoit dans la cavallerie estrangere, ladicte compagnie ayant est\u00e9 dissip\u00e9e, en partie pour ce que la pluspart ont pris service soubs feu monsieur le comte, en partie par le malheur arriv\u00e9 \u00e0 monsieur le <span class=\"rpername\" title=\"Coligny, Gaspard de (1584-1646)\">marescal de Chastillon</span> pr\u00e8z de Sedan, cerche employ, \u00e0 quoy je voudrois que ma recommendation, qu'il a bien merit\u00e9e, luy peust estre utile et principalement qu'il peust avoir l'honneur de servir monseigneur le dauphin en sa compagnie de guardes, en quoy si faire se peut, je vous prie de le favoriser et me croire, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.451\">vostre tres humble serviteur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Le 21 d'Aoust 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.163\"><span class=\"i\">Bovenaan de copie staat:</span> Mons. le <span class=\"rpername\" title=\"Montigny, van (-1658)\">baron de Montigny</span>, cappitaine de guardes de monsieur le dauphin.</p>\n</div>\n"
+}

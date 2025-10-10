@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-23 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4486"
+            },
+            {
+                "score": "85%",
+                "title": "1640-04-16 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4604"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4516"
+            },
+            {
+                "score": "84%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "83%",
+                "title": "1640-09-24 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4849"
+            },
+            {
+                "score": "83%",
+                "title": "1640-08-27 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4805"
+            },
+            {
+                "score": "82%",
+                "title": "1640-03-10 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4551"
+            },
+            {
+                "score": "82%",
+                "title": "1640-05-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4653"
+            },
+            {
+                "score": "82%",
+                "title": "1639-08-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4234"
+            },
+            {
+                "score": "82%",
+                "title": "1640-08-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4771"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "antichristo",
+            "editionem",
+            "domino"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4486",
+        "extra": {},
+        "date": "1640-01-23",
+        "language": "Latin"
+    },
+    "pid": "groo001/4486",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.262\">Amstelodamo reversus sum nudiustertius ubi omnes nostri amantes te salutant plurimum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.172\">Tractatum tuum de Antichristo domino <span class=\"rpername\" title=\"Courcelles, Etienne de (1586-1659)\">Corcellio</span> dedi commendavique secretam non minus quam celerem editionem, qui decedenti mihi affirmavit iam sub praelo esse.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.181\">De reliquis cum <span class=\"rpername\" title=\"Blaeu, Joan (1596-1673)\">Blavio</span> locutus sum; negat ille unquam displicuisse sibi ullam librorum tuorum editionem omniaque, quae ab ista manu provenient, pariter grata sibi futura confirmat. Expectabimus itaque libros tuos de Iure Belli, ut editis illis de Antichristo et de Fide ac operibus etiam isti inchoari possint.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.309\">Literas a domino <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span> his inclusi ubi quae super Decalogo petiisti etiam attingit fusius proxime, ut pollicetur, expliciturus.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.042\">Deus, venerande parens, tibi det omnia prospera.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"it\" n=\"p8\" r=\"1.060\">Hagae Com., XXIII Ianuar. MDCXXXX.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p9\" r=\"1.048\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 23 Ian. 1640. <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n</div>\n"
+}

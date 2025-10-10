@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-09 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/5711"
+            },
+            {
+                "score": "83%",
+                "title": "1641-01-15 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/5013"
+            },
+            {
+                "score": "81%",
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0223"
+            },
+            {
+                "score": "81%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "80%",
+                "title": "1643-02-16 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6091"
+            },
+            {
+                "score": "80%",
+                "title": "1638-08-08 (Camerarius, Ludwig - Groot, Hugo de)",
+                "id": "groo001/3717"
+            },
+            {
+                "score": "80%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "80%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "80%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "80%",
+                "title": "1635-12-20 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/2402"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "junge",
+            "exeundi",
+            "dominatione",
+            "libera",
+            "patriae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Axel (1583-1654)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5711",
+        "extra": {},
+        "date": "1642-05-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/5711",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.115\">Nobilis et magnifice domine legate, amice observande,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.270\">Cum civis et mercator Holmensis, Melchior Junge, nonnullos artis vitreae gnaros viros ex Galliis huc in regnum transferendos curare decreverit, ut eorum opera et dexteritate varii generis vitra in patriae raeae usum conficiantur, isque metuat iter et inde maturandam profectionem eorum impeditum iri, nisi impetrata prius penes magistratum illius loci, cuius interest, libera exeundi facultate, proinde a me humiliter petiit dictus Junge, vellem ipsi literas meas commendatitias. ad Dominationem vestram eo nomine impertiri, existimans hinc exeundi veniam iis tanto faciliorem obventuram. Quod aequissimae petitioni eius denegare non potui, cum videam hoc institutum eius, si successerit, ut adiuvante Dominatione vestra successurum non dubito, cum utilitate patriae meae esse coniunctum. Quamobrem a Dominatione vestra amice requiro, velit opem et autoritatem suam interponere, ut nominatis viris cum comitatu suo et transportanda suppellectile libera et expedita exeundi facultas concedatur. Quo facto, sicuti Dominatio vestra praetactum Junge ad sibi vicissim inserviendum summopere obligabit, ita mihi patriaeque meae officium praestitura est longe gratissimum, quod datis occasionibus demereri non intermittam.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.012\">Hisce Dominationem vestram divinae tutelae commendo,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.272\">Magnificentiae tuae amicissimus,\n<br/><span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelius Oxenstierna</span> m.p.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.333\">Dabam Stockholmiae, 29 Aprilis 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.237\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> [Rec.] 15 Iunii.</p>\n</div>\n"
+}

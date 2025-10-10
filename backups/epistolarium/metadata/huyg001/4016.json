@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07-13 (Junius, Alijt - Huygens, Constantijn)",
+                "id": "huyg001/4016"
+            },
+            {
+                "score": "57%",
+                "title": "1683-09-30 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0077"
+            },
+            {
+                "score": "57%",
+                "title": "1645-07-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4027"
+            },
+            {
+                "score": "55%",
+                "title": "1639-07-16 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/2175"
+            },
+            {
+                "score": "54%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "54%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "53%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "53%",
+                "title": "1643-06-21 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3284"
+            },
+            {
+                "score": "53%",
+                "title": "1656-05 (Huygens, Christiaan - Andel, Matthijs Huybertsz. van)",
+                "id": "huyg003/0289a"
+            },
+            {
+                "score": "53%",
+                "title": "1686-10-30 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0096"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Junius, Alijt (fl. 1645)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Oosteeklo (be)]",
+        "pid": "huyg001/4016",
+        "extra": {},
+        "date": "1645-07-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4016",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.187\">Onze dierbare vader, <span class=\"rpername\" title=\"Junius, Jacob (-1645)\">Jacob Junius</span>, is heden middag gestorven.\nWij hopen, dat gij den 19<span class=\"sup\">den</span> op de begrafenis zult willen komen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Uijt 's Gravenhage, den 13 Julij 1645.</p>\n</div>\n</div>\n"
+}

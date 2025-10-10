@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "iusques",
+            "wren",
+            "societ\u00e9",
+            "prochain"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-01-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1695"
+            },
+            {
+                "score": "80%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "77%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "76%",
+                "title": "1669-03-30 (Huygens, Christiaan - Hamel, Jean Baptiste du)",
+                "id": "huyg003/1719"
+            },
+            {
+                "score": "76%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            },
+            {
+                "score": "76%",
+                "title": "1669-02-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1707"
+            },
+            {
+                "score": "76%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "75%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "75%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "75%",
+                "title": "1675-01-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2009"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-01-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1696"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1695",
+        "language": "French"
+    },
+    "pid": "huyg003/1695",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 4 Janvier 166 8/9.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.504\">Je viens de receuoir tout astheure la vostre, que ie crois contenir ce que vous auez eu la bont\u00e9 de promettre \u00e0 la Societ\u00e9 Royale. Je fais scrupule de l'ouvrir tout seul, c'est pourquoy ie le garderay ferm\u00e9 iusques \u00e0 ce que ie rencontre nostre President, ou iusques au Jeudy prochain, le iour de nostre Assemblee. Cependant, puisque dans vostre lettre au Chevalier <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> vous semblez attendre reciproquement quelque chose de ce qu'on pourra auoir medit\u00e9 icy sur ce sujet,\nprincipalement ce que Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> y a specul\u00e9, ie n'ay pas voulu manquer de vous envoyer le papier enclos, qui est la copie de ce que Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span> presenta \u00e0 nostre Societ\u00e9 il y a 15 iours, estant desia par leur ordre enregistr\u00e9: comme Elle ordonnera sans doubte d'enregistrer ce qu'il vous a pl\u00fb de leur addresser; dont vous serez plus amplement inform\u00e9 par le prochain ordinaire, dieu aidant.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.475\">Je suis\n<br/>Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.498\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>, dans la Bibliotheque du Roy\n<br/>\u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

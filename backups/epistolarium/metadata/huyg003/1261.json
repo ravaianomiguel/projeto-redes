@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "reeves",
+            "attens",
+            "pendules",
+            "horologes",
+            "experiences",
+            "verres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-10-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1261"
+            },
+            {
+                "score": "85%",
+                "title": "1664-10-31 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1266"
+            },
+            {
+                "score": "82%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "81%",
+                "title": "1664-08-05 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1252"
+            },
+            {
+                "score": "81%",
+                "title": "1665-01-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1301"
+            },
+            {
+                "score": "80%",
+                "title": "1665-02-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1338"
+            },
+            {
+                "score": "80%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            },
+            {
+                "score": "80%",
+                "title": "1663-11-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1167"
+            },
+            {
+                "score": "80%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "79%",
+                "title": "1664-11-07 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1268"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-10-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Moray, Robert (1610-1673)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1261",
+        "language": "French"
+    },
+    "pid": "huyg003/1261",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">21 Octobre 1664.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.279\">J'envoieray copie du contract a faire touchant la chaise roulante, s'il croit qu'il vaille la peine, ils le veulent.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.562\">Qu'il peut demander le privilege pour les horologes au seul nom de <span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">Brus</span>, pourveu qu'il me donne assurance pour ma part, comme s'il estoit donn\u00e8 a nous 2. Et que j'en useray icy de mesme. Mais je differe tousjours jusqu'a ce que je sois seur de mon fait, et continue pour cela tousjours les experiences pour l'exactitude des horologes. Difficile tant que je n'en ay pas 2 de mesme.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.306\">tout va bien encore.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.345\">J'attens encore vostre machine de <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>, et les experiences des grands pendules.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.363\">Il y avoit quelque chose de la theorie des pendules composez dans ma derniere. Sur quoy j'attens ce qui en semble a Milord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.456\">Il me doibt venir aujourdhuy des verres de <span class=\"rpername\" title=\"Reeves, John (fl. 1660-1671)\">Reeve</span> que mon Pere a achetez pour representer les figures droites dans une chambre obscure.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.231\">l'Ouverture de verre de <span class=\"rpername\" title=\"Reeves, John (fl. 1660-1671)\">Reeves</span> est honnestement grande, toutefois c'est ce qu'on ne scait pas encore combien elles peuvent estre grandes a chaque longueur de telescope.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.135\">Verres de <span class=\"rpername\" title=\"Reeves, John (fl. 1660-1671)\">Reeves</span> qui vienent.</p>\n<p lang=\"?\" n=\"p11\" r=\"1.002\">Thermometre de <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span>.</p>\n</div>\n"
+}

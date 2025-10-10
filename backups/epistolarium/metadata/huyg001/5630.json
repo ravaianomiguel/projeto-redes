@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-01-14 (Huygens, Constantijn - Aerssen, Cornelis van)",
+                "id": "huyg001/5630"
+            },
+            {
+                "score": "42%",
+                "title": "1628-01-16 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1213"
+            },
+            {
+                "score": "41%",
+                "title": "1635-10-17 (Nassau, Emilia Secunda van - Huygens, Constantijn)",
+                "id": "huyg001/1261"
+            },
+            {
+                "score": "40%",
+                "title": "1624-02-13 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0214"
+            },
+            {
+                "score": "39%",
+                "title": "1632-12-19 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/0742"
+            },
+            {
+                "score": "39%",
+                "title": "1677-02-21 (Goes, Willem - Huygens, Constantijn)",
+                "id": "huyg001/7044"
+            },
+            {
+                "score": "38%",
+                "title": "1631-08-29 (Pauw, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/0627"
+            },
+            {
+                "score": "38%",
+                "title": "1627-12-19 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1204"
+            },
+            {
+                "score": "38%",
+                "title": "1635-09-04 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1228"
+            },
+            {
+                "score": "37%",
+                "title": "1628-02-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1231"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-01-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Aerssen, Cornelis van (1600-1662)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5630",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5630",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.342\">Noordwijck schijnt voor <span class=\"rpername\" title=\"Kinschot, Roeland van (1621-1701)\">Kinschot</span> te zijn. Als nu <span class=\"rpername\" title=\"Nassau, Lodewijk van (1602-1665)\">Beverweert</span> maar zijn woord houdt.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">14<span class=\"sup\">e</span> Jan. 1660.</p>\n</div>\n</div>\n"
+}

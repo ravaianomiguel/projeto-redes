@@ -1,0 +1,100 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "93%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "91%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "89%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            },
+            {
+                "score": "88%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "88%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "87%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "87%",
+                "title": "1641-06-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4303"
+            },
+            {
+                "score": "87%",
+                "title": "1658-06 (Pascal, Blaise - ?)",
+                "id": "huyg003/0494"
+            },
+            {
+                "score": "86%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            },
+            {
+                "score": "86%",
+                "title": "1657-10-23? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0418"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "positione",
+            "alia",
+            "punctum",
+            "data",
+            "line\u00e2",
+            "linea",
+            "angulus",
+            "quadrato",
+            "datur",
+            "perpendicularem",
+            "puncto",
+            "voco",
+            "quum",
+            "dantur",
+            "planum",
+            "perpendicularis",
+            "problema",
+            "demonstrationem",
+            "casus",
+            "rectangulum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0093",
+        "extra": {},
+        "date": "1651-05-13",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0093",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> Viro Clarissimo S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.217\">Locus iste ad Circumferentiam de quo diebus abhinc aliquot dubitationem afferebas, putans eum non planum sed solidum esse, si meministi, hujusmodi erat. Datis positione puncto A et line\u00e2 BD et in ea puncto C, invenire E punctum, unde si\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill75.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill75.gif\"/></div>\nducatur EA ad datum, et ED ad datam positione lineam in dato angulo EDB, sit rectangulum sub abscissa DC et alia data N aequale quadrato AE. Puto autem te loco quadrati AE cogitasse dequadrato ED, nam alioquin problema sicut hic propositum vides omnino planum est.\n<span class=\"rpername\" title=\"Pappus (290-350)\">Pappus</span> autem ita proposuit ut punctum A detur in alia line\u00e2 positione data, quod nihil nos movere debet, quum tantum e\u00e2 causa factum sit ut tres casus hujus problematis simul complecteretur; quorum prior est, cum solum punctum A datur in linea positione data, cujus mihi demonstrationem ostendisti perbrevem et elegantem.\nSecundus, cum puncta A et C dantur in eadem linea positione\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill76.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill76.gif\"/></div>\ndata. Tertius autem, hic ipse cujus figuram expressi. Verum et calculum meum adscribere non verebor, ut, si adhuc solidi aliquid suspicaris, expedite videre possis me non falli dum contrarium assevero.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.220\">Duco primum AB perpendicularem ad DB, ut et EG; item EF perpendicularem ad AB. Dantur itaque AB quam voco <span class=\"i\">a</span>, et BC quam voco <span class=\"i\">b</span>, et linea <span class=\"i\">n</span>, quaeruntur autem AF quae sit <span class=\"i\">x</span>, et FE quae sit <span class=\"i\">y</span>. Proportio quoque data est EG ad GD, quoniam angulus ad D datur, quae sit ut <span class=\"i\">n</span> ad <span class=\"i\">m</span>.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill77.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill77.gif\"/></div></p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill78.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill78.gif\"/></div></p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill79.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill79.gif\"/></div></p>\n<p lang=\"la\" n=\"p7\" r=\"1.153\">Componitur problema in hunc modum. Perpendicularis AB producatur donec sit AH \u221e \u00bd <span class=\"i\">m</span>, et constituatur perpendicularis HK \u221e \u00bd <span class=\"i\">n</span>; centroque K, semidiametro KE quae possit quadrato KA + \u25ad AB, <span class=\"i\">m</span>; - \u25ad BC, <span class=\"i\">n</span>; describatur circulus, et erit hujus circumferentia locus puncti E.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.260\">Nam duct\u00e2 ex quocunque ejus puncto E line\u00e2 EA ad datum punctum, et ED ad lineam DB, ut sit angulus D aequalis R, invenietur semper rectangulum sub DC et <span class=\"i\">n</span>, aequale quadrato EA.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.429\">Nihil hic reliquum est nisi ut demonstrationem tuam subscribas, quae te diu latere non poterit, quum jam nunc vicinum huic casum absolveris.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.304\">Majorem puto difficultatem afferent operi tuo diversi modi quibus hoc et alia huic similia problemata proponi possunt, quorum in singulis diversa obtinet constructio; alia enim erit cum angulus R seu D datur acutus ut hic, alia cum obtusus,\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill80.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill80.gif\"/></div> alia cum rectus; alia cum linea CD abscinditur supra punctum C, alia cum infra; alia etiam quum punctum E quaeritur ad alteram partem lineae DB. Artis nostrae peritis unus casus instar omnium esse posset, verum si et alijs Geometriae studiosis satisfacere vis, scire percupiam quomodo haec expedire decreveris. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p11\" r=\"1.000\">13 Maij. 1651.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p12\" r=\"1.222\">Aen Mijn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>. Professor der Mathematycken in de Vniversiteijt\n<br/>Tot Leyden.\n<br/>In de Heeresteeghe</p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4545"
+            },
+            {
+                "score": "87%",
+                "title": "1641-01-14 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5008"
+            },
+            {
+                "score": "86%",
+                "title": "1641-02-25 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5078"
+            },
+            {
+                "score": "86%",
+                "title": "1641-08-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5328"
+            },
+            {
+                "score": "86%",
+                "title": "1641-10-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5441"
+            },
+            {
+                "score": "86%",
+                "title": "1640-04-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4585"
+            },
+            {
+                "score": "86%",
+                "title": "1641-01-07 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4998"
+            },
+            {
+                "score": "86%",
+                "title": "1641-06-17 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5235"
+            },
+            {
+                "score": "86%",
+                "title": "1641-08-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5307"
+            },
+            {
+                "score": "86%",
+                "title": "1642-07-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5813"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "regione",
+            "litteris",
+            "opus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/4545",
+        "extra": {},
+        "date": "1640-03-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/4545",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.367\">E postremis meis litteris intelleges, quomodo se res habeat super editione tuorum operum. Interea a filio Amstelodamo litteras accipio, quibus indicat jam absolutam esse prioris commentarii editionem; ipse vero qui jam ante diem Saturni aut certe sub eum reditum ad nos suum cum operis exemplari erat pollicitus, nullus comparuit, forte quia tardius quam speraverat opus processit. Quare non est opus erratorum indicem - quem in tuis litteris non repperi - ad me mittere, nisi ubi acceperis librum omnibus suis numeris perfectum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.097\">De regione Ophyr mihi sane quam maxime arridet sententia Varrerii, qui eam in regione Pegusiorum in India possit, ut ex dissertatione, (q)uae <span class=\"rpername\" title=\"Pontanus, Johannes Isacus (1571-1639)\">Pontani</span> adversus <span class=\"rpername\" title=\"Selden, John (1584-1654)\">Seldenum</span> discussioni postpos(it)a est, videre licet.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.224\">Pro iis, quae de spe pacis communis et Galliarum cum Anglia particulari(s) scribis, gratias ago pro qua te allaborare, etiam ea, quae quot septimanis hic excuduntur, nova produnt.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.139\">Caeterum et hoc celare te nolo, conventum a me qui se ejus, quae a regina vestra ad te est missa, epistolae exemplum vidisse asseverabat eamque satis ad eam rem efficaciae habere negabat.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.107\">Dominus <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasius</span> jam edit tractatum de Faenore Trapezitico, in quo egregie - ut audio - vapulabit <span class=\"upername\">Cyprianus Regneri</span> jc.<span class=\"sup\">tus</span>, qui sententiam adversus eum <span class=\"rpername\" title=\"Cunaeus, Petrus (1586-1638)\">Cunaei</span> de mutuo ejusque alienatione scripto defendit.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.215\">Parentes et uxor te resalutant.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Vale.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.318\">Raptim, Hagae Comitis, V Martij 1640.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p11\" r=\"1.604\"><span class=\"i\">Adres:</span> A monsieur monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, ambassadeur de Su\u00e8de, \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.251\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 14 Maert.</p>\n<p lang=\"?\" n=\"p13\" r=\"1.047\"><span class=\"i\">En in dorso:</span> 5 Martii 1640. <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

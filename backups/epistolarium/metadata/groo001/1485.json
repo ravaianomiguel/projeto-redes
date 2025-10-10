@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Bergen, Rutgerus zum (1603-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1485",
+        "senderLoc": "Strasbourg (fr)",
+        "recipientLoc": "Paris (fr)",
+        "extra": {},
+        "date": "1630-03-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/1485",
+    "keywords": {
+        "words": [
+            "clarissime",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-03-10 (Bergen, Rutgerus zum - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/1485"
+            },
+            {
+                "title": "1623-06-21 (Groot, Hugo de - Hotman de Villiers, Jean)",
+                "score": "82%",
+                "id": "groo001/0839"
+            },
+            {
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "81%",
+                "id": "groo001/0666"
+            },
+            {
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "score": "81%",
+                "id": "groo001/4514"
+            },
+            {
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "score": "81%",
+                "id": "groo001/2701"
+            },
+            {
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "81%",
+                "id": "groo001/0661"
+            },
+            {
+                "title": "1622-08-08 (Mod\u00e9, Dirck - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0778"
+            },
+            {
+                "title": "1635-07-17 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/2186"
+            },
+            {
+                "title": "1632-09-08 (Casaubonus, Mericus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/1785"
+            },
+            {
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "score": "80%",
+                "id": "groo001/1839"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.239\">S.P. Clarissime vir, fautor ac amice aetatem colende,\n<br/>Meas, clarissime vir, quibus tuis respondi, recte te accepisse confido. Quod prolixius, clarissime vir, responderim, dabis meo in te amori, qui calamum sic impulit ac solito longius excurrere fecit. In posterum pauciloquii studiosior ero ac istam vitabo prolixitatem, quae cordatioribus fastidium plerumque ac ingratam commovere solet salivam.\nLiterae domini <span class=\"rpername\" title=\"Schickard, Wilhelm (1592-1635)\">Scickardi</span> tertio a Parisiensis aurigae Argentina discessu die primum advenerunt, alias citius eas ad T.C. curassem.\nDoleo praesentium <span class=\"rpername\" title=\"Schickard, Wilhelm (1592-1635)\">Schickardianarum</span> vicem, quum subverear, ne mora illa, quam hic inopia Lutetiam euntium trahere debuerunt, solitam apud tuam claritatem eis gratiam invideat ac subducat. Sed omni, uti vides, clarissime vir, culpa Bergius vacat, qui nunquam non discavebit, ne negligentiae ac pigritiei cuiusdam in expediendis <span class=\"upername\">Grotianis</span> a magno <span class=\"upername\">Grotio</span> iuste postulari queat.</p>\n<p lang=\"it\" n=\"p2\" r=\"1.065\">Vale, clarissime vir, ac serio tui amantem infucate redama.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p3\" r=\"1.158\">Dabam Argentorati\n<br/>die 10 Martii\n<br/>A. MDCXXX.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.243\">T.C. addictissimus\n<br/><span class=\"rpername\" title=\"Bergen, Rutgerus zum (1603-1661)\">Rotgerus zum Bergen</span> Livonus.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.154\"><span class=\"i\">Adres:</span> Clarissimo, excellentissimo Viro Domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> Icto, Oratori ac Philologo eximio fantori ac amico aetatem colendo.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiam.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.013\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Martius 1630 van Bergen.</p>\n</div>\n"
+}

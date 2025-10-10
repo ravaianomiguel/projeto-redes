@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-01-26 (Boey, Cornelis - Huygens, Constantijn)",
+                "id": "huyg001/2031"
+            },
+            {
+                "score": "79%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "79%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "78%",
+                "title": "1665-04-07 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1392"
+            },
+            {
+                "score": "78%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "78%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "78%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "77%",
+                "title": "1684-09-06 (Huygens, Constantijn - Oudaen, Joachim)",
+                "id": "huyg001/7221"
+            },
+            {
+                "score": "77%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0049"
+            },
+            {
+                "score": "77%",
+                "title": "1669-12-06 (Nierop, Dirck Rembrantsz van - Huygens, Constantijn)",
+                "id": "huyg003/1782"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "weinig",
+            "tijd"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boey, Cornelis (1611-1665)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2031",
+        "extra": {},
+        "date": "1639-01-26",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2031",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.163\">Hierbij gaan de puntdichten.\nIk heb er weinig tijd aan besteed, om ze te schrijven, en gij behoeft er maar weinig tijd voor te gebruiken, om ze te lezen.\nMorgen middag wil ik u gaarne even spreken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae-Com., 26 Januar. 1639.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "laten"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-02-22 (Doublet, Philips - Huygens, Constantijn)",
+                "id": "huyg001/6226"
+            },
+            {
+                "score": "68%",
+                "title": "1664-06-13 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6291"
+            },
+            {
+                "score": "66%",
+                "title": "1664-01-17 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6210"
+            },
+            {
+                "score": "65%",
+                "title": "1663-03-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6051"
+            },
+            {
+                "score": "65%",
+                "title": "1663-02-08 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6027"
+            },
+            {
+                "score": "64%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "62%",
+                "title": "1631-02-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1590"
+            },
+            {
+                "score": "62%",
+                "title": "1636-07-28 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2689"
+            },
+            {
+                "score": "62%",
+                "title": "1638-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3577"
+            },
+            {
+                "score": "62%",
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3142"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-02-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Doublet, Philips (1633-1707)",
+        "pid": "huyg001/6226",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6226",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.212\"><span class=\"rpername\" title=\"Blumenthal, Joachim Friedrich von (1609-1657)\">Baron von Blumenthal</span> heeft mij geld gezonden, om de karos te betalen, die ik voor hem heb laten maken. Ik heb er nog wat af gekregen; kunt gij hem dat ook door <span class=\"upername\">Vlacq</span> ter hand laten stellen? Gelukkig nieuwjaar!</p>\n</div>\n"
+}

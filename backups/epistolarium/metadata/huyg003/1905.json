@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "newton",
+            "lumiere",
+            "copie",
+            "lettres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-08-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1905"
+            },
+            {
+                "score": "82%",
+                "title": "1672-07-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1896"
+            },
+            {
+                "score": "82%",
+                "title": "1672-07-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1900"
+            },
+            {
+                "score": "80%",
+                "title": "1692-02-05 (Huygens, Christiaan - Fatio de Duillier, Nicolas)",
+                "id": "huyg003/2733"
+            },
+            {
+                "score": "78%",
+                "title": "1691-12-28 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2723"
+            },
+            {
+                "score": "78%",
+                "title": "1672-04-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1881"
+            },
+            {
+                "score": "78%",
+                "title": "1672-03-21 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1873"
+            },
+            {
+                "score": "78%",
+                "title": "1673-04-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1930"
+            },
+            {
+                "score": "78%",
+                "title": "1690-02-07 (Huygens, Christiaan - Fatio de Duillier, Nicolas)",
+                "id": "huyg003/2558"
+            },
+            {
+                "score": "78%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-08-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1905",
+        "language": "French"
+    },
+    "pid": "huyg003/1905",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 29 juillet 1672.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.338\">Vous ayant escrit assez amplement le 8 et 18 de cemois, et envoy\u00e9 par la 1<span class=\"sup\">re</span> de ces deux lettres la copie de celle de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> du 22 juin et par l'autre, la copie de celle de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> du 8 courant; ie ne vous importuneray de rien \u00e0 present, si non que ie voudrais bien vous prier de vouloir bien examiner ce que Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> a propos\u00e9 et recommend\u00e9 dans ce journal 85<span class=\"sup\">me</span>, touchant sa doctrine de la lumiere, et d'en communiquer vos pensecs a</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.636\">Vous verrez par les lettres pass\u00e9es entre Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> et le P. <span class=\"rpername\" title=\"Pardies, Ignace-Gaston (1636-1673)\">Pardies</span> que ladite theorie de la lumiere commence \u00e0 gagner pied.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.516\">On nous dit, que vous faites imprimer quelque Trait\u00e9; vous m'obligerez de m'en dire le sujet.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulechem</span> dans la Bibliotheque du Roy \u00e0 Paris.</p>\n</div>\n"
+}

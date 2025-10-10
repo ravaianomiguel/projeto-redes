@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-06-24 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/4247"
+            },
+            {
+                "score": "85%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "85%",
+                "title": "1629-06-18 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1014"
+            },
+            {
+                "score": "85%",
+                "title": "1646-12 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7572"
+            },
+            {
+                "score": "84%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3179"
+            },
+            {
+                "score": "84%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "84%",
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1038"
+            },
+            {
+                "score": "84%",
+                "title": "1642-10-10 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5356"
+            },
+            {
+                "score": "84%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "83%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "offrir",
+            "assurer",
+            "envoyer",
+            "pouvoir",
+            "fort",
+            "part"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Leu de Wilhem, David le (1588-1658)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/4247",
+        "extra": {
+            "alt_id": [
+                "AM4-084-247",
+                "AT194",
+                "EJB281"
+            ]
+        },
+        "date": "1640-06-24",
+        "language": "French"
+    },
+    "pid": "desc004/4247",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.427\">Je crois bien que vous ne remarquerez pas encore grand\nchangement en M.<span class=\"sup\">iie</span> votre fille, et aussi que vous n'en\nesp\u00e9rez pas encore sit\u00f4t, \u00e0 cause qu'il arrive bien plus ordinairement que les maladies qui viennent fort vite, soient\nfort longtemps \u00e0 s'en aller, que non pas, au contraire, que\ncelles qui ont \u00e9t\u00e9 plusieurs ann\u00e9es \u00e0 se former, se passent\nen peu de jours. Mais si vous jugez que les rem\u00e8des de\nM.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Hogelande, Cornelis van (1590-1662)\">de Hogelande</span> lui soient utiles, j'ai \u00e0 vous offrir de sa part\ntout ce qui est en son pouvoir; et il dit pouvoir bien lui\nenvoyer \u00e0 La Haye quelques poudres, qui apparemment lui\nserviraient, mais qu'il ne pourrait pas n\u00e9anmoins lui envoyer\nles m\u00eames choses qu'il lui pourrait faire prendre ici, \u00e0 cause\nqu'il faut souvent faire la guerre \u00e0 l'oeil, et augmenter ou\ndiminuer la force du m\u00e9dicament, selon qu'on a vu l'effet des\npr\u00e9c\u00e9dents. Et enfin je vois bien que ce qui le fait \u00eatre ici\nplus retenu, est que, le mal \u00e9tant fort inv\u00e9t\u00e9r\u00e9, il n'en ose\nassurer la gu\u00e9rison, mais seulement offrir de faire son mieux.\nEt moi, je vous puis assurer de ma part que je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.400\">Monsieur,\n<br/>Votre tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Leyde, le 24 Juin 1640.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.283\"><span class=\"i\">Adresse:</span>\n<br/>A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Leu de Wilhem, David le (1588-1658)\">de Wilhem</span>,\n<br/>Conseiller de son Altesse\n<br/>et du Conseil de Brabant,\n<br/>A La Haye</p>\n</div>\n"
+}

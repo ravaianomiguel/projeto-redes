@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-08-15 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0653"
+            },
+            {
+                "score": "89%",
+                "title": "1659-09-10 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0664"
+            },
+            {
+                "score": "84%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "83%",
+                "title": "1691-06 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2686"
+            },
+            {
+                "score": "82%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "82%",
+                "title": "1656-06-28 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0307"
+            },
+            {
+                "score": "82%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "82%",
+                "title": "1659-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0641"
+            },
+            {
+                "score": "82%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "82%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "alterum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0653",
+        "extra": {},
+        "date": "1659-08-15",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0653",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.281\">Systematis mei Saturnij duo exemplaria mitto alterum tibi Vir Clarissime, alterum Domino <span class=\"upername\">Bornio</span>, ad quem nisi grave est deferri illud curabis.\nAddo autem et <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusiani</span> mesolabi bina alia, ut geometris horum intelligentibus si qui te adibunt ea impertias: nam hoc a me petijt auctor, pluraque in eum finem suppeditavit. Quod si vero et censuram tuam depromere super his volueris, facies illi rem long\u00e8 gratissimam. Atque hoc etiam majorem in modum de meo hoc opusculo te rogo,\nquod facilius evolvere poteris cum nullae ibi sint geometricae demonstrationes quae te remorari possint. Ex commentarijs tuis <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesianis</span> voluptatem indies, neque exiguam utilitatem capio; nuperque etiam constructionis illius ingeniosissimae <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratij</span> ad flexum Conchoidis secretum perspexi, aliamque eadem arte multo faciliorem inveni, per circulum itidem et conchoidem ipsam quae data est. An brevi cum <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Huddenio</span> ex Gallijs reversurus sit ex te scire cupio. Volumen alterum Epistolarum <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> te vidisse opinor, quod nupere huc allatum est. Paucas tantum adhuc perlegi, sed autore suo dignissimas hoc est rerum ingenijque plenas. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Dabam Hagae Comit. 15 Aug. 1659.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.195\">Myn Heer Myn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span>, Professor der Mathematijcken Tot Leijden.\n<br/>Inde Heeresteegh.</p>\n</div>\n"
+}

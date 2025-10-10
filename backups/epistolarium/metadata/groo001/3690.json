@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-07-26 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3690"
+            },
+            {
+                "score": "83%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "83%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "83%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "82%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "82%",
+                "title": "1628-07-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1289"
+            },
+            {
+                "score": "82%",
+                "title": "1640-12-17 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4977"
+            },
+            {
+                "score": "82%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            },
+            {
+                "score": "82%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "82%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lugduni",
+            "credi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3690",
+        "extra": {},
+        "date": "1638-07-26",
+        "language": "Latin"
+    },
+    "pid": "groo001/3690",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.307\">Literas tuas datas XVI Julij et cum iis fraternas VI ejusdem mensis recte accepi. Fratri certe pro mei memoria gratias debeo. Eidem respondeo, etiam majori scribo. Domini <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossii</span> librum de Idololatria testudineo demum gradu ad vos perveniet, tum ob typographi negligentiam, tum ob ipsius auctoris quotidiana augmenta.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.247\">Difficile est reperire quae in typographo tuo requiris, neque tamen mihi non eadem fuit mens. Et haec quidem potissima est causa, cur <span class=\"rpername\" title=\"Janssonius, Johannes (1588-1664)\">Jansonium</span> hunc, qui unus post <span class=\"rpername\" title=\"Blaeu, Willem Jansz. (1571-1638)\">Blavium</span> Amstelodami excellit, elegerim. Lugduni enim tua credi sine evidentissimo periculo non posse etiam D. <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasius</span> testis erit. Anthologia tua praemissa etiam hoc efficient, ut ignoti adhuc nobis viri benevolentiam explorent.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.272\">Historia enim tua cuiquam credi non potest cujus non perspectissima nobis sit fidelitas. Et hoc hodie Lugduni tot insidiatoribus nostrique nominis obtrectatoribus involuti sperare est nefas.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.123\">Deo Optimo Maximo vota solvo pro tua felici adeo et humano captu superiori conservatione eundemque precor, venerande parens, ut diu te regno nostro communi christiani orbis bono nobisque omnibus incolumem conservet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.102\">Hagae Comitis, XXVI Julij MDCXXXVIII.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.652\"><span class=\"i\">Adres:</span> Monsieur Monsieur l'Ambassadeur de Su\u00e8de \u00e0 Paris.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.020\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 26 Iulij 1638 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.210\"><span class=\"i\">En boven aan de brief:</span> Rec. 5 Augusti.</p>\n</div>\n"
+}

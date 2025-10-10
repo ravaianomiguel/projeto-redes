@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6599"
+            },
+            {
+                "score": "88%",
+                "title": "1643-12-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6602"
+            },
+            {
+                "score": "84%",
+                "title": "1643-12-19 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6605"
+            },
+            {
+                "score": "84%",
+                "title": "1644-01-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6666"
+            },
+            {
+                "score": "84%",
+                "title": "1644-08-13 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7000"
+            },
+            {
+                "score": "84%",
+                "title": "1644-01-02 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6627"
+            },
+            {
+                "score": "84%",
+                "title": "1639-05-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4094"
+            },
+            {
+                "score": "83%",
+                "title": "1644-02-06 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6695"
+            },
+            {
+                "score": "83%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "83%",
+                "title": "1641-06-15 (Groot, Hugo de - Mylonius von Bi\u00f6renklou, Matthias)",
+                "id": "groo001/5231"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "coliniaco",
+            "tractavit",
+            "coliniacus",
+            "guisio",
+            "favet",
+            "dissidiis",
+            "filius",
+            "antehac"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6599",
+        "extra": {},
+        "date": "1643-12-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/6599",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.368\">Gratias ago pro memoria rerum mearum et editionum maxime. Antequam poematum reliquiae edantur, transmittam Aureum carmen Pythagorae et <span class=\"upername\">Euripidis</span> Supplices Latine.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.160\">An pax hic serio optetur dubito, sed possunt multa evenire quae tergiversantes impellant. Filius meus natu maximus Venetiis adhuc est, nec adhuc cognovi an cum Venetis certi aliquid pepigerit. Minimum noti plerique suspicantur esse captum apud Bavaros. Scribuntur enim, cum Ditlinga capta est, capti adiutores castrenses quatuor. Ipse postremum ad nos scripsit, cum Rothwila a Gallis caperetur, quae nunc ab hostibus recepta est. Duces dimissi, milites transire coacti ad partes adversas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.222\">Coliniacus, <span class=\"upername\">marescalli Castilionaei</span> filius, Lestradium misit ad <span class=\"upername\">ducem Guisium</span>, eum ad pugnam provocans; nec excusavit <span class=\"upername\">Guisius</span>, cui domesticus nobilis adiutor fuit, Coliniaco Lestradius, iunctus ei longinquo sanguine. Bis cecidit Coliniacus, et exarmatus a Guisio et plano ensis verberatus est cum monito, caveret in posterum principes provocare. Haec res et ex dissidiis ante natis originem habet et timendum est, ne novis dissidiis det causam. <span class=\"upername\">Dux Aurelianensis</span> valde Guisio favet, cuius sororem antehac, nunc vero consanguineam in matrimonio habet. Coliniaco favet <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">dux Anguianus</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.224\">Apud vos nisi et mandata quae data sunt legatis ad Foederatorum Conventum et iurisiurandi formula defenditur, erunt in periculo qui gravibus malis remedia adferre voluerunt. Ego eis, tibi, uxori, liberis precor optima omnia,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">19 Decembris 1643.</p>\n</div>\n<p lang=\"la\" n=\"p8\" r=\"1.387\">Solidius quam quisquam antehac in tertio tomo tractavit <span class=\"rpername\" title=\"Petau, Denis (1583-1652)\">Petavius</span> quaestionem totam de libero arbitrio, ita ut nihil sit quod ad diligentiam eius adiici possit. Tractavit etiam historiam de Pelagio et semipelagianis.</p>\n</div>\n"
+}

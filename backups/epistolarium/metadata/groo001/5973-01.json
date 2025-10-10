@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-11-29 (Reigersberch, Maria van - Horn, Gustav Karlsson)",
+                "id": "groo001/5973-01"
+            },
+            {
+                "score": "78%",
+                "title": "1642-08-23 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5849"
+            },
+            {
+                "score": "78%",
+                "title": "1665-07-30 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/XLVI"
+            },
+            {
+                "score": "77%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "77%",
+                "title": "1643-03-07 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/6119"
+            },
+            {
+                "score": "76%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "76%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "76%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "76%",
+                "title": "1644-10~ (Epstein - Groot, Hugo de)",
+                "id": "groo001/7084-01"
+            },
+            {
+                "score": "76%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellence",
+            "majest\u00e9",
+            "oblig\u00e9e",
+            "volont\u00e9",
+            "estat"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/5973",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Reigersberch, Maria van (1589-1653)",
+        "recipient": "Horn, Gustav Karlsson (1592-1657)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/5973-01",
+        "extra": {},
+        "date": "1642-11-29",
+        "language": "French"
+    },
+    "pid": "groo001/5973-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.472\">Le souvenir que vostre Excellence tesmoigne avoir de moy en toutes ses lettres, quoyque j'aye autant de peine \u00e0 la remercier dignement que toutes les actions de gratitude que jamais je pourray emploier, sont de beaucoup au-dessous de son merite et de mon debvoir, ne laisse pas de me forcer \u00e0 luy exprimer par ces peu des mots que je m'en sens extremement oblig\u00e9e et que ne luy pouvant rendre que de volont\u00e9 ce que je doibs, je passerois pour ingrate, si du moins je ne faisois paroistre cette volont\u00e9.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.380\">A la premiere visite qu'apr\u00e8s vostre depart j'ay donn\u00e9 \u00e0 la royne, sa Majest\u00e9 me parla beaucoup de vostre Excellence et de l'estime qu'elle faisoit d'elle, me demandant si elle n'avoit pas est\u00e9 bien satisfaicte du dauphin, sur quoy apr\u00e8s avoir respondu \u00e0 sa Majest\u00e9 ce que je\ndebvois, representant la satisfaction et l'honneur que vostre Excellence avoit receue du roy, de saditte Majest\u00e9 et de touts les ministres d'Estat, et de quelle fa\u00e7on elle se sentoit oblig\u00e9e \u00e0 la France, elle me dit avec un visage riant, tesmoignant beaucoup de contentement: est-il vray?</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.276\">Quant aux cognoissances particulieres que vostre Excellence a faites en ce pais icy, elles me demandent incessamment de ses nouvelles, si elle ne se marie poinct, et si elle faict estat de demeurer tousjours en Suede, sur quoy je responds que je n'en s\u00e7ay rien.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.456\">Ils m'ont aussy pri\u00e9 de presenter leurs tres humbles baisemains \u00e0 vostre Excellence et de luy faire offre de leur tres humble service comme je fais aussy du mien, demeurant toute ma vie, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.298\">tres humble servante de vostre Excellence,\n<br/><span class=\"rpername\" title=\"Reigersberch, Maria van (1589-1653)\">Marie de Reigersberg</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.275\">De Paris, ce 29 Novembre [1642].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.166\"><span class=\"i\">Adres van de hand van <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> A son Excellence le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.278\"><span class=\"i\">En in een andere hand:</span> Madame <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> de Paris, du 29 Novembre 1642.</p>\n</div>\n"
+}

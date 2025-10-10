@@ -1,0 +1,94 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f4c"
+            },
+            {
+                "score": "82%",
+                "title": "1630-04-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0019"
+            },
+            {
+                "score": "80%",
+                "title": "1629-10-01 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0018"
+            },
+            {
+                "score": "79%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "78%",
+                "title": "1629-08-20 (Mersenne, Marin - Beeckman, Isaac)",
+                "id": "beec002/0016"
+            },
+            {
+                "score": "77%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "77%",
+                "title": "1646-08-29 (Descartes, Ren\u00e9 - Conte, Antoine le)",
+                "id": "desc004/7547"
+            },
+            {
+                "score": "76%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "76%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "75%",
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0015"
+            },
+            {
+                "score": "75%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Ciermans, Johannes)",
+                "id": "desc004/2151"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "a\u00ebris",
+            "strepit\u00fbs",
+            "efficiendum",
+            "a\u00ebr",
+            "sonum",
+            "qu\u00e0m"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f4c",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-411-f4c",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f4c",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.157\">Nullus dubito quin sonus tanto plus strepit\u00fbs faciat, quo\nmajor est agitatio tremoris a\u00ebris; sed nota me loqui de tremoribus, non autem de aliis motibus a\u00ebris; nam certe oris\nflatu forte agitari potest a\u00ebr fortius, qu\u00e0m flando in fistul\u00e2,\nnec tamen tantus strepitus audiri, quia scil(icet) tremor\na\u00ebris ibi minor est. Atque ita objectiones tuae contra id\nquod dicunt, \u00absonum nihil aliud esse quam quemdam a\u00ebris\nmotum\u00bb, facile solvi possunt, ex eo quod quantitas a\u00ebris\nmoti ad efficiendum sonum nihil conducit, sed solum mot\u00fbs\nejus celeritas, ejus nempe progressus et regressus, sive tremores hanc celeritatem consequentes: sic ex. gr. in cantu\nsive loquel\u00e2, cogitandum est quod a\u00ebr laringem feriens ad\ncantum efficiendum movetur multo celerius qu\u00e0m venti,\nqui non tant\u00f9m strepit\u00fbs efficiunt, quamvis moveant quantitatem a\u00ebris incomparabiliter majorem; atque ita de caeteris.</p>\n</div>\n"
+}

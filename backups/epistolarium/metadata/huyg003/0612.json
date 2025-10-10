@@ -1,0 +1,91 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-03-14 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0612"
+            },
+            {
+                "score": "84%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "83%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "83%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "82%",
+                "title": "1646 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0022"
+            },
+            {
+                "score": "82%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "81%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "81%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "81%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "81%",
+                "title": "1669-09-04 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1758"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gravitas",
+            "anguli",
+            "pondus",
+            "secans",
+            "gravitatem",
+            "parallela",
+            "invenire",
+            "oportet",
+            "suspensa",
+            "pondera",
+            "situ",
+            "perpendicularis",
+            "problema",
+            "data",
+            "tanquam",
+            "igitur"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0610",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0612",
+        "extra": {},
+        "date": "1659-03-14",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0612",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">14 Mart. 1659.</p>\n</div>\n<h4 lang=\"la\">Problema meum proponendum <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Theodoro Rembrantz</span>.</h4>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill139.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill139.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.065\"><span class=\"math\">A</span> et <span class=\"math\">B</span> sunt trochleae, fimis continuus <span class=\"math\">ACBDA</span>, <span class=\"math\">AC \u221e CB</span>. <span class=\"math\">AD \u221e DB</span>.\ndata est gravitas suspensa in <span class=\"math\">C</span> et <span class=\"math\">D</span>.\ndata item <span class=\"math\">AB</span>, et longitudo funis <span class=\"math\">ACBDA</span>.\nOportet invenire quo situ quiescant pondera sic suspensa.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.266\">Sumatur in <span class=\"math\">CL</span> punctum <span class=\"math\">S</span> et jungatur <span class=\"math\">SB</span>.\nHaec tanquam parallela ipsi <span class=\"math\">BC</span> consideranda est quia <span class=\"math\">CS</span> minimum quid.\nSit <span class=\"math\">SQ</span> perpendicularis in <span class=\"math\">BC</span>.\nSi igitur <span class=\"math\">C</span> adscendisset in <span class=\"math\">S</span>, fit eo <span class=\"math\">BS</span> brevior quam <span class=\"math\">BC</span> quanta est <span class=\"math\">QC</span>.\nSimul autem <span class=\"math\">D</span> descendit ad <span class=\"math\">O</span>; quae distantia <span class=\"math\">DO</span> sic invenitur.\nSit ducta <span class=\"math\">OB</span>; haec tanquam parallela ipsi <span class=\"math\">BD</span> spectatur; et cadat in cam perpendicularis <span class=\"math\">DP</span>.\nErit ergo <span class=\"math\">PO</span> aequalis <span class=\"math\">QC</span>, quia cum\n<span class=\"math\">BS</span> minor sit quam <span class=\"math\">BC</span> parte <span class=\"math\">CQ</span>, necesse est ut tanto longior evadat <span class=\"math\">BO</span> quam <span class=\"math\">BD</span>.\nJam quia triangula rectangula sunt <span class=\"math\">CQS</span>, <span class=\"math\">OPD</span>, quorum bases <span class=\"math\">CQ</span>, <span class=\"math\">OP</span> inter se aequales, habebit proinde sese <span class=\"math\">CS</span> ad <span class=\"math\">OD</span> ut secans anguli <span class=\"math\">SCQ</span> sive <span class=\"math\">LCB</span> ad secantem anguli <span class=\"math\">DOP</span> sive <span class=\"math\">LDB</span>.\nQuod si hoc situ pondera mansura sunt, oportet descensum <span class=\"math\">DO</span> ad ascensum <span class=\"math\">CS</span> eam rationem habere quam pondus ex <span class=\"math\">C</span> pendens ad pondus ex <span class=\"math\">D</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.299\">Sit angulus <span class=\"math\">LCF \u221e LDB</span>, duct\u00e2 nimirum <span class=\"math\">CF</span> parallela <span class=\"math\">DB</span>.\nSumpta igitur <span class=\"math\">CL</span> pro radio fit <span class=\"math\">CF</span> secans anguli <span class=\"math\">LDB</span>, et <span class=\"math\">CB</span> secans anguli <span class=\"math\">LCB</span>.\nQuare oportet esse <span class=\"math\">BC</span> ad <span class=\"math\">CF</span> ut pondus ex <span class=\"math\">D</span> ad pondus ex <span class=\"math\">C</span>.\nTalem autem situm invenire problema solidum est.\nVerum datis verbi gratia <span class=\"math\">LC \u221e 1</span>, <span class=\"math\">CB \u221e 4</span>, <span class=\"math\">LD \u221e 7</span>, invenire gravitates <span class=\"math\">D</span> et <span class=\"math\">C</span> planum est.\nQuoniam enim gravitas <span class=\"math\">D</span> est ad gravitatem <span class=\"math\">C</span> ut <span class=\"math\">CB</span> ad <span class=\"math\">CF</span>, ratio autem <span class=\"math\">CB</span> ad <span class=\"math\">CF</span> componitur ex ratione <span class=\"math\">CB</span> ad <span class=\"math\">BD</span> et <span class=\"math\">BD</span> ad <span class=\"math\">CF</span> sive <span class=\"math\">DL</span> ad <span class=\"math\">LC</span>:\nErgo gravitas <span class=\"math\">D</span> ad gravitatem <span class=\"math\">C</span> erit ut <span class=\"math\">\u25ad CB</span>, <span class=\"math\">DL</span> ad <span class=\"math\">\u25ad BD</span>, <span class=\"math\">CL</span>.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.280\">H\u00eec fit <span class=\"math\">BD \u221e 8</span>.\nErgo <span class=\"math\">\u25ad CB</span>, <span class=\"math\">DL</span> erit 28, et <span class=\"math\">\u25ad BD</span>, <span class=\"math\">CL</span> 8. hoc est ut 7 ad 2.\nErgo et gravitas <span class=\"math\">D</span> ad gravitatem <span class=\"math\">C</span> ut 7 ad 2.</p>\n</div>\n"
+}

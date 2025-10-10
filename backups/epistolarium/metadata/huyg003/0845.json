@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "etruriae",
+            "datus",
+            "lutetiae",
+            "fuere",
+            "literae",
+            "literas"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-02-24 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/0845"
+            },
+            {
+                "score": "87%",
+                "title": "1635-12-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2381"
+            },
+            {
+                "score": "86%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "86%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "86%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "85%",
+                "title": "1637-02-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2976"
+            },
+            {
+                "score": "85%",
+                "title": "1632-12-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1808"
+            },
+            {
+                "score": "85%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "85%",
+                "title": "1635-09-20 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2284"
+            },
+            {
+                "score": "85%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-02-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0845",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0845",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Viro Nobilissimo S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.157\">Quod postremae tuae quas nuper admodum a te accepi, sollicitudinem prae se ferebant, super ijs literis, quas Serenissimum Etruriae Principem <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldum</span> ad te scripsisse, nec curatas esse, affirmabas; si fugitivae et errones forsan in viam reduci possent, paucis nunc verbis te compellandum duxi. Significat quippe in ultimis suis ac me monet <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Datus</span>, primo Lutetiam literas eas fuisse missas, ac postea Amstelaedamum, quod Lutetiae non compareres sub id tempus, quo te illic futurum esse spem dederam. Sed certe, quicunque tandem is est, cui literae fuere commissae, oportet eum officio parum diligenter esse perfunctum, qui ipsas literas ad parentis tui aedes non curavit perferendas.\nRogabo mox Datum, ne gravetur nomen eius mihi indicare, ad quem Florentia Parisios missae fuere literae. Ita spes est fore, ut ex fuga retrahantur. Tu interim inquire apud illos, qui Magni Etruriae Ducis res Lutetiae agunt.\nAddit praeterea Datus <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonium Pergaeum</span> jam spectare lucem. Sed ei addendum esse <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedis</span> libellum. Habes hic ad Capellanium. Vale, Vir ex amicis summe. Dabam manu praepropera.</p>\n<div class=\"closer\">\n<p n=\"p3\">Hagae Comitis CI\u0186I\u0186CLXI ad diem XXIV Februarii</p>\n<p lang=\"la\" n=\"p4\" r=\"1.441\">Tuus omni cultu <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span>.</p>\n</div>\n</div>\n"
+}

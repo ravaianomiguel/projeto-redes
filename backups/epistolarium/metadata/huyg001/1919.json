@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-08-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1919"
+            },
+            {
+                "score": "49%",
+                "title": "1644-08-18 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/3696"
+            },
+            {
+                "score": "49%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "48%",
+                "title": "1684-03-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2331"
+            },
+            {
+                "score": "48%",
+                "title": "1662-07-06 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5858"
+            },
+            {
+                "score": "47%",
+                "title": "1678-06-17 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/7085"
+            },
+            {
+                "score": "47%",
+                "title": "1636-03-28 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1079"
+            },
+            {
+                "score": "47%",
+                "title": "1672-07-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1889"
+            },
+            {
+                "score": "47%",
+                "title": "1678-06-13 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2127"
+            },
+            {
+                "score": "46%",
+                "title": "1664-11-14 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6354"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Teteringen (nl)]",
+        "pid": "huyg001/1919",
+        "extra": {},
+        "date": "1638-08-12",
+        "language": "French"
+    },
+    "pid": "huyg001/1919",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.262\">\u2018Je vous envoye le project de l'octroy dont je vous ay parle, lequel je desirerois fort de pouvoir obtenir de S.A. par vostre moyen en faveur du Sr. <span class=\"upername\">Ant. Piscatoris</span>. Ce n'est pas qu'on vueille changer la monnoye, augmenter son prix, ou l'empirer par foiblage de poids ou par exarcete (?) d'alloy, sed quia non licet monetam publicam fusim cusimve assimilare citra Principis consensum, idcirco requiritur ejusdem diploma.\u2019 Doe uw best dit gedaan te krijgen .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Raptim, Hagae, 12 Augusti 1638.</p>\n</div>\n</div>\n"
+}

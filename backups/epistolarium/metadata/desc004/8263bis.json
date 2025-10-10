@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-10-05 (Descartes, Ren\u00e9 - Wicquefort, Joachim de)",
+                "id": "desc004/8263bis"
+            },
+            {
+                "score": "80%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "80%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "80%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "79%",
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7552"
+            },
+            {
+                "score": "79%",
+                "title": "1629-07-18 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/1015"
+            },
+            {
+                "score": "79%",
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7583"
+            },
+            {
+                "score": "79%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "79%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "79%",
+                "title": "1639-12-20 (Descartes, Ren\u00e9 - Surck, Anthonis van)",
+                "id": "desc004/3223"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "antagoniste",
+            "campagne",
+            "mis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Wicquefort, Joachim de (1600-1670)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "desc004/8263bis",
+        "extra": {
+            "alt_id": [
+                "AM8-317-263bis",
+                "AT",
+                "EJB298"
+            ]
+        },
+        "date": "1640-10-05",
+        "language": "French"
+    },
+    "pid": "desc004/8263bis",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.557\">Je suis marri d'avoir redemand\u00e9 mes armes au temps\nque celui que vous nommez mon Antagoniste s'\u00e9tait mis en\ncampagne, mais pour ce qu'on n'a point coutume d'attendre\nplus d'une heure, ou deux, ou un jour tout au plus, sur le\npr\u00e9, pour les combats ordinaires: je pensais que ce fut assez\nd'avoir attendu un an entier pour celui-ci, outre que je\nn'avais point encore appris que M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Barlaeus</span> se f\u00fbt mis en\ncampagne ni m\u00eame qu'il voul\u00fbt \u00eatre mon Antagoniste. Et\npuisque je l'apprends par la lettre que vous avez pris la peine\nde m'\u00e9crire, si tant est que la version de mes <span class=\"i\">M\u00e9t\u00e9ores</span> lui\npuisse servir \u00e0 ce dessein, je n'en ai ici affaire que pour deux\nou trois semaines, apr\u00e8s lesquelles je m'offre de la lui renvoyer, si t\u00f4t que je saurai qu'il le d\u00e9sire. Et je serai toujours</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.423\">Monsieur,\n<br/>Votre tr\u00e8s humble et\n<br/>ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Leyde, le 5 Oct. 1640.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.142\"><span class=\"i\">Adresse:</span>\n<br/>\u00e0 M. <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">de Wicquefort</span>, etc. (sic)\n<br/>Op de Cinghel\n<br/>\u00e0 Amsterdam.</p>\n</div>\n"
+}

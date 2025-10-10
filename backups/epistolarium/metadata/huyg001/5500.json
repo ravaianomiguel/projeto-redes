@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-06-30 (Huygens, Constantijn - Denneti\u00e8res, Jacques)",
+                "id": "huyg001/5500"
+            },
+            {
+                "score": "66%",
+                "title": "1698-12-17 (Leeuwenhoek, Antoni van - Zoelen, Harmen van)",
+                "id": "leeu027/0196"
+            },
+            {
+                "score": "61%",
+                "title": "1644-01-12 (Puteanus, Maximiliaan - Huygens, Constantijn)",
+                "id": "huyg001/3449"
+            },
+            {
+                "score": "61%",
+                "title": "1678-03-18 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0038"
+            },
+            {
+                "score": "60%",
+                "title": "1679-02-21 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0042"
+            },
+            {
+                "score": "60%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "60%",
+                "title": "1701-04-15 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0224"
+            },
+            {
+                "score": "59%",
+                "title": "1679-04-27 (Leeuwenhoek, Antoni van - Huygens, Constantijn)",
+                "id": "leeu027/0044"
+            },
+            {
+                "score": "59%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "59%",
+                "title": "1685-03-30 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0084"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Denneti\u00e8res, Jacques (-1677)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5500",
+        "extra": {},
+        "date": "1656-06-30",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5500",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.275\">Het is niet erg, dat ik vier malen te vergeefs getracht heb u te bezoeken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ult. Jun. 1656.</p>\n</div>\n</div>\n"
+}

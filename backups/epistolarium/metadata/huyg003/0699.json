@@ -1,0 +1,100 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0699"
+            },
+            {
+                "score": "59%",
+                "title": "1660-02-26 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0722"
+            },
+            {
+                "score": "54%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0756"
+            },
+            {
+                "score": "54%",
+                "title": "1659 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0700"
+            },
+            {
+                "score": "47%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "44%",
+                "title": "1638-04 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/2153"
+            },
+            {
+                "score": "41%",
+                "title": "1646-09-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0011"
+            },
+            {
+                "score": "39%",
+                "title": "1656-06-23 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0306"
+            },
+            {
+                "score": "38%",
+                "title": "1680-03-24 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2220"
+            },
+            {
+                "score": "38%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "38%",
+                "title": "1694-03-22 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2847"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parabole",
+            "spirale",
+            "circonscritte",
+            "inscritte",
+            "moindre",
+            "differe",
+            "excez",
+            "quantitez",
+            "surpasse",
+            "fortiori",
+            "touiours",
+            "supposition",
+            "difference",
+            "ligne",
+            "quatriesme",
+            "seconde",
+            "circonscrittes",
+            "diminuant",
+            "augmentant",
+            "paroist"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0698",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0699",
+        "extra": {},
+        "date": "1659",
+        "language": "French"
+    },
+    "pid": "huyg003/0699",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.225\">1<span class=\"sup\">ere</span> lettre. Si la ligne spirale n'est pas esgale \u00e0 la parabolique, elle sera ou plus grande, ou plus petite; soit premierement plus grande s'il est possible, et que l'excez de la spirale sur la parabole soit esgal \u00e0 X, dont la moiti\u00e9 soit Z; soyent jnscrittes et circonscrittes \u00e0 la parabole et \u00e0 la spirale des figures comm'en la precedente, En sorte que la difference entre les inscrittes soit moindre que Z, et que la difference\nentre les circonscrittes soit aussy moindre que Z, Nous aurons cinq quantitez qui vont touiours en augmentant, scauoir l'inscritte en la parabole, la parabole, la circonscritte \u00e0 la parabole, la spirale, et la circonscritte \u00e0 la spirale. Car il appert que la seconde, qui est la parabole, surpasse son inscritte, et que la circonscritte \u00e0 la parabole surpasse la parabole. Or il paroist qui est la quatriesme quantit\u00e9, qui est la spirale, surpasse aussy la circonscritte \u00e0 la parabole; Car puisque l'inscritte en la parabole, differe de la circonscritte \u00e0 la mesme parabole, d'une ligne moindre que Z, (ainsi que Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonville</span> a demonstr\u00e9) a fortiori la parabole mesme differe de sa circonscritte de moins que Z, Or par la supposition la parabole est moindre que la spirale, et la difference est 2 Z, Donc puis que la difference entre la parabole et sa circonscritte est moindre que la difference entre la mesme parabole et la spirale, la circonscritte \u00e0 la parabole sera moindre que la spirale, laquelle spirale estant aussy moindre que sa circonscritte, jl paroist que ces cinq quantitez, \u00e0 commencer par l'inscritte en la parabole, vont touiours en augmentant, Mais puisque l'inscritte en la parabole differe de la circonscritte d'une ligne moindre que Z, et que par la construction la circonscritte susdite \u00e0 la parabole differe aussy de la circonscritte \u00e0 la spirale d'une ligne moindre que Z, donc l'inscritte en la parabole differe de la circonscritte \u00e0 la spirale d'une ligne moindre que 2 Z, Nous auons donc la premiere et la cinquiesme de ces cinq quantitez, qui sont la plus petite et la plus grande, qui different entre elle de moins que de 2 Z, Donc \u00e0 fortiori, la seconde et la quatriesme, qui sont la parabole et la spirale, different d'une ligne moindre que 2 Z, et par consequent moindre que X, ce qui est contre la supposition, Donc la spirale n'est pas plus grande que\nla parabole.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.256\">Qu'elle soit, s'il est possible, moindre que la parabole, Et que l'excez soit X, ou 2 Z, Il faut faire les inscriptions et circonscriptions comm'en la precedente partie de la demonstration, Nous trouuerons icy cinq quantitez qui vont touiours en diminuant, la circonscritte a la parabole, la parabole, l'inscritte en la parabole, la spirale, et l'inscritte en la spirale, la premiere paroist euidemment plus grande que la seconde, et la seconde que la troisiesme; Or on voit aussy que la 3<span class=\"sup\">e</span>, qui est l'inscritte en la parabole, surpasse la spirale: car puisque par la demonstration de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span> l'excez de la circonscritte \u00e0 la parabole sur l'inscritte en la parabole est moindre que Z, a fortiori l'excez de la parabole sur son inscritte est moindre que Z, or la parabole estant plus grande que la spirale, son excez sur la dite spirale estant par la supposition 2 Z, la parabole surpasse la spirale d'une plus grande quantit\u00e9 que celle dont elle surpasse l'inscritte en la parabole, Et partant l'inscritte en la parabole est plus grande que la spirale; Nous auons donc cinq quantit\u00e9s qui vont touiours en diminuant, scauoir, la circonscritte \u00e0 la parabole, la parabole, l'inscritte en la parabole, la spirale et l'inscritte en la spirale. Or la circonscritte \u00e0 la parabole differe de son jnscritte de moins que Z, Et l'inscritte en la dite parabole differe aussy par la construction de l'inscritte en la spirale de moins que Z, Donc la circonscritte \u00e0 la parabole, qui est la 1<span class=\"sup\">re</span> des cinq quantitez, et\nla plus grande, differe des dernieres desdites quantitez, qui est la plus petite d'une ligne moindre que 2 Z, donc a fortiori la seconde quantit\u00e9 differe de la quatriesme, c'est \u00e0 dire la parabole de la spirale, de moins que de 2 Z, c'est \u00e0 dire de moins que de X, ce qui est contre la supposition, D'ou il resulte que la spirale n'est pas plus petite que la parabole, Et partant puisqu'elle n'est ny plus petite ny plus grande, Elle est esgale, ce qu'il &c.</p>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-02-25 (Groot, Hugo de - Jaski, Israel)",
+                "id": "groo001/4524"
+            },
+            {
+                "score": "92%",
+                "title": "1640-02-18 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4515"
+            },
+            {
+                "score": "92%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "92%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "92%",
+                "title": "1640-01-07 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4457"
+            },
+            {
+                "score": "92%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "92%",
+                "title": "1640-04-26 (Groot, Hugo de - Jaski, Israel)",
+                "id": "groo001/4619"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-24 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4940"
+            },
+            {
+                "score": "92%",
+                "title": "1640-11-03 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4906"
+            },
+            {
+                "score": "91%",
+                "title": "1640-01-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4469"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nobilitatis",
+            "conventus",
+            "conventu",
+            "credo",
+            "galli"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Jaski, Israel (1573-1642)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Gdansk (pl)",
+        "pid": "groo001/4524",
+        "extra": {},
+        "date": "1640-02-25",
+        "language": "Latin"
+    },
+    "pid": "groo001/4524",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.181\">In illo conventu Prussico, cujus mentionem faciunt literae Nobilitatis vestrae datae\nXX Januarii jam, credo, apparuit, qualia sint illa tributa, quae rex postulat ad muniendum limitem et an per ambages impetatur Dantiscanae civitatis immunitas. Si dispendio non nimis gravi absolvere se civitas ab hac controversia posset, prudenter credo faceret, dum ne, quod Hamburgenses in rebus suis aliquoties experti sunt, alatur reditura mox auri sitis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.145\">Legatus Polonicus habere se dicit sponsionem, qualem Galli voluerunt. At Galli dubitant, an acta in conventu vim habeant, cum ipse conventus finem concordem non habuerit, et an tunc, cum scripta est illa sponsio, plenus legitimusque fuerit conventus.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.256\">Nos pro <span class=\"rpername\" title=\"Pfalz, Karl Ludwig von der (1617-1680)\">electoris Palatini</span> libertate laboremus brevique, ut spero, ad regem aditum accipiam, ut quae mihi in eo negotio mandavit Suediae regina eloquar. Conjungo autem vota mea cum votis Nobilitatis vestrae non modo pro principibus captivis, verum etiam pro bona communique pace, quae semper quidem optanda est, si christiani esse volumus, nunc vero maxime, cum tanti sint paratus armorum Turcicorum, quae sive Hungariam sive Italiam insulasve adjacentes sive Poloniam petant, facile possint progredi longius quam velint etiam qui pro lucro habent qualecumque damnum illatum potentiae Hispanicae et Austriacae.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.090\">Vale, vir nobilissime.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.384\">Nobilitatis vestrae addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, XXV Februarii MDCXL.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.469\"><span class=\"i\">Adres:</span> A monsieur monsieur <span class=\"rpername\" title=\"Jaski, Israel (1573-1642)\">Jasky</span> gentilhomme, \u00e0 Dantzig.</p>\n</div>\n"
+}

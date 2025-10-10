@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07-19 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/7447"
+            },
+            {
+                "score": "75%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "74%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "74%",
+                "title": "1635-02-23 (Groot, Hugo de - Bouthillier, L\u00e9on)",
+                "id": "groo001/1985"
+            },
+            {
+                "score": "74%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "73%",
+                "title": "1635-05-17 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2106"
+            },
+            {
+                "score": "73%",
+                "title": "1643-12-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6585"
+            },
+            {
+                "score": "73%",
+                "title": "1640-09-29 (Karl X Gustav, king of Sweden - Groot, Hugo de)",
+                "id": "groo001/4858"
+            },
+            {
+                "score": "73%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "73%",
+                "title": "1640-10-04 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4864"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nurnberg",
+            "arm\u00e9e",
+            "espere",
+            "jours"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Frankfurt am Main (de)",
+        "recipientLoc": "Stockholm (se)",
+        "pid": "groo001/7447",
+        "extra": {},
+        "date": "1645-07-19",
+        "language": "French"
+    },
+    "pid": "groo001/7447",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.371\">Il y a environ quinze jours qu'ayant obtenu la libert\u00e9 par une faveur tres particuliere de monsieur <span class=\"upername\">de Mercy</span>, je me suis fait porter icy pour achever de me faire guerir de mes blessures, qui ne sont pas encor en estat de me permett[r]e de pouvoir marcher. J'espere\npourtant que dans quinze jours j'auray assez de force pour aller trouver l'arm\u00e9e, laquelle est en marche vers Nurnberg, ce qui me fait juger que le desseing est sur le Haut-Palatinat. Les Bavarois, refusans de terminer l'affaire par un seul combat, la costoyent par les terres du <span class=\"upername\">marquis d'Anspach</span>.\nEn France tout va \u00e0 souhait, monsieur le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte de Harcourt</span> ayant de nouveau deffait l'arm\u00e9e espagnole et Mardyck s'estant rendu plustost qu'on n'avoit esper\u00e9.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.543\">J'espere de vous escrire bientost par une voye plus courte que celle-cy, assavoir celle de Nurnberg \u00e0 Hambourg, et demeure, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.396\">vostre tres obeissant fils et serviteur,\n<br/><span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">D. de Groot</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A Francfurt, ce 9/19 Juillet 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.352\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, conseillier de la royne de Suede, \u00e0 Stockholm.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.310\"><span class=\"i\">Bovenaan de brief staat in een onbekende hand:</span> Davidis [<span class=\"i\">sic</span>] Grote ad Hugonem patrem, die 19 Iulii 1645.</p>\n</div>\n"
+}

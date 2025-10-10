@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "bxx",
+            "pressio",
+            "pressionem",
+            "venti",
+            "navis",
+            "maximum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693 (Huygens, Christiaan - Clerc, Jean le)",
+                "id": "huyg003/2827"
+            },
+            {
+                "score": "54%",
+                "title": "1693-09 (Huygens, Christiaan - Clerc, Jean le)",
+                "id": "huyg003/2826"
+            },
+            {
+                "score": "52%",
+                "title": "1694-06-16 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2860"
+            },
+            {
+                "score": "51%",
+                "title": "1694-01 (Renau, Bernard - Huygens, Christiaan)",
+                "id": "huyg003/2848"
+            },
+            {
+                "score": "50%",
+                "title": "1654-12-26 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/0211"
+            },
+            {
+                "score": "50%",
+                "title": "1694-06 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2869"
+            },
+            {
+                "score": "48%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "47%",
+                "title": "1658-07-23 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0502"
+            },
+            {
+                "score": "47%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            },
+            {
+                "score": "47%",
+                "title": "1659-12-04 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0690"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693",
+        "extraFields": [],
+        "appendixOf": "huyg003/2826",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Clerc, Jean le (1657-1736)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2827",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2827",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\">L'angle du vent et de la quille ABC estant donn\u00e8, trouver la position de la voile BD, qui sasse le plus avancer le vaisseau dans sa route.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill173.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill173.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.090\">AB ventus; pressio venti in KL ad pressionem venti in velum DO per BG perp. sicut qu. BL ad qu. ED.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.242\">Pressio ista in DO est ad pressionem quam inde sentit navis PF ad pergendum per BC ut BD ad DF: quae eadem ut QB ad BR.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.181\">Ergo pressio venti in KL ad pressionem qua cogitur navis secundum BC habet rationem comp. ex <span class=\"i\">aa</span>:<span class=\"i\">xx</span> et <span class=\"i\">a</span>:<span class=\"i\">b</span>\u221a<span class=\"i\">aa</span>-<span class=\"i\">xx</span>-<span class=\"i\">ax</span>/<span class=\"i\">c</span>; hoc est <span class=\"i\">a</span><span class=\"sup\">3</span>:<span class=\"i\">bxx</span>\u221a.-<span class=\"i\">ax</span><span class=\"sup\">3</span>./<span class=\"i\">c</span>.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.221\">Quodsi ergo celeritatem puppis per datam PBH directionem hoc positu veli velimus maximam esse quae possit, oportet <span class=\"i\">bxx</span>\u221a.-<span class=\"i\">ax</span><span class=\"sup\">3</span>/<span class=\"i\">c</span> esse maximum, quia <span class=\"i\">a</span><span class=\"sup\">3</span> datum est. Ergo et <span class=\"i\">bxx</span>\u221a.-<span class=\"i\">ax</span><span class=\"sup\">3</span> debet esse maximum quia <span class=\"i\">c</span> est data=\u221a<span class=\"i\">aa</span>+<span class=\"i\">bb</span>. Sit ergo: <span class=\"i\">bxx</span>\u221a<span class=\"i\">aa</span>-<span class=\"i\">xx</span>-<span class=\"i\">ax</span><span class=\"sup\">3</span>==<span class=\"i\">s</span><span class=\"sup\">4</span> \u2135.</p>\n<p lang=\"de\" n=\"p7\" r=\"1.113\">per <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Huddenij</span> meth. univers.</p>\n<ul lang=\"fr\">\n<li><span class=\"i\">bbaax</span><span class=\"sup\">4</span>-<span class=\"i\">bbx</span><span class=\"sup\">6</span>=<span class=\"i\">s</span><span class=\"sup\">8</span>+2<span class=\"i\">ax</span><span class=\"sup\">3</span><span class=\"i\">s</span><span class=\"sup\">4</span>+<span class=\"i\">a</span><span class=\"sup\">2</span><span class=\"i\">x</span><span class=\"sup\">6</span> <span class=\"i\">ccx</span><span class=\"sup\">6</span>-<span class=\"i\">aabbx</span><span class=\"sup\">4</span>+2<span class=\"i\">as</span><span class=\"sup\">4</span><span class=\"i\">x</span><span class=\"sup\">3</span>+<span class=\"i\">s</span><span class=\"sup\">8</span>=0\n<br/>6. 5. 4. 3.2.1.0/6<span class=\"i\">ccx</span><span class=\"sup\">6</span>-4<span class=\"i\">aabbx</span><span class=\"sup\">4</span>+6<span class=\"i\">as</span><span class=\"sup\">4</span><span class=\"i\">x</span><span class=\"sup\">3</span>=0 -3<span class=\"i\">ccx</span><span class=\"sup\">3</span>+2<span class=\"i\">aabbx</span>/3<span class=\"i\">a</span>=<span class=\"i\">s</span><span class=\"sup\">4</span></li>\n</ul>\n<ul lang=\"it\">\n<li><span class=\"i\">bxx</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>-<span class=\"i\">ax</span><span class=\"sup\">3</span>=-3<span class=\"i\">ccx</span><span class=\"sup\">3</span>+2<span class=\"i\">aabbx</span>/3<span class=\"i\">a</span>\u2135</li>\n<li>3<span class=\"i\">abx</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>-3<span class=\"i\">aaxx</span>=-3<span class=\"i\">ccxx</span>+2<span class=\"i\">aabb</span></li>\n<li>3<span class=\"i\">abx</span><span class=\"figure\"><img alt=\"[huyg003oeuv10fi399.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi399.gif\"/></span>=-3<span class=\"i\">bbxx</span>+2<span class=\"i\">aabb</span></li>\n<li>9<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">bbxx</span>-9<span class=\"i\">aabbx</span><span class=\"sup\">4</span>=9<span class=\"i\">b</span><span class=\"sup\">4</span><span class=\"i\">x</span><span class=\"sup\">4</span>-12<span class=\"i\">aab</span><span class=\"sup\">4</span><span class=\"i\">xx</span>+4<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">b</span><span class=\"sup\">4</span></li>\n<li>(9<span class=\"i\">a</span><span class=\"sup\">4</span>+12<span class=\"i\">aabb</span>)<span class=\"i\">xx</span>-4<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">bb</span>/9<span class=\"i\">bb</span>+9<span class=\"i\">aa</span>=<span class=\"i\">x</span><span class=\"sup\">4</span>; pro <span class=\"i\">aa</span>+<span class=\"i\">bb</span> sit <span class=\"i\">cc</span>,</li>\n</ul>\n<p lang=\"?\" n=\"p8\" r=\"1.026\">fit (<span class=\"i\">aa</span>+\u2153<span class=\"i\">aabb</span>/<span class=\"i\">cc</span>)<span class=\"i\">x</span><span class=\"sup\">2</span>-4/9<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">bb</span>/<span class=\"i\">cc</span>=<span class=\"i\">x</span><span class=\"sup\">4</span>; sit <span class=\"i\">aabb</span>/<span class=\"i\">cc</span>=<span class=\"i\">pp</span>; <span class=\"i\">p</span> sinus \u2220 ABC (<span class=\"i\">aa</span>+\u2153<span class=\"i\">pp</span>)<span class=\"i\">xx</span>-4/9<span class=\"i\">aapp</span>=<span class=\"i\">x</span><span class=\"sup\">4</span>\u03a0 <span class=\"i\">pp</span>=9<span class=\"i\">aaxx</span>-9<span class=\"i\">x</span><span class=\"sup\">4</span>/4<span class=\"i\">aa</span>-3<span class=\"i\">xx</span>\u2644</p>\n</div>\n"
+}

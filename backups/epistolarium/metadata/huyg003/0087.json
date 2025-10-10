@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0087"
+            },
+            {
+                "score": "91%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "83%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            },
+            {
+                "score": "81%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "80%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            },
+            {
+                "score": "80%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            },
+            {
+                "score": "80%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "79%",
+                "title": "1659-02-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0582"
+            },
+            {
+                "score": "79%",
+                "title": "1653-08-09 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0161"
+            },
+            {
+                "score": "79%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "peripheriae",
+            "crura",
+            "semicirculus",
+            "descriptus",
+            "triangulum",
+            "tangens",
+            "aequalia",
+            "circuli",
+            "aequalis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0087",
+        "extra": {},
+        "date": "1650-09",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0087",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.259\">Quidquid sane dicatur meminisse utique oportet ex lineis superficiem non componi, neque solidum ex superficiebus. desiderarem equidem ut verbis comprehenderet ac determinaret istud suum et <span class=\"upername\">Cavallerij</span> principium, nam ita mihi nunc vagum videtur atque exorbitans ut etiam falsa pro veris tandem irruptura sint, non sine magno Geometriae detrimento, et ne videar haec frustra metuere, non pigebit rem comprobare exemplo.\nHabet <span class=\"rpername\" title=\"Torricelli, Evangelista (1608-1647)\">Toricellus</span> demonstrationem Theorematis <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedei</span>, quam absolvit tali <span class=\"corr\">figura</span>, qualem hic ex ipsius libro petitam apposui.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill72.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill72.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.186\">Tangens <span class=\"math\">BC</span> aequalis est peripheriae circuli <span class=\"math\">BD</span>, unde et tangens <span class=\"math\">IL</span> aequalis peripheriae circuli <span class=\"math\">OI</span>. atque hac ratione (ut nosti) ostendit circulum <span class=\"math\">DB</span>, aequalem triangulo rectangulo <span class=\"math\">ABC</span>.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.425\">Si huic demonstrationi acquiescis vide num et huic credendum sit quam jam subjungam.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.145\">Esto semicirculus <span class=\"math\">ABC</span> et super eadem basi <span class=\"math\">AC</span>. triangulum isoscheles <span class=\"math\">ADC</span> habens crura duo <span class=\"math\">AD</span>, <span class=\"math\">DC</span>, simul aequalia peripheriae <span class=\"math\">ABC</span>. Porro sit eodem centro descriptus minor circulus <span class=\"math\">HFI</span>, et base <span class=\"math\">HI</span> triangulum <span class=\"math\">HGI</span> priori\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill73.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill73.gif\"/></div>\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill74.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill74.gif\"/></div>\nsimile. manifestum igitur, crura <span class=\"math\">HG</span>, et <span class=\"math\">GI</span> aequalia fore peripheriae <span class=\"math\">HFI</span>; idemque contingere, ubicunque etiam descriptus fuerit semicirculus.</p>\n</div>\n"
+}

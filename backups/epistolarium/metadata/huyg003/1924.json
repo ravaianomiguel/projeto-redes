@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "leibnitz"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-02-19 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1924"
+            },
+            {
+                "score": "83%",
+                "title": "1673-04-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1930"
+            },
+            {
+                "score": "81%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "81%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "81%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "81%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "81%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "81%",
+                "title": "1656-06-01 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0297"
+            },
+            {
+                "score": "81%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "81%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-02-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1924",
+        "language": "French"
+    },
+    "pid": "huyg003/1924",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A londres le 9 Fevrier 1673.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.396\">Je m'estois propos\u00e9 de vous escrire amplement par cette voye de Monsieur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span>; mais il precipite tellement son voyage d'icy a Paris, qu'il m'a est\u00e9 impossible dans l'estat o\u00f9 ie suis, estant quasi accabl\u00e9 d'affaires \u00e0 present, d'executer mon intention. Je ne scauray vous dire autre chose, sinon que i'ay receu vos deux lettres, du 14 janvier et de l' 11 Fevrier, et que ie tascheray de vous y satisfaire au possible par vne autre occasion.\nOn fera icy toute justice \u00e0 Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, dont on conoit la doctrine et la vertu, et i'auray soin particulierement de faire scauoir \u00e0 Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> la belle maniere dont vous usez envers luy. Vous verrez dans l'annexe sa methode de tirer des tangents \u00e0 toutes sortes de Curves\nGeometriques sans calcul; dont il nous envoiera, i'espere, la demonstration par sa prochaine a</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant Seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.254\">Monsieur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> a gagn\u00e9 beaucoup d'estime icy, comme il le merite assurement.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulechem</span> dans la Bibliotheque du Roy \u00e0 Paris.</p>\n</div>\n"
+}

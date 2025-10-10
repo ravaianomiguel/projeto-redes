@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "89%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "89%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "88%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "87%",
+                "title": "1662-01 (Fermat, Pierre de - Cureau de la Chambre, Marin)",
+                "id": "huyg003/0992"
+            },
+            {
+                "score": "87%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "87%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "87%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "87%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "curvam",
+            "jungantur",
+            "rectis",
+            "rectae",
+            "aequales",
+            "partes"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0446",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Heuraet, Hendrik van (1633-1660)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "?",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0447",
+        "extra": {},
+        "date": "1657-12",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0447",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill60.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill60.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.227\">Ducatur intra curvam quomodocunque recta <span class=\"math\">AB</span>, et ex <span class=\"math\">A</span> et <span class=\"math\">B</span> cadant perpendiculares in axem <span class=\"math\">AC</span>, <span class=\"math\">BD</span>.\nDividatur deinde <span class=\"math\">CD</span> in quatuor equalia punctis <span class=\"math\">F</span>, <span class=\"math\">E</span>, <span class=\"math\">G</span>, et agantur rectae <span class=\"math\">FI</span>, <span class=\"math\">EH</span>, <span class=\"math\">GK</span>, parallelae <span class=\"math\">AC</span>. et jungantur <span class=\"math\">AH</span>, <span class=\"math\">HB</span>.\nInvestigetur jam ratio quam habet <span class=\"math\">HL</span> ad utramque simul <span class=\"math\">IM</span>, <span class=\"math\">KN</span>, quam reperio ut 2 ad 1.\nAtque inde segmentum <span class=\"math\">AIHKBA</span> ad inscriptum triangulum <span class=\"math\">AHB</span>, ut 4 ad 3.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.215\">Inveni porro curvam hanc ex contrarijs flexibus constare duobus, punctumque hos definiens reperiri, sumt\u00e2 <span class=\"math\">OQ \u221e \u2153 OP</span>, ductaque <span class=\"math\">RS</span> ad <span class=\"math\">OP</span> perpendiculari.\nQuod si jam ex <span class=\"math\">R</span> et <span class=\"math\">S</span> duae aequales rectae intra curvam subtendantur, ut <span class=\"math\">RT</span>, <span class=\"math\">SV</span>, eaeque in partes quotlibet aequales dividantur rectis quae aequedistent ipsi <span class=\"math\">TV</span>, et jungantur puncta curvae in quae dictae lineae incidunt.\nErunt segmenta ita abscissa in continua ratione numerorum imparium ab unitate 1, 3, 5, 7, 9, 11 &c.\nHinc invenio centrum gravitatis duorum segmentorum rectis <span class=\"math\">SV</span>, <span class=\"math\">RT</span> abscissorum cadere in <span class=\"math\">Y</span>, ita ut divis\u00e2 line\u00e1 <span class=\"math\">QX</span> in 15 partes, statuatur <span class=\"math\">QY</span> octonis ipsarum aequalis.</p>\n</div>\n"
+}

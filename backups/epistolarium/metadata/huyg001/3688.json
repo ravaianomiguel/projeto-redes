@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-13 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/3688"
+            },
+            {
+                "score": "70%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "68%",
+                "title": "1641-08-26 (Nassau-Siegen, Christina van - Huygens, Constantijn)",
+                "id": "huyg001/2836"
+            },
+            {
+                "score": "68%",
+                "title": "1644-03-19 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/3485"
+            },
+            {
+                "score": "67%",
+                "title": "1635-06-17 (Huygens, Constantijn - Solms-Braunfels, Louise Christina van)",
+                "id": "huyg001/1149"
+            },
+            {
+                "score": "64%",
+                "title": "1658-08-27 (Goethals, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/5589"
+            },
+            {
+                "score": "64%",
+                "title": "1645-10-11 (Tancken, Martinus - Huygens, Constantijn)",
+                "id": "huyg001/4151"
+            },
+            {
+                "score": "63%",
+                "title": "1639-07-10 (Spiring Silvercrona, Petter - Huygens, Constantijn)",
+                "id": "huyg001/2162"
+            },
+            {
+                "score": "63%",
+                "title": "1637-07-22 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/1583"
+            },
+            {
+                "score": "62%",
+                "title": "1663-01-17 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6013"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "brief"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3688",
+        "extra": {},
+        "date": "1644-08-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3688",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.218\">Hierbij gaat een brief van den jongen <span class=\"upername\">Gentius</span>.\nAls gij terugschrijft, zal de heer <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Wicquefort</span> uw brief naar Constantinopel zenden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae, Id. Aug. MI\u0186CXLIV.</p>\n</div>\n</div>\n"
+}

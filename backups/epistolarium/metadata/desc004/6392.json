@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-10 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6392"
+            },
+            {
+                "score": "86%",
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1038"
+            },
+            {
+                "score": "85%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "84%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "84%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "84%",
+                "title": "1644-01-15 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6424"
+            },
+            {
+                "score": "84%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "84%",
+                "title": "1639-12-17 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3222"
+            },
+            {
+                "score": "84%",
+                "title": "1638-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2130"
+            },
+            {
+                "score": "84%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "assur\u00e9ment"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "desc004/6392",
+        "extra": {
+            "alt_id": [
+                "AM6-017-392",
+                "AT[315]",
+                "EJB437"
+            ]
+        },
+        "date": "1643-07-10",
+        "language": "French"
+    },
+    "pid": "desc004/6392",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.473\">La consultation que vous m'avez fait la faveur de\nm'envoyer, ne pouvait arriver plus \u00e0 propos qu'elle a fait,\net je ne l'avais point attendue plus t\u00f4t. Elle m'a enti\u00e8rement\nmis hors de peine, et m'a fait croire assur\u00e9ment ce dont\nje m'\u00e9tais d\u00e9j\u00e0 dout\u00e9, bien que contre l'opinion commune,\n\u00e0 savoir que je n'ai pas tant sujet de me plaindre, que de\n<span class=\"pageBreak\"/>\nremercier M.<span class=\"sup\">rs</span> d'Utrecht, de ce qu'ils me veulent faire justice\nde mon adversaire. C'est pourquoi, ayant d\u00e9j\u00e0 auparavant\ndress\u00e9 la lettre que vous verrez ici en Flamand, j'ai pens\u00e9\nqu'elle pourrait tenir la place de la requ\u00eate que vous me\nconseilliez, et qui ne pourrait \u00eatre pr\u00e9par\u00e9e \u00e0 temps; aussi\nque je ne sais point de quel avocat je me pourrais servir,\net je d\u00e9sire surtout \u00e9viter le proc\u00e8s. Je vois tant de personnes qui d\u00e9sapprouvent la proc\u00e9dure de ces M.<span class=\"sup\">rs</span>, que je\nne me puis persuader qu'ils continuent \u00e0 en faire de semblables. Toutefois, \u00e0 cause qu'on peut seulement juger de\nce que doivent, et non pas de ce que peuvent faire les\nhommes, je ne me puis assurer de rien, except\u00e9 du soin et\nde la diligence que vous employez \u00e0 m'obliger, de laquelle\nj'ai des preuves si fra\u00eeches et si certaines que je n'en puis\ndouter. Aussi suis-je tr\u00e8s assur\u00e9ment et tr\u00e8s passionn\u00e9ment,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble\n<br/>et tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.513\">D'Amsterdam, le 10 Juillet 1643.</p>\n</div>\n</div>\n"
+}

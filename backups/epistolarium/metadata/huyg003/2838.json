@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "voile",
+            "afb",
+            "globules",
+            "demontrer",
+            "supposant",
+            "dcf",
+            "kcfel",
+            "vent",
+            "courbure",
+            "partie",
+            "heurtent",
+            "entr",
+            "cha\u00eene",
+            "ressouvenir",
+            "perpendiculaire",
+            "gregori",
+            "continu\u00eb",
+            "suitte",
+            "falloit",
+            "retrancher"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-11-25 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2838"
+            },
+            {
+                "score": "86%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "85%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "85%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "84%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "84%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "83%",
+                "title": "1693-11-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2833"
+            },
+            {
+                "score": "83%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "83%",
+                "title": "1693-07-02 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2807"
+            },
+            {
+                "score": "83%",
+                "title": "1695-03-14 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2892"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-11-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Oucques (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2838",
+        "language": "French"
+    },
+    "pid": "huyg003/2838",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Ouques ce 25 9bre 1693.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.499\">Comme. il y a assez longtemps Monsieur que j'ai confer\u00e9 avec Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> sur la courbure de la voile et que je l'ai fait assez legerement et sans aprofondir\ncette matiere autant qu'elle le merite, je craignois de ne pouvoir m'en ressouvenir, et c'est ce qui m'avoit empesch\u00e9 jusqu'a present de vous faire reponce sur cet article. Cependant des que j'ay receu v\u00f4tre derniere, je me suis appliqu\u00e9 avec soin \u00e0 rechercher ce qu'il m'avoit communiqu\u00e9 et je trouve que c'est \u00e0 peu pr\u00e8s ce qui suit.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.348\">Jl pretend que la voile AFB attach\u00e9e par ses extremit\u00e9s A et B, et enfl\u00e9e par le vent en sorte que la ligne AD perpendiculaire \u00e0 la direction CA du vent touche\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill190.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill190.gif\"/></div>\nla voile en A, se courbe de la mesme maniere que ferait une cha\u00eene egale par son propre poids en concevant alors que la tangente AD fust horizontale. C'est \u00e0 dire pour oster tout equivoque que si l'on con\u00e7oit que la voile AFB soit divis\u00e9e en un nombre infini de petits parallelogrammes <span class=\"i\">g</span>F, F<span class=\"i\">e</span> \u00e9gaux, inflexibles et sans pesanteur, ils forment la mesme courbure etant etendus par le vent qu'ils feroient par leur propre poids en faisant partie de la cha\u00eene AFB. Voici les suppositions dont il se sert pour demontrer ce theor\u00e8me.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.446\">1<span class=\"sup\">o</span> Que les petites parties qui composent le vent peuvent estre consider\u00e9es comme de petites globules. 2<span class=\"sup\">o</span> Que ces petits globules apr\u00e8s avoir heurt\u00e9 contre la voile s'ecartent librement et sans trouver d'obstacle; d'ou il suit que chaque globule comme I heurte la voile en F selon la perpendiculaire FM \u00e0 la tangente FL qui passe par le point de rencontre F avec une force diminu\u00e9e qui est \u00e0 sa force totale comme le sinus LI de l'angle d'incidence IFL est au sinus total FL. 3<span class=\"sup\">o</span> Que si l'on prend sur la courbe AFB, les parties <span class=\"i\">g</span>F, F<span class=\"i\">e</span> egales entr'elles, le nombre des petits globules qui heurtent en mesme temps c'est \u00e0 dire de compagnie contre la partie <span class=\"i\">e</span>F n'est pas egal \u00e0 celui des globules qui heurtent aussi en mesme temps ou de compagnie contre la partie F<span class=\"i\">g</span>, mais que ces nombres sont entr'eux comme <span class=\"i\">h</span>I est \u00e0 I<span class=\"i\">k</span>; les lignes <span class=\"i\">eh</span>, FI, <span class=\"i\">gk</span> sont paralleles \u00e0 la direction CA du vent. 4<span class=\"sup\">o</span> Que si l'on attache la voile en F supposant que la partie FB soit retranch\u00e9e; la partie restante FA ne changera point de courbure. Ces suppositions etant ainsi faites il me paro\u00eet que tout le reste se tire par des consequences legitimes. C'est donc \u00e0 vous Monsieur de faire voir que quelqu'une de ces hypotheses est fausse puisque vous pouvez demontrer que la conclusion ou elles conduisent n'est pas vraye. Vous me ferez plaisir de me faire part de ce que vous en pensez.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.532\">V\u00f4tre remarque sur le livre de la manoeuvre des vaisseaux est tres exacte et ne souffre point de replique, je m'etonne aussi bien que vous que personne ne l'ait encore remarqu\u00e9. Je n'ai point encore l\u00fb ce livre, quoi qu'il soit fort petit et que l'autheur soit beaucoup de mes amis, j'avois toujours remis \u00e0 le lire lorsque j'aurois achev\u00e9 certaines speculations qui m'occupoient, ce n'est pas que je\nn'eusse fort bien p\u00fb passer cet endroit car il est facile de se tromper lorsque la geometrie se trouve jointe \u00e0 la phisique, et c'est neanmoins en cela que je fais consister sa plus grande utilit\u00e9.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.508\">Je vous suis fort oblig\u00e9 de ce que vous avez bien voulu me faire part de la maniere dont vous d\u00e9crivez les courbes de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> qui est sans comparaison meilleure que la sienne. Je n'ai pas eu de peine \u00e0 comprendre la raison de la longueur des diametres que vous prescrivez pour les rouleaux car elle saute d'abort aux yeux. J'ai aussi trouv\u00e9 plusieurs manieres de determiner le point C dont voici\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill191.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill191.gif\"/></div>\nla plus simple et ou il n'est pas besoin de calcul. Je remarque que les tangentes CD de la partie AC et C<span class=\"i\">d</span> de la partie CQ, qui font entr'elles l'angle DC<span class=\"i\">d</span> infiniment petit ont pour difference la petite droite E<span class=\"i\">d</span> en menant DE perpendiculaire sur CD, et que si l'on mene CL perpendiculaire sur AD les triangles D<span class=\"i\">de</span>, CDL seront semblables. Or par la propriet\u00e9 de la courbe A<span class=\"i\">d</span>:<span class=\"i\">d</span>C\u2237AD:DC\u2237 \u2237A<span class=\"i\">d</span>-AD ou D<span class=\"i\">d</span>:C<span class=\"i\">d</span>-CD ou E<span class=\"i\">d</span>\u2237DC:DL; d'ou l'on voit que sous le point C les lignes AD, DC, DL sont en proportion continu\u00eb, et par consequent qu'il ne se rencontre que dans les lignes ou AD surpasse DC.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.481\">Je suis parfaitement d'accord avec vous Monsieur sur ce que vous me mandez touchant la necessit\u00e9 d'une seconde suitte pour les quadratures outre celle de Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span> ou la mienne qui est \u00e9quivalente, car lorsque je vous ai mand\u00e9 pouvoir demontrer qu'il en falloit une ma raison \u00e9toit qu'en supposant <span class=\"i\">x</span>=0 on trouvoit une quantit\u00e9 constante bien que l'on s\u00e7ust d'ailleurs que l'efpace fust alors nulle, d'ou je concluois qu'il falloit retrancher cette quantit\u00e9 de la quadrature trouv\u00e9e, et il est si vrai, que \u00e7'a toujours est\u00e9 la ma pens\u00e9e que je n'ai form\u00e9 ma 3<span class=\"sup\">e</span> suitte qu'en supposant dans la 2<span class=\"sup\">e</span> <span class=\"i\">x</span>=0.\nEt ainsi tout ce que j'ai prettendu \u00e9toit que la suitte de Mr. <span class=\"rpername\" title=\"Gregory, David (1661-1708)\">Gregori</span> ne donne pas au juste l'espace compris par l'abscisse <span class=\"i\">x</span> et l'appliqu\u00e9e <span class=\"i\">y</span>, et qu'il en falloit toujours retrancher une certaine quantit\u00e9 que l'on peut trouver en supposant <span class=\"i\">x</span>=0, ou dans la quadrature trouv\u00e9e, ou dans une autre suitte que l'on formera dont il faudra prendre aussi la somme ce qui revient au mesme. Au reste toutes ces suittes ne sont point necessaires lorsque <span class=\"i\">c</span> est un nombre entier, car je puis toujours prouver alors les quadratures sans en avoir besoin. Je crois que pour repondre \u00e0 tout ce que vous souhaitez de\nmoi je n'ai qu'a vous envoyer la 3<span class=\"sup\">e</span> maniere dont je quarre la feuille de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, qui est celle-ci.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.314\">Soit AF=<span class=\"i\">u</span>, FC=<span class=\"i\">z</span>, AD=<span class=\"i\">b</span>; l'\u00e9quation <span class=\"i\">x</span><span class=\"sup\">3</span>+<span class=\"i\">y</span><span class=\"sup\">3</span>=<span class=\"i\">axy</span> (dans laquelle\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill192.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill192.gif\"/></div>\n<span class=\"i\">x</span>, <span class=\"i\">y</span> et <span class=\"i\">a</span> marquent AB, BC et <span class=\"i\">b</span> \u221a2) je change en cette autre <span class=\"figure\"><img alt=\"[huyg003oeuv10fi273.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi273.gif\"/></span> et si l'on change les signes ou <span class=\"i\">u</span> a une dimension impaire, on trouve <span class=\"figure\"><img alt=\"[huyg003oeuv10fi274.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi274.gif\"/></span>, d'o\u00f9 l'on connoist que la courbe DCA se continu\u00eb vers C, K en sorte que, si l'on prend <span class=\"i\">u</span>=\u2153 <span class=\"i\">b</span>=AE l'appliqu\u00e9e <span class=\"i\">z</span> qui est en ce cas EL devient infinie, c'est-\u00e0-dire asymptote. Or l'element de l'espace DCF, savoir <span class=\"figure\"><img alt=\"[huyg003oeuv10fi275.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi275.gif\"/></span> et celui de l'espace KCFEL infiniment etendu du c\u00f4t\u00e9 de KL=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi276.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi276.gif\"/></span>, dont les sommes \u2159(<span class=\"i\">b</span>-<span class=\"i\">u</span>)<span class=\"figure\"><img alt=\"[huyg003oeuv10fi277.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi277.gif\"/></span> et \u2159(<span class=\"i\">b</span>+<span class=\"i\">u</span>)<span class=\"figure\"><img alt=\"[huyg003oeuv10fi277.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi277.gif\"/></span> fournissent les valeurs des espaces DCF et KCFEL. Si l'on fait <span class=\"i\">u</span>=0, on trouve que ces espaces qui sont alors DCAD et KCAFEL sont \u00e9gaux chacun \u00e0 \u2159 <span class=\"i\">bb</span>. Je vous prie de vous ressouvenir de m'envoyer l'inverse des tangentes de <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Neuton</span>, et de me croire toujours avec verit\u00e9, Monsieur v\u00f4tre treshumble et tres obeissant serviteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p9\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p10\" r=\"1.545\">Je n'ai receu v\u00f4tre lettre que depuis trois jours dont la raison est mon eloignement de Paris.</p>\n</div>\n"
+}

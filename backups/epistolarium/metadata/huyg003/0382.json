@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-04-12 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0382"
+            },
+            {
+                "score": "83%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "83%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "82%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "81%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "81%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            },
+            {
+                "score": "80%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "80%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "80%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "80%",
+                "title": "1693-08-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2813"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sphere",
+            "diuiseur",
+            "ferois",
+            "quarr\u00e9quarr\u00e9es",
+            "equations",
+            "cubiques",
+            "diametre",
+            "schooten",
+            "methode",
+            "hyperbole",
+            "donn\u00e8",
+            "calcul",
+            "lunette",
+            "demander",
+            "effect",
+            "supplie",
+            "tenir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0383",
+            "huyg003/0384"
+        ],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0382",
+        "extra": {},
+        "date": "1657-04-12",
+        "language": "French"
+    },
+    "pid": "huyg003/0382",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A paris ce 12 Avril 1657.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.599\">Pour respondre a vos ciuilitez et aux obligations que je vous ay je deurois vous faire de grands discours, mais cela estant contraire a la franchise Geometrique, je vous supplie de vous contenter du ressentiment que j'en ay. Je ne doute plus a present de la Methode de Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schooten</span> puisque les Equations quarr\u00e9quarr\u00e9es se reduisent a des Cubiques par le diuiseur <span class=\"i\">z</span> + ou - <span class=\"i\">p.</span> comme jl m'a escrit par sa derniere, car les 3 figures de sa methode m'ayant donn\u00e8 ces trois Equations quarr\u00e9quarr\u00e9es\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill08.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill08.gif\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.551\">Je n'ay pas fait le calcul dans les autres cas estant asseur\u00e8 par la nature de ces Equations que cette diuision sera toujours possible car elles sont veritablement Cubiques, ayant vne de leur 4. racines conn\u00fce. Les diuisions que vous auez fait par la Cubique de Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schooten</span> vous auront donn\u00e8 le mesme diuiseur <span class=\"i\">z</span> + ou - <span class=\"i\">p.</span> ce qui me confirme d'auantage dans mon opinion. Vostre jnuention d'horloge est trouue\u00e9 tres belle par tous ceux a qui j'en ay parl\u00e8, Elle le sera encor plus si vous la rendez jnalterable tant par les poids que par le ressort; auec elle si on auoit la vraye Equation du temps, jl n'y auroit plus rien a demander pour les Longitudes.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.395\">Pour ce qui est de la methode dont je con\u00e7oy que l'on pourroit faire vne Lunette pareille a la vostre, assauoir dont les deux verres soient conuexes. Je ferois vn verre\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill09.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill09.gif\"/></div>\nspherique <span class=\"i\">a b c</span> dont le diametre seroit de 23. pieds, pour auoir son point d'jnversion <span class=\"i\">d.</span> (car vne sphere fera sensiblement le mesme effect, que l'hyperbole de Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span> qui seroit la plus petite de toutes celles qui toucheroient exterieurement cette sphere, c'est a dire comme vous scauez, l'hyperbole dont le cost\u00e9 droit est egal au diametre de cette sphere). puis tirant l'axe <span class=\"i\">f b d.</span> je ferois du point donn\u00e9 <span class=\"i\">d</span>, les trois points <span class=\"i\">h</span>, I, K, en sorte qu'ils seroient harmoniquement proportionaux, et que la distance IK seroit donn\u00e9e comme de 3 poulces. ce qui est facile. puis du diametre <span class=\"i\">h</span> K ainsi trouu\u00e8 de position je ferois la sphere <span class=\"i\">m k n</span>, qui a la propriete de rompre en I, les Rayons <span class=\"i\">amd</span>, <span class=\"i\">c n d</span> &c. Et ainsi ma lunette seroit acheuee.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.471\">Pour en scauoir l'effect, jl faut trouuer l'angle <span class=\"i\">m</span> I <span class=\"i\">n.</span> Je n'en ay pas encor fait le calcul, estant press\u00e9 de m'en aller aux champs. Je le remets a mon retour, pour vostre construction si elle est meilleure que cellecy je prendray la libert\u00e8 de vous la demander, pourueu que vous n'ayez pas resolu de la tenir secrette. J'escris de l'autre part ce que j'ay p\u00fb tirer sur le champ de Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Defrenicle</span> touchant les propositions numeriques de Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Defermat</span>. Je vous supplie d'en faire part a Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span> et de me tenir pour</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylon</span>.</p>\n</div>\n</div>\n"
+}

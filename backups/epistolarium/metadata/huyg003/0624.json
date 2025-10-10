@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-06-07 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0624"
+            },
+            {
+                "score": "87%",
+                "title": "1659-06-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0622"
+            },
+            {
+                "score": "85%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "84%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "84%",
+                "title": "1617-12-20 (Elmenhorst, Gerhardus - Groot, Hugo de)",
+                "id": "groo001/0552A"
+            },
+            {
+                "score": "84%",
+                "title": "1657-01-28 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0369"
+            },
+            {
+                "score": "84%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "83%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "83%",
+                "title": "1641-10-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5441"
+            },
+            {
+                "score": "83%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rect\u00e8",
+            "maximas",
+            "mittere",
+            "exemplar",
+            "nomine"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0624",
+        "extra": {},
+        "date": "1659-06-07",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0624",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.204\">Nobilissimo, Clarissimoque Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>, <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.335\">Librum <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascalij</span>, tu\u00e2 oper\u00e2 mihi transmissum, rect\u00e8 accepi, eoque nomine maximas tibi gratias habeo. Quantum autem per otium licebit lubens eum evolvam, partim ut Domini <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span> desiderio satisfiat, qui meam super illum sententiam (ut scribis) rescire efflagitat, partim ut et meae curiositati locus sit, utpote quem tractatum ante \u00e0 te mihi commendatum novi, atque etiamnum subtilissimum \u00e0 te depraedicari rect\u00e8 conjicio. Caeterum cum novam <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> Geometriae editionem nondum sis nactus, nec eandem ex tuis intelligam adhuc prostare, mittere visum fuit exemplar, quod h\u00ecc penes me vidisti, qu\u00f2 eo uti possis, donec <span class=\"upername\">Elsevirio</span> Amstelodami indicavero, ut et tibi exemplar mittere non gravetur. Si Autori librorum missorum rescribere digneris, rogo meo nomine eum qu\u00e0m plurimum salutes et pro exemplari donato maximas ei grates rependas. Domino <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavi</span> autem, Deo dante, responsurus sum, quamprimum illud perlustravero. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Lugd. Bat. 7 Junij, 1659.</p>\n</div>\n</div>\n"
+}

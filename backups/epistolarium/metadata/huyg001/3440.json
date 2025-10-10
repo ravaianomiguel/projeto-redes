@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-01-03 (Huygens, Maurits - Huygens, Constantijn)",
+                "id": "huyg001/3440"
+            },
+            {
+                "score": "39%",
+                "title": "1631-05-04 (Pompei, Lelio - Huygens, Constantijn)",
+                "id": "huyg001/0602"
+            },
+            {
+                "score": "38%",
+                "title": "1646-07-05 (Dinglen, F. - Huygens, Constantijn)",
+                "id": "huyg001/4392"
+            },
+            {
+                "score": "38%",
+                "title": "1635-03-27 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/1101"
+            },
+            {
+                "score": "36%",
+                "title": "1636-11-10 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg001/1503"
+            },
+            {
+                "score": "36%",
+                "title": "1635-04-07 (Hautemont de Larguier - Huygens, Constantijn)",
+                "id": "huyg001/1103"
+            },
+            {
+                "score": "35%",
+                "title": "1646-01-01 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/4236"
+            },
+            {
+                "score": "35%",
+                "title": "1646-03-02 (Starckenborg, Epko Tjarda van - Huygens, Constantijn)",
+                "id": "huyg001/4278"
+            },
+            {
+                "score": "35%",
+                "title": "1644 (Huygens, Constantijn - Puteanus, Justus Caecilius)",
+                "id": "huyg001/3678"
+            },
+            {
+                "score": "34%",
+                "title": "1643-03-21 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/3232"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Maurits (1635-)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3440",
+        "extra": {},
+        "date": "1644-01-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3440",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.111\">Volgens uw bevel schrijf ik u en groet u.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(3 Jan. 1644).</p>\n</div>\n</div>\n"
+}

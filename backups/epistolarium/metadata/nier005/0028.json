@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Nierop, Dirck Rembrantsz van - Steenhuysen Boelens, Bartholt Dirksz van)",
+                "id": "nier005/0028"
+            },
+            {
+                "score": "66%",
+                "title": "1668-02-20 (Nierop, Dirck Rembrantsz van - Steenhuysen Boelens, Bartholt Dirksz van)",
+                "id": "nier005/0036"
+            },
+            {
+                "score": "60%",
+                "title": "1665-03-06 (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0035"
+            },
+            {
+                "score": "56%",
+                "title": "1659-05-10 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0612a"
+            },
+            {
+                "score": "56%",
+                "title": "1669-04-05 (Nierop, Dirck Rembrantsz van - Huygens, Christiaan)",
+                "id": "huyg003/1724"
+            },
+            {
+                "score": "55%",
+                "title": "1665-02-19 (Veen, Jacob van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0034"
+            },
+            {
+                "score": "54%",
+                "title": "? (Nierop, Dirck Rembrantsz van - Wandel, Bagge)",
+                "id": "nier005/0031"
+            },
+            {
+                "score": "53%",
+                "title": "? (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0057"
+            },
+            {
+                "score": "52%",
+                "title": "1660-11-08 (Jan Hendriken - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0018"
+            },
+            {
+                "score": "52%",
+                "title": "1659-01-20 (Weert, Jan Christiaansen van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0007"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "graaden",
+            "zonnewyser",
+            "tropicus",
+            "top",
+            "parabolise",
+            "kegel",
+            "canser",
+            "zonshoogte",
+            "geweste",
+            "minuten",
+            "agter",
+            "zuyd",
+            "hellen",
+            "pool",
+            "zon",
+            "gevonden"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "recipient": "Steenhuysen Boelens, Bartholt Dirksz van (fl. 1659-1668)",
+        "senderLoc": "[Nieuwe Niedorp (nl)]",
+        "recipientLoc": "?",
+        "pid": "nier005/0028",
+        "extra": {
+            "alt_id": "ML25"
+        },
+        "date": "?",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0028",
+    "text": "\n<div class=\"letter\">\n\n\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.243\">Een Vraage voorgesteld, van <span class=\"rpername\" title=\"Steenhuysen Boelens, Bartholt Dirksz van (fl. 1659-1668)\">Bartholt van Steenhuysen Boelensz</span>, aan my <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirk Rembrantsz</span> en beantwoorde als hier;</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.308\">Op de Poolshoogte van 52 Graaden 40 Minuten is gesteld een platte Zonnewyser, waar van de Parallel van den Tropicus <span class=\"symbol\">\u264b</span>, als mede den Almucantharat of de Zonshoogte van 40 Graaden zyn Parabolise linien.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.221\">Vrage na de stant van deze Zonnewyser? Antwoord,</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.193\">Deze Zonnewyser moet agter over hellen 50 Graaden, en men moet een geweste vinden daar den Tropicus canser 40 Graaden hoog boven den Horizont is, welk gevonden wort door een klootsche Driehoek met drie bekende zyden,</p> \n<p lang=\"nl\" n=\"p5\" r=\"1.410\">als de Zon van Top ------------ 50\u00b0 - 0'</p> \n<p lang=\"nl\" n=\"p6\" r=\"1.328\">de Pool van de Zon ------------ 66 - 32</p> \n<p lang=\"nl\" n=\"p7\" r=\"1.486\">en de Pool van Top ------------ 37 - 20</p> \n<p lang=\"nl\" n=\"p8\" r=\"1.179\">waar door gevonden wort den Top-hoek of 't geweste buyten 't Zuyd. 75 - 56.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.237\">Alzoo dat deze Zonnewyser van het Zuyd moet afwyken, na 't Oost of West 75 Graaden 56 Minuten ende moet agter over hellen 50 Graaden 0 Minuten.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.283\">Laat in de Figuur  een Hemelsche Globen beteykenen daar in dat BQC beteykent de Kegel van de Zonshoogte van 40 Graaden, en AQD de Kegel van de Tropicus Canser. Het volgt dat deze Zonnewyzer moet agter overhellen van Q tot B of C, en staan tegen 't gewest FG, om een Parabolise linie te maaken.</p>\n</div>\n"
+}

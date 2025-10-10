@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "log",
+            "transverso",
+            "vertice",
+            "effect",
+            "trouver\u00e9s",
+            "equations",
+            "pendante",
+            "medit\u00e9",
+            "sub",
+            "conjectures",
+            "quadrature",
+            "aur\u00e9s",
+            "unit\u00e9",
+            "esse",
+            "equation",
+            "avancer",
+            "precedente",
+            "newton",
+            "article",
+            "physique"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-11 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2632"
+            },
+            {
+                "score": "79%",
+                "title": "1694-07-09 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2866"
+            },
+            {
+                "score": "78%",
+                "title": "1691-04-20 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2676"
+            },
+            {
+                "score": "78%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "78%",
+                "title": "1690-12-05 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2639"
+            },
+            {
+                "score": "78%",
+                "title": "1693-12-11 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2841"
+            },
+            {
+                "score": "77%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "77%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "77%",
+                "title": "1692-01-08 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2727"
+            },
+            {
+                "score": "76%",
+                "title": "1691-02-06 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2659"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Hannover (de)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2632",
+        "language": "French"
+    },
+    "pid": "huyg003/2632",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.595\">Vous aures receu la lettre que je me suis donn\u00e9 l'honneur de vous \u00e9crire, et ou je reponds touchant les lignes que vous me propos\u00e9s \u00e0 chercher par ma methode; et touchant la Ligne de la corde pendante. Je n'ay pas encore mis au net une lettre plus longue, ou je mets mes pens\u00e9es sur le mouuement des planetes. Cependant vous l'aur\u00e9s aussitost que je pourray m'y attacher assez pour cet effect, et j'en espere alors vostre jugement. Cependant je crois que par ce peu que j'auois dit de la chaine pendante, vous juger\u00e9s si je me suis rencontr\u00e9 avec vous sans qu'il faille d'autre chiffre, et j'en espere des nouuelles quand vostre commodit\u00e9 le permettra.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.453\">Il m'est venu dans l'esprit cependant, que l'equation que j'auois donn\u00e9e pour vostre courbe, pourroit embarasser, n'estant pas ais\u00e9 de juger, si elle peut satisfaire \u00e0 vostre demande, puisqu'on n'a pas encor donn\u00e9 moyen de trouuer les tangentes par des equations o\u00f9 l'exposant est inconnu. Et quoyque je n'aye pas encor communiqu\u00e9 \u00e0 d'autres la methode dont je me sers pour cet effect, je ne laisse pas de vous en envoyer icy un echantillon par le quel vous la connoistr\u00e9s ass\u00e9s.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.380\">Soit donc <span class=\"i\">x</span> l'abscisse et <span class=\"i\">y</span> l'ordonn\u00e9e de la courbe, et l'equation, comme je vous ay dit, <span class=\"i\">x</span><span class=\"sup\">3</span><span class=\"i\">y</span>/<span class=\"i\">h</span> = <span class=\"i\">b</span>2<span class=\"i\">xy</span>/.. Je designeray le logarithme de <span class=\"i\">x</span> par log. <span class=\"i\">x</span>, et nous aurons 3 log. <span class=\"i\">x</span> + log. <span class=\"i\">y</span> - log. <span class=\"i\">h</span> = 2 <span class=\"i\">x y</span>, supposant que le log. de l'unit\u00e9 soit o, et le log. <span class=\"i\">b</span> = 1. Donc par la quadrature de l'hyperbole nous aurons 3 \u222b <span class=\"i\">dx/x</span> + \u222b <span class=\"i\">dy/y</span> - log. <span class=\"i\">h</span>=2<span class=\"i\">xy</span>, dont l'equation differentielle sera 3<span class=\"i\">dx/x</span> + <span class=\"i\">dy/y</span> = 2<span class=\"i\">xdy</span> + 2<span class=\"i\">ydx</span>, ou bien 3<span class=\"i\">ydx</span> + <span class=\"i\">xdy</span> = 2<span class=\"i\">xx ydy</span> + 2<span class=\"i\">xyydx</span>, et par consequent <span class=\"i\">dx</span> sera \u00e0 <span class=\"i\">dy</span>, ou bien DB \u00e0 <span class=\"i\">y</span> (selon la figure de la lettre precedente) comme 2<span class=\"i\">xxy</span> - <span class=\"i\">x</span> est \u00e0 3<span class=\"i\">y</span> - 2<span class=\"i\">xyy</span>, c'est a dire DB sera 2<span class=\"i\">xxy - xaa</span>/3<span class=\"i\">aa</span> - 2<span class=\"i\">xy</span> comme vous le demandi\u00e9s, <span class=\"i\">a</span> estant l'unit\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.360\">Je croy, Monsieur, que vous trouver\u00e9s ce calcul nouveau, et de consequence. L'analyse Transcendente seroit port\u00e9e \u00e0 sa perfection si on la pouuoit tousjours reduire \u00e0 de telles equations. Les equations differentielles sont un acheminement pour cet effect. J'ay beaucoup medit\u00e9 sur ce qu'il y a \u00e0 faire la dessus, et si j'auois le loisir necessaire, ou si quelque jeune mathematicien intelligent estoit proche de moy pour m'assister, je croy qu'on pourroit avancer cette science bien au de l\u00e0 de l'estat o\u00f9 elle se trouve. Pl\u00fbt \u00e0 Dieu, qu'on p\u00fbt avancer en physique \u00e0 proportion.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.599\">Que jug\u00e9s vous, Monsieur, de l'explication du flus et reflus de Mons. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>? et vous paroist il raisonnable, que les queues des cometes soyent une matiere effective, pouss\u00e9e hors de la comete \u00e0 des distances immenses, et qui ne laisse pas de suivre son mouuement? Je les aurois plus tost pris pour un effect optique.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.503\">Un \u00c9cossois qui estoit en Hollande, nomm\u00e9 Mr. <span class=\"upername\">Stear</span> dit dans sa physiologie d'auoir experiment\u00e9 que les corps pouss\u00e9s dans le vuide d'air ne vont pas fort loin; j'ay de la peine \u00e0 le croire. N'a-t-on rien decouuert sur les loix de la variation de l'eguille aimant\u00e9e? Je m'imagine, Monsieur, que vous aur\u00e9s medit\u00e9 la dessus, aussi bien que sur beaucoup d'autres matieres de physique, et je vous supplie de me faire quelques fois part de vos lumieres, quand m\u00eame ce ne seroient que des conjectures, puisque vos conjectures m\u00eames valent mieux que les demonstrations de bien des gens. C'est \u00e0 cet effect que je vous ay demand\u00e9 vos sentimens dans cette lettre, aussi bien que dans la precedente, sur certains points, et j'espere que vous me connoiss\u00e9s assez, pour ne vous pas defier de ma sinc\u00e9rit\u00e9.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.208\">Considerant ce que j'ay dit de la resistance du milieu dans les Actes de Leipzig,\nFevrier 1689, vous trouver\u00e9s, Monsieur, article 5. n. 3 qu'encor chez moy (les elemens des temps estant pris egaux, condition que vous et Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> av\u00e9s dissimul\u00e9e) les resistences sont comme les quarr\u00e9s des vistesses, et par le nombre 4 et 6 de cet article, il s'ensuit aussi que la somme <span class=\"i\">a</span> + \u2153 <span class=\"i\">a</span><span class=\"sup\">3</span> + \u2155 <span class=\"i\">a</span><span class=\"sup\">5</span> etc., se reduit a la quadrature de l'hyperbole. Dans l'ouurage que j'avois compos\u00e9 autres fois sur la quadrature Arithmetique, je trouue cette proposition generale: Sector comprehensus arcu sectionis Conicae a vertice incipiente et rectis ex centro ad ejus extrema ductis, aequatur rectangulo sub semilatere transverso et recta <span class=\"i\">t</span> \u00b1 \u2153 <span class=\"i\">t</span><span class=\"sup\">3</span> + \u2155 <span class=\"i\">t</span><span class=\"sup\">5</span> \u00b1 1/7 <span class=\"i\">t</span><span class=\"sup\">7</span> etc. posito <span class=\"i\">t</span> esse portionem tangentis in vertice, inter verticem et tangentem alterius extremi interceptam, et rectangulum sub dimidiis lateribus recto et transverso (id est quadratum a semiaxe transverso) esse unitatem. Est autem \u00b1 in hyperbola + in Ellipse vel circulo -.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.327\">Quelqu'un m'a dit qu'on scait en Hollande la carte de l'Asie Septentrionale, et si l'Amerique en est divis\u00e9e par la mer. Si vous en scav\u00e9s quelque chose, je vous supplie de m'en dire un mot. Voila \u00e0 quoy votre bont\u00e9 et vostre scauoir vous exposent. Mais il est tousjours bon d'estre riche au hazard d'estre importun\u00e9 par des pauvres. Je suis avec zele</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p10\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n</div>\n</div>\n"
+}

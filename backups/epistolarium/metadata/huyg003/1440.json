@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "despuis",
+            "enuoy\u00e9",
+            "feroit",
+            "amsterdam",
+            "tenir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-08-07 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1440"
+            },
+            {
+                "score": "78%",
+                "title": "1665-08-07 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1439"
+            },
+            {
+                "score": "77%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "76%",
+                "title": "1664-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1208"
+            },
+            {
+                "score": "76%",
+                "title": "1664-06-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1236"
+            },
+            {
+                "score": "76%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "75%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "75%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "75%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "75%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-08-07",
+        "extraFields": [],
+        "appendixOf": "huyg003/1439",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Petit, Pierre (1598-1677)",
+        "pid": "huyg003/1440",
+        "language": "French"
+    },
+    "pid": "huyg003/1440",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.591\">Despuis ma lettre escritte Monsieur <span class=\"upername\">Fremont</span> le banquier auec lequel Jay confer\u00e9 de l'Enuoy de mes Paquets ma conseill\u00e9 de faire ladresse a chacun en particulier et ma dit que son facteur d'Amsterdam vous feroit tenir vostre Paquet & a Monsieur <span class=\"rpername\" title=\"Vossius, Isa\u00e4c (1618-1689)\">Vossius</span> le sien sans vous donner la peyne a lun ny a lautre de vous les enuoyer. et pour celuy de Monsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Heuelius</span>\nJl ma dit quil le feroit plustost tenir par une autre voye quil auoit que par celle d'Amsterdam a cause de la guerre & que despuis huit jours Jl y auoit enuoy\u00e9 des marchandises mais quil ne sen passeroit pas quinze quil ne fit encores quelque autre voiture pour dantzic, ainsi vous voyla descharg\u00e9 de mes Commissions.\nJay oublye a vous mander que si Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span> ne vous auoit pas enuoy\u00e9 les Theses des Jesuistes contre la philosophie de Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> je vous les enuoyerois.\nMandez le Moy donc car elles sont assez Curieuses. Et si vous auez quelque chose de nouueau faites nous en part.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p2\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Huggens de Zulichom</span> A La Haye.</p>\n</div>\n"
+}

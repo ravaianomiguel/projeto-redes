@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "presenter",
+            "marque",
+            "respect"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-09-14 (Bayle, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/2320"
+            },
+            {
+                "score": "82%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "81%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "81%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "80%",
+                "title": "1679-08-15 (Huygens, Christiaan - Pellisson, Paul)",
+                "id": "huyg003/2185"
+            },
+            {
+                "score": "80%",
+                "title": "1632-05-10 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1051"
+            },
+            {
+                "score": "80%",
+                "title": "1692-02-19 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2740"
+            },
+            {
+                "score": "80%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "80%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-09-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Rotterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bayle, Pierre (1647-1706)",
+        "pid": "huyg003/2320",
+        "language": "French"
+    },
+    "pid": "huyg003/2320",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Rotterdam ce 14 de Sept. 1683.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.388\">Si ie n'avois pas un dessein bien expres de vous donner une marque du respect que i'ay pour votre excellent merite ie ne me hazarderois pas de vous\npresenter un Exemplaire de la seconde Edition de la lettre sur les Cometes, car c'est peu de chose pour un genie comme vous qu'un ouurage tel que celui l\u00e0, o\u00f9 on ne voit ni beaucoup de physique, ni aucune matiere de Geometrie et d'Astronomie. Mais comme vous etes fort universel, i'ai cru apres y avoir bien pens\u00e9 qu'il n'y a point de livre qui ne soit de votre ressort. Cela meme m'eust peu detourner de vous presenter celui cy, si i'avois en assez de vanit\u00e9 pour aspirer \u00e0 la gloire de votre approbation, mais c'est Monsieur un trop grand bien pour y pretendre, il me doit suffire que vous agreiez que ie vous donne cette marque d'hommage que tous les philosophes grands et petits vous doivent. Je suis avec beaucoup de respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant Seruiteur <span class=\"rpername\" title=\"Bayle, Pierre (1647-1706)\">Bayle</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huigens</span> A la Haye.</p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "obseruationes",
+            "factas",
+            "aliquot"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1330"
+            },
+            {
+                "score": "83%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "82%",
+                "title": "1663-01-22 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1094"
+            },
+            {
+                "score": "82%",
+                "title": "1639-01-24 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3944"
+            },
+            {
+                "score": "82%",
+                "title": "1634-09-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1951"
+            },
+            {
+                "score": "82%",
+                "title": "1696-08-28 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0173"
+            },
+            {
+                "score": "82%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            },
+            {
+                "score": "82%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            },
+            {
+                "score": "82%",
+                "title": "1629-12-06 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1456"
+            },
+            {
+                "score": "82%",
+                "title": "1635-03-01 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/1992"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1330",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1330",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.148\">Heri a Serenissimo Principe <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldo ab Hetruria</span> literas accepj, quibus significat desiderare se Obseruationes vltimi Cometae hisce in partibus factas. Cum vero quas habebam, iam ab aliquot septimanis miserim, Te rogatum venio vt si quid apud te reperiatur quo Serenissimi et Eruditissimi Principis desiderio satisfierj possit, eius me participem facias: nisj fortasse missurus es ipse vel etiam misistj. Adiunxit suis ad me literis obseruationes aliquot Florentiae Romae Bononiae et Venetijs factas, quas, si forte ad te aliunde non pervenerint, a me, cum iubebis, accipies. Vale Vir praestantissime meque ama vt soles. Dabam Leodicj 13 februarij 1665.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.561\">Tuj obseruantissimus <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatus Franciscus Slusius</span>.</p>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p4\" r=\"1.265\">Nobilissimo et Clarissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio de Zulichem</span> &ca. A la Haye.\n<br/>VI</p>\n</div>\n"
+}

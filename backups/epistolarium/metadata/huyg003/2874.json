@@ -1,0 +1,100 @@
+{
+    "keywords": {
+        "words": [
+            "bernoullius",
+            "determinandae",
+            "figuram",
+            "lineae",
+            "bernoulliana",
+            "paracentricam",
+            "linearum",
+            "veli",
+            "elasticam",
+            "assumere",
+            "clarissimus",
+            "arcus",
+            "construi",
+            "descensus",
+            "ascensus",
+            "quadraturas",
+            "supersunt",
+            "constructione",
+            "pondere",
+            "curvarum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2874"
+            },
+            {
+                "score": "77%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            },
+            {
+                "score": "77%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "77%",
+                "title": "1662-10-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1068"
+            },
+            {
+                "score": "77%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "77%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "77%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "77%",
+                "title": "1693-09 (Leibniz, Gottfried Wilhelm - Acta Eruditorum)",
+                "id": "huyg003/2824"
+            },
+            {
+                "score": "76%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "76%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "76%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-09",
+        "extraFields": [],
+        "appendixOf": "huyg003/2873",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2874",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2874",
+    "text": "\n<div class=\"letter\">\n<h4 lang=\"?\">Excerpta ex epistola C.H.Z. ad G.G.L.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.403\">Principium quo usus est <span class=\"i\">Clarissimus Matheseos Professor <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullius</span></span> verum puto, & bene adhibitum, quod radii qui curvedinem metiuntur, sint in ratione contraria virium rem elasticam flectentium. Puto tamen, non tantum superficiem externam extendi, sed & internam contrahi. Magnum admodum postulatum est, figurarum curvilinearum quadraturas tanquam datas assumere. Ego me nihil admodum egisse putarem, si problema aliquod huc tantum reduxissem, excepta tamen Circuli & Hyperbolae Quadratura. Praestat Linearum Curvarum Rectificationes tanquam semper in potestate existentes assumere, quod etiam Tibi probari video.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.186\">De reliquo <span class=\"i\">Clarissimus <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullius</span></span> videtur mihi tantum determinasse figuram, ubi tangentes extremitatum sunt parallelae, cum arcus Elastici A termini per chordam EF junguntur. Sed si arcus sit ut in B vel C vel D, aut extremitates non chorda sed recta rigida HI jungantur, figurae determinandae supersunt. Subtile etiam fatebor inventum consensus inter figuram elasticam & lintei vel veli a liquoris pondere pressi, si modo demonstratum videam. Alioqui cogor sustinere assensum, quia & ipsum Autorem circa figuram veli sententiam mutasse video & demonstrare possum velum ex numero sinito rectarum aequalium compositum aliam a vento quam a pondere figuram accepturum, cum tamen <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulliana</span> sententia sit, eandem esse velariam cum catenaria: Oporteret ergo discrimen evanescere in casu infiniti. Praestat haud dubie Isochronam tuam Paracentricam construi, ut a Te fieri scribis, rectificatione lineae ordinariae, vel saltem\ntalis cujus puncta possint construi, quam per lineae Elasicae extensionem, quae ipsamet nondum est constructa.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.189\">Quod ait <span class=\"i\">Clarissimus <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoullius</span></span> unicam tantum esse paracentricam ut Ax<span class=\"i\">\u03c9\u03b7</span> respectu ejusdem puncti vel centri A, post descensum ex TA, ejus contrarium manifeste video, Tibique assentior dari infinitas, ut A<span class=\"i\">\u03b2\u03b6</span>, A<span class=\"i\">\u03b4\u03b3</span>, &c. easque sumo usque ad rectam A\u03b7 inclusive. Quin imo supersunt adhuc aliae Curvae determinandae, si scilicet aequaliter accedendum sit ad punctum C, linea autem incipiat vel ab A, directe supra C, vel ad latus a D. Quo casu lineae ut ABC, AEC infinitos facient gyros circa C.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.193\"><span class=\"i\">G.G.L. Additio:</span> Puto in fig. 2, ex <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulliana</span> determinatione arcus A etiam duci posse determinationem arcuum B, C, D, G, assumendo lineae partem aut eam producendo, sed hoc tamen distincte admonere operae pretium fuit. Rationi consentaneum est principium determinandae figurae Elasticae, quod vires flectentes sint curvedinibus proportionales; potestque ad Hypotheseos aptae modum assumi, tametsi non prorsus sit exploratum, quousque natura eo utatur, cum fingi possint constitutiones corporum, ubi res aliter procedat. Praeclara sunt monita de diversis Isochronarum paracentricarum speciebus & constitutionibus; omnes tamen mea constructione comprehenduntur. Et licet ipsam lineam rectam AD visus sim excludere, quia in ea nullus revera fit descensus vel ascensus; quia tamen concipi potest in ea descensus vel ascensus, ut infinite parvus seu evanescens, haberi potest pro limite seu ultima harum linearum. Problemata curvarum transcendentium ad quadraturas\nreducere magna quidem ad solutionem praeparatio est; fateor tamen (seposita mea generali constructione tractoria) praestare rem reduci ad linearum jam constructarum reductiones; quod & ego quoties opus, feci faciamque.</p>\n</div>\n"
+}

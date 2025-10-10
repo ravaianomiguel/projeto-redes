@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-10 (Huygens, Constantijn - Francius, Petrus)",
+                "id": "huyg001/7212"
+            },
+            {
+                "score": "66%",
+                "title": "1701-12-06 (Leeuwenhoek, Antoni van - Somers, John)",
+                "id": "leeu027/0231"
+            },
+            {
+                "score": "64%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "64%",
+                "title": "1700-12-25 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0220"
+            },
+            {
+                "score": "64%",
+                "title": "1695-05-18 (Leeuwenhoek, Antoni van - Reede van Renswoude, Frederik Adriaan van)",
+                "id": "leeu027/0144"
+            },
+            {
+                "score": "64%",
+                "title": "1702-04-20 (Leeuwenhoek, Antoni van - Hessen-Kassel, Karl von)",
+                "id": "leeu027/0235"
+            },
+            {
+                "score": "64%",
+                "title": "1701-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0232"
+            },
+            {
+                "score": "63%",
+                "title": "1699-06-23 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0201"
+            },
+            {
+                "score": "63%",
+                "title": "1687-07-11 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0101"
+            },
+            {
+                "score": "63%",
+                "title": "1693-12-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0129"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "recipient": "Francius, Petrus (1645-1704)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7212",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7212",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.245\">Gij hebt op waardige wijze den dood herdacht van den edelen <span class=\"upername\">F\u00fcrstenberg</span>.</p>\n</div>\n"
+}

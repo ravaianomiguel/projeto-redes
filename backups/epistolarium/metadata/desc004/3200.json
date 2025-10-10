@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3200"
+            },
+            {
+                "score": "88%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "88%",
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1038"
+            },
+            {
+                "score": "88%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "88%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            },
+            {
+                "score": "87%",
+                "title": "1646-04-20 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7531"
+            },
+            {
+                "score": "87%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "87%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "87%",
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7583"
+            },
+            {
+                "score": "87%",
+                "title": "1637-02-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1093"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "honn\u00eate",
+            "homme"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Santpoort (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/3200",
+        "extra": {
+            "alt_id": [
+                "AM3-216-200",
+                "AT",
+                "EJB220"
+            ]
+        },
+        "date": "1639-05-06",
+        "language": "French"
+    },
+    "pid": "desc004/3200",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.494\">J'ai vu le nouveau livre d'Alg\u00e8bre dont vous m'aviez\nfait avoir quelque opinion, mais je ne vous ose rien \u00e9crire\nde ce que j'en pense, car je me souviens que parlant de\nl'auteur je vous a6i ou\u00ef dire qu'il \u00e9tait honn\u00eate homme,\net j'ai trouv\u00e9 si peu de chose en ce que j'en ai vu qui corresponde \u00e0 la dignit\u00e9 de ce nom, que je l'admire. Il est vrai\nque <span class=\"rpername\" title=\"Scaliger, Josephus Justus (1540-1609)\">Scaliger</span> a autrefois propos\u00e9 une fausse quadrature\ndu cercle, et qu'il en a fait autant de bruit et l'a vant\u00e9e\navec autant d'assurance qu'il e\u00fbt su faire si elle e\u00fbt \u00e9t\u00e9\ntr\u00e8s vraie, nonobstant qu'il f\u00fbt d'ailleurs fort bon critique\net homme de tr\u00e8s grande r\u00e9putation. Ainsi je crois que\ncelui-ci peut bien \u00eatre un honn\u00eate libraire sans \u00eatre pour\ncela ni savant math\u00e9maticien ni judicieux \u00e9crivain. Je vous\navais envoy\u00e9 ci-devant un ramas de quelques objections\nqui m'ont \u00e9t\u00e9 faites. C'est chose de si peu d'importance\nque je pourrais croire que vous n'avez pas daign\u00e9 les regarder\nou m\u00eame que vous en aurez perdu la m\u00e9moire, n'\u00e9tait que\nvous aviez t\u00e9moign\u00e9 avoir quelque d\u00e9sir de les voir; mais\npour ce que je m'assure que vous en \u00eates las il y a longtemps,\n<span class=\"pageBreak\"/>\nje serai bien aise de vous en d\u00e9charger lorsque vous l'aurez\nagr\u00e9able, car je n'en ai point retenu de copie et il y a dedans\nplusieurs choses que je me propose de mettre en ordre cet\n\u00e9t\u00e9 afin de les faire imprimer. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Santporte, le 6 Mai 1639.</p>\n</div>\n</div>\n"
+}

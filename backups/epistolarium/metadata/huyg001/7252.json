@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "devroit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-01 (Huygens, Constantijn - Stuart, Mary)",
+                "id": "huyg001/7252"
+            },
+            {
+                "score": "71%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "71%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "71%",
+                "title": "1684-09-22 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2368"
+            },
+            {
+                "score": "70%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "70%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "70%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "69%",
+                "title": "1675-04-21 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2022"
+            },
+            {
+                "score": "69%",
+                "title": "1662-08-17 (Huygens, Constantijn - Huygens, Lodewijk)",
+                "id": "huyg003/1045"
+            },
+            {
+                "score": "69%",
+                "title": "1691-04-20 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2676"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Stuart, Mary (1662-1694)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7252",
+        "language": "French"
+    },
+    "pid": "huyg001/7252",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.313\">Ce n'est icy, Madame, qu'un morceau de poeme qui devroit servir d'entr\u00e9e \u00e0 un plus grand recit dans lequel on verroit au sujet de vostre personne royale un grand nombre de ces veritez que V.A. a tant de peine \u00e0 se laisser dire. Mais en somme c'est tout ce que le Cofti (?) a pu gaigner sur la goutte, se divertissant aux depens d'un malade de 90 ans, comme il ne paroit que trop dans la conclusion abrupte et precipit\u00e9e. V.A. ne devroit jamais avoir veu la bagatelle, mais il m'a falu obeir.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(Januario 1687).</p>\n</div>\n</div>\n"
+}

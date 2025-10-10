@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Beeckman, Isaac (1588-1637)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1003",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "Middelburg (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-012-003",
+                "AT",
+                "EJB011"
+            ]
+        },
+        "date": "1619-04-20",
+        "language": "Latin"
+    },
+    "pid": "desc004/1003",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1619-04-20 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "desc004/1003"
+            },
+            {
+                "title": "1636-08-26 (Groot, Willem de - Groot, Hugo de)",
+                "score": "76%",
+                "id": "groo001/2727"
+            },
+            {
+                "title": "1644-07-30 (Groot, Willem de - Groot, Hugo de)",
+                "score": "75%",
+                "id": "groo001/6984"
+            },
+            {
+                "title": "1644-01-11 (Groot, Willem de - Groot, Hugo de)",
+                "score": "75%",
+                "id": "groo001/6643"
+            },
+            {
+                "title": "1635-02-07 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "score": "75%",
+                "id": "groo001/1973"
+            },
+            {
+                "title": "1608-08-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "75%",
+                "id": "groo001/0143"
+            },
+            {
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "score": "74%",
+                "id": "groo001/3438"
+            },
+            {
+                "title": "1606-09-24 (Heinsius, Dani\u00ebl - Groot, Hugo de)",
+                "score": "74%",
+                "id": "groo001/0080"
+            },
+            {
+                "title": "1641-08-05 (Groot, Willem de - Groot, Hugo de)",
+                "score": "74%",
+                "id": "groo001/5307"
+            },
+            {
+                "title": "1622-07-15 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "74%",
+                "id": "groo001/0772"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.138\">Nolui hunc nuntium ad vos mittere sine litteris, etsi jam\nmulta scribere non vacet. Sed peto saltem ut <per> hunc,\nqui famulus est meus, ad me rescribas: ut vales, et quid\nagis, utr\u00f9m in nuptiis adhuc, sed jam non alienis, sis occupatus? Hinc discedam die Mercurii proxim\u00e2, statim\natque istinc nuntius ad me redierit. Plura scripsi ante tres\nhebdomadas. Vale et me ama.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Bredae Brabant, 12 Kal. Maii, 1619.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.033\">Tuus aeque ac suus\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Du Perron</span>.</p>\n</div>\n</div>\n"
+}

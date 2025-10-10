@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "ans",
+            "moiti\u00e8",
+            "perpendiculaire",
+            "personnes",
+            "con\u00e7us",
+            "reste",
+            "aage",
+            "embas",
+            "restent",
+            "droite",
+            "annees",
+            "annee",
+            "prens",
+            "courbe",
+            "scavoir",
+            "parties",
+            "vivre",
+            "ligne",
+            "veux",
+            "hommes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-11-21 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1778"
+            },
+            {
+                "score": "84%",
+                "title": "1669-11-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1781"
+            },
+            {
+                "score": "83%",
+                "title": "1669-11-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1776"
+            },
+            {
+                "score": "75%",
+                "title": "1669-10-30 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1771"
+            },
+            {
+                "score": "73%",
+                "title": "1669-08-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1756"
+            },
+            {
+                "score": "71%",
+                "title": "1669-11-21 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1777"
+            },
+            {
+                "score": "70%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "70%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "70%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "69%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-11-21",
+        "extraFields": [],
+        "appendixOf": "huyg003/1776",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1778",
+        "language": "French"
+    },
+    "pid": "huyg003/1778",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.411\">Sur la ligne droite d'embas sont marquez les aages des personnes et sur les 6 il y a une perpendiculaire de 64 parties parce que de 100 personnes selon la table angloise il en reste 64 a l'age de 6 ans. Sur le 16 il y a une perpendiculaire de 40 parties parce qu'a l'aage de 16 ans il reste 40 personnes des 100 qui estoient con\u00e7ues, et ainsi du reste. Et par tous les points ou bouts de ces perpendiculaires j'ay men\u00e8 la ligne courbe 64, 40, 25 &c. Si je veux scavoir maintenant combien il reste de personnes apres les 20 annees de 100 enfans con\u00e7us, Je prens sur la ligne d'embas l'aage de 20 ans au point A d'ou ayant erig\u00e8 une perpendiculaire qui rencontre la courbe en B, je dis que AB, qui pris sur l'eschelle d'enbas fait presque 33 parties, est le nombre des personnes qui de 100 con\u00e7us atteignent l'aage de 20 ans. que si je veux scavoir en suite combien il reste raisonnablement a vivre a une personne de 20 ans par exemple, je prens la moiti\u00e8 de BA et l'ajuste en DC entre la courbe et la droite en sorte qu'elle soit perpendiculaire a la derniere. Et j'ay AC pour les annees qui restent a vivre a la dite personne, qui sont pres de 16 ans, comme il paroit par les divisions dont chacune est une annee. la raison est, que la perpendiculaire DC estant la moiti\u00e8 de BA que marquoit le nombre d'hommes qui restent des 100, 20 ans apres la conception, a scavoir 33, cette DC tombant sur 36 de la droite marquera qu'il reste la moiti\u00e8 de 33 c'est a dire 16\u00bd hommes apres la 36 annee. Donc puis que des 33 personnes de 20 ans la moiti\u00e8 meurt d'ordinaire dans les prochains 16 ans, on peut gager avec egal avantage qu'une personne de 20 ans vivra encore 16 ans. On trouvera de mesme que la vie d'un enfant conceu doit estre taxee \u00e0 11 ans au lieu que mon frere\ncontoit 18 et 2 mois.</p>\n</div>\n"
+}

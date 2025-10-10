@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-29 (Myerop, Joachim van - Huygens, Constantijn)",
+                "id": "huyg001/3130"
+            },
+            {
+                "score": "58%",
+                "title": "1621-05-16 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0643"
+            },
+            {
+                "score": "58%",
+                "title": "1622-09-23 (Groot, Hugo de - Reigersberch, Suzanna van)",
+                "id": "groo001/0786"
+            },
+            {
+                "score": "57%",
+                "title": "1625-04-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0963"
+            },
+            {
+                "score": "56%",
+                "title": "1624-07-12 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/0913"
+            },
+            {
+                "score": "56%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "56%",
+                "title": "1627-09-18 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/1173"
+            },
+            {
+                "score": "56%",
+                "title": "1642-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5657"
+            },
+            {
+                "score": "56%",
+                "title": "1638-07-31 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3699"
+            },
+            {
+                "score": "56%",
+                "title": "1691-01-01 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2656"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rentmeester",
+            "weduwe"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Myerop, Joachim van (fl. 1608-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Budberg (de)]",
+        "pid": "huyg001/3130",
+        "extra": {},
+        "date": "1642-08-29",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3130",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.213\">Ik wensch u geluk met den aankoop van de heerlijkheid Monnikkeland en recommandeer u de weduwe van <span class=\"upername\">Hartman van der Woude</span>, die er meer dan 20 jaren schout en rentmeester is geweest.\nIk hoop, dat gij de weduwe hare pacht zult laten en haar zoon <span class=\"upername\">Fran\u00e7ois</span> als rentmeester zult gebruiken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">In den Hage, den XXIX<span class=\"sup\">en</span> Augusti 1642.</p>\n</div>\n</div>\n"
+}

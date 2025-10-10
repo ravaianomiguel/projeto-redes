@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1681-04-03 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/7169"
+            },
+            {
+                "score": "62%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "62%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "62%",
+                "title": "1671 (Swammerdam, Jan - Graaf, Reinier de)",
+                "id": "swam001/0027"
+            },
+            {
+                "score": "61%",
+                "title": "1625-04-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0971"
+            },
+            {
+                "score": "61%",
+                "title": "1625-08-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1001"
+            },
+            {
+                "score": "61%",
+                "title": "1625-07-09 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0990"
+            },
+            {
+                "score": "60%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "60%",
+                "title": "1629-11-16 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1445"
+            },
+            {
+                "score": "60%",
+                "title": "1629-11-09 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1441"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1681-04-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "Chambrun, Jacques Pineton de (-1689)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7169",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7169",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.120\">Ik wensch u zulk een gelukkigen ouderdom toe als ik zelf heb. Al schrijf ik ook weinig, gij kunt toch van mijne vriendschap verzekerd zijn.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 3<span class=\"sup\">e</span> Avril 1681.</p>\n</div>\n</div>\n"
+}

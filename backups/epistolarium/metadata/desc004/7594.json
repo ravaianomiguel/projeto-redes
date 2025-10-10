@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-05-20 (Leiden, Curators of the university - Descartes, Ren\u00e9)",
+                "id": "desc004/7594"
+            },
+            {
+                "score": "85%",
+                "title": "1647-05-27 (Descartes, Ren\u00e9 - Leiden, Curators of the university)",
+                "id": "desc004/7597"
+            },
+            {
+                "score": "82%",
+                "title": "1647-05-04 (Descartes, Ren\u00e9 - Leiden, Curators of the university)",
+                "id": "desc004/7588"
+            },
+            {
+                "score": "79%",
+                "title": "1615-11-30 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0437"
+            },
+            {
+                "score": "79%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5335"
+            },
+            {
+                "score": "79%",
+                "title": "1613-06-21 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0271"
+            },
+            {
+                "score": "79%",
+                "title": "1640-09-18 (Sarrau, Claude - Groot, Hugo de)",
+                "id": "groo001/4840"
+            },
+            {
+                "score": "79%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "79%",
+                "title": "1614-01-27 (Groot, Hugo de - Sande, Frederick van den)",
+                "id": "groo001/0312"
+            },
+            {
+                "score": "79%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "collegii",
+            "academiae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Leiden, Curators of the university",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Egmond-Binnen (nl)",
+        "pid": "desc004/7594",
+        "extra": {
+            "alt_id": [
+                "AM7-322-594",
+                "AT483",
+                "EJB650"
+            ]
+        },
+        "date": "1647-05-20",
+        "language": "Latin"
+    },
+    "pid": "desc004/7594",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Doctissimeque Vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.139\">Simul ac literas, quas ad nos, quarto hujus mensis\nEgmondae dederas, accepimus, Magnificum Academiae Rectorem, et Facultatis Theologicae ac Philosophicae Professores, ut et Collegii Theologici Rectores, nobis stitimus, eosque omnes et singulos tui vel opinionis tuae in suis\nlectionibus, disputationibus, aut aliis id genus exercitiis\nAcademicis in posterum mentionem vel minimam facere\nserio vetuimus ac monuimus, altumque iis ea de re silen<span class=\"pageBreak\"/>tium imposuimus. Qua in re cum nos desiderium tuum\nexplevisse intelliges, nulli dubitamus quin voto quoque\nnostro abunde responsurus sis: ea igitur, qua par est,\ncontentione a te petimus, ne ab opinione, quam a Professoribus Academiae et Regente Collegii Theologis impugnatam retulisti, ulterius ventilanda urgendave abstinere graveris, ob ea quae nobis et vobis inde timemus incommoda,\nquibus obviam ire e republica ac nostrarum partium esse\narbitramur. Deum denique rogamus ut te Spiritu suo regere\net incolumem praestare velit.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.001\">Dabantur Lugduni Batavorum, XIII Kalendas Junias MDCXLVII.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.191\">A Curatoribus Academiae et Consulibus Urbis Leydensis,\n<br/>ex eorumdem mandato,\n<br/><span class=\"rpername\" title=\"Wevelinckhoven, Jan van (1592-1656)\">Johannes \u00e0 Wevelichoven</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.186\">Nobilissimo Doctissimoque Viro\n<br/>Domino <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesio</span>,\n<br/>Mathematico eximio,\n<br/>Egmundam.</p>\n</div>\n"
+}

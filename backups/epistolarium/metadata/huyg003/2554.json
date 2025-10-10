@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689-11-03 (Bekker, Balthasar - Huygens, Christiaan)",
+                "id": "huyg003/2554"
+            },
+            {
+                "score": "71%",
+                "title": "1686-02-07 (Huygens, Constantijn - Blisson)",
+                "id": "huyg001/7237"
+            },
+            {
+                "score": "70%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "70%",
+                "title": "1672-08-04 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6849"
+            },
+            {
+                "score": "70%",
+                "title": "1625-04-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0963"
+            },
+            {
+                "score": "70%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "70%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "70%",
+                "title": "1663-01-12 (Huygens, Constantijn - Raad van de Prins)",
+                "id": "huyg001/6012"
+            },
+            {
+                "score": "70%",
+                "title": "1632-01-14 (Groot, Hugo de - Nassau, Frederik Hendrik van)",
+                "id": "groo001/1727"
+            },
+            {
+                "score": "69%",
+                "title": "1643-01-03 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/6027"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1689-11-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bekker, Balthasar (1634-1698)",
+        "pid": "huyg003/2554",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2554",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.329\">Hoog Edel Heer</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Myn Heer</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.265\">dese dient sleghs om naast aanbiedinge van mijnen geringen dienst den ingeslotenen van mijnen schoonbroeder <span class=\"rpername\" title=\"Fullenius, Bernhardus (1640-1707)\">Fullenius</span> (met wien ik eens d'ere gehad hebbe uw welEd. in den Hage te spreken) ter hand te brengen: ende hebbe met een de vrijheid gebruikt, daar bij te voegen den tweeden druk van denselven brief, door mij buiten des auteurs communicatie bevorderd, ende met een beright vermeerdt. Waarmede uw HoogEd. Godt beveelende wil ik zijn</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p4\" r=\"1.154\">Mijnheer\n<br/>uwen HoogEd. onderd. dienaar\n<br/><span class=\"rpername\" title=\"Bekker, Balthasar (1634-1698)\">Bekker</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Amsterdam 3 Nov. 1689.</p>\n</div>\n</div>\n"
+}

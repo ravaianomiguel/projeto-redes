@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2b"
+            },
+            {
+                "score": "80%",
+                "title": "1637-12-20 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2128"
+            },
+            {
+                "score": "80%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "79%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "78%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "78%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fromondus, Libertus)",
+                "id": "desc004/2120"
+            },
+            {
+                "score": "78%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "77%",
+                "title": "1654-03-23 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0184"
+            },
+            {
+                "score": "77%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "77%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ascens\u00fbs",
+            "descens\u00fbs",
+            "quingentas",
+            "plusquam",
+            "illam",
+            "initio",
+            "fine",
+            "qu\u00e0m",
+            "multo"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f2b",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-406-f2b",
+                "AT476ter"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f2b",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.109\">Quod sagittarum descensus aeque citus sit atque ascensus,\nquanquam vis non sit aequalis, ratio sine dubio est, quod in\ninitio ascens\u00fbs multo celerius ferantur, qu\u00e0m in fine descens\u00fbs; contra ver\u00f2 multo tardius in fine ascens\u00fbs qu\u00e0m\nin initio descens\u00fbs.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.255\">Quantum ad materiam subtilem, verum est me non\nprobare illam <span class=\"i\">\u00e0 priori;</span> c\u00f9m enim non esset mihi animus\ntotam Philosophiam in ejusmodi libro tractare, necesse\nhabui alicunde ordiri, atque ideo scripsi me illam supponere.\nVer\u00f9m contendo in <span class=\"i\">Diopt.</span> et <span class=\"i\">Meteor.</span> plusquam quingentas\nrationes esse quae illam probent <span class=\"i\">\u00e0 posteriori</span> hoc est, me explicare plusquam quingentas difficultates, quae explicari sine\nill\u00e2 nequeunt, ita ut, perlectis omnibus, sperem te mecum\nidem existimaturum.</p>\n</div>\n"
+}

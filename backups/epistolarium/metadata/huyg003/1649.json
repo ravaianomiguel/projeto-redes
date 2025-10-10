@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "huguenique",
+            "mesure",
+            "cube",
+            "aulne",
+            "pied",
+            "pendule",
+            "v\u00f3tre",
+            "pese",
+            "precisement",
+            "secondes",
+            "perou",
+            "pistolle",
+            "m\u00e9me",
+            "filet",
+            "marc",
+            "suppos\u00e9",
+            "s\u00e7auoir",
+            "horloges",
+            "difficultez",
+            "poids"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-07-09 (Estienne - Huygens, Christiaan)",
+                "id": "huyg003/1649"
+            },
+            {
+                "score": "85%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "80%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "79%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "78%",
+                "title": "1662-02-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0968"
+            },
+            {
+                "score": "78%",
+                "title": "1669-03-13 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1711"
+            },
+            {
+                "score": "77%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "77%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            },
+            {
+                "score": "77%",
+                "title": "1661-12-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0935"
+            },
+            {
+                "score": "77%",
+                "title": "1665-01-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1301"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-07-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Chartres (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Estienne (fl. 1668-1673)",
+        "pid": "huyg003/1649",
+        "language": "French"
+    },
+    "pid": "huyg003/1649",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a Chartres ce Lundy 9 Iuillet 1668.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.372\">Dans le dernier voyage que i'ay fait a Paris ou i'eus le bien de vous voir et le bonheur de conuerser auec vous, i'eus l'esprit si occup\u00e9 de tant de belles choses que vous me distes que ie ne pus trouuer le temps de vous expliquer cette pens\u00e9e dont ie vous fis l'ouuerture touchant vne Mesure premiere et naturelle qui m'estoit venu\u00eb a l'occasion de v\u00f3tre inuention des Pendules. Comme ie ne pus vous en dire qu'vn mot ie pris la libert\u00e9 de vous prier de trouuer bon que ie vous en ecrivist afin d'en auoir tout ensemble et v\u00f3tre sentiment et la solution de quelques doutes. Vous m'accordaste cette grace d'vne maniere si obligeante que ie m'estimerois le dernier des hommes si ie me priuois plus long temps de cette faueur. C'est pourquoy ie vous en exposeray premierement mes difficultez et ensuite les consequences que j'en tireray au cas qu'elles n'ayent aucun lieu.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.449\">La premiere de ces difficultez Monsieur, est de s\u00e7auoir si dans vos horloges a Pendules qui frappent les secondes, le filet du Pendule doit tousjours estre de m\u00e9me longueur depuis le centre de son mouuement jusques au centre de grauit\u00e9 du poids dont il est charg\u00e9e, quelque changement qu'il puisse arriuer tant dans l'atmosphere que dans le corps de l'horloge; car ie doute fort que cet instrument ayant est\u00e9 rectisi\u00e9 dans vn air pur et serain puisse exactement marquer les m\u00e9mes secondes dans vn air nuageux et condens\u00e9. Comme aussi qu'ayant \u00e9t\u00e9 ajust\u00e9 auec exactitude, les piuots etant fraischement frottez d'huile, ce Pendule ne fasse precisement que ces 3600 tours pour faire vne heure juste, ou bien que serrant plus ou moins les clauettes de la caige cela ne cause pas quelque difference considerable.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.315\">La 2<span class=\"sup\">de</span> est pour le poids dont le filet du pendule doit estre charg\u00e9e car ie croy que si au lieu d'vne bale de plomb qui ait vn pouce de diametre par exemple on en substitu\u00eb vne autre de meme poids, mais qui ait vn plus grand diametre comme vn\nbalon de 8 ou 10 pouces l'on remarquera bien de la difference dans les battemens de ce m\u00e9me Pendule.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.323\">La troisiesme chose qui m'arreste et qui ce me semble n'est pas peu considerable pour mon dessein est de s\u00e7auoir si vn pied cube de mercure de Galice pese precisement autant qu'vn pied cube de \u263f de Naple ou d'vne autre Prouince. Ou enfin si vn pied cube d'or du Perou pese aussi precisement autant que celuy d'vne autre mine.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.535\">Si l'\u00e9galit\u00e9 de l'or ou du mercure pour leurs poids est semblable par tout le monde et que les difficultez cy dessus ne soient pas de consequences, Ie dis que nous auons au moyen de votre Inuention vne mesure premiere et immuable qui na point \u00e9t\u00e9 trouu\u00e9e jusques a present. Par ce que suppos\u00e9 que le filet du Pendule qui frappe precisement les secondes doiue estre en tout temps de 36 pouces 8 lignes et vn sixiesme de ligne depuis le centre de son mouuement jusques au centre de grauit\u00e9 comme la obseru\u00e9 Monsieur <span class=\"rpername\" title=\"Picard, Jean (1620-1682)\">Picard</span>. Je trouue que comme ce Pendule est vne mesure tres exacte de la quantit\u00e9 continu\u00eb successiue du temps dont elle monstre exactement les petites parties s\u00e7auoir est les secondes, Elle est aussi vne mesure tres parfaite de la quantit\u00e9 continu\u00eb permanente, Et comme elle se tire du mouuement journalier du soleil et des etoiles fixes qui est tous les jours le m\u00e9me par tout l'vniuers et qui est et sera toujours connu, Cette mesure sera vne mesure tres certaine connu\u00eb par tout le monde et qu'on ne pourra changer comme les autres qui croissent et qui diminuent selon le bon plaisir des hommes.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.410\">J'appelle Monsieur, si vous le trouuez bon cette Pendule de 36 pouces 8 lignes \u2159 de ligne L'aulne huguenique afin de la distinguer, et ie la diuise comme l'aulne ou le pied fran\u00e7ois.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.441\">Si auant ce temps on auoit eu vne mesure juste et naturelle comme celle cy, on s\u00e7auroit certainement de quelle longeur etoient les could\u00e9es, les pieds, les aulnes et les autres mesures des anciens. Et l'on s\u00e7auroit combien pesoient leurs monnoyes et generallement de quelle quantit\u00e9 ctoient leurs mesures, s'ils nous les auoient fait entendre par le moyen de l'aulne huguenique, Ce que i'explique de cette sorte.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.431\">Suppos\u00e9 que le pied huguenique soit le tiers de notre aulne huguenique et suppos\u00e9 que l'or fin tant du Perou que d'autre mine ou bien du \u263f pese egallement. Je dis\nqu'vn pied cube huguenique d'or fin pese 1000 liures hugueniques. Cest pourquoy si ie voulois laisser a la posterit\u00e9 le poids veritable du marc fran\u00e7ois ie dirois que cest la...partie du pied cube d'or huguenique, et ie dirois qu'vne pistolle d'Espaigne est la...partie de ce meme pied cube d'or, Que la mesure d'vne pinte de Paris est la...partie de n\u00f3tre pied cube huguenique et ainsi des autres.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.502\">Lon conclura la meme chose en se seruant de \u263f au lieu d'or pourueu que son egalit\u00e9 soit toujours pareille en tous lieux. Et ainsi l'on scauroit a jamais justement ce que cestoit qu'vn marc fran\u00e7ois de mon temps, ce que cestoit que la pistolle d'Espaigne et ce que c'estoit que la mesure de Paris.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.428\">Voila Monsieur, en peu de mots la meditation que i'ay faite sur vos nouuelles horloges dont ie seray fort aise d'auoir v\u00f3tre sentiment, et comme ie suis apres pour faire vn de ces instrumens pour remarquer bien exactement toutes les petites particularitez qui pourront seruir a mon dessein, ie vous demande encore la grace de ne me pas refuser la construction d'vn mouuement de ces horloges et particulierement celle du pendule que ie remarqu\u00e9 chez vous estre bien differente de celle que nous auons en nos quartiers puisque vous le chargez de deux especes de cornets immobiles au lieu que les nostres n'ont qu'vne petite bale de plomb qui est mobile sur le fil.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.554\">J'espere que vous me pardonnerez toutes ces libertez que ie prend puisque ce n'est que dans la veue de pouuoir contribuer quelque chose a l'vtilit\u00e9 publique pour laquelle ie scay particulierement que vous prenez plaisir a consacrer les plus chers momens de v\u00f3tre vie.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p14\" r=\"1.450\">Je suis\n<br/>Monsieur\n<br/>Vostre tres humble & tres obeissant seruiteur <span class=\"rpername\" title=\"Estienne (fl. 1668-1673)\">Estienne</span>.</p>\n</div>\n</div>\n"
+}

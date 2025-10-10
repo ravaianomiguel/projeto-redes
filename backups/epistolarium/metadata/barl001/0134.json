@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0134",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1630-03-15",
+        "language": "Latin"
+    },
+    "pid": "barl001/0134",
+    "keywords": {
+        "words": [
+            "autorem",
+            "aliorum",
+            "opere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-03-15 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "barl001/0134"
+            },
+            {
+                "title": "1630-03-15 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "96%",
+                "id": "huyg001/0498"
+            },
+            {
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "score": "79%",
+                "id": "groo001/3781"
+            },
+            {
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "score": "78%",
+                "id": "groo001/0195"
+            },
+            {
+                "title": "1634-08-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "78%",
+                "id": "groo001/1946"
+            },
+            {
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "score": "78%",
+                "id": "groo001/1803"
+            },
+            {
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "score": "78%",
+                "id": "groo001/5617"
+            },
+            {
+                "title": "1635-08-09 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "78%",
+                "id": "groo001/2225"
+            },
+            {
+                "title": "1644-11-12 (Groot, Hugo de - Vossius, Isa\u00e4c)",
+                "score": "78%",
+                "id": "groo001/7137"
+            },
+            {
+                "title": "1613-01-13 (Groot, Hugo de - Episcopius, Simon)",
+                "score": "78%",
+                "id": "groo001/0252"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\">Dic mihi Constantine,</p>\n<div class=\"poem\" lang=\"la\">\n-- pecus cujum? anne <span class=\"upername\">Ratalli</span>?<br/>\nAn potius <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Groti</span>? nuper mihi tradidit \u03bf\u1f54\u03c4\u03b9\u03c2. [<span class=\"i\">nullus.</span>]<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.299\">Addiderat literas eruditas satis, ut quae arguerent ab optimo parente profectum esse hunc foetum, quem ipsi exponere libuit, ut aliorum opera lucem videret. Ego, qui (pro pudor) linguam Gallicam non magis calleo, quam sus poeticam, aliorum judicia percunctor, ut quid de opere hoc statuere debeam, si non meis, aliorum saltem oculis cognoscam. Legit paraphrasin hanc vir Cl. <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivetus</span>, ut pote linguae Druidum peritissimus, qui & illud sibi negotii dari passus fuit, ut non invitus a stribligine vindicaverit patrium idioma, plane uti novum vultum induerit epistola. Iudicat idem vir, sic edi posse. Sed priusquam hoc fiat, consultum putavi tuam super hac re sententiam exquirere. Suspicor non levibus indiciis autorem esse <span class=\"upername\">Doubletium</span> nostrum. Quid de opere tu judices, quem autorem designes, scire aveo. Legi \u03c0\u03bf\u03bb\u03b5\u03bc\u03b9\u03ba\u1f78\u03bd [<span class=\"i\">bellicum</span>] poema <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Hoofdii</span> nostri \u1f00\u03b5\u03c1\u03bf\u03b2\u03b1\u03c4\u03bf\u1fe6\u03bd\u03c4\u03bf\u03c2 \u03ba\u03b1\u1f76 \u03c4\u1f78\u03bd \u1f23\u03bb\u03b9\u03bf\u03bd \u03b5\u1f30\u03c3\u03bf\u03c1\u1ff6\u03bd\u03c4\u03bf\u03c2. [<span class=\"i\">gradientis per aera & solem aspicientis,</span>]</p>\n<div class=\"poem\" lang=\"la\">\nMulta Muydensem levat aura cycnum,<br/>\nTendit, Hugeni, quoties in altos<br/>\nNubium tractus. Ego apis Batavae<br/>\nMore, modoque.<br/>\nGrata carpentis thyma; per laborem<br/>\nPlurimum circa placidas amoeni<br/>\nFluminis ripas operosa parvus<br/>\nCarmina fingo.<br/>\nTu canes majore poeta plectro<br/>\nPrincipem, quandoque trahet feroces<br/>\nImpares ferro domitosque gleba<br/>\nNuper Iberos.<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.102\">Ita enim libet ad <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Horatium</span> \u03c0\u03b1\u03c1\u1ff3\u03b4\u03b5\u1fd6\u03bd.[<span class=\"i\">imitatorium canere carmen.</span>]</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Vale. 15 Mart. 1630.</p>\n</div>\n</div>\n"
+}

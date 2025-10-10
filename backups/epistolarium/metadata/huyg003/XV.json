@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-28 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XV"
+            },
+            {
+                "score": "82%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "82%",
+                "title": "1613-09-12 (Groot, Hugo de - Bertius, Petrus)",
+                "id": "groo001/0280"
+            },
+            {
+                "score": "82%",
+                "title": "1630-06-01 (Groot, Hugo de - Mesmes, Henri de)",
+                "id": "groo001/1509"
+            },
+            {
+                "score": "82%",
+                "title": "1602-09-04 (Groot, Hugo de - Bertius, Petrus)",
+                "id": "groo001/0036"
+            },
+            {
+                "score": "82%",
+                "title": "1617-10-30 (Groot, Hugo de - Dominis, Marco Antonio de)",
+                "id": "groo001/0542"
+            },
+            {
+                "score": "82%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "81%",
+                "title": "1621-06-24 (Groot, Hugo de - Vair, Guillaume du)",
+                "id": "groo001/0658"
+            },
+            {
+                "score": "81%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "81%",
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0223"
+            },
+            {
+                "score": "81%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "garnieri",
+            "linguae",
+            "gallicae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Breda (nl)",
+        "pid": "huyg003/XV",
+        "extra": {},
+        "date": "1643-06-28",
+        "language": "Latin"
+    },
+    "pid": "huyg003/XV",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.020\">Illustri domino meo\n<br/>Domino <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Constantino Hugenio</span> \u00e0 Zuylichem et Munnick-land etc. S.P.D.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.105\">Illustris Domine</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.285\">Conveni quem jusseras doctorem linguae Gallicae. probat et ille rationem docendi prae caeteris tibi probatam, ambulantibus videlicet, ludentibus, aliud agentibus ingerendus sermo istius gentis quae facilitatem, levitatem, volubilitatemque pen\u00e8 tripudiantis animi verborum atque oris quodam quasi torrente minim\u00e8 salebroso, praefert. Operae tamen fore censet hic magister noster si subinde legatur scriptor aliquis tersus idem atque ad genium hodierni Gallorum idiomatis; tum in quo copia sit vocabulorum, phrasium, rerum obviarum simul et selectiorum. Garnieri colloquia commendat unic\u00e8. Et fateor, quanquam judicium meum nauci est h\u00eec maxim\u00e8, illa mihi quoque hinc inde aliquid legenti, \u00e0 stijlo, a varietate,\n\u00e0 venustate perplacuisse. Sed procrastinabunt litterarij mei commilitones emptionem lectionemque Garnieri omniumque adeo autorum, usque dum tibi libebit sententiam tulisse de sententijs. Interim ductu viri hujus san\u00e8 eruditi, animis ingentibus, bonis avibus, Gallico fervore impetuque in Gallicae linguae studium incubituri...</p>\n<div class=\"closer\">\n<p n=\"p4\">Hagae-Com. IV Kal. Quintil, MDCXLIII</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.395\">Mijn Heere Mijn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span> Raed en Secretaris\n<br/>van sijn Hoogheijt tegenwoordigh tot Breda.</p>\n</div>\n"
+}

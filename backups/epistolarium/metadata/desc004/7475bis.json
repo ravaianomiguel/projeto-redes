@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-05-26 (Descartes, Ren\u00e9 - Pasor, Matthias)",
+                "id": "desc004/7475bis"
+            },
+            {
+                "score": "48%",
+                "title": "1644-04-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6433"
+            },
+            {
+                "score": "48%",
+                "title": "1645-05-05 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6471"
+            },
+            {
+                "score": "44%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6465"
+            },
+            {
+                "score": "40%",
+                "title": "1644-01-08 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6423"
+            },
+            {
+                "score": "38%",
+                "title": "1645-05-26 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6475"
+            },
+            {
+                "score": "38%",
+                "title": "1643-09-20 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6396"
+            },
+            {
+                "score": "37%",
+                "title": "1644-01-22 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6426"
+            },
+            {
+                "score": "35%",
+                "title": "1645-02-07 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6458"
+            },
+            {
+                "score": "35%",
+                "title": "1693-11-05 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2831"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Pasor, Matthias (1599-1658)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Groningen (nl)",
+        "pid": "desc004/7475bis",
+        "extra": {
+            "alt_id": [
+                "AM7-393-475bis",
+                "EJB530"
+            ]
+        },
+        "date": "1645-05-26",
+        "language": "French"
+    },
+    "pid": "desc004/7475bis",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.321\">Toute sa reconnaissance \u00e0 l'Acad\u00e9mie de Groningue qui\nle console des calomnies. Il va en faire part \u00e0 <span class=\"rpername\" title=\"Thuillerie, Gaspard Coignet de la (1594-1653)\">La Thuillerie</span>.</p>\n</div>\n"
+}

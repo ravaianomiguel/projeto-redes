@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "mylord",
+            "montre",
+            "prie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-10-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2068"
+            },
+            {
+                "score": "82%",
+                "title": "1675-07-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2043"
+            },
+            {
+                "score": "82%",
+                "title": "1675-04-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2020"
+            },
+            {
+                "score": "81%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "80%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "79%",
+                "title": "1675-11-21 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2078"
+            },
+            {
+                "score": "78%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "78%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "78%",
+                "title": "1675-09-23 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2056"
+            },
+            {
+                "score": "78%",
+                "title": "1675-11-11 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2072"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-10-28",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2068",
+        "language": "French"
+    },
+    "pid": "huyg003/2068",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A londres le 18 oct. 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.449\">Ayant receu vostre derniere auec celle, qui est pour M. <span class=\"rpername\" title=\"Smethwick, Francis (-1682)\">Smethwick</span>, ie trouue, qu'il y aura de la difficult\u00e9 pour rencontrer vne bonne occasion de nous faire tenir une de vos montres perfectionnees, sur cela ie vous prie de vouloir vous informer chez Mylord <span class=\"upername\">Herbert</span> (jeune seigneur Anglois) et Monsieur <span class=\"rpername\" title=\"Chamberlayne, John (1666-1723)\">Chamberlain</span> son gouuerneur, ou chez Monsieur <span class=\"rpername\" title=\"Justel, Henri (1620-1693)\">Justel</span> s'ils ne scavent quelque amy qui passera bientost en Angleterre, \u00e0 qui on pourra confier vne telle chose.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.636\">Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> vous fait ses baisemains, et vous prie de luy envoier ladite montre le plustost qu'il vous sera possible, ne doubtant pas quelle n'aye aussi pour le moins, vne main qui montre de minutes. C'est tout ce que i'avois \u00e0 vous dire presentement, si non que ie suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.429\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> \u00e0 la Bibliotheque du Roy \u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

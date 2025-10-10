@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "onderzocht",
+            "rekeningen",
+            "wijze",
+            "gegeven",
+            "brief"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-04-08 (Huygens, Constantijn - Laurens, Philippe Guillaume de)",
+                "id": "huyg001/6542"
+            },
+            {
+                "score": "73%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            },
+            {
+                "score": "73%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "72%",
+                "title": "1662-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5796"
+            },
+            {
+                "score": "72%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "72%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            },
+            {
+                "score": "71%",
+                "title": "1635-09-05 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/1230"
+            },
+            {
+                "score": "71%",
+                "title": "1668-05-01 (Huygens, Constantijn - Chie\u0300ze, Sebastien)",
+                "id": "huyg001/6664"
+            },
+            {
+                "score": "71%",
+                "title": "1691-12-17 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2718"
+            },
+            {
+                "score": "70%",
+                "title": "1665-03-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6427"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Laurens, Philippe Guillaume de (fl. 1658-1670)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6542",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6542",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.247\">Uw zoon heeft mij uw brief gegeven. Ik weet niet, waarom gij alleen mijn woord wantrouwt, gegeven in naam der Prinses.\nUw brief aan den heer <span class=\"rpername\" title=\"Estrades, Godefroi d' (1607-1686)\">d'Estrades</span> is nog vreemder; in Frankrijk heeft men met deze zaak niets te maken.\nUwe rekeningen moeten hier worden onderzocht, uwe ambten heeft men u gelaten, en gij handelt op deze wijze!\nHet is waarlijk niet goed na de amnestie, die veel bedekt wat wij maar al te goed weten, op zulk eene wijze op te treden.\nIk zal er op aandringen, dat uwe rekeningen spoedig worden onderzocht.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 8<span class=\"sup\">e</span> Apvril 1666.</p>\n</div>\n</div>\n"
+}

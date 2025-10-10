@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-04-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0187"
+            },
+            {
+                "score": "81%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "81%",
+                "title": "1614-02-10 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0317"
+            },
+            {
+                "score": "81%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "80%",
+                "title": "1674-02-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1987"
+            },
+            {
+                "score": "80%",
+                "title": "1656-07-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0313"
+            },
+            {
+                "score": "80%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "80%",
+                "title": "1639-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4367"
+            },
+            {
+                "score": "80%",
+                "title": "1693-11-19 (Huygens, Christiaan - Steigerthal, Johannes Georg)",
+                "id": "huyg003/2837"
+            },
+            {
+                "score": "80%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "circulo",
+            "nondum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0187",
+        "extra": {},
+        "date": "1654-04-09",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0187",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> Viro Clarissimo S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.122\">Superiores literas meas ad te perlatas esse spero, tractatumque de Circulo nondum tibi perlectum. Quae si ita se habent ad hasce ut respondeas nihil opus est. Eo enim fine haec scribo ut securus reddar nihil chartis nostris sinistri contigisse. Rogo tamen ut quantocius ipsas percurrere velis, ne in edendis inventis istis ab alio praevertar. Scio enim Pragae esse qui de Circulo novi quid typis committere paret etsi mihi nondum constet an similia nostris invenerit. Si Elseviriorum opera uti non continget, videbo an alios invenire possim, et puto in hac ipsa urbe non defore. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae, 9 Apr. 1654.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p4\" r=\"1.217\">Celeberrimo Clarissimoque Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> Matheseos Professori Ordinario.\n<br/>Heerensteegh\n<br/>Leidam.</p>\n</div>\n"
+}

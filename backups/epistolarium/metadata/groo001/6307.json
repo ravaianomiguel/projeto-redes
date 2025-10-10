@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6307"
+            },
+            {
+                "score": "84%",
+                "title": "1643-07-04 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6300"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-20 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6273"
+            },
+            {
+                "score": "82%",
+                "title": "1643-06-27 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6287"
+            },
+            {
+                "score": "82%",
+                "title": "1643-06-13 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6260"
+            },
+            {
+                "score": "82%",
+                "title": "1643-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6463"
+            },
+            {
+                "score": "82%",
+                "title": "1643-06-09 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6252"
+            },
+            {
+                "score": "81%",
+                "title": "1643-07-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6346"
+            },
+            {
+                "score": "81%",
+                "title": "1643-05-16 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6220"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "regente",
+            "reine",
+            "orleans",
+            "conference",
+            "duc",
+            "fin",
+            "rendre",
+            "lieu"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6307",
+        "extra": {},
+        "date": "1643-07-07",
+        "language": "French"
+    },
+    "pid": "groo001/6307",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.709\">Ayant receu la vostre du 18 de Iunii je vous remercie avec autant que je puis d'affection des adviz que [vous] me donnez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.206\">La regence va fort bien icy. Et Thionville est assieg\u00e9 tellement que la ligne de la circonvallation et deux forts y sont achevez. On bat la ville avecq vingt et quatre canons.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.425\">Monsieur <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">d'Avaux</span> et <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Chavigny</span> partiront d'icy pour aller au lieu de la conference sur la fin de ce mois. Un ambassadeur d'Espagne est pass\u00e9 par la France pour se rendre audit lieu de la conference et estant venu jusques \u00e0 Orleans avoit desir\u00e9 de pouvoir venir \u00e0 Paris pour faire la condoleance \u00e0 la reine-regente, ce que la reine n'a trouv\u00e9 bon, mais l'a fait prendre un autre chemin. On croit que le <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duc Charles</span> traitte icy par l'intercession du <span class=\"upername\">duc d'Orleans</span>.\nLe <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> a escript \u00e0 la reine-regente des lettres pressantes\npour faire rendre la possession libre de Sedan au <span class=\"rpername\" title=\"Tour d'Auvergne, Fr\u00e9d\u00e9ric Maurice de la (1605-1652)\">duc de Bouillon</span>. Les trouppes hessiennes qui estoient avecq le <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">comte de Guebrian</span> \u00e0 la fin ont obtenu la permission pour retourner vers leur gros.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.686\">Je demeure, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">7 lulii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

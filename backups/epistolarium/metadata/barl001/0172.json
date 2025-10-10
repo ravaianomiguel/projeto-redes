@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0172",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "extra": {},
+        "date": "1631-03-15",
+        "language": "Latin"
+    },
+    "pid": "barl001/0172",
+    "keywords": {
+        "words": [
+            "trium",
+            "ordine",
+            "tria",
+            "quinque",
+            "numero",
+            "pater",
+            "ratione"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1631-03-15 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "barl001/0172"
+            },
+            {
+                "title": "1612-06-06 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "81%",
+                "id": "groo001/0239"
+            },
+            {
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "81%",
+                "id": "groo001/0234"
+            },
+            {
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0249"
+            },
+            {
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "score": "80%",
+                "id": "barl001/0265"
+            },
+            {
+                "title": "1642-06 (Graswinckel, Dirck - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/5735"
+            },
+            {
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0469"
+            },
+            {
+                "title": "1660-08-07 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "score": "80%",
+                "id": "huyg003/0767"
+            },
+            {
+                "title": "1642-07-25 (Cassius, Christian - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/5807"
+            },
+            {
+                "title": "1631-08-28 (Huygens, Constantijn - Camerarius, Ludwig)",
+                "score": "80%",
+                "id": "huyg001/0626"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">C. Hugenio trium filiorum patri.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.243\">Paucula haec ad triumviratum tuum & trium liberorum jus lusi, Hugeni paterrime. Tribus liberis videbantur convenire epigrammata tria, quae quinque distichis decurrunt, ut ea vobis quinque inscripta videri possint. Vide, ut rationalis sim, qui non sine ratione versus tibi annumerem. In numero jam stas perfectissimo, ternione videlicet, qui primus principium, medium & finem habet; & Diis pariter hominibusque sacer est. Si acquiescas, auspicatum forte erit. Si excesseris, non metuam valde, ne sit inauspicatum. Si ratione gererentur Aphrodisia sacra, nae ex myrto coronam ferres trium natorum ex ordine pater. Iam non magis hoc naturae eventu sapis, quam desipui ego trium natarum ex ordine pater. Sed loquar seria. Det Deus, ne isti in fatum Curiatiorum adolescant, ne Triumvirorum societate Reipubl. graves sint, neve \u03c4\u03c1\u1f77\u03b1 \u03ba\u1f71\u03c0\u03c0\u03b1 \u03ba\u1f71\u03ba\u03b9\u03c3\u03c4\u03b1 [<span class=\"i\">tria pessima k</span>] imitari velint. Quin potius illos sua virtus certet tergeminis tollere honoribus, aut si contemplativum vitae genus placeat, discant scribere versiculos similes ejus, cuius hoc est: <span class=\"i\">Tres sumus imbelles numero.</span></p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.099\">Vale, Hugeni dilectissime, cum uxore, quae tecum vivere amet, tecum obeat libens. Lugd. Bat. 20 Mart. 1631.</p>\n</div>\n</div>\n"
+}

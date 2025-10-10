@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3610"
+            },
+            {
+                "score": "81%",
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2302"
+            },
+            {
+                "score": "81%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "81%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "81%",
+                "title": "1640-06-01 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4671"
+            },
+            {
+                "score": "81%",
+                "title": "1637-01-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2913"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "81%",
+                "title": "1631-09-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1680"
+            },
+            {
+                "score": "81%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "81%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "decimum",
+            "vigesimum",
+            "scripta"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3610",
+        "extra": {},
+        "date": "1638-06-01",
+        "language": "Latin"
+    },
+    "pid": "groo001/3610",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.180\">Venit ad vos Brunaeus amoenissimi juvenis ingenii et eruditionis non vulgaris, quem eo nomine et quod <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossium</span> cognatione aut certe affinitate contingit, tibi acceptum fore confido.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.403\">Ei ego ad te perferendos dedi <span class=\"upername\">Wassenarii</span> commentarios, quos tibi deesse scripsisti, quartum nempe duodecimum, decimum septimum, decimum octavum, decimum novum, vigesimum et vigesimum primum. Multa inibi occurrent lectu indigna et quae fastidium tibi generatura sint, sed historiam rerum gestarum indaganti omnia ejus generis scripta legenda sunt.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.342\">Illud nescio an omnia Borrii, qui opus suum ad annum millesimum sexcentesimum produxit, habeas, in quo multa occurrunt non obvia et scitu necessaria.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.194\">Accepit hodie <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">Petrus</span> scripta, quae e Galliis transmiserat et imprimis Annales tuos, quos aliquando per otium simul evolvemus.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.006\">Pater jam Hagae est et satisbelle valet, mater valde debilitatur stomacho vix pauxillum cibi admittente; nos omnes valemus, omnia tibi uxorique tuae ac filiae officia offerentes Deumque rogantes, ut te diu nobis ecclesiaeque christianae servet incolumem.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.393\">Tibi obsequentissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Hagae, Calendis Junij 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.433\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur de la Reine et couronne de Su\u00e8de prez le Roy Tr\u00e8schrestien A Paris.</p>\n<p lang=\"de\" n=\"p10\" r=\"1.074\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 1 Junij 1638 <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">W. de Groot</span>.</p>\n</div>\n"
+}

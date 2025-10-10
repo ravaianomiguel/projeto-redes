@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "sebastian",
+            "devoient",
+            "nort",
+            "voijage",
+            "femme",
+            "bruxelles",
+            "obligez",
+            "don",
+            "fois",
+            "hollande"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-05-30 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/1117"
+            },
+            {
+                "score": "78%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "78%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "78%",
+                "title": "1655-08 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0232"
+            },
+            {
+                "score": "77%",
+                "title": "1661-03-03 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/XXXVI"
+            },
+            {
+                "score": "77%",
+                "title": "1649-09-23 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg003/XXVII"
+            },
+            {
+                "score": "77%",
+                "title": "1678-12-22 (Doublet, Philips - Huygens, Christiaan)",
+                "id": "huyg003/2154"
+            },
+            {
+                "score": "76%",
+                "title": "1667-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1592"
+            },
+            {
+                "score": "76%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "76%",
+                "title": "1655-10-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0238"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-05-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Doublet, Philips (1633-1707)",
+        "pid": "huyg003/1117",
+        "language": "French"
+    },
+    "pid": "huyg003/1117",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">de la Haije le 30<span class=\"sup\">e</span> Mey 1663.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.329\">Monsieur mon Frere</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.473\">Un voijage de Nort Hollande survenu fort a l'jmproviste m'empeschera cette fois cy de vous faire en detail l'Histoire de nostre voijage vers la Patrie, et d'escrire au Signor don <span class=\"rpername\" title=\"Chie\u0300ze, Sebastien (1625-1679)\">Sebastian</span>, a qui je vous prie d'en faire mes excuses. Je vous diray seulement que nous arrivasines sains et saufs fans aucun malencontre jeudi pass\u00e9 jour de la feste Dieu a Bruxelles d'o\u00f9 nous nous embarquasmes encore le mesme soir pour Anvers o\u00f9 nous fusmes obligez d\u00e8 nous separer de nostre petitte femme qui n'en pouuoit plus outre qu'elle devoit voir la ville, et ce qui l'avoit fatiguee encore d'avantage c'est que depuis Paris jusques a Bruxelles elle nous regaloit regulierement cinq ou six fois par jour de certains vomissemens et foiblesses qui nous firent assez cognoistre et a elle aussi que Monsieur son marij s'estoit bien acquit\u00e9 de son devoir marital. Cependant c'est une fort jolie femme pour son age et nous sommes obligez a Monsieur <span class=\"upername\">Vlacq</span> qui nous a fait avoir la Compagnie de ces bonnes gens qui n'ont pas peu contribuez a nous faire passer le temps, chemin faisant beaucoup plus agreablement par leur conversation que nous n'aurions fait sans eux. Jls devoient venir icy quatre ou einq jours apres nous mais jusques astheur ils n'ont point paru, et demain matin je dois aller en Nort Hollande ce qui me fache car j'aurois est\u00e9 bien aise de leur faire voir la Haije et ce qui en depend d'autant plus que ce sont des personnes qui se connoissent en belles choses.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.467\">J'ay laiss\u00e9 <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">van Leeuwen</span> a Dort aupres de sa femme malade mais qui se portoit beaucoup mieux, aujourdhuy ils devoient retourner a Leijde.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.394\">L'amie <span class=\"rpername\" title=\"Musch, Elisabeth Maria (1637-1698)\">de Niveen</span> attend auec jmpatience son habit que jay fait faire. S'il n'est pas encore envoij\u00e9 je souhaitterois qu'il le fust par la premiere occasion. Adieu.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.543\">Mes tres humbles baisemains s'il vous plaist au trescher Don <span class=\"rpername\" title=\"Chie\u0300ze, Sebastien (1625-1679)\">Sebastian</span> a qui je n'ay pas le loisir cette fois cy de rendre mes devoirs en particulier.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.679\">Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huijgens de Zuijlichem</span>.\n<br/>a Paris.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-04-04 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5128"
+            },
+            {
+                "score": "79%",
+                "title": "1641-09-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5360"
+            },
+            {
+                "score": "78%",
+                "title": "1641-04-11 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5138"
+            },
+            {
+                "score": "78%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "77%",
+                "title": "1641-04-25 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5157"
+            },
+            {
+                "score": "77%",
+                "title": "1641-04-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5149"
+            },
+            {
+                "score": "77%",
+                "title": "1642-03-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5645"
+            },
+            {
+                "score": "76%",
+                "title": "1641-10-02 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5398"
+            },
+            {
+                "score": "76%",
+                "title": "1642-02-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5611"
+            },
+            {
+                "score": "75%",
+                "title": "1641-07-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5281"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "famille",
+            "su\u00e8de",
+            "femme",
+            "argent"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5128",
+        "extra": {},
+        "date": "1641-04-04",
+        "language": "French"
+    },
+    "pid": "groo001/5128",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.511\">Il y a quelques sepmaines que vostre courier de Paris n'arrive \u00e0 temps \u00e0 Lyon, ce qui a fait que je n'ay point receu de vos lettres Samedy pass\u00e9, lesquelles n\u00e9antmoins j'atten[s] avec impatience pour s\u00e7avoir la conclusion du traitt\u00e9 avec la France, dont d\u00e9pend le payement de mon gage et la d\u00e9livrance de M. le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">g\u00e9n\u00e9ral Horn</span>, qui m'a reccom[m]and\u00e9 cest affaire pour luy en donner advis le plustost qu'il se pourra faire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.319\">Je vous envoye mes lettres de Su\u00e8de ouvertes et vous supplie per omnia sacra de\ns'interposer\npour moy tant envers M. <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> que le sieur <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvius</span>, afin qu'ils m'accom[m]odent provisionellement de quelque peu d'argent, car je pren[s] Dieu en tesmoin que je suis en telle n\u00e9cessit\u00e9 avec ma famille que j'ay honte de le dire, surtout \u00e0 ceste heure que la grossesse de ma femme me fait accroistre la despence. Commiseratione certe sum dignus, quod functionis istius causa me meaeque coniugis res tantum ad stipem non redigam. Et qui se fieroit de moy d'advantage, Mon.<span class=\"sup\">r</span>, pour me prester plus d'argent, puisqu'on m'abbandonne de telle fa\u00e7on sans mesme me donner aucun cong\u00e9 honneste pour me pouvoir despestrer honnestement de ceste charge. La tristesse de coeur certes a saisy en sorte mon esprit \u00e0 cause de ce traittement que je re\u00e7ois de la Su\u00e8de apr\u00e8s tant de services faits, que je m'estonne de ce que je ne tombie [<span class=\"i\">sic</span>] en quelque dangereuse maladie dont Dieu me veu[i]lle pr\u00e9server par sa gr\u00e2ce pour ne laisser ma pauvre femme avec sa famille en d\u00e9rision et opprobre \u00e0 tout le monde.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.490\">Je me reccom[m]ande \u00e0 vos bonnes gr\u00e2ces et demeure \u00e0 jamais, monsieur,\n<br/>vostre serviteur redevable\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">C. Marin</span> mp.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Zurig, ce 25 de Mars l'an 1641.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.277\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 16 April.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.051\"><span class=\"i\">En in dorso:</span> <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span> 25 Mars 1641.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-02-04 (Licques, M.C. de - Huygens, Constantijn)",
+                "id": "huyg001/4265"
+            },
+            {
+                "score": "56%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "56%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "55%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "55%",
+                "title": "1677-02-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0030"
+            },
+            {
+                "score": "55%",
+                "title": "1621-05-28 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0647"
+            },
+            {
+                "score": "55%",
+                "title": "1631-02-21 (Reigersberch, Maria van - Reigersberch, Nicolaas van)",
+                "id": "groo001/1590-01"
+            },
+            {
+                "score": "54%",
+                "title": "1624-10-22 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0927"
+            },
+            {
+                "score": "54%",
+                "title": "1648-06-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0055"
+            },
+            {
+                "score": "54%",
+                "title": "1645-09-03 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/x0030"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Licques, M.C. de (fl. 1641-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4265",
+        "extra": {},
+        "date": "1646-02-04",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4265",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.158\">Mijne nicht <span class=\"upername\">de Merode</span> heeft verzocht om een paspoort voor den <span class=\"upername\">abt van S.<span class=\"sup\">t</span> Michiel</span> te Antwerpen. Wilt gij daarvoor zorgen? Ik heb een aardig klein geschenk voor uwe dochter, dat ik bij gelegenheid zal zenden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Breda, le 4 Fevrier 1646.</p>\n</div>\n</div>\n"
+}

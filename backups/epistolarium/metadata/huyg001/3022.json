@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642~ (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/3022"
+            },
+            {
+                "score": "94%",
+                "title": "1643-01-14 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5367"
+            },
+            {
+                "score": "82%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "82%",
+                "title": "1640-09-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4261"
+            },
+            {
+                "score": "82%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "82%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "82%",
+                "title": "1640-12-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4277"
+            },
+            {
+                "score": "82%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "82%",
+                "title": "1639-06-19 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3207"
+            },
+            {
+                "score": "82%",
+                "title": "1644-08 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6445"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "matiere",
+            "graine",
+            "variation",
+            "tourne",
+            "vray",
+            "terre",
+            "croy"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg001/3022",
+        "extra": {},
+        "date": "1642~",
+        "language": "French"
+    },
+    "pid": "huyg001/3022",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.553\">Je s\u00e7ay bien que vous n'avez point affaire de ces gros livres, mais, afin que vous ne me blasmiez pas d'employer trop de temps \u00e0 les lire, je ne les ay pas voulu garder davantage. Il\nest vray que je ne les ay pas tous l\u00f9s, mais je croy neantmoins avoir v\u00f9 tout ce qu'ils contiennent. Ledit N. a quantit\u00e9 de forfanteries, et est plus charlatan que s\u00e7avant; il parle entre autre chose d'une matiere, qu'il dit avoir eu\u00eb d'un marchand Arabe, qui tourne nuit et jour vers le soleil. Si cela estoit vray, la chose seroit curieuse; mais il n'explique point quelle est cette matiere.\nLe pere <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> m'a autresfois mand\u00e9 que c'estoit de la graine d'heliotropium, ce que je ne croy pas veritable, si ce n'est que cette graine ait plus de force en Arabie qu'en ce pais; car je fus assez de loisir pour en faire l'experience, mais elle ne re\u00fcssit point.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.494\">Pour la variation de l'ayman, j'ay tousjours cr\u00f9 qu'elle ne procedoit que des in\u00e9galitez de la terre, en sorte que l'aiguille se tourne vers le cost\u00e9 o\u00f9 il y a le plus de la matiere qui est propre \u00e0 l'attirer; et pour ce que cette matiere peut changer de lieu dans le fons de la mer, ou dans les concavitez de la terre, sans que les hommes le puissent s\u00e7avoir, il m'a sembl\u00e9 que ce changement de variation, qui a est\u00e9 observ\u00e9 \u00e0 Londres et aussi en quelques autres endroits, ainsi que rapporte vostre Kirkerus, estoit seulement une question de fait, et que la philosophie n'y avoit pas grand droit.</p>\n</div>\n"
+}

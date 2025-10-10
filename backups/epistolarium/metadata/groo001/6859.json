@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-05-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6859"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5647"
+            },
+            {
+                "score": "90%",
+                "title": "1636-06-12 (Groot, Hugo de - May, Paul du)",
+                "id": "groo001/2628"
+            },
+            {
+                "score": "90%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "90%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "89%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "89%",
+                "title": "1644-03-26 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6784"
+            },
+            {
+                "score": "89%",
+                "title": "1644-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6813"
+            },
+            {
+                "score": "89%",
+                "title": "1644-02-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6731"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "doleo",
+            "libris",
+            "negotio",
+            "magno",
+            "bellum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6859",
+        "extra": {},
+        "date": "1644-05-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/6859",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.341\">Doleo repulsam nos tulisse apud dominum <span class=\"rpername\" title=\"Basius, Johan (1574-1645)\">Basium</span>, amicum, affinem et olim eorum consiliorum quae nobis magno stant, participem. Causae quam excusationi praetendit, non habeo quod respondeam. Sed magno velim me ei negotio non immixtum. De <span class=\"upername\">Brassero</span> valde miror, de <span class=\"upername\">Teulingio</span> doleo. Caeteris periclitantibus opto feliciores exitus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.353\">Venit ad vos <span class=\"rpername\" title=\"Estrades, Godefroi d' (1607-1686)\">Stradius</span>, ut <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">principem Arausionensem</span> ad audendum aliquid excitet.\nHic obsidionem aliquam moliri videntur. Quod a caesarianis iniectum fuit in pacis negotio, puto brevi sanatum iri. Et forte diutius nobis Suedis cum Dano quam cum imperatore bellum erit. Polonia quietura videtur, mutato rege ipso per uxoris mortem, senatoribus vero semper pridem ita animatis, ut bellum nobilium quammaxime fugiant. A Moscovita quoque nihil metuendum videtur, quando matrimonium consummari princeps ille non vult nisi Waldomarus Russica sacra amplectatur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.320\">Editiones nostrorum apud vos operum velim procedere. Archiepiscopi Cantuariensis serio crimina doleo, quod in libris sibi dedicatis passus sibi asscribi nomen Angeli et Pontificis et Sanctitatis titulum. Quae omnia in antiquorum libris cuilibet episcopo dantur a presbyteris, ab episcopis, a conciliis, ab imperatoribus. Vides quantum sit mali incidere in iudices et infestos et imperitos.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.035\">Deus te, uxorem, liberos servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">14 Maii 1644.</p>\n</div>\n</div>\n"
+}

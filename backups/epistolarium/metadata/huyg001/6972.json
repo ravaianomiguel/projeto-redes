@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-05-01 (Huygens, Constantijn - Estrades, Godefroi d')",
+                "id": "huyg001/6972"
+            },
+            {
+                "score": "60%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "59%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "59%",
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2349"
+            },
+            {
+                "score": "58%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "58%",
+                "title": "1659-09-18 (Huygens, Christiaan - Bellair, Charles)",
+                "id": "huyg003/0667"
+            },
+            {
+                "score": "57%",
+                "title": "1638-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3577"
+            },
+            {
+                "score": "57%",
+                "title": "1637-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3136"
+            },
+            {
+                "score": "57%",
+                "title": "1686-02-07 (Huygens, Constantijn - Blisson)",
+                "id": "huyg001/7237"
+            },
+            {
+                "score": "57%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-05-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Putten (nl)]",
+        "recipient": "Estrades, Godefroi d' (1607-1686)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6972",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6972",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.221\">Onder hen, die onlangs door een deel van uw garnizoen te Putten gevangen zijn genomen, is mijn bloedverwant <span class=\"upername\">Stapel</span>; wilt gij het uwe doen, dat hij spoedig weer in vrijheid wordt gesteld?</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.221\">A la Haye, ce prem.<span class=\"sup\">r</span> de May 1675.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "87%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "87%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "87%",
+                "title": "1641-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5312"
+            },
+            {
+                "score": "87%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "87%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "87%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "87%",
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1038"
+            },
+            {
+                "score": "87%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "86%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oblig\u00e9",
+            "promesse",
+            "tenir",
+            "envoyer",
+            "livre",
+            "lieu"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/5354",
+        "extra": {
+            "alt_id": [
+                "AM5-218-354",
+                "AT",
+                "EJB395"
+            ]
+        },
+        "date": "1642-10-06",
+        "language": "French"
+    },
+    "pid": "desc004/5354",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.430\">Le livre que vous avez pris la peine de m'envoyer est\nencore venu assez \u00e0 temps pour ce que j'en avais \u00e0 faire, qui\nn'\u00e9tait que pour l'envoyer \u00e0 M.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">van Surck</span> en un lieu o\u00f9 il\na dessein de faire un jardin, et ce livre l'y a encore trouv\u00e9,\nm\u00eame je crois qu'il ne commencera point \u00e0 s'en servir pour\ncette ann\u00e9e; mais je vous suis extr\u00eamement oblig\u00e9 de ce que\nvous avez daign\u00e9 vous souvenir si longtemps \u00e0 mon sujet\nd'une chose de si peu d'importance.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.562\">Vous n'avez point de quoi vous plaindre de\nMonsieur <span class=\"rpername\" title=\"Pollotti, Alfonso (1603-1668)\">De Pollot</span> pour m'avoir somm\u00e9 de vous tenir promesse, car\ncomme les moindres de vos volont\u00e9s me tiennent lieu de\ncommandements, aussi veux-je bien \u00eatre oblig\u00e9 \u00e0 vous tenir\ntoutes mes paroles, autant que si c'\u00e9taient des promesses tr\u00e8s\nexpresses. Mais parce que, quelque promesse qu'on puisse\navoir faite, on n'est jamais oblig\u00e9 \u00e0 l'impossible, et que je ne\nvois gu\u00e8re rien de possible touchant le l\u00e8vement des eaux qui\nvaille mieux que ce qui est en pratique, j'ai bien peur de ne\nvous pouvoir satisfaire. Je me r\u00e9serve \u00e0 vous dire de bouche\ntout le peu que j'y puis comprendre, et je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.438\">Monsieur,\n<br/>Votre tr\u00e8s ob\u00e9issant et tr\u00e8s passionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.272\">D'Endegeest, le 6 Octobre 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.172\">A Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">De Zuylichem</span>,\n<br/>Chevalier, Conseiller et\n<br/>Secr\u00e9taire de son Altesse,\n<br/>A La Haye.</p>\n</div>\n"
+}

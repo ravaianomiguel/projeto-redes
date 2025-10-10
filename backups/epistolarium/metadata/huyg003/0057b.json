@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-07-12 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0057b"
+            },
+            {
+                "score": "82%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "81%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "81%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "80%",
+                "title": "1659-04 (Huygens, Christiaan - Brunetti, Cosimo)",
+                "id": "huyg003/0608"
+            },
+            {
+                "score": "80%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "80%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "80%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "80%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "80%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "traitt\u00e8",
+            "demonstration",
+            "reste",
+            "peine"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0057a",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0057b",
+        "extra": {},
+        "date": "1648-07-12",
+        "language": "French"
+    },
+    "pid": "huyg003/0057b",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.446\">Il est bien raison que je vous demande pardon de ce que je n'ay pas respondu \u00e0 deux de vos lettres qu'\u00e0 cest'heure. Si j'eusse os\u00e8 attendre encor une sepmaine je vous aurois envoy\u00e8 mon traitt\u00e8 de la chaisne que j'ay nouvellement reveu et corrig\u00e8, et augment\u00e8 de la nouvelle demonstration du premier theor\u00e8me, qui m'a donn\u00e8 plus de peine presque que tout le reste du traitt\u00e8, il a fallu 3 vel 4 lemmata\nquae ad conica spectant devant que de le pouvoir demonstrer, et pourtant j'ay aym\u00e8 mieux prendre toute ceste peine que de bailler la demonstration de <span class=\"rpername\" title=\"Stevin, Simon (1548-1620)\">Stevin</span> pour suffisante, car il me semble qu'elle ne l'est pas.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.368\">Il ne me reste maintenant qu'a descrire mon traitt\u00e8, et je vous l'envoyeray aussi tost, affin que vous en disposiez apres comme bon vous semblera. Nos vacations seront bientost, et quand je seray a la Haye j'espere de voir faire l'experience du Canon laquelle je croy avoir est\u00e9 differ\u00e9e par l'indisposition de mon Pere ou pour mon absence qui suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.426\">Vostre treshumble serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Huygens</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A Breda le 12 de juillet 1648.</p>\n</div>\n</div>\n"
+}

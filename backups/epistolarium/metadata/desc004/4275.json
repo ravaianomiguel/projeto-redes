@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-11-14 (Descartes, Ren\u00e9 - Colvius, Andreas)",
+                "id": "desc004/4275"
+            },
+            {
+                "score": "88%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "87%",
+                "title": "1640-11-18 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4276"
+            },
+            {
+                "score": "87%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "87%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "87%",
+                "title": "1637-02-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1093"
+            },
+            {
+                "score": "87%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "87%",
+                "title": "1636-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1078"
+            },
+            {
+                "score": "87%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            },
+            {
+                "score": "86%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "augustin",
+            "lire",
+            "pense",
+            "saint",
+            "aise"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Colvius, Andreas (1594-1671)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Dordrecht (nl)]",
+        "pid": "desc004/4275",
+        "extra": {
+            "alt_id": [
+                "AM4-209-275",
+                "AT219",
+                "EJB306"
+            ]
+        },
+        "date": "1640-11-14",
+        "language": "French"
+    },
+    "pid": "desc004/4275",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.393\">Vous m'avez oblig\u00e9 de m'avertir du passage de saint\nAugustin, avec lequel mon <span class=\"i\">Je pense, donc je suis</span> a quelque\nrapport; je l'ai \u00e9t\u00e9 lire aujourd'hui en la Biblioth\u00e8que de\ncette Ville, et je trouve qu'il s'en est servi pour prouver la\ncertitude de notre \u00eatre, et ensuite montrer qu'il y a en nous\nquelque image de la Trinit\u00e9, en ce que nous sommes, nous\nsavons que nous sommes, et nous aimons cet \u00eatre et cette\nscience qui est en nous; au lieu que je m'en sers pour faire\nconna\u00eetre que ce <span class=\"i\">moi,</span> qui pense, est <span class=\"i\">une substance immat\u00e9rielle,</span> et qui n'a rien de corporel. Et pour cela seul d'inf\u00e9rer\nqu'on est, de ce qu'on pense, c'est une chose si claire et si\nnaturelle qu'elle aurait pu ais\u00e9ment tomber sous la plume\nde qui que ce soit; mais je ne laisse pas d'\u00eatre bien aise\nd'avoir rencontr\u00e9 en ceci avec saint Augustin, un si grand\npersonnage, quand ce ne serait que pour fermer la bouche\naux petits esprits qui ont t\u00e2ch\u00e9 de regabeler sur ce que j'ai\n\u00e9crit en cet endroit-l\u00e0. Mon petit <span class=\"i\">Trait\u00e9 de M\u00e9taphysique</span> est\nd\u00e9j\u00e0 en chemin pour aller \u00e0 Paris, o\u00f9 je crois qu'on le fera\nimprimer, et il ne m'en est rest\u00e9 ici qu'un brouillon si plein\nde ratures, que j'aurais moi-m\u00eame de la peine \u00e0 le lire, ce qui\nest cause que je ne le puis vous offrir; mais sit\u00f4t qu'il\nsera imprim\u00e9, j'aurai soin de vous en envoyer des premiers,\npuisqu'il vous pla\u00eet me faire la faveur de le vouloir lire, et\nje serai fort aise d'en apprendre votre jugement. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.433\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s acquis serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">De Leyde, ce 14 Nov. 1640.</p>\n</div>\n</div>\n"
+}

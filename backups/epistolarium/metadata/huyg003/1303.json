@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-02 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1303"
+            },
+            {
+                "score": "80%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "80%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "80%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "80%",
+                "title": "1696-09-07 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0175"
+            },
+            {
+                "score": "80%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "80%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "80%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "80%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "79%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1304",
+            "huyg003/1305"
+        ],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1303",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1303",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.078\">Ecce me iterum, sed cum <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Campani</span> Responso, quod a Clarissimo <span class=\"rpername\" title=\"Ricci, Michael Angelo (1619-1692)\">Riccio</span> meo, de quo hebdomade proxime laps\u00e2 ad te scripsi, nudius tertius accepi.\nSi quid vlterius curatum voles, beneficij loco ducam si suggeras: gratissima enim mihi semper erit occasio, qu\u00e0 vel in Te leuissima testari possim esse me ex animo</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.770\">Tui obseruantissimum <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatum Franciscum Slusium</span>.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.590\">Dabam Leodicj 2<span class=\"sup\">da</span> anni 1665, Quem tibi faustum ac felicem rursus apprecor.</p>\n</div>\n</div>\n"
+}

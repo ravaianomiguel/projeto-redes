@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "observatien",
+            "vranckrijck",
+            "schrijven",
+            "verstaen",
+            "water"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1677-02-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0030"
+            },
+            {
+                "score": "89%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "87%",
+                "title": "1680-09-28 (Leeuwenhoek, Antoni van - Gale, Thomas)",
+                "id": "leeu027/0064"
+            },
+            {
+                "score": "87%",
+                "title": "1676-10-30 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0027"
+            },
+            {
+                "score": "86%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            },
+            {
+                "score": "84%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "82%",
+                "title": "1679-10-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0051"
+            },
+            {
+                "score": "82%",
+                "title": "1676-01-22 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0020"
+            },
+            {
+                "score": "82%",
+                "title": "1680-01-16 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0055"
+            },
+            {
+                "score": "81%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "2-192"
+        },
+        "date": "1677-02-15",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0030",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0030",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Delff den 15<span class=\"sup\">e</span> feb<span class=\"sup\">r</span>. 1677.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mijn Heer.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.277\">U E<span class=\"sup\">dts</span> seer aengenamen vanden 9<span class=\"sup\">e</span> deser is mij wel geworden. twas mij lieff te verstaen dat mijne observatien in Vranckrijck aengenaem waren. Wanneer UE<span class=\"sup\">dt</span> schrijven sal becomen hebben, van mijn laeste luijsige observatien, (die ick uijt het schrijven van UE<span class=\"sup\">dts</span> Heer Vader verstaen heb dat UE<span class=\"sup\">dt</span> int Frans soude oversetten, en na Vranckrijck senden) soo versoeck ick off UE<span class=\"sup\">dt</span> \ndie goetheijt gelieft te hebben, omme het selffde antwoort te communiceren,</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.277\">Omme UE<span class=\"sup\">dts</span> missive vorder te beantwoorden, daer mede sal ick noch 2. \u00e1. 3. weecken wachten, omme redenen dat ick bij de observatien, die ick sedert eenigen tijt gedaen heb, (aengaende de levende schepsels in water) sal vermeerderen, met 2. soorten van Water, die ick onder andere daeghlijcx van voornemen ben te observeren, afbreeckende blijve onder des naer presentatie van mijn geringen dienst</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p5\" r=\"1.128\">Mijn Heer.\n<br/>UE<span class=\"sup\">dts</span> Dienstwillige Dienaer\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonj Leeuwenhoeck</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.321\">Wel Edele Heer\n<br/>D Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr: Huijgens\n<br/>Van Zuijlichem</span>\n<br/>Hage.</p>\n</div>\n"
+}

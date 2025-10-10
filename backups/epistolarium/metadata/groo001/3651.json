@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06-30 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3651"
+            },
+            {
+                "score": "74%",
+                "title": "1638-12-06 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3879"
+            },
+            {
+                "score": "73%",
+                "title": "1638-09-20 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3771"
+            },
+            {
+                "score": "73%",
+                "title": "1641-06-17 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5235"
+            },
+            {
+                "score": "73%",
+                "title": "1636-12-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2862"
+            },
+            {
+                "score": "73%",
+                "title": "1644-05-30 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6885"
+            },
+            {
+                "score": "72%",
+                "title": "1636-09-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2746"
+            },
+            {
+                "score": "72%",
+                "title": "1641-08-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5307"
+            },
+            {
+                "score": "72%",
+                "title": "1641-08-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5328"
+            },
+            {
+                "score": "72%",
+                "title": "1642-07-14 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5788"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "omnes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3651",
+        "extra": {},
+        "date": "1638-06-30",
+        "language": "Latin"
+    },
+    "pid": "groo001/3651",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.425\">Amstelodami quid egerim heri ad vos scripsi, nunc etiam hanc occasionem nactus mitto tibi quas Amstelodamo accipio literas has cum Psalmis Germanico carmine redditis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.191\">Audio hic milites ad quatuor mille ab electore collectos in Ordinum fidem transsituros, ita ut ab ea parte vix aliquid boni sperandum sit.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.108\">Omnes hic nostri bene valent et vos omnes salutant.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.078\">Deum precor, venerande parens, ut vobis omnis (!) ex votis procedant.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Hagae Comitis, XXX Iunij MDCXXXVIII.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.159\"><span class=\"i\">Onder aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> <span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Johan Crus Jesparson</span>.</p>\n<p lang=\"de\" n=\"p9\" r=\"1.064\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 30 Iunij 1638 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.210\"><span class=\"i\">En boven aan de brief:</span> Rec. 4 Augusti.</p>\n</div>\n"
+}

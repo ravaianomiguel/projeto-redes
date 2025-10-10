@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-01-24 (Vaisse, J.C. - Huygens, Constantijn)",
+                "id": "huyg001/4528"
+            },
+            {
+                "score": "83%",
+                "title": "1676-01-25 (Huygens, Constantijn - Broeckhuijsen, van)",
+                "id": "huyg001/7003"
+            },
+            {
+                "score": "78%",
+                "title": "1635-01-11 (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/1058"
+            },
+            {
+                "score": "76%",
+                "title": "1642 (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/2977"
+            },
+            {
+                "score": "72%",
+                "title": "1638-07-01 (Huygens, Constantijn - Pontanus, Johannes Isacus)",
+                "id": "huyg001/1870"
+            },
+            {
+                "score": "69%",
+                "title": "1615 (Huygens, Constantijn - ?)",
+                "id": "huyg001/0015"
+            },
+            {
+                "score": "68%",
+                "title": "1636-01-23 (Huygens, Constantijn - Vossius, Gerardus Johannes)",
+                "id": "huyg001/1341"
+            },
+            {
+                "score": "68%",
+                "title": "1636-08-03 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1414"
+            },
+            {
+                "score": "68%",
+                "title": "1658-04-15 (Gevaerts, Jan Caspar - Huygens, Constantijn)",
+                "id": "huyg001/5580"
+            },
+            {
+                "score": "67%",
+                "title": "1657-08-02 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5552"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vaisse, J.C. (fl. 1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4528",
+        "extra": {},
+        "date": "1647-01-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4528",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.379\">Hartelijk dank voor het zenden van uw boek.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, le 24<span class=\"sup\">e</span> Janvier 1647.</p>\n</div>\n</div>\n"
+}

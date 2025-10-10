@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-05 (Groot, Hugo de - Sarrau, Claude)",
+                "id": "groo001/4547"
+            },
+            {
+                "score": "87%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "87%",
+                "title": "1642-03-22 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/5646"
+            },
+            {
+                "score": "87%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "86%",
+                "title": "1640-04-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4599"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1637-10-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3310"
+            },
+            {
+                "score": "86%",
+                "title": "1620-04-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0600"
+            },
+            {
+                "score": "86%",
+                "title": "1640-04-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4589"
+            },
+            {
+                "score": "86%",
+                "title": "1640-03-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4568"
+            },
+            {
+                "score": "86%",
+                "title": "1632-03-15 (Groot, Hugo de - Groot, Johan Hugo de)",
+                "id": "groo001/1753"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "christianae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Sarrau, Claude (1600-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Rouen (fr)]",
+        "pid": "groo001/4547",
+        "extra": {},
+        "date": "1640-03-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/4547",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.053\">Vir nobilissime et amplissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.333\">Mitto librum nostrum de Veritate Religionis Christianae additis testimoniis, partum doloris quondam mei, nunc apud Deum monumentum gratiarum actionis. Te cum semper fecerim plurimi, primum esse volui, cui hoc munus offerrem cum precibus, ut, si quid sit inter tot negotia properanti servire rei christianae minus exacte dictum, de eo ut monear emendaturus in editione secutura.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.458\">Tuae Nobilitati addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, V Martii MDCXL.</p>\n</div>\n</div>\n"
+}

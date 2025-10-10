@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-11 (Mylon, Claude - Schooten, Frans van)",
+                "id": "huyg003/0354"
+            },
+            {
+                "score": "70%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "70%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "70%",
+                "title": "1638-11-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3184"
+            },
+            {
+                "score": "70%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "69%",
+                "title": "1638-11-13 (Beaune, Florimond de - Mersenne, Marin)",
+                "id": "desc004/3183"
+            },
+            {
+                "score": "69%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "69%",
+                "title": "1637-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2124"
+            },
+            {
+                "score": "68%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3180"
+            },
+            {
+                "score": "68%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "superficie"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0353",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0354",
+        "extra": {},
+        "date": "1656-11",
+        "language": "French"
+    },
+    "pid": "huyg003/0354",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.549\">Copie d'une lettre de Monsieur <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylon</span> \u00e0 Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">1656 Nov.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.139\">Dans <span class=\"rpername\" title=\"Girard, Albert (1595-1632)\">Albert Girard</span> qui \u00e0 comment\u00e8 <span class=\"rpername\" title=\"Stevin, Simon (1548-1620)\">Stevin</span> il y a une proposition de la raison de la superficie du Triangle sphaerique a toute la superficie de la sphere. Il a bien donn\u00e8 au but, mais il ne demonstre pas.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.334\">Monsieur <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">de Roberval</span> en a trouu\u00e8 la demonstration qui suit que vous trouuerez bien naturelle.</p>\n</div>\n"
+}

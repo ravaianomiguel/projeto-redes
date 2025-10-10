@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-11-11 (Bannius, Johannes Albertus - Huygens, Constantijn)",
+                "id": "huyg001/3182"
+            },
+            {
+                "score": "63%",
+                "title": "1599 (Groot, Hugo de - Meursius, Johannes)",
+                "id": "groo001/0012"
+            },
+            {
+                "score": "63%",
+                "title": "1614-05-30 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0343"
+            },
+            {
+                "score": "63%",
+                "title": "1660-02-16 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0720"
+            },
+            {
+                "score": "63%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "63%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "63%",
+                "title": "1640-04-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4585"
+            },
+            {
+                "score": "63%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "62%",
+                "title": "1642-04-24 (Meursius, Johannes - Groot, Hugo de)",
+                "id": "groo001/5693"
+            },
+            {
+                "score": "62%",
+                "title": "1642-02-10 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5598"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bannius, Johannes Albertus (1598-1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Haarlem (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3182",
+        "extra": {},
+        "date": "1642-11-11",
+        "language": "Latin"
+    },
+    "pid": "huyg001/3182",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.181\">Astante et expectante <span class=\"rpername\" title=\"Spijck, Johannes (-1648)\">Spykio</span> hosce quaterniones perlegi, quos jam mitto, et data occasione alia capitula etiam transmittam. Interea vero libri e prelo venient, tibi post quindenam circiter offerendi. Ubi ex <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenno</span> conditionem <span class=\"rpername\" title=\"Dumanoir, Guillaume (1615-1697)\">Guil. Manourij</span> intellexeris et me certiorem feceris, addam responsionem ad literas illius.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Harlemi, XI Novemb. 1642.</p>\n</div>\n<p lang=\"it\" n=\"p3\" r=\"1.110\">Monochordon ex meliori ligno paratur postea mittendum.</p>\n</div>\n"
+}

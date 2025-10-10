@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-07-04? (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0632"
+            },
+            {
+                "score": "66%",
+                "title": "1638-11/1638-12 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3185"
+            },
+            {
+                "score": "65%",
+                "title": "1629-10-26 (Ferrier, Jean - Descartes, Ren\u00e9)",
+                "id": "desc004/1019"
+            },
+            {
+                "score": "65%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/3178"
+            },
+            {
+                "score": "65%",
+                "title": "1678-10-21 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2143"
+            },
+            {
+                "score": "64%",
+                "title": "1669-09-07 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1759"
+            },
+            {
+                "score": "63%",
+                "title": "1683-08-04 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2310"
+            },
+            {
+                "score": "62%",
+                "title": "1659-02-07 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0586"
+            },
+            {
+                "score": "62%",
+                "title": "1659-07-04 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0633"
+            },
+            {
+                "score": "62%",
+                "title": "1642 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5358"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ro\u00fce",
+            "figure",
+            "ro\u00fces",
+            "piece",
+            "seconde",
+            "chiffres",
+            "cran",
+            "dixaines",
+            "marqu\u00e9e",
+            "cassette",
+            "appuy\u00e9e",
+            "pousse",
+            "tambour",
+            "premiere",
+            "tourner",
+            "cost\u00e9",
+            "profil",
+            "machine",
+            "embas",
+            "pointes"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0631",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bellair, Charles (-1659)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Vaumurier (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0632",
+        "extra": {},
+        "date": "1659-07-04?",
+        "language": "French"
+    },
+    "pid": "huyg003/0632",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.295\">Explication de la Machine de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> par laquelle on pratique l'Arithmetique.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.697\">Celle que j'ay entre les mains n'est que pour les nombres entiers. Elle ne peut s'estendre que jusques aux dixaines de mille: C'est a dire que le plus grand nombre qu'elle puisse monstrer est 99999.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.342\">Cette machine a l'exterieur paroist comme vne petite cassette de cuiure bord\u00e9e par haut et par bas de deux petites moulures d'Ebene, et souten\u00fce sur 4 petites pommes aussy d'\u00e9bene.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.316\">La feuille marqu\u00e9e <span class=\"i\">Premiere figure</span> montre la grandeur du dessus de cette cassette et ce qui y paroist.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.561\">Les lettres A, B, C, D, E marquent 5 cercles qui sont vn peu \u00e9leuez sur chacun desquels les 10 caracteres des chiffres sont escrits, et ces cercles sont fixes.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.419\">Au dedans de ces cercles les lettres F, G, H, I, K marquent autant de roues, qui ont chacune 10 crans et dont chaque cran (la ro\u00fce demeurant en sa libert\u00e9) se met toujours vis \u00e0 vis de quelqu'vn des chiffres.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.345\">On fait tourner ces roues contre lordre des chiffres (car elles ne s\u00e7auroient aller\nde l'autre cost\u00e9) mettant vn petit baston dans lequel des crans l'on veut. On ne leur fait jamais faire vn tour entier sans leuer le baston, car on rencontre en chemin la piece marqu\u00e9e L qui est fixe.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.855\">La ro\u00fce F est pour les nombres; la ro\u00fce G pour les dixaines, &c.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.451\">Au dessus et vis a vis de chacune de ces ro\u00fces il y a vne ouuerture deux fois aussy longue que large aux endroits marquez M, N, O, P, Q, a chacune desquelles ouuertures il paroist vn tambour qui est enferm\u00e9 dans la cassette et qui en tournant decouure diuers chiffres.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.410\">Il y a vne regle de cuiure marqu\u00e9e R qui coule dans les fentes S, T, en la poussant par ses deux bouts V, X, qui sont retroussez et tournez comme Y, Z. Cette regle est pour cacher tousjours la moiti\u00e9 de chacun de ces trous. Car quand on veut faire l'addition on la pousse enhaut pour decouurir les chiffres d'embas, quon y voit ponctuez. Et quand on veut faire la soustraction on decouure ceux denhaut. Par exemple en faisant aduancer la ro\u00fce F d'vn cran au lieu de I qui est sous M il viendra O, et au lieu de ce 8 il viendra 9 car ce n'est qu'vn mesme tambour comme il se verra plus clairement dans la seconde figure; ou il est a remarquer que ces chiffres sont sur la partie denhaut de chaque tambour dans vn ordre contraire a ceux dembas.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.393\">La seconde figure represente le dedans de la cassette comme si on la voyoit ouuerte par le cost\u00e9 marqu\u00e9 Y dans la premiere figure. On voit aussy le profil du dehors car <span class=\"i\">a</span>, <span class=\"i\">a</span>, sont de petites moulures d'ebene enhaut et embas; et <span class=\"i\">b</span>, <span class=\"i\">b</span>, des pommes de mesme bois.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.468\">Le haut de cette figure depuis <span class=\"i\">c</span> jusques <span class=\"i\">a</span>, <span class=\"i\">d</span>, est le profil de la premiere figure veue par le cost\u00e9 Y. A de cette seconde figure est l'epaisseur du cercle A de la premiere. F est l'epaisseur de la ro\u00fce F. L est l'arrest L de la premiere figure veu par le cost\u00e9. <span class=\"i\">e</span>, est louuerture marqu\u00e9e dans la premiere figure au dessous de M. <span class=\"i\">g</span>, est le tambour sur lequel sont escrits les chiffres qui paroissent les vns apres les autres par cette ouuerture. Je n'ay point icy figur\u00e9 le profil de la regle R.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.369\">Maintenant pour expliquer le dedans, il est visible qu'en faisant tourner la ro\u00fce F on fera aussy tourner la ro\u00fce <span class=\"i\">h</span>, et par son moyen les ro\u00fces <span class=\"i\">i</span>, <span class=\"i\">l</span>, <span class=\"i\">m</span>, qui sont toutes trois sur vn mesme axe; et ensuitte la ro\u00fce <span class=\"i\">n</span>, tournera et le tambour <span class=\"i\">g.</span> Toutes ces ro\u00fces ont chacune dix pointes ou dents, horsmis la ro\u00fce <span class=\"i\">i</span>, qui en a 20, mais elle fait la mesme chose que si elle n'en auoit que dix, car la ro\u00fce <span class=\"i\">h</span>, en prend tousjours deux a la fois.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.385\">La 3<span class=\"sup\">e</span>. figure represente le dedans de la cassette comme si le deuant en estoit ouuert. Il n'est pas besoin d'vne particuliere explication de chaque piece, si ce n'est d'vne dont il n'a point encore est\u00e9 parl\u00e9; car pour les autres on les entendra facilement, parce qu'elles se voyent toutes par le cost\u00e9 dans la seconde figure. Cette piece est dans la feuille de la 3<span class=\"sup\">e</span>. figure cott\u00e9e par les lettres <span class=\"i\">r</span>, et <span class=\"i\">s.</span> La lettre <span class=\"i\">r</span> la represente ve\u00fce par le dessus; et la lettre <span class=\"i\">s</span>, par le cost\u00e9.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.118\">Elle se met aux endroits <span class=\"i\">t</span>, et, <span class=\"i\">u</span> de la seconde figure; en sorte que <span class=\"i\">t</span>, et <span class=\"i\">u</span>, de la seconde figure representent <span class=\"i\">t</span>, et <span class=\"i\">u</span>, de la piece <span class=\"i\">r</span>; et elle a son mouuement fur l'axe <span class=\"i\">x.</span></p>\n<p lang=\"fr\" n=\"p16\" r=\"1.329\">Cette piece s'appuye sur les pointes de la ro\u00fce <span class=\"i\">l</span>, de la seconde figure vers le haut de cette ro\u00fce, permettant a cette ro\u00fce de tourner dvn cost\u00e9, et l'empeschant de tourner de l'autre. Lon en voit 5 figur\u00e9es par le cost\u00e9 dans la 3<span class=\"sup\">e</span> figure.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.364\">Il ne reste plus qu'vne piece a expliquer qui est la plus dificile de toutes. Je ne s\u00e7ay si je pourray bien la faire entendre. Elle est represent\u00e9e dans la feuille de la seconde figure en 2 manieres, A, la fait voir par le dessous, et B par le cost\u00e9. Elle sert a faire passer le mouuement d'vne roue a l'autre par sa pesanteur.</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.459\">Les endroits + et <span class=\"figure\"><img alt=\"[huyg003oeuv02fi47.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi47.gif\"/></span> de la figure A, se mettent aux endroits marquez + et <span class=\"figure\"><img alt=\"[huyg003oeuv02fi47.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi47.gif\"/></span> dans laxe des ro\u00fces <span class=\"i\">i</span>, <span class=\"i\">l</span>, de la seconde figure; et l'endroit marqu\u00e9 <span class=\"figure\"><img alt=\"[huyg003oeuv02fi53.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi53.gif\"/></span> se place entre les 2 ro\u00fces <span class=\"i\">i</span>, <span class=\"i\">l</span>, en sorte que lors que ces ro\u00fces tournent, la barre qui est entre les deux marqu\u00e9e \u2731 se met dans le cran <span class=\"figure\"><img alt=\"[huyg003oeuv02fi53.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02fi53.gif\"/></span> de la figure B et la leue: Puis l'autre barre marqu\u00e9e \u21f8 entre les 2 mesmes ro\u00fces prend la mesme piece par lendroit \u2652 et la leue encore plus haut; et si ces ro\u00fces continuent de tourner cette piece s'echape et tombant embas va se reposer par l'endroit marqu\u00e9 <span class=\"i\">\u03d5</span> sur lappuy marque <span class=\"i\">\u03d5</span> dans la seconde figure.</p>\n<p lang=\"fr\" n=\"p19\" r=\"1.495\">Mais il faut remarquer que la petite piece \u2653 \u2648 \u2649 est mobile sur laxe \u2653, qu'elle est press\u00e9e par vn ressort \u2206 \u2651 qui la pousse tousjours vers le centre, et que cette piece glissant par sa concauit\u00e9 \u2648 \u22c0 sur les pointes de la ro\u00fce qui dans la machine des dixaines est semblable a la ro\u00fce <span class=\"i\">l</span> dans la machine des nombres, a tousjours son extremit\u00e9 \u2653 \u2648 appuy\u00e9e contre vne des dents de laditte ro\u00fce, ce qui fait que lorsque toute la piece tombe par son poids cette extremit\u00e9 \u2653 \u2648 pousse cette seconde ro\u00fce d'vn cran. Il y a 4 pieces comme celle l\u00e0: La premiere est appuy\u00e9e sur la machine des nombres, et sert a pousser celle des dixaines. La seconde est appuy\u00e9e sur la machine des dixaines et pousse celle des centaines. La 3<span class=\"sup\">e</span> est appuy\u00e9e sur celle des centaines et pousse celle des mille. Et la 4<span class=\"sup\">e</span> est appuy\u00e9e sur celle des mille et pousse celle des dix milles. D'ou il arriue que quand toutes ces pieces sont leu\u00e9es et prestes a tomber (qui est lors qu'aux trous de laddition tous les 9 paroissent) si on adjouste 1, cest a dire, si on fait marcher la ro\u00fce des vnitez F de la premiere figure vn cran toutes ces pieces venant a tomber les vnes apres les autres font passer tres promptement ce mouuement de la premiere ro\u00fce jusques a la derniere. Et au lieu de tous les 9 qui paroissoient il vient des zero en leur place.</p>\n</div>\n"
+}

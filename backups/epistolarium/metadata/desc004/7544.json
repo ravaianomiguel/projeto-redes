@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-08 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7544"
+            },
+            {
+                "score": "87%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "86%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "85%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "85%",
+                "title": "1637-05 (Descartes, Ren\u00e9 - Habert de C\u00e9risy, Germain)",
+                "id": "desc004/1103"
+            },
+            {
+                "score": "85%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7609"
+            },
+            {
+                "score": "85%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "85%",
+                "title": "1630-12-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1038"
+            },
+            {
+                "score": "85%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "85%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "p\u00e8res",
+            "honorer",
+            "sujet",
+            "\u00e9crire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Charlet, \u00c9tienne (1570-1652)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7544",
+        "extra": {
+            "alt_id": [
+                "AM7-138-544",
+                "AT224",
+                "EJB314"
+            ]
+        },
+        "date": "1646-08",
+        "language": "French"
+    },
+    "pid": "desc004/7544",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.572\">Je sais que vous avez tant d'occupations, qui valent\nmieux que de lire les lettres d'une personne qui n'est point\ncapable de vous rendre aucun service, que je fais scrupule\nde vous importuner des miennes, lorsque je n'ai point\nd'autre sujet de vous \u00e9crire, que pour vous assurer du z\u00e8le\nque j'ai \u00e0 vous honorer. Mais pour ce qu'il y a ici quelques\npersonnes, qui me veulent persuader que plusieurs des P\u00e8res\nde votre Compagnie parlent d\u00e9savantageusement de mes\n\u00e9crits, et que cela incite un de mes amis \u00e0 \u00e9crire un trait\u00e9\ndans lequel il veut faire une ample comparaison de la Philosophie qui s'enseigne en vos \u00e9coles avec celle que j'ai\npubli\u00e9e, afin qu'en montrant ce qu'il pense \u00eatre mauvais\ndans l'une, il fasse d'autant mieux voir ce qu'il juge meilleur\nen l'autre, j'ai cru ne devoir pas consentir \u00e0 ce dessein, que\nje ne vous en eusse auparavant averti, et suppli\u00e9 de me\nprescrire ce que vous jugez que je dois faire. L'obligation\nque j'ai \u00e0 vos P\u00e8res de toute l'institution de ma jeunesse,\nl'inclination tr\u00e8s particuli\u00e8re que j'ai toujours eue \u00e0 les\nhonorer, et celle que j'ai aussi \u00e0 pr\u00e9f\u00e9rer les voies douces\net amiables \u00e0 celles qui peuvent d\u00e9plaire, seraient des raisons\nassez fortes pour m'obliger \u00e0 prier cet ami de vouloir exercer\nsa plume sur quelque autre sujet, o\u00f9 je ne fusse point\nm\u00eal\u00e9, si je n'\u00e9tais comme forc\u00e9 de pencher de l'autre c\u00f4t\u00e9,\npar le tort qu'on dit que cela me fait, et par la r\u00e8gle de pru<span class=\"pageBreak\"/>dence qui m'apprend qu'il vaut beaucoup mieux avoir des\nennemis d\u00e9clar\u00e9s que couverts; principalement en telle\noccasion, o\u00f9 n'\u00e9tant question que d'honneur, d'autant que\nla querelle \u00e9clatera plus, d'autant sera-t-elle plus avantageuse \u00e0 celui qui aura juste cause. Mais le respect que je\nvous dois, et l'affection que vous m'avez toujours fait la\nfaveur de me t\u00e9moigner, a plus de force sur moi qu'aucune\nautre chose, et fait que je d\u00e9sire attendre vos commandements sur ce sujet; et je ne souhaite rien tant que de vous</p>\n</div>\n"
+}

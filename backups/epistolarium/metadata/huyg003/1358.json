@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-03-26 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1358"
+            },
+            {
+                "score": "81%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "81%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "81%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "81%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "81%",
+                "title": "1663-10-20 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1156"
+            },
+            {
+                "score": "81%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "81%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "81%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "80%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-03-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1360",
+            "huyg003/1359"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1358",
+        "language": "French"
+    },
+    "pid": "huyg003/1358",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">26 Mars.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.468\">Je l'aurois remerci\u00e8 plus tost si je n'avois est\u00e8 a Amsterdam ou j'ay confer\u00e8 avec des Pilotes et gens de mer touchant l'affaire des Longitudes. Je vous envoie pourtant les lettres que vous m'avez conseill\u00e8 d'escrire remettant a vostre prudence si vous les delivrerez ou non. J'ay donn\u00e8 ordre pour l'horologe qu'il demande, je l'ay ordonn\u00e8 pour servir en chambre et non pas dans une boete telle qu'on les suspend dans les vaisseaux, qui vous auroit est\u00e8 incommode, scachant bien que vous voulez seulement connoistre ce qu'il y a de nouveau dans la derniere invention et combien elle est exacte.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.545\">J'ay est\u00e8 extremement marry de la mort de Monsieur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">de Fermat</span>, de qui j'esperois tousjours les belles choses qu'il pouvoit donner et qui solebat nostras esse aliquid putare nugas. J'avois aussi quelques questions dignes de luy que je m'en allay luy proposer lors que je receus cette triste nouvelle. J'espere cependant qu'on ne laissera pas perdre ce qu'il y reste de ses escrits, et puis que vous avez tousjours est\u00e8 de ses intimes amis, je ne doute pas que vostre intervention aupres de ses heritiers ne soit de grande efficace pour tirer de l'obscurit\u00e8 de si excellentes reliques.</p>\n</div>\n"
+}

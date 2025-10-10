@@ -1,0 +1,89 @@
+{
+    "keywords": {
+        "words": [
+            "aquae",
+            "effluentis",
+            "transitur",
+            "fundi",
+            "foramen",
+            "vase",
+            "sursum",
+            "altitudo",
+            "altitudinem",
+            "quomodo",
+            "intelligo",
+            "nescio",
+            "unde",
+            "quantum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2543"
+            },
+            {
+                "score": "84%",
+                "title": "1690 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2698"
+            },
+            {
+                "score": "75%",
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0015"
+            },
+            {
+                "score": "75%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fromondus, Libertus)",
+                "id": "desc004/2120"
+            },
+            {
+                "score": "75%",
+                "title": "1662-09-25 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1065"
+            },
+            {
+                "score": "74%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "73%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "73%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "73%",
+                "title": "1637-09-13 (Fromondus, Libertus - Descartes, Ren\u00e9)",
+                "id": "desc004/1117"
+            },
+            {
+                "score": "73%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1689",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2543",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2543",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.011\">ad prop. 37 lib. 2 pag. 330.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.257\">Videtur errare autor in hac supputatione aquae effluentis, aut quid sibi vult non intelligo. Si enim aquae in vase altitudo est A, quomodo vult eam per fundi foramen effluentem motumque sursum convertentem tantum ad altitudinum \u00bd A ascendere quam ad ipsam A altitudinem ascensura sit, ut quotidiana experientia constat, nisi quantum aer impediet. Itaque certum quoque velocitatem effluentis aquae in fundi foramine esse aequalem ei quam corpus ex altitudine A cadens acquireret.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.175\">Unde sequitur tantundem aquae quantum columna foramini incumbens continet effluere eo tempore quo \u00bc altitudinis A transitur a corpore cadente, quia hoc tempus dimidium est ejus quo tota altitudo transitur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.292\">Videtur hic sibi nescio quas tenebras offudisse. Est enim effluvii hujus definitio facilis nec aliunde haberi potest, quam ex eo quod, aqua per foramen effluens, motu sursum converso ascendit ad altitudinem superficiei quam in vase habuit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.212\">Sequentis props.<span class=\"sup\">is</span> 38 priora omnia nihil opus habebant tam longis ambagibus, at cum pag. 335, dicit <span class=\"i\">Pondus autem istud</span> &c. nescio quid velit neque nilum intelligo, nec video proinde quomodo inde concludat quod in coroll. I. dicitur unde si computus &c..</p>\n</div>\n"
+}

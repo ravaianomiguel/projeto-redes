@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "devise",
+            "vagues",
+            "ltesse",
+            "padre",
+            "signor",
+            "belle",
+            "pourroit",
+            "croy",
+            "mettre",
+            "prince"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1686-03-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2414"
+            },
+            {
+                "score": "80%",
+                "title": "1664-05-01 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1230"
+            },
+            {
+                "score": "79%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "78%",
+                "title": "1662-12-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1086"
+            },
+            {
+                "score": "78%",
+                "title": "1661-02-10 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0836"
+            },
+            {
+                "score": "78%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "78%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "78%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "78%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1686-03-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Dieren (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2414",
+        "language": "French"
+    },
+    "pid": "huyg003/2414",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Dieren le 14 de Mars 1686.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.485\">J'attends de vos nouvelles avec impatience parce qu'elles m'en donneront touchant nos verres que sans doubte vous aurez essay\u00e9s; et je ne croy pas que rien vous en puisse avoir empesch\u00e9 si ce n'a est\u00e9 le froid, qui n'a cess\u00e9 que depuis ce midy. pendant que j'escris cecy il fait encor un temps tres beau pour observer Saturne, n'y ayant point de Lune.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.416\">Monsieur le Prince me tourmente pour faire depescher son cachet dont je vous ay parl\u00e9, et ou il est question de mettre quelqu'embleme ou devise sur un des trois costez qu'il a. Je luy ay dit que je n'en avois encore trouv\u00e9 qui fust a mon gr\u00e9 et qu'il seroit honteux d'en emprunter un de quelque livre. A la fin il m'a dit de demander al Signor Padre s'il pourroit trouver son fait. Il semble qu'il faille que la devise exprime quelque sentiment heroique, qui seroit d'autant plus belle si elle pouvoit avoir quelque raport \u00e0 la personne ou a la fortune de Mr. le Prince; mais je n'en trouve pas encore a ma fantaisie. J'ay song\u00e9 qu'on pourroit mettre un rocher\nau milieu de la mer battu des vagues et des vagues et des vents, avec la devise de PERSTO, RESISTO, qui marqueroit une fermet\u00e9 belle et noble, mais les rochers ont servi de tout temps pour ces choses l\u00e0. Je songeray a d'autres choses, mais cependant je vous prie de dire al Signor Padre, que S[on] A[ltesse] voudroit bien, qu'il y songeast aussi.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.382\">Je ne scay comment mess. les Conseillers ses confreres auront est\u00e9 satisfaits de l'employ que S[on] A[ltesse] a donn\u00e9 a Mr. <span class=\"upername\">Petticum</span>, car pour mon Pere cela ne le touche pas.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.332\">Je croy que la semaine prochaine, nous irons encor a la Haye. Adieu.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.343\">Mijn Heer\n<br/>Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Huygens</span> ten huyse van Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuylichem</span> Haghe.</p>\n</div>\n"
+}

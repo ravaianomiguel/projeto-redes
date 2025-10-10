@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-03-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4028"
+            },
+            {
+                "score": "91%",
+                "title": "1638-12-02 (Groot, Hugo de - Gardie, Jacob Pontusson de la)",
+                "id": "groo001/3870"
+            },
+            {
+                "score": "91%",
+                "title": "1636-11-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2853"
+            },
+            {
+                "score": "91%",
+                "title": "1640-12-15 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4974"
+            },
+            {
+                "score": "91%",
+                "title": "1643-02-28 (Groot, Hugo de - ?)",
+                "id": "groo001/6112-01"
+            },
+            {
+                "score": "90%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "90%",
+                "title": "1633-06-01 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1846"
+            },
+            {
+                "score": "90%",
+                "title": "1640-01-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/4472"
+            },
+            {
+                "score": "90%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "90%",
+                "title": "1641-07-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5296"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "splendorem",
+            "gratus",
+            "quicquid",
+            "illustris",
+            "debeo",
+            "regno"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/4028",
+        "extra": {},
+        "date": "1639-03-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/4028",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.039\">Excellentissime atque illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.385\">In homine ingrato semper credidi omnia latere vitia. Essem autem talis, nisi et agnoscerem et profiterer me quicquid habeo splendoris, quicquid fortunae debere Excellentiae vestrae domui. Nunquam quisquam cuiquam tam gratus advenit quam mihi illustris D. <span class=\"upername\">Gabriel Oxenstierna</span> tum ob ea, quae ipsius proximis debeo, tum ob vinculum commune bonarum literarum, in quibus tantum\nfecit profectum, ut, etiamsi in minori fortuna esset, splendorem inde posset consequi, nunc vero splendorem addat familiae splendidissimae.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.307\">Literae mihi Sublimitatis tuae tum per se fuere gratissimae, tum plurimum mihi addunt animi, cum ex iis disco meam in hac legatione operam non sane quam vellem utilem, sed plenam bonae fidei, tam benignis judiciis aestimari. Contendam igitur plus etiam posse quam possum, ne tantos viros regni principes tam prolixe de me meritos aut judicii de me aut bonitatis in me suae poeniteat. Efficiam, ut illustris D. Baro et regem et D. cardinalem et quicquid hic conspici dignum est conspiciat et ab ipsis conspiciatur, quorum, ea est ipsius virtus, non hoc magis, quam illud ipsi erit honorificum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.233\">Illustri D. <span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Crusio</span>, non jam dicam ob ipsius necessitudines, sed ob ipsum singularemque ipsius comitatem, tantum debeo, ut neque potuerim factis id ostendere neque nunc verbis queam praedicare. Sed si verum est, quod philosophi dicunt, gratum jam esse qui gratus esse voluit, illis quidem divitiis abundo; ac proinde, ne tempora regno debita morer, Deum precabor, ut cum regina ac regno, excellentissime et illustrissime domine, Sublimitatem tuam omnesque ejus caritates tegat ac sospitet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.265\">Tuae Sublimitatis cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 9/19 Martii 1639.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.031\"><span class=\"i\">Adres:</span> <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelio Oxenstiernae</span>, Sacrae Reg. Maj. Regnorumque Sueciae Senatori et Cancellario.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-03 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0181"
+            },
+            {
+                "score": "87%",
+                "title": "1654-03-07 (Huygens, Christiaan - Lipstorp, Daniel)",
+                "id": "huyg003/0183"
+            },
+            {
+                "score": "83%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "83%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "83%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "82%",
+                "title": "1651-10-25 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0100"
+            },
+            {
+                "score": "82%",
+                "title": "1658-03-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0475"
+            },
+            {
+                "score": "82%",
+                "title": "1659-02-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0587"
+            },
+            {
+                "score": "82%",
+                "title": "1659-06 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0626"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "diametri",
+            "literis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0182"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0181",
+        "extra": {},
+        "date": "1654-03",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0181",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mart. 1654.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.311\">Saepe me literis tuis interpellari velim mi <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoteni</span> neque ulla unquam minus excusatione opus habuisti quam ista, nuper cum partem literarum Domini\n<span class=\"rpername\" title=\"Lipstorp, Daniel (1631-1684)\">Lipstorpij</span> mihi descriptam misisti. Gaudeo equidem quod Juveni optimo meique studiosissimo omnia pro votis eveniunt, idque literis istis testari volui quas tuis inserturum te promisisti. De studijs Geometricis aliqua addidi, deque novissimo invento nostro ad Circuli dimensionem. Quae ut tu quoque si libeat cujus nimirum ope cognoscere possis, ideo apertam tibi epistolam mittere visum fuit. comprobare quibus rationem diametri ad peripheriam inclusit. Ex trigintangulo autem et 60 angulo inscriptis, quod minor est diametri ad circumferentiam ratio quam 10000000000 ad 31415926533 major autem quam 31415926537; quibus inveniendis polygona fere 400000 laterum adhibere necesse habuit <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vieta</span>, et <span class=\"rpername\" title=\"Ceulen, Ludolf van (1540-1610)\">Ludolphus</span> <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedeam</span> methodum sequuti.</p>\n</div>\n"
+}

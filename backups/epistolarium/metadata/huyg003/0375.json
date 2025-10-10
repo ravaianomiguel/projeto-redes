@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-03-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0375"
+            },
+            {
+                "score": "76%",
+                "title": "1657-03-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0376"
+            },
+            {
+                "score": "75%",
+                "title": "1659-02-13 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0587"
+            },
+            {
+                "score": "73%",
+                "title": "1657-09-27 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0407"
+            },
+            {
+                "score": "72%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "72%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "72%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "72%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "72%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "71%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "milonio"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0375",
+        "extra": {},
+        "date": "1657-03-09",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0375",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Viro Clarissimo Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.200\">Ecce tibi \u00e0 <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonio</span> nostro literas, itemque pagellam quam me quoque inspicere voluit quam ubi commodum erit remittere te mihi velim, propter quaesita Domini <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span>.\nEgo cum nuper Constructionem tuam universalem <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonio</span> mitterem subdubitabam an rect\u00e8 se haberet, atque illi autor fui ut ad examen revocaret, quod et fecisse videbis.\nVerum non tu sed ille deceptus est, quod non animadverterit aequationem quadratoquadraticam quam invenit divisionem recipere, sive tua illa cubica <span class=\"math\">z<span class=\"sup\">3</span> + pzz - aqz - aar</span> pro divisore capiatur sive <span class=\"math\">z - p</span>.\nOmnino igitur sibi constat constructio tua, et profecto pulcherrima est et <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesiana</span> melior\nneque id inficiari potes. Epistolarum <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesij</span> volumen alterum indies expectare nos <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Milonius</span> jubet sed in quo pauca quae ad Mathematicas. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae Com. 9 Mart 1657.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p4\" r=\"1.221\">Aen Mijn Heer Myn Heer <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. van Schooten</span> Professor der Mathematycken inde Universiteyt Tot Leyden.\n<br/>inde Heeresteegh.</p>\n</div>\n"
+}

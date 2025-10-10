@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1734"
+            },
+            {
+                "score": "88%",
+                "title": "1669-05-23 (Nulandt, Franciscus Gulielmus de - Huygens, Christiaan)",
+                "id": "huyg003/1737"
+            },
+            {
+                "score": "85%",
+                "title": "1670 (Huygens, Christiaan - Witt, Johan de)",
+                "id": "huyg003/1823"
+            },
+            {
+                "score": "82%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "82%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "82%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "82%",
+                "title": "1669-01-05 (Huygens, Christiaan - Royal Society)",
+                "id": "huyg003/1693"
+            },
+            {
+                "score": "82%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "79%",
+                "title": "1641-02-07 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4289"
+            },
+            {
+                "score": "78%",
+                "title": "1670-11 (Leibniz, Gottfried Wilhelm - Oldenburg, Henry)",
+                "id": "huyg003/1821"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "occursum",
+            "corpus",
+            "corpora",
+            "moveatur",
+            "corporum",
+            "contactum",
+            "quiescenti",
+            "quiescens",
+            "celeritate",
+            "duro",
+            "quamlibet",
+            "quantitas",
+            "corporis",
+            "partem",
+            "occurrat",
+            "durum",
+            "generalis",
+            "motus",
+            "duorum",
+            "gravitatis"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/1732",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/1734",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1734",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.161\">1. Si Corpori quiescenti duro aliud aequale Corpus durum occurrat, post contactum hoc quidem quiescet, quiescenti vero acquiretur eadem quae fuit in Impellente celeritas.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.396\">2. At si alterum illud Corpus aequale etiam moveatur, feraturque in eadem linea recta, post contactum permutatis invicem celeritatibus ferentur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.115\">3. Corpus quamlibet magnum \u00e0 corpore quamlibet exiguo et qualicunque celeritate impacto movetur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.317\">4. Regula generalis determinandi motum, quem corpora dura per occursum suum directum acquirunt, haec est:</p>\n<p lang=\"la\" n=\"p5\" r=\"1.220\">Sint Corpora A et B, quorum A moveatur celeritate AD, B vero ipsi occurrat, vel in eandem partem moveatur celeritate BD, vel denique quiescat, hoc est, cadat in hoc casu punctum in B Divis\u00e0 line\u00e0 AB in C, (centro gravitatis Corporum\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill94.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill94.gif\"/></div>\nA, B) sumatur CE aequalis CD. Dico, EA habebit celeritatem corporis A post occursum; EB vero, corporis B, et utrumque in eam partem, quam demonstrat Ordo punctorum EA, EB. Quodsi E incidat in punctum A vel B, ad quietem redigentur corpora A vel B.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.329\">5. Quantitas motus duorum Corporum augeri minuive potest per eorum occursum; at semper ibi remanet eadem quantitas versus eandem partem, ablat\u00e2 inde quantitate motus contrarii.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.419\">6. Summa Productorum factorum \u00e0 mole cujuslibet corporis duri, ducta in Quadratum suae Celeritatis, eadem semper est aut\u00e9 et post occursum eorum.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.282\">7. Corpus durum quiescens, accipiet plus motus ab alio corpore duro, se majori minorive, per alicujus tertii, quod mediae fuerit quantitatis, interpositionem, quam si percussum ab eo fuisset immediat\u00e8. Et si corpus illud interpositum, fuerit medium proportionale inter duo reliqua, fortius aget in quiescens.</p>\n\n<p lang=\"la\" n=\"p9\" r=\"1.117\">Considerat Author in his omnibus (ut ipse ait) Corpora ejusdem materiae, sive id vult, ut eorum moles aestimetur ex pondere.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.183\">Caeterum subjungit, notasse se miram quandam Naturae legem, quam demonstrare se posse affirmat in corporibus <span class=\"i\">Sphaericis</span>, quaeque generalis ipsi videtur in reliquis omnibus sive duris sive mollibus, sive directe sive oblique sibi occurrentibus, <span class=\"i\">videlicet</span> Centrum commune Gravitatis duorum, trium, vel quotlibet Corporum, aequaliter semper promoveri versus eandem partem in linea recta, ante et post occursum.</p>\n</div>\n"
+}

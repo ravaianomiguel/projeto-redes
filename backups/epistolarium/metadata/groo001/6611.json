@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-22 (Groot, Hugo de - Bogislaw, Ernst)",
+                "id": "groo001/6611"
+            },
+            {
+                "score": "75%",
+                "title": "1636-09-02 (Groot, Hugo de - Sublet, Fran\u00e7ois)",
+                "id": "groo001/2742"
+            },
+            {
+                "score": "74%",
+                "title": "1635-05-09 (Groot, Hugo de - Otto)",
+                "id": "groo001/2081"
+            },
+            {
+                "score": "74%",
+                "title": "1636-12-02 (Groot, Hugo de - Otto)",
+                "id": "groo001/2864"
+            },
+            {
+                "score": "73%",
+                "title": "1642-07-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5790"
+            },
+            {
+                "score": "72%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "72%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "72%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "72%",
+                "title": "1642-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5935"
+            },
+            {
+                "score": "72%",
+                "title": "1642-12-08 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5989"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "instances",
+            "faictes",
+            "roy"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Bogislaw, Ernst (1620-1684)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Kami\u00e9n Pomorski (pl)]",
+        "pid": "groo001/6611",
+        "extra": {},
+        "date": "1643-12-22",
+        "language": "French"
+    },
+    "pid": "groo001/6611",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.501\">J'ay receu la vostre du 17 Novembre et celle de la <span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">reine de Suede</span>, recommendant vos affaires. J'ay renouvell\u00e9 mes instances que j'avois faictes cy-devant envers les ministres du roy et aussy baill\u00e9 memoire par escrit, afin que selon les promesses qui m'ont est\u00e9 faictes cy-devant, les plenipotentiaires du roy envoy\u00e9s pour la paix puissent estre chargez\nde procurer la restitution de tout ce qui vous appartient. Je croy que cela est faict et ne manquerai pas de temps en temps en faire des instances, tenant en grand honeur, monsieur, de tesmoigner par des effects que je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.476\">de vostre Excellence le tres humble serviteur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">22 Decembre 1643.</p>\n</div>\n</div>\n"
+}

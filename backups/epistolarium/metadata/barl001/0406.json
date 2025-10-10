@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-07 (Barlaeus, Caspar - Boreel, Willem)",
+                "id": "barl001/0406"
+            },
+            {
+                "score": "88%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "88%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "88%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "88%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "88%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "88%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "88%",
+                "title": "1630-12-15 (Groot, Hugo de - Episcopius, Simon)",
+                "id": "groo001/1565"
+            },
+            {
+                "score": "87%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "schola",
+            "reipublicae",
+            "domus",
+            "amici"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Boreel, Willem (1591-1668)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "pid": "barl001/0406",
+        "extra": {},
+        "date": "1640-03-07",
+        "language": "Latin"
+    },
+    "pid": "barl001/0406",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Magnifice <span class=\"rpername\" title=\"Boreel, Willem (1591-1668)\">Boreli</span>,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.281\">Distrahimur singuli in curas varias, nec idem semper agere libet aut meditari. Me modo Schola illustris possidet, modo domus, modo amici. Schola doctorem, domus patrem, amici amicum agnoscunt. Iam apud te posterius hoc ago, ut qua possim demerear mihi addictissimum pectus. Notus tibi est mercator apud nos celebris artis suae peritus N.N. vir multum terris jactatus & alto, qui utriusque fortunae remediis instructissimus res Serenissimi <span class=\"upername\">Daniae Regis</span> hic agit, in cujus fragranti dicitur esse gratia. Sagacitate sui ordinis homines vincit, comitate neminem non in amorem sui pellicit. Habet quod petat ab Amplissimae Reipublicae hujus Coss. quorum cum sis os & interpres, voluit se honestis verbis tibi tradi. Causam ignoro, nec scire satago. Illud peto, ut si quod apud Te est momentum nostri, obsequi velis hujus desideriis, quoad honesti ratio, & Reipublicae, cui te totum vovisti, tranquillitas feret. Ni fallor, cum Imperatore magno judicas diem te perdidisse, quem non impendisti amico.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Vale. 7 Mart. 1640</p>\n</div>\n</div>\n"
+}

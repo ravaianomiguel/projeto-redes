@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02-17 (Huygens, Constantijn - Revius, Jacobus)",
+                "id": "huyg001/2953"
+            },
+            {
+                "score": "39%",
+                "title": "1673-10-14 (Keizer van Semein, Cornelis - Huygens, Constantijn)",
+                "id": "huyg001/6915"
+            },
+            {
+                "score": "37%",
+                "title": "1633-01-29 (Gruterus, Isaac - Huygens, Constantijn)",
+                "id": "huyg001/0756"
+            },
+            {
+                "score": "36%",
+                "title": "1615 (Huygens, Constantijn - ?)",
+                "id": "huyg001/0015"
+            },
+            {
+                "score": "36%",
+                "title": "1672-06-10 (Huygens, Constantijn - F\u00fcrstenberg, Ferdinand von)",
+                "id": "huyg001/6843"
+            },
+            {
+                "score": "35%",
+                "title": "1636-12-11 (Wicquefort, Joachim de - Huygens, Constantijn)",
+                "id": "huyg001/1509"
+            },
+            {
+                "score": "34%",
+                "title": "1652-10-05 (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/5247"
+            },
+            {
+                "score": "33%",
+                "title": "1641-08-29 (Huygens, Constantijn - Potter, Christopher)",
+                "id": "huyg001/2840"
+            },
+            {
+                "score": "32%",
+                "title": "1641-07 (Bleu, Fran\u00e7ois le - Huygens, Constantijn)",
+                "id": "huyg001/2787"
+            },
+            {
+                "score": "30%",
+                "title": "1631-09-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/0633"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Revius, Jacobus (1586-1658)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/2953",
+        "extra": {},
+        "date": "1642-02-17",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2953",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.234\">Ik ben u zeer dankbaar, dat gij mij, een onbekende, in een zoet gedicht hebt toegesproken .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hag. Com., 13 Kal. Mart. 1642.</p>\n</div>\n</div>\n"
+}

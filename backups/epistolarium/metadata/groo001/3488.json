@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03-11 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3488"
+            },
+            {
+                "score": "79%",
+                "title": "1638-03-25 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3505"
+            },
+            {
+                "score": "78%",
+                "title": "1637-12-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3378"
+            },
+            {
+                "score": "77%",
+                "title": "1643-02-05 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6071"
+            },
+            {
+                "score": "77%",
+                "title": "1638-11-11 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3838"
+            },
+            {
+                "score": "77%",
+                "title": "1638-03-31 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3511"
+            },
+            {
+                "score": "76%",
+                "title": "1638-02-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3462"
+            },
+            {
+                "score": "76%",
+                "title": "1643-01-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6061"
+            },
+            {
+                "score": "76%",
+                "title": "1638-05-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3583"
+            },
+            {
+                "score": "75%",
+                "title": "1636-12-03 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/2867"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "duc",
+            "arm\u00e9e"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3488",
+        "extra": {},
+        "date": "1638-03-11",
+        "language": "French"
+    },
+    "pid": "groo001/3488",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.507\">Apr\u00e8s les mauvaises nouvelles que ceux de Basle nous ont envoy\u00e9, et qui estoyent en partie v\u00e9ritables les nostres ayant est\u00e9 au premier pour un peu estriller, on nous mande de Laufenburg l'enti\u00e8re desfaite de l'arm\u00e9e imp\u00e9riale avec la prise de tous les chefs entre lesquels sont le <span class=\"upername\">duc Savelly</span>, <span class=\"rpername\" title=\"Werth, Johann von (1591-1652)\">Jean de Verth</span>, <span class=\"upername\">Sperreuter</span> et d'autres beaucoup, dont sans doute vous aurez desi\u00e0 les particularitez qu'on a mand\u00e9 en poste \u00e0 Paris. Les Austrichiens et leur adh\u00e9rans en sont fort esbahy, surtout les Grisons qui craignent que le roy n'aye quelque desseing contre eux, gardans pourtant soigneusement leur forts de Rhin et l'ambassadeur d'Espagne\nest venu \u00e0 Coire pour leur offrir toute assistance avec 20<span class=\"sup\">m</span> (?) escus qu'il distribue parmy les communaut\u00e9s, et le mesme fait-on \u00e0 Lucerne parmy les Suissez catt. On nous menace cependant d'un' autre plus puissante arm\u00e9e que l'empereur et le <span class=\"rpername\" title=\"Maximilian I, herzog von Bayern (1573-1651)\">duc de Bavi\u00e8re</span> manderont contre le <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc de Veimar</span> et qu'ils prendront le passage par la Suisse du cost\u00e9 de Costance, ce qui en effect causeroit un gran alarme chez nous. Nos protestans se resouissent bien d'un tel succez mais la crainte des menaces du party contraire les destourne de toute bonne r\u00e9solution.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.346\">Apr\u00e8s Pasque ie desseigne de m'en aller en Su\u00e8de, mais laisseray icy mon homme pour continuer la correspondeance, car ie voy qu'autrement ie ne pourray pourvoir \u00e0 mes affaires.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.582\">Je demeure, monsieur,\n<br/>Vostre serviteur tr\u00e8s humble\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.373\">Zurig, ce 1/11 de Mars 1638.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p6\" r=\"1.018\"><span class=\"i\">Adres (met andere hand):</span> M.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.194\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 24 Martii.</p>\n<p lang=\"de\" n=\"p8\" r=\"1.051\"><span class=\"i\">In dorso:</span> 11 Mars 1638 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

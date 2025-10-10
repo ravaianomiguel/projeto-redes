@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Casaubonus, Isaac (1559-1614)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0273",
+        "senderLoc": "[Rotterdam (nl)]",
+        "recipientLoc": "London (gb)",
+        "extra": {},
+        "date": "1613-06-23",
+        "language": "Latin"
+    },
+    "pid": "groo001/0273",
+    "keywords": {
+        "words": [
+            "utenbogardi",
+            "epistolae"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1613-06-23 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "100%",
+                "id": "groo001/0273"
+            },
+            {
+                "title": "1641-10-28 (Groot, Willem de - Groot, Hugo de)",
+                "score": "85%",
+                "id": "groo001/5441"
+            },
+            {
+                "title": "1642-07-05 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/5775"
+            },
+            {
+                "title": "1614-05-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "84%",
+                "id": "groo001/0335"
+            },
+            {
+                "title": "1643-03-27 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/6148"
+            },
+            {
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "score": "84%",
+                "id": "groo001/2302"
+            },
+            {
+                "title": "1642-04-19 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/5684"
+            },
+            {
+                "title": "1640-04-07 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/4589"
+            },
+            {
+                "title": "1643-02-14 (Groot, Hugo de - Groot, Willem de)",
+                "score": "84%",
+                "id": "groo001/6086"
+            },
+            {
+                "title": "1643-02-09 (Groot, Willem de - Groot, Hugo de)",
+                "score": "84%",
+                "id": "groo001/6079"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Casaubonus, Isaac (1559-1614)\">Isaaco Casaubono</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.004\">Amplissime Domine.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.228\">Heri in fasciculo quem ad Legatum Ordinum misi inserui literas ad te in quibus mentionem feci epistolae ab <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardo</span> ad me scriptae, in qua suam de <span class=\"rpername\" title=\"Vorstius, Conradus (1569-1622)\">Vorstianis</span> controversiis sententiam explicat. Forte autem accidit, ut oblitus fuerim eam <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span> epistolam ei epistolae quam ad te scribebam includere. quod erratum nunc ecce corrigo. Atque oro quandoquidem Rex ipse bis mihi imperavit, ut se iis de rebus quae et in mea et in <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardi</span> epistola continentur certiorem facerem, idque per te, molestum tibi ne sit hac in re non tam mihi - qui et ipse tibi multum eo nomine debebo - quam ipsius Maiestati inservire, ut ea scire possit, quae ipsa scitu digna iudicavit. Ego non patiar posthac te ignorare, quis sit Ecclesiae nostrae status.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">XXIII Iunii Kalendarii novi. CI\u0186I\u0186CXIII.</p>\n</div>\n</div>\n"
+}

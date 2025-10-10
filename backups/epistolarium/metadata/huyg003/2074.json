@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "helioscopes",
+            "exemplaire",
+            "inform\u00e9",
+            "hook",
+            "imprim\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2074"
+            },
+            {
+                "score": "69%",
+                "title": "1675-12-23 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2081"
+            },
+            {
+                "score": "67%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "66%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "66%",
+                "title": "1675-10-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2066"
+            },
+            {
+                "score": "66%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "65%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "65%",
+                "title": "1675-06-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2035"
+            },
+            {
+                "score": "65%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "65%",
+                "title": "1675-09-23 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2056"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-11-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2075",
+            "huyg003/2076",
+            "huyg003/2077"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2074",
+        "language": "French"
+    },
+    "pid": "huyg003/2074",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres 8 Nov. 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.418\">Voicy les Transactions o\u00fa ie responds aux accusations de M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>.\nJe le fais auec autant de douceur que i'ay p\u00fb.\nEt si Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> ne l'eut oblig\u00e9 de retracter plusieurs mots de calomnie et de mesdisance, qu'il auoit desia fait imprimer, sans pourtant en debiter des exemplaires, i'eusse est\u00e9 contraint de le traiter plus severement.\nCe livre d'Helioscopes etc. fut imprim\u00e9 \u00e0 l'insceu de nostre President, qui n'en fut inform\u00e9 que par accident; ce qui le fit seulement capable d'en faire changer et effacer les plus rudes passages, me laissant la libert\u00e9 de respondre moy mesme au fait.\nCe que vous pourrez faire de mesme, lorsque vous recevrez le dit imprim\u00e9 d'Helioscopes, dont i'ay baill\u00e9 un Exemplaire au jeune Monsieur <span class=\"upername\">Evelyn</span>, qui est prest \u00e0 faire le traject en France, et de vous salu\u00ebr \u00e0 Paris.\nSi vous trouuez \u00e0 propos de faire inserer vostre vindication (qui ne pourra pas estre separ\u00e9e de la mienne) dans le Journal des Scavans, vous ferez bien d'en envoyer vn Exemplaire au Seig. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> mesme, avec son addresse, dans vne lettre cachet\u00e9e; tout soubs mon couvert address\u00e9 comme de coustume \u00e0 Monsieur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Grubendol</span>.\nMonsieur <span class=\"rpername\" title=\"Alenc\u00e9, Joachim d' (-1707)\">Dalence</span> m'en envoiera \u00e0 moy vn autre exemplaire, comme de coutume; \u00e0 sin que ie scache l'importance de vostre responce, aussi bien que nostre Calomniateur.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.441\">Nous attendons \u00e0 tout moment vostre montre d'or auec des minutes; et cela tant plus, que celle que nous avons est tout \u00e0 fait en desordre, s'arrestant fort souvent, et nos ouvriers n'y pouvant remedier, \u00e0 ce qu'on a inform\u00e9</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur H.O.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span> dans la bibliotheque du Roy \u00e0 Paris.\n<br/>3-6</p>\n</div>\n"
+}

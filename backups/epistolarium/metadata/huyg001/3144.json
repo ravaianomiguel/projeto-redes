@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-11 (Huygens, Constantijn - Morgan, Charles)",
+                "id": "huyg001/3144"
+            },
+            {
+                "score": "66%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "66%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "66%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "id": "desc004/8678"
+            },
+            {
+                "score": "66%",
+                "title": "1647-05-24 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/7596"
+            },
+            {
+                "score": "65%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "65%",
+                "title": "1656-01-14 (Conrart, Valentin - Huygens, Christiaan)",
+                "id": "huyg003/0255"
+            },
+            {
+                "score": "65%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "65%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "65%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Morgan, Charles (1575-1642)",
+        "senderLoc": "[Budberg (de)]",
+        "recipientLoc": "[Bergen op Zoom (nl)]",
+        "pid": "huyg001/3144",
+        "extra": {},
+        "date": "1642-09-11",
+        "language": "French"
+    },
+    "pid": "huyg001/3144",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.317\">Les trois hommes de chascune compagnie angloise que demande M. <span class=\"rpername\" title=\"Nassau, Lodewijk van (1602-1665)\">de Beverweert</span> en vostre garnison par sa lettre cy joincte, est une courtoisie que toute vostre nation luy accorde. C'est pourquoy j'ay bien voullu adjouster ceste miene priere \u00e0 la siene, \u00e0 ce que ne vueillez luy en faire plus de difficult\u00e9 qu'aucun autre, et ce pour cause. Je m'en repose entierement en vostre prudence, discretion et civilit\u00e9, et vous supplie de me croire tousjours ....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">11<span class=\"sup\">e</span> Sept. 1642.</p>\n</div>\n</div>\n"
+}

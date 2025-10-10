@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "horologes",
+            "cause"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-12-25 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1290"
+            },
+            {
+                "score": "79%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "78%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "78%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "78%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "78%",
+                "title": "1665-02-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1338"
+            },
+            {
+                "score": "77%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "77%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "77%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "77%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-12-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1290",
+        "language": "French"
+    },
+    "pid": "huyg003/1290",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.175\">a mon Pere</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">25 decembre 1664.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.315\">Probleme de la nappe, comment a entendre. Cercle de fer. Privilege cousteroit la. <span class=\"rpername\" title=\"Beaumont, Herbert van (1607-1679)\">Beaumont</span> et <span class=\"rpername\" title=\"Witt, Johan de (1625-1672)\">de Wit</span> pour rien. est\u00e9 dans l'assemblee. Observation de la\nComete. Je n'ay pas veu ce livre de <span class=\"upername\">Schottus</span>. Ne faut pas faire beaucoup d'estat de son jugement.\n<span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Keplerus</span> jusqu'icy a le mieux rencontr\u00e8. ce qu'il escrit des horologes a pendule sans parler de moy. l'Instruction pour les horologes se traduira. <span class=\"upername\">Tisselstein</span>. lettre du <span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">duc de Roannes</span>. Je suis fort aise du bon succes de sa negotiation, a cause du Prince, a cause de son retour, et encore a cause de ma pension. Nid des Indes.</p>\n</div>\n"
+}

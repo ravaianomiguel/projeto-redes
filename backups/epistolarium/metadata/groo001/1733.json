@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Uytenbogaert, Johannes (1557-1644)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/1733",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1632-01-22",
+        "language": "Dutch"
+    },
+    "pid": "groo001/1733",
+    "keywords": {
+        "words": [
+            "uitermaeten",
+            "boek"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1632-01-22 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "score": "100%",
+                "id": "groo001/1733"
+            },
+            {
+                "title": "1658-01-23 (Huygens, Constantijn - Marselaer, Frederik van)",
+                "score": "44%",
+                "id": "huyg001/5567"
+            },
+            {
+                "title": "1657-08-02 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "score": "39%",
+                "id": "huyg001/5552"
+            },
+            {
+                "title": "1653-05-11 (Huygens, Constantijn - Brederode, Johan Wolfert van)",
+                "score": "36%",
+                "id": "huyg001/5292"
+            },
+            {
+                "title": "1635-11-17 (Huygens, Constantijn - Vossius, Gerardus Johannes)",
+                "score": "35%",
+                "id": "huyg001/1298"
+            },
+            {
+                "title": "1639-06-23 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "score": "35%",
+                "id": "huyg001/2137"
+            },
+            {
+                "title": "1634-10-27 (Dieu, Lodewijk de - Huygens, Constantijn)",
+                "score": "35%",
+                "id": "huyg001/1034"
+            },
+            {
+                "title": "1647-01-24 (Vaisse, J.C. - Huygens, Constantijn)",
+                "score": "34%",
+                "id": "huyg001/4528"
+            },
+            {
+                "title": "1664-02-11 (Huygens, Constantijn - Pereyre, Isaac de la)",
+                "score": "34%",
+                "id": "huyg001/6222"
+            },
+            {
+                "title": "1644-09~ (Tuldenus, Diodorus - Huygens, Constantijn)",
+                "score": "34%",
+                "id": "huyg001/3768"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.318\">Terwijl het boek van <span class=\"rpername\" title=\"Poppe, Eduard (1577-1624)\">Poppius</span> uitermaeten goedt is, soo kan het boek van <span class=\"rpername\" title=\"Trigland, Jacobus (1583-1654)\">Triglandius</span> daar tegen niet dan uitermaeten quaedt sijn.</p>\n</div>\n"
+}

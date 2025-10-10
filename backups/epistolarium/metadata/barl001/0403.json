@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-12-24 (Barlaeus, Caspar - Niendaal, G.)",
+                "id": "barl001/0403"
+            },
+            {
+                "score": "83%",
+                "title": "1635-11-29 (Barlaeus, Caspar - Hooft, Pieter Cornelisz.)",
+                "id": "barl001/0307"
+            },
+            {
+                "score": "68%",
+                "title": "1642-11-13 (Barlaeus, Caspar - Zas, J.)",
+                "id": "barl001/0457"
+            },
+            {
+                "score": "67%",
+                "title": "1643-10-22 (Barlaeus, Caspar - Westerbaen, Jacob)",
+                "id": "barl001/0464"
+            },
+            {
+                "score": "65%",
+                "title": "1631-07-26 (Barlaeus, Caspar - Schrevelius, Theodorus)",
+                "id": "barl001/0186"
+            },
+            {
+                "score": "64%",
+                "title": "1628-08-30 (Barlaeus, Caspar - Oldisworth, Michael)",
+                "id": "barl001/0089"
+            },
+            {
+                "score": "64%",
+                "title": "1627-02-21 (Barlaeus, Caspar - Amama, Sixtinus)",
+                "id": "barl001/0055"
+            },
+            {
+                "score": "64%",
+                "title": "1625 (Barlaeus, Caspar - Bor, Johannes)",
+                "id": "barl001/0026"
+            },
+            {
+                "score": "64%",
+                "title": "1627-10-23 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1190"
+            },
+            {
+                "score": "64%",
+                "title": "1621-04 (Groot, Hugo de - Puteanus, Erycius)",
+                "id": "groo001/0637"
+            },
+            {
+                "score": "64%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "leporem",
+            "misisti",
+            "nescis",
+            "ducem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Niendaal, G. (fl. 1639-1642)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "?",
+        "pid": "barl001/0403",
+        "extra": {},
+        "date": "1639-12-24",
+        "language": "Latin"
+    },
+    "pid": "barl001/0403",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.051\">Dilectissime <span class=\"rpername\" title=\"Niendaal, G. (fl. 1639-1642)\">Niendali</span>,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.281\">Tu leporem mihi misisti hirsutum, ego tibi galeatum remitto, hoc est Ducem timidum. Ocquendum dicere volo, quem galea ducem facit, fuga leporem. Non dubito, quin publicae felicitati mecum gratuleris. Ego gaudia mea oratione & poemate elocutus fui. Utriusque Te compotem facio, cujus humanitati, & candori omnia summa debeo. Verum ut ad leporem tuum revertar, scis quale quantumque mihi miseris munus? Si nescis, misisti animal, es cujus esu vultus formosiores reddi dicebat <span class=\"rpername\" title=\"Martialis (40-104)\">Martialis</span> Gellia. Si nescis, misisti <span class=\"rpername\" title=\"Terentius (195 BC-159 BC)\">Terentii</span> jocum, Lepus es & pulpamentum quaeris. Felicitatis rusticae partem misisti, teste <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Horatio</span>, pavidumque leporem, & advenam laqueo gruem, jucunda captat praemia. Sapientiae culinariae argumentum mihi donas, juxta eundem <span class=\"rpername\" title=\"Horatius (65 BC-8 BC)\">Flaccum</span>:</p>\n<div class=\"poem\" lang=\"la\">\nFoecundi leporis quis non sectabitur armos?<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.288\">Quam laetor me Iudaeum non esse, cui leporem edere nefas. Licet enim ruminet, ungulam bifidam non habet. Non edi leporem tuum solus, sed cum amicis magnis & intimae admissionis. Nunc periit victima nil miserantis Orci. Tibi gratias habeo & ago, & si precium tanti animalis non aequem chartaceo hoc libello, cogita mercaturam quotidie vel ementis, vel vendentis damno contrahi.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.116\">Vale charissimum pectus, & conjugem liberosque non sine osculo, meo rogatu (si tantam rem impetrare dignus tibi videor) saluta. Socerum quoque fratremque salvere jube. Misissem & illis exemplar, sed summa eorum penuria laboro. Ubi legeris, lectionem illis noli invidere. Nihil decedit illi, qui de lumine lumen accendi patitur. Amplissimo Consiliario <span class=\"upername\">Strateno</span> me totum trade, & libellum hunc, proni in ipsum animi & debitae reverentiae testimonium, exhibe. Iterum Vale. Amstel. 24 Dec. 1639.</p>\n</div>\n</div>\n"
+}

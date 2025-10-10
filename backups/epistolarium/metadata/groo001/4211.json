@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-07-17 (Groot, Hugo de - Sarrau, Claude)",
+                "id": "groo001/4211"
+            },
+            {
+                "score": "78%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "78%",
+                "title": "1643-08-22 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6375"
+            },
+            {
+                "score": "78%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "78%",
+                "title": "1635-06-11 (Groot, Hugo de - Saumaise, Claude de)",
+                "id": "groo001/2142"
+            },
+            {
+                "score": "77%",
+                "title": "1622-06-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0761"
+            },
+            {
+                "score": "77%",
+                "title": "1637-11-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/3338"
+            },
+            {
+                "score": "77%",
+                "title": "1630-10-20 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "groo001/1551"
+            },
+            {
+                "score": "77%",
+                "title": "1640-04-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4589"
+            },
+            {
+                "score": "77%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "77%",
+                "title": "1631-03-01 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/1597"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Sarrau, Claude (1600-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4211",
+        "extra": {},
+        "date": "1639-07-17",
+        "language": "Latin"
+    },
+    "pid": "groo001/4211",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.053\">Vir nobilissime et amplissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.165\">Nunquam Graeca ecclesia tantum Zonarae, <span class=\"upername\">Balsamoni</span>, Nilo Graecisque aliis debuit quantum nunc <span class=\"rpername\" title=\"Blondel, David (1591-1655)\">Blondello</span>. Praeter lectionem et multiplicem et diligentem amo valde \u03c4\u1f74\u03bd \u03b5\u1f50\u03c4\u03b1\u03be\u1f77\u03b1\u03bd \u03f0\u03b1\u1f76 \u03c4\u1f74\u03bd \u03c3\u03b1\u03c6\u1f75\u03bd\u03b5\u03b9\u03b1\u03bd. Duo illa in Batavis belli, sed chartacei, fulmina magno, ut video, fragore inter se concurrent.\nNosti, quid de duobus generibus \u1f10\u03c1\u1f77\u03b4\u03c9\u03bd Hesiodus dixerit. Poterit haec commissio, quando nobis nolentibus ita res evenit, et <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsium</span> e veterno excitare et <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasio</span>, ut sua recte ordinet, curam addere; absint modo convitia.</p>\n<div class=\"poem\" lang=\"?\">\n\u03bb\u03bf\u03b9\u03b4\u03bf\u03c1\u03b5\u1fd6\u03c3\u03d1\u03b1\u03b9 \u03b4\u1fbd\u03bf\u1f50 \u03c0\u03c1\u1f73\u03c0\u03b5\u03b9<br/>\n\u1f04\u03bd\u03b4\u03c1\u03b1\u03c2 \u03c0\u03bf\u03b9\u03b7\u03c4\u1f70\u03c2 \u1f65\u03c3\u03c0\u03b5\u03c1 \u1f00\u03c1\u03c4\u03bf\u03c0\u1f7d\u03bb\u03b9\u03b4\u03b1\u03c2.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.149\">Vale, vir amplissime.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.170\">Tuus semper\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 17 Julii MDCXXXIX.</p>\n</div>\n</div>\n"
+}

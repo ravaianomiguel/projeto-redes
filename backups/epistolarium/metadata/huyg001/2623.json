@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-01-31 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg001/2623"
+            },
+            {
+                "score": "61%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            },
+            {
+                "score": "60%",
+                "title": "1658-08-17 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0507"
+            },
+            {
+                "score": "60%",
+                "title": "1645-07-29 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/4047"
+            },
+            {
+                "score": "59%",
+                "title": "1629-09-11 (Dimmer, Erik - Huygens, Constantijn)",
+                "id": "huyg001/0467"
+            },
+            {
+                "score": "59%",
+                "title": "1664-04-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6246"
+            },
+            {
+                "score": "59%",
+                "title": "1677-12-02 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0113"
+            },
+            {
+                "score": "59%",
+                "title": "1622-05-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0756"
+            },
+            {
+                "score": "58%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "58%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "brengt"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Conrart, Valentin (1603-1675)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2623",
+        "extra": {},
+        "date": "1641-01-31",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2623",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.193\">De heer <span class=\"rpername\" title=\"Veine, Jacques de (fl. 1636-1643)\">de Veine</span>, ons beider vriend, brengt u dezen brief over. Hij is ook vroeger langen tijd in Holland geweest. Hij brengt eenige boeken voor u mee, die hier pas zijn uitgekomen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, le 31 Janvier 1641.</p>\n</div>\n</div>\n"
+}

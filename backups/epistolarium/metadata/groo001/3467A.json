@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-02-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3467A"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "89%",
+                "title": "1635-09-14 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2274"
+            },
+            {
+                "score": "89%",
+                "title": "1637-08-29 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3227"
+            },
+            {
+                "score": "88%",
+                "title": "1636-04-01 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2533"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            },
+            {
+                "score": "88%",
+                "title": "1637-10-09 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3291"
+            },
+            {
+                "score": "88%",
+                "title": "1638-12-04 (M\u00fcller, Georg - Groot, Hugo de)",
+                "id": "groo001/3875"
+            },
+            {
+                "score": "88%",
+                "title": "1637-03-28 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/3005"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mutuo",
+            "mandatis",
+            "hamburgi",
+            "hostium",
+            "negotio",
+            "rerum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3467A",
+        "extra": {},
+        "date": "1638-02-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/3467A",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.866\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span>, etc., gratiam et favorem nostrum singularem.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.070\">Nobilis ac magnifice, nobis sincere fidelis,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.273\">Perspeximus ex iis quae diligentius ad nostrum regnique cancellarium per singulos ferme nuncios perscribere soles, rerum in Gallia statum et actiones. Rarius quidem nostrae ad te literae remeant, quod hactenus nondum plene conventum inter nostros et Gallicos Hamburgi morantes ministros sit de tradenda ratihabitione articulorum\nWismariensium.\nExpedivimus denuo illuc <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Smalzium</span> cum novis tum super eo, tum Anglicano negotio ad <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvium</span> mandatis pariterque ei iniunximus, si mutuo traderetur, ad te ut se quantocyus conferret, relatum ea quae scire vel eo nomine tua interest, vel mandata ad te perlatum in mutuo aut induciarum negotio.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.235\">Ad tutam quidem et honestam pacem cum perveniri non possit nisi arma nostra quam possunt validissime firmentur, cogitationes omnes in arduam belli continuationem unice convertimus et ad submittenda exercitibus nostris primo vere auxilia, viribus hostium sustinendis paria. Ne vero moles nobis ab hoste praegravis accrescat, prioribus nostris mandatis insistens pro tua dexteritate inibi urgebis, ne quid ab eorum parte desideretur quod ad destinendas distrahendasve hostium vires cum insigni mutuae communisque rei fructu et emolumento facere poterit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.203\">Quid in caussa cum Gallica, tum Anglicana peractum Hamburgi fuerit, tecum inde communicaturus est dictus aulae nostrae cancellarius nosque subinde abs te expectabimus, quid praeterea rerum per Gallias agatur, unde consiliis actionibusque nostris lucis aliquid accedere possit.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.001\">Quibus te divinae tuitioni clementer commendamus,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.042\">G[abriel] O[xenstierna] G[ustavi filius], J[acobus] d[e] L[a] G[ardie], C[laudius] Fl[emingh],\n<br/>A[xelius] O[xenstierna], G[abriel] O[xenstierna] B[engt filius].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.028\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Sacrae regiae Maiestatis literae ad dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>. A. G[yldenclau]. Datum Stocholm anno 1638, Februarius 10.</p>\n</div>\n"
+}

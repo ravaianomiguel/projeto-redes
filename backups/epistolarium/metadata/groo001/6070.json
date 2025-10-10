@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-02-04 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/6070"
+            },
+            {
+                "score": "78%",
+                "title": "1643-01-27 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/6060"
+            },
+            {
+                "score": "75%",
+                "title": "1636-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2504"
+            },
+            {
+                "score": "75%",
+                "title": "1642-04-15 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/5681"
+            },
+            {
+                "score": "74%",
+                "title": "1635-05-22 (Otto - Groot, Hugo de)",
+                "id": "groo001/2112"
+            },
+            {
+                "score": "74%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            },
+            {
+                "score": "74%",
+                "title": "1640-06-01 (Aubery du Maurier, Louis - Groot, Hugo de)",
+                "id": "groo001/4672"
+            },
+            {
+                "score": "74%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "74%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            },
+            {
+                "score": "74%",
+                "title": "1637-08-05 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3193"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "croyt",
+            "fribourg",
+            "asseurent",
+            "troupes",
+            "general",
+            "arm\u00e9e",
+            "nouvelles"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Wertheim (at)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/6070",
+        "extra": {},
+        "date": "1643-02-04",
+        "language": "French"
+    },
+    "pid": "groo001/6070",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.554\">Bien que la saison et le lieu o\u00f9 je suis ne nous fournissent pas beaucoup de nouvelles, si est-ce que jusqu'icy je n'ay voulu laisser de vous escrire \u00e0 toutes les occasions qui se presentent, comme il ne nous en manque pas par les ordinaires de Francfurt et Neurenberg; dont ceux-cy nous asseurent que Fribourg en Misnie ne s'est pas encor rendu au <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">general Torstenson</span>, comme je vous avoy escrit par ma derniere, qu'au contraire ils fatiguent continuellement les assiegeans par les sorties que la quantit\u00e9 de gens de guerre qui y sont dedans leur permettent de faire assez frequentes. On croyt pourtant qu'ils seront reduits \u00e0 l'extremit\u00e9, si dans quinze jours la place n'est secourue, \u00e0 quoy il n'y [a] pas grande apparance, les troupes imperiales estans encor coy dans la Boheme, o\u00f9 le <span class=\"upername\">general-major Konigsmarck</span> est entr\u00e9 avec quelques troupes. Et croyt-on que toute l'arm\u00e9e suedoise le suivra pour aller droit aux ennemis, apr\u00e8s l'expedition de Fribourg.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.574\">Les nouvelles que nous avons de l'arm\u00e9e du roy sont si incertaines et si fort differentes qu'on n'en s\u00e7ait que conclurre. D'aucuns disent qu'ils se sont battus avec les Bavarois et que l'advantage seroit demeur\u00e9 de nostre cost\u00e9. D'aultres nous asseurent qu'ils se [sont] joints avec monsieur <span class=\"rpername\" title=\"Erlach, Johann Ludwig von (1595-1650)\">d'Erlach</span> et qu'ils ont desseing sur la Baviere. Quoyque c'en soit,\nnous ne pouvons pas estre longtemps sans en avoir quelque chose d'asseur\u00e9, dont je ne manqueray pas de vous donner advis aussytost.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.548\">Je suis, monsieur,\n<br/>vostre tres obeissant fils,\n<br/><span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">D. de Groot</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.008\">A Werthaim, ce 4 Fevrier nouveau style 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.650\"><span class=\"i\">Adres:</span> A monsieur/monsieur l'ambassadeur de Suede, \u00e0 Paris.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.222\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 18 Febr.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.008\"><span class=\"i\">En in dorso:</span> 4 Febr. 1643 <span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">D. de Groot</span>.</p>\n</div>\n"
+}

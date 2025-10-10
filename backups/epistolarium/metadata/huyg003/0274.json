@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656 (Paget, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0274"
+            },
+            {
+                "score": "81%",
+                "title": "1659-09-04 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0661"
+            },
+            {
+                "score": "81%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            },
+            {
+                "score": "80%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "80%",
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1097"
+            },
+            {
+                "score": "80%",
+                "title": "1627-01-24 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1126"
+            },
+            {
+                "score": "80%",
+                "title": "1666-06-22 (Schurman, Anna Maria van - Huygens, Constantijn)",
+                "id": "huyg001/6566"
+            },
+            {
+                "score": "80%",
+                "title": "1614-02-05 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0315"
+            },
+            {
+                "score": "80%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "79%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "astra",
+            "tubi",
+            "novis",
+            "anno",
+            "quantum"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0273",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Paget, Robert (-1684)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Dordrecht (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0274",
+        "extra": {},
+        "date": "1656",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0274",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.103\">Nobilissimo Eruditissimoque Juveni Viro, Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.252\">Novum circa Saturnum Planetam, quam Lunam vocat, nobis detegentem, Anno 1656; beneficio Tubi Optici, propri\u00e2 arte & oper\u00e2 confecti.</p>\n<div class=\"poem\" lang=\"la\">\nO vanas vatum mentes! qui cuncta ruinae<br/>\nDamnabant anno, quo nova Luna micat.<br/>\nImmerit\u00f2 senii praesens arcessitur orbis,<br/>\nInventis aetas cui viget aucta novis.<br/>\nJure Tubi fabrum cecinerunt, numine dextro<br/>\nQui Jovis haud visos exhibuit comites.<br/>\nQuid tibi debemus, proprio qui marte manuque<br/>\nCompositis vitris ulteriora petis?<br/>\nSaturni erronem assectatus in orbe Supremi,<br/>\nEt faciem, &, stabili lege regente, motum.<br/>\nTalia si nobis promas imberbis <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>,<br/>\nQuid canus (si dent fata, quod oro) dabis?<br/>\nQuae tibi vota canam? nisi ut his reliquisque peractis<br/>\nQueis astra exornas, tu super astra mees:<br/>\nQui nobis scalas adhibes, quibus aetheris almum<br/>\nArtificem vitri contueamur ope.<br/>\nQuantus is! heu! nos quantilli! quam terminus arctus<br/>\nCorporis atque animi lumina nostra premit!<br/>\nTerricolas quantum latuit, latet, atque latebit!<br/>\nCaelicolis quantum, quamque stupenda patent!<br/>\nHoc animus volvat, dum sidera spectat, ocellus:<br/>\nSic mens felici tendit ad astra gradu.<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.761\">Musarum istarum, nunquam felix, dudum infrequens cultor, Novis repertis gratulabundus accinebam</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Paget, Robert (-1684)\">R. Pagetius</span>.</p>\n</div>\n</div>\n"
+}

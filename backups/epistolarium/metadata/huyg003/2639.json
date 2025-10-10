@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "log",
+            "espaces",
+            "avi\u00e9s",
+            "transcendantes",
+            "signes",
+            "velocit\u00e9s",
+            "progression",
+            "logarithmes",
+            "problemes",
+            "propos\u00e9es",
+            "aav",
+            "equation",
+            "puissi\u00e9s",
+            "analyse",
+            "lignes",
+            "aax",
+            "calcul",
+            "expriment",
+            "calculer",
+            "arithmetique"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-12-05 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2639"
+            },
+            {
+                "score": "84%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "84%",
+                "title": "1691-02-06 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2659"
+            },
+            {
+                "score": "83%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "83%",
+                "title": "1692-01-08 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2727"
+            },
+            {
+                "score": "82%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "82%",
+                "title": "1691-02-23 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2660"
+            },
+            {
+                "score": "82%",
+                "title": "1694-07-09 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2866"
+            },
+            {
+                "score": "82%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "82%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-12-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hannover (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2639",
+        "language": "French"
+    },
+    "pid": "huyg003/2639",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Hanover ce 25 de Novembre vieux style 1690.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.454\">J'apprehende de vous importuner trop souuent et d'interrompre vos pens\u00e9es que j'estime pretieuses. Mais la raison qui me fait \u00e9crire maintenant, est que ma derniere, qui comme j'espere vous aura est\u00e9 rendue maintenant, a besoin de suite pour satisfaire entierement aux deux problemes que vous m'avi\u00e9s propos\u00e9s. Je crois qu'il n'y a plus rien \u00e0 demander \u00e0 l'egard de l'une des lignes propos\u00e9es, ou DB deuoit estre 2<span class=\"i\">xxy</span> - <span class=\"i\">aax</span> / 3<span class=\"i\">aa</span> - 2<span class=\"i\">xy</span>, car en ce cas, prenant les signes au pied de la lettre, comme vous les aui\u00e9s exprim\u00e9s, les lignes transcendantes, dont je vous ay envoy\u00e9 l'equation, y satisfont parfaitement. Mais en cas qu'on veuille DB = = <span class=\"i\">aax</span> - 2<span class=\"i\">xxy</span> / 3<span class=\"i\">aa</span> - 2<span class=\"i\">xy</span>, la ligne que vous av\u00e9s donn\u00e9e vous meme y satisfait. Je viens\n\u00e0 l'autre question, scauoir quelle ligne satisfait, DB devant estre <span class=\"i\">yy</span>/2<span class=\"i\">x</span> - 2<span class=\"i\">x</span>, ou bien 2<span class=\"i\">x</span> - <span class=\"i\">yy</span>/2<span class=\"i\">x</span>, car j'ai voulu chercher l'un et l'autre, afin qu'il ne manque rien, quelque interpretation que vous puissi\u00e9s donner \u00e0 vostre demande. Et il est \u00e0 notre que les courbes encor icy sont toutes differentes selon qu'on change les signes, bien qu'il arrive icy, qu'elles deviennent toutes deux ordinaires, au lieu qu'auparavant le changement des signes a fait venir une ordinaire pour une transcendante. Je dis donc que lors qu'on demande DB = <span class=\"i\">yy</span>/2<span class=\"i\">x</span> - 2<span class=\"i\">x</span>, comme vous l'avi\u00e9s propos\u00e9, l'equation de la courbe est 6<span class=\"i\">a</span><span class=\"sup\">6</span><span class=\"i\">xxy</span><span class=\"sup\">4</span> = <span class=\"i\">a</span><span class=\"sup\">6</span><span class=\"i\">y</span><span class=\"sup\">6</span> + <span class=\"i\">r</span><span class=\"sup\">12</span>, d'ou la dite valeur de DB viendra incontinent par le calcul ordinaire des tangentes. Mais lors qu'on demande DB = 2<span class=\"i\">x</span> - <span class=\"i\">yy</span>/2<span class=\"i\">x</span>, la courbe qui satisfait est assez differente de la precedante, et son equation est 2<span class=\"i\">r</span><span class=\"sup\">4</span><span class=\"i\">xx</span> = <span class=\"i\">r</span><span class=\"sup\">4</span><span class=\"i\">yy</span> + <span class=\"i\">aay</span><span class=\"sup\">4</span>, qui est moins elev\u00e9e que l'autre de deux degr\u00e9s. On peut varier la courbe en changeant la proportion de <span class=\"i\">r</span> \u00e0 <span class=\"i\">a</span>. Ainsi j'espere maintenant de m'estre justifi\u00e9 un peu, et que vous reconoistr\u00e9s, Monsieur, que j'ay eu quelque raison de m'attacher aux signes de la maniere que vous les avi\u00e9s marqu\u00e9s vous m\u00eame. Car suivant l'Analyse toute pure (comme il est necessaire de faire quand on veut chercher des solutions par son moyen) les signes doivent estre gard\u00e9s tels que le calcul les fournit, sauf par apres \u00e0 celuy qui fait la construction de mener la ligne CD comme il faut, selon que la valeur de DB est affirmative ou negative. Ces petits changemens sont quelques fois cause des beveues, sur tout en des methodes, ou l'on ne s'exerce pas souuent, comme il m'est arriv\u00e9 en vous ecrivant ma derniere, ou le calcul que je vous ay envoy\u00e9 touchant la relation entre les espaces et velocit\u00e9s, item entre les temps et les velocit\u00e9s est bon;\nmais la consequence que j'en auois tir\u00e9e n'est pas bonne entierement. Car les temps estant <span class=\"i\">t</span>, espaces <span class=\"i\">s</span>, velocit\u00e9s <span class=\"i\">v</span>, la plus grande velocit\u00e9 <span class=\"i\">a</span>, il est vray comme j'ay marqu\u00e9 que les temps sont comme les sommes de <span class=\"i\">a</span><span class=\"sup\">3</span> / <span class=\"i\">aa</span> - <span class=\"i\">vv</span>, et les espaces comme les sommes de <span class=\"i\">aav</span> / <span class=\"i\">aa</span> - <span class=\"i\">vv</span>. Mais au lieu d'en tirer cette consequence que les temps sont comme les logarithmes de \u221a(<span class=\"i\">aa</span> - <span class=\"i\">vv</span>) et les espaces comme\nles logarithmes de la raison de <span class=\"i\">a</span> + <span class=\"i\">v</span> \u00e0 <span class=\"i\">a</span> - <span class=\"i\">v</span>, je deuois dire le contraire. Et\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill109.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill109.gif\"/></div>\npeut-estre ne seri\u00e9s vous pas fach\u00e9, Monsieur, d'en voir la demonstration. Soit ECG l'hyperbole dont le centre A, le vertex C, les asymptotes AB, AH; et BC cost\u00e9 du quarr\u00e9 AC soit l'unit\u00e9 ou <span class=\"i\">a</span> dont le logarithme o. L'on scait que l'espace ou parallelogramme hyperbolique (comme vous l'appell\u00e9s) BG sera le logarithme de AF, mais - BE sera le log. de AD, ou bien BE sera le log. de DE ou de 1/AD. Donc il est clair que BD ou BF estant <span class=\"i\">v</span>, alors BG ou le log. de 1 + <span class=\"i\">v</span> sera 1/1<span class=\"i\">v</span> - \u00bd<span class=\"i\">v</span><span class=\"sup\">2</span> + \u2153<span class=\"i\">v</span><span class=\"sup\">3</span> etc., et BE ou le log. de 1 / 1 - <span class=\"i\">v</span> sera 1/1 <span class=\"i\">v</span> + \u00bd<span class=\"i\">vv</span> + \u2153<span class=\"i\">v</span><span class=\"sup\">3</span> + \u00bc<span class=\"i\">v</span><span class=\"sup\">4</span> etc. donc BG + BE ou le log. de 1 + <span class=\"i\">v</span> / 1 - <span class=\"i\">v</span>, sera 2/1<span class=\"i\">v</span> + \u2154<span class=\"i\">v</span><span class=\"sup\">3</span> + \u2156<span class=\"i\">v</span><span class=\"sup\">5</span> etc., ce qui est le double de la somme de <span class=\"i\">a</span><span class=\"sup\">3</span> / <span class=\"i\">aa</span> - <span class=\"i\">vv</span>; mais BG - BE ou le log. 1 + <span class=\"i\">v</span> par 1 - <span class=\"i\">v</span>, c'est \u00e0 dire le log. de 1 - <span class=\"i\">vv</span> sera - 2/2<span class=\"i\">vv</span> - 2/4<span class=\"i\">v</span><span class=\"sup\">4</span> - 2/6<span class=\"i\">v</span><span class=\"sup\">6</span> etc. Ou bien le log. de 1 / \u221a1 - <span class=\"i\">vv</span> sera \u00bd<span class=\"i\">vv</span> + \u00bc<span class=\"i\">v</span><span class=\"sup\">4</span> + \u2159<span class=\"i\">v</span><span class=\"sup\">6</span>\netc. Ainsi \u221a1 - <span class=\"i\">vv</span> estant en progression Geometrique decroissante, \u00bd<span class=\"i\">vv</span> + \u00bc<span class=\"i\">v</span><span class=\"sup\">4</span> + \u2159<span class=\"i\">v</span><span class=\"sup\">6</span> (c'est \u00e0 dire la somme de <span class=\"i\">aav</span> / <span class=\"i\">aa</span> - <span class=\"i\">vv</span>) seront en progression Arithmetique croissante. Cette methode servira en beaucoup d'autres rencontres; donc les velocit\u00e9s estant <span class=\"i\">v</span>, les temps seront les logarithmes de 1 - <span class=\"i\">v</span>/1 + <span class=\"i\">v</span>, et les espaces seront les logarithmes de \u221a1 - <span class=\"i\">vv</span>. Ainsi ce que j'auois dit dans les Actes imprim\u00e9s n'a pas besoin de la correction que j'auois cr\u00fb. Et l'equation exponentiale que je vous auois envoy\u00e9e pour la relation des espaces et temps aura lieu, pourveu qu'on y change <span class=\"i\">s</span> en <span class=\"i\">t</span> et vice versa.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.475\">Je m'imagine que vous juger\u00e8s maintenant que les equations exponentiales n'ont rien d'obscur. Elles n'introduisent point de nouuelles lignes comme il semble que vous l'avi\u00e9s pris, mais elles expriment mieux celles dont on a besoin, et les expriment d'une maniere au del\u00e0 de la quelle il n'y a rien \u00e0 pretendre. Aussi quand j'ay dit que l'equation d'une certaine ligne est <span class=\"i\">x</span><span class=\"sup\">3</span><span class=\"i\">y</span>/<span class=\"i\">h</span> = <span class=\"i\">b</span>2<span class=\"i\">xy</span>/., vous voy\u00e9s bien maintenant que c'est comme si j'auois dit la nature de la ligne estre telle que <span class=\"i\">x</span><span class=\"sup\">3</span><span class=\"i\">y</span> estant en progression Geometrique, 2<span class=\"i\">xy</span> ou meme <span class=\"i\">xy</span> sont en progression\nArithmetique. On peut proposer de semblables problemes en nombres, par exemple soit <span class=\"i\">x</span><span class=\"sup\">x</span> + <span class=\"i\">x</span> = 30, alors on satisfera faisant <span class=\"i\">x</span> = 3. Et ces problemes ne se peuuent construire geometriquement que par les lignes dont je me sers, lorsque les racines ne sont pas rationelles. Et je croirois auoir persectionn\u00e9 l'analyse, si je pouuois tousjours reduire les quantit\u00e9s transcendantes \u00e0 un tel calcul. Et je seray bien aise de scauoir ce qui vous en semblera maintenant que le proces est ass\u00e9z instruit pour que vous puissi\u00e9s donner arret.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.504\">Vous reconnoitr\u00e9s peut-estre aussi que je n'ay pas eu tant de tort de dire que ma maniere de calculer sert pour les problemes des tangentes donn\u00e9es. Quand j'auois vu que vos deux lignes propos\u00e9es estoient in potestate, je m'estois content\u00e9 d'en calculer l'une, qui venoit plus aisement, et j'attendois pour donner l'autre d'apprendre si elles pouuoient servir. Mais je voy que vous les avi\u00e9s propos\u00e9es tentandi gratia. Neantmoins j'ay est\u00e9 bien aise de voir si je vous pourrois donner satisfaction, depuis que j'ay vu que la premiere n'auoit pas trouu\u00e9 une audience favorable. Cependant je ne me vante pas d'auoir pouss\u00e9 cette methode \u00e0 sa perfection. Il s'agit sans doute de ce qu'il y a de plus profond et de plus difficile dans la Geometrie et dans l'Analyse. Mais je puis dire que je n'en suis pas fort eloign\u00e9 et j'espererois d'en venir \u00e0 bout si j'auois le loisir qu'il faut. Ce qu'il y a de beau entre autres, dans cette Methode, est qu'elle mene directement \u00e0 des transcendantes, comme elle doit aussi, puisque ordinairement on y doit venir dans ces questions, \u00e0 peu pres comme ordinairement les racines des equations sont sourdes. Mais lors que les courbes ordinaires peuuent satisfaire, les transcendantes memes le monstrent. J'ay une autre maniere particuliere qui reussit toutes les fois que la courbe est ordinaire, mais je ne m'en sers pas volontiers \u00e0 cause de sa prolixit\u00e9. il faudroit faire des Tables pour la rendre ais\u00e9e. J'estime bien plus la generale, mais je ne l'ay pas encor\nport\u00e9e \u00e0 sa perfection. Mais vous ser\u00e9s las de ces bagatelles. Il est temps que je finisse en me disant comme je puis faire avec beaucoup de zele et de sincerit\u00e9</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.621\">PS. Je vous envoyeray tout ce que jay promis lors que je seray un peu plus en estat de mediter \u00e0 des choses que je n'ay plus presentes dans l'esprit.</p>\n</div>\n"
+}

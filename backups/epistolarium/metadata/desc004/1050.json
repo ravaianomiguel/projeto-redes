@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1050",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {
+            "alt_id": [
+                "AM1-222-050",
+                "AT042",
+                "EJB061"
+            ]
+        },
+        "date": "1632-05-03",
+        "language": "French"
+    },
+    "pid": "desc004/1050",
+    "keywords": {
+        "words": [
+            "mouvoir",
+            "air",
+            "poutre",
+            "vite",
+            "force",
+            "solvere",
+            "archet",
+            "r\u00e9soudre",
+            "nullum",
+            "problema",
+            "plan",
+            "poids",
+            "emp\u00eache",
+            "probl\u00e8me",
+            "inclin\u00e9",
+            "poli",
+            "analyse",
+            "r\u00e9solu",
+            "pousse",
+            "demandez"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1632-05-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "100%",
+                "id": "desc004/1050"
+            },
+            {
+                "title": "1643-03-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "90%",
+                "id": "desc004/5372"
+            },
+            {
+                "title": "1638-11-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/3184"
+            },
+            {
+                "title": "1639-12-25 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/3224"
+            },
+            {
+                "title": "1640-06-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "89%",
+                "id": "desc004/4245"
+            },
+            {
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "score": "89%",
+                "id": "desc004/3199"
+            },
+            {
+                "title": "1640-09-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "88%",
+                "id": "desc004/4261"
+            },
+            {
+                "title": "1634-05-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "88%",
+                "id": "desc004/1063"
+            },
+            {
+                "title": "1640-03-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "88%",
+                "id": "desc004/4236"
+            },
+            {
+                "title": "1635-06/1635-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "88%",
+                "id": "desc004/1072"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.575\">J'ai re\u00e7u trois de vos lettres quasi en m\u00eame temps, l'une\ndu Vendredi Saint, l'autre du jour de P\u00e2ques, et l'autre de\nquatre jours apr\u00e8s, avec le livre d'Analyse; je n'y ai pas fait\nplus t\u00f4t r\u00e9ponse, parce que j'\u00e9tais incertain du lieu o\u00f9\nje passerais cet \u00e9t\u00e9, et j'attendais que je me fusse r\u00e9solu,\nafin de vous pouvoir mander l'adresse pour m'\u00e9crire.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.452\">Je vous remercie du livre d'Analyse que vous m'avez\nenvoy\u00e9; mais, entre nous, je ne vois pas qu'il soit de grande\nutilit\u00e9, ni que personne puisse apprendre en le lisant la fa\u00e7on,\nje ne dis pas de <span class=\"i\">nullum non problema solvere,</span> mais de soudre\naucun probl\u00e8me, tant puisse-t-il \u00eatre facile. Ce n'est pas\nque je ne veuille bien croire que les auteurs en sont fort\nsavants; mais je n'ai pas assez bon esprit pour juger de ce\nqui est dans ce livre, non plus que de ce que vous me mandez\ndu probl\u00e8me de <span class=\"rpername\" title=\"Pappus (290-350)\">Pappus</span>; car il faut bien aller au del\u00e0 des\nsections coniques et des lieux solides pour le r\u00e9soudre en\ntout nombre de lignes donn\u00e9es, ainsi que le doit r\u00e9soudre\nun homme qui se vante de <span class=\"i\">nullum non problema solvere,</span>\net que je pense l'avoir r\u00e9solu.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p4\" r=\"1.548\">Si le P\u00e8re <span class=\"rpername\" title=\"Scheiner, Christoph (1573-1650)\">Scheiner</span> fait imprimer quelque chose sur les\nParh\u00e9lies qu'il a observ\u00e9s \u00e0 Rome, je serai bien aise de le\nvoir; et je vous prie, s'il tombe entre vos mains, de donner\ncharge \u00e0 quelque libraire de me l'envoyer, afin que je le\npuisse payer ici \u00e0 son correspondant, et je vous prie de\nm'adresser toujours ici tout droit ce qu'il vous plaira de\nm'envoyer, sans prendre la voie de quelque autre pour\nm'\u00e9pargner le port; car l'obligation que je leur ai de m'envoyer vos lettres, ne saurait \u00eatre si petite, que je ne l'estime\ntoujours plus que l'argent.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.658\">1. Vous demandez pourquoi le son est port\u00e9 plus ais\u00e9ment le long d'une poutre qu'on frappe, qu'il n'est dans\n<div class=\"figure\"><img alt=\"[AT1-246a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-246a.gif\"/></div>\nl'air seul. Ce que je r\u00e9ponds arriver \u00e0 cause\nde la continuit\u00e9 de la\npoutre, qui est plus\ngrande que celle des\nparties de l'air: car si\nvous faites mouvoir le\nbout de la poutre <span class=\"math\">A</span>,\nil est \u00e9vident que vous\nfaites mouvoir au m\u00eame instant l'autre bout <span class=\"math\">B</span>; mais si\nvous poussez l'air \u00e0 l'endroit <span class=\"math\">C</span>, il faut qu'il s'avance\nau moins jusques \u00e0 <span class=\"math\">D</span>, avant que de faire mouvoir <span class=\"math\">E</span>, \u00e0\ncause que ses parties ob\u00e9issent, ainsi que celles d'une\n\u00e9ponge. Or il emploie du temps en passant depuis <span class=\"math\">C</span> jusques\n\u00e0 <span class=\"math\">D</span>, et perd cependant une partie de sa force; d'o\u00f9 vient\nque le son, qui n'est autre chose que le mouvement de l'air,\nsera entendu plus vite et plus fort au point <span class=\"math\">B</span> qu'au point <span class=\"math\">E</span>.\nD'o\u00f9 il est facile aussi de r\u00e9soudre votre quatri\u00e8me question,\no\u00f9 vous demandez pourquoi le son s'entend beaucoup plus\nvite que l'air ne se peut mouvoir. Car vous voyez que, poussant la partie de l'air qui \u00e9tait au point <span class=\"math\">C</span>, elle n'a pas d\u00fb\npasser jusques \u00e0 <span class=\"math\">E</span>, pour y faire entendre le son, mais seulement jusques \u00e0 <span class=\"math\">D</span>, et ainsi que, pendant le temps que l'air a\npu se mouvoir depuis <span class=\"math\">C</span> jusques \u00e0 <span class=\"math\">D</span>, le son a pass\u00e9 depuis <span class=\"math\">C</span>\njusques \u00e0 <span class=\"math\">E</span>, qui en sera, si vous voulez, mille fois plus \u00e9loign\u00e9.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.451\">2. Si on suppose qu'un poids poli, \u00e9tant tra\u00een\u00e9 sur un\nplan poli horizontal, ne le touche qu'en un seul point indi<span class=\"pageBreak\"/>visible, et que l'air n'emp\u00eache point du tout son mouvement, la moindre force sera suffisante pour le mouvoir,\ntant grand qu'il puisse \u00eatre. Et quoique ces deux suppositions soient toujours fausses en la nature, et que les plus\ngros poids et les plus pesants soient plus emp\u00each\u00e9s par l'air,\net appuient en plus de parties sur le plan o\u00f9 ils se meuvent,\nque les plus l\u00e9gers et plus petits: toutefois cela emp\u00eache\nde si peu leur mouvement, que, lorsqu'on examine en\nM\u00e9canique combien il faut de force pour lever un poids,\nou pour le tra\u00eener sur un plan inclin\u00e9, qui est une autre de\nvos questions, on suppose que l'air, ni l'attouchement\n<div class=\"figure\"><img alt=\"[AT1-246b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-246b.gif\"/></div>\ndu poids sur le plan inclin\u00e9,\nn'emp\u00eache rien du tout. Et cela\nsuppos\u00e9, il faut moins de force \u00e0\ntirer le poids <span class=\"math\">F</span>, suivant la ligne\n<span class=\"math\">DB</span>, qu'il n'en faut \u00e0 le tirer\nsuivant la ligne <span class=\"math\">BC</span>, c'est-\u00e0-dire\nque, si <span class=\"math\">DB</span> est double de <span class=\"math\">BC</span>, il ne\nfaut que la moiti\u00e9 d'autant de force.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.302\">3. Quand on pousse une balle en tournant, outre la force\ndont on la pousse en ligne droite, il faut encore une autre\nforce pour la faire tourner autour de son centre. Et de plus,\nl'air lui r\u00e9siste bien davantage que si elle ne tournait point.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.185\">4. Je l'ai d\u00e9j\u00e0 dit.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.436\">5. Il est impossible de faire mouvoir l'archet d'une viole,\nsi vite que se font les tremblements de l'air qui font le son;\nmais si par impossible cela se faisait, l'archet seul rendrait\nle m\u00eame son que les cordes.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.326\">6. Je ne vois point que la pierre qu'on a jet\u00e9e, se puisse\nmouvoir plus vite, ni m\u00eame du tout si vite, que la main qui\nla jette.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.541\">Je ne saurais dire quand je vous enverrai mon Monde;\ncar je le laisse maintenant reposer, afin de pouvoir mieux\nconna\u00eetre mes fautes, lorsque je le voudrai mettre au net.\nJe m'en vais passer cet \u00e9t\u00e9 \u00e0 la campagne; si vous m'\u00e9crivez,\nje vous prie d'adresser vos lettres \u00e0 M... Je suis,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p12\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re...</p>\n</div>\n</div>\n"
+}

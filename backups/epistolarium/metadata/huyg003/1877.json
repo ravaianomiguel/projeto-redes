@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "obseru\u00e9e",
+            "imprim\u00e9",
+            "au\u00e9s",
+            "professeur"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-04-02 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1877"
+            },
+            {
+                "score": "70%",
+                "title": "1656-08-24 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0327"
+            },
+            {
+                "score": "70%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "69%",
+                "title": "1656-06-23 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0304"
+            },
+            {
+                "score": "69%",
+                "title": "1690-05-12 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2591"
+            },
+            {
+                "score": "69%",
+                "title": "1665-09-04 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1453"
+            },
+            {
+                "score": "69%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            },
+            {
+                "score": "69%",
+                "title": "1665-03-12 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1351"
+            },
+            {
+                "score": "69%",
+                "title": "1660-03-04 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0725"
+            },
+            {
+                "score": "69%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-04-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1878"
+        ],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/1877",
+        "language": "French"
+    },
+    "pid": "huyg003/1877",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.526\">je receus hier de Monsieur <span class=\"upername\">Boeclerus</span> Professeur a Strasbourg vn Imprim\u00e9 et Plan de la comete qui y a est\u00e9 obseru\u00e9e par ce professeur en Mathematique et qui a marqu\u00e9 de sa main ce quil a obseru\u00e9 de son cours. Cest le premier auis que jen ay eu. Peut estre l'au\u00e9s vous obseru\u00e9e vous mesme. A tout enenement je vous enuoye l'Imprim\u00e9 annot\u00e9 par luy afin que des cette apresdisn\u00e9e vous le puissiez communiquer a Messieurs vos Confreres. Cest vne belle Matiere de leurs speculations. Je vous prie que je puisse auoir cet Imprim\u00e9 demain matin ayant a la faire voir a vn excellent Astronome de nos Amis a qui jay charg\u00e9 d'en faire part et prontement. Mandes moy\ncomment vous vous port\u00e9s, quelles nouuelles vous au\u00e9s de Messieurs vos proches et me croy\u00e9s tousjours tout a vous.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Ce 2 Avril 1672.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n"
+}

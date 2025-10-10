@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-06-23 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/6482"
+            },
+            {
+                "score": "64%",
+                "title": "1642-05/1642-08 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/5349"
+            },
+            {
+                "score": "62%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Utrecht, Vroedschap)",
+                "id": "desc004/8623"
+            },
+            {
+                "score": "62%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "62%",
+                "title": "1640-05-05 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4241"
+            },
+            {
+                "score": "62%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "61%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "61%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            },
+            {
+                "score": "61%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "61%",
+                "title": "1638-08-18 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3171"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "regius",
+            "juin",
+            "paroles",
+            "lettre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Regius, Henricus (1598-1679)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Egmond-Binnen (nl)]",
+        "pid": "desc004/6482",
+        "extra": {
+            "alt_id": [
+                "AM6-250-482",
+                "AT385",
+                "EJB536"
+            ]
+        },
+        "date": "1645-06-23",
+        "language": "French"
+    },
+    "pid": "desc004/6482",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.286\">\u00ab...M. le Roy l'a re\u00e7ue \u00e0 Utrecht le 22 juin 1645. Voyez\nla 32<span class=\"sup\">e</span> lettre des Manuscrits de <span class=\"rpername\" title=\"Regius, Henricus (1598-1679)\">Regius</span> \u00e0 D., dat\u00e9e du\n23 juin 1645, o\u00f9 on lit ces paroles: <span class=\"i\">Hesterno mane fasciculum tuarum chartarum accepi, etc.</span> Et, dans une note marginale, M. <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clerselier</span> a mis ces paroles: <span class=\"i\">Fasciculus ille est\nejus defensio contra <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Voetium</span>;</span> et il a grande raison d'en juger\nainsi, car la suite de la m\u00eame lettre de <span class=\"rpername\" title=\"Regius, Henricus (1598-1679)\">Regius</span> \u00e0 <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>\nle manifeste clairement.\u00bb</p>\n</div>\n"
+}

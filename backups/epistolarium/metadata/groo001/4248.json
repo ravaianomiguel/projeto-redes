@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-08-13 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4248"
+            },
+            {
+                "score": "89%",
+                "title": "1639-07-30 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4230"
+            },
+            {
+                "score": "89%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "89%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1641-08-31 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/5344"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "id": "groo001/2036"
+            },
+            {
+                "score": "88%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1624-01-21 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0873"
+            },
+            {
+                "score": "88%",
+                "title": "1640-10-27 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/4898"
+            },
+            {
+                "score": "88%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "nobilitatis",
+            "illustrissimum",
+            "legatum",
+            "literis",
+            "rebus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Camerarius, Joachim (1603-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/4248",
+        "extra": {},
+        "date": "1639-08-13",
+        "language": "Latin"
+    },
+    "pid": "groo001/4248",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.019\">Nobilissime et amplissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.307\">Si non pridem perspecta mihi fuisset Nobilitatis vestrae in me benevolentia, satis jam haberem, unde eam discerem sive ex carissimae uxoris relatu sive ex suavissimis Nobilitatis vestrae literis, quas scriptas Calendis Augusti satis tempori, id est intra diem nonum accepi.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.348\">Ego si dicere coner, quanti faciam illustrissimum D. legatum <span class=\"rpername\" title=\"Camerarius, Ludwig (1573-1651)\">Camerarium</span> domumque ipsius tum ob insignes ipsorum virtutes turn ob majorum gloriam nunquam interituram, verba rebus paria non reperiam. Illud affirmare possum fide Germanica, qualis unquam optima fuit, nihil me optare meis, quod non et ipsi domino parenti Nobilitatis vestrae vobisque optem omnibus. Quanto vero res verbis sunt potiores, tanto id malim rebus, si qua se ferat occasio, quam vocibus aut literis testari.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.421\">Res hujus temporis cum ad illustrissimum D. legatum perscribam, hic non repeto gnarus patri filioque praesertim talibus omnia esse communia.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.088\">Vale, vir nobilissime et amplissime.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.324\">Nobilitatis vestrae observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 13 augusti 1639.</p>\n</div>\n</div>\n"
+}

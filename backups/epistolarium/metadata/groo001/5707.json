@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-05 (Winsemius, Pier - Groot, Hugo de)",
+                "id": "groo001/5707"
+            },
+            {
+                "score": "80%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "80%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "80%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "79%",
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "id": "groo001/3191"
+            },
+            {
+                "score": "79%",
+                "title": "1614-04-10 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0322"
+            },
+            {
+                "score": "79%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "79%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "79%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "79%",
+                "title": "1633-07-04 (M\u00fcller, Georg - Groot, Hugo de)",
+                "id": "groo001/1857"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "veteris",
+            "ferme"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Winsemius, Pier (1586-1644)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Franeker (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/5707",
+        "extra": {},
+        "date": "1642-05-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/5707",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.048\">Nobilissime atque amplissime vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.176\">Occasionem scribendi iuvenis hic quem vides, Erricus Erricius, mihi dedit, qui cum in academia nostra excolendo eloquentiae studio per annum ferme substitisset, tandem visendae Galliae Lutetiaeque et simul te salutandi desiderio ductus est. Ad quem ut accessus pateret homini optumo et doctrinae cupido, petiit ut has ad te darem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.316\">Quod ipsum veteris amicitiae fiducia, qua clarissimum tuum nomen et illustre ingenium, quod a prima ferme infantia hanc usque in aetatem terrarum orbi ac eruditis se probavit, semper veneratus sum, non gravate in me recepi. Neque dubito quin recordationem mei, etsi in otio viventis et in academiam docendis litteris protrusi, pro humanitate tua recepturus sis, praesertim si hoc vetustissimi et religiosi in te affectus argumentum in secretum tuum admiseris. Quod etsi regnis ac imperiis moderandis delectum sit, tamen patebit haud dubie amici veteris literario officio, quod etiam in tanta locorum intercapedine nobilissimas tuas dotes et clarissima famae nec periturae monumenta celebrare ac venerari non desinet.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.071\">Bene vale, nobilissime legate, ac, quod olim factum, amare me perge,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.370\">tuae nobilissimae Amplitudini observantissimus,\n<br/><span class=\"rpername\" title=\"Winsemius, Pier (1586-1644)\">Pierius Winsemius</span>.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.067\">Franequerae, III Nonas Maias anno 1642, ex arce Siardaea.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p7\" r=\"1.161\"><span class=\"i\">Adres:</span> Nobilissimo amplissimoque viro, domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, legato regiae Suecorum Maiestatis, Lutetiam.</p>\n</div>\n"
+}

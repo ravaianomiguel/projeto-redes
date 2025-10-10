@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "curvarum",
+            "curvam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "88%",
+                "title": "1691-05-05 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2681"
+            },
+            {
+                "score": "87%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "87%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "84%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "83%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2668"
+            },
+            {
+                "score": "83%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "83%",
+                "title": "1694-08 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2875"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-09",
+        "extraFields": [],
+        "appendixOf": "huyg003/2623",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2624",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2624",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.135\">Explicatio gryphi.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill90.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill90.gif\"/></div></p>\n<p lang=\"de\" n=\"p3\" r=\"1.066\"><span class=\"i\">KS</span> tangens in <span class=\"i\">K</span>, ei perpend<span class=\"sup\">is</span> <span class=\"i\">KER</span>,</p>\n<p lang=\"la\" n=\"p4\" r=\"1.208\"><span class=\"i\">KL</span>:<span class=\"i\">LS</span> = <span class=\"i\">CA</span> ad <span class=\"i\">AK</span> curvam,</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\"><span class=\"i\">a</span>:<span class=\"i\">i</span> = <span class=\"i\">r</span>:<span class=\"i\">c</span>,</p>\n<p lang=\"?\" n=\"p6\" r=\"1.033\"><span class=\"i\">KL</span>:<span class=\"i\">LS</span> sive <span class=\"i\">CA</span> ad <span class=\"i\">AI</span> ut <span class=\"i\">AI</span> ad <span class=\"i\">AW</span>,</p>\n<p lang=\"it\" n=\"p7\" r=\"1.288\"><span class=\"i\">a</span>:<span class=\"i\">i</span> sive <span class=\"i\">r</span>:<span class=\"i\">c</span> ut <span class=\"i\">c</span>:<span class=\"i\">cc</span>/<span class=\"i\">r</span> vel <span class=\"i\">ci</span>/<span class=\"i\">a</span> = <span class=\"i\">CR</span> = <span class=\"i\">e</span>,</p>\n<p lang=\"it\" n=\"p8\" r=\"1.341\">\u00bd <span class=\"i\">rc</span> + 1/6 <span class=\"i\">ec</span> = sectori cui evoluta pro centro.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.009\">circulus a radio \u221a2<span class=\"i\">ur</span> = superficies conoidis ex conversione <span class=\"i\">AK</span>.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.061\">si ang. <span class=\"i\">LKS</span> est 45 gr. erit <span class=\"i\">CA</span> = curvae <span class=\"i\">AK</span>.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.151\">denique duae aequationes exprimentes curvarum totidem naturam.</p>\n<p lang=\"en\" n=\"p12\" r=\"1.199\"><span class=\"i\">xxyy</span> = <span class=\"i\">a</span><span class=\"sup\">4</span> - <span class=\"i\">aayy</span>,</p>\n<p lang=\"en\" n=\"p13\" r=\"1.819\"><span class=\"i\">xxyy</span> = <span class=\"i\">aaxx</span> - <span class=\"i\">aayy</span></p>\n<p lang=\"la\" n=\"p14\" r=\"1.263\">data harum curvarum quadratura catenae puncta quotlibet invenire possum et tangentes in iis punctis, et rectas curvis inter illa interjectis aequales.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.227\">Hinc inveni, si a puncto inclinationis anguli semi recti ducatur axi perpendicularis, eam esse ad abscissam ad verticem proxime ut 8809 ad 4134 et curvam interceptam tunc esse partium 10000.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-03-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4544"
+            },
+            {
+                "score": "88%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "85%",
+                "title": "1640-04-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4589"
+            },
+            {
+                "score": "85%",
+                "title": "1640-04-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4599"
+            },
+            {
+                "score": "85%",
+                "title": "1640-03-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4543"
+            },
+            {
+                "score": "85%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "85%",
+                "title": "1617-09-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0532"
+            },
+            {
+                "score": "85%",
+                "title": "1641-11-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/5479"
+            },
+            {
+                "score": "85%",
+                "title": "1640-06-02 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4674"
+            },
+            {
+                "score": "84%",
+                "title": "1641-02-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5061"
+            },
+            {
+                "score": "84%",
+                "title": "1643-01-31 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6063"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/4544",
+        "extra": {},
+        "date": "1640-03-05",
+        "language": "Latin"
+    },
+    "pid": "groo001/4544",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.170\">Mitto per viam et Rhotomagi et maris exempla libri nostri de Veritate religionis Christianae cum non inutili accessione. Rogo, ut tibi sumas unum, patri quoque des, a quo non vitam tantum Deo sic volente habeo, sed et multa, quae hic apparent; deinde proximis; praeterea <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsio</span> et <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasio</span> et <span class=\"rpername\" title=\"Beaumont, Simon van (1574-1654)\">Beaumontio</span> et <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardo</span>; <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Vossio</span>\nquoque et, siquid supererit, exemplum liberis ejus ac Wycfortio.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.019\">Vale, frater optime.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.430\">Tibi obligatissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, 5 Aprilis 1640.</p>\n</div>\n</div>\n"
+}

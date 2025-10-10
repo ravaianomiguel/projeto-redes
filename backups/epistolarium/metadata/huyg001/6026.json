@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "fonds",
+            "chasteau",
+            "soldats"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-02-07 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6026"
+            },
+            {
+                "score": "63%",
+                "title": "1665-12-17 (Huygens, Constantijn - Milet, Etienne de)",
+                "id": "huyg001/6485"
+            },
+            {
+                "score": "62%",
+                "title": "1670-07-10 (Huygens, Constantijn - Leu de Wilhem, Maurits le)",
+                "id": "huyg001/6763"
+            },
+            {
+                "score": "62%",
+                "title": "1678-12-22 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2155"
+            },
+            {
+                "score": "61%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "61%",
+                "title": "1663-04-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6075"
+            },
+            {
+                "score": "61%",
+                "title": "1672-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1906"
+            },
+            {
+                "score": "61%",
+                "title": "1665-03-06 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6423"
+            },
+            {
+                "score": "61%",
+                "title": "1665-11-05 (Huygens, Constantijn - Dohna, Frederik van)",
+                "id": "huyg001/6469"
+            },
+            {
+                "score": "61%",
+                "title": "1665-01-04 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6384"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-02-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6026",
+        "language": "French"
+    },
+    "pid": "huyg001/6026",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.294\">..... Je suis aussi oblige de vous dire, Monsieur, comme les soldats de la garnison du chasteau font de grands ravages a des fonds de S.A. qui sont au dessous de la montagne pres l'estang, par le moyen du coupement et esbranchement des meuriers qui y sont complant\u00e9s, pour faire du feu en ceste saison de froid. Ce qui rendra ces fonds entierement inutilles, car ils ne portent aucun autre fruict, et S.A. en perdant la rente, cela do[nne]ra suject aux fermiers de demander rabais. J'en ay faict diverses plaintes a M. <span class=\"rpername\" title=\"B\u00e9darrides, Anthoine de (fl. 1662-1665)\">de Bedarrides</span> enseigne du chasteau et qui y commande maintenant, mais je n'ay heu autre response sinon qu'il ne scavoit qu'y faire, et que puisque S.A. ne fournissoit aucun bois aux soldats, ils estoyent contrainct d'en prendre ou ils en treuvoyent.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 7<span class=\"sup\">e</span> Febvrier 1663.</p>\n</div>\n</div>\n"
+}

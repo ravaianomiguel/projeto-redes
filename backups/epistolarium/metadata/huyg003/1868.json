@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "sluse",
+            "telescopes",
+            "poli",
+            "newton",
+            "trouu\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-02-22 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1868"
+            },
+            {
+                "score": "85%",
+                "title": "1672-02-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1866"
+            },
+            {
+                "score": "84%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "84%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "83%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "83%",
+                "title": "1675-10-09 (Huygens, Christiaan - Smethwick, Francis)",
+                "id": "huyg003/2063"
+            },
+            {
+                "score": "83%",
+                "title": "1662-05-18 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1015"
+            },
+            {
+                "score": "83%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "83%",
+                "title": "1672-07-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1896"
+            },
+            {
+                "score": "83%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-02-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1869"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1868",
+        "language": "French"
+    },
+    "pid": "huyg003/1868",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 12/22 Fevrier 1672.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.487\">La vostre agreable du 13<span class=\"sup\">e</span> courant me fut rendue hier ayant bien de la joye de vous y trouuer en bonne sante. Estant presque las d'escrire, apres avoir transcrit\nmoy mesme la lettre de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> touchant le Probleme d'<span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhazen</span>, \u00e0 fin que vous l'eussiez correctement copi\u00e9e, ie me trouue oblig\u00e9 de remettre a vne autre fois la responce aux particularitez contenues dans la vostre. Cependant vous accepterez l'imprim\u00e9 cy-joint; et puisque i'ay pris la peine de transcrire la lettre de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span>, vous ne vous rebuterez point de me mander vos pensees la dessus.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.424\">Nos Messieurs pensent auoir trouu\u00e9 vne matiere pour le miroir de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, capable d'un poli assez beau et uni, et la maniere de donner ce poli sans gaster la figure spherique. Et pour les autres inconveniens: ils sont tels, que l'advancement de cete sorte de Telescopes ne s'en accrochera point, i'espere. Et il y a un autre de nostre societ\u00e9 qui pretend d'auoir trouu\u00e9 vne voye de perfectioner les Telescopes etc. au dela (de beaucoup) de l'invention de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>. Dont, peut estre, vous aurez des nouuelles plus particulieres cy-apres. Ces choses detournent Monsieur <span class=\"rpername\" title=\"Smethwick, Francis (-1682)\">Smethwick</span> de sa facon de travailler des verres non-spheriques, comme il les appelle; croyant qu'il sera beaucoup surpass\u00e9 par ces nouueaux pretendans. Le temps esclaircira tout. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.527\">Monsieur\n<br/>Vostre treshumble serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.429\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestian Huygens de Zulechem</span>, \u00e0 la Bibliotheque du Roy \u00e0 Paris.\n<br/>38 \u03b2</p>\n</div>\n"
+}

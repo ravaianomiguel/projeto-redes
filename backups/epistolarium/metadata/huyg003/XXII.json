@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-12-21 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "huyg003/XXII"
+            },
+            {
+                "score": "96%",
+                "title": "1644-12-21 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6454"
+            },
+            {
+                "score": "82%",
+                "title": "1656-05 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0295"
+            },
+            {
+                "score": "82%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "82%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "82%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "82%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "82%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "82%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dez",
+            "cete",
+            "inclination",
+            "demeurer",
+            "haye",
+            "voulu"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Egmond (nl)",
+        "recipientLoc": "?",
+        "pid": "huyg003/XXII",
+        "extra": {},
+        "date": "1644-12-21",
+        "language": "French"
+    },
+    "pid": "huyg003/XXII",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.317\">Estant reuenu chercher vn lieu de retraite icy au quartier d'Egmond o\u00f9 ie m'estois cy deuant assez bien trouu\u00e9, i'y ay rencontray le Sieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schooten</span> en la maison de M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">de Bergue</span>, et voyant qu'il auoit inclination \u00e0 s'en aller l'est\u00e9 prochain demeurer \u00e0 la Haye pout y enseigner les Mathematiques, ie l'ay fortifi\u00e9 le plus que i'ay p\u00fb en ce dessein, et mesme ay voulu luy persuader d'y aller dez \u00e0 present, pensant que vous seriez peutestre bien ayse de vous en seruir pour donner entr\u00e9e en l'Algebre \u00e0 ceux de M<span class=\"sup\">rs</span> vos enfans qui y auront le plus d'inclination; car ie ne s\u00e7ache personne en ce pa\u00efs, et ie n'en connois guere aussy ailleurs, qui en soit si capable que luy. Mais il est si desireux de s'instruire soy mesine, et se plaist si fort \u00e0 cete sorte d'estude, qui me semble estre la clef de toutes les autres, que la raison pour laquelle il m'a dit ne se pouuoir resoudre \u00e0 demeurer \u00e0 la Haye dez cet hyuer est qu'il craindroit d'auoir tant de disciples qu'il ne luy resteroit pas assez de loysir pour vacquer \u00e0 sa propre instruction. Il m'a toutefois promis de vous aller offrir son seruice aussy tost qu'il sera \u00e0 Leyde, et ie luy ay voulu donner cete lettre affin de l'y obliger, et par mesme moyen vous assurer que ie suis auec passion</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.501\">Monsieur,\n<br/>Vostre tres humble et tres obeissant seruiteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span></p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">D'Egmond, le 21 Decembre 1644.</p>\n</div>\n</div>\n"
+}

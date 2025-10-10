@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/0611"
+            },
+            {
+                "score": "81%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "80%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "79%",
+                "title": "1659-03-14 (Huygens, Christiaan - ?)",
+                "id": "huyg003/0612"
+            },
+            {
+                "score": "78%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "77%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "76%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            },
+            {
+                "score": "76%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "75%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            },
+            {
+                "score": "75%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "pondera",
+            "comprehendatur",
+            "complementum",
+            "ligatis",
+            "intersectio",
+            "filis",
+            "latera",
+            "duo",
+            "punctum",
+            "data"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0610",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/0611",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0611",
+    "text": "\n<div class=\"letter\">\n<h4 lang=\"la\">Propositum a <span class=\"rpername\" title=\"Philips, Tade (fl. 1633)\">Tade Philips</span>.</h4>\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill136.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill136.gif\"/></div></p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill137.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill137.gif\"/></div></p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[huyg003oeuv02ill138.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill138.gif\"/></div></p>\n<p lang=\"la\" n=\"p4\" r=\"1.314\"><span class=\"math\">\u2206STV</span> est aequilaterum.\nin angulis <span class=\"math\">STV</span> pendent super trochleis pondera data inaequalia, connexa funiculis coeuntibus in <span class=\"math\">C</span>.\nquaeritur quomodo inveniatur punctum <span class=\"math\">C</span> ubi nodus consistet.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.313\">Responsum. fiat <span class=\"math\">\u2206PQR</span> cujus latera eandem inter se proportionem habeant quam pondera data.\nHujus <span class=\"math\">\u2206i</span> angulorum complementa ad duos rectos sunt ipsi anguli qui fient ad nodum <span class=\"math\">C</span>.\nita ut minimum complementum comprehendatur \u00e0 filis ad minima duo pondera ligatis; maximum complementum comprehendatur \u00e0 filis ad maxima duo pondera ligatis:\nErgo super duo trianguli <span class=\"math\">STV</span> latera descriptis arcubus dictorum complementorum capacibus, eorum intersectio punctum quaesitum ostendet <span class=\"math\">Z</span>.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.415\">Oportet autem ut nullus angulus <span class=\"math\">\u2206i PQR</span> siat major 120 gradibus, hoc est ut quadratum majoris ponderis non sit majus quadratis minorum duorum una cum ipsorum rectangulo, alias enim intersectio intra <span class=\"math\">\u2206STV</span> non caderet nempe si aequilaterus detur.</p>\n</div>\n"
+}

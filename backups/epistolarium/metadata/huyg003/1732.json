@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "abstract\u00e9",
+            "hudden",
+            "receu\u00ebs",
+            "regles",
+            "wren",
+            "parlant",
+            "consider\u00e9",
+            "trouu\u00e9",
+            "cartes",
+            "scauoir",
+            "horologes",
+            "usage",
+            "mouuement",
+            "mer",
+            "pendule",
+            "scay",
+            "entendre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-05-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1732"
+            },
+            {
+                "score": "87%",
+                "title": "1669-05-29 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1738"
+            },
+            {
+                "score": "85%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "84%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "84%",
+                "title": "1664-01-09 (Huygens, Christiaan - Bruce, Alexander)",
+                "id": "huyg003/1201"
+            },
+            {
+                "score": "84%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "84%",
+                "title": "1671-02-04 (Huygens, Christiaan - Hamel, Jean Baptiste du)",
+                "id": "huyg003/1824"
+            },
+            {
+                "score": "83%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "83%",
+                "title": "1669-06-28 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1746"
+            },
+            {
+                "score": "83%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1716"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-05-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1733",
+            "huyg003/1734"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1732",
+        "language": "French"
+    },
+    "pid": "huyg003/1732",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.569\">J'ay creu d'estre oblig\u00e9 de vous envoyer vne copie des Transactions de ce mois, y parlant de vous et de vos regles du mouvement, et faisant vn recit de ce qui s'est pass\u00e9 entre vous et nous depuis peu, touchant cete matiere. Je pense d'y auoir precisement racont\u00e9 la verit\u00e9 du fait, pour donner \u00e0 vous, aussi bien qu'\u00e0 Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span>, ce qui est d\u00fb \u00e0 l'un et l'autre. J'ay mis punctuellement les dates des lettres, qui se sont pass\u00e9es entre vous et moy, et marqu\u00e9 si exactement les circonstances du temps, que personne ne peut dire, que l'un de vous deux aye emprunt\u00e9 quelque chose en cet argument de l'autre. Ceux, qui liront vostre lettre \u00e0 l'autheur du Journal des Scavans, quand ils rencontreront ces paroles indesinies. <span class=\"i\">Apres qu'il les eut receu\u00ebs</span>, <span class=\"i\">il me renvoya la Theoris de Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span></span>, pourroient penser (au desadvantage de Monsieur <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Wren</span>) que ie les auois receu\u00ebs quelque temps considerable auparavant; ce que i'ay tasch\u00e9 de prevenir par ma lettre Latine, ou toutes les particularitez sont, \u00e0 mon advis, tellement circonstanti\u00e9es, que personne ne se pourra plaindre auec raison.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.499\">Vous ayant dit cela, permettez moy de vous saire scauoir, que nos amis communs icy le trouuent bon, que vos Instructions touchant l'Usage des horologes \u00e0 Pendule sur mer, ayans est\u00e9 traduites en Anglois, et aucunement eslargies et illustr\u00e9es par Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> et le Chevalier <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span>, soient inprim\u00e9es icy, soubs vostre nom, cela pouvant estre \u00e0 grand usage au public. Je ne croy pas, que vous y ayez rien \u00e0 redire.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.432\">Monsieur <span class=\"upername\">Cocheret</span> m'a mand\u00e9 depuis peu, qu'il peut disposer d'une personne \u00e0 Rou\u00ebn, qui entre autres choses a trouu\u00e9 les Longitudes; et que Messieurs de l'Academie Royale luy ont desia offert de la part du roy cent soixante mille livres. Je voudrois bien scauoir, si aucuns de ces Messieurs ayent examin\u00e9 son Invention, qui consiste, \u00e0 ce qu'on m'a escrit, dans vne demonstration Astronomique, dont ie ne scay pas si on peut esperer beaucoup, quand \u00e0 la pratique sur mer.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.483\">Si les Horologes \u00e0 pendule, comme vous les auez adjustees, n'y reussissent, ie\ncommenceray \u00e0 desesperer de la possibilit\u00e9 de la chose. Vous aurez la bont\u00e9 de nous dire, dans combien de temps vous croyez d'entendre de nouuelles de celle l\u00e0, que vous auez envoy\u00e9e vers l'Amerique.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.511\">Discourant l'autre iour auec vne personne, qui a demeur\u00e9 quelque temps en Hollande, et parlant de vos regles du mouuement, il me dit, que Monsieur <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudden</span> \u00e0 Amsterdam ayant trouu\u00e9, que vos regles differoient d'auec celles de Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span>, s'estoit declar\u00e9, que celuy-cy les auoit consider\u00e9 <span class=\"i\">abstract\u00e9</span>, et qu'en cet esgard elles estoient toutes veritables. Quant \u00e0 moy, ie ne scay pas, quelles idees on peut auoir du mouuement <span class=\"i\">abstract\u00e9 \u00e0 Corporibus</span>, puisqu'on n'en peut point imaginer sans corps. Peut estre qu'il a dit ou voulu dire, que <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span> n'auoit consider\u00e9 que <span class=\"i\">Corpora perfect\u00e9 dura</span>. Je serois tresaise d'entendre de vous mesmes, si vous auez iamais eu de conference sur cela auec ledit sieur <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudden</span>, qui d'ailleurs est habile homme, mais \u00e0 present tellement employ\u00e9 \u00e8s affaires publiques, qu'il ne peut gueres vacquer aux meditations philosophiques. Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur\n<br/><span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">A Londres le 26. Avril 1669.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.429\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>\u00e0 la Bibliotheque du Roy \u00e0 Paris.\n<br/>38 \u03b2</p>\n</div>\n"
+}

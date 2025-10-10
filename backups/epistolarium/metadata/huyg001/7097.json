@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-12-22 (Huygens, Constantijn - Nassau, Willem Adriaan van)",
+                "id": "huyg001/7097"
+            },
+            {
+                "score": "48%",
+                "title": "1676-12-19 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/7040"
+            },
+            {
+                "score": "45%",
+                "title": "1642-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5573"
+            },
+            {
+                "score": "45%",
+                "title": "1643-03-14 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6132"
+            },
+            {
+                "score": "44%",
+                "title": "1639-12-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4439"
+            },
+            {
+                "score": "44%",
+                "title": "1645-08-18 (Rottermont, Adriaen - Huygens, Constantijn)",
+                "id": "huyg001/4082"
+            },
+            {
+                "score": "44%",
+                "title": "1645-01-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7281"
+            },
+            {
+                "score": "44%",
+                "title": "1639-11-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4369"
+            },
+            {
+                "score": "43%",
+                "title": "1639-11-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4407"
+            },
+            {
+                "score": "43%",
+                "title": "1639-12-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4415"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-12-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Nassau, Willem Adriaan van (1632-1705)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7097",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7097",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.167\">Als gij te Parijs een apotheker noodig mocht hebben, ga dan naar den heer <span class=\"upername\">Charas</span>, professor in de botanie aan den medicinalen tuin van den Koning.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 22<span class=\"sup\">e</span> Dec. 1678.</p>\n</div>\n</div>\n"
+}

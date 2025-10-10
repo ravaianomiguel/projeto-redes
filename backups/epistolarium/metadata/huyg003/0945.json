@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "voet",
+            "verkeert",
+            "recht"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661 (Reeves, John - Huygens, Christiaan)",
+                "id": "huyg003/0945"
+            },
+            {
+                "score": "69%",
+                "title": "1661 (Reeves, John - Huygens, Christiaan)",
+                "id": "huyg003/0944"
+            },
+            {
+                "score": "66%",
+                "title": "1671-05 (Huygens, Christiaan - Staten-Generaal)",
+                "id": "huyg003/1829"
+            },
+            {
+                "score": "66%",
+                "title": "1686-03-13 (Huygens, Christiaan - Staten-Generaal)",
+                "id": "huyg003/2413"
+            },
+            {
+                "score": "58%",
+                "title": "1671-05 (Hudde, Johannes - Staten-Generaal)",
+                "id": "huyg003/1830"
+            },
+            {
+                "score": "58%",
+                "title": "1700 (Leeuwenhoek, Antoni van - ?)",
+                "id": "leeu027/0217"
+            },
+            {
+                "score": "57%",
+                "title": "1656-12-18 (Huygens, Christiaan - Calthoff, Caspar)",
+                "id": "huyg003/0359"
+            },
+            {
+                "score": "57%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "57%",
+                "title": "1678-03-14 (Hartsoeker, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/2117"
+            },
+            {
+                "score": "56%",
+                "title": "1701-08-26 (Leeuwenhoek, Antoni van - Reede van Renswoude, Frederik Adriaan van)",
+                "id": "leeu027/0229"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661",
+        "extraFields": [],
+        "appendixOf": "huyg003/0944",
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Reeves, John (fl. 1660-1671)",
+        "pid": "huyg003/0945",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0945",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.280\">De prijs van de verkijckers</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.205\"><table>\n<tr>\n<td>4</td>\n<td>voet verkeert en</td>\n<td>5</td>\n<td>voet recht.</td>\n<td>5</td>\n<td>\u2114 st.</td>\n</tr>\n<tr>\n<td>6</td>\n<td>voet verkeert en</td>\n<td>8</td>\n<td>voet recht.</td>\n<td>10</td>\n<td>\u2114</td>\n</tr>\n<tr>\n<td>12</td>\n<td>voet verkeert en</td>\n<td>14</td>\n<td>recht.</td>\n<td>15</td>\n<td>\u2114</td>\n</tr>\n<tr>\n<td>27</td>\n<td>voet verkeert en</td>\n<td>30</td>\n<td>recht.</td>\n<td>30</td>\n<td>\u2114</td>\n</tr>\n</table></p>\n<p lang=\"nl\" n=\"p3\" r=\"1.409\">Ick heb verscheyde korter kijckers met holle glasen aen 't oogh, van de lengde van 3 duijm tot 4 voet.</p>\n</div>\n"
+}

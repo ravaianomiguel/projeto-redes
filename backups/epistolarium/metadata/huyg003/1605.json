@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "peto",
+            "virtutis",
+            "novi"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-10-08 (Gregory, James - Huygens, Christiaan)",
+                "id": "huyg003/1605"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "83%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "83%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "83%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "83%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "83%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "83%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-10-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Padua (it)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gregory, James (1638-1675)",
+        "pid": "huyg003/1605",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1605",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Patavii 28 Septembris 1667.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.083\">Illustrissime et nobilissime Domine mihi semper plurimum colende.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.232\">Sperabam te vidisse Parisiis et literas ab illustrissimo equite Domino <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Roberto Murray</span> tibi manu mea tradidisse, sed fortuna votis meis non arrisit, licet saepius aedes tuas frequentaverim ut te virum generis claritate et virtutis splendore celeberrimum noscerem et colerem, quo sane nihil mihi optabilius fuit; utcunque sit, quos nunquam vidimus, diligimus et colimus, me enim (qua omnes, fruuntur virtutis tuae et ingenii sublimitate) allicis et obstringis. cum literis Illustrissimi equitis, domesticis tuis tradidi opticam meam promotam, quam novi pro humanitate tua seren\u00e2 fronte accepisse: hac spe fretus mitto denuo alium ingenioli mei partum, quem obnix\u00e8 peto, suscipias et purissimo, persectissimoque judicio tuo ponderes, mihique censuram tuam remittas, quam imprimis exspecto et vehementer a te peto; novi enim ego quam pulchr\u00e8 et ingenios\u00e8 <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorii a Sancto Vincentio</span> magnum molle opus in hac eadem materia refutaveris, et quam acut\u00e8 de hoc eodem argumento tu ipse scripseris; quamobrem spes una mihi refulgit per te posse me intelligere, quid in hoc opusculo boni probique sit, literas tuas placeat rescribere mihi Patavium in aedibus Domini <span class=\"upername\">Jacobi Cadenedi</span> philosophiae professoris ordinarii. Vale et tibi et sapientiae incremento diu felix vive.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.388\">Tui observantissimus cultor <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">J. Gregorius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p5\" r=\"1.139\">Illustrissimo et Nobilissimo Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Cristiano Hugenio a Zulichem</span> nobili Hollando Haguae comitum.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "sien"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-07-12 (Huygens, Constantijn - Brederode, Juliana van)",
+                "id": "huyg001/5713"
+            },
+            {
+                "score": "53%",
+                "title": "1621-03-23 (Hogerbeets, Rombout - Groot, Hugo de)",
+                "id": "groo001/0621"
+            },
+            {
+                "score": "49%",
+                "title": "1636~ (Groot, Hugo de - ?)",
+                "id": "groo001/2419A"
+            },
+            {
+                "score": "49%",
+                "title": "1675-05/1675-06 (Swammerdam, Jan - Wingendorp, Herman)",
+                "id": "swam001/0069"
+            },
+            {
+                "score": "49%",
+                "title": "1674-12-18 (Swammerdam, Jan - Genet, Hille)",
+                "id": "swam001/0064"
+            },
+            {
+                "score": "48%",
+                "title": "1673-03-18 (Swammerdam, Jan - Tiellens, Johan)",
+                "id": "swam001/0044"
+            },
+            {
+                "score": "48%",
+                "title": "1632-08-17 (Groot, Hugo de - Junius, Maria)",
+                "id": "groo001/1775"
+            },
+            {
+                "score": "47%",
+                "title": "1632-08-17 (Groot, Hugo de - Vondel, Joost van den)",
+                "id": "groo001/1776"
+            },
+            {
+                "score": "47%",
+                "title": "1676-01 (Swammerdam, Jan - Schrader, Justus)",
+                "id": "swam001/0078"
+            },
+            {
+                "score": "47%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-07-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Brederode, Juliana van (1622-1678)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5713",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5713",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.333\">Gij hebt u zoo moedig gedragen onder uwe zware beproeving, dat ik het nauwelijks waag u mijn <span class=\"i\">Oogentroost</span> aan te bieden, waarvan de slotsom is:</p>\n<div class=\"poem\" lang=\"nl\">\n<span class=\"i\">Laet ons op 't hoogste lot sien</span>,<br/>\n<span class=\"i\">Blind en onblind is een; de vrome sullen God sien</span>.<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">12 Juill. 1661.</p>\n</div>\n</div>\n"
+}

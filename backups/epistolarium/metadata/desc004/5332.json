@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-02-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/5332"
+            },
+            {
+                "score": "58%",
+                "title": "1642-02-02 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/5331"
+            },
+            {
+                "score": "57%",
+                "title": "1639-03-19 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3196"
+            },
+            {
+                "score": "54%",
+                "title": "1640-05-05 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4241"
+            },
+            {
+                "score": "54%",
+                "title": "1640-10-07 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4264"
+            },
+            {
+                "score": "54%",
+                "title": "1642-03-05 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/5334"
+            },
+            {
+                "score": "53%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "52%",
+                "title": "1642-05/1642-08 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/5349"
+            },
+            {
+                "score": "51%",
+                "title": "1641-05-01 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4298"
+            },
+            {
+                "score": "51%",
+                "title": "1640-01 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/4230"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Regius, Henricus (1598-1679)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/5332",
+        "extra": {
+            "alt_id": [
+                "AM5-152-332",
+                "AT269",
+                "EJB377"
+            ]
+        },
+        "date": "1642-02-17",
+        "language": "French"
+    },
+    "pid": "desc004/5332",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.166\">\u00ab... M. <span class=\"rpername\" title=\"Regius, Henricus (1598-1679)\">Regius</span>, ayant enfin arrach\u00e9 le consentement de\nM. <span class=\"rpername\" title=\"Aemilius, Antonius (1589-1660)\">Emilius</span>, mit sa r\u00e9ponse sous la presse, d'o\u00f9 elle sortit\nle XVI de F\u00e9vrier, et il en envoya d\u00e8s le lendemain deux\nexemplaires \u00e0 M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. L'\u00e9crit avait pour titre: <span class=\"i\">Responsio seu Notae in Appendicem ad Corollaria TheologicoPhilosophica, etc.</span>\u00bb</p>\n</div>\n"
+}

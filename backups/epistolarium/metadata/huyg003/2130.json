@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "cometis",
+            "apparentibus",
+            "observationes"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-07-26 (Grew, Nehemiah - Huygens, Christiaan)",
+                "id": "huyg003/2130"
+            },
+            {
+                "score": "81%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "80%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "80%",
+                "title": "1614-05-29 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/0341"
+            },
+            {
+                "score": "80%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "80%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "80%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "79%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "79%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sarasa, Alfonse Antonio)",
+                "id": "huyg003/0117"
+            },
+            {
+                "score": "79%",
+                "title": "1657-07-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0393"
+            },
+            {
+                "score": "79%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-07-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Grew, Nehemiah (1641-1712)",
+        "pid": "huyg003/2130",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2130",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.195\">Excellentissimo Viro Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christoph. Hugenio</span> Philosopho et Mathematico celeberrimo <span class=\"rpername\" title=\"Grew, Nehemiah (1641-1712)\">N. Grevius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.294\">Non sol\u00f9m egomet ipse, Vir Praeclarissime, ver\u00f9m etiam Regia nostra Societas, de Tua prospera valetudine, cujus recuperandae grati\u00e2 in Patriam recesseras, merit\u00f2 gaudemus. Quippe qui ex animo precamur, diu vivas in Augmentum\nScientiarum. Quod etiam vidimus Te maxima delectatione, nec minori successu indies moliri. Quae in Microscopiorum emendationem nuper invenisti, si placuerit transmittere, cupientissim\u00e8 oscularemus. Quemodmodum et Observationes, quas subinde, vel de Animalculis Semine animali apparentibus, (quorum Descriptionem D. <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Leeuwenhoeck</span> mihi communicavit) vel etiam in Lignorum Fibris, vel alijs in rebus faeliciter attigisti. Quibus praeclare Additamenta, \u00e0 Tuis conatibus, utpote sagacissimis, sperare debemus. Q\u00f9m vel Tanti Viri Testimonium aliorum Inventis adhibitum, esset optatissimum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.106\">Doct. noster <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> nuper observationes suas de Cometis annis 1664, 1665, et 1677 apparentibus, un\u00e0 cum Theorematis tum de his, tum de Cometis in genere, publici juris fecit. His et adjunxit eximij Mathematici D. <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Christ. Wren</span> de Cometis Novam Hypothesin et Problema Geometricum. Vale. Dabam Londini Julij 16. 1678.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.429\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Huijgens</span> \u00e0 la Bibliotheque du Roy \u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

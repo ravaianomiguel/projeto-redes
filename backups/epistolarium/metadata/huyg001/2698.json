@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-04-27 (Duarte, Gaspar F. - Huygens, Constantijn)",
+                "id": "huyg001/2698"
+            },
+            {
+                "score": "37%",
+                "title": "1633-01-05 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0749"
+            },
+            {
+                "score": "35%",
+                "title": "1640-03-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4563"
+            },
+            {
+                "score": "34%",
+                "title": "1633-01-10 (Haersolte, Sweder van - Huygens, Constantijn)",
+                "id": "huyg001/0751"
+            },
+            {
+                "score": "34%",
+                "title": "1649-06-01 (Nassau-Siegen, Georg Frederik van - Huygens, Constantijn)",
+                "id": "huyg001/4953"
+            },
+            {
+                "score": "34%",
+                "title": "1638-10-02 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3787"
+            },
+            {
+                "score": "34%",
+                "title": "1625-06-30 (Boreel, Willem - Huygens, Constantijn)",
+                "id": "huyg001/0270"
+            },
+            {
+                "score": "33%",
+                "title": "1645-01-14 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/7253"
+            },
+            {
+                "score": "33%",
+                "title": "1640-02-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4510"
+            },
+            {
+                "score": "33%",
+                "title": "1639-03-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4005"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Duarte, Gaspar F. (1582-1653)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Antwerpen (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2698",
+        "extra": {},
+        "date": "1641-04-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2698",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.301\">Ik leg mij neer bij uwe beslissing in het geschil aangaande den verkoop van het kleinood.\nDe heer <span class=\"upername\">Gisberto Thollincx</span> te Amsterdam zal het geld innen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Anvers, ce 27<span class=\"sup\">e</span> d'Avril 1641.</p>\n</div>\n</div>\n"
+}

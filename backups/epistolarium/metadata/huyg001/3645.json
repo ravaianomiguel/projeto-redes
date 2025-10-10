@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-01 (Liefvelt, Anna Maria van - Huygens, Constantijn)",
+                "id": "huyg001/3645"
+            },
+            {
+                "score": "69%",
+                "title": "1635-04-12 (Cnobbaert, Jan - Huygens, Constantijn)",
+                "id": "huyg001/1107"
+            },
+            {
+                "score": "62%",
+                "title": "1644-02-20 (Plasse, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/3470"
+            },
+            {
+                "score": "61%",
+                "title": "1648-10-04 (Sevender, J. van - Huygens, Constantijn)",
+                "id": "huyg001/4884"
+            },
+            {
+                "score": "61%",
+                "title": "1639-09-18 (Aiguebere, d' - Huygens, Constantijn)",
+                "id": "huyg001/2235"
+            },
+            {
+                "score": "60%",
+                "title": "1646-01-27 (Blon, Michel le - Huygens, Constantijn)",
+                "id": "huyg001/4259"
+            },
+            {
+                "score": "60%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "60%",
+                "title": "1695-10-18 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0158"
+            },
+            {
+                "score": "60%",
+                "title": "1646-05-30 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/4365"
+            },
+            {
+                "score": "60%",
+                "title": "1626-04-19 (Manmaker, Adriaan van - Huygens, Constantijn)",
+                "id": "huyg001/0312"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Liefvelt, Anna Maria van (fl. 1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Zelzate, Fort St. Antonis (be)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3645",
+        "extra": {},
+        "date": "1644-08-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3645",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.185\">Kunt gij ons een paspoort bezorgen, waarmede wij drie van onze kinderen, die ons hier zijn komen bezoeken, naar Gent terug kunnen zenden?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Au fort S.<span class=\"sup\">t</span> Antoine, le premier d'Aoust 1644.</p>\n</div>\n</div>\n"
+}

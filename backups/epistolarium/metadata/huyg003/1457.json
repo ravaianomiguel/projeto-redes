@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "chevalier",
+            "piece"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-11 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1457"
+            },
+            {
+                "score": "68%",
+                "title": "1669-02-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1707"
+            },
+            {
+                "score": "66%",
+                "title": "1661-09-13 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0893"
+            },
+            {
+                "score": "64%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "64%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "63%",
+                "title": "1669-06-10 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1742"
+            },
+            {
+                "score": "63%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "63%",
+                "title": "1665-10-07 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1479"
+            },
+            {
+                "score": "63%",
+                "title": "1666-05-15 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1539"
+            },
+            {
+                "score": "63%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1457",
+        "language": "French"
+    },
+    "pid": "huyg003/1457",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 1. Septembre 1665.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.638\">J'espere, que vous auez receu celle, que ie vous escrivis, \u00e0 l'instance du Chevalier <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span>, il y a 3. ou 4. semaines, auec une piece d'une de nos Transactions philosophiques, que vous auiez demand\u00e9e. Celle-cy n'est que pour vous addresser le petit billet, cy joint, qui me fut enuoy\u00e9 du mesme Chevalier, auec ordre de le despecher vers vous, et de vous prier, que vous prissiez la peine de vous enqu\u00earir de telles des pieces mention\u00e9es l\u00e0 dedans, qui ne sont pas inprim\u00e9es; ce que vous pourrez faire, s'il vous plait, et de Monsieur <span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golius</span> et des <span class=\"upername\">Elsevirs</span>. On pense, que le reste meritent d'estre inprim\u00e9 de mesme, principalement la piece d'<span class=\"rpername\" title=\"Anderson, Alexander (1582-)\">Anderson</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.474\">Je souhaite tousiours la fin de la guerre et de la peste, d'une passion nonpareille, pour restablir l'estude et les bonnes correspondences. C'est de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.486\">Monsieur\n<br/>Vostre treshumble et tresobeissant seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">H. Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> a la Haye.\n<br/>12</p>\n</div>\n"
+}

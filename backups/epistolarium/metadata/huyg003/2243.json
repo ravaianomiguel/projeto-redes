@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "ciel",
+            "nuage",
+            "soleils",
+            "arc",
+            "cornes",
+            "renvers\u00e9",
+            "coste",
+            "gros",
+            "soleil"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1681-04-02 (Rumph, Christiaan Constantijn - Huygens, Constantijn)",
+                "id": "huyg003/2243"
+            },
+            {
+                "score": "75%",
+                "title": "1675-11-30 (Pailheres - Huygens, Christiaan)",
+                "id": "huyg003/2080"
+            },
+            {
+                "score": "72%",
+                "title": "1675-11-30 (Pailheres - Huygens, Christiaan)",
+                "id": "huyg003/LXIII"
+            },
+            {
+                "score": "70%",
+                "title": "1669-11-26 (Mathion, Oded Louis - Huygens, Christiaan)",
+                "id": "huyg003/1780"
+            },
+            {
+                "score": "62%",
+                "title": "1635-05-19 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1071"
+            },
+            {
+                "score": "60%",
+                "title": "1684-06-19 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2343"
+            },
+            {
+                "score": "60%",
+                "title": "1657-12-26 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0443"
+            },
+            {
+                "score": "60%",
+                "title": "1684-08-01 (Cassini, Giovanni Domenico - Huygens, Christiaan)",
+                "id": "huyg003/2358"
+            },
+            {
+                "score": "60%",
+                "title": "1673-01-14 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1919"
+            },
+            {
+                "score": "60%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1681-04-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Rumph, Christiaan Constantijn (1628-1702)",
+        "pid": "huyg003/2243",
+        "language": "French"
+    },
+    "pid": "huyg003/2243",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">2 Avril 1681.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.226\">Designations a peu prez des 3 soleils, que lon a veu \u00e0 Stockholm a plein midij.</p>\n<ul lang=\"fr\">\n<li><span class=\"listLabel\"></span>A le veritable soleil.</li>\n<li><span class=\"listLabel\"><span class=\"i\">b.c.</span></span>les deux autres soleils.</li>\n<li><span class=\"listLabel\"></span>\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill74.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill74.gif\"/></div></li>\n<li><span class=\"listLabel\"><span class=\"i\">d.</span></span>un gros nuage, qui environnoit ces 3. soleils.</li>\n<li><span class=\"listLabel\"><span class=\"i\">e.f.</span></span>deux cornes de nuage.</li>\n<li><span class=\"listLabel\"><span class=\"i\">g.</span></span>Le premier arc en ciel. qui n'avoit pas tant de couleurs, que celuij au dessus littera <span class=\"i\">h h</span>.</li>\n<li><span class=\"listLabel\"><span class=\"i\">h.</span></span>L'arc en ciel renvers\u00e9 ayant des cornes et estant fort color\u00e9.</li>\n<li><span class=\"listLabel\"><span class=\"i\">i.</span></span>Un gros nuage en forme d'Arc en ciel. qui paroissoit a coste de <span class=\"i\">g</span> vers le West.</li>\n<li><span class=\"listLabel\"><span class=\"i\">k.</span></span>L'horisond.</li>\n</ul>\n<p lang=\"fr\" n=\"p3\" r=\"1.210\">L'on a escrit en diligence a Upsal a Monsieur <span class=\"upername\">Spole</span> Professeur en Mathematique, pour en auoir de luy quelque description et explication plus exacte et particuliere; en mesme temps on luy a propos\u00e9 ces deux questions par provision.</p>\n<ul lang=\"fr\">\n<li><span class=\"listLabel\">1<span class=\"sup\">o</span></span>Pourquoy cet Arc en Ciel en haut Litt HH estoit renvers\u00e9 et avoit des cornes?</li>\n<li><span class=\"listLabel\">2<span class=\"sup\">o</span></span>Pourquoy contre la nature des autres Arcs en Ciel, il falloit avoir le visage tourn\u00e9 du coste du soleil pour voir ceux cy?</li>\n</ul>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Stockholm ce 23/2 Mars Avril 1681.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.093\">Voor dheer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Constantin Huygens</span>.</p>\n</div>\n"
+}

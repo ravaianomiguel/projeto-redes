@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Catelan, de - ?)",
+                "id": "huyg003/2261"
+            },
+            {
+                "score": "91%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            },
+            {
+                "score": "86%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            },
+            {
+                "score": "85%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "84%",
+                "title": "1684-04 (Bernoulli, Jacques - Roque, Jean-Paul de la)",
+                "id": "huyg003/2332"
+            },
+            {
+                "score": "83%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2280"
+            },
+            {
+                "score": "82%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "81%",
+                "title": "1681 (Catelan, de - ?)",
+                "id": "huyg003/2260"
+            },
+            {
+                "score": "79%",
+                "title": "1682-07 (Catelan, de - Roque, Jean-Paul de la)",
+                "id": "huyg003/2270"
+            },
+            {
+                "score": "79%",
+                "title": "1684-09 (Catelan, de - ?)",
+                "id": "huyg003/2365"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oscillation",
+            "axe",
+            "centre",
+            "balancement",
+            "distance",
+            "plan",
+            "distances",
+            "arcs",
+            "parties",
+            "pendule",
+            "balancemens",
+            "racines",
+            "vitesses",
+            "\u00e9gard",
+            "ligne",
+            "eloign\u00e9es",
+            "d\u00e9crivent",
+            "proportionelle",
+            "\u00e9loign\u00e9es",
+            "base"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/2259",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Catelan, de (fl. 1681-1684)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg003/2261",
+        "extra": {},
+        "date": "?",
+        "language": "French"
+    },
+    "pid": "huyg003/2261",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.084\">Examen Mathematique du Centre d'Oscillation par Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 de Catelan</span>.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.592\">La Question du Centre d'Oscillation ou de balancement estant bien conceu\u00eb n'est pas si difficile \u00e0 resoudre qu'on pourroit croire. Ce qu'on appelle <span class=\"i\">Centre d</span>'<span class=\"i\">Oscillation</span> est un point mobile scitu\u00e9 dans un Pendule \u00e0 une telle distance de l'axe ou du centre de suspension, que quand mesme toutes les autres parties de ce pendule viendroient \u00e0 s'an\u00e9antir, celle-l\u00e0 seule contin\u00fbroit ses balancemens comme auparavant, c'est \u00e0 dire dans le mesme temps que le pendule entier: Ce qui n'arriveroit pas \u00e0 l'\u00e9gard des autres parties prises chacune s\u00e9par\u00e9ment, car celles qui sont plus proches de l'Axe, auroient des balancemens plus courts & plus frequens que celles qui en sont plus eloign\u00e9es: Dont la raison est que les plus proches d\u00e9crivent de plus petits arcs & acquierent des vitesses plus grandes \u00e0 proportion de ces arcs que les plus eloign\u00e9es; car ces arcs sont proportionels \u00e0 des quarrez & ses vitesses \u00e0 leurs racines; Or plus les racines sont petites entre elles, & plus elles sont grandes \u00e0 l'\u00e9gard de leurs quarrez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.513\">Dans un mesme Pendule toutes les parties ne pouvant se mouvoir qu'\u00e0 la fois \u00e0 cause de leur union, le balancement des moins distantes de l'axe est tellement retard\u00e9 par celuy des plus \u00e9loign\u00e9es, & celuy des plus \u00e9loign\u00e9es, est tellement acceler\u00e9 par le balancement des autres qu'il se fait entre elles une compensation de vitesses proportionelle aux Arcs qu'elles d\u00e9crivent: En sorte que le temps du balancement de tout le Pendule est moyen entre les temps des balancemens de ses parties d\u00e9tach\u00e9es les unes des autres, c'est \u00e0 dire qu'il est \u00e9gal \u00e0 la somme de ces temps divis\u00e9e par le nombre de ces parties, que la pr\u00e9cision Mathematique demande que l'on considere comme reduites \u00e0 des points. On s\u00e7ait par l'experience & on peut d\u00e9montrer par les principes de la Philosophie de <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des-Cartes</span>, que tous\nles corps pesants tombent vers la terre dans des temps en raison so\u00fbdoubl\u00e9e ou comme les racines des hauteurs d'o\u00f9 ils descendent. Ces hauteurs dans les pendules sont les distances de l'axe, autour duquel ils se meuvent. La question propos\u00e9e se reduit donc \u00e0 <span class=\"i\">diviser par le nombre des parties d'un pendule la somme des racines de leurs distances de l</span>'<span class=\"i\">Axe</span>, <span class=\"i\">pour avoir une ligne droite qui soit la mesure du temps du balancement de ces pendules de laquelle par consequent le quarr\u00e9 ou la troisi\u00e9me proportionelle sera la distance d</span>'<span class=\"i\">entre l</span>'<span class=\"i\">Axe & le Centre d</span>'<span class=\"i\">Oscillation</span>. L'application de ce principe aux trois grandeurs que la Geometrie a pour objet est assez facile.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.358\">1. Pour determiner le Centre d'Oscillation d'une Ligne, il faut la concevoir divis\u00e9e en des parties \u00e9gales infiniment petites ou dans tous ses points; Et apr\u00e9s avoir d\u00e9crit sur la plus longue distance de cette Ligne \u00e0 l'Axe une Parabole qui ait pour sommet le point de l'Axe o\u00f9 se termine cette distance, & pour parametre une ligne qui soit l'unit\u00e9 \u00e0 son \u00e9gard, il faut tirer de chaque point de la Ligne une parallele \u00e0 l'Axe jusqu'\u00e0 ce qu'elle rencontre la Parabole & luy soit appliqu\u00e9e: La somme de toutes les appliqu\u00e9es semblables est \u00e9gale \u00e0 un rectangle dont la hauteur est la Ligne propos\u00e9e, & la base la racine de la distance de l'Axe au Centre d'Oscillation cherch\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.453\">2. Pour avoir la longueur dont le Centre d'Oscillation d'un Plan est \u00e9loign\u00e9 de son Axe il faut concevoir une portion d'un solide Parabolique dont les Paraboles ayent pour Diametres les plus longues distances d'entre l'Axe & chacune des Lignes paralleles qui remplissent ce Plan. Ce solide est \u00e9gal \u00e0 un Prisme ayant le Plan pour base, & pour hauteur la racine de la distance de l'Axe au Centre d'Oscillation de ce plan.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.540\">3. Pour les solides, les ayant divisez par la pens\u00e9e en des surfaces paralleles il faut faire un plan des distances de leurs centres d'Oscillation \u00e0 l'Axe: Le Centre d'Oscillation de ce Plan sera le mesme que celuy de ces solides. Si ce sont des Prismes, ils ont le mesme Centre d'Oscillation que leur base.</p>\n</div>\n"
+}

@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-06-16 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4303"
+            },
+            {
+                "score": "87%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-23? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0418"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "83%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "82%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "82%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "82%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "82%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "82%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "puncto",
+            "punctum",
+            "ellipseos",
+            "perpendiculariter",
+            "perpendicularis",
+            "lineae",
+            "conica",
+            "data",
+            "diametris",
+            "sectionis",
+            "centro",
+            "coni",
+            "erecto",
+            "itemque",
+            "lineam",
+            "conjugata",
+            "ellipsi",
+            "parallela",
+            "duco",
+            "incumbit"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Oegstgeest (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/4303",
+        "extra": {
+            "alt_id": [
+                "AM4-361-303",
+                "AT243",
+                "EJB341"
+            ]
+        },
+        "date": "1641-06-16",
+        "language": "Latin"
+    },
+    "pid": "desc004/4303",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"comment\">\n<p lang=\"it\" n=\"p1\" r=\"1.125\">PROPOSITIO DEMONSTRATA A D. DESCARTES</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.157\">Data qualibet conica sectione et puncto extra ejus\nplanum ut libet sito, quaeritur circulus qui sit basis coni\nquem describit linea recta, ex dato puncto, ut vertice,\ncirca datam conicam sectionem conversa; nam, quod super\nficies ita descripta sit conica, non dubium est et, post inventum circulum qui sit ejus bases, facile potest demonstrari.\nSOLUTIO</p>\n<p lang=\"la\" n=\"p3\" r=\"1.363\">Hznc propositionem divido in tres casus, quorum:</p>\n<p lang=\"la\" n=\"p4\" r=\"1.369\">Primus est cum data sectio est ellipsis, et ejus centro\npunctum datum perpendiculariter incumbit;</p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p5\" r=\"1.149\">Secundus est cum perpendicularis a puncto dato cadit\nalibi in axem datae ellipseos, aut uti libet in axem datae\nhyperbolae aut parabolae;</p>\n<p lang=\"?\" n=\"p6\" r=\"1.044\">Tertius denique, cum extra axes cadit.\nPRIMUS CASUS</p>\n<p lang=\"la\" n=\"p7\" r=\"1.156\">Data ellipsi <span class=\"math\">BOL</span>, et puncto <span class=\"math\">A</span> supra ejus centrum <span class=\"math\">D</span> perpendiculariter erecto ad distantiam lineae <span class=\"math\">AD</span>, duco\nlineas <span class=\"math\">AB</span> et <span class=\"math\">AL</span> ab <span class=\"math\">A</span> vertice coni ad <span class=\"math\">B</span> et <span class=\"math\">L</span> extremitates\nminimae diametri datae ellipseos. Deinde quaero lineam <span class=\"math\"><span class=\"i\">p</span></span>,\nquae sit ad <span class=\"math\">AB</span> ut <span class=\"math\">DO</span> est ad <span class=\"math\">DO + DB</span>; itemque lineam <span class=\"math\"><span class=\"i\">q</span></span>,\n<div class=\"figure\"><img alt=\"[AT3-708a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-708a.gif\"/></div>\n<span class=\"pageBreak\"/>\nquae sit ad eandem <span class=\"math\">AB</span> ut <span class=\"math\">DO</span> est ad <span class=\"math\">DO \u2212 DB</span>; et\nlineam <span class=\"math\"><span class=\"i\">r</span></span>, quae sit media proportionalis inter <span class=\"math\"><span class=\"i\">p</span></span> et <span class=\"math\"><span class=\"i\">q</span></span>. Ac\ndenique, ex centro <span class=\"math\">A</span>, describo circulum cujus radius\naequetur lineae <span class=\"math\"><span class=\"i\">r</span></span>; hicque circulus secat diametrum <span class=\"math\">BL</span>\nproductam in <span class=\"math\">K</span>, ita ut, juncta linea <span class=\"math\">AK</span>, si ex puncto <span class=\"math\">B</span>\nducatur ipsi parallela <span class=\"math\">BC</span>, haec <span class=\"math\">BC</span> est diameter circuli\nquaesiti, ut facile per analysim demonstratur.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.234\">Sequentes autem casus ad hunc reducentur, quia facilius\nerit in ipsis invenire ellipsim cujus centro incumbat perpendicularis a vertice coni, quam circulum qui sit basis ejusdem\nconi.\nSECUNDUS CASUS</p>\n<p lang=\"la\" n=\"p9\" r=\"1.125\">Data ellipsi <span class=\"math\">BFC</span>, et puncto <span class=\"math\">A</span> supra punctum <span class=\"math\">E</span>\naxis <span class=\"math\">BC</span> perpendiculariter erecto ad distantiam lineae <span class=\"math\">AE</span>,\nduco lineas <span class=\"math\">BA</span> et <span class=\"math\">CA</span>, sumptaque <span class=\"math\">AL</span>, in longiori <span class=\"math\">CA</span>,\n<span class=\"pageBreak\"/>\nquae sit aequalis breviori <span class=\"math\">BA</span>, habeo lineam <span class=\"math\">BL</span> pro una\nex diametris ellipseos cujus centro <span class=\"math\">D</span> punctum <span class=\"math\">A</span> perpendi<div class=\"figure\"><img alt=\"[AT3-709a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-709a.gif\"/></div>\nculariter incumbit. Et alia linea,\nper punctum <span class=\"math\">D</span> ducta lineae <span class=\"math\">AD</span>\nperpendicularis et plano sectionis <span class=\"math\">BFC</span> parallela, in conica sectione utrimque terminata, est alia\nejusdem ellipseos diameter, priori\nconjugata. Datis autem conjugatis\ndiametris ellipseos, ipsa etiam ellipsis est data. Et data ellipsi cujus\ncentro vertex coni perpendiculariter incumbit, invenitur circulus,\nqui sit ejusdem coni basis, modo\njam ante explicato.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.112\">Item, data parabola <span class=\"math\">BF</span>, et\npuncto <span class=\"math\">A</span> supra punctum <span class=\"math\">E</span> axis <span class=\"math\">BC</span> perpendiculariter\nerecto ad distantiam lineae <span class=\"math\">AE</span>, duco lineam <span class=\"math\">AB</span>, itemque <span class=\"math\">AL</span>\naequalem ipsi <span class=\"math\">AB</span> ac parallelam ipsi <span class=\"math\">BC</span>; estque <span class=\"math\">BL</span> una\n<span class=\"pageBreak\"/>\nex diametris ellipseos cujus centro <span class=\"math\">D</span> punctum <span class=\"math\">A</span> perpendiculariter incumbit. Et alia ipsi conjugata diameter habetur\nut supra.\n<div class=\"figure\"><img alt=\"[AT3-710a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-710a.gif\"/></div></p>\n<p lang=\"la\" n=\"p11\" r=\"1.115\">Item, data hyperbola <span class=\"math\">BF</span> ejusque opposita, cujus\nvertex <span class=\"math\">C</span>, et dato puncto <span class=\"math\">A</span> supra punctum <span class=\"math\">E</span> axis <span class=\"math\">BC</span> perpendiculariter erecto ad distantiam lineae <span class=\"math\">AE</span>, duco lineas <span class=\"math\">BA</span>\n<div class=\"figure\"><img alt=\"[AT3-710b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-710b.gif\"/></div>\n<span class=\"pageBreak\"/>\net <span class=\"math\">CA</span>, sumptaque <span class=\"math\">AL</span>, in longiori <span class=\"math\">CA</span> ultra punctum <span class=\"math\">A</span> producta, quae <span class=\"math\">AL</span> sit aequalis breviori <span class=\"math\">BA</span>, habeo lineam <span class=\"math\">BL</span>\npro una ex diametris ellipseos, etc. ut supra.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.176\">Item, data hyperbola <span class=\"math\">BF</span> ejusque opposita, cujus ver<div class=\"figure\"><img alt=\"[AT3-711a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-711a.gif\"/></div>\ntex <span class=\"math\">C</span>, et dato puncto <span class=\"math\">A</span> supra punctum <span class=\"math\">E</span> axis secundi <span class=\"math\">HE</span>\nperpendiculariter erecto ad distantiam lineae <span class=\"math\">AE</span>, in axe <span class=\"math\">HE</span>\nsumo <span class=\"math\">HG</span> aequalem lineae <span class=\"math\">HA</span>, et ductis lineis <span class=\"math\">BG</span> et <span class=\"math\">CG</span>\nproducta in <span class=\"math\">L</span>, ita ut <span class=\"math\">GL</span> sit aequalis <span class=\"math\">BG</span>, <span class=\"math\">BL</span> est una ex\nconjugatis diametris ellipseos quaesitae, cujus scilicet centro <span class=\"math\">D</span>\n<span class=\"pageBreak\"/>\npunctum <span class=\"math\">A</span> perpendiculariter incumbit. Et alia linea, per\ncentrum <span class=\"math\">D</span> ducta perpendicularis lineae <span class=\"math\">GD</span>, sive <span class=\"math\">AE</span>\n(litterae enim <span class=\"math\">A</span> et <span class=\"math\">G</span> unum et idem punctum supra planum <span class=\"math\">BCE</span>, tanquam in aere ! imaginandum, repraesentant),\net plano sectionis <span class=\"math\">BFC</span> parallela, in conica superficie\nutrimque terminata, est diameter alteri conjugata ut supra.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.074\">Atque haec omnia tam clara sunt, ut nulla demonstratione egere videantur.\nTERTIUS CASUS</p>\n<p lang=\"la\" n=\"p14\" r=\"1.219\">Data parabola <span class=\"math\">BGK</span>, cujus vertex <span class=\"math\">G</span> et pars axis <span class=\"math\">GY</span>\n<div class=\"figure\"><img alt=\"[AT3-712a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-712a.gif\"/></div>\n<span class=\"pageBreak\"/>\nest aequalis mediae parti lateris recti, datoque puncto <span class=\"math\">A</span> extra\nplanum sectionis, ex quo perpendicularis <span class=\"math\">AE</span> cadit extra\naxem in <span class=\"math\">E</span> punctum plani sectionis, datae etiam sunt lineae:</p>\n<p lang=\"?\" n=\"p15\" r=\"1.000\"><span class=\"math\">AG</span> quam voco <span class=\"math\"><span class=\"i\">a</span></span>;</p>\n<p lang=\"la\" n=\"p16\" r=\"1.393\"><span class=\"math\">EF</span>, perpendicularis ab <span class=\"math\">E</span> in axem, quam voco <span class=\"math\"><span class=\"i\">b</span></span>;</p>\n<p lang=\"?\" n=\"p17\" r=\"1.000\"><span class=\"math\">FY</span> quam voco <span class=\"math\"><span class=\"i\">c</span></span>;</p>\n<p lang=\"la\" n=\"p18\" r=\"1.145\">et latus rectum quod voco <span class=\"math\"><span class=\"i\">r</span></span>;\nex quibus quaero punctum <span class=\"math\">B</span> in quo parabola tangatur ab\nellipsi in cujus centrum cadit perpendicularis a puncto <span class=\"math\">A</span>,\nsive quaero lineam <span class=\"math\">BN</span> perpendicularem axi <span class=\"math\">GY</span>, quam\nvoco <span class=\"math\"><span class=\"i\">x</span></span>, atque per ana!lysim invenio:\n<span class=\"math\"><span class=\"i\">x</span><span class=\"sup\">3</span></span> <span class=\"math\"><span class=\"figure\"><img alt=\"[propto.png]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/propto.png\"/></span></span> <span class=\"figure\"><img alt=\"[AM4L303F116.gif]\" height=\"37\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM4L303F116.gif\" width=\"189\"/></span>,\n<span class=\"figure\"><img alt=\"[AM4L303F117.gif]\" height=\"37\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM4L303F117.gif\" width=\"60\"/></span>\nex qua aequatione facile habetur punctum <span class=\"math\">B</span> per meam\nGeometriam. Nam, si <span class=\"math\"><span class=\"i\">a</span></span> et <span class=\"math\"><span class=\"i\">c</span></span> sint aequales, sumenda est\n<span class=\"pageBreak\"/>\ntantum in axe <span class=\"math\">YR</span>, quae sit media pars datae <span class=\"math\">FY</span>, et perpendicularis <span class=\"math\">RS</span>, quae sit media pars datae <span class=\"math\">FE</span>, ductusque\ncirculus ex centro <span class=\"math\">S</span>, per verticem sectionis <span class=\"math\">G</span>, secabit\nparabolam in quaesito puncto <span class=\"math\">B</span>. Si autem <span class=\"math\"><span class=\"i\">a</span></span> et <span class=\"math\"><span class=\"i\">c</span></span> non sint\naequales, paulo quidem prolixior erit haec constructio, sed\nnon difficilior. Invento autem puncto <span class=\"math\">B</span>, duco rectam <span class=\"math\">AB</span>,\nitemque <span class=\"math\">AL</span> ipsi aequalem ac parallelam axi <span class=\"math\">GY</span>; estque <span class=\"math\">BL</span>\nuna ex diametris ellipseos quaesitae. Atque linea per ejus\ncentrum <span class=\"math\">D</span> ducta perpendicularis lineae <span class=\"math\">AD</span> ac parallela\nplano sectionis, in conica superficie utrimque terminata,\nest alia diameter priori conjugata.</p>\n<p lang=\"la\" n=\"p19\" r=\"1.260\">Instituitur autem analysis, ad punctum <span class=\"math\">B</span> inveniendum,\nhoc pacto. Ex datis et assumptis <span class=\"math\">AG</span>, <span class=\"math\">EF</span>, <span class=\"math\">FY</span>, <span class=\"math\">YG</span>, <span class=\"math\">GN</span>\net <span class=\"math\">NB</span>, quaeritur <span class=\"math\">AB</span>, itemque <span class=\"math\">BP</span>, tangens parabolam in <span class=\"math\">B</span>;\net facta <span class=\"math\">BH</span> aequali ipsi <span class=\"math\">AB</span> et axi <span class=\"math\">GY</span> parallela, invenitur <span class=\"math\">AH</span>, ex <span class=\"math\">AQ</span>, <span class=\"math\">QB</span> et <span class=\"math\">BH</span>; itemque <span class=\"math\">HK</span> parallela\n<span class=\"pageBreak\"/>\ntangenti <span class=\"math\">BP</span>; itemque <span class=\"math\">KM</span> perpendicularis a puncto <span class=\"math\">K</span> in\naxem <span class=\"math\">GY</span>; itemque <span class=\"math\">MG</span> et <span class=\"math\">MY</span>. Atque ex datis vel assumptis <span class=\"math\">AG</span>, <span class=\"math\">EF</span>, <span class=\"math\">FY</span>, <span class=\"math\">MY</span> et <span class=\"math\">KM</span>, invenitur <span class=\"math\">AK</span>, cujus quadratum debet aequari quadratis ex <span class=\"math\">KH</span> et <span class=\"math\">AH</span>, quia, ut\nangulus <span class=\"math\">ADB</span>, ita etiam <span class=\"math\">AHK</span> rectus est. Atque aequatio\nquae per hanc viam invenitur est haec:</p>\n<p lang=\"la\" n=\"p20\" r=\"1.162\">Eadem plane ratione instituetur analysis in hyperbola\net in ellipsi, et quamvis aliquanto intricatior et longior sit\nfutura, necessario tamen reduci poterit ad aequationem quae\nquatuor dimensiones non excedet, atque idcirco, juxta\nmeam Geometriam, per solam regulam et circulum in data\nconica sectione construetur.</p>\n</div>\n"
+}

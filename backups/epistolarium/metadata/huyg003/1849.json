@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1671-10-24 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1849"
+            },
+            {
+                "score": "67%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "63%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            },
+            {
+                "score": "63%",
+                "title": "1669-02-04 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1702"
+            },
+            {
+                "score": "61%",
+                "title": "1655-02-01 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5390"
+            },
+            {
+                "score": "61%",
+                "title": "1669-03-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1718"
+            },
+            {
+                "score": "60%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "60%",
+                "title": "1669-03-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1717"
+            },
+            {
+                "score": "60%",
+                "title": "1669-02-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1707"
+            },
+            {
+                "score": "60%",
+                "title": "1675-04-06 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2020"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1671-10-24",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1849",
+        "language": "French"
+    },
+    "pid": "huyg003/1849",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.501\">Celle-cy n'est que pour vous faire bailler par la main de Monsieur <span class=\"upername\">Rancher</span>, de la part de Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>, son 3<span class=\"sup\">me</span> et dernier volume de Motu, lequel vous est envoy\u00e9 si grossierement reli\u00e9, pour le faire mettre auec ce qui a preced\u00e9. Je suis.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.550\">Monsieur\n<br/>Vostre tres humble seruiteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.071\">A Londres le 14 Octobre 1671.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>\n<br/>a Paris.</p>\n</div>\n"
+}

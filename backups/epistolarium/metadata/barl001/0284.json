@@ -1,0 +1,83 @@
+{
+    "meta": {
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Cats, Jacob (1577-1660)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "barl001/0284",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1635-03-31",
+        "language": "Latin"
+    },
+    "pid": "barl001/0284",
+    "keywords": {
+        "words": [
+            "mysticum",
+            "aliter",
+            "poetas",
+            "decet",
+            "sensus",
+            "sensum",
+            "interdum",
+            "quare"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-03-31 (Barlaeus, Caspar - Cats, Jacob)",
+                "score": "100%",
+                "id": "barl001/0284"
+            },
+            {
+                "title": "1615-06-05 (Groot, Hugo de - Walaeus, Antonius)",
+                "score": "81%",
+                "id": "groo001/0410"
+            },
+            {
+                "title": "1623-11-07 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "80%",
+                "id": "groo001/0858"
+            },
+            {
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0668"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "80%",
+                "id": "groo001/0724A"
+            },
+            {
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0249"
+            },
+            {
+                "title": "1602-02-03 (Lipsius, Justus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0028"
+            },
+            {
+                "title": "1612-03-05 (Groot, Hugo de - Casaubonus, Isaac)",
+                "score": "80%",
+                "id": "groo001/0229"
+            },
+            {
+                "title": "1646-01-20 (Barlaeus, Caspar - Spanheim, Friedrich)",
+                "score": "80%",
+                "id": "barl001/0488"
+            },
+            {
+                "title": "1628 (Descartes, Ren\u00e9 - ?)",
+                "score": "80%",
+                "id": "desc004/1012"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Amplissime <span class=\"rpername\" title=\"Cats, Jacob (1577-1660)\">Catsi</span>,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.275\">Effluxit hyems, quam mihi terminum suscepti operis praefixisti. Quare memor officii, mitto Hymnum Salomonis epico carmine a me redditum. Maluissem ipse finxisse novum Poema, quam sacrum istud reddere. Nec enim aut latius vagari ad singula ausus fui, nec rigidius intra verborum cancellos stare. Si fecissem illud, derogassem non parum majestati sensus allegorici, & recessissem longius a phrasibus sacri textus. Si hoc, minus fuisset grata carminis lectio. Quare moderationem aliquam adhibui. Hoc conatus fui, ut singulorum pene versuum sensum mysticum una indicarem, quo pari passu iret litera & spiritus, allegorica & spiritualis significatio, typus & res typo signata. Mysticum sensum interdum paucis, interdum pluribus verbis expressi, prout se res dabant, quod facile erit observare minus oscitanti lectori. Totus Hymnus plus quam aenigma est, cum ne ipse quidem literalis sensus proprius ubique esse possit. Quas dedi explicationes conjecturae sunt piae & probabiles. Nec enim in hymni hujus interpretatione omnes eadem dicunt Theologi. Felicior interpres est, quisquis ingeniosius conjicit. Tu vir summe mecum judica, tunc Poetas minus Poetas esse cum a diis & deabus & profanorum vatum elegantiis abstinere coguntur, aut ea exprimere, quae religionis Christianae propria sunt. Aliter <span class=\"upername\">Eginardus</span> loquitur: aliter Salomon. aliter Emma, aliter Ecclesia. Ubi sacrorum mystas decet vestitus gravis, absque redimiculis, ita sacra ipsa decet oratio simplex, non compta & calamistris ornata. Non eget fuco divina veritas, nec cincinnis voces sacrosanctae. Si quid mutari velis, asterisco nota, non semel petii operum omnium \u1f00\u03bd\u1f71\u03b3\u03bd\u03c9\u03c3\u03b9\u03bd [<span class=\"i\">lectionem</span>].</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\">Vale Vir summe. Prid. Cal. April. 1635.</p>\n</div>\n</div>\n"
+}

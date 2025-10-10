@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-10-04 (Huygens, Constantijn - Bra, de)",
+                "id": "huyg001/5371"
+            },
+            {
+                "score": "50%",
+                "title": "1662-03-25 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5778"
+            },
+            {
+                "score": "47%",
+                "title": "1645-04-26 (Petersdorff, C.B. de - Huygens, Constantijn)",
+                "id": "huyg001/3940"
+            },
+            {
+                "score": "46%",
+                "title": "1639-02 (Freminet - Huygens, Constantijn)",
+                "id": "huyg001/2046"
+            },
+            {
+                "score": "46%",
+                "title": "1629-06-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1407"
+            },
+            {
+                "score": "46%",
+                "title": "1642-04-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5685"
+            },
+            {
+                "score": "45%",
+                "title": "1622-02-25 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0724"
+            },
+            {
+                "score": "45%",
+                "title": "1618-12-10 (Groot, Hugo de - Rotterdam, stadsbestuur van)",
+                "id": "groo001/0586D"
+            },
+            {
+                "score": "45%",
+                "title": "1648-07-16 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/4841"
+            },
+            {
+                "score": "45%",
+                "title": "1646-04-09 (Rusius, Albertus - Huygens, Constantijn)",
+                "id": "huyg001/4309"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vianden",
+            "memorie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Bra, de (fl. 1654)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/5371",
+        "extra": {},
+        "date": "1654-10-04",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5371",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.297\">Bij mijne terugkomst op 22 September vond ik uwe memorie, waarvoor de Raad u dankbaar is.\nGij moest met den heer <span class=\"rpername\" title=\"Biver, J.J. (fl. 1654-1657)\">Biver</span> ook eene memorie opmaken over het graafschap Vianden.\nGij zoudt van betrekking kunnen ruilen met <span class=\"upername\">R\u00f6mer</span> en te Vianden gaan wonen .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Le 4 Octobre 1654.</p>\n</div>\n</div>\n"
+}

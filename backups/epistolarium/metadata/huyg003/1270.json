@@ -1,0 +1,94 @@
+{
+    "keywords": {
+        "words": [
+            "rou\u00eb",
+            "chorde",
+            "balle",
+            "pendule",
+            "ressort",
+            "troisiesmes",
+            "fix\u00e9",
+            "bout",
+            "bois",
+            "vistesse",
+            "mesurer",
+            "minutes",
+            "tourne",
+            "machine"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-11-04 (Hooke, Robert - Moray, Robert)",
+                "id": "huyg003/1270"
+            },
+            {
+                "score": "76%",
+                "title": "1668-09-21 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1661"
+            },
+            {
+                "score": "74%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "73%",
+                "title": "1662-03-14 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0994"
+            },
+            {
+                "score": "73%",
+                "title": "1669-09-07 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1759"
+            },
+            {
+                "score": "72%",
+                "title": "1662-02-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0968"
+            },
+            {
+                "score": "72%",
+                "title": "1668-11-23 (Huygens, Christiaan - Estienne)",
+                "id": "huyg003/1674"
+            },
+            {
+                "score": "72%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "72%",
+                "title": "1668-02-25 (Huygens, Christiaan - Combes, Francesco de)",
+                "id": "huyg003/1626"
+            },
+            {
+                "score": "72%",
+                "title": "1664-11-07 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1268"
+            },
+            {
+                "score": "71%",
+                "title": "1664-09-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1256"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-11-04",
+        "extraFields": [],
+        "appendixOf": "huyg003/1268",
+        "appendices": [],
+        "senderLoc": "[London (gb)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Moray, Robert (1610-1673)",
+        "sender": "Hooke, Robert (1635-1703)",
+        "pid": "huyg003/1270",
+        "language": "French"
+    },
+    "pid": "huyg003/1270",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.422\">Machine pour mesurer la vistesse des Corps descendants.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv05ill11.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv05ill11.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.495\">A. uue rou\u00eb de bois \u00e0 l'essieu de laquelle est fix\u00e9 le bout de la pendule BC, laquelle bat les demisecondes.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.295\">DE. un Ressort fix\u00e9 en D et ayant \u00e0 E une pointe capable d'arrester le mouuement de la rou\u00eb et de la pendule lors que le Ressort est lasch\u00e9, ou libre.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.109\">FG un morceau de bois qui tourne sur un piuot \u00e0 G. ayant un trou au bout F pour y attacher par une petite chorde, le corps dont on veut mesurer la vistesse, en descendant, et ayant en E une dent pour bander le ressort.</p>\n\n<p lang=\"fr\" n=\"p6\" r=\"1.340\">La balle de plomb (par exemple) estant attachee en F par une chorde ou ficelle de la longueur requise, on prend la balle et le bout de la pendule et on les tient a la Hauteur qu'il faut, et puis laschant la balle et la pendule ensemble on comte les vibrations iusqu'a ce que la balle estant au bout de la chorde en bas, la chorde en tirant le bois F lasche le ressort qui donnant sur le bord de la Rou\u00eb l'arreste tout court dans l'instant. Et la limbe de la rou\u00eb estant diuis\u00e9e en sorte qu'on y peut compter les minutes troisiesmes selon les marques et les nombres qui y sont appliquez, on scait en combien de minutes secondes et troisiesmes la balle aura descendu.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.439\">Or, pour faire les excursions de la pendule tousiours egales, on a adioust\u00e9 \u00e0 cecy une rou\u00eb de rencontre auec un contrepoids qui la tourne. Vous iugerez bien quelle est l'exactitude de cette Machine en la considerant.</p>\n</div>\n"
+}

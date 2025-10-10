@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "alser",
+            "werpen",
+            "instaen",
+            "instaet"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1448"
+            },
+            {
+                "score": "77%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1447"
+            },
+            {
+                "score": "38%",
+                "title": "1676 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2095"
+            },
+            {
+                "score": "37%",
+                "title": "1676 (Huygens, Christiaan - Dierkens, Salomon)",
+                "id": "huyg003/2096"
+            },
+            {
+                "score": "31%",
+                "title": "1665-05-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1403"
+            },
+            {
+                "score": "31%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1449"
+            },
+            {
+                "score": "27%",
+                "title": "1665-04-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1384"
+            },
+            {
+                "score": "27%",
+                "title": "1665-07-20 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1431"
+            },
+            {
+                "score": "27%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1422"
+            },
+            {
+                "score": "25%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1423"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665",
+        "extraFields": [],
+        "appendixOf": "huyg003/1446",
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hudde, Johannes (1628-1704)",
+        "pid": "huyg003/1448",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1448",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.201\">Avantagies en Disavantagies van B.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.160\"><table>\n<tr>\n<td><span class=\"i\">x</span></td>\n<td>Als A moet werpen sonder datter iet instaet</td>\n<td><span class=\"i\">x</span> \u221e <span class=\"i\">z - x</span>/2 3 <span class=\"i\">x</span> \u221e <span class=\"i\">z</span></td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">z</span></td>\n<td>Alser een Ducaet van A instaet en dat B moet werpen</td>\n<td><span class=\"i\">z</span> \u221e <span class=\"i\">a - y</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">y</span></td>\n<td>Alser een van A en een van B instaat, en dat A moet werpen</td>\n<td>- <span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">q</span></td>\n<td>Alser 2 van A instaen en een van B en dat B moet werpen</td>\n<td><span class=\"i\">q</span> \u221e - <span class=\"i\">y</span> + <span class=\"i\">a - r</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">r</span></td>\n<td>Alser 2 tegen 2 instaen en dat A moet werpen</td>\n<td>- <span class=\"i\">r</span> \u221e <span class=\"i\">q - a</span> + <span class=\"i\">s</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">s</span></td>\n<td>Alser 3 tegen 2 instaen en dat B moet werpen</td>\n<td><span class=\"i\">s</span> \u221e - <span class=\"i\">r</span> + <span class=\"i\">a - t</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">t</span></td>\n<td>Alser 3 tegen 3 instaen en dat A moet werpen</td>\n<td>- <span class=\"i\">t</span> \u221e <span class=\"i\">s - a</span> + <span class=\"i\">v</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">v</span></td>\n<td>Alser 4 tegen 3 instaen en dat B moet werpen</td>\n<td><span class=\"i\">v</span> \u221e - <span class=\"i\">t</span> + <span class=\"i\">a - w</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">w</span></td>\n<td>Alser 4 tegen 4 instaen en dat A moet werpen</td>\n<td>- <span class=\"i\">w</span> \u221e <span class=\"i\">v - a</span> + <span class=\"i\">b</span>/2 &c.</td>\n</tr>\n</table></p>\n<div class=\"comment\">\n<h4 lang=\"en\">Traduction</h4>\n<p lang=\"fr\" n=\"p3\" r=\"1.234\">Avantages et D\u00e9savantages de B.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.275\"><table>\n<tr>\n<td><span class=\"i\">x</span></td>\n<td>Quand A doit jeter, sans que rien ait \u00e9t\u00e9 mis</td>\n<td><span class=\"i\">x</span> \u221e <span class=\"i\">z - x</span>/2, 3 <span class=\"i\">x</span> \u221e <span class=\"i\">z</span></td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">z</span></td>\n<td>Quand un ducat a \u00e9t\u00e9 mis par A et que B doit jeter</td>\n<td><span class=\"i\">z</span> \u221e <span class=\"i\">a - y</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">y</span></td>\n<td>Quand un ducat a \u00e9t\u00e9 mis par A et un par B, et que A doit jeter</td>\n<td>- <span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">q</span></td>\n<td>Quand deux ducats ont \u00e9t\u00e9 mis par A et un par B, et que B doit jeter</td>\n<td><span class=\"i\">q</span> \u221e - <span class=\"i\">y</span> + <span class=\"i\">a - r</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">r</span></td>\n<td>Quand 2 contre 2 ont \u00e9t\u00e9 mis et que A doit jeter</td>\n<td>- <span class=\"i\">r</span> \u221e <span class=\"i\">q - a</span> + <span class=\"i\">s</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">s</span></td>\n<td>Quand 3 contre 2 ont \u00e9t\u00e9 mis et que B doit jeter</td>\n<td><span class=\"i\">s</span> \u221e <span class=\"i\">r</span> + <span class=\"i\">a - t</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">t</span></td>\n<td>Quand 3 contre 3 ont \u00e9t\u00e9 mis et que A doit jeter</td>\n<td>- <span class=\"i\">t</span> \u221e <span class=\"i\">s - a</span> + <span class=\"i\">v</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">v</span></td>\n<td>Quand 4 contre 3 ont \u00e9t\u00e9 mis et que B doit jeter</td>\n<td><span class=\"i\">v</span> \u221e - <span class=\"i\">t</span> + <span class=\"i\">a - w</span>/2</td>\n</tr>\n<tr>\n<td/>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>- <span class=\"i\">w</span></td>\n<td>Quand 4 contre 4 ont \u00e9t\u00e9 mis et que A doit jeter</td>\n<td>- <span class=\"i\">w</span> \u221e <span class=\"i\">v - a</span> + <span class=\"i\">b</span>/2, &c.</td>\n</tr>\n</table></p>\n</div>\n</div>\n"
+}

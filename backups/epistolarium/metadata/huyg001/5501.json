@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-07-11 (Huygens, Constantijn - Salcedo)",
+                "id": "huyg001/5501"
+            },
+            {
+                "score": "48%",
+                "title": "1680-10-19 (Huygens, Constantijn - Santen, Fran\u00e7oise van)",
+                "id": "huyg001/7160"
+            },
+            {
+                "score": "44%",
+                "title": "1645-10-27 (Huygens, Constantijn - Graswinckel, Dirck)",
+                "id": "huyg001/4174"
+            },
+            {
+                "score": "43%",
+                "title": "1631-09-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/0633"
+            },
+            {
+                "score": "43%",
+                "title": "1648-12-24 (Huygens, Constantijn - Mercator, Gerard)",
+                "id": "huyg001/4902"
+            },
+            {
+                "score": "42%",
+                "title": "1670-04-30 (Huygens, Constantijn - Gillon, Johanna le)",
+                "id": "huyg001/6754"
+            },
+            {
+                "score": "42%",
+                "title": "1633-11-18 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0847"
+            },
+            {
+                "score": "41%",
+                "title": "1628-04-07 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1247"
+            },
+            {
+                "score": "40%",
+                "title": "1665-04-29~ (Laurens, Philippe Guillaume de - Huygens, Constantijn)",
+                "id": "huyg001/6440"
+            },
+            {
+                "score": "40%",
+                "title": "1648-12-09 (Calandrini, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/4898"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Salcedo (fl. 1656)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Brussel (be)]",
+        "pid": "huyg001/5501",
+        "extra": {},
+        "date": "1656-07-11",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5501",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.258\">Hierbij zend ik u, volgens belofte, het werktuigje om uw bed warm te maken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">11 Jul. 1656.</p>\n</div>\n</div>\n"
+}

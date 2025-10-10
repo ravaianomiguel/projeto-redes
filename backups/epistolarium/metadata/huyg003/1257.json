@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-10-02 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1257"
+            },
+            {
+                "score": "83%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "82%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "82%",
+                "title": "1612-02-27 (Bertius, Petrus - Groot, Hugo de)",
+                "id": "groo001/0224B"
+            },
+            {
+                "score": "82%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "81%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "81%",
+                "title": "1612-02-27 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0228"
+            },
+            {
+                "score": "81%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "81%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            },
+            {
+                "score": "81%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-10-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1257",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1257",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.372\">Exemplar geminum obseruationis hic adiunctae misit ad me nuper Vir Clarissimus <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolus Datus</span>, et rogauit vt illorum vnum tibi reddi curarem: ratus\nnempe tua consideratione dignam, quod optimis illis Principum Medicaeorum tubis nihil simile circa Jouem deprehendj potuerit. Addidit etiam sudare sub praelo Famianj <span class=\"upername\">Michelinj</span> Mathematicj non incelebris iibellum lingu\u00e2 Jtalica scriptum, De fluminum directione, et primum volumen experimentorum Naturalium in Academia Serenissimi Principis <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldi ab Hetruria</span>, annis proxime lapsis, factorum: sed haec aliunde forsan tibi nota sunt.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.341\">Ego vero occasionem, quae sese offerebat, te compellandj libenter amplexus sum, vt qua possem, constantiam saltem tibi testarer affectus mej, in quem nec temporis nec locorum interuallum quidquam iuris vnquam habiturum est. Vale Vir praestantissime atque ama</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.820\">Tuj Obseruantissimum <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatum Franciscum Slusium</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Dabam Leodicj 2 Octobris 1664.</p>\n</div>\n</div>\n"
+}

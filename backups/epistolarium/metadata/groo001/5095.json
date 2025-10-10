@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-03-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5095"
+            },
+            {
+                "score": "89%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "89%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "89%",
+                "title": "1636-11-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2853"
+            },
+            {
+                "score": "89%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "89%",
+                "title": "1641-08-31 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/5344"
+            },
+            {
+                "score": "89%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "89%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "89%",
+                "title": "1634-08-11 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/1944"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "maritus",
+            "suedicae",
+            "facere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/5095",
+        "extra": {},
+        "date": "1641-03-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/5095",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.022\">Excellentissime et illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.137\">Viri non modicae dignitatis optime volentes rei Suedicae mihique amici me rogarunt, ut preces commendarem viduae, cuius maritus Lucas Godineau mercationem Holmiae Suedorum exercuit ibidemque civis fuit. Rogat autem, ut reginae nostrae beneficio hoc ius civitatis, quod maritus habuit, in ipsa renovetur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.193\">Cum vero pars sit christianorum officii sublevare viduas, ausus sum hac in re facere quod alioqui facere non soleo, ut ipsius amicorumque eius precibus adiungerem meas. Rogo igitur, ut vidua haec Suedicae bonitati tantum sinatur debere, quantum mores et regni utilitas ferent, mecumque Deum precari, excellentissime et illustrissime domine, pro vita, valetudine ac rebus prosperis tuae Sublimitatis.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.265\">Tuae Sublimitatis cultor devotissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, IX Martii MDCXLI.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p6\" r=\"1.112\"><span class=\"i\">Adres:</span> Excellentissimo illustrissimoque domino, domino <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelio Oxenstiernae</span>, magno reginae regnique Suedici cancellario etc.</p>\n</div>\n"
+}

@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "desc004/3189"
+            },
+            {
+                "score": "86%",
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "id": "desc004/3188"
+            },
+            {
+                "score": "86%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3198"
+            },
+            {
+                "score": "84%",
+                "title": "1633-12 (Descartes, Ren\u00e9 - Stampioen, Jan Janszn.)",
+                "id": "desc004/1060"
+            },
+            {
+                "score": "84%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2165"
+            },
+            {
+                "score": "83%",
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2166"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "82%",
+                "title": "1638-05-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2156"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "81%",
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6414"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "carr\u00e9",
+            "nombres",
+            "nombre",
+            "agr\u00e9g\u00e9",
+            "multiplie",
+            "trouver",
+            "racine",
+            "ellipse",
+            "parties",
+            "multiples",
+            "multiplier",
+            "ellipses",
+            "double",
+            "divise",
+            "parfait",
+            "aliquotes",
+            "diam\u00e8tre",
+            "superparticuli\u00e8re",
+            "op\u00e8re",
+            "multipli\u00e9"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Fr\u00e9nicle de Bessy, Bernard (1605-1675)",
+        "senderLoc": "[Santpoort (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/3189",
+        "extra": {
+            "alt_id": [
+                "AM3-155-189",
+                "AT153",
+                "EJB206"
+            ]
+        },
+        "date": "1639-01-09",
+        "language": "French"
+    },
+    "pid": "desc004/3189",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.580\">La lettre que vous avez pris la peine de m'\u00e9crire m'oblige\nbeaucoup, et tant ce que vous y mettez des nombres, que\nce que le R.P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">M(ersenne)</span> m'en a ci-devant communiqu\u00e9\nde votre part, m'a fait conna\u00eetre que vous y savez plus\nque je n'aurais cru qu'il f\u00fbt possible d'y savoir, sans le\nsecours de l'Alg\u00e8bre, de laquelle on m'a dit que vous n'usez\npoint. Ce qui me ferait fort d\u00e9sirer d'en pouvoir conf\u00e9rer\navec vous, si je pensais en \u00eatre capable; et que ce f\u00fbt une\n\u00e9tude o\u00f9 je m'appliquasse; mais j'ai peur que vous n'en\neussiez pas grande satisfaction: car j'y sais si peu, qu'il\nn'y a pas encore un an que j'ignorais ce qu'on nomme\nles parties aliquotes d'un nombre, et qu'il me fallut emprunter un <span class=\"rpername\" title=\"Euclid (265 BC-200 BC)\">Euclide</span> pour l'apprendre, au sujet d'une question\nqu'on m'avait propos\u00e9e, qui \u00e9tait de trouver une infinit\u00e9\nde nombres, qui pris deux \u00e0 deux fussent r\u00e9ciproquement\n\u00e9gaux aux parties l'un de l'autre. Toutefois, \u00e0 cause que\nle probl\u00e8me que vous proposez regarde la <span class=\"i\">Dioptrique,</span> je\n<span class=\"pageBreak\"/>\npense \u00eatre oblig\u00e9 de faire mon mieux pour le r\u00e9soudre;\net voici comme je m'y prends.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.519\">J'expose les nombres 5, 13, 25, 41, 61, 85, etc., lesquels\n<span class=\"pageBreak\"/>\nsont compos\u00e9s de ce que Monsieur <span class=\"rpername\" title=\"Jumeau, Andr\u00e9 (1588-1651)\">de Sainte-Croix</span> nomme\nle milieu d'un nombre carr\u00e9: \u00e0 savoir 5 est le milieu de 9,\n13 le milieu de 25, 25 de 49, etc. Et je ne commence point\ncette progression par l'unit\u00e9, afin de faire que la distance\ndes points br\u00fblants de l'ellipse soit toujours plus grande\nque celle de son plus petit diam\u00e8tre. Puis je multiplie\nautant de ces nombres l'un par l'autre, que je veux avoir\nd'ellipses rationnelles, sans toutefois qu'il soit besoin de\nr\u00e9it\u00e9rer aucune multiplication. Comme, apr\u00e8s avoir multipli\u00e9\n5 par 13, au lieu de multiplier le produit par 25, il suffit\nde le multiplier encore par 5; et au lieu de le multiplier\npar 85, il suffit de le multiplier par 17, et ainsi des autres.\nCela fait, j'ai un nombre dont le carr\u00e9, \u00e9tant multipli\u00e9 par 4\n(ou m\u00eame par quelqu'autre nombre pair, tel qu'on voudra,\npourvu qu'il ne soit point le double d'un nombre carr\u00e9,\net qu'il ne rende point le produit divisible par aucun nouveau\ncarr\u00e9 dont la racine soit en la progression des nombres\nexpos\u00e9s), il peut \u00eatre pris pour le plus grand diam\u00e8tre des\nellipses demand\u00e9es, et satisfait \u00e0 la question. Par exemple,\nde 5, 13 et 25, j'ai 325, dont le carr\u00e9 est 105625, que je\nmultiplie par 4; et il vient 422500, que je dis \u00eatre le plus\ngrand diam\u00e8tre de trois ellipses, et non plus, desquelles les\nlignes <span class=\"math\">IC</span>, <span class=\"math\">IK</span> et <span class=\"math\">FL</span> s'expriment par des nombres\nentiers, etc. Et pour trouver ces lignes en chaque ellipse,\nje divise premi\u00e8rement ce nombre 422500 par le double\nde 5; il vient 42250 pour <span class=\"math\">IC</span>, ce que je divise derechef\npar 5; et il vient 8450 pour <span class=\"math\">IK</span>. Et je multiplie ce m\u00eame <span class=\"math\">IC</span>\npar le double de la racine du carr\u00e9 dont 5 est le milieu, \u00e0\nsavoir par 6 qui est double de 3, et il vient 253500 pour <span class=\"math\">FL</span>;\n<span class=\"pageBreak\"/>\nvoil\u00e0 pour la premi\u00e8re ellipse. Je divise apr\u00e8s cela ce m\u00eame\nnombre 422500 par le double de 13, pour avoir <span class=\"math\">IC</span>; puis <span class=\"math\">IC</span>\npar 13, pour avoir <span class=\"math\">IK</span>; et je multiplie <span class=\"math\">IC</span> par 10, pour\navoir <span class=\"math\">FL</span> en la seconde ellipse. Enfin je le divise par 50,\npour avoir <span class=\"math\">IC</span>; puis <span class=\"math\">IC</span> par 25, pour avoir <span class=\"math\">IK</span>; et je\nmultiplie <span class=\"math\">IC</span> par 14, pour avoir <span class=\"math\">FL</span> en la troisi\u00e8me ellipse.\nAinsi on peut ais\u00e9ment trouver un nombre qui serve de\ndiam\u00e8tre \u00e0 tant de telles ellipses qu'on voudra. Et je pourrais\n<div class=\"figure\"><img alt=\"[AT2-472a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT2-472a.gif\"/></div>\ndonner une autre r\u00e8gle, pour trouver le m\u00eame en des nombres\nplus courts, \u00e0 savoir, en faisant que <span class=\"math\">DC</span> f\u00fbt le double\nd'un nombre carr\u00e9. Mais, pour ce que je crois qu'elle serait\nplus longue, je me suis content\u00e9 de celle-ci.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.602\">Pour ce que vous \u00e9crivez touchant les multiples, il\nme fait juger que vous y \u00eates extr\u00eamement vers\u00e9, et peut\u00eatre plus qu'aucun autre ne f\u00fbt jamais. Toutefois je m'\u00e9tonne\nde ce que vous semblez nier qu'il y ait des nombres non\ndivisibles par 5, dont les parties soient 7, ou 11, ou 17 fois\nplus grandes qu'eux, et choses semblables. Car ce n'est pas\nassez de n'en avoir point trouv\u00e9, encore m\u00eame qu'on aurait\ncherch\u00e9 par tous les nombres jusqu'\u00e0 ceux qui s'expriment\npar mille notes, pour assurer qu'il n'y en ait point en l'immensit\u00e9 in finie de ceux qui sont au del\u00e0. Et je ne vois aucune\nraison pour douter qu'il n'y en ait une infinit\u00e9 de chacune\nde ces sortes. Il est vrai que peut-\u00eatre ils sont si longs que\nla vie d'un homme ne suffirait pas pour les \u00e9crire. Mais\npar l'<span class=\"math\"><span class=\"i\">abc</span></span> dont je me sers, on ne laisserait peut-\u00eatre pas\npour cela de pouvoir les exprimer.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p5\" r=\"1.458\">Je m'\u00e9tonne aussi de ce que vous nommez st\u00e9riles les\ndeux th\u00e9or\u00e8mes dont j'avais mand\u00e9 m'\u00eatre servi pour\ntrouver les triples, vu que, de quatre doubles, ils m'en\navaient fourni six triples, et ce en un temps auquel le\nR.P. (<span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>) m'avait mand\u00e9 qu'on pensait qu'il f\u00fbt\nimpossible d'en trouver aucun. Toutefois j'avoue que ces\nth\u00e9or\u00e8mes consid\u00e9r\u00e9s seuls seraient peu de chose; mais\nd'autant qu'on en peut trouver une infinit\u00e9 d'autres \u00e0 leur\nexemple, ils donnent le moyen de trouver une infinit\u00e9 de\nmultiples. Et ce n'est point par eux que j'op\u00e8re, comme\nvous avez fort bien jug\u00e9; mais la fa\u00e7on dont j'op\u00e8re en\ncherchant quelque multiple, me donne toujours quelque\nsemblable th\u00e9or\u00e8me, qui peut servir \u00e0 en trouver d'autres.\nEt cette fa\u00e7on n'est autre chose que la m\u00eame dont j'use\nen ma G\u00e9om\u00e9trie, supposant des lettres pour les quantit\u00e9s\nou nombres inconnus, et cherchant \u00e0 en faire des \u00e9quations\navec quelques autres nombres connus: ce qui se fait en tant\nde diverses fa\u00e7ons, qu'il me serait malais\u00e9 de les expliquer\nici plus en particulier. Et les nombres \u00e9quivalents qui se\ntrouvent par ces \u00e9quations sont de tel usage que, si vous\navez trouv\u00e9 deux cents multiples sans vous en servir, je\nm'assure qu'en consid\u00e9rant seulement les parties semblables\nou dissemblables dont ils sont compos\u00e9s, vous en pourrez\ntrouver deux fois autant de nouveaux sans aucun calcul;\ncomme, de l'un des quadruples que le R\u00e9v\u00e9rend P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> m'a ci-devant envoy\u00e9 de votre part, compos\u00e9 de\nnombres 5, 243, 49, 13, 19, 23, 89, 1024, j'en trouve un\nautre plus court, compos\u00e9 de 5, 243, 49, 13, 19, 17, 128;\ncar je sais que 17 et 128 sont ici le m\u00eame que 23, 89 et 1024;\net ainsi des autres.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.463\">Pour le nombre impair faussement parfait, que je vous\navais envoy\u00e9, je ne vous c\u00e8lerai pas que j'en tiens l'invention\npour une des plus belles en cette mati\u00e8re, je ne dirai pas\nque je sache, car je n'y sais presque rien, mais que j'y pusse\nsavoir, encore que je m'y appliquasse enti\u00e8rement. Et je\nne sais pourquoi vous jugez qu'on ne saurait parvenir, par ce\n<span class=\"pageBreak\"/>\nmoyen, \u00e0 l'invention d'un vrai nombre parfait. Que si vous\nen avez une d\u00e9monstration, j'avoue qu'elle est au del\u00e0\nde ma port\u00e9e, et que je l'estime extr\u00eamement: car pour\nmoi, je juge qu'on peut trouver des nombres impairs v\u00e9ritablement parfaits, en la m\u00eame fa\u00e7on que j'ai trouv\u00e9 celui-l\u00e0.\nMais il est \u00e0 remarquer qu'au lieu des nombres 7, 11 et 13,\ndont j'avais compos\u00e9 la racine du carr\u00e9, il faut que chaque\nnombre qu'on y emploie, except\u00e9 celui qu'on prend le\npremier de tous, soit l'agr\u00e9g\u00e9 de deux nombres, qui expliquent la proportion qui est entre le carr\u00e9 et les parties aliquotes de ceux qu'on a pris auparavant. Comme, ayant\npris 3 pour le premier nombre, il faut que le second soit 13,\nqui est l'agr\u00e9g\u00e9 de 9, carr\u00e9 de 3, et de 4, qui sont ses parties\n(ou bien ce peut \u00eatre aussi le carr\u00e9 de 13, ou son cube, ou son\ncarr\u00e9 de carr\u00e9, etc.; et ce pourrait \u00eatre ce m\u00eame nombre,\ns'il \u00e9tait carr\u00e9; ou sa racine, s'il \u00e9tait carr\u00e9 de carr\u00e9, etc.).\nApr\u00e8s cela, pour ce que les carr\u00e9s de 3 et de 13 produisent\nun nombre, qui est \u00e0 ses parties comme 39 \u00e0 22, il faut\nque le troisi\u00e8me nombre qu'on prend soit l'agr\u00e9g\u00e9 de ces\ndeux, \u00e0 savoir 61 (ou bien derechef son carr\u00e9, son cube, etc.)\net ainsi de suite. Au moyen de quoi, on peut enfin composer\nune racine, dont le carr\u00e9 soit \u00e0 ses parties aliquotes en\nproportion superparticuli\u00e8re, et que l'agr\u00e9g\u00e9 des deux\nnombres qui expliquent cette proportion, soit un nombre\npremier, lequel \u00e9tant multipli\u00e9 par le carr\u00e9 trouv\u00e9, produira\nun vrai nombre parfait. Il est vrai qu'on essaiera peut-\u00eatre\nquantit\u00e9 de nombres, avant que d'en rencontrer qui produisent ainsi un nombre parfait; \u00e0 cause que ces agr\u00e9g\u00e9s\nne sont pas toujours nombres premiers, et qu'ils ne composent pas toujours la racine d'un carr\u00e9, qui soit \u00e0 ses parties\nen proportion superparticuli\u00e8re. Mais je ne vois rien qui\nemp\u00eache que cela n'arrive quelquefois, bien que la recherche\nen soit fort p\u00e9nible et ennuyeuse. Je suis,</p>\n</div>\n"
+}

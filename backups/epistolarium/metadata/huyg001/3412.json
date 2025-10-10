@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-20 (Solms-Braunfels, Johann Albrecht van - Huygens, Constantijn)",
+                "id": "huyg001/3412"
+            },
+            {
+                "score": "51%",
+                "title": "1643-10-31 (Solms-Braunfels, Johann Albrecht van - Huygens, Constantijn)",
+                "id": "huyg001/3417"
+            },
+            {
+                "score": "43%",
+                "title": "1649-10-12 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4990"
+            },
+            {
+                "score": "43%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "43%",
+                "title": "1622-11-28 (Huygens, Maurits - Huygens, Constantijn)",
+                "id": "huyg001/0196"
+            },
+            {
+                "score": "42%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "42%",
+                "title": "1656-07-06 (Roberval, Gilles Personne de - Huygens, Christiaan)",
+                "id": "huyg003/0311"
+            },
+            {
+                "score": "42%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - No\u00ebl, \u00c9tienne)",
+                "id": "desc004/7570"
+            },
+            {
+                "score": "42%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "42%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Solms-Braunfels, Johann Albrecht van (1599-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Maastricht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3412",
+        "extra": {},
+        "date": "1643-10-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3412",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.159\">Gaarne wil ik een paspoort hebben voor \u00e9\u00e9n mijner ambtenaren, dien ik voor mijne particuliere zaken naar Munster zend.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Maestricht, ce 20<span class=\"sup\">e</span> d'Octobre 1643.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.205\">\u2018Je voudrois bien savoir si S. Alt. comprent mues se que je veus dire en fran\u00e7oy, ou quandt je luy escris en allemant.\u2019</p>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "alijs",
+            "scilicet",
+            "suae"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-01-22 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1094"
+            },
+            {
+                "score": "87%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "86%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "86%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "86%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "86%",
+                "title": "1639-07-30 (Groot, Hugo de - Oxenstierna, Gabriel Gustavsson)",
+                "id": "groo001/4230"
+            },
+            {
+                "score": "86%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            },
+            {
+                "score": "86%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "86%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "86%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-01-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Stockholm (se)",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1094",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1094",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.034\">Viro Illustri <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolao Heinsio</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.266\">Hae quas cernis a <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span> ad te datas, admonuere me officij; qui binis tuis jam ab aliquo tempore acceptis literis nimium diu respondere distuli, gratiasque agere de novis quae misisti phaenomenis. Primum horum pugnac navalis simulacrum erat, ad Orizondicum fretum in nubibus visum, mirand\u00e2 hercle specie, si modo ex fide tradita. Alterum illo etiam mirabilius, sed quod non jam ad metcora sed ad spectra referendum, praelium umbratile scilicet haud longe Upsalia commissum. Haec vero neque credibilia mihi videntur, fateor, etiamsi jurati testes adsirment,\nneque omnino ad argumentum faciunt quod suscepi pertractandum, cum nihil nisi pareliorum causas circulorumque persequar qui cum illis apparere solent. Itaque de genere horum si quid sorte illic ad te deferetur, beabis me si participem feceris ut jam fecisti aliquoties; de alijs vero non est quod mea causa inquiras. quod certe jam pridem admonuisse debueram, sed scire te credidi. <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonium</span> jam diu est quod et ego ab <span class=\"upername\">Elzevirio</span> accepi donum Serenissimi Principis <span class=\"upername\">Leopoldi</span> scilicet, cui et per epistolam gratias egi. Jam vero a longo tempore nihil illinc literarum remissum est, credo quod gravioribus curis cura studiorum sit interpellata.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.198\">De <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelij</span> nuptijs quod scribis ex alijs quoque intellexeram, qui si Uraniae suae amoribus in posterum contentus vixisset, fortasse non sibi minus recte quam studijs suis consuluisset. Briennij Comitis versus et prosam legi quibus pinacothecae suae tabellas elegantissime descripsit. Quid vero carminis ad te dederit quidve tu ad illum, nolo nunc sciscitari, quia brevi omnia Parisijs videbo. Illuc enim pater meus me vocat, fratre <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovico</span> ad negotia quaedam domum dimisso. Si qua in re, dum in ea urbe ago, opera mea uti volueris, scito id mihi fore gratissimum, et Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Dabam Hagae Comitis 22 Januarii 1663.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.218\">Myn Heer\n<br/>Myn Heer <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span>\n<br/>Resident van wegen haer Hoog Mogenden\n<br/>Tot Stocholm.</p>\n</div>\n"
+}

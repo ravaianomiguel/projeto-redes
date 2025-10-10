@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-01 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0042"
+            },
+            {
+                "score": "78%",
+                "title": "1648-01-04 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0040"
+            },
+            {
+                "score": "78%",
+                "title": "1647-12 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0038"
+            },
+            {
+                "score": "77%",
+                "title": "1632-11/1632-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1055"
+            },
+            {
+                "score": "77%",
+                "title": "1643-03-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5372"
+            },
+            {
+                "score": "76%",
+                "title": "1637-10-05 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2122"
+            },
+            {
+                "score": "75%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "75%",
+                "title": "1640-08-06 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4255"
+            },
+            {
+                "score": "75%",
+                "title": "1635-06/1635-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1072"
+            },
+            {
+                "score": "75%",
+                "title": "1634-04 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1062"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "horizontale",
+            "baisser",
+            "boulet",
+            "terre",
+            "entend",
+            "moiti\u00e9",
+            "coup"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0041",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0042",
+        "extra": {},
+        "date": "1648-01",
+        "language": "French"
+    },
+    "pid": "huyg003/0042",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.372\">Je vous prie encore de scauoir de vostre canonnier la longueur que est son coup \u00e0 toute volec, lors que l'orizontale ait 398 pas, s'il s'en souvient; et si par l'horizontale il entend depuis la bouche du Canon jusques \u00e0 ce que le boulet rencontre la terre, ou s'il entend que ce coup soit seulement [?] tandis que le boulet va de point en blanc [?] sans baisser: et si du point qu'il commence \u00e0 baisser iusqu' \u00e0 ce qu'il touche la terre c'est enuiron la moiti\u00e9 d'une horizontale, moiti\u00e9 touchant la terre, mais il faut tacher par la hauteur de la piece faire l'horizon; comme ie vous ay desia dit.</p>\n</div>\n"
+}

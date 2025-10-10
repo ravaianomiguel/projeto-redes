@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-09-01 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6397"
+            },
+            {
+                "score": "77%",
+                "title": "1643-01-03 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6026"
+            },
+            {
+                "score": "76%",
+                "title": "1642-11-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5958"
+            },
+            {
+                "score": "75%",
+                "title": "1643-01-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6066"
+            },
+            {
+                "score": "75%",
+                "title": "1643-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6463"
+            },
+            {
+                "score": "74%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "74%",
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5925"
+            },
+            {
+                "score": "74%",
+                "title": "1636-12-02 (Groot, Hugo de - Otto)",
+                "id": "groo001/2864"
+            },
+            {
+                "score": "74%",
+                "title": "1642-01-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5541"
+            },
+            {
+                "score": "74%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "reformation",
+            "nom",
+            "veut",
+            "espere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6397",
+        "extra": {},
+        "date": "1643-09-01",
+        "language": "French"
+    },
+    "pid": "groo001/6397",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.302\">J'ay bien receu les vostres du 22 Iulii et du 13 Augusti. Mon fils est en chemin vers vos quartiers, J'espere que son affaire reuscira bien par la conduite de <span class=\"rpername\" title=\"Degenfeld, Christoph Martin von (1593-1653)\">baron Degenfeldt</span>, de la vostre et de monsieur <span class=\"upername\">Peblitz</span>.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur <span class=\"rpername\" title=\"Servien, Abel (1593-1659)\">Servien</span> va en Italie et a bonne esperance d'y mettre la paix. Et le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span>, il la mettra en Angleterre, o\u00f9 de deux cost\u00e9s on est las de la guerre. Celle qui se traittera \u00e0 Munster et Osnabrug aura plus de difficult\u00e9. Je croi que les nostres, ceux de l'empereur et de Dannemarq sont sur les lieux destinez ou gueres loing.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.298\">Monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufd</span>, touchant vos affaires, chante son ancienne chanson et ne veut rien plus debourser sans avoir ses descomtes. Ce sera \u00e0 monsieur <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvius</span> de vous faire payer de l'argent venu de la France.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.365\">Plusieurs discours se font icy tendants \u00e0 la reformation des abus gliss\u00e9s dans l'eglise, dont je me rejoui et prie Dieu de benir les desseins de ceux qui par une reformation tendent \u00e0 une reunion. Si soubs le nom d'Antichrist on veut comprendre tous ceux qui sont contre les commendements de Jesus-Christ, le nom sera ass\u00e9s general et sans doubte la cour de Rome en aura sa bonne part. Peut-estre que les papes, voyants que tant plus ils veulent estendre leur empire, tant moins on les obeit, deviendront plus sages. Cependant l'<span class=\"upername\">evesque de Bauvais</span> espere encore le chapeau du cardinal.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.674\">Monsieur, je demeure\n<br/>le vostre.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.086\">1 de Septembre 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.254\"><span class=\"i\">Bovenaan de copie staat:</span> A m. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

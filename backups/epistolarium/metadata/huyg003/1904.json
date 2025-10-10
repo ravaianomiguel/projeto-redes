@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "horologes",
+            "horologe",
+            "invention",
+            "nouuelle",
+            "pendule",
+            "justesse",
+            "pendules",
+            "trouue",
+            "mouuement",
+            "chose",
+            "eau",
+            "escrit",
+            "moyen"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-08 (Huygens, Christiaan - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/1904"
+            },
+            {
+                "score": "88%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            },
+            {
+                "score": "87%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "86%",
+                "title": "1669-03-13 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1711"
+            },
+            {
+                "score": "86%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "86%",
+                "title": "1665-11-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1491"
+            },
+            {
+                "score": "86%",
+                "title": "1664-01-09 (Huygens, Christiaan - Bruce, Alexander)",
+                "id": "huyg003/1201"
+            },
+            {
+                "score": "86%",
+                "title": "1665-02-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1338"
+            },
+            {
+                "score": "85%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            },
+            {
+                "score": "85%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/1903",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Acad\u00e9mie des Sciences (Paris)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1904",
+        "language": "French"
+    },
+    "pid": "huyg003/1904",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"fr\">Sur l'Escrit de <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Mattheo Campani</span>.</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.444\">L'autheur de cet escrit promet une nouuelle invention d'horologe qui apparemment doit estre quelque chose d'extraordinaire: car puis qu'il connoit desia l'invention des Pendules et a quelle precission on est parvenu par leur moyen, il faut qu'il ait trouu\u00e8 quelque chose qui regle le mouuement des horologes avec encore plus de justesse.\nIl s'excuse de ce qu'il n'envoie pas au Roy une horologe de sa nouuelle fa\u00e7on, sur ce qu'il ne trouue point d'ouurier a qui il osast confier son secret, ce qui peut sembler estrange, puis qu'il a un frere qui, a ce qu'on dit, s\u00e7ait parfaitement bien ce mestier.\nCependant comme il n'explique point quelle est son invention, et qu'il semble mesme qu'il ne l'a pas encore mise en execution, l'on ne scauroit porter aucun jugement de ce qu'elle vaut, ni si elle servira mieux a trouuer les Longitudes que ne font les horologes a Pendule.\nIl faudroit pour cela que ses horologes fussent moins fujettes que celles cy a l'agitation de la mer; car pour ce qui est de la justesse, l'on trouue que les pendules en ont assez pour cet usage. Au reste la difference qu'il dit y avoir entre les horologes de son invention et les ordinaires, en ce que l'ordre des mouuements y procede au contraire de ce qu'il a accoustum\u00e8, n'est pas nouuelle, parce que nous avons vu la mesme chose dans l'horologe a pendule que Monsieur <span class=\"rpername\" title=\"Perrault, Claude (1613-1688)\">Perrault</span> a fait aller par le moyen de l'eau d'une fontaine, ou le pendule recevoit le mouuement immediatement de l'eau, et le communiquoit ensuite a toutes les roues de l'horologe.</p>\n</div>\n</div>\n"
+}

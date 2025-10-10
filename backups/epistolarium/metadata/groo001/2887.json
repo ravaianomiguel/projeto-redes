@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Graswinckel, Dirck (1601-1666)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2887",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1636-12-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/2887",
+    "keywords": {
+        "words": [
+            "seldenus",
+            "maris",
+            "libertatem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-12-14 (Groot, Hugo de - Graswinckel, Dirck)",
+                "score": "100%",
+                "id": "groo001/2887"
+            },
+            {
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "74%",
+                "id": "groo001/0686"
+            },
+            {
+                "title": "1635-03-29 (Groot, Hugo de - Skytte, Johan)",
+                "score": "74%",
+                "id": "groo001/2036"
+            },
+            {
+                "title": "1626-09-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "score": "74%",
+                "id": "groo001/1097"
+            },
+            {
+                "title": "1615-08-25 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "score": "73%",
+                "id": "groo001/0415"
+            },
+            {
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "score": "73%",
+                "id": "groo001/0800"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "73%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1633-04-09 (Groot, Hugo de - Petit, Samuel)",
+                "score": "73%",
+                "id": "groo001/1831"
+            },
+            {
+                "title": "1637-12-06 (Witten, Johan - Groot, Hugo de)",
+                "score": "73%",
+                "id": "groo001/3374A"
+            },
+            {
+                "title": "1637-07-03 (Groot, Hugo de - Witten, Johan)",
+                "score": "73%",
+                "id": "groo001/3148"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">V. Cl. <span class=\"rpername\" title=\"Graswinckel, Dirck (1601-1666)\">Theodorico Graswinckelio</span> J.C. <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span>.</p>\n</div>\n<div class=\"poem\" lang=\"?\">\nEt vitula tu dignus, et hic, et quisquis honores<br/>\nAut cupiet dulces, aut experietur amaros.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.401\">Cupiet dulces, ut tu: experietur amaros, ut ego et <span class=\"rpername\" title=\"Selden, John (1584-1654)\">Seldenus</span>, sed ego libertatem maris dum propugno, meam amisi. <span class=\"rpername\" title=\"Selden, John (1584-1654)\">Seldenus</span> maris libertatem oppugnans suam recuperavit. Tibi amico veteri opto ex animo feliciora, ut neque is, quem sumpsisti, labor malum tibi pariat, neque eo opus habeas ad mali alicujus remedium.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.103\">Vale quam maxime e voto.</p>\n<p lang=\"la\" n=\"p4\">Tuus toto animo\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, XIV Decembris MDCXXXVI.</p>\n</div>\n</div>\n"
+}

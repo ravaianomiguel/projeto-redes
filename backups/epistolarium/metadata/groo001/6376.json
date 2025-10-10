@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-08-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6376"
+            },
+            {
+                "score": "87%",
+                "title": "1643-04-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6184"
+            },
+            {
+                "score": "87%",
+                "title": "1637-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3183"
+            },
+            {
+                "score": "87%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            },
+            {
+                "score": "87%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "87%",
+                "title": "1645-02-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7334"
+            },
+            {
+                "score": "87%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "87%",
+                "title": "1644-10-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7068"
+            },
+            {
+                "score": "87%",
+                "title": "1636-02-14 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2475"
+            },
+            {
+                "score": "87%",
+                "title": "1644-11-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7126"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "obsidet",
+            "reperiri",
+            "regina"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6376",
+        "extra": {},
+        "date": "1643-08-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/6376",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.144\">A rusticatione bene te reversum et res nostras editionesque curae tibi esse gaudeo. Sperabam aut <span class=\"rpername\" title=\"Corvinus, Johannes Arnoldi (1582-1650)\">Corvinum</span> aut alium aliquem non magno opere frenaturum fuisse <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Riveti</span>\nferociam. Si nemo reperiri potest, videbo ego quid facto sit opus. <span class=\"upername\">Cartesius</span> mihi dicitur ea esse comitate ut mirum non sit amicos ei reperiri. Sed <span class=\"upername\">Voetius</span> factione praevalebit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.294\">In Anglia potiores esse res regias multi nuntiant, sed regina aegrotare dicitur morbo lento quidem, sed qui periculo non vacet. Velim mittas ad me formulam iurisiurandi quod ab iis exigitur qui in Conventum Ordinum Foederatorum mittuntur, et causas quae dominum Matenesium ab eo praestando retinent.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.342\">Dominus Alibraeus vir nobilis et perquam eruditus misit, iam annus est, ad Elzevirios versionem accuratam Tarquinii ex Virgilio Malivezza. Is liber nec editur, nec de eo <span class=\"rpername\" title=\"Elzevier, publishers (Leiden)\">Elzevirii</span> quicquam scripsere. Velim eos aliquis interpellet, ut norim quid domino Alibraeo respondere debeam. Quandoquidem res tam diu trahitur, velit ad se remitti illud scriptum, et aequum postulat.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.176\"><span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">Dux Anguianus</span> Longuium obsidet, dum solo aequantur opera ad Theodonisvillam. Trinum obsidet <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">princeps Thomas</span>. Hispani aliquid militis eo iniecere. Galli ob Ribagorsae in Catalania defectionem obsides capite plexuere.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.220\">Vale, mi frater, cum tua tuisque,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 22 Augusti 1643.</p>\n</div>\n<p lang=\"la\" n=\"p8\" r=\"1.207\">Literae quas a regina regente impetraverat <span class=\"upername\">dux Guisius</span>, ei redditae sunt sine usu ullo, quia nec dici poterat rem iudicatam ab illegitimo iudice - ipsum enim parlamentum Parisiense de eo iudicaverat -, neque vocabulum abolitionis aut aliquid simile in literis voluerat interseri.</p>\n</div>\n"
+}

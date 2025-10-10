@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6564"
+            },
+            {
+                "score": "93%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "92%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            },
+            {
+                "score": "92%",
+                "title": "1644-10-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7074"
+            },
+            {
+                "score": "92%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            },
+            {
+                "score": "92%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "91%",
+                "title": "1640-11-03 (Groot, Hugo de - Jaski, Israel)",
+                "id": "groo001/4908"
+            },
+            {
+                "score": "91%",
+                "title": "1645-02-04 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7293"
+            },
+            {
+                "score": "91%",
+                "title": "1638-10-30 (Groot, Hugo de - Andersson, Samuel)",
+                "id": "groo001/3819"
+            },
+            {
+                "score": "91%",
+                "title": "1639-03-19 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/4026"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bellum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6564",
+        "extra": {},
+        "date": "1643-11-28",
+        "language": "Latin"
+    },
+    "pid": "groo001/6564",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.292\">Velim quam officiosissime omnia, quae a me proficisci possunt, obsequia illustri domino baroni Erico Oxenstiernae offerri. Nam et excellentissimo parenti eius maximarum rerum sum debitor et ipsius supra aetatem eruditio omnium favorem meretur.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.025\">Deo gratias ago pro meliore reginae, dominae nostrae, valetudine eumque precor ut reginam diu nobis sospitem vegentemque in bonis rebus servet.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.134\">Oratio magni domini cancellarii ad ordines Suediae plena est sapientiae. Pacem optare christianorum est; ut ea bona habeatur, arma ostentare prudentium. Bene vir prudentissimus, cum de pacis conciliatoribus ageret, subticuit <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">Daniae regis</span> nomen. Satis enim erat sub generalibus verbis eum intelligi. Illud vero summae perspicaciae non sine causa eum regem armis se circumdare, quia facile fieri posset ut bellum se in ipsum vertat. Habet enim controversias ille plures, quae in bellum possent erumpere, ut cum Hamburgo et Brema, praeterea de vectigalibus in freto et Albi, et de comitatu Pinnebergensi. Ita uno sermone res duas magnas significavit dominus cancellarius: et Suedos sibi a Dano non metuere, et esse cur Danus sibi ab imperatore metuat.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.309\">Hic omnia solito more decurrunt. Bellum in Sueviam transportatum est. Quaeruntur pecuniae, sedantur motus.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.113\">Deus, clarissime domine, Claritatem vestram sospitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.293\">Claritatis vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">Lutetiae, XXVIII Novembris 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p9\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"de\" n=\"p10\" r=\"1.114\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>:</span> 1643 - 28 Novembr.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.468\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelbomio</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "amiti\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-08-22 (Bartholin, Erasmus - Huygens, Christiaan)",
+                "id": "huyg003/1970"
+            },
+            {
+                "score": "75%",
+                "title": "1655-11-30 (Conrart, Valentin - Huygens, Constantijn)",
+                "id": "huyg003/0250"
+            },
+            {
+                "score": "75%",
+                "title": "1684-07-12 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2349"
+            },
+            {
+                "score": "75%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8688"
+            },
+            {
+                "score": "75%",
+                "title": "? (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/XLI"
+            },
+            {
+                "score": "75%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "75%",
+                "title": "1659-08 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0649"
+            },
+            {
+                "score": "75%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "75%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "75%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-08-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "K\u00f8benhavn (dk)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Bartholin, Erasmus (1625-1698)",
+        "pid": "huyg003/1970",
+        "language": "French"
+    },
+    "pid": "huyg003/1970",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Coppenhague le 22 d'Aoust 1673.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.527\">Ayant reseu le beau liure, que Monsieur <span class=\"rpername\" title=\"Picard, Jean (1620-1682)\">Picard</span> m'a fait auoir de vostre part je me suis consol\u00e9 des biens, dont je me suis priv\u00e9, par la perte de vostre conversation. Vrayement ces sont de solides effets, et de sensibles obligations que je re\u00e7ois de vostre bont\u00e9, faisants paroistre quelques signes de vie en nostre vieille amiti\u00e9, lesquels me font connoistre que la longueur du temps n'a point de ro\u00fcille qui puisse gaster les affections de vertueux. Monsieur <span class=\"rpername\" title=\"Picard, Jean (1620-1682)\">Picart</span> vous pourra rendre tesmoignage de l'estime que je fais de vos merites, et en quelle veneration m'est vostre vertu. Je vous remercie infiniment de cett excellent ouurage, lequel fera honte a tous les autres, qui sont venu du pais mesme d'ou nous est venu la Geometrie, de la boutique mesme d'<span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimedes</span>. Je connois assez le malheur de ma condition, par les occupations, qui m'empeschent d'employer le temps a des semblables matieres, qui ont autresfois entretenu mes soins. C'est pourquoy a vos excellentes demonstrations je ne respondray que par une grande admiration, et \u00e0 vostre amiti\u00e9, par beaucoup de reconnoissance, et une simple protestation, que je vous feray d'estre tousjours passionnement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Bartholin, Erasmus (1625-1698)\">Bartholin</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> a Paris.</p>\n</div>\n"
+}

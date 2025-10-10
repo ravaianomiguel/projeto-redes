@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-01-12 (Huygens, Constantijn - Berger, G\u00e9d\u00e9on de)",
+                "id": "huyg001/6641"
+            },
+            {
+                "score": "63%",
+                "title": "1668-01-05 (Huygens, Constantijn - Milet, Etienne de)",
+                "id": "huyg001/6640"
+            },
+            {
+                "score": "53%",
+                "title": "1668-01-12 (Huygens, Constantijn - Bois, du)",
+                "id": "huyg001/6645"
+            },
+            {
+                "score": "53%",
+                "title": "1668-01-12 (Huygens, Constantijn - Riomal, Fran\u00e7ois)",
+                "id": "huyg001/6644"
+            },
+            {
+                "score": "52%",
+                "title": "1645-08-24 (Stapele, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/4093"
+            },
+            {
+                "score": "43%",
+                "title": "1622-02-01 (Sydenberch, Elisabeth van - Huygens, Constantijn)",
+                "id": "huyg001/0124"
+            },
+            {
+                "score": "43%",
+                "title": "1623-05-26 (Haen, Johan de - Groot, Hugo de)",
+                "id": "groo001/0835"
+            },
+            {
+                "score": "43%",
+                "title": "1663-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6069"
+            },
+            {
+                "score": "41%",
+                "title": "1635-01-11 (Huygens, Constantijn - Dieu, Lodewijk de)",
+                "id": "huyg001/1058"
+            },
+            {
+                "score": "41%",
+                "title": "1662-09-28 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5923"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-01-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "Berger, G\u00e9d\u00e9on de (fl. 1662-1668)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6641",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6641",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.272\">Ik dank u voor uwe condoleantie bij het overlijden mijner zuster.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 12<span class=\"sup\">e</span> Janv. 1668.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.178\">Als de heer <span class=\"rpername\" title=\"Sauzin, Jean (fl. 1637-1682)\">Sauzin</span> terugkomt, zal hij u zeggen, hoezeer ik uwe belangen behartig.</p>\n</div>\n"
+}

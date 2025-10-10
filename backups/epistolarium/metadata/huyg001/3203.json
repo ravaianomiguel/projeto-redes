@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-12-19 (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/3203"
+            },
+            {
+                "score": "48%",
+                "title": "1671-01-29 (Huygens, Constantijn - Chie\u0300ze, Sebastien)",
+                "id": "huyg001/6782"
+            },
+            {
+                "score": "45%",
+                "title": "1640-10-16 (Hartaing, Maximiliaan de - Huygens, Constantijn)",
+                "id": "huyg001/2555"
+            },
+            {
+                "score": "44%",
+                "title": "1683-09-30 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0077"
+            },
+            {
+                "score": "44%",
+                "title": "1662-07-27 (Huygens, Constantijn - Willem III)",
+                "id": "huyg001/5872"
+            },
+            {
+                "score": "43%",
+                "title": "1638-04-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3539"
+            },
+            {
+                "score": "43%",
+                "title": "1670-08-15 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6766"
+            },
+            {
+                "score": "43%",
+                "title": "1632-02-16 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1744"
+            },
+            {
+                "score": "43%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "43%",
+                "title": "1647-05-14 (Renesse, Lodewijk Gerard van - Huygens, Constantijn)",
+                "id": "huyg001/4589"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Zuerius Boxhorn, Marcus (1612-1653)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/3203",
+        "extra": {},
+        "date": "1642-12-19",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3203",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.292\">Wilt gij in uwe lijkrede op <span class=\"rpername\" title=\"Myle, Cornelis van der (1579-1642)\">Van der Myle</span> ook mij noemen onder zijne vrienden?\nIk zou dat gaarne willen, omdat ik zeer bevriend met hem geweest ben.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">19 Decemb. 1642.</p>\n</div>\n</div>\n"
+}

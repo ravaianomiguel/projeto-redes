@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-03-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7581"
+            },
+            {
+                "score": "50%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "50%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "47%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "47%",
+                "title": "1647-04-26 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7587"
+            },
+            {
+                "score": "45%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8689"
+            },
+            {
+                "score": "45%",
+                "title": "1644-05-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6435"
+            },
+            {
+                "score": "45%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "45%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7562"
+            },
+            {
+                "score": "44%",
+                "title": "1645-06-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6478"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "desc004/7581",
+        "extra": {
+            "alt_id": [
+                "AM7-270-581",
+                "AT470",
+                "EJB637"
+            ]
+        },
+        "date": "1647-03-01",
+        "language": "French"
+    },
+    "pid": "desc004/7581",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.493\">Pour finir les observations que M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> avait faites\nsur son r\u00e9gime, nous ajouterons que, d\u00e8s l'an 1647 <span class=\"i\">[en marge:\nLettr. MS. \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> du 1<span class=\"sup\">er</span> mars </span>1647] il commen\u00e7a \u00e0 diminuer son souper, parce qu'il remarquait que cela le rendait\npesant, et l'incommodait la nuit: ce qu'il prenait pour des\navertissements pr\u00e9liminaires de sa vieillesse, qui lui paraissaient encore plus certains que son poil gris.</p>\n</div>\n"
+}

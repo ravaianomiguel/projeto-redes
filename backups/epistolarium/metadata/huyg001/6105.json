@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-06-10 (Cosans, de - Huygens, Constantijn)",
+                "id": "huyg001/6105"
+            },
+            {
+                "score": "60%",
+                "title": "1680-10-12 (Huygens, Constantijn - Temple, William)",
+                "id": "huyg001/7158"
+            },
+            {
+                "score": "57%",
+                "title": "1687-06-13 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0100"
+            },
+            {
+                "score": "55%",
+                "title": "1643-06~ (Bodecher, J.W. - Huygens, Constantijn)",
+                "id": "huyg001/3293"
+            },
+            {
+                "score": "54%",
+                "title": "1687-05-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0099"
+            },
+            {
+                "score": "54%",
+                "title": "1706-03-19 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0263"
+            },
+            {
+                "score": "54%",
+                "title": "1649-09-05 (Willeborts Bossaert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/4976"
+            },
+            {
+                "score": "54%",
+                "title": "1663-12-01 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6191"
+            },
+            {
+                "score": "53%",
+                "title": "1635-11-01 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1278"
+            },
+            {
+                "score": "53%",
+                "title": "1638-10-08 (Santen, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/1978"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-06-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Orange (fr)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Cosans, de (fl. 1663)",
+        "pid": "huyg001/6105",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6105",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.132\">Ik heb niet zoovele handteekeningen kunnen krijgen als ik wilde, omdat vele menschen thans uitlandig zijn en anderen ver weg wonen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A <span class=\"rpername\" title=\"Cosans, de (fl. 1663)\">Cosans</span>, ce 10 Juin 1663.</p>\n</div>\n</div>\n"
+}

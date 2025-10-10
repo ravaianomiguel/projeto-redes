@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5836"
+            },
+            {
+                "score": "81%",
+                "title": "1642-10-24 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5933"
+            },
+            {
+                "score": "80%",
+                "title": "1642-09-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5874"
+            },
+            {
+                "score": "80%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "79%",
+                "title": "1642-08-05 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5825"
+            },
+            {
+                "score": "79%",
+                "title": "1642-09-09 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5877"
+            },
+            {
+                "score": "79%",
+                "title": "1642-01-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5557"
+            },
+            {
+                "score": "78%",
+                "title": "1643-07-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6319"
+            },
+            {
+                "score": "78%",
+                "title": "1642-11-11 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5952"
+            },
+            {
+                "score": "78%",
+                "title": "1643-04-11 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6169"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "marescal",
+            "royal",
+            "torstenson",
+            "navires",
+            "party",
+            "suede",
+            "parlement",
+            "roy",
+            "croy",
+            "pris"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/5836",
+        "extra": {},
+        "date": "1642-08-11",
+        "language": "French"
+    },
+    "pid": "groo001/5836",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.324\">J'ay receu la vostre du 17 Juillet. Monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span> est party de Hambourg vers Stetin et Stralsund pour voir monsieur le <span class=\"upername\">baron d'Oxenstiern</span> et de l\u00e0 passer en Suede.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.326\">Je croy que nous aurons bientost nouvelles de noz dix milles hommes qui doibvent venir de Suede en Allemagne. Le <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescal Torstenson</span>, apr\u00e8z des grandes courses avoit assieg\u00e9 Brin. <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Piccolomini</span>, quittant ce desseing de reprendre Olmiz, va vers Brieg et on croit que le <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">marescal Torstenson</span> l'ira au-devant.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.457\">De Perpignan nous sommes encore en incertitude, comme aussi de ce que voudra faire don <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melos</span> sur cette frontiere, ou le <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duc Charles</span> en Alsace. L'accord entre Madame et les princes de Savoye court icy. Le roy faict imprimer ses raisons contre le <span class=\"upername\">duc de Boullon</span> et les autres prisonniers d'Estat et les a donn\u00e9 pour juges quelques presidens et conseillers du parlement d'Aix, Toulouse, Grenoble, et du Conseil d'Estat. Je ne croy pas que la France consente\n\u00e0 la neutralit\u00e9 de la Franche Comt\u00e9, ny qu'\u00e0 Rome on cognoisse l'evesque de Lamego pour ambassadeur royal.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.445\">En Angleterre ceux du party du roy et du parlement viennent aux mains. Le roy blocque Hul. Et les Hollandais ont pris dix navires des marchands et un royal, qui portoient des vivres et autres choses \u00e0 Dunquerque, sur quoy il y aura des plainctes, mais ils [ne] s'estonnent pas d'un peu de bruict et disent que les Anglois ont bien sou[f]vert que leurs navires qui alloient en France, fussent pris par les Espagnols,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">le vostre.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.480\">A Paris, le 12 d'Aoust.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p8\" r=\"1.076\"><span class=\"i\">Bovenaan de copie staat:</span> Monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

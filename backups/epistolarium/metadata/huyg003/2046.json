@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "prie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-08-09 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2046"
+            },
+            {
+                "score": "86%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "86%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "86%",
+                "title": "1675-07-11 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2040"
+            },
+            {
+                "score": "86%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "85%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "85%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "85%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "85%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "85%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-08-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2047"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/2046",
+        "language": "French"
+    },
+    "pid": "huyg003/2046",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A londres le 30 juillet 1675.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.477\">Je me sers de la voye de celuy qui vous donne cete lettre pour vous faire tenir vne autre qui est de M. Smethwic, auec vne boite qui contient quelques verres desa construction, qu'il vous prie de vouloir examiner et de luy en dire vostre sentiment. Il vous plaira de recevoir la personne, qui vous porte ces choses auec vostre humanit\u00e9 ordinaire et de luy permettre de venir vous voir par fois, estant gentilhomme de la Lusace, nomm\u00e9 <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">Tschirnhaus</span> et aimant fort l'estude des Mathematiques, et principalement de l'Algebre, dans laquelle vous le trouuerez, si ie ne me trompe, fort scavant.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.508\">Au reste, souvenez vous de la seconde montre, que ie vous ay demand\u00e9e au nom de Mylord <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>, par deux lettres, et taschez, ie vous prie, de me l'envoyer le plus promtement que vous pourrez dans la derniere perfection, que vous luy pouuez donner: C'est vostre propre interest, qui y est concern\u00e9 dans la persuasion de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.491\">Monsieur\n<br/>Vostre tres humble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.372\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la Bibliotheque du Roy \u00e0 Paris.\n<br/>auec vne petite boite ronde.</p>\n</div>\n"
+}

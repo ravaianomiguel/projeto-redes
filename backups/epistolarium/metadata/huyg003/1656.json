@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "pines",
+            "isle",
+            "george",
+            "histoire",
+            "romf",
+            "pouce",
+            "relation",
+            "marry",
+            "machine",
+            "choses"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-08-03 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1656"
+            },
+            {
+                "score": "81%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "81%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "80%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "80%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "80%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "80%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "79%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "79%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "79%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-08-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Doublet, Philips (1633-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1656",
+        "language": "French"
+    },
+    "pid": "huyg003/1656",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 3 Aoust 1668.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.385\">I'ay leu avec fort grand plaisir l'histoire que vous m'avez envoiee qui contient une avanture si estrange que devant que d'en avoir veu cette relation j'avois eu de\nla peine a croire que ce fut une chose arriv\u00e9e en effect. Le Sieur <span class=\"rpername\" title=\"Rumpf, Christ. (1630-)\">Romf</span> la semaine pass\u00e9e en avoit fait imprimer un petit abbreg\u00e8 fait a la haste et marquant si peu de circonstances que les lecteurs en estoient peu satisfaits et ne scavoient que juger de la verit\u00e8 du compte. Maintenant il travaille a un plus ample recit en Francois qui sera compos\u00e8 de ce que vous m'avez envoi\u00e8 et de quelques relations qu'il dit estre entre les mains de Monsieur boreel, ou j'espere que nous verrons quelque rapport touchant l'estat present de cette Isle et de ses habitans. mais j'apprehende qu'en voulant estendre et embellir l'histoire le Sieur <span class=\"rpername\" title=\"Rumpf, Christ. (1630-)\">Romf</span> ne fasse de mesme que le traducteur de la Relation de la Chine. Car on ne scauroit rien adjouter a ces choses sans les gaster. Je suis marry que ce bon <span class=\"upername\">George Pines</span> dans son grand loisir n'a pas fait des escrits plus amples et marqu\u00e8 cent choses touchant la maniere de vivre de ses descendans, de l'histoire naturelle de son isle, sa forme, sa grandeur et situation, de toutes les quelles choses il pouvoit avoir fait le plus beau livre du monde. mais c'estoit un pauvre homme, except\u00e8 pour la multiplication du genre humain ou il faut avouer qu'il a fait merveille. I'ay icy aupres de moy un peintre qui fait un paisage au dedans du couvercle de mon clavecin. je suis marry que je n'y ay fait mettre un bout de l'Isle de Pines et le naufrage, ou plustost les debris du vaisseau, Et le Patriarche George avec ses 4 femmes sur le haut du rocher dans la cabane qu'ils avoient faite. Cela feroit un tableau bien agreable et je tascheray encore de le mettre en petit sur les bords dans une ovale.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.362\">l'odeur de l'huile dans la chaleur qu'il fait m'a donn\u00e8 un peu de mal de teste, fans cela je vous ferois la description de nostre fontaine qui va par machine et jette un pouce et demy d'eau quoy qu'il ne nous en viene qu'un pouce de chez Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>. la machine va toute seule et se met en train elle mesme sans qu'on y touche. Ce sera pour la premiere fois. adieu.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershil</span>\n<br/>A la Haye.</p>\n</div>\n"
+}

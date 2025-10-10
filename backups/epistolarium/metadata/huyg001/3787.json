@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-02 (Berchem, Jan van - Huygens, Constantijn)",
+                "id": "huyg001/3787"
+            },
+            {
+                "score": "43%",
+                "title": "1622-11-15 (Fabry de Peiresc, Nicolas-Claude - Groot, Hugo de)",
+                "id": "groo001/0798"
+            },
+            {
+                "score": "43%",
+                "title": "1656-10-20 (Huygens, Constantijn - Villiers, George)",
+                "id": "huyg001/5514"
+            },
+            {
+                "score": "42%",
+                "title": "1665-06-07 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1417"
+            },
+            {
+                "score": "42%",
+                "title": "1637-04-13 (Huygens, Constantijn - Diodati, Elia)",
+                "id": "huyg001/1542"
+            },
+            {
+                "score": "42%",
+                "title": "1638-06-29 (Tristan, Jean - Groot, Hugo de)",
+                "id": "groo001/3650"
+            },
+            {
+                "score": "41%",
+                "title": "1644-09-26 (Huygens, Constantijn - Berchem, Jan van)",
+                "id": "huyg001/3776"
+            },
+            {
+                "score": "41%",
+                "title": "1637-04-20 (Fabry de Peiresc, Nicolas-Claude - Groot, Hugo de)",
+                "id": "groo001/3037"
+            },
+            {
+                "score": "41%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "41%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "semonces"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Berchem, Jan van (fl. 1639-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3787",
+        "extra": {},
+        "date": "1644-10-02",
+        "language": "French"
+    },
+    "pid": "huyg001/3787",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.415\">Vous continuez si bien vos semonces de la familiarit\u00e9 que j'ay tousjours desir\u00e9e, que je suis marry de ne pouvoir me satisfaire a moy mesme, ni me revencher de la contribution qu'y faictes par cette communication de vostre <span class=\"i\">uytschryvinge</span>, laquelle ne nous revient moins icy que vos precedentes semonces d'amiti\u00e9, mais surtout la continuation de cette confidence a .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Middelbourgh, ce 2 d'Octob. 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "plastre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673 (Benoit, Antoine - Huygens, Christiaan)",
+                "id": "huyg003/1980"
+            },
+            {
+                "score": "50%",
+                "title": "1663-02-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1097"
+            },
+            {
+                "score": "48%",
+                "title": "1661-12-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0940"
+            },
+            {
+                "score": "47%",
+                "title": "1661-09-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0887"
+            },
+            {
+                "score": "47%",
+                "title": "1661-12-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0935"
+            },
+            {
+                "score": "47%",
+                "title": "1662-02-03 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0963"
+            },
+            {
+                "score": "46%",
+                "title": "1662-02-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0983"
+            },
+            {
+                "score": "46%",
+                "title": "? (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2136"
+            },
+            {
+                "score": "46%",
+                "title": "1648-02-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/8620"
+            },
+            {
+                "score": "46%",
+                "title": "1662-07-14 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1032"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Benoit, Antoine (1632-1717)",
+        "pid": "huyg003/1980",
+        "language": "French"
+    },
+    "pid": "huyg003/1980",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.676\">Pour peindre sur le plastre et pour le preserver des injures de l'air.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.260\">dans une pinte d'huile faite cuire et bien mesler une demie livre de cire. Chauffez bien la figure de plastre, et l'y appliquez tout chaud avec une esponge ou grosse brosse.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.001\">du Sr. <span class=\"rpername\" title=\"Benoit, Antoine (1632-1717)\">Benoit</span> peintre a Paris.</p>\n</div>\n</div>\n"
+}

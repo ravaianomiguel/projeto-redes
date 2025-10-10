@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "mercurius",
+            "observationem",
+            "istam",
+            "rursus",
+            "omni",
+            "illam",
+            "nondum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-01-21 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0956"
+            },
+            {
+                "score": "86%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "86%",
+                "title": "1662-05-27 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1018"
+            },
+            {
+                "score": "85%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "85%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "85%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1631-08-28 (Huygens, Constantijn - Camerarius, Ludwig)",
+                "id": "huyg001/0626"
+            },
+            {
+                "score": "85%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-01-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Gdansk (pl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hevelius, Johannes (1611-1687)",
+        "pid": "huyg003/0956",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0956",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.200\">Nobilissimo ac Clarissimo Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">J. Hevelius</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.350\">Quemadmodum Mercurius meus totus laetitia exaltat, se tandem diu expectatam, amabilemque Venerem <span class=\"rpername\" title=\"Horrocks, Jeremiah (1619-1641)\">Horroxij</span> huc Gedanum salvam advenientem, ambabus\nmanibus amplecti potuisse; sic et mirificas Tibi agit gratias, quod Tuo permissu desideratissimus hic congressus celebrari detur, auctorque sis ut iam pari passu in publicum prodire queant. Quod cum videam posse quadantenus in rei Astronomicae vergere commodum, constitui penitus nobilissimam et rarissimam istam observationem simul cum Mercurio meo, qui iam sub praelo fervet, luci exponere; et quidem totum libellum, uti ab Auctore conscriptus, omissis tantummodo quibusdam superfluis; rursus ver\u00f2 additis notis nonnullis. Quamprimum id factum fuerit, curabo quantocyus ut Te Mercurius cum Venere certo quasi foedere iuncti rursus invisant. Interea et meo et publico nomine Tibi iterum iterumque debitas habeo grates, pro tanto ergo nos affectu, quod observationem istam nobiscum communicare haud nolueris, experieris me vicissim omni tempore promtum paratumque. Non aegre feras autem, quod delineationem Pareliorum nondum transinitto; siquidem e\u00e2dem ratione nondum illam adumbratam. habeo, qu\u00e2 Tibi eam exhibere vellem; brevi tamen, antequam Mercurius lucem videbit, illam habebis. Vale et ut annus quem ingressi sumus Tibi ab omni parte sit felix, faustusque ex animo comprecor.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.210\">Dabam raptim Gedani anno 1662, die 21 Januarij.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p4\" r=\"1.088\">Nobilissimo ac Clarissimo Viro, Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> amico honorando.\n<br/>Hagam Comitis.</p>\n</div>\n"
+}

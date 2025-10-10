@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "fstk",
+            "cdqn",
+            "perp",
+            "aequale",
+            "fig",
+            "quadratura",
+            "curvam",
+            "spatium"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-10~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2778"
+            },
+            {
+                "score": "83%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "81%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "78%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "77%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "76%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "75%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "75%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "73%",
+                "title": "1658-04-05 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0479"
+            },
+            {
+                "score": "73%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-10~",
+        "extraFields": [],
+        "appendixOf": "huyg003/2777",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2778",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2778",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill94.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill94.gif\"/></div></p>\n<p lang=\"la\" n=\"p2\" r=\"1.172\">BF hyperbole aequilatera; centro A, axe ABC. FE tangens. KAE perp. BA. FK perp. EAK. KD est \u25ad; erit punctum D ad curvam DL, cujus asymptoti BC, BM parall. AE. Et sptatium infinitum LDFBM aequale spatio FBAK.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.043\">Nam ut FD ad DE sive FK, ita PO ad OF; unde \u25ad FK, PO==\u25ad FD, FO.</p>\n<p lang=\"it\" n=\"p4\" r=\"1.223\"><span class=\"i\">y</span> (FK=CA=DE):<span class=\"i\">a</span>(BA)</p>\n<p lang=\"it\" n=\"p5\" r=\"1.542\"><table>\n<tr>\n<td>=<span class=\"i\">a</span>(BA):<span class=\"i\">aa</span>/<span class=\"i\">y</span>(HA)</td></tr>\n<tr>\n<td>CB=<span class=\"i\">y</span>-<span class=\"i\">a</span></td></tr>\n<tr>\n<td><span class=\"i\">y</span>-<span class=\"i\">a</span></td></tr>\n<tr>\n<td>2<span class=\"i\">a</span>/<span class=\"i\">y</span>+<span class=\"i\">a</span></td></tr>\n<tr>\n<td>AK=CF=<span class=\"i\">y</span>-<span class=\"i\">a</span>/\u221a<span class=\"i\">yy</span>-<span class=\"i\">aa</span></td></tr>\n<tr>\n<td>AE=<span class=\"i\">x</span></td></tr>\n<tr>\n<td>EK=<span class=\"i\">x</span>+\u221a<span class=\"i\">yy</span>-<span class=\"i\">aa</span></td></tr>\n<tr>\n<td><span class=\"i\">x</span>(EA):<span class=\"i\">aa</span>/<span class=\"i\">y</span>(AH)=<span class=\"i\">x</span>+\u221a<span class=\"i\">yy</span>-<span class=\"i\">aa</span>(EK):<span class=\"i\">y</span>(FK)</td></tr>\n<tr>\n<td><span class=\"i\">xyy</span>=<span class=\"i\">aax</span>+<span class=\"i\">aa</span>\u221a<span class=\"i\">yy</span>-<span class=\"i\">aa</span></td></tr>\n<tr>\n<td><span class=\"i\">xyy</span>-<span class=\"i\">aax</span>=<span class=\"i\">aa</span>\u221a<span class=\"i\">yy</span>-<span class=\"i\">aa</span></td></tr>\n</table></p>\n<p lang=\"?\" n=\"p6\" r=\"1.015\">per <span class=\"i\">yy</span>-<span class=\"i\">aa xxy</span><span class=\"sup\">4</span>-2<span class=\"i\">xxaayy</span>+<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">xx</span>=<span class=\"i\">a</span><span class=\"sup\">4</span><span class=\"i\">yy</span>-<span class=\"i\">a</span><span class=\"sup\">6</span>/<span class=\"i\">xxyy</span>-<span class=\"i\">aaxx</span>=<span class=\"i\">a</span><span class=\"sup\">4</span>, aequatio curvae DL, quae quadrabilis ex quadratura hyperbolae.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.297\">Etiam portionis cujusvis CDQN mensura dabitur ex quadratura spatii hyperbolici FSTK; huic enim aequale est spatium FDQSF; datur autem et spatium FSNC ex dato FSTK. Ergo et CDQN quod nempe aequale erit FSTK-FCNS.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.223\">Haec [QD] est curva qua <span class=\"upername\">Jo. Bernoulius</span> utitur in constructione Catenariae in fig. 1. Et ex qua etiam alteram invenit optimam quae fig. 2<span class=\"sup\">da</span>. Itaque scivit hujus quadraturam pendere ex quadratura hyperbolae. Sed nondum video quomodo ad hanc curvam devenerit in illo problemate.</p>\n</div>\n"
+}

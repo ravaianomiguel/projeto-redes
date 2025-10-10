@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-01-05 (Mylon, Claude - Schooten, Frans van)",
+                "id": "huyg003/0367"
+            },
+            {
+                "score": "61%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "61%",
+                "title": "1657-04-12 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0382"
+            },
+            {
+                "score": "59%",
+                "title": "1680-03-23 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2221"
+            },
+            {
+                "score": "57%",
+                "title": "1680-03-24 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2220"
+            },
+            {
+                "score": "55%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            },
+            {
+                "score": "54%",
+                "title": "1656-07-06 (Roberval, Gilles Personne de - Huygens, Christiaan)",
+                "id": "huyg003/0311"
+            },
+            {
+                "score": "53%",
+                "title": "1656-11 (Schooten, Frans van - Mylon, Claude)",
+                "id": "huyg003/0350"
+            },
+            {
+                "score": "53%",
+                "title": "1672-04-09 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1880"
+            },
+            {
+                "score": "53%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sommet",
+            "equations",
+            "cones",
+            "purg\u00e9es",
+            "ellipse",
+            "cubiques",
+            "sections",
+            "cercle",
+            "hyperboles",
+            "passoit",
+            "axes",
+            "parabole",
+            "quarrequarr\u00e9es",
+            "joignis",
+            "sommets",
+            "paraboles",
+            "hyperbole",
+            "axe",
+            "conjugu\u00e9es",
+            "quarr\u00e9quarr\u00e9es"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0366",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "huyg003/0367",
+        "extra": {},
+        "date": "1657-01-05",
+        "language": "French"
+    },
+    "pid": "huyg003/0367",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A paris ce 5<span class=\"sup\">e</span> Januier 1657.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.576\">Lorsque j'estudiois l'Analyse je fis la combinaison des sections coniques, pour voir les Equations qui se pourroient resoudre par jcelles; 1<span class=\"sup\">o</span>. Je joignis la parabole\net le Cercle, mettant le Centre du Cercle dans l'Axe de la parabole tant du cost\u00e9 du concaue que du conuexe, et fis passer la circonference par le sommet et hors du sommet, toutes ces conjonctions ne donnoient que des Equations planes. mais placeant le Centre du cercle hors de l'Axe si la Circonference passoit au sommet j'auois toutes les Equations Cubiques, si hors du sommet j'auois toutes les quarrequarr\u00e9es, purg\u00e9es en ces deux derniers cas de leur plus haut degr\u00e9. 2<span class=\"sup\">o</span>. Je joignis deux paraboles mettant leurs axes reciproquement parallels a leurs ordonn\u00e9es, si vne des deux passoit au sommet de l'autre j'auois toutes les Equations Cubiques purg\u00e9es de leur plus haut degr\u00e9, si la seconde parabole ne passoit par le sommet de l'autre j'auois toutes les quarr\u00e9quarr\u00e9es aussi purg\u00e9es. 3<span class=\"sup\">o</span>. vnissant l'Axe d'vne parabole auec vne des Asymptotes d'une hyperbole, cela me donnoit des Equations Cubiques purg\u00e9es, Je ne joignis pas ces deux courbes d'autre maniere, ne doutant point qu'estant jointes autrement elles ne donnassent des Equations quarrequarr\u00e9es. 4<span class=\"sup\">o</span>. Le Cercle passant par le sommet de l'hyperbole et le centre de ce cercle estant hors de l'Axe, me donnoit des Equations Cubiques affect\u00e9es du plus haut degr\u00e8. Je me contentay aussi de croire, si la Circonference du cercle ne passoit par le sommet de l'hyperbole, que l'on auroit toutes les Equations quarr\u00e9quarr\u00e9es sans estre purg\u00e9es. 5<span class=\"sup\">o</span>. Enfin l'Ellipse et le Cercle passant par son sommet, et dont le Centre estoit hors l'Axe de l'Ellipse, me donnoient des Equations Cubiques non purg\u00e9es, et sans difficult\u00e8 si ce cercle ne passe par aucun des sommets de l'Ellipse, jl donnera des quarrequarr\u00e9es aussi affect\u00e9es du plus haut degr\u00e8, comme en l'hyperbole. Je trouuois aussi que l'Ellipse\nestoit vn lieu fort determin\u00e9 et qu'il estoit beaucoup plus limit\u00e9 que l'hyperbole laquelle auec son oppos\u00e9e et ses deux conjugu\u00e9es ne passoit que pour vn lieu. Monsieur <span class=\"rpername\" title=\"Roberval, Gilles Personne de (1602-1675)\">De Roberual</span> me satisfit de cette difficulte, et me dit que l'Ellipse estoit accompagn\u00e8e de ses 4. hyperboles qu'elle touchoit aux 4. sommets de leurs axes, et que ces 5. sections pouuoient estre prises pour vn lieu, qu'il falloit considerer six cones rectangles contrepointez\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill05.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill05.gif\"/></div>\na vn mesme sommet, qui font trois couples de Cones opposez comme A <span class=\"i\">b c</span>, A <span class=\"i\">d e</span>; A <span class=\"i\">c d</span>, A <span class=\"i\">e b</span>, Les deux autres Cones ont le mesme sommet A, et touchent les autres, comme celuy de deuant touche les autres par les costez A <span class=\"i\">i</span>, A <span class=\"i\">f</span>, A <span class=\"i\">g</span>, A <span class=\"i\">h</span>, Le sixieme Cone est contrepointe \u00e0 celuy cy; vn plan pourra couper cinq de ces Cones en sorte que les sections soient deux hyperboles oppos\u00e9es, deux conjugu\u00e9es, et l'Ellipse qui les touchera toutes 4. aux sommets de leurs axes. Donc si on ne peut resoudre quelques Equations Cubiques par l'jntersection d'vne Ellipse et d'vn Cercle, faut auoir recours a ses 4. hyperboles qui suppl\u00e9ront a son deffaut. Maintenant je considere que l'on peut au trauers de ces 6. cones mener vn plan comme <span class=\"i\">g</span> K <span class=\"i\">h</span>, qui fera pour sections dans les deux cones contigus <span class=\"i\">c</span> A <span class=\"i\">d</span>, <span class=\"i\">c</span> A <span class=\"i\">d</span> deux paraboles egales qui estant oppos\u00e9es s'entretoucheront au sommet commun K, ce mesme plan dans deux autres cones pourra faire deux hyperboles, ou d'autres sections; si donc toutes ces\ndernieres Conisections de ce plan <span class=\"i\">g k h</span> ne sont cont\u00e9es que pour vn lieu, ne suppl\u00e9eront elle pas au deffaut de la seule parabole dans les cas des Equations ou elle est defectueuse, Je vous prie monsieur de prendre la peine de l'examiner pendant que vous estes dans cette estude, et d'esprouuer premierement si deux paraboles egales contrepoint\u00e9es au mesme sommet de leurs axes, ne font point l'effect entier estant coup\u00e9es par le Cercle de Monsieur <span class=\"rpername\" title=\"Pailleur, F. le (-1654)\">Lepailleur</span>, l'Exemple de l'Ellipse me persuade fort, La parabole sera peut estre de mesme, voyez donc si elle ne demande point le secours de sa compagne, et de ses hyperboles, Jl y a grande liaison entre les Equations et ces sections coniques, aprez cet examen je donne les mains a ce que vous et Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulichom</span> aurez arrest\u00e8, Je Luy fais la mesme priere et Luy enuoye celle cy toute ouuerte. Je ne croy pas que vous le trouuiez mauuais, et que vous soyez fasch\u00e8 qu'il lise que je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylon</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.686\">Messieurs <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">De Carcaui</span> et <span class=\"rpername\" title=\"Bosse, Abraham (1611-1678)\">Bosse</span> vous baisent les mains.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.144\">A Monsieur Monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">De Schooten</span>, professeur demeurant rue heerestede A Leyden En hollande.</p>\n</div>\n"
+}

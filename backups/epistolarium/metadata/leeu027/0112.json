@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "taal",
+            "hoogh",
+            "edele",
+            "senden",
+            "dienst",
+            "laten",
+            "inde"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "92%",
+                "title": "1697-02-19 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0182"
+            },
+            {
+                "score": "91%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "90%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "90%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "88%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "88%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "87%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "87%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "87%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "8-62"
+        },
+        "date": "1689-01-12",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Boyle, Robert (1627-1691)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0112",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0112",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Delft in Holland den 12. Jann: 1689.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">d' H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Robert Boijle</span></p>\n<p lang=\"nl\" n=\"p3\" r=\"1.306\">Hoogh Edele seer Geleerde en Wijt Vermaarde Heer.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.351\">Na presentatie van mijn onderdanigste dienst is desen dienende, omme mijne brieven die ik in den jare 1687. aan de Coni: Soci: hebbe geschreven, en welke den Boeke-drukker inde Latijnse taal heeft laten over setten, en drukken, Sijne Hoogh Edele toe te senden, te meer om dat mij niet geblekens (!) is, dat die inde Engelsche Taal gedrukt sijn. In hoope dat dit mijn doen sijn Hoogh Edele niet onaangenaam sal sijn.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.378\">Ik neme ook de vrijmoedigheijt, het vervolg van mijne ontdekkingen ontrent de circulatie van het bloet hier nevens te senden, met bij gevoegt versoek, dat soo veel goetheijt gelieft te hebben, omme deselvige te laten toe komen aan de Co: So: en sulks doende sal mij sonderlinge dienst geschieden, en ik sal onder des blijven.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p6\" r=\"1.159\">Hoogh Ed: seer geleerde en Wijd vermaarde Heer.\n<br/>UE: Hoogh Edelheijts alder onderdanigste en Verpligten Dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span></p>\n</div>\n</div>\n"
+}

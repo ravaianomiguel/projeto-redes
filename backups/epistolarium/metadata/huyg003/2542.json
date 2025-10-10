@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "resistentia",
+            "motui",
+            "hypothesi",
+            "facta",
+            "considerari",
+            "resistentiae",
+            "tamquam",
+            "secundum",
+            "patitur"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2542"
+            },
+            {
+                "score": "89%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2540"
+            },
+            {
+                "score": "83%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2541"
+            },
+            {
+                "score": "80%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "77%",
+                "title": "1629-08-20 (Mersenne, Marin - Beeckman, Isaac)",
+                "id": "beec002/0016"
+            },
+            {
+                "score": "77%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "76%",
+                "title": "1641-02-07 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4289"
+            },
+            {
+                "score": "76%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1734"
+            },
+            {
+                "score": "75%",
+                "title": "1673-07-14 (Gillet, Fran\u00e7ois Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1964"
+            },
+            {
+                "score": "75%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1689",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2542",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2542",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">ad Propos 2 <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newtoni</span></p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.228\">Scimus motum corporis secundum GA, posse considerari tamquam compositum ex motibus per GH et per GK. Quod si jam Resistentiam quam ab aere patitur\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill63.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill63.gif\"/></div>\ncorpus in motu par GA exprimamus per lineam BA esset BD refistentia facta motui secundum GH, et BC resistentia facta motui secundum GK, nempe in illa hypothesi quae ponit resistentias velocitatibus proportionales. Sed in altera hypothesi, ubi resistentiae sint ut quadrata velocitatum, dici debet quod si, ui prius resistentia quam patitur motus per GA est BA, tunc resistentia facta motui per GH, erit ad BA ut quadratum GH ad qu. GA. Itemque resistentia facta motui per GK, erit ad AB ut qu. GK ad qu. GA. Adeoque resistentiae istae per GH et per GK minores erunt quam BD et quam BC. Itaque in hac hypothesi non potest resistentia AB considerari tamquam composita ex resistentia BD et BC, ut vult <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newtonus</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-03-27 (Groot, Hugo de - ?)",
+                "id": "groo001/7392"
+            },
+            {
+                "score": "68%",
+                "title": "1622-06-20 (Groot, Hugo de - Oldenbarnevelt, Willem van)",
+                "id": "groo001/0769"
+            },
+            {
+                "score": "68%",
+                "title": "1662-04-26 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/5798"
+            },
+            {
+                "score": "68%",
+                "title": "1662-05-27 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5823"
+            },
+            {
+                "score": "68%",
+                "title": "1663-12-03 (Huygens, Constantijn - Acoste, d')",
+                "id": "huyg001/6192"
+            },
+            {
+                "score": "67%",
+                "title": "1631-12 (Groot, Hugo de - Dupuy, Pierre)",
+                "id": "groo001/1702"
+            },
+            {
+                "score": "67%",
+                "title": "1655-03-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5397"
+            },
+            {
+                "score": "67%",
+                "title": "1636-04-28 (Groot, Hugo de - Otto)",
+                "id": "groo001/2569"
+            },
+            {
+                "score": "67%",
+                "title": "1622-05-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0757"
+            },
+            {
+                "score": "67%",
+                "title": "1651-08-01 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/5163"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "institue",
+            "enfans",
+            "saincte",
+            "eglise",
+            "biens",
+            "desire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/7392-01"
+        ],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "?",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "pid": "groo001/7392",
+        "extra": {},
+        "date": "1645-03-27",
+        "language": "French"
+    },
+    "pid": "groo001/7392",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.248\">Coppie du testament de feu monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span></p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.328\">Je, <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo de Groot</span>, s\u00e7achant que nous sommes nez pour passer en une meilleure vie, desire de finir celle-cy dans la religion chrestienne, comme je l'ay expliqu\u00e9e dans mes livres conformement \u00e0 la Saincte Escriture et aux docteurs anciennement appreuvez par l'eglise, priant Dieu qu'il veuille reunir les chrestiens en une eglise sous une reformation saincte. Et pour disposer de mes biens, cognoissant la grande fidelit\u00e9 et sage conduite et affection envers nos enfans de madame <span class=\"rpername\" title=\"Reigersberch, Maria van (1589-1653)\">Marie Reigersberg</span>, ma tres chere compagne, je prie Dieu de la recompenser du bien qu'elle m'a faict, et l'institue heritiere universelle de tous mes biens presens et futurs de quelle nature et en quelle lieu ils soyent, et desire qu'elle donne \u00e0 nos enfans \u00e0 leur\nmariage ou autrement ce qu'elle jugera estre raisonnable. Et sy quelqu'un de nos enfans ne se contente de cette mienne disposition, je l'institue heritier seulement dans sa [portion] legitime, luy imputant tout ce que selon les loix et coustumes luy peut estre imput\u00e9.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.302\">Faict \u00e0 Paris, le 27 jour du mois de Mars l'ann\u00e9e de nostre Sauveur 1645, sign\u00e9 de ma main et scell\u00e9 du cachet de mes armes,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo de Groot</span>.</p>\n</div>\n</div>\n"
+}

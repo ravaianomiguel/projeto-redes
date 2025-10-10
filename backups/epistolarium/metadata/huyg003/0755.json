@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "92%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "89%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "89%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "88%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "88%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "88%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "87%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "87%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "87%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "curuae",
+            "aequalis",
+            "hyperbole",
+            "latus",
+            "recta",
+            "paraboles",
+            "rectae",
+            "axi",
+            "semibasis",
+            "transuersum",
+            "superficiei",
+            "rectum",
+            "axis",
+            "applicatam",
+            "quartae",
+            "uel",
+            "applicatae",
+            "dat\u00e2",
+            "lateris",
+            "separatim"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0754",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0755",
+        "extra": {},
+        "date": "1660~",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0755",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.109\">1. Dat\u00e2 quadratur\u00e2 hyperboles, datur circulus aequalis superficiei curuae paraboles circa applicatam rotatae.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv03ill25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill25.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.235\">Sit data parabola <span class=\"math\">AD</span>, cuius axis <span class=\"math\">AE</span>, applicata seu semibasis <span class=\"math\">DE</span>, rectum latus <span class=\"math\">ABC</span>, quaeritur circulus aequalis superficiei curuae solidi quod ex rotatione figurae <span class=\"math\">ADE</span>, circa applicatam <span class=\"math\">DE</span> tanquam immobile circumductae consicitur. Bisecetur latus rectum <span class=\"math\">AC</span>, in <span class=\"math\">B</span>, et axi <span class=\"math\">AE</span>, ponatur in directum recta <span class=\"math\">EF</span> aequalis rectae <span class=\"math\">AB</span>, seu dimidio recti lateris, et jungatur <span class=\"math\">DF</span>, Exponatur separatim recta <span class=\"math\">IQ</span> aequalis axi <span class=\"math\">AE</span>, cuius dupla sit recta <span class=\"math\">IR</span>, fiat ut <span class=\"math\">FE</span>, siue <span class=\"math\">AB</span>, ad <span class=\"math\">DF</span> ita recta <span class=\"math\">QI</span>, ad rectam <span class=\"math\">QH</span>, et \u00e0 puncto <span class=\"math\">H</span>, ducatur <span class=\"math\">HG</span>, perpendicularis ad <span class=\"math\">HIR</span>, et fiat <span class=\"math\">HG</span>, aequalis rectae <span class=\"math\">DE</span>, per\n<div class=\"figure\"><img alt=\"[huyg003oeuv03ill26.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill26.gif\"/></div>\npunctum <span class=\"math\">I</span>, tanquam uerticem describatur Hyperbole cuius transuersum latus sit recta <span class=\"math\">IR</span>, centrum <span class=\"math\">Q</span> et transeat hyperbole per punctum <span class=\"math\">G</span>, et sit <span class=\"math\">IG</span>. Describatur item alia hyperbole separatim cuius transuersum latus <span class=\"math\">MN</span>, sit aequale quartae parti recti paraboles lateris, hoc est quartae parti rectae <span class=\"math\">AC</span>, centrum uero sit <span class=\"math\">V</span>, rectum latus <span class=\"math\">OVP</span>, aequale transuerso lateri, sit autem hyperbole ita descripta <span class=\"math\">MK</span>, cuius uertex <span class=\"math\">M</span>, axis <span class=\"math\">ML</span>,\n<div class=\"figure\"><img alt=\"[huyg003oeuv03ill27.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill27.gif\"/></div>\nqui continuetur donec recta <span class=\"math\">ML</span>, sit aequalis axi paraboles <span class=\"math\">AE</span> et ducatur perpendicularis seu applicata <span class=\"math\">LK</span>, \u00e0 rectangulo sub <span class=\"math\">QH</span>, in <span class=\"math\">HG</span>, deducantur duo spatia hyperbolica <span class=\"math\">IGH</span>, <span class=\"math\">MKL</span> quorum quadraturae supponuntur, et quod supererit aequetur quadrato, Diagonia istius quadrati erit radius circuli superficiei curuae, cuius dimensionem quaerimus, aequalis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.200\">2. Esto cyclois primaria <span class=\"math\">ANIF</span>, cuius axis <span class=\"math\">AD</span>, semibasis <span class=\"math\">DF</span>, Et ab ea sormentur aliae curuae uel extra ipsam uel\nintra, quarum applicatae sint semper in eadem ratione dat\u00e2, ad applicatas primariae cycloidis.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.185\">Exempli gratia in curua exteriori <span class=\"math\">AMHG</span>, durantur applicatae <span class=\"math\">GFD</span>, <span class=\"math\">HIC</span>,\n<div class=\"figure\"><img alt=\"[huyg003oeuv03ill28.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill28.gif\"/></div>\n<span class=\"math\">MNB</span>, ratio autem <span class=\"math\">GD</span>, ad <span class=\"math\">DF</span>, sit data et sit semper eadem quae <span class=\"math\">HC</span>, ad <span class=\"math\">CI</span>, et <span class=\"math\">MB</span>, ad <span class=\"math\">BN</span>. In curv\u00e2 autem interiori <span class=\"math\">AROE</span>, ratio <span class=\"math\">FD</span>, ad <span class=\"math\">DE</span>, sit data, et sit semper eadem quae <span class=\"math\">IC</span>, ad <span class=\"math\">CO</span>, et <span class=\"math\">NB</span>, ad <span class=\"math\">RB</span>. Dico contingere ut curuae Exteriores qualis est <span class=\"math\">AMHG</span>, sint semper aequales aggregato lineae circularis et lineae rectae. Curuae autem Interiores, qualis est <span class=\"math\">AROE</span>, sint semper aequales parabolis primariis siue archimedeis.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.377\">Theorematis generalis enuntiationem, quando uolueris exhibebo, immo et demonstrationem.</p>\n</div>\n"
+}

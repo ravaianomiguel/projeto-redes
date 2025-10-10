@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0700"
+            },
+            {
+                "score": "83%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0756"
+            },
+            {
+                "score": "73%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "71%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0585"
+            },
+            {
+                "score": "69%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "69%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "68%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "66%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "66%",
+                "title": "1674-11-07 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/1999"
+            },
+            {
+                "score": "66%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parabole",
+            "circonference",
+            "esgale",
+            "rayon",
+            "cubique",
+            "genre",
+            "quarr\u00e9",
+            "appliquee",
+            "spirale",
+            "axe",
+            "droitte",
+            "destonuille",
+            "quarr\u00e9quarree",
+            "parabolique",
+            "portion",
+            "spirales",
+            "touiours",
+            "totale",
+            "zulychem",
+            "quarrees"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0698",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0700",
+        "extra": {},
+        "date": "1659",
+        "language": "French"
+    },
+    "pid": "huyg003/0700",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.333\">2<span class=\"sup\">e</span> lettre. J'enuoyay l'annee passee \u00e0 Monsieur <span class=\"rpername\" title=\"Fr\u00e9nicle de Bessy, Bernard (1605-1675)\">Frenicle</span> la demonstration par la quelle ie prouuois qu'il n'y a aucun nombre que le seul 7. qui estant le double d'un quarr\u00e9 - 1. ayt la racine d'un quarr\u00e9 de la mesme nature, car 49. est le double d'un quarr\u00e9 25. - 1.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.455\">Je veux mesme que Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulichem</span> voye que cette comparaison des lignes spirales et paraboliques se peut rendre plus generale, et peut estre serat il surpris de lire la proposition suiuante, Dont je luy garentis la verit\u00e9.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.623\">En la figure 38. de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span> on peut considerer les spirales quarrees, cubiques, quarrequarrees &c. tout de mesme que les paraboles cubiques, quarre-quarrees &c.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.105\">Si la spirale ordinaire, en la quelle comme toute la circonference a la portion <span class=\"math\">E8B</span>, ainsi la droicte <span class=\"math\">BA</span>, \u00e0 la droite <span class=\"math\">AC</span>, se compare auec la parabole ordinaire en laquelle comme la droitte <span class=\"math\">RA</span>, a la droitte <span class=\"math\">6A</span>, ainsi le quarr\u00e9 de la droitte <span class=\"math\">RP</span>, est au quarr\u00e8 de la droitte <span class=\"math\">5Q</span>, Et le Rapport est tel, Si <span class=\"math\">AR</span> est faicte esgale \u00e0 \u00bd de la circonference totale, et l'appliquee <span class=\"math\">RP</span>, au rayon <span class=\"math\">AB</span>, la ligne parabolique <span class=\"math\">PQA</span>, sera esgale \u00e0 la spirale <span class=\"math\">BCDA</span>, comme demonstre Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.185\">Mais en prenant la spirale quarree, qui est celle du second genre, en la quelle comme toute la circonference est \u00e0 la portion E8B, ainsi le quarr\u00e9 du rayon <span class=\"math\">AB</span>,\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill166.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill166.gif\"/>\n</div>\nest au quarr\u00e9 du rayon <span class=\"math\">AC</span>, on peut la comparer auec la parabole cubique, qui est la parabole du second genre. Soit fait en la parabole cubique l'axe <span class=\"math\">AR</span>, esgal aux \u2154 de la circonference totale, et l'appliquee <span class=\"math\">RP</span>, aussy esgale au rayon <span class=\"math\">AB</span>, la parabolique <span class=\"math\">AP</span>, du second genre sera esgale \u00e0 la spirale du second genre <span class=\"math\">BCDA</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.206\">Si la spirale est cubique il la faudra comparer auec la parabole quarr\u00e9quarree et faire les \u00be de la circonference totale esgaux \u00e0 l'axe <span class=\"math\">AR</span>, de la parabole quarr\u00e9quarree, et l'appliquee <span class=\"math\">RP</span>, touiours esgale au rayon <span class=\"math\">AB</span>, la parabole quarr\u00e9quarree <span class=\"math\">PQA</span> du 3<span class=\"sup\">e</span> genre, sera esgale \u00e0 la spirale cubique, du 3<span class=\"sup\">e</span> genre, en laquelle comme toute la circonference \u00e0 la portion <span class=\"math\">E8B</span>, ainsi le cube du rayon <span class=\"math\">AB</span>, au cube de la droitte <span class=\"math\">AC</span>, Et \u00e0 l'infini en augmentant touiours chaque numerateur et denominateur de la fraction, de l'unit\u00e9.</p>\n<ul lang=\"fr\">\n<li>L'axe de la parabole ordinaire estant \u00bd de la circonference.</li>\n<li>L'axe de la parabole cubique \u2154 de la mesme circonference.</li>\n<li>L'axe de la parabole quarr\u00e9 quarree \u00be.</li>\n<li>L'axe de la parabole cubique \u2158 puis \u215a. &c.</li>\n</ul>\n<p lang=\"fr\" n=\"p7\" r=\"1.617\">D'ou il est ais\u00e9 de conclure qu'il y a des spirales dans cette progression qui sont plus grandes que la circonference du cercle qui les produit mais qu'elles sont touiours moindres que la somme de ladite circonference et du rayon. Voyla un paradoxe geometrique sur le quel peut estre Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span> et Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulychem</span> n'ont pas encore resu\u00e9, En tout cas ie les supplie de croire que ie ne l'ay point de personne, et que ma methode dont uous aues le chiffre long tems auant que le liure de Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Destonuille</span> parut est la source de beaucoup d'autres belles descouuertes sur le suiet des lignes courbes comparees ou auec des droictes, ou auec d'autres lignes courbes de diuerse nature. Je vous en diray peut estre un iour qui uous surprendront.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.440\">Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulychem</span> desire encore scauoir si ma methode s'estend a trouuer la dimension des surfaces courbes des conoides et des spheroides, vous pouuez l'assurer que vouy, et qu'elle ua encore bien plus loin, Il m'entendra asses lors que ie luy assureray, premierement, que ie n'ay point veu aucune de ses propositions sur ce suiet.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.464\">2<span class=\"sup\">e</span> que la surface du conoide parabolique au tour de l'axe, se trouue par la reigle et le compas et est un probleme plan, que les surfaces des conoides hyperboliques et spheroides supposent la quadrature de l'hyperbole, et quelque fois de l'Ellipse, Et qu'enfin le conoide parabolique au tour de l'appliquee fait une surface courbe qui suppose pour estre exactement mesuree la quadrature de l'hyperbole. Je puis mesme donner une ligne droicte esgale a toute portion de parabole donnee, en supposant la quadrature de l'hyperbole, c'est a dire de l'espace hyperbolique, J'aiousterois toutes les constructions de mes propositions, mais le loisir me manque,</p>\n</div>\n"
+}

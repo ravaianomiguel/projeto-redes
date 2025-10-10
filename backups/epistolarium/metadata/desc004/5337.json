@@ -1,0 +1,97 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "98%",
+                "title": "1643 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6421"
+            },
+            {
+                "score": "88%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "88%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "88%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "88%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "88%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "87%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "87%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "87%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "existentiam",
+            "theologiam",
+            "auferre",
+            "promittis",
+            "facultatem",
+            "idcirco",
+            "accurate",
+            "qu\u00e0m",
+            "causam",
+            "suam",
+            "materia",
+            "liceat",
+            "illos",
+            "verbis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Jumeau, Andr\u00e9 (1588-1651)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/5337",
+        "extra": {
+            "alt_id": [
+                "AM5-173-337",
+                "AT222",
+                "EJB257"
+            ]
+        },
+        "date": "1642-03",
+        "language": "Latin"
+    },
+    "pid": "desc004/5337",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">[I]</p>\n<p lang=\"?\" n=\"p2\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.279\">Obruis me semper humanitate et officiis, ita ut nunquam par in respondendo esse possim; sed gratissimum\ntamen est sic vinci. Monitis et praeceptis tuis, qu\u00e0m accuratissime fieri poterit, obtemperabo, praecipue in iis quae\nspectant ad sacram Theologiam et orthodoxam Religionem,\nin quibus confido nihil esse, cum quo mea Philosophia non\nmulto facilius quadret qu\u00e0m vulgaris. Quantum autem ad\nillas controversias, quae ex fals\u00e2 Philosophi\u00e2 in Theologiam\nadscitae sunt, non quidem ipsis me immiscebo; sed, ni\nfallor, sponte concident, si meae opiniones recipiantur.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p4\" r=\"1.118\">Restat tant\u00f9m unus scrupulus, de motu terrae, de quo\ncuravi pro me consuli quendam Cardinalem, qui se mihi\namicum \u00e0 multis annis profitetur, et unus est ex ea congregatione, quae <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galilaeum</span> condemnavit; audiam ab ipso quid\nliceat vel non liceat, et modo Romam et Sorbonam pro me\nhabeam, vel saltem non contra me, spero me aliorum invidiae sustinendae parem fore.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.380\">Contra Philosophos autem nullum plane bellum suscipio,\nnisi ut sit ad acquirendam pacem; cum enim jam videam\nillos mihi clanculum male velle, insidiasque struere, malo\n<span class=\"pageBreak\"/>\naperto Marte illos aggredi, ut vincantur, vel vincant, qu\u00e0m\nexpectare ubi ipsis erit commodum: nec puto meam mihi\n<span class=\"i\">Philosophiam</span> novum ullum inimicum esse facturam, cum\ntamen interim multos novos amicos et defensores ab ips\u00e2\nexpectem; sed si secus eveniat, non idcirco deerit animus,\nnec etiam pax interna; et tranquillitas eadem erit in bello,\nquae semper hactenus fuit in otio.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><span class=\"h4\">II</span></p>\n<p lang=\"la\" n=\"p7\" r=\"1.262\">Fateor me mihi nec videri infelicem, nec scriptorum,\nquae in lumen edidi, poenitere, cum intelligo tales aliquos in\nmundo reperiri, qualem te esse tua epistola declarat:\nnempe, qui ea quae vulgari studiose perlegant, accurate percipiant, et gratis animis admittant. Cum autem illi rarissimi\nsint, merito tibi maximas gratias habeo et ago, quod unus ex\nillis ac etiam fortasse praecipuus esse digneris. Praecipuum\n<span class=\"pageBreak\"/>\ndico, tum propter arctissimam benevolentiam quam promittis, tum etiam propter eximiam illam lucubrationem\nquam epistolae tuae adjunxisti: cogitationes enim meae\ncum iis quas ibi expressisti tam accurate conveniunt, ut non\nmeminerim quenquam alium mihi specimen exhibuisse, ex\nquo aeque certo cognoscerem, illum omnia quae in meditationibus meis continentur in succum et sanguinem (ut ita\nloquar) convertisse. Atque ut videas quam candide ac sine\nfuco haec scribam, duo vel tria loca hic notabo, quae sola\nsunt in quibus aliquid, non a meo sensu, sed a modo loquendi,\naliquantulum differre notavi. Duo sunt in columna quarta.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.180\">Prius continetur his verbis: <span class=\"i\">neque Deus habet, facultatem\na se auferendi suam existentiam.</span> Per facultatem enim solemus\ndesignare aliquam perfectinem; esset autem imperfectio in\nDeo, posse a se auferre existentiam. Atque ideo ad praecavendas cavillationes mallem ibi scribere: <span class=\"i\">Et repugnat Deum\na se auferre suam existentiam, vel aliunde eam amittere posse, etc.</span></p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p9\" r=\"1.248\">Posterius est ubi ais: <span class=\"i\">Deum esse sui causam.</span> Quod\nverbum quia nonnulli antehac male interpretati sunt, egere\nvidetur aliqua tali explicatione: <span class=\"i\">esse sui causam, hoc est,\nesse per se, nec aliam habere causam quam propriam suam\nessentiam, quae dici potest causa formalis.</span></p>\n<p lang=\"la\" n=\"p10\" r=\"1.243\">Tertium denique quod notandum duxi, est versus finem\nin his verbis: <span class=\"i\">materia mundi machina existit.</span> Ubi potius\nscripsissem: <span class=\"i\">mundum machinae instar ex materia constare,</span> vel\n<span class=\"i\">esse easdem omnes in rebus materialibus motuum causas, atque\nin machinis arte factis,</span> vel quid simile.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.214\">Ista vero talia sunt, et tam exigui momenti, ut multo\nplura soleam invenire in meis scriptis, quae velim mutata,\nquoties ea relego; nunquamque possumus esse tam accurati,\nut nullam argutandi materiam vitilitigatoribus relinquamus.\nCaeterum nihil esse puto, quod homines ad mutuam amicitiam magis alliciat, quam similitudo cogitationum; atque\nidcirco, ut non difficulter inducor ad ea credenda, quae mihi\n<span class=\"pageBreak\"/>\nde benevolentia tua promittis, ita etiam rogo ut de summa\nerga te animi mei propensione ac sincero affectu non dubites,\net amare pergas tibi addictissimum.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p12\" r=\"1.000\"><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Renatum Descartes</span>.</p>\n</div>\n</div>\n"
+}

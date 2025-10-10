@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "familie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-11-04 (Huygens, Constantijn - Walta, Lucia)",
+                "id": "huyg001/6630"
+            },
+            {
+                "score": "49%",
+                "title": "1666-10-26 (Huygens, Constantijn - Bruce, Alexander)",
+                "id": "huyg001/6585"
+            },
+            {
+                "score": "46%",
+                "title": "1646-08-30 (Huygens, Constantijn - Morgan, Anna)",
+                "id": "huyg001/4438"
+            },
+            {
+                "score": "44%",
+                "title": "1655-02-28 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/5395"
+            },
+            {
+                "score": "41%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, Pierre Fran\u00e7ois de)",
+                "id": "huyg001/6502"
+            },
+            {
+                "score": "41%",
+                "title": "1624-05-26 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0904"
+            },
+            {
+                "score": "40%",
+                "title": "1660-04-30 (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5645"
+            },
+            {
+                "score": "39%",
+                "title": "1644-05-22 (Lansame, Marie - Huygens, Constantijn)",
+                "id": "huyg001/3515"
+            },
+            {
+                "score": "39%",
+                "title": "1634-02-27 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0875"
+            },
+            {
+                "score": "37%",
+                "title": "1621-09-12 (Borren-Van Overschie, Alida - Groot, Hugo de)",
+                "id": "groo001/0689"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-11-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Walta, Lucia (fl. 1662-1668)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6630",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6630",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.189\">Ik wensch u geluk met de belangrijke gebeurtenis in uwe familie. Van <span class=\"rpername\" title=\"Bruce, Alexander (1629-1680)\">graaf Kincardin</span> heb ik nog geen bericht over het sterfgeval in de familie <span class=\"upername\">Arnot</span>; wilt gij nog eens aan uw schoonzoon schrijven?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 4<span class=\"sup\">e</span> Novembre 1667.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "hartsoecker",
+            "maistre",
+            "gueres",
+            "verres",
+            "plustost",
+            "escrire",
+            "parler",
+            "paris"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1685-10-25 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2405"
+            },
+            {
+                "score": "80%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "80%",
+                "title": "1663-02-01 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1096"
+            },
+            {
+                "score": "79%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "79%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "79%",
+                "title": "1685-04-19 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2382a"
+            },
+            {
+                "score": "79%",
+                "title": "1661-07-15 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0874"
+            },
+            {
+                "score": "78%",
+                "title": "1664-05-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1231"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "78%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1685-10-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Dieren (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Constantijn (1628-1697)",
+        "pid": "huyg003/2405",
+        "language": "French"
+    },
+    "pid": "huyg003/2405",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Dieren ce 25. d'Oct. 1685.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.346\">J'ay failly tomber de mon haut lisant ce que vous me mandez d'avoir appris de <span class=\"upername\">Joublot</span> touchant nostre <span class=\"rpername\" title=\"Hartsoeker, Nicolaas (1656-1725)\">Hartsoecker</span> devenu si grand maistre en cachette et sans que l'on en ait ouy parler. Comment un garcon comme luy qui ne scait gueres de mathematique et n'a point eu de maistre peut il s'eriger en premier maistre de tout le monde? Il me semble que c'est un songe; ne pouvant m'imaginer pourquoy on n'a pas ouy parler de luy plustost, car selon toute apparence il doit avoir fait d'autres bons et grands verres avant ceux de 330. pieds. Tout cela n'est pas comprenable. Je vous prie d'escrire au plustost \u00e0 Paris pour scavoir le detail du tout. Vous pourriez bien mesme escrire a <span class=\"rpername\" title=\"Hartsoeker, Nicolaas (1656-1725)\">Hartsoecker</span> luy mesme pourveu qu'il ne dedaigne pas de tenir correspondence avec des miserables comme nous. Si ses verres sont de la perfection qu'il faut vous verrez que cet homme sera bientost recherch\u00e9 de quelque grand Mecenas car pour le Roy je ne croy pas qu'il voudroit des objectifs d'un Huguenot Arminien. Tout de bon vous devriez ecrire a luymesme et recommander l'adresse de vostre lettre a quelqu'un a Paris.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.486\">Je suis tres aise que vous avez avanc\u00e9 le travail de nostre forme, mais je crains que les pierres bleues ne seront mises en oeuvre qu'a mon arriv\u00e9e, dont le temps commencera a approcher, la St. Hubert devant estre celebr\u00e9e apres demain en huict jours. Apres ce temps l\u00e0 nous ne resterons gueres en ces quartiers.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.699\">N'oubliez pas, s'il vous plaist, de faire raccommoder le Polissoir.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p5\" r=\"1.007\">Voor Broer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens</span>.</p>\n</div>\n"
+}

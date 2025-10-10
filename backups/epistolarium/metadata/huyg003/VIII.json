@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-08-10 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/VIII"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "86%",
+                "title": "1613-06-21 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0271"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1614-05-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0334"
+            },
+            {
+                "score": "86%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "86%",
+                "title": "1612-03-05 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0229"
+            },
+            {
+                "score": "85%",
+                "title": "1609 (Groot, Hugo de - ?)",
+                "id": "groo001/0157A"
+            },
+            {
+                "score": "85%",
+                "title": "1616-05-29 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0456"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Rheinberg (de)]",
+        "pid": "huyg003/VIII",
+        "extra": {},
+        "date": "1640-08-10",
+        "language": "Latin"
+    },
+    "pid": "huyg003/VIII",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Per illustri viro ac Domino</p>\n<p lang=\"la\" n=\"p2\" r=\"1.080\">D. <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Constantino Hugenio</span> equiti, Zulichemi Domino, Celsiss. Princip. Auriaco \u00e0 consilijs et secretis S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.267\">Hodie <span class=\"upername\">Maronis</span> VI. Caesaris II. Libros legere coepimus, authorum, ut publicus omnium consensus est, omni exceptione pariter et praedicatione majorum.\n<span class=\"rpername\" title=\"Baudius, Dominicus (1561-1613)\">Baudium</span> item hero\u00ebm \u00e8 voluntate tua caeteri legent, expressuri, aut fallor, facil\u00e8 virum, qui facilitate ac puritate sermonis antiquorum nemini concedit.\nhic (ut alia nunc taceam, quae nondum Libitina sacravit, et si loquar, deficiam turpiter, et adulationis insuper examen incurram necesse sit) vel suo probat exemplo, non ade\u00f2 exhaustam esse Naturam, quin hoc saeculo pariat non infrequens optanda cuivis ingenia, primis cert\u00e8 quibusque paria.....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Scribebam Hagae Com. IV. Idus Sectil. MDCXL.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6957"
+            },
+            {
+                "score": "86%",
+                "title": "1640-06-01 (Groot, Hugo de - Cassius, Christian)",
+                "id": "groo001/4671"
+            },
+            {
+                "score": "86%",
+                "title": "1642-12-06 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5984"
+            },
+            {
+                "score": "86%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "86%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            },
+            {
+                "score": "86%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "85%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "85%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "85%",
+                "title": "1636-11-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2853"
+            },
+            {
+                "score": "85%",
+                "title": "1643-03-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6120"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dominus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/6957",
+        "extra": {},
+        "date": "1644-07-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/6957",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.061\">Vir reverende multis modis,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.331\">Amo <span class=\"rpername\" title=\"Coster, Samuel (1579-1665)\">Costerum</span> ut amicum veterem, poetam egregium, suis magistratibus fidum. Uxor quoque eius ad eos pertinet quos nobiscum malorum societas iunxit. Itaque nihil a me filius eorum expetet, modo meae sit facultatis, in quo non promptissime ei opituler. <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufdiorum</span> nemo apud me vivit, sed dominus <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heufdius</span>, qui pecunias tractat Suedicas, Batavicas, Hassicas, amicus mini est. Sed haec res, ut puto, eum non tangit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.105\"><span class=\"upername\">Isaacus</span> tuus bene valet et in omni studiorum genere proficit et amatur ab omnibus. Dominus residens Poloniae ostendit quidem velle se mea uti consuetudine, verum id ob graves causas ego excusavi hactenus.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.219\">Deus reverendam tuam Dominationem eiusque coniugem et liberos servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.135\">reverendae Praestantiae tuae semper addictissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 16 Iulii 1644.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist):</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerardo Joanni Vossio</span>.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.301\"><span class=\"i\">Bovenaan de copie te Rotterdam:</span> <span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Gerardo Jo. Vossio</span>.</p>\n</div>\n"
+}

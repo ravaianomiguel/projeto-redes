@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "pieds",
+            "longeurs",
+            "coste",
+            "figure",
+            "aij",
+            "lunettes",
+            "libert\u00e9",
+            "honneur",
+            "espere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-09-25 (Noot, Ferdinand van der - Huygens, Christiaan)",
+                "id": "huyg003/1663"
+            },
+            {
+                "score": "80%",
+                "title": "1666-01-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1518"
+            },
+            {
+                "score": "80%",
+                "title": "1662-09-22 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/1064"
+            },
+            {
+                "score": "79%",
+                "title": "1656-02-08 (Huygens, Christiaan - Calthoff, Caspar)",
+                "id": "huyg003/0262"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "78%",
+                "title": "1668-10-12 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1665"
+            },
+            {
+                "score": "78%",
+                "title": "1661-10-06 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0905"
+            },
+            {
+                "score": "78%",
+                "title": "1686-08-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2430"
+            },
+            {
+                "score": "78%",
+                "title": "1662-03-08 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0989"
+            },
+            {
+                "score": "78%",
+                "title": "1662-10-05 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1067"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-09-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Brussel (be)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Noot, Ferdinand van der (-1671)",
+        "pid": "huyg003/1663",
+        "language": "French"
+    },
+    "pid": "huyg003/1663",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.427\">Si ma premiere n'a eu le bonheur d'aborder vos mains, J'espere que cette recevera l'honneur pour vous reiterer les offres de mes services et asseurer que ie ne cherie rien tant, que d'entrer en l'honneur de vostre cognoissance, me prevalant des preuues et asseurances que Monsieur <span class=\"rpername\" title=\"Mont, Henri du (1610-1684)\">Du Mont</span> gentilhomme fran\u00e7ois, m'a donne de vos merites pendant son sejour en cette ville; c'est pour quoy ie prend cette seconde libert\u00e9, pour donner a cognoistre le desir que J'aij de voir vos lunettes d'aproche, m'estant aussy appliqu\u00e9 il y a trois ans pour en construire, et en aij fait de diverses longeurs et des quatre voirres entre autre une de quinze pieds auec la quelle Je decouuert Saturne il ij a deux iours en la mesme figure comme vous la marquez en vostre livre mais l'ann\u00e9e pass\u00e9e ie le vis auec une lunette de 12 pieds en figure <span class=\"i\">ouuale tout parfait</span>. Voila la difference que Jij trouue a present, ce n'est pas que ie veu faire des observations de son mouuement, mais seulement pour l'admirer et satissaire a la curiosit\u00e9. aussi ie veu la tasche de mars pass\u00e9 trois mois auec mes lunettes de 15 pieds loculaire estant d'un cone ou fouijer de la longeur de cette ligne. <span class=\"figure\"><img alt=\"[huyg003oeuv06fi04.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06fi04.gif\"/></span></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">J'ay encor une de 29 pieds de longeurs mais n'est pas a la derniere perfection d'autant que le coste plat, n'est pas parfaittement plan, et ainsi la figure n'est pas trop bonne de ce coste la.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.373\">J'espere quauec le temps ie trouueray le voirre propre pour en faire de 29 pieds, et dij reussir et que me pardonnerez la trop grande libert\u00e9 que Jay prinse de vous estre importun, souhaitant auec empressement de recevoir l'honneur de vos commendemens que J'executeraij auec toutte promptitude en qualit\u00e9.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.461\">Monsieur\n<br/>de Vostre treshumble et tresobeissant seruiteur\n<br/><span class=\"rpername\" title=\"Noot, Ferdinand van der (-1671)\">Ferdinand van der Noot</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">1668.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.494\">S'il vous plait me faire lhonneur descrire, il vous plairat de laddresser chez Monsieur le Bourgm\u00eatre a la volle straete.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p8\" r=\"1.000\">a Bruxelles ce 257<span class=\"sup\">bre</span> 1668.</p>\n</div>\n</div>\n"
+}

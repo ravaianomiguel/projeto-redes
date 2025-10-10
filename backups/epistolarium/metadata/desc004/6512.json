@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-12-29 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6512"
+            },
+            {
+                "score": "72%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3179"
+            },
+            {
+                "score": "71%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            },
+            {
+                "score": "71%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "71%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "71%",
+                "title": "1649-04-23 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8675"
+            },
+            {
+                "score": "70%",
+                "title": "1634-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1061"
+            },
+            {
+                "score": "69%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "69%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            },
+            {
+                "score": "69%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "j\u00e9suites",
+            "picot"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/6512",
+        "extra": {
+            "alt_id": [
+                "AM6-340-512",
+                "AT415",
+                "EJB563"
+            ]
+        },
+        "date": "1645-12-29",
+        "language": "French"
+    },
+    "pid": "desc004/6512",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.327\">\u00abCes nouveaux t\u00e9moignages des J\u00e9suites <span class=\"i\">(<span class=\"rpername\" title=\"Baillet, Adrien (1649-1706)\">Baillet</span> vient de\nciter un passage d'une lettre \u00e0 <span class=\"rpername\" title=\"Pfalz, Elisabeth von der (1618-1680)\">Elisabeth</span>, <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clers.</span>, t. I, p. 62)</span>\nle tir\u00e8rent de l'inqui\u00e9tude o\u00f9 il avait \u00e9t\u00e9 sur la fin de l'ann\u00e9e 1645, touchant leurs dispositions \u00e0 son \u00e9gard. Sur le\nrapport que M. <span class=\"rpername\" title=\"Naud\u00e9, Gabri\u00ebl (1600-1653)\">Naud\u00e9</span>, un peu avant son retour de Rome,\navait fait \u00e0 M. <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> de la mani\u00e8re peu obligeante dont le\nP. <span class=\"i\"><span class=\"rpername\" title=\"Kircher, Athanasius (1602-1680)\">Kircher</span></span> J\u00e9suite Allemand avait parl\u00e9 de sa philosophie\ndans un nouveau livre, o\u00f9 il la confondait mal \u00e0 propos\navec celle de <span class=\"rpername\" title=\"Democritus (460 BC-380 BC)\">D\u00e9mocrite</span>, il s'\u00e9tait imagin\u00e9 trop l\u00e9g\u00e8rement\nque les J\u00e9suites d'Allemagne et d'Italie ne lui voudraient\npas de bien <span class=\"i\">[en marge: Lettr. MS. du 29 D\u00e9c. 1645 \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>];</span>\net toute la bonne opinion que les J\u00e9suites de France et des\nPays-Bas faisaient para\u00eetre pour elle, n'avait point \u00e9t\u00e9\ncapable de lui \u00f4ter cette pens\u00e9e. Il en avait \u00e9crit le XXIX de\nD\u00e9cembre de l'an 1645 \u00e0 M. <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>, pour t\u00e2cher d'avoir des\n\u00e9claircissements l\u00e0-dessus, et de se fortifier contre toute\nf\u00e2cheuse aventure.\u00bb</p>\n</div>\n"
+}

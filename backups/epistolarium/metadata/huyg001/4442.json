@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-09-05 (Vico, Pietro - Huygens, Constantijn)",
+                "id": "huyg001/4442"
+            },
+            {
+                "score": "53%",
+                "title": "1640-10-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4899"
+            },
+            {
+                "score": "53%",
+                "title": "1642-05-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5727"
+            },
+            {
+                "score": "53%",
+                "title": "1640-02-20 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4519"
+            },
+            {
+                "score": "53%",
+                "title": "1637-11-07 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3334"
+            },
+            {
+                "score": "53%",
+                "title": "1637-08-22 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3219"
+            },
+            {
+                "score": "53%",
+                "title": "1636-09-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1442"
+            },
+            {
+                "score": "53%",
+                "title": "1639-10-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4341"
+            },
+            {
+                "score": "52%",
+                "title": "1636-03-16 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2511"
+            },
+            {
+                "score": "52%",
+                "title": "1637-05-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3073"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vico, Pietro (fl. 1646-1647)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Milano (it)",
+        "recipientLoc": "[Sint-Gillis-Waas (be)]",
+        "pid": "huyg001/4442",
+        "extra": {},
+        "date": "1646-09-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4442",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.150\">Don <span class=\"upername\">Ambrosio Messia Boccanera</span>, kapitein in Spaanschen dienst, bevindt zich te Amsterdam als krijgsgevangene.\nAanzienlijke lieden hebben mij verzocht bij u moeite te doen voor zijne vrijlating.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Di Milano, 5 Settembre 1646.</p>\n</div>\n</div>\n"
+}

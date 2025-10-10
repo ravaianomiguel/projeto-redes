@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-11-03 (Huygens, Constantijn - Thysius, Antonius)",
+                "id": "huyg001/5622"
+            },
+            {
+                "score": "65%",
+                "title": "1622-03-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0727"
+            },
+            {
+                "score": "64%",
+                "title": "1645-12-17 (Schooten, Frans van - Huygens, Constantijn)",
+                "id": "huyg001/4230"
+            },
+            {
+                "score": "64%",
+                "title": "1631-02-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1588"
+            },
+            {
+                "score": "63%",
+                "title": "1631-11-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1692"
+            },
+            {
+                "score": "63%",
+                "title": "1631-03-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1607"
+            },
+            {
+                "score": "63%",
+                "title": "1627-07-25 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1162"
+            },
+            {
+                "score": "63%",
+                "title": "1631-03-21 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1606"
+            },
+            {
+                "score": "63%",
+                "title": "1628-06-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1267"
+            },
+            {
+                "score": "63%",
+                "title": "1631-03-09 (Gruterus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0585"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Thysius, Antonius (1603-1665)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/5622",
+        "extra": {},
+        "date": "1659-11-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5622",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.375\">Morgen komt de Prins te Leiden met zijne moeder en grootmoeder. Ik kom mee en hoop u te spreken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., III Non. Nov. CI\u0186I\u0186LIX.</p>\n</div>\n</div>\n"
+}

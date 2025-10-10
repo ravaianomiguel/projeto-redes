@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "temps"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670 (Colbert, Jean Baptiste - Huygens, Christiaan)",
+                "id": "huyg003/LV"
+            },
+            {
+                "score": "80%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "80%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "80%",
+                "title": "1683-01-07 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2287"
+            },
+            {
+                "score": "79%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "79%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "79%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "79%",
+                "title": "1642-10-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5354"
+            },
+            {
+                "score": "79%",
+                "title": "1683-09-16 (Huygens, Christiaan - Tellier, Fran\u00e7ois Michel le)",
+                "id": "huyg003/2321"
+            },
+            {
+                "score": "79%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Colbert, Jean Baptiste (1619-1683)",
+        "pid": "huyg003/LV",
+        "language": "French"
+    },
+    "pid": "huyg003/LV",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.384\">Qoyque personne pour vous ne fasse aucune instance pour le payement de vostre pension, je crois que vous serez tousjours bien aise de receuoir cette marque de la bont\u00e9 du Roy et de mon souuenir, dans vostre pays; c'est ce qui m'oblige de vous envoyer la lettre de change de cinq cens escus cy joincts, vous conjurant de travailler au r\u00e9tablissement de vostre sant\u00e9 et m'en enuoyer des nouuelles de temps en temps. Je suis etc.</p>\n</div>\n"
+}

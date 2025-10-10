@@ -1,0 +1,92 @@
+{
+    "keywords": {
+        "words": [
+            "tschirnhaus",
+            "tschirnaus",
+            "fatius",
+            "fatij",
+            "foci",
+            "tangentium",
+            "suam",
+            "casu",
+            "velut",
+            "idque",
+            "quaeso",
+            "venit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-07-01 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2470"
+            },
+            {
+                "score": "86%",
+                "title": "1687-07-08 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2472"
+            },
+            {
+                "score": "83%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "83%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "83%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "83%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            },
+            {
+                "score": "82%",
+                "title": "1654-12-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0212"
+            },
+            {
+                "score": "82%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "82%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "82%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-07-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Amsterdam (nl)",
+        "recipient": "Gent, Pieter van (1640-)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2470",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2470",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">1 Jul. 1687.</p>\n<p lang=\"it\" n=\"p2\" r=\"1.259\">D<span class=\"sup\">o</span>. <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">Johanni Gentio</span>, medicinae Doctori Amstelodamensi <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.238\">Nudius tertius ab itinere Gelrico domum reversus literas Tuas offendi, mihi gratissimas, cum D<span class=\"sup\">o</span>. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnaus</span> responso ad animadversiones D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatij</span> quas ego editas adhuc non videram; etsi de argumento earum cum auctore ante hac aliquoties disseruerim.\nPaucis enim diebus postquam longas illas ad D.<span class=\"sup\">num</span> <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnaus</span> dedissem, venit ad me D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatius</span> erroremque a se animadversum affirmavit in illa Tangentium nova constructione; quod cum initio vix crederem, tamen exactiori examine non temere dictum esse deprehendi; tumque in mentem mihi venit quod ad D. de Tsch. scripseram non recte eum fecisse quod istam Tangentium rationem demonstratione non confirmasset, quam nimia opere quoque venditasset. Putavi quoque, non male de ipso meriturum D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatium</span>, si quae animadvertisset publice adhibita tamen modestia exponeret, quam et praestitit fortasse enim censorem acerbiorem atque inhumaniorem exoriturum, quales nonnullos novi, qui inclementius ipsum accepturus esset; fieri enim non posse ut diu occultum maneret <span class=\"i\">\u03c8\u03b5\u03c5\u03b4\u03bf\u03b3\u03c1\u03b1\u03d5\u03b7\u03bc\u03b1</span> illud neque dubitavi quin D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span> libenti animo veritatem amplexurus, nunc vero perlecta apologia cujus apographum ad me misisti non melius existimationi ejus in rebus Geometricis consuli posse arbitror quam differenda defensionis istius editione.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.251\">Nihil enim quo causam suam meliorem faciat attulit, sed nec poterat, idque ipse satis intelliget, si diligentius rem omnem expendat. Consideret quaeso curvam suam fig. 8<span class=\"sup\">a</span> idque eo casu, quo foci A, B, D vel A, B, C velut in unum punctum contrahuntur, qua ratione velut duo tantum fiunt foci, sed fila utrinque habentur inaequali numero. De hujusmodi curvis agit D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatius</span>, cum duos tantum focos considerat quas suas quoque esse D: <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span> negare non potest. In his semper methodum <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatij</span> veram esse, suam vero falsam, inveniet. Ac neque hoc casu bisectione anguli constructionem absolveret, sed trisectione opus haberet. Ad ea quae longae epistolae meae D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span> respondit, aliquid per otium\nforsan reponam, ubi illi lis haec cum D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> finita fuerit.\nNunc enim molestus esse nolo sed nec vacat ob negotia multa domestica quibus distineor.\nVale Vir Doctissime, et si quid in posterum quod hanc controversiam spectat ad D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tchirnhaus</span> acceperis, id quaeso mecum communica. Vale.</p>\n</div>\n"
+}

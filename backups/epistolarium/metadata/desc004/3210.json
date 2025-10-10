@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-09 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3210"
+            },
+            {
+                "score": "76%",
+                "title": "1629-06-18 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1014"
+            },
+            {
+                "score": "75%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "74%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "74%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8665"
+            },
+            {
+                "score": "74%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            },
+            {
+                "score": "73%",
+                "title": "1637-06-14 (Descartes, Ren\u00e9 - Colvius, Andreas)",
+                "id": "desc004/1110"
+            },
+            {
+                "score": "73%",
+                "title": "1639-05-17 (Regius, Henricus - Descartes, Ren\u00e9)",
+                "id": "desc004/3203"
+            },
+            {
+                "score": "73%",
+                "title": "1640-06-24 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/4247"
+            },
+            {
+                "score": "73%",
+                "title": "1647-04-11 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/7584"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Regius, Henricus (1598-1679)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[Santpoort (nl)]",
+        "pid": "desc004/3210",
+        "extra": {
+            "alt_id": [
+                "AM3-243-210",
+                "AT172",
+                "EJB232"
+            ]
+        },
+        "date": "1639-09",
+        "language": "French"
+    },
+    "pid": "desc004/3210",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.490\">\u00abM. <span class=\"rpername\" title=\"Regius, Henricus (1598-1679)\">Regius</span> vit passer la foire <span class=\"i\">(d'Utrecht),</span> et finir le\ntemps de ses vacances sans avoir eu l'avantage qu'il avait\nesp\u00e9r\u00e9. Il fallut reprendre les Le\u00e7ons publiques avant que de\npouvoir r\u00e9parer la chose par un voyage qu'il aurait souhait\u00e9\nde faire \u00e0 Egmond (?). Et comme il lui fallait au moins deux\njours libres pour cette course, il ne les put trouver que vers\nle milieu de Septembre <span class=\"i\">(en marge: Lettr. 5 M.S. de Reg. \u00e0\n<span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Desc.</span>),</span> auquel sa femme ne permit point qu'il s'\u00e9loign\u00e2t\nd'elle \u00e0 cause d'une grossesse de huit mois et demi o\u00f9 elle\navait besoin de lui.\u00bb</p>\n</div>\n"
+}

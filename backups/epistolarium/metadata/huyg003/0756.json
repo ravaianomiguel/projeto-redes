@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0756"
+            },
+            {
+                "score": "83%",
+                "title": "1659 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0700"
+            },
+            {
+                "score": "71%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0585"
+            },
+            {
+                "score": "71%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "71%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "69%",
+                "title": "1680 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/2222"
+            },
+            {
+                "score": "69%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "69%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "68%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "67%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "circonferance",
+            "zulychem",
+            "quarr\u00e9",
+            "propriet\u00e9",
+            "esgale",
+            "spirale",
+            "courbes",
+            "parabole"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0754",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Carcavy, Pierre de (1600-1684)",
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0756",
+        "extra": {},
+        "date": "1660~",
+        "language": "French"
+    },
+    "pid": "huyg003/0756",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv03ill29.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03ill29.gif\"/></div></p>\n<p lang=\"fr\" n=\"p2\" r=\"1.589\">Pour me sauuer un peu de l'accusation de monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulychem</span>, qui dit que mes spirales n'ont pas des proprietez qui soyent autrement considerables vous pourrez si vous voulez luy proposer celle qui suit.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.466\">Soit le cercle <span class=\"math\">BCDM</span>, duquel le centre <span class=\"math\">A</span>, et le Rayon <span class=\"math\">AB</span>, et soit la spirale <span class=\"math\">BOZA</span>, de laquelle la propriet\u00e9 soit telle, <span class=\"math\">BA</span>, est \u00e0 <span class=\"math\">AO</span>, comme le quarr\u00e9 de toute la circonferance <span class=\"math\">BCDMB</span>, au quarr\u00e9 de la portion de la mesme circonferance <span class=\"math\">CDMB</span>, cette Spirale par mon Theoreme general est esgale \u00e0 une parabole en laquelle les cubes des appliquees sont en mesme raison que les quarres des portions de l'axe, la quelle parabole est esgalle \u00e0 une ligne droitte, J'espere que cette propriet\u00e9 suffira pour me reconcilier auec monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">de Zulychem</span>.\nEt puisque ie luy cede touts mes droits sur les surfaces courbes des spheroides et conoides, Je souheterois qu'en reuenche il m'indiquat s'il scait aucune surface courbe esgale \u00e0 un quarr\u00e9 par uoye purement geometrique et pareille a celle dont ie me suis serui en donnant des droittes esgales \u00e0 des courbes.</p>\n</div>\n"
+}

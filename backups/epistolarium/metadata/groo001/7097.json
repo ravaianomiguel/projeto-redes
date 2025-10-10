@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-15 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7097"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-03 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4906"
+            },
+            {
+                "score": "90%",
+                "title": "1640-02-18 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4515"
+            },
+            {
+                "score": "90%",
+                "title": "1640-12-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4949"
+            },
+            {
+                "score": "90%",
+                "title": "1637-06-04 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/3105"
+            },
+            {
+                "score": "90%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "90%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "90%",
+                "title": "1639-10-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4357"
+            },
+            {
+                "score": "90%",
+                "title": "1641-03-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5110"
+            },
+            {
+                "score": "90%",
+                "title": "1640-03-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4580"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "suedici",
+            "batavorum",
+            "daniae",
+            "pacem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/7097",
+        "extra": {},
+        "date": "1644-10-15",
+        "language": "Latin"
+    },
+    "pid": "groo001/7097",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.188\">Epistolae meae non sunt elaboratae, ut eorum qui suas edere volunt, sed sunt speculum minime mendax et fidei meae in rem Suedicam et amoris candidi erga eos qui nos amant.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.362\">Kilonii recuperatio efficiet, ut firmius teneamus oram maritimam. Non miror Batavos a <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">rege Daniae</span> ad pacem conciliandam admitti, cum Wittewittius post magna impendia domum redierit, ne hoc quidem impetrato ut Batavorum mercatorum navibus in Suediam et Suedici imperii loca ire liceat, multaque alia fecit <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">rex Daniae</span> iuri Batavorum adversa, quae cum ipsi dissimulent, ostendunt ad ius suum tuendum aut vires sibi deesse aut animos, quorum utrunque aeque periculosum est. Sunt autem multa nunc in exspectatione: quid <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">Torstensonius</span> contra <span class=\"rpername\" title=\"Gallas, Matthias (1588-1647)\">Galassium</span>, cui Saxonicas copias coniunctas existimo, sit effecturus; quid futurum de Malmuio; quem successum habitura sit nostra\nclassis\ntot praesertim ei impositis militibus; tum vero quid decreturi sint, qui nunc coiere, regni Suedici ordines.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.259\">Res Galliae sicut in Catalania fuere perquam improsperae, ita bene procedunt in Germania, captis post Magontiacum Binga, Baccheracho, Landavia locisque aliis. Regis Angliae fortuna fit melior, nam et in Scotia viget pars nova pro ipso. Astae arcem cepit <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">princeps Thomas</span>. <span class=\"rpername\" title=\"Gassion, Jean de (1609-1647)\">Gassio</span> multos equites Hispanorum disiecit. Ita miscentur laetis tristia speroque hac rerum vicissitudine usurum Deum, ut bellantium utrique animi ad veram pacem accipiendam flexibiles fiant.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.050\">Deus, clarissime domine, Claritati (vestrae) faveat,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, XV Octobris [1644].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

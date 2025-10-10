@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-04-20 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0047b"
+            },
+            {
+                "score": "76%",
+                "title": "1658-07-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0503"
+            },
+            {
+                "score": "76%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "76%",
+                "title": "1656-07-06 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0310"
+            },
+            {
+                "score": "76%",
+                "title": "1646-12-23 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0023b"
+            },
+            {
+                "score": "76%",
+                "title": "1692-05-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXIX"
+            },
+            {
+                "score": "75%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "75%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "75%",
+                "title": "1656-06-01 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0297"
+            },
+            {
+                "score": "75%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ductionem",
+            "cubatura",
+            "ducto",
+            "ungula",
+            "solidi",
+            "per",
+            "pell",
+            "ays\u00e9e",
+            "produite",
+            "vessie",
+            "esgal",
+            "cube",
+            "breda",
+            "dite",
+            "trouu\u00e8",
+            "vuide",
+            "venir",
+            "quadrature",
+            "proposition",
+            "livre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0047b",
+        "extra": {},
+        "date": "1648-04-20",
+        "language": "French"
+    },
+    "pid": "huyg003/0047b",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.447\">Estant venu de Breda icy a la Haye par occasion des vacances de Pasque j'y ay trouv\u00e8 le livre de <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">S. Vincentio</span> que j'avois fort souhaitt\u00e8 d'examiner \u00e0 loisir, et d'autant plus parce que je voyois que tous les Math\u00e9maticiens \u00e0 qui j'en avois parl\u00e8 se trouvoyent empeschez a en venir \u00e0 bout, n'osants dire absolument s'il a rencontr\u00e8 la quadrature ou non.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.385\">D'abord doncq j'ay appris ce qu'il entend per ductionem plani in planum, et apr\u00e8s, commen\u00e7ant par la proposition 53, libri 10 de quadratura Circuli, j'ay trouu\u00e8 bien de la difficult\u00e8 en quelques propositions auxquelles il me renvoyoit.\nLa dite 53<span class=\"sup\">e</span> est bien ays\u00e9e a entendre; de l\u00e0 il faut venir \u00e0 la 52 qui precede, qui est encor ays\u00e9e: de l\u00e0 \u00e0 la 44<span class=\"sup\">e</span> qui est obscure, mais parce qu'il faut que tout ce qui ayde \u00e0 la d\u00e9monstration soit vray et qu'au commencement de celle-cy il se sert de la proposition 43, je m'addressois \u00e0 celle-l\u00e0, et de l\u00e0 estant renvoy\u00e8 au corollaire 2 de la 42, je me suis arrest\u00e8 \u00e0 la fin de cettuicy, l\u00e0 ou il dit Habita cubatura totius solidi <span class=\"math\">ABQE</span> ducto in <span class=\"math\">APCB</span>, eodem artificio obtinebitur cubatura solidi quod fit ex segmento <span class=\"math\">PPZZ</span> ducto in segmentum <span class=\"math\">ZRRZ</span>.\nIl me semble que cecy cloche bien fort; et certes je ne comprens pas cet artifice dont il parle icy, car c'est bien autre chose de faire un cube esgal \u00e0 toute la ungula parabolica qui est produite per ductionem parabolae <span class=\"math\">ARB</span> in seipsam, que de faire un cube esgal \u00e0 la partie de la mesme ungula, produite per ductionem segmenti <span class=\"math\">ZRRZ</span> in seipsum.\nQue s'il y a quelqu'un de vos <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archim\u00e8des</span> qui l'entende autrement, je seroy ravy d'en s\u00e7avoir leur advis: comme aussi leur jugement de tout ce grand livre qu'ils ont leu sans doute il y a long temps. Quant \u00e0 moy je ne fais que venir icy, ne l'ayant jamais veu autrement que quelques fois chez Monsieur <span class=\"rpername\" title=\"Pell, John (1610-1685)\">Pell</span> \u00e0 Breda qui ne me l'a jamais voulu prester, ny m'en dire une sentence definitive encor qu'il l'ayt eu assez long temps. Pourtant j'y ay trouu\u00e8 des choses assez jolies comme sont les cubatures ungularum cylindricae et parabolicae, encor que je ne les aye pas apprises de l\u00e0 toutes deux, car pour la premi\u00e8re Monsieur <span class=\"rpername\" title=\"Pell, John (1610-1685)\">Pell</span> s\u00e7ait bien que je la luy ay dite avant que le livre fust venu. Mais quant \u00e0 la Quadrature, je vous asseure qu'\u00e0 peine je me puis imaginer que l'Auteur mesme croye l'avoir trouu\u00e9e, car donnant les moyens de\ncognoistre la proportion du Cercle \u00e0 un rectiligne, pourquoy ne la faict il veoir aussi bien, car cela luy devoit estre plus ays\u00e8 qu'\u00e0 aucun autre de la supputer, ce me semble; au moins il y eust mieux employ\u00e8 sa peine qu'a ramasser toutes les sections coniques avecque leur proprietez, et beaucoup d'autres choses superflues.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.455\">C'est une belle experience que celle de la vessie dans le vuide que vous avez communiqu\u00e9e \u00e0 mon p\u00e8re, mais je ne doute point, que ceux qui l'ont faite, avant que d'en veoir l'effect en ayent bien s\u00e7eu la cause, qui est l'air qui est rest\u00e8 dans la vessie qui est contraint de se dilater pour estre egalement distribu\u00e8 par tout l'espace vuide, tant qu'il est possible. Je vous prie que quand vous en aurez fait d'autres de la sorte comme de la clochette et de la pesanteur de l'air, de m'en faire part, et de croire que je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.489\">Monsieur\n<br/>Vostre tr\u00e8s humble serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Huygens</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Ce 20 d'Avril 1648.</p>\n</div>\n</div>\n"
+}

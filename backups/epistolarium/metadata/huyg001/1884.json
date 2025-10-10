@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-07-12 (Portugal, Emanuel van - Huygens, Constantijn)",
+                "id": "huyg001/1884"
+            },
+            {
+                "score": "69%",
+                "title": "1642-07-12 (Nassau, Karel Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/3055"
+            },
+            {
+                "score": "67%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "66%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "66%",
+                "title": "1666-02-04 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1520"
+            },
+            {
+                "score": "66%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "66%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "65%",
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7613"
+            },
+            {
+                "score": "65%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            },
+            {
+                "score": "65%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Portugal, Emanuel van (1600-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Bergen op Zoom, Noordgeest (nl)]",
+        "pid": "huyg001/1884",
+        "extra": {},
+        "date": "1638-07-12",
+        "language": "French"
+    },
+    "pid": "huyg001/1884",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.141\">Wilt gij Z.H. verzoeken, \u2018que je puisse avoir une ordonnance de son Altesse sur Monsieur <span class=\"rpername\" title=\"Volbergen, Thymen van (fl. 1638-1645)\">Wolbergue</span> de deux mille florins, et ce en avance, a celle fin que je me puisse bientost venir rendre a mon devoir; se n'est point mon honneur de demeurer absant de ma compagnie, voiant qu'elle est en campagne\u2019 .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Delft, ce 12<span class=\"sup\">eme</span> Jullet 1638.</p>\n</div>\n</div>\n"
+}

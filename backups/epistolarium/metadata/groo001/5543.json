@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-07 (Mockhel, Friedrich Richard - Groot, Hugo de)",
+                "id": "groo001/5543"
+            },
+            {
+                "score": "81%",
+                "title": "1641-12-16 (Mockhel, Friedrich Richard - Groot, Hugo de)",
+                "id": "groo001/5507"
+            },
+            {
+                "score": "78%",
+                "title": "1641-12-24 (Mockhel, Friedrich Richard - Groot, Hugo de)",
+                "id": "groo001/5521"
+            },
+            {
+                "score": "75%",
+                "title": "1641-09-13 (Mockhel, Friedrich Richard - Groot, Hugo de)",
+                "id": "groo001/5361"
+            },
+            {
+                "score": "73%",
+                "title": "1642-03-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5645"
+            },
+            {
+                "score": "71%",
+                "title": "1636-06-05 (Groot, Hugo de - Otto)",
+                "id": "groo001/2621"
+            },
+            {
+                "score": "71%",
+                "title": "1636-08-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2713"
+            },
+            {
+                "score": "71%",
+                "title": "1642-04-17 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5682"
+            },
+            {
+                "score": "70%",
+                "title": "1636-03-04 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2498"
+            },
+            {
+                "score": "70%",
+                "title": "1645-01-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/7260"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mareschal",
+            "horn",
+            "humbles",
+            "demand\u00e9",
+            "duc"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mockhel, Friedrich Richard (-1646)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Benfeld (fr)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/5543",
+        "extra": {},
+        "date": "1642-01-07",
+        "language": "French"
+    },
+    "pid": "groo001/5543",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.513\">J'ay eu advis de monsieur <span class=\"upername\">Snoilsky</span> qu'il a obtenu chez monsieur le <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">mareschal Torstensohn</span>\ntout ce que le <span class=\"rpername\" title=\"Maximilian I, herzog von Bayern (1573-1651)\">duc de Baviere</span> avoit demand\u00e9 \u00e0 l'instance de l'empereur en faveur de ses officiers prisoniers, dont les certificats ont desja est\u00e9 envoyez \u00e0 Vienne par le comte de Boucheim, lequel y a le plus grand interest. Toutes les conditions que ces messieurs-l\u00e0 avoyent demand\u00e9 \u00e0 monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span> estants donc accomplies, l'on ne se doit attendre dudit <span class=\"rpername\" title=\"Maximilian I, herzog von Bayern (1573-1651)\">duc de Bavieres</span> un jour \u00e0 autre, sinon qu'il nous offre mondit seigneur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span> proche de Strasbourg pour l'y changer contre monsieur <span class=\"upername\">de Wert</span>.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.559\">Mais vostre Exc. s\u00e7achant que messieurs les gouverneurs de Brisach n'y oseroyent point condescendre sans les ordres du roy expres, j'ay trouv\u00e9 tres necessaire de reiterer toutes les tres humbles requestes que j'en ay fait \u00e0 vostre Exc., la suppliant tres affectueusement que s'il est possible d'obtenir tel mandement \u00e0 monsieur <span class=\"rpername\" title=\"Erlach, Johann Ludwig von (1595-1650)\">d'Erlach</span>, on le luy envoye au plustost et que nous en puissions avoir une copie.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.421\">Vostre Exc. en s\u00e7ayt l'importance de beaucoup mieux que moy. C'est pourquoy ne l'en voulant point importuner davantage, je finiray la presente par mes tres humbles baisemains, comme estant, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.525\">de vostre Exc. le plus humble et tres obeissant serviteur,\n<br/><span class=\"rpername\" title=\"Mockhel, Friedrich Richard (-1646)\">Mockhel</span> m.p.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.063\">De Benfeld, ce 7 de Janvier 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.253\"><span class=\"i\">Adres:</span> A son Excellence, monsieur/monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">de Groot</span>, conseillier d'Estat de sa Majest\u00e9 la roine de Suede et ambassadeur ordinaire en la court du roy tres chrestien, \u00e0 Paris.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.020\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 7 Ian. 1642 Mokel.</p>\n</div>\n"
+}

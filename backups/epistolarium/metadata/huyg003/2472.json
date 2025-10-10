@@ -1,0 +1,100 @@
+{
+    "keywords": {
+        "words": [
+            "tch",
+            "fig",
+            "fatius",
+            "focis",
+            "fatij",
+            "inaequali",
+            "methodum",
+            "focos",
+            "incidunt",
+            "foci",
+            "fila",
+            "fatio",
+            "casibus",
+            "constat",
+            "demonstratione",
+            "arcus",
+            "gravitatis",
+            "curvae",
+            "quales",
+            "punctum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-07-08 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2472"
+            },
+            {
+                "score": "86%",
+                "title": "1687-08-23 (Tschirnhaus, Ehrenfried Walther von - Makreel, Dirck)",
+                "id": "huyg003/2486"
+            },
+            {
+                "score": "86%",
+                "title": "1687-07-01 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2470"
+            },
+            {
+                "score": "85%",
+                "title": "1687-07-03 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2471"
+            },
+            {
+                "score": "83%",
+                "title": "1687-06 (Tschirnhaus, Ehrenfried Walther von - ?)",
+                "id": "huyg003/2468"
+            },
+            {
+                "score": "83%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "83%",
+                "title": "1687-07-26 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2475"
+            },
+            {
+                "score": "82%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "82%",
+                "title": "1658-01-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0446"
+            },
+            {
+                "score": "82%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "82%",
+                "title": "1655-06-13 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0224"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-07-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Amsterdam (nl)",
+        "recipient": "Gent, Pieter van (1640-)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2472",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2472",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.483\">Je laisse la toutes ses responses. il en jugera quand il aura examin\u00e8 plus a loisir toute cette matiere. Si sa construction des Tangentes est bonne il faut qu'elle le soit aussi dans les cas, ou quelques uns des foiers sont ramassez en un point, comme lors que dans sa fig. 19 les foiers C, D sont coincidents, ou lors que dans sa fig. 8e les foiers A, B sont reunis en D ou en C. dans tous lesquels cas ses courbes sont comme celles qui n'ont que deux foiers d'ou partent nombre inegal de chordes c'est a dire que ces courbes sont telles que Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> les consid\u00e8re dans sa premiere figure. Or en ces cas il est certain, premi\u00e8rement que la methode de M. de T. par la section des arcs se reduit a ce qu'a dit M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span>.\nIl est de plus certain que la bissection ne suffit pas toujours, comme M. de T. verra s'il veut chercher la tangente dans sa courbe fig. 8, lors qu'il y a 3 foiers coincidents ainsi que je l'ay dit.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.542\">Il paroit en 3e lieu que la methode de M.T. n'est pas bonne dans les courbes a 2 foiers, telles que je viens de les poser, puis que M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> a demontr\u00e8 que sa methode par les centres de gr. est diff\u00e9rente.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.293\">Il s'ensuit de mesme que la construction de M. de T. est fausse dans sa courbe a 3 foiers separez comme fig. 19 puis qu'il y a demonstration de la construction de M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span>, qui est differente. Voyez celle de M. <span class=\"rpername\" title=\"Volder, Burchardus de (1643-1709)\">De Volder</span> et la suppleez.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.706\">Dans les courbes que definit M. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> toutes celles de M. Tsch. sont comprises.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">8 Jul. 1687.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.088\">Ad <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">P. Gentium</span> Med: Amstelodamensem.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.205\">Expecto indies num quae a D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">De Tschirnhaus</span> confessio erroris adferatur, quae quamdiu cessabit, putabo eum ab illa animi commotiuncula quam D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatij</span> <span class=\"i\">\u1f10\u03bb\u03b5\u03b3\u03be\u03b9\u03c2</span>\nexcitavit, non conquievisse.\nAdeoque necdum tempestivum esse, ut literis meis ipsum compellem.\nFrustra enim nunc ostendere ipsi laborem quam nihili sit <span class=\"i\">univer sa</span> Apologia illa, etiam additis quae proxima epistola communicasti.\nPostea vero ultro hoc ipse agnoscet ubi paulum ardor resederit, quod si scivisset quam diu <span class=\"i\">quamque</span> diligenter rem hanc omnem inspexerim non tam facile me credidisset una cum <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> hallucinatum.\nAnnotaveram epistola praecedente nonnulla quae sola lucis aliquid praebere possent Viro nobilissimo, si quidem eorum ipsi copiam fecisti.\nEcce vero et illa et alia quae ad rem faciunt, clarius h\u00ecc explico. Nempe</p>\n<p lang=\"la\" n=\"p8\" r=\"1.164\">Si constructio D. de Tsch. ad inveniendas tangentes suarum curvarum proba est, oportet ijs quoque casibus eam quadrare quibus Focorum aliqui in unum punctum convenire ponuntur, veluti cum fig. 19. foci C, D, eodem incidunt.\nVel cum fig. 8 foci A, B incidunt in D vel in C. Quibus omnibus casibus tales fiunt curvae D. de Tch. quales sunt quae binos tantum focos habent, e quibus fila inaequali numero extendantur.\nHoc est quales D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatius</span> illas fig. sua considerat.\nHisce vero positis constat primo, methodum D. de Tch. quae sectionem arcuum adhibit, eo deduci, quo <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatius</span> dixit, ita enim in fig. 19 fiet arcus FL ad LG, ut 3 ad 1.\nConstat insuper non sufficere ubivis bisectionem arcus, uti facile videbit D. de Tch. si tangentem curvae suae fig. 8<span class=\"sup\">ae</span> ducere conetur, cum tres e focis quatuor, quem admodum dixi in idem punctum cadunt.\nEsset enim trisectione opus.\nSed et hoc manifestum est methodum hanc D. de Tch. non recte se habere in curvis hisce duos focos et fila inaequali multitudine habentibus; quandoquidem demonstratione geometric\u00e2 evincit D. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatius</span> suam methodum veram ac legitimam esse, quae ab illa D. de Tch. discrepat.\nSed certissime omnium errorem suum hunc cognoscet Vir nobilissimus, quod in curva sua fig. 19 manentibus tribus diversis dissiunctisque focis, quemadmodum ab ipso proposita est, bonam esse <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatij</span> constructionem e centro gravitatis derivatum demonstratione D. <span class=\"rpername\" title=\"Volder, Burchardus de (1643-1709)\">de Volder</span> constat, ea ipsa nimirum quae <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> ac mihi quoque pridem fuit cognita.\nEam prae festinatione aliqua parte mutilam mihi descripsisti.\nDebuit enim initio statui, idque a D<span class=\"sup\">o</span>. <span class=\"rpername\" title=\"Volder, Burchardus de (1643-1709)\">Voldero</span> factum credo, transire rectam ML cui tangens MN perpend. ducenda per centrum gravitatis punctorum F, I, et G, sed G dupla pondere gravati, unde sequitur perpendiculares FR, IV aequari duplae GT.\nReliqua bene se habent.</p>\n</div>\n"
+}

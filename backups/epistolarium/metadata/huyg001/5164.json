@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-08-03 (Brandenburg, Friedrich Wilhelm von - Huygens, Constantijn)",
+                "id": "huyg001/5164"
+            },
+            {
+                "score": "61%",
+                "title": "1680-01-16 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0055"
+            },
+            {
+                "score": "61%",
+                "title": "1676-11-07 (Leeuwenhoek, Antoni van - Huygens, Constantijn)",
+                "id": "leeu027/0028"
+            },
+            {
+                "score": "61%",
+                "title": "1677-03-23 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0031"
+            },
+            {
+                "score": "60%",
+                "title": "1676-10-09 (Leeuwenhoek, Antoni van - Oldenburg, Henry)",
+                "id": "leeu027/0026"
+            },
+            {
+                "score": "60%",
+                "title": "1678-12-26 (Leeuwenhoek, Antoni van - Huygens, Constantijn)",
+                "id": "leeu027/0041"
+            },
+            {
+                "score": "59%",
+                "title": "1704-01-08 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0245"
+            },
+            {
+                "score": "59%",
+                "title": "1703-11-03 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0243"
+            },
+            {
+                "score": "58%",
+                "title": "1645-01-30 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/3885"
+            },
+            {
+                "score": "58%",
+                "title": "1695-11-09 (Leeuwenhoek, Antoni van - Pfalz-Neuburg, Johann Wilhelm von)",
+                "id": "leeu027/0160"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "waeter"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Brandenburg, Friedrich Wilhelm von (1620-1688)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Kleve (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5164",
+        "extra": {},
+        "date": "1651-08-03",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5164",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.220\">Wij zouden gaarne zien, dat <span class=\"upername\">Simon van de Waeter</span> benoemd werd tot rentmeester van Montfoort.\nHij is een broeder van <span class=\"upername\">Maria van de Waeter</span>, die onze gemalin jaren lang trouw en eerlijk gediend heeft.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Cleve, den 3<span class=\"sup\">en</span> Augusti Anno 1651.</p>\n</div>\n</div>\n"
+}

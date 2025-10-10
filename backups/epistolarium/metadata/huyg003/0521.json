@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-09-28 (Vliet, Johannes van - Huygens, Christiaan)",
+                "id": "huyg003/0521"
+            },
+            {
+                "score": "82%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "82%",
+                "title": "1678-06-22 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7087"
+            },
+            {
+                "score": "81%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "81%",
+                "title": "1635-10-28 (Cappel, Louis - Groot, Hugo de)",
+                "id": "groo001/2324"
+            },
+            {
+                "score": "81%",
+                "title": "1639-06-11 (Groot, Hugo de - Graswinckel, Dirck)",
+                "id": "groo001/4156"
+            },
+            {
+                "score": "81%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "81%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "81%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "81%",
+                "title": "1629-06-24 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1409A"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oden",
+            "valete",
+            "describere",
+            "videat",
+            "amicis",
+            "aliud"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0522"
+        ],
+        "sender": "Vliet, Johannes van (1622-1666)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Breda (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0521",
+        "extra": {},
+        "date": "1658-09-28",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0521",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.491\">Nobilissimis Viris <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano</span> & <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovico Hugeniis</span> <span class=\"rpername\" title=\"Vliet, Johannes van (1622-1666)\">Janus Vlitius</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.261\">En vobis tandem oden meam, jam dudum vobis destinatam, Amicissimi Heroes, amanuensis vero inopia hactenus non descriptam: nam cum ad plures pertineat, singulis eam describere, nausea impedijt: quin etiam impossibile mihi sit, idem exemplar vel bis describere. Semper aliud atque aliud occurrit, quod tum praeferam prioribus cogitatis. Tametsi nec multum id referebat, cum non artem, sed affectum meum ea testatum amicis reddere volui: quem si agnoscitis, ut facitis candid\u00e8, caetera susque deque habebo. Quod illustrem parentem, et <span class=\"rpername\" title=\"Cats, Jacob (1577-1660)\">Catsium</span> avunculum in transitu veluti libaverim tantum, id praestare putavi, quam gregarijs (si ita loqui licet) amicis tantos senes ascribere, aut parum de ijs dicere, qui integra volumina merentur. Neque eo ut excusetis dico, sed ut ne videat <span class=\"i\">\u1f41 \u03b4\u03b5\u1fd6\u03bd\u03b1</span>, neque intelligat eo opus esse. Valete, Fratres Suavissimi, et <span class=\"rpername\" title=\"Vliet, Johannes van (1622-1666)\">Vlitium</span> vestrum amare pergite nominis vestri observantissimum.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.179\">Dabam raptim e grabato, quo hactenus crus me astringit. <span class=\"sc\">iii</span> Kal. Oct. <span class=\"sc\">cI\u0254I\u0254clviii</span>.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.137\">Si licet, Nucis nostrae epicedium, (nam eam et vidistis et delibastis puto) vel inspectum, vel non, <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Heinsio</span> Heroi mittendum rogo curate. Si et <span class=\"upername\">Wallius</span> vos visat, videat et Oden quatenus et ad se spectat, monitusque semel hoc agat. Valete.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.309\">Myn Heeren Myn Heeren Jonkheeren <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen</span> ende <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Lodewyck Huygens van Zuylechem</span>, &c. Haghe et Breda.\n<br/>IIII</p>\n</div>\n"
+}

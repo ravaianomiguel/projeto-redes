@@ -1,0 +1,23 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": []
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661",
+        "extraFields": [],
+        "appendixOf": "huyg003/0968",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Brouncker, William (1620-1684)",
+        "pid": "huyg003/0973",
+        "language": "English"
+    },
+    "pid": "huyg003/0973",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv04ill14.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv04ill14.gif\"/></div></p>\n<p lang=\"en\" n=\"p2\" r=\"1.837\">Let the specifick weight of K to I be as 1 to 2.</p>\n<p lang=\"de\" n=\"p3\" r=\"1.123\"><table>\n<tr>\n<th>Then</th>\n<th>Diameter.</th>\n<th>Superficies.</th>\n<th>Solidity.</th>\n<th>Weight.</th></tr>\n<tr>\n<td>AB</td>\n<td>1</td>\n<td>1</td>\n<td>1</td>\n<td>1</td></tr>\n<tr>\n<td>CD</td>\n<td>2</td>\n<td>4</td>\n<td>8</td>\n<td>4</td></tr>\n<tr>\n<td>EF</td>\n<td>2</td>\n<td>4</td>\n<td>8</td>\n<td>8</td></tr>\n<tr>\n<td>GH</td>\n<td>\u221a<span class=\"i\">c</span> 4</td>\n<td>....</td>\n<td>4</td>\n<td>4</td></tr>\n<tr>\n<td>EF - GH</td>\n<td>....</td>\n<td>4</td>\n<td>4</td>\n<td>4</td></tr>\n</table></p>\n<p lang=\"en\" n=\"p4\" r=\"1.697\">Therefore the Hollow Bullet EF - GH as well as the other two AB and CD, descends or falls in the same time.</p>\n<p lang=\"en\" n=\"p5\" r=\"2.139\"><table>\n<tr>\n<td>The specifick weight of K being to the specifick weight of I}</td>\n<td>as 1 to <span class=\"i\">x</span>.</td></tr>\n<tr>\n<td>If AB the Diameter of the Bullet I be to CD the Diameter of the Bullet K.}</td>\n<td>as 1 to <span class=\"i\">x</span>.</td></tr>\n<tr>\n<td>Then is the supercies of the Bullet I to the supercies of the Bullet K.}</td>\n<td>as 1 to <span class=\"i\">x</span><span class=\"sup\">2</span>.</td></tr>\n<tr>\n<td>and the Quantity of the Bullet I to the Quantity of the Bullet K.}</td>\n<td>as 1 to <span class=\"i\">x</span><span class=\"sup\">3</span>.</td></tr>\n<tr>\n<td>and the actual weight of the Bullet I to the actual weight of the Bullet K.}</td>\n<td>as 1 to <span class=\"i\">x</span><span class=\"sup\">3</span>/<span class=\"i\">x</span> = <span class=\"i\">x</span><span class=\"sup\">2</span>.</td></tr>\n</table></p>\n<p lang=\"en\" n=\"p6\" r=\"1.422\">Therefore the Diameters being reciprocally proportional to the specifick weights, the superficies are directly proportional to the actual weights. Therefore Monsieur <span class=\"upername\">Zulichums</span> Hypothesis and mine are equipollent. Only mine extends more imediatly & uniuersally ouer all Bodies simple or mixt either Solid or Hollow.</p>\n</div>\n"
+}

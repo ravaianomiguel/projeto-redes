@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647? (Portugal, Emanuel van - Huygens, Constantijn)",
+                "id": "huyg001/4670"
+            },
+            {
+                "score": "72%",
+                "title": "1648-06~ (Portugal, Emanuel van - Huygens, Constantijn)",
+                "id": "huyg001/4830"
+            },
+            {
+                "score": "71%",
+                "title": "1663-03-11 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/6038"
+            },
+            {
+                "score": "70%",
+                "title": "1663-03-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6050"
+            },
+            {
+                "score": "70%",
+                "title": "1663-10-14 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/6167"
+            },
+            {
+                "score": "70%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "69%",
+                "title": "1661-06-03 (Huygens, Christiaan - James II, king of England)",
+                "id": "huyg003/0862a"
+            },
+            {
+                "score": "69%",
+                "title": "1646-06-30 (Maurice, Theobaldus - Huygens, Constantijn)",
+                "id": "huyg001/4389"
+            },
+            {
+                "score": "69%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "69%",
+                "title": "1662-05-27 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5823"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "florins",
+            "faveur",
+            "heureuse",
+            "memoire",
+            "feu",
+            "altesse",
+            "frere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Portugal, Emanuel van (1600-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "huyg001/4670",
+        "extra": {},
+        "date": "1647?",
+        "language": "French"
+    },
+    "pid": "huyg001/4670",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.463\">J'escrips a son Altesse a ce qu'il luy plaise me faire ceste faveur et me condessendre encores trois annees d'avance de ces deux mille florins par an que j'ay de feu le <span class=\"upername\">Prince Maurice</span> d'heureuse memoire.\nJe vous prie de me vouloir assi[s]ter en mes pretensions.\nFeu son Altesse d'heureuse memoire a faict ceste faveur de faire avencer [jus]ques a quarante huict mille florins a mon frere; non pas que je veille tirer de cela une consequence, mais pour dire, voiant que mon frere a receu ceste faveur, que je le dois esperer aussi ......</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2491"
+            },
+            {
+                "score": "69%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "69%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "69%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "68%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "67%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "66%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "66%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "66%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "64%",
+                "title": "1692-10~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2778"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690",
+        "extraFields": [],
+        "appendixOf": "huyg003/2489",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2491",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2491",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.160\">Problema <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitsii</span> de aequali descensu in curva, superius resolutum, etiam hoc modo invenitur.</p>\n<p n=\"p2\"><span class=\"math\">\u221ara + rx \u2236  \u221ara = \u221az<span class=\"sup\">2</span> + u<span class=\"sup\">2</span> \u2236  z</span></p>\n<p n=\"p3\"><span class=\"math\">ra + rx \u2236  ra = z<span class=\"sup\">2</span> + u<span class=\"sup\">2</span> \u2236  z<span class=\"sup\">2</span></span></p>\n<p n=\"p4\"><span class=\"math\">rx \u2236  ra = u<span class=\"sup\">2</span> \u2236 z<span class=\"sup\">2</span></span></p>\n<p n=\"p5\"><span class=\"math\">\u221arx \u2236  \u221ara = u \u2236 z</span></p>\n<p n=\"p6\"><span class=\"math\">\u221ax \u2236  \u221aa = u \u2236 z</span></p>\n<p n=\"p7\"><span class=\"math\">z\u221ax - u\u221aa = o</span></p>\n<p n=\"p8\"><span class=\"math\">x\u221ax / 3/2 - y\u221aa = o</span></p>\n<p n=\"p9\"><span class=\"math\">2/3 x\u221ax = y\u221aa</span></p>\n<p n=\"p10\"><span class=\"math\">4/9 x<span class=\"sup\">3</span> = y<span class=\"sup\">2</span>a</span></p>\n<p n=\"p11\"><span class=\"math\">x<span class=\"sup\">3</span> = 9/4 ay<span class=\"sup\">2</span></span></p>\n</div>\n"
+}

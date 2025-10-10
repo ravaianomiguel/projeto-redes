@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Brosterhuyzen, Johan van (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0483",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "extra": {},
+        "date": "1630-01-06",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0483",
+    "keywords": {
+        "words": [
+            "agache",
+            "maistre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1630-01-06 (Brosterhuyzen, Johan van - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0483"
+            },
+            {
+                "title": "1665-02-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "score": "33%",
+                "id": "huyg001/6405"
+            },
+            {
+                "title": "1638-06-14 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "32%",
+                "id": "huyg001/1849"
+            },
+            {
+                "title": "1662-06-02 (Huygens, Constantijn - Clerville, Louis Nicolas de)",
+                "score": "31%",
+                "id": "huyg001/5827"
+            },
+            {
+                "title": "1667-03-28 (Huygens, Constantijn - Dohna, Frederik van)",
+                "score": "31%",
+                "id": "huyg001/6603"
+            },
+            {
+                "title": "1644-07-04 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "30%",
+                "id": "huyg001/3581"
+            },
+            {
+                "title": "1638-08-21 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "30%",
+                "id": "huyg001/1925"
+            },
+            {
+                "title": "1645-09-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "30%",
+                "id": "huyg001/4111"
+            },
+            {
+                "title": "1684-08-26 (Huygens, Constantijn - Willem III)",
+                "score": "29%",
+                "id": "huyg001/7220"
+            },
+            {
+                "title": "1645-09-13 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "score": "28%",
+                "id": "huyg001/4112"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.084\">Kunt gij ook iets doen voor brenger dezes, \u2018maistre <span class=\"rpername\" title=\"Agache, Jean (1595-1635)\">Jean Agache</span>, excellent maistre escrivain, frere \u00e0 <span class=\"rpername\" title=\"Agache, Maurice (-1648)\">Maurice Agache</span>, tous deux grands soustiens de nostre college de musicque\u2019? Hij zou hier gaarne schrijfmeester aan eene school willen worden.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\">De Leiden, le 6<span class=\"sup\">e</span> de Jan. l'an 1630.</p>\n</div>\n</div>\n"
+}

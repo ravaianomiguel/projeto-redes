@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "elzevirijs",
+            "narrationem",
+            "plurimis",
+            "necdum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-02 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1081"
+            },
+            {
+                "score": "84%",
+                "title": "1662-03-29 (Heinsius, Nicolaas - Huygens, Christiaan)",
+                "id": "huyg003/1000"
+            },
+            {
+                "score": "83%",
+                "title": "1663-01-22 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1094"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "83%",
+                "title": "1606-09 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0082"
+            },
+            {
+                "score": "82%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            },
+            {
+                "score": "82%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "82%",
+                "title": "1661-10-13 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0907"
+            },
+            {
+                "score": "82%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/1081",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1081",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Viro Nobilissimo S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.288\">De phaenomeno agri Vbsaliensis ante septennium spectato a plurimis, quam proxime pollicebar, narrationem hic habes. Imaginem eius vivis coloribus expressam a me sperare noli, quam frustra quaesivimus. In Helmaestadiensi tractu nuper admodum spectrum apparuisse, quod classem navalem exacte referret, continuis inde literis huc perscribitur. Sed quod ignorem an operis tui argumentum tam late se extendat, eius aut ectypum aut narrationem necdum circumspexi, praestolaturus literas tuas, quae me doceant, quid fieri hic velis. Ex matronis virisque fide dignissimis intellexi non pauca sibi hic terrarum spectata phaenomena annis proximis, quae ex illorum narratione colligam si iubebis. Nam inter gentes soli propemodum Marti deditas aut diei, quo apparuere, aut horae aut colorum aut aliarum rerum quas a vobis mathematicis sciri intersit, accuratas descriptiones vix est ut exspectes. Vir Illustris tuus pater, quantum video, Comitis Briennae junioris consuetudine quotidiana gaudet. quo viro nihil est elegantius, literatiusque. Nuper admodum versibus Latinis scitis admodum et venustis oppido me compellare est dignatus. <span class=\"rpername\" title=\"Vergilius (70 BC-19 BC)\">Virgilium</span> plurimis locis a me castigatum\n<span class=\"upername\">Elzevirijs</span> iam edendum permisi. De Notis, quas paratas editioni habeo, necdum statui: quod membranas plures hinc inde etiamnum exspectem. Habes hic ad amicissimum <span class=\"upername\">Wallium</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.289\">Vale, et Nobilissimo <span class=\"upername\">Zelemio</span> plurimam meis verbis, ni molestum est, salutem dic.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Holmiae Suecorum. CI\u0186I\u0186CLXII. IV Non. Dec. Gregor.</p>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.150\"><span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij Pergaei</span> exemplar mihi destinatum ex Italia iampridem accepi, tui quoque tibi copiam ab <span class=\"upername\">Elzevirijs</span> factam esse nullus ambigo. Gedano nunciant <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelium</span> post elatam anno proximo uxorem, de puella quindecenni domum ducenda serio cogitare. Vae astris! quae interim iubebuntur feriari.</p>\n</div>\n"
+}

@@ -1,0 +1,96 @@
+{
+    "keywords": {
+        "words": [
+            "orbite",
+            "dke",
+            "hnm",
+            "dae",
+            "latitudes",
+            "menez",
+            "noeud",
+            "ligne",
+            "points",
+            "servira",
+            "marquer",
+            "egal",
+            "fil",
+            "cercle",
+            "arc",
+            "angle",
+            "perpendiculaire",
+            "droite",
+            "saturne",
+            "centre",
+            "ascendens"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1935"
+            },
+            {
+                "score": "66%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1934"
+            },
+            {
+                "score": "65%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1936"
+            },
+            {
+                "score": "59%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            },
+            {
+                "score": "58%",
+                "title": "1687 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2469"
+            },
+            {
+                "score": "58%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "57%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "57%",
+                "title": "1646-05 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7538"
+            },
+            {
+                "score": "57%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7523"
+            },
+            {
+                "score": "56%",
+                "title": "1691-11-02 (Huygens, Christiaan - Gousset, Jacques)",
+                "id": "huyg003/2708"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-04",
+        "extraFields": [],
+        "appendixOf": "huyg003/1934",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Angers (fr)]",
+        "recipient": "Royer, Fran\u00e7ois de (-1686)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1935",
+        "language": "French"
+    },
+    "pid": "huyg003/1935",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.614\">Pour Mr. <span class=\"rpername\" title=\"Royer, Fran\u00e7ois de (-1686)\">Royer</span>. Pour marquer les cercles de latitude sur la table Planetaire.</p>\n\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ex <span class=\"rpername\" title=\"Kepler, Johannes (1571-1630)\">Keplero</span>.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.104\"><table>\n<tr>\n<td/>\n<td>nodus ascendens \u2644</td>\n<td>Inclinatio.</td>\n<td/></tr>\n<tr>\n<td>1600</td>\n<td>20. 59\u2032 59\u2033 \u264b</td>\n<td/>\n<td>20. 59. 59</td></tr>\n<tr>\n<td>74</td>\n<td>1. 28. 7</td>\n<td/>\n<td>1. 59. 5</td></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>22. 28. 6 \u264b</td>\n<td>2<span class=\"sup\">o</span>. 32\u2032. 0\u2033</td>\n<td>22. 59. 4.</td></tr>\n<tr>\n<td/>\n<td>nodus ascendens \u2643</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>1600</td>\n<td>5. 25. 58 \u264b</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>74</td>\n<td>4. 19</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>5. 30. 17 \u264b</td>\n<td>1<span class=\"sup\">o</span>. 19\u2032. 20\u2033</td>\n<td/></tr>\n<tr>\n<td/>\n<td>nodus ascendens \u2642</td>\n<td/>\n<td>59. 32</td></tr>\n<tr>\n<td>1600</td>\n<td>16. 44. 32</td>\n<td/>\n<td>2</td></tr>\n<tr>\n<td>74</td>\n<td>49. 1</td>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td/>\n<td>59. 4</td></tr>\n<tr>\n<td/>\n<td>17. 33. 33 \u2649</td>\n<td>1<span class=\"sup\">o</span>. 50\u2032. 30\u2033</td>\n<td/></tr>\n<tr>\n<td/>\n<td>nodus ascendens \u2642</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>1600</td>\n<td>13. 0. 45</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>74</td>\n<td>57. 58</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>13. 58. 43 \u03a0</td>\n<td>3<span class=\"sup\">o</span>. 22\u2032. 0\u2033</td>\n<td/></tr>\n<tr>\n<td/>\n<td>nodus ascendens \u263f</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>1600</td>\n<td>12. 25. 22 \u2649</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>74</td>\n<td>43. 8</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td colspan=\"2\"/></tr>\n<tr>\n<td/>\n<td>13. 8. 30 \u2649</td>\n<td>6<span class=\"sup\">o</span>. 54\u2032. 0\u2033</td>\n<td/></tr>\n</table></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.342\">Tendez le fil, qui part du soleil A sur le degr\u00e8 de l'Ecliptique BC, ou est le noeud ascendant de l'orbite de la Planete DHEG, comme en Saturne au 29.28.6 de \u264b, et marquez dans l'orbite le point D ou le fil l'entrecouppe. Puis\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill61.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill61.gif\"/></div>\nmenez la ligne droite DAE, qui marquera de l'autre cost\u00e8 de l'orbite le noeud descendant E, et par le centre de l'orbite F menez une autre ligne droite LFH qui couppe la premiere DAE a angles droits, en N et l'orbite aux points G et H. Tirez en suite la ligne NM, qui fasse l'angle HNM d'autant de degrez qu'est l'inclinaison de l'orbite, comme ici en Saturne de 2<span class=\"sup\">o</span>32\u2032. Et ayant dress\u00e8 HM perpendiculaire sur NH, et qui rencontre NM en M, prenez HK egale \u00e0 HM. Et decrivez un cercle qui passe par les points DKE, duquel le centre sera necessairement dans la ligne HG. la partie DKE de ce cercle qui est interieur \u00e0 l'orbite servira pour les latitudes boreales et l'autre partie DLE pour les australs.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.436\">Pour plus grande exactitude, on pourroit apres avoir descrit l'arc DKE, trouver le point L de la mesme maniere qu'on a trouv\u00e8 K c'est a dire en faisant l'angle GNO egal \u00e0 HNM, et prenant GL egal \u00e0 la perpendiculaire GO. Et puis descrire un arc par les points D L E qui ne se rencontrera pas justement estre du mesme cercle que DKE, mais qui servira a marquer plus precisement les latitudes australes.</p>\n</div>\n"
+}

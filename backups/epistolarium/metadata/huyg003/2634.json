@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "abe",
+            "spatium",
+            "minimum",
+            "sector",
+            "ahm",
+            "xxyy",
+            "sectorem",
+            "rat",
+            "triangulum",
+            "dividentes",
+            "sectores",
+            "integrorum",
+            "abqn",
+            "minimos",
+            "perp",
+            "duplam",
+            "totus",
+            "secantium",
+            "dupla",
+            "radii"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "85%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "82%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "81%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "81%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "79%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            },
+            {
+                "score": "79%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "78%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2781"
+            },
+            {
+                "score": "78%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            },
+            {
+                "score": "78%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-11",
+        "extraFields": [],
+        "appendixOf": "huyg003/2633",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2634",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2634",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill106.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill106.gif\"/></div></p>\n<p lang=\"?\" n=\"p2\" r=\"1.046\">AKH hyperbola aequilatera, centro B, semi axe BA. BE perp. AB. ut et AS. HE parall. AB. Proportionales sunt HE, SE, RE. Item KC, DC, LC, et ita ubique. et curva ALR. [Jam si sit in fig. pag. 14<span class=\"sup\"><span class=\"i\">a</span></span>, ut WX ad XS, ita hic BE ad BA. Erit ibi longitudo catenae VSPA ad rectam AZ, sicut hic \u25ad BS ad spatium ALREB].</p>\n<p lang=\"la\" n=\"p3\" r=\"1.066\">Triangulum minimum FA est ad \u25ad minimum ER in ratione composita ex \u0394<span class=\"sup\">o</span> FA ad \u0394<span class=\"sup\">o</span> EA et ex \u0394<span class=\"sup\">o</span> EA ad \u25ad ER. Hoc est in rat. compos. ex rat. qu. AF, ad qu. AE et rat<span class=\"sup\">e</span> SE ad 2RE. Est autem RE=FG sinui compl.<span class=\"sup\">i</span> anguli EAB, quia HE = AE et quia prop.<span class=\"sup\">les</span> HE, SE, RE ut et AE, ES, FG.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.023\">Dicatur AF, <span class=\"i\">r</span>. AE, <span class=\"i\">s</span>; FG seu RE, <span class=\"i\">c</span>. Ergo ratio triang.<span class=\"sup\">i</span> seu sectoris minimi</p>\n<p lang=\"la\" n=\"p5\" r=\"1.199\"><table>\n<tr>\n<td>AF ad \u25ad ER componitur</td>\n<td>ex <span class=\"i\">rr</span> ad <span class=\"i\">ss</span></td></tr>\n<tr>\n<td/>\n<td>et <span class=\"i\">r</span> ad 2<span class=\"i\">c</span></td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td>ergo quam</td>\n<td><span class=\"i\">rrr</span> ad 2<span class=\"i\">css</span></td></tr>\n<tr>\n<td>seu, quia <span class=\"i\">r</span> ad <span class=\"i\">s</span> ut <span class=\"i\">c</span> ad <span class=\"i\">r</span> quam</td>\n<td><span class=\"i\">crr</span> ad 2<span class=\"i\">csr</span></td></tr>\n<tr>\n<td>seu quam</td>\n<td><span class=\"i\">r</span> ad 2<span class=\"i\">s</span></td></tr>\n</table></p>\n<p lang=\"la\" n=\"p6\" r=\"1.621\">adeoque sector totus FAB ad spatium ERLABE sicut radius multiplex per numerum integrorum omnium graduum arcu FB contentorum ad duplam summam omnium secantium graduum integrorum usque ad secantem AE inclusive.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"?\" n=\"p7\" r=\"1.002\">BVZ est hyperb. aequilatera centr. A vertice B.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.047\">AD et BC perpend. AB.</p>\n<p n=\"p9\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill107.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill107.gif\"/></div></p>\n<p lang=\"?\" n=\"p10\" r=\"1.045\">VN, RN, QN proportionales, et sic ubique. Curva est BQ<span class=\"i\">\u03b8</span> per puncta sic inventa.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.132\">BD quadrans peripheriae centro A. Eam secat RA in E. ET perp. AB.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.225\">Jam est AT = NQ et TEQ recta linea.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.252\">Ostensum est pag. 17<span class=\"sup\">a</span> in fine, sectorem ABE esse ad spatium ABQN sicut radii omnes sectoris ABE, arcum BE in particulas aequales dividentes, ad duplam summam omnium secantium, arcubus aequaliter per istas particulas crescentibus convenientium.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.277\">Sicut autem secans earum quaevis dupla ut LA (posita nempe AK = 2AB et KL perp.<span class=\"sup\">i</span> \u00c0K) ad radium EA, ita triangulum minimum MAX (sumpta MA media prop.<span class=\"sup\">i</span> inter LA, EA, vel inter GA, RA; quia GA dupla EA, et RA dimidia LA) ad triangulum minimum EA<span class=\"i\">\u03b4</span>, seu sectorem minimum. Ideoque si totus sector BAE ita in sectores minimos aequales divisus intelligatur et simul eorum radiis continuatis spatium AHM in triangulos minimos. Erit omnes isti sectores minimi ad omnia haec triangula minima, hoc est totus sector ABE ad spatium AHM, ut omnes radii sectorem ABE dividentes ad omnes duplas secantes ipsis convenientes, hoc est ut sector idem ABE ad spatium ABQN. Ideoque spatio huic aequale erit spatium AHM. Fit vero et spatium BTQ aequale spatio HPM, quia triang. APM = rectang.<span class=\"sup\">o</span> TN, ut facile demonstratur.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.175\">Si AP sit <span class=\"i\">x</span>:PM = <span class=\"i\">y</span>. AB = <span class=\"i\">a</span>, fit 4<span class=\"i\">a</span><span class=\"sup\">4</span> - <span class=\"i\">x</span><span class=\"sup\">4</span> = <span class=\"i\">xxyy</span> aequatio curvae HM. Si AN sit <span class=\"i\">x</span>:NQ = <span class=\"i\">y</span>, fit <span class=\"i\">a</span><span class=\"sup\">4</span> - <span class=\"i\">aayy</span> = <span class=\"i\">xxyy</span>, aequatio curvae BQ<span class=\"i\">\u03b8</span>, quarum quadratura unius a quadratura alterius pendet. AH med. prop. AK, AB. AP, AH, AM semper sunt proportionales. quia 4<span class=\"i\">a</span><span class=\"sup\">4</span> = <span class=\"i\">xxyy</span> + <span class=\"i\">x</span><span class=\"sup\">4</span>, unde <span class=\"i\">xx</span> + <span class=\"i\">yy</span> ad 2<span class=\"i\">aa</span> ut 2<span class=\"i\">aa</span> ad <span class=\"i\">xx</span>, et \u221a<span class=\"i\">xx</span> + <span class=\"i\">yy</span>\u2236\u221a2<span class=\"i\">aa</span> ut \u221a2<span class=\"i\">aa</span>\u2236<span class=\"i\">x</span>, hoc est MA ad HA ut haec ad AP.</p>\n</div>\n</div>\n"
+}

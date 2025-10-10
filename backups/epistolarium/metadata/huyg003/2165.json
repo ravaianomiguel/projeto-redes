@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "arma"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666 (Fermat, Samuel de - Huygens, Christiaan)",
+                "id": "huyg003/2165"
+            },
+            {
+                "score": "80%",
+                "title": "1635-10-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2298"
+            },
+            {
+                "score": "79%",
+                "title": "1639-01-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3910"
+            },
+            {
+                "score": "79%",
+                "title": "1632-02-06 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1738"
+            },
+            {
+                "score": "79%",
+                "title": "1635-06-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2154"
+            },
+            {
+                "score": "79%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "79%",
+                "title": "1628-11-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1342"
+            },
+            {
+                "score": "79%",
+                "title": "1634-07-17 (Groot, Hugo de - Dupuy, Jacques)",
+                "id": "groo001/1939"
+            },
+            {
+                "score": "79%",
+                "title": "1641-01-12 (Groot, Hugo de - Mylonius von Bi\u00f6renklou, Matthias)",
+                "id": "groo001/5006"
+            },
+            {
+                "score": "79%",
+                "title": "1634-08-07 (Groot, Hugo de - Dupuy, Jacques)",
+                "id": "groo001/1943"
+            },
+            {
+                "score": "78%",
+                "title": "1637-10-09 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3292"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666",
+        "extraFields": [],
+        "appendixOf": "huyg003/2164",
+        "appendices": [],
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fermat, Samuel de (1630-1690)",
+        "pid": "huyg003/2165",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2165",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"la\">\nHuggenium Gallis sua nunc dat patria, quondam<br/>\n<span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesium</span> Batauis Gallia amica dedit.<br/>\ndebuit hoc tantum pensari munere munus<br/>\nfoederis aeterni pignus et illud erit.<br/>\nQuam uaria Huggenius promet miracula mentis<br/>\nin domin\u00e2 Illustres quae fouet urbe uiros!<br/>\nH\u00eec dicat astrorum studiis Rex maximus aedes<br/>\n<span class=\"rpername\" title=\"Brahe, Tycho (1546-1601)\">Tychonis</span> turrim quae superare queant;<br/>\nUranies ill\u00eec fundata est regia, ueros<br/>\nunde poli motus docta caterua uidet.<br/>\nnon oculo aethereas arces inuadit inermi<br/>\nhic coetus quo non clarior esse potest,<br/>\narma sed ipse sibi condit quibus aula tonantis<br/>\npanditur, errant\u00fbm cedit et alta cohors,<br/>\nNon ea Mars fugiet Saturno cognita nuper<br/>\narma, satellitio saepe probata Jouis.<br/>\n</div>\n</div>\n"
+}

@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "ch\u00e9s",
+            "ches",
+            "disn\u00e9e",
+            "carosse",
+            "estes",
+            "offrir",
+            "conseiller",
+            "rendre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-02-02 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0833a"
+            },
+            {
+                "score": "74%",
+                "title": "1658-10-30 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0543"
+            },
+            {
+                "score": "73%",
+                "title": "1656-04-08 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0278"
+            },
+            {
+                "score": "73%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "73%",
+                "title": "1661-05-30 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0861"
+            },
+            {
+                "score": "72%",
+                "title": "1663-10-20 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1156"
+            },
+            {
+                "score": "72%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "72%",
+                "title": "1656 (Huygens, Christiaan - Tassin, A.)",
+                "id": "huyg003/0364"
+            },
+            {
+                "score": "72%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "72%",
+                "title": "1661-02-06 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0834a"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-02-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/0833a",
+        "language": "French"
+    },
+    "pid": "huyg003/0833a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.483\">j'enuoye apprendre de vos nouuelles dont je suis en peine, ne vous ayant point veu hier ches Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Monmor</span> ou vous estes asses assidu et ou en attendant vn temps fauorable je me rens aussi volontiers pour vous y rendre mes visites. Si vous vous portes bien comme je le souhaite, et que vous ne soy\u00e9s point engag\u00e9 a quelque affaire pour cette apres disn\u00e9e je vous enuoyeray vn carosse pour vous amener ch\u00e9s moy ou sera Monsieur <span class=\"rpername\" title=\"Amproux, Benjamin (fl. 1657-1661)\">Ampiou</span> le Conseiller au Parlement dont je vous parlay dernierement pour vous y voir et vous offrir son amiti\u00e9 et son seruice et quil vous eust est\u00e9 offrir ch\u00e9s vous si jeusse peu souffrir le carosse vn si long chemin en l'y accompagnant.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.551\">Dans la mesme apres disnee nous irons ches Monsieur <span class=\"rpername\" title=\"Hardy, Claude (1604-1678)\">Hardy</span> Conseiller au chastellet homme de grand nom parmy nous et qu'vne pareille incommodit\u00e9 que la mienne empesche de sortir de ch\u00e9s luy par quelque voye que ce soit, sans quoy il vous auroit est\u00e9 chercher par lestime qu'il fait de vostre vertu et par la prosession quil fait d'estre Amy et seruiteur de Monsieur vostre Pere. Je seray rauy de vous rendre ces deux petits offices puisque je n'ay pas lieu ni occasion de vous en rendre de plus grands. Je ne le seray gueres moins de passer cette couple dheures en vostre compagnie, a la quelle je ne prefere rien. Mandes moy donc je vous supplie par vn billet si vous estes libre pour cette apres disn\u00e9e et ne faites pas difficult\u00e9 du carosse, dont vous pouues vser sans scrupule. Il sera ches vous incontinent apres deux heures. Si vous n'estes pas en estat mand\u00e9s le moy aussi afin que je contremande ces Messieurs. Je suis tout a vous</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Ce Mecredy 2 Feurier</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.652\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huygens de Zulichem</span>.</p>\n</div>\n"
+}

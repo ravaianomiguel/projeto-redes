@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "boyle",
+            "experiences"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-07-19 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1995"
+            },
+            {
+                "score": "70%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "70%",
+                "title": "1673-03-20 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1926"
+            },
+            {
+                "score": "70%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "69%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "69%",
+                "title": "1664-07-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1242"
+            },
+            {
+                "score": "69%",
+                "title": "1661-09-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0902"
+            },
+            {
+                "score": "69%",
+                "title": "1669-02-06 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1700"
+            },
+            {
+                "score": "69%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "69%",
+                "title": "1669-01-05 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1692"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-07-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1995",
+        "language": "French"
+    },
+    "pid": "huyg003/1995",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 9 juillet 1674.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.397\">Vous verrez, Monsieur, par l'imprim\u00e9 ci joint comment vne personne considerable de la Loy, qu'on appelle icy <span class=\"i\">Mylord chief Justice of the Kings Bench</span> a entrepris de destruire la solution, que les meilleurs philosophes de nostre siecle ont donn\u00e9e touchant l'Experience de <span class=\"rpername\" title=\"Torricelli, Evangelista (1608-1647)\">Torricelli</span>. Il dresse principalement ses objections et Experiences contre Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span>, qui pourtant ne prendra pas la peine, \u00e0 ce que ie croy, d'y respondre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.539\">Peut estre, quelque autre, qui a plus de loisir et qui aime les disputes, y repliquera; Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span> poursuivant son chemin d'Experiences, et de raisonnemens modestes l\u00e1 dessus, qui ne luy permettent pas de se divertir par des repliques \u00e0 ces sortes d'autheurs.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.522\">Adieu,\n<br/>Monsieur\n<br/>Vostre tres humble serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.532\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la bibliotheque du roy \u00e0 Paris.\n<br/>40 \u03b2</p>\n</div>\n"
+}

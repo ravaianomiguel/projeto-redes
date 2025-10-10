@@ -1,0 +1,85 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Beeckman, Isaac (1588-1637)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "beec002/0005",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "Middelburg (nl)",
+        "extra": {},
+        "date": "1619-02-09",
+        "language": "Latin"
+    },
+    "pid": "beec002/0005",
+    "keywords": {
+        "words": [
+            "mathematic\u00e8",
+            "meli\u00f9s",
+            "praecipu\u00e8",
+            "poti\u00f9s",
+            "invenies",
+            "ingenium",
+            "ijs",
+            "qu\u00e0m",
+            "nunquam",
+            "nempe"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1619-02-09 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "beec002/0005"
+            },
+            {
+                "title": "1619-01-24 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "score": "100%",
+                "id": "desc004/1001"
+            },
+            {
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "score": "78%",
+                "id": "desc004/4234"
+            },
+            {
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "score": "78%",
+                "id": "desc004/2119"
+            },
+            {
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "score": "78%",
+                "id": "huyg003/0123"
+            },
+            {
+                "title": "1607-01 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "score": "78%",
+                "id": "groo001/0093"
+            },
+            {
+                "title": "1619-03-26 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "score": "78%",
+                "id": "desc004/1002"
+            },
+            {
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "score": "77%",
+                "id": "desc004/5337"
+            },
+            {
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "score": "77%",
+                "id": "groo001/0249"
+            },
+            {
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "score": "77%",
+                "id": "beec002/0015"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.347\">Et acceptae et expectatae mihi fuerunt tuae litterae, gavisusque sum primo intuitu cum Musicae notas inspexi: quo enim pacto et memorem mei clari\u00f9s ostenderes? Aliud autem est quod etiam expectabam et praecipu\u00e8 quid egeris, quid agas, ut valeas.\nNeque enim scientiam solam, sed te ipsum mihi curae esse debuisti credere; nec ingenium solum, etiamsi pars sit maxima, sed hominem totum.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.271\">Quod ad me pertinet, desidiosus meo more, vix titulum libris, quos te monente scripturus sum, imposui.\nNeque tamen me ita desidiosum existimes, ut plan\u00e8 tempus inutiliter conteram; im\u00f2 nunquam utili\u00f9s, sed in rebus quas ingenium tuum, altioribus occupatum, haud dubi\u00e8 contemnet et ex edito scientiarum coelo despiciet, nempe in pictur\u00e2, architectur\u00e2 militari et praecipu\u00e8 sermone Belgico, in quo quid profecerim, brevi visurus es; petam enim Middelburgum, si Deus sinat, quadragesim\u00e2 ineunte.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.245\">Quod ad tuam quaestionem spectat, ipse solvis, nec meli\u00f9s potest.\nUnum autem est quod, opinor, non satis meditat\u00e8 scripsisti: nempe omnes salt\u00fbs in unic\u00e2 voce\n<div class=\"figure\"><img alt=\"[beec002jour04ill09.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/beec002jour/beec002jour04ill09.gif\"/>\n\n</div>\nfieri per consonantias exactas.\nDistet enim nota <span class=\"math\">A</span> \u00e0 not\u00e2 <span class=\"math\">D</span> intervallo unius quintae; necessari\u00f2 distabit \u00e0 <span class=\"math\">C</span> spatio unius quartae non perfectae, sed quae deficiat uno schismate, ut demonstratur ex numeris appositis; quibus si utaris, facillim\u00e8 cujuslibet toni exactam quantitatem invenies.\nNeque dixeris debere poti\u00f9s inter <span class=\"math\">A</span> et <span class=\"math\">D</span> esse quintam imperfectam, ut <span class=\"math\">A</span>, <span class=\"math\">C</span> sit vera quarta et exacta; meli\u00f9s enim dissonantia adverteretur in tonis qui simul emitti debent, qu\u00e0m in ijs qui successiv\u00e8. Quos existimo, saltem in vocali music\u00e2 et mathematic\u00e8 eleganti, nunquam ab uno consonantiae termino ad alium immediat\u00e8 pervenire, sed vehi suaviter per omne medium intervallum; quod impedit ne unius schismatis exiguus error distinguatur.\nIdque me notasse memini in ijs quae de dissonantijs ant\u00e8 scripsi; ad quae si diligenter advertas et ad reliquam meam Musicam, invenies omnia quae de consonantiarum, graduum et dissonantiarum intervallis annotavi, mathematic\u00e8 demonstrari, sed indigest\u00e8 et confus\u00e8 nimiumque breviter explicata.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.446\">Sed de his hactenus.\nAli\u00e0s plura.\nInterim me ama, et certum habe me Musarum ipsarum poti\u00f9s qu\u00e0m tui obliturum.\nSum enim ab illis tibi perpetu\u00f2 amoris vinculo conjunctus.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Bredae, 9<span class=\"sup\">o</span> Kal. Feb. 1619.\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Du Perron</span></p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Beeckman, Isaac (1588-1637)\">Isaack Beeckman</span>, Docteur en medecine \u00e0 Middelb.</p>\n</div>\n"
+}

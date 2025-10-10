@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-08-08 (Huygens, Christiaan - Bruno, Henrick)",
+                "id": "huyg003/0506"
+            },
+            {
+                "score": "75%",
+                "title": "1658-08-01 (Bruno, Henrick - Huygens, Christiaan)",
+                "id": "huyg003/0505"
+            },
+            {
+                "score": "73%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "73%",
+                "title": "1678-06-22 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7087"
+            },
+            {
+                "score": "73%",
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "id": "groo001/0469"
+            },
+            {
+                "score": "73%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "73%",
+                "title": "1605-12-30 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0071"
+            },
+            {
+                "score": "73%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "72%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "72%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Bruno, Henrick (1617-1664)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Hoorn (nl)",
+        "pid": "huyg003/0506",
+        "extra": {},
+        "date": "1658-08-08",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0506",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> <span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Henrico Brunoni</span> suo S.P.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.243\">Accipe, Heroum doctissime, tergemino operi tuo praesigendam triadem paternorum Epigrammatum, quae in Vitaulio suo enata, non invitis musis, ut mihi quidem videtur, secum huc attulit. De numismate Auriaco vellem te tam facil\u00e8 desiderij compotem fieri posse, neque cum Lentulo illo nobis rem esse, qui <span class=\"i\">\u1f04\u03bc\u0223\u03c3\u03bf\u03c2</span> ipse non genium aut ingenium <span class=\"upername\">Brunonianum</span> curare videtur, nec ipsum puto Apollinis numen. Pater meus ut saepe ali\u00e0s nunc denuo, tuo nomine cum illo expostulauit, sed hactenus nihil praeter verba dat nec desinit Brunoniana abuti patientia. Si me audies, cum primum huc adveneris, minas illi atque arma tua intentabis. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae Comitis 8 Aug. 1658.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.194\">A Monsieur Monsieur <span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Henr. Bruno</span>, Corrector Tot Hoorn.</p>\n</div>\n"
+}

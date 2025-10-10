@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "sende",
+            "figuur",
+            "man"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-10-12 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0059"
+            },
+            {
+                "score": "77%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "77%",
+                "title": "1683-09-02 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0074"
+            },
+            {
+                "score": "77%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "77%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0049"
+            },
+            {
+                "score": "77%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "77%",
+                "title": "1679-02-21 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0042"
+            },
+            {
+                "score": "76%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "76%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "76%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-10-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0059",
+        "language": "Dutch"
+    },
+    "pid": "swam001/0059",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mijn Heer <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span>,</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.294\">Tot recompense van dat uEd mij hebt gelieven te communiceren, de observatie van <span class=\"rpername\" title=\"Malpighi, Marcello (1628-1694)\">malphigius</span> soo sende ik ue hier nevens een figuur van een man synde een kooper slager, die binnen drie a vier daagen, door een violente doodt, hier in het gasthuys <span class=\"i\">ex affectione ilaca</span>, is komen te sterven. Ik sende u Ed de figuur met de explicatie daar van, alsoo het is een van [de] alder memorableiste saaken des werelt, en heel onbegrijpelyk, hoe dat heeft kunnen geschieden. God bewaare UE myn Heer voor sulk een ongeluk</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p3\" r=\"1.263\">en ik blijve ue dr.\n<br/>en v. JS.\n<br/>12 octob. 1674.</p>\n</div>\n<div class=\"postscript\">\n<p lang=\"nl\" n=\"p4\" r=\"1.239\">Het is nu vyf weeken dat die\n<br/>man gesturven is.</p>\n</div>\n</div>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[swam001-059.gif]\" height=\"573\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/swam001jori/swam001-059.gif\" width=\"479\"/></div></p>\n<div class=\"comment\">\n<p lang=\"en\" n=\"p6\" r=\"1.712\">This figure comes from the published variant of the preceding letter of <span class=\"rpername\" title=\"Swammerdam, Jan (1637-1680)\">Swammerdam</span> to <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Henry Oldenburg</span>, in the Philosophical Transactions no. 112 (25 March 1675) pp. 273-274, and is therefore not the original figure accompanying this letter.</p>\n</div>\n"
+}

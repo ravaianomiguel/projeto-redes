@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-07-04 (Epstein, Johann - Groot, Hugo de)",
+                "id": "groo001/5260"
+            },
+            {
+                "score": "76%",
+                "title": "1642-12-23 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6012"
+            },
+            {
+                "score": "76%",
+                "title": "1642-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5935"
+            },
+            {
+                "score": "76%",
+                "title": "1642-11-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5958"
+            },
+            {
+                "score": "75%",
+                "title": "1636-12-02 (Groot, Hugo de - Otto)",
+                "id": "groo001/2864"
+            },
+            {
+                "score": "75%",
+                "title": "1635-07-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2205"
+            },
+            {
+                "score": "75%",
+                "title": "1636-08-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2713"
+            },
+            {
+                "score": "75%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "75%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "75%",
+                "title": "1642-02-15 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5608"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "luxenbourg",
+            "sedan",
+            "ennemy",
+            "hier",
+            "receu"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Epstein, Johann (-1644)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Hamburg (de)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5260",
+        "extra": {},
+        "date": "1641-07-04",
+        "language": "French"
+    },
+    "pid": "groo001/5260",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.303\">Monseigneur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.514\">J'ay envoy\u00e9 hier un extraict des nouvelles, que je n'ay pas encor receu. S'il plaist \u00e0 v. Ex., elle corrigera quelque chose de cestuy-cy.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.489\">J'ay receu hier lettres de Mr. <span class=\"rpername\" title=\"Degenfeld, Christoph Martin von (1593-1653)\">Degenfeld</span> dat\u00e9es \u00e0 Remilly proche de Sedan le 1. Juillet, par lesquelles il me mande qu'ils ne s\u00e7avent pas encor, si le <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duc Charles</span> leur est amy ou ennemy; que cependant le bruict court par tout le Luxenbourg, qu'il est derechef ennemy; que les princes de Sedan ont perdu l'occasion de faire leurs affaires, le roy s'approchant avec le secours et le <span class=\"rpername\" title=\"Coligny, Gaspard de (1584-1646)\">mareschal de Chastillon</span> faisant estat d'avoir en bref 20 m. hommes; que <span class=\"rpername\" title=\"Lamboy, Wilhelm von (1600-1656)\">Lamboy</span> mesme sur cette nouvelle s'est retir\u00e9 l'espace de 3 lieues dans le Luxenbourg; que n\u00e9antmoins l'accommodement seroit le meilleur pour la France.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.356\">Je baise les mains de v. Excell. et suys\n<br/>son tr\u00e8s-ob\u00e9issant serviteur\n<br/>J.E.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "systematis",
+            "libello",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-08-01 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1248"
+            },
+            {
+                "score": "86%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1612-06-10 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0240"
+            },
+            {
+                "score": "86%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "86%",
+                "title": "1627-09-08 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/1170"
+            },
+            {
+                "score": "85%",
+                "title": "1660-08-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0770"
+            },
+            {
+                "score": "85%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1612-01-28 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0222"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-08-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Campani, Matteo (1620-)",
+        "pid": "huyg003/1248",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1248",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Domino suo Colendissimo <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Mattheus Campanus</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.208\">Magna tui nominis fama, Vir doctissime, has ut ad te literas scribam in causa est. Illa scilicet admirandi Saturnij Systematis prima tua, et nunquam satis laudata inventio, quae \u00e0 doctissimis plerisque, ingenuisque Viris, ut prim\u00f9m uisa, recepta est, licet \u00e0 non nullis fuerit incogitanter reiecta, monet animum meum ad te his meis literis certiorandum de ejusdem systematis tui ueritate, patefacta ope uitrorum noua quadam arte elaboratorum, prout in adiuncto fratris mei germani libello luculenter perspicies, quem meae in te observatiae et beneuolentiae argumentum tibi esse uelim. Incolumen igitur te seruet, ben\u00e8que fortunet Deus. Romae Kalen. Augusti 1664.</p>\n\n<p lang=\"la\" n=\"p3\" r=\"1.169\">Tibi quoque mecum Admodum Reuerendus Pater Daniel <span class=\"upername\">Bartholus</span> Societatis Iesu Vir quidem omnigenae scientiae, Artiumque peritissimus, de quo mentio fit in libello salutem plurimam dicit.</p>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p4\" r=\"1.346\">Clarissimo Viro et Domino Colendissimo Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio Zulichemio</span> Stampa 25.\n<br/>in Hollandia Hagae Comitis.\n<br/>15 /\n<br/>franco per Mantua</p>\n</div>\n"
+}

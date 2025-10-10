@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-11 (Groot, Hugo de - ?)",
+                "id": "groo001/6030-01"
+            },
+            {
+                "score": "70%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "69%",
+                "title": "1645-03-10 (Reede, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/3907"
+            },
+            {
+                "score": "69%",
+                "title": "1625-05-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0978"
+            },
+            {
+                "score": "68%",
+                "title": "1658-08-17 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0507"
+            },
+            {
+                "score": "68%",
+                "title": "1633-01-05 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1811"
+            },
+            {
+                "score": "68%",
+                "title": "1629-11-09 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1441"
+            },
+            {
+                "score": "68%",
+                "title": "1627-02-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1137"
+            },
+            {
+                "score": "68%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            },
+            {
+                "score": "68%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "luiden",
+            "genoeg",
+            "meen"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6030",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "?",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "groo001/6030-01",
+        "extra": {},
+        "date": "1643-01-11",
+        "language": "Dutch"
+    },
+    "pid": "groo001/6030-01",
+    "text": "\n<div class=\"letter\">\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p1\" r=\"1.138\"><span class=\"i\">In verscheidene zijner brieven, in 't begin van dit jaar aan zijn broeder en zwager geschreven, betuigde hij zijn weerzin om zijn tijdt en moeite verder in dezen lettertwist tegens <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivet</span> te kost te hangen:</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.175\">Ik meen - <span class=\"i\">schreef hij den negenden van Loumaandt</span> - <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivet</span> niet te antwoorden.\nDe stof is genoeg onderzocht voor luiden zonder drift.\nDe injuri\u00ebn zullen mij bij wijze luiden niet schaden, en daarvan zal mij de tijdt genoeg wreken, alzoo ik meen dat in weinig jaren de kerkendienaars Rivets schriften voor den boozen zullen wenschen.</p>\n"
+}

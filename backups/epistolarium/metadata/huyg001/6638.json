@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-01-03 (Huygens, Constantijn - Claude, Jean)",
+                "id": "huyg001/6638"
+            },
+            {
+                "score": "61%",
+                "title": "1649-06-01 (Hamilton, Archibald - Huygens, Constantijn)",
+                "id": "huyg001/4954"
+            },
+            {
+                "score": "57%",
+                "title": "1656-11 (Huygens, Constantijn - Henschen, Godofredus)",
+                "id": "huyg001/5516"
+            },
+            {
+                "score": "56%",
+                "title": "1663-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6069"
+            },
+            {
+                "score": "55%",
+                "title": "1646-06-20 (Ruse, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/4377"
+            },
+            {
+                "score": "54%",
+                "title": "1662-10-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5937"
+            },
+            {
+                "score": "54%",
+                "title": "1665-03-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6421"
+            },
+            {
+                "score": "54%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "54%",
+                "title": "1665-03-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6427"
+            },
+            {
+                "score": "54%",
+                "title": "1679-11-30 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0164"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-01-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Charenton-le-Pont (fr)]",
+        "recipient": "Claude, Jean (1619-1687)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6638",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6638",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.134\">De heer <span class=\"rpername\" title=\"Sauzin, Jean (fl. 1637-1682)\">Sauzin</span> neemt dezen brief mee en zal u bedanken voor uw fraai geschenk.\nIk bewonder zeer uw laatste geschrift.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">3<span class=\"sup\">e</span> Janv.<span class=\"sup\">r</span> 1668.</p>\n</div>\n</div>\n"
+}

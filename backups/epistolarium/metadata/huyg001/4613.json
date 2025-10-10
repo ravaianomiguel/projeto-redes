@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-07-05 (Gobert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/4613"
+            },
+            {
+                "score": "25%",
+                "title": "1622-05-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/0756"
+            },
+            {
+                "score": "25%",
+                "title": "1690-10-09 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2622"
+            },
+            {
+                "score": "25%",
+                "title": "1636-11-26 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2854"
+            },
+            {
+                "score": "25%",
+                "title": "1676 (Huygens, Christiaan - Dierkens, Salomon)",
+                "id": "huyg003/2096"
+            },
+            {
+                "score": "25%",
+                "title": "1625-04-29~ (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0972"
+            },
+            {
+                "score": "25%",
+                "title": "1645-09-19 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4119"
+            },
+            {
+                "score": "24%",
+                "title": "1646-07-15 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4404"
+            },
+            {
+                "score": "24%",
+                "title": "1649-08-07 (Hoeufft, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4966"
+            },
+            {
+                "score": "24%",
+                "title": "1688-04-30 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/2521"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "verso",
+            "blz",
+            "lijn"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Gobert, Thomas (fl. 1646-1657)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4613",
+        "extra": {},
+        "date": "1647-07-05",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4613",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.236\">Er zijn in de proef, die u hierbij wordt overgezonden, een paar moeilijkheden, die gij zelf dient op te lossen, hoewel dat veel tijdverlies geeft.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Paris, ce 5<span class=\"sup\">e</span> Juillet 1647.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.493\">Het zijn twee noten, \u00e9\u00e9ne op de 6<span class=\"sup\">de</span> lijn van blz. 29 verso, en de andere op de 6<span class=\"sup\">de</span> lijn van blz. 31 verso.</p>\n</div>\n"
+}

@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "naturae",
+            "doctis",
+            "linguam",
+            "viris",
+            "principi",
+            "meas",
+            "multis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1695 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0152"
+            },
+            {
+                "score": "86%",
+                "title": "1614-05-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0334"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "86%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "85%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "85%",
+                "title": "1630-06-01 (Groot, Hugo de - Mesmes, Henri de)",
+                "id": "groo001/1509"
+            },
+            {
+                "score": "85%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "85%",
+                "title": "1679-02-28 (Heinsius, Nicolaas - Huygens, Constantijn)",
+                "id": "huyg001/7104"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "11-42"
+        },
+        "date": "1695",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Delft (nl)]",
+        "recipientLoc": "[Firenze (it)]",
+        "recipient": "Magliabechi, Antonio (1633-1714)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0152",
+        "language": "Latin"
+    },
+    "pid": "leeu027/0152",
+    "text": "\n<div class=\"letter\">\n<div class=\"blockquote\">Dedicatio\n<br/>Illustri & Magnifico Viro\n<br/>D<span class=\"sup\">o</span>. <span class=\"rpername\" title=\"Magliabechi, Antonio (1633-1714)\">Antonio Magliabechi</span>,\n<br/>\n<br/>Serenissimi & Potentissimi Principis ac Domini Cosmi III.\n<br/>\n<br/>Magnae Etruriae Ducis Bibliothecae Praefecto,\n<br/>\n<br/>S.P. <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antonius van Leeuwenhoek</span>.</div>\n<p lang=\"la\" n=\"p1\" r=\"1.327\">Quas ad me plus semel dedisti litteras, Vir illustris, eae voluntatis tuae, & benevolentiae erga me singularis tam manifesta sunt indicia, ut aliquoties rubore suffundar; praesertim ubi meminerim, Te unam ex epistolis meis, quae in perscrutandis quibusdam Naturae arcanis versatur, tum multis Viris doctis, Tibi familiaribus, tum (quod omni expectatione majus est) serenissimo & potentissimo Principi ac Domino tuo, ut & eminentissimo Principi Cardinali legendam obtulisse. Igitur cum mihi liceat esse tam beato, ut Tibi visum fuerit</p>\n<div class=\"poem\" lang=\"fr\">\n<span class=\"i\">Meas esse aliquid putare nugas</span>,<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.304\">adeoque illius, quam dixi, epistolae in Italicam linguam conversae exemplum Mutinae editum ad me transmittere, ego, qui</p>\n<div class=\"poem\" lang=\"it\">\n- <span class=\"i\">Haud equidem tali me dignor honore</span>,<br/>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.273\">volui, ut aliquod extaret grati animi mei monumentum. Quoniam vero a multis, & quidem eruditis viris accepi, esse in Italia tua nonnullos, qui linguae, mihi vernaculae prorsus ignari, meas Naturae investigationes alio & doctis magis familiari sermone legere gestiunt, nunc iis in Latinam linguam conversis nomen tuum inscribere audeo.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.288\">Quod si inter meas observationes paucae quaedam inveniantur, quae Tibi, aliisque veri amantibus non displiceant, alterumque quod mitto exemplorum dignum existimes, cui in instructissima serenissimi ac potentissimi Principis Bibliotheca exiguus locus detur,</p>\n<div class=\"poem\" lang=\"?\">\n<span class=\"i\">Sublimi feriam sidera vertice</span>.<br/>\n</div>\n<p lang=\"la\" n=\"p5\" r=\"1.272\">Erit profecto, erit mihi abunde satisfactum, si forte id meis profecerim laboribus, ut aliqui meliora edocti istam de animalium ex putrore ortu nimis pervul-</p>\n<p lang=\"la\" n=\"p6\" r=\"1.509\">gatam praejudicatam opinionem (qua nihil magis insulsum, nihil Naturae minus est consentaneum) tandem deponant, & anilium rerum deliramentis nuncium remittant.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.166\">Vale Vir illustris & magnifice.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,96 @@
+{
+    "keywords": {
+        "words": [
+            "gregory",
+            "circonscrit",
+            "approximation",
+            "inscrit",
+            "polygones",
+            "objection",
+            "impossibilit\u00e8",
+            "wallis",
+            "miene",
+            "convaincu",
+            "costez",
+            "procede",
+            "cercle",
+            "proposition",
+            "geometres",
+            "semblables",
+            "attendray",
+            "exacte",
+            "dire",
+            "trait\u00e8",
+            "methodus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-03 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1722"
+            },
+            {
+                "score": "80%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "79%",
+                "title": "1674-11-07 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/1999"
+            },
+            {
+                "score": "77%",
+                "title": "1691-04-20 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2676"
+            },
+            {
+                "score": "77%",
+                "title": "1691-05-05 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2680"
+            },
+            {
+                "score": "77%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "77%",
+                "title": "1656-07-27 (Huygens, Christiaan - Roberval, Gilles Personne de)",
+                "id": "huyg003/0319"
+            },
+            {
+                "score": "77%",
+                "title": "1692-03-15 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2744"
+            },
+            {
+                "score": "77%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "76%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1722",
+        "language": "French"
+    },
+    "pid": "huyg003/1722",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.464\">Je vois bien Monsieur que je ne pourray pas faire que Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> me responde a ce que j'avance contre sa soutenue de l'impossibilit\u00e8 de la quadrature du cercle, mais j'espere que l'on verra bien par sa derniere replique qu'il ne respond plus rien a propos. Et pour vous en dire franchement ma pensee je crois que plustost que de vouloir avouer son erreur, il a mieux aim\u00e8 de repliquer quelque chose qui ne signifiast rien, et de se sauver pour ainsi dire dans l'obscurit\u00e8. Car ayant tasch\u00e8 a diverses reprises de trouuer le sens de son raisonnement et de ses pretendues demonstrations, je n'ay sceu y reussir quelque peine que j'ay prise. Et cependant il me semble que je devrois estre assez vers\u00e8 pour cela dans cette matiere depuis le temps que dure nostre dispute. J'attendray donc pour veoir s'il se trouue quelqu'un qui soit convaincu par les argumens de Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> et particulierement Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> qui luy a fait une mesme objection que moy, a fin que\nsi cela arrive ils m'aident a penetrer les obstacles que j'y trouue maintenant. Que si personne n'y voit plus clair que moy, il s'en suivra que ce fameux probleme ne laissera pas a l'avenir d'exercer utilement les Geometres comme il a fait jusqu'icy, qui est ce que j'avois souhaitt\u00e8.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.407\">Pour ce qui est de nos methodes de mesurer le cercle par approximation, il ne faut que veoir la 20<span class=\"sup\">me</span> et 21<span class=\"sup\">me</span> Proposition du Trait\u00e8 de Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> de Vera Circuli et Hyperbolae quadratura pour connoistre qu'il a tort et que son approximation que j'ay dit estre moins exacte que la miene est effectivement celle qu'il a propos\u00e9e, c'est a dire qui procede des polygones semblables inscrit et circonscrit, et d'un autre inscrit de deux fois autant de costez. desquels procede aussi la miene.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.417\">Et mesme la raison ne permet pas qu'on prenne au lieu de cette approximation une autre que Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> veut substituer, puis que pour comparer ensemble nos approximations, il faut prendre celles qui provienent des mesmes polygones. Et il n'a pas raison de dire qu'on peut aussi bien et eadem opera emploier le poligone circonscrit de double nombre des costez parce qu'il faut calculer auparavant le cost\u00e8 de ce polygone.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.418\">Ce qu'il adjoute touchant l'approximation dans l'hyperbole, montre qu'il n'entend pas bien clairement cette affaire. Car son approximation en l'hyperbole que j'ay comparee avec la miene et que j'ay dit estre moins exacte, je l'ay form\u00e9e, c'est a dire les premiers termes, suivant sa proposition 23 et 24 du susdit trait\u00e8, c'est a dire des polygones semblables circonscrit et inscrit et d'un autre circonscrit de deux fois autant de costez et non pas des 3 polygones dont les 2 extremes fussent semblables comme il s'est imagin\u00e8, je ne scay par quelle raison.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.591\">Devant que finir je vous diray Monsieur que Monsieur le Chevalier <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">Moray</span> a eu la bont\u00e8 de m'envoier copie de la regle que je luy avois autrefois communiquee pour trouuer la pesanteur de l'atmosphere dans les hauteurs donnees au dessus de la terre, de sorte que Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> ne pourra plus m'accuser comme il a fait, d'avoir allegu\u00e8 faussement dans mes premieres remarques que j'avois envoi\u00e8 cette regle.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.346\">Pour ce qui est de la derniere response de Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> par la quelle il tasche de maintenir l'impossibilit\u00e8 de la quadrature du Cercle contre mes objections, je vous diray Monsieur que bien loin d'en rester satisfait ni convaincu je n'y trouve pas seulement de sens raisonnable. Je veux bien que les geometres en jugent, et que les Logiciens me disent en quelle forme est ce merveilleux syllogisme de Monsieur <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.015\">Omnis Methodus indesinita in methodos seu casus particulares est resolubilis.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.157\">Sed haec methodus indefinita, (nempe quod sector sit terminatio datae seriei convergentis) in nullam particularem resolvi potest.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.179\">Nulla igitur datur hic methodus particularis.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.287\">Pour moy je n'y comprens rien non plus que dans tout le reste de cette demonstration qu'il dit avoir mise en forme syllogistique.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.437\">Et quant a l'autre qui suit, elle devoit estendre sa proposition 11 \u00e0 prouuer que, le quarr\u00e8 inscrit au cercle estant nomm\u00e8 B, et le quarr\u00e8 circonscrit, par consequant, estant 2 B, la termination de sa <span class=\"i\">series convergens</span> qu'il appelle Z, ne peut pas estre 7/3 B. Ceque ne faisant pas, elle ne resout nullement l'objection que j'avois faite. Et je ne pense pas que Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>, qui luy a fait la mesme objection en soit plus satisfait que moy.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.427\">Je dis la mesme chose de celle qui suit apres, et j'attendray si luy ou Monsieur <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span>, qui luy a fait la mesme objection que moy, ou quelqu'autre Geometre y trouve la preuve qu'il falloit pour nous satisfaire.</p>\n</div>\n"
+}

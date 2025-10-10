@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-12 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5878"
+            },
+            {
+                "score": "89%",
+                "title": "1642-08-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5860"
+            },
+            {
+                "score": "89%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "88%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "88%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "88%",
+                "title": "1641-06-15 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5230"
+            },
+            {
+                "score": "88%",
+                "title": "1631-06-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1646"
+            },
+            {
+                "score": "88%",
+                "title": "1641-01-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5030"
+            },
+            {
+                "score": "88%",
+                "title": "1641-02-23 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5072"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "turcica",
+            "votum",
+            "lugduni",
+            "finem",
+            "male"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/5878",
+        "extra": {},
+        "date": "1642-09-12",
+        "language": "Latin"
+    },
+    "pid": "groo001/5878",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.295\">Votum nostrum pro pace ecclesiastica iam sub praelo est. <span class=\"rpername\" title=\"Spanheim, Friedrich (1600-1649)\">Spanhemius</span>, qui hic est Lugduni professor futurus, corrupto literarum collectore duas paginas acceperat. Sed res innotuit et repetitae sunt. Finem intra decem dies speramus. Nostra ad Ius male dixi in octavo edi. Eduntur enim in quarto et pervenimus ad secundum G, nec longe absumus a fine Pandectarum.\nAd Codicem et Novellas pauca sunt. Annotata ad Vetus Testamentum ad tertium H pervenere. Habemus finem Jobi. Sed quiescit ea editio, dum Votum pacis absolvitur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.246\">Beaufortius ex Gallia evasit. <span class=\"rpername\" title=\"Thou, Fran\u00e7ois Auguste de (1607-1642)\">Thuani</span> amici rursum in moerore sunt. Dicuntur eum suo testimonio laesisse frater regis et <span class=\"rpername\" title=\"Tour d'Auvergne, Fr\u00e9d\u00e9ric Maurice de la (1605-1652)\">dux Bulionius</span>. Auditi sunt et <span class=\"rpername\" title=\"Thou, Fran\u00e7ois Auguste de (1607-1642)\">Thuanus</span> et <span class=\"rpername\" title=\"Coiffier de Ruz\u00e9, Henry (1620-1642)\">Cinqmartius</span>. Exspectaturque brevi iudicium triste, nisi clementia regis intervenerit. Cardinalis Lugduni est, sed iturus putatur ad aquas Borbonias valetudinis causa.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.052\">Legi Anglica quae misisti et audio iam imbutam Angliam civili sanguine et parlamentarios velle mittere ad Batavos conquestum, quod inde pecuniae et arma regi suppeditantur. Quae poena in illos statuitur qui legati Portugallici sanctimoniam laesere, gaudebo per te cognoscere. A Rhotomago nihil dum accepi.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.312\">Saluta, quaeso, obsequiosissime matrem, uxorem, liberos, amicos,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.370\">Lutetiae, 21 [<span class=\"i\">sic</span> ] Septembris 1642.</p>\n</div>\n<p lang=\"la\" n=\"p8\" r=\"1.177\">Rex Persidis mortuus filium haeredem reliquit duodecennem. Turcica classis ad ostia Danubii male tractata fuit a tempestatibus. <span class=\"rpername\" title=\"R\u00e1k\u00f3czi, Gy\u00f6rgy I (1593-1648)\">Ragotskii</span> filio successio principatus Transilvanici in aula Turcica firmata est.</p>\n</div>\n"
+}

@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "ergo",
+            "werpen",
+            "instaet",
+            "disavantagie",
+            "ducaet",
+            "alser",
+            "instaen",
+            "avantagie",
+            "werpt",
+            "quaestie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1447"
+            },
+            {
+                "score": "77%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1448"
+            },
+            {
+                "score": "65%",
+                "title": "1665 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1449"
+            },
+            {
+                "score": "62%",
+                "title": "1665-05-05 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1403"
+            },
+            {
+                "score": "61%",
+                "title": "1676 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2095"
+            },
+            {
+                "score": "60%",
+                "title": "1665-07-20 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1431"
+            },
+            {
+                "score": "59%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1422"
+            },
+            {
+                "score": "58%",
+                "title": "1665-06-29 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1423"
+            },
+            {
+                "score": "57%",
+                "title": "1665-04-10 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/1384"
+            },
+            {
+                "score": "55%",
+                "title": "1665-08-21 (Hudde, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1446"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665",
+        "extraFields": [],
+        "appendixOf": "huyg003/1446",
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hudde, Johannes (1628-1704)",
+        "pid": "huyg003/1447",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/1447",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.451\">Solutie van een quaestie Raeckende de Avantagie en Disavantagie van twee speelders.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.247\">A en B speelen sonder datter iet instaet, en bedingen dat die munt werpt een ducaet sal insetten en die kruijs werpt een ducaet sal trecken mits dat A eerst sal moeten werpen. Vrage nae de avantagie van B? Antwoort 1/6 <span class=\"i\">a</span>.</p>\n<div class=\"comment\">\n<h4 lang=\"en\">Traduction</h4>\n<p lang=\"fr\" n=\"p3\" r=\"1.259\">Solution d'une question se rapportant \u00e0 l'Avantage et au D\u00e9savantage de deux joueurs.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.257\">A et B jouent sans que rien n'ait \u00e9t\u00e9 mis, et stipulent que celui qui jette pile mettra un ducat, et que celui qui jette croix tirera un ducat, \u00e0 condition que A jettera le premier. On demande l'avantage de B? R\u00e9ponse 1/6 <span class=\"i\">a</span>.\n</p>\n</div>\n<p lang=\"nl\" n=\"p5\" r=\"1.202\"><table>\n<tr>\n<td/>\n<td colspan=\"2\"><span class=\"i\">a</span> \u221e een Ducaet</td>\n</tr>\n<tr>\n<td>Avantagies en disavantagies van B.</td>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">x</span></td>\n<td>Als A moet werpen sonder datter iet instaet</td>\n<td><span class=\"i\">x</span> \u221e <span class=\"i\">z - x</span>/2 Ergo 3 <span class=\"i\">x</span> \u221e <span class=\"i\">z.</span></td>\n</tr>\n<tr>\n<td/>\n<td>Ergo\n<br/>\nAls B moet werpen sonder datter iet instaet heeft hij - <span class=\"i\">x</span></td>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">z</span></td>\n<td>Alser een Ducaet van A instaet en dat B moet werpen.</td>\n<td><span class=\"i\">z</span> \u221e <span class=\"i\">a - y</span>/2</td>\n</tr>\n<tr>\n<td>- <span class=\"i\">y</span></td>\n<td>De disavantagie vande worp. Alser van A en B <span class=\"i\">een</span> tegen <span class=\"i\">een</span> instaet en dat A moet werpen.</td>\n<br/>\n<td>- <span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q</span>/2 Ergo - 2<span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q.</span> Indien men nu in plaets van <span class=\"i\">z</span> en <span class=\"i\">q</span> stelt haere gevonde waerdijen soo krijght men\n<br/>\n- 2<span class=\"i\">y</span> \u221e <span class=\"i\">a - y</span>/2 - <span class=\"i\">a</span> + - 2<span class=\"i\">y</span> + <span class=\"i\">a</span>/2 gereduceert komt\n<br/>\n- 4 <span class=\"i\">y</span> \u221e - 3 <span class=\"i\">y</span> + 2 <span class=\"i\">a</span> - 2 <span class=\"i\">a</span> geaddeert + 3 <span class=\"i\">y</span>----- - <span class=\"i\">y</span> \u221e 2 <span class=\"i\">a</span> - 2 <span class=\"i\">a.</span> Ergo - <span class=\"i\">y</span> \u221e \u26ac\n<br/>\nmaar <span class=\"i\">z</span> was \u221e <span class=\"i\">a - y</span>/2. Ergo <span class=\"i\">z</span> \u221e 1/2 <span class=\"i\">a.</span> Ergo 3 <span class=\"i\">x</span> \u221e 1/2 <span class=\"i\">a</span> en <span class=\"i\">x</span> \u221e 1/6 <span class=\"i\">a</span>\n<br/>\nquod erat Demonstrandum.</td>\n</tr>\n<tr>\n<td>Nota. Indien men dit corollarium soude willen negeren, soo en is de quaestie niet te vinden, ten ware door een progressie.</td>\n<td>Ergo\n<br/>\nAlser 2 tegen 2 instaen en dat A moet werpen is de disavantagie weder - <span class=\"i\">y.</span></td>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">q</span></td>\n<td>Als er 2 Ducaten van A instaen, en een van B en dat B moet werpen</td>\n<td>\u221e - 2 <span class=\"i\">y</span> + <span class=\"i\">a</span>/2</td>\n</tr>\n</table></p>\n<div class=\"comment\">\n<h4 lang=\"en\">Traduction</h4>\n<p lang=\"fr\" n=\"p6\" r=\"1.327\"><table>\n<tr>\n<td/>\n<td colspan=\"2\"><span class=\"i\">a</span> \u221e un ducat.</td>\n</tr>\n<tr>\n<td>Avantages et d\u00e9savantages de B.</td>\n<td/>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">x</span></td>\n<td>Lorsque A doit jeter sans que rien n'a \u00e9t\u00e9 mis.</td>\n<td><span class=\"i\">x</span> \u221e <span class=\"i\">z - x</span>/2. Ergo 3 <span class=\"i\">x</span> \u221e <span class=\"i\">z.</span></td>\n</tr>\n<tr>\n<td/>\n<td>Ergo\n<br/>\nLorsque B doit jeter, sans que rien n'a \u00e9t\u00e9 mis, il a - <span class=\"i\">x.</span></td>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">z</span></td>\n<td>Lorsqu'il a \u00e9t\u00e9 mis un ducat par A, et que B doit jeter.</td>\n<td><span class=\"i\">z</span> \u221e <span class=\"i\">a - y</span>/2</td>\n</tr>\n<tr>\n<td>- <span class=\"i\">y</span></td>\n<td>Le d\u00e9savantage du coup, lorsque par A et par B il a \u00e9t\u00e9 mis <span class=\"i\">un</span> contre <span class=\"i\">un</span>, et que A doit jeter.</td>\n<td>- <span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q</span>/2. Ergo - 2<span class=\"i\">y</span> \u221e <span class=\"i\">z - a</span> + <span class=\"i\">q.</span>\n<br/>\nLorsque maintenant on met au lieu de <span class=\"i\">z</span> et de <span class=\"i\">q</span> les valeurs qu'on a trouv\u00e9es, on obtient\n<br/>\n- 2<span class=\"i\">y</span> \u221e <span class=\"i\">a - y</span>/2 - <span class=\"i\">a</span> + -2<span class=\"i\">y</span> + <span class=\"i\">a</span>/2 et il vient apr\u00e8s r\u00e9duction\n<br/>\n- 4 <span class=\"i\">y</span> \u221e - 3 <span class=\"i\">y</span> + 2 <span class=\"i\">a</span> - 2 <span class=\"i\">a</span> ou en ajoutant 3 <span class=\"i\">y</span> des deux c\u00f4t\u00e9s\n<br/>\n- <span class=\"i\">y</span> \u221e 2 <span class=\"i\">a</span> - 2 <span class=\"i\">a.</span> Ergo - <span class=\"i\">y</span> \u221e 0\n<br/>\nMais <span class=\"i\">z</span> \u00e9tait \u221e <span class=\"i\">a - y</span>/2. Ergo <span class=\"i\">z</span> \u221e 1/2 <span class=\"i\">a.</span> Ergo 3 <span class=\"i\">x</span> \u221e 1/2 <span class=\"i\">a</span> et <span class=\"i\">x</span> \u221e 1/6 <span class=\"i\">a.</span>\n<br/>\nQuod erat Demonstrandum.</td>\n</tr>\n<tr>\n<td>Nota.\n<br/>\nSi l'on voudrait nier ce corollaire la question est introuvable, sinon par une progression.</td>\n<td>Ergo\n<br/>\nLorsque il a \u00e9t\u00e9 mis 2 contre 2 et que A doit jouer, le d\u00e9savantage est de nouveau - <span class=\"i\">y.</span></td>\n<td/>\n</tr>\n<tr>\n<td><span class=\"i\">q</span></td>\n<td>Lorsque 2 ducats ont \u00e9t\u00e9 mis par A et un par B, et que B doit jeter.</td>\n<td><span class=\"i\">q</span> \u221e - 2 <span class=\"i\">y</span> + <span class=\"i\">a</span>/2</td>\n</tr>\n</table></p>\n</div>\n</div>\n"
+}

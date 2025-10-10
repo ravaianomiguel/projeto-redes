@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-07 (Maubus, Anna van - Huygens, Constantijn)",
+                "id": "huyg001/4028"
+            },
+            {
+                "score": "65%",
+                "title": "1686-02-07 (Huygens, Constantijn - Blisson)",
+                "id": "huyg001/7237"
+            },
+            {
+                "score": "64%",
+                "title": "1678-06-13 (Huygens, Constantijn - Nassau, Willem Adriaan van)",
+                "id": "huyg001/7084"
+            },
+            {
+                "score": "62%",
+                "title": "1694-03-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0134"
+            },
+            {
+                "score": "61%",
+                "title": "1643-02-21 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/3225"
+            },
+            {
+                "score": "59%",
+                "title": "1641-03-21 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/2675"
+            },
+            {
+                "score": "58%",
+                "title": "1643-07-24 (Baerle, Jacomina van - Huygens, Constantijn)",
+                "id": "huyg001/3331"
+            },
+            {
+                "score": "58%",
+                "title": "1700-01-14 (Leeuwenhoek, Antoni van - Bogaert van Belois, Nicolaas)",
+                "id": "leeu027/0208"
+            },
+            {
+                "score": "57%",
+                "title": "1701-06-21 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0227"
+            },
+            {
+                "score": "57%",
+                "title": "1644-07-09 (Palts-Landsberg, Frederik Lodewijk van - Huygens, Constantijn)",
+                "id": "huyg001/3592"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Maubus, Anna van (fl. 1638-1686)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "[Oosteeklo (be)]",
+        "pid": "huyg001/4028",
+        "extra": {},
+        "date": "1645-07",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4028",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.305\">Wilt gij de hierbij gaande declaratie aan Z.H. ter hand stellen?</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.172\">Wt Breda, den ... Juli 1645.</p>\n</div>\n</div>\n"
+}

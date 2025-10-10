@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "voiles",
+            "situation",
+            "vent",
+            "avantageuse",
+            "vergues",
+            "huniers",
+            "derobent",
+            "vcs",
+            "perroquets",
+            "mats",
+            "vaisseau",
+            "vergue",
+            "pres",
+            "voile",
+            "tach\u00e9",
+            "renaud",
+            "\u00e9tablir",
+            "calculer",
+            "regle",
+            "arriere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-09-29 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXXII"
+            },
+            {
+                "score": "72%",
+                "title": "1693-09 (Huygens, Christiaan - Clerc, Jean le)",
+                "id": "huyg003/2826"
+            },
+            {
+                "score": "71%",
+                "title": "1694-06 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2869"
+            },
+            {
+                "score": "70%",
+                "title": "1687-05-01 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2455"
+            },
+            {
+                "score": "70%",
+                "title": "1694-11 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2882"
+            },
+            {
+                "score": "69%",
+                "title": "1693-11-25 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2838"
+            },
+            {
+                "score": "69%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "69%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "69%",
+                "title": "1694-01 (Renau, Bernard - Huygens, Christiaan)",
+                "id": "huyg003/2848"
+            },
+            {
+                "score": "69%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-09-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Woburn Abbey (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fatio de Duillier, Nicolas (1664-1753)",
+        "pid": "huyg003/LXXXII",
+        "language": "French"
+    },
+    "pid": "huyg003/LXXXII",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span></p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.496\">M<span class=\"sup\">r</span>. Il y a longtemps que je devrois vous avoir \u00e9crit que j'ai receu le paquet que vous m'avez fait l'honneur de m'envoier par M<span class=\"sup\">r</span>. <span class=\"upername\">de Zulichem</span>.\nJ'y ai veu avec quelque indignation que M<span class=\"sup\">r</span> <span class=\"upername\">Renaud</span> ne se rendoit qu'\u00e0 demi \u00e0 vos raisonnemens et qu'il se croioit assez fort pour se mesurer seul avec vous et avec tout ce qu'il y a de Mathematiciens au monde. J'aurois \u00e9t\u00e9 tent\u00e9 de joindre mes raisons aux votres et d'imprimer une double demonstration que j'ai de la proposition qu'on nous conteste si je n'avois pas fait reflexion qu'il vous seroit ais\u00e9 de reduire un si petit ennemi. M<span class=\"sup\">r</span> <span class=\"upername\">Gregorie</span> m'a dit que M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> avoit trouv\u00e9 le moien de reduire \u00e0 un calcul presque entierement exact toutes les inegalitez de la <span class=\"figure\"><img alt=\"[huyg003oeuv22fi29.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22fi29.gif\"/></span>, de maniere qu'on peut calculer les mouvements pour un temps demand\u00e9 \u00e0 2 ou 3 minutes pres de la verit\u00e9 au lieu qu'on avoit assez de peine de calculer le lieu de la lune \u00e0 15 pres. Je ne puis M<span class=\"sup\">r</span> vous marquer rien de plus precis n'aiant pas eu des nouvelles de M<span class=\"sup\">r</span> N. depuis plus de 7 mois.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.542\">J'oubliois de dire \u00e0 propos de M<span class=\"sup\">r</span>. <span class=\"upername\">Renaud</span> que notre regle pour la situation la plus avantageuse des voiles d'un vaisseau n'est exacte qu'en cas que le vaisseau ne porte qu'une seule voile ou du moins en cas que les voiles ne se derobent pas le vent\nles unes aux autres. Car suppos\u00e9 un vaisseau AB, qui ait 2 mats <span class=\"figure\"><img alt=\"[huyg003oeuv22fi30.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22fi30.gif\"/></span> \u00e0 l'horizon C, D et demivergues horizontales CF, DE attach\u00e9es aux m\u00e2ts par leurs extremitez \u00e0 la facon des vergues des yachts d'Angleterre. Et que de ces vergues pendent deux voiles quarr\u00e9es, la situation la plus avantageuse de la vergue de l'arriere CF sera celle que notre regle donne. Mais par les mats C et D tirez les lignes que suit le vent savoir VCS, VDS et supposez que la vergue DE soit assez longue pour atteindre ou pour passer la ligne VCS quand on fait l'angle CDE = \u00e0 la moiti\u00e9 de CDS je dis que\n<div class=\"figure\"><img alt=\"[huyg003oeuv22ill51.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22ill51.gif\"/></div>\ncette situation de la voile DE est la plus avantageuse, ce qui vous paroitra aisement par le calcul. En outre que cette situation de la voile fait plus avancer que ne feroit celle qu'on tire de notre regle elle a encore cel\u00e0 d'avantageux qu'elle fait moins pancher le vaisseau. Dans les vaisseaux de guerre cette remarque peut \u00e9tre de quelque usage, principalement pour les voiles basses et pour les huniers, et quand le vent vient presque de l'arriere [ou quand on fait route au plus pres du vent. Je ne croi pas neanmoins que le vent vienne jamais assez de l'avant pour que les perroquets et les grands huniers derobent sensiblement celui qui devroit tomber sur les perroquets d'avant].</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.508\">M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> a tach\u00e9 d'\u00e9tablir une correspondance de lettres avec moi. Quelque satisfaction que j'eusse pu trouver en ce commerce je ne l'ai pas accept\u00e9 avec l'empressement que je devois ne me sentant pas \u00e0 beaucoup pres autant de diligence pour ecrire des lettres que j'en connois \u00e0 cet Illustre. Je suis avec beaucoup de respect</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.056\">A.W.A. en B. ce 29<span class=\"sup\">e</span>7<span class=\"sup\">bre</span> 1694 S.V.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.439\">N.B. Il faloit avoir effac\u00e9 ce qui est ici entre des crochets [ ].</p>\n\n<p lang=\"?\" n=\"p7\" r=\"1.022\">N.F. de Woburn Abbey \u00e0 M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> \u00e0 la Haye 297<span class=\"sup\">bre</span> 1694 S.V.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.175\">Sur le different de Mons<span class=\"sup\">r</span><span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span> avec M<span class=\"sup\">r</span>. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.338\">Ce que M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregory</span> dit touchant l'exactitude de la Theorie de la Lune de M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.395\">La meilleure situation des voiles a deux cas differens qu'il faut bien distinguer, & que j'explique.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.381\">Que M<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> a tach\u00e9 d'\u00e9tablir une Correspondance de Lettres avec moi. Je ne l'ai pas accept\u00e9e comme je devois, & pourquoi.</p>\n</div>\n"
+}

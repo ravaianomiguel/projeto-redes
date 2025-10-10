@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-08-30 (Huygens, Constantijn - Morgan, Anna)",
+                "id": "huyg001/4438"
+            },
+            {
+                "score": "83%",
+                "title": "1627-03? (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/0345"
+            },
+            {
+                "score": "76%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, Pierre Fran\u00e7ois de)",
+                "id": "huyg001/6502"
+            },
+            {
+                "score": "68%",
+                "title": "1634-02-27 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/0875"
+            },
+            {
+                "score": "66%",
+                "title": "1660-04-30 (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5645"
+            },
+            {
+                "score": "57%",
+                "title": "1660-02-09 (Baerle, David van - Huygens, Constantijn)",
+                "id": "huyg001/5633"
+            },
+            {
+                "score": "57%",
+                "title": "1631-03-17 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/0589"
+            },
+            {
+                "score": "54%",
+                "title": "1674-04-05 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6934"
+            },
+            {
+                "score": "51%",
+                "title": "1661-04-07 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/5699"
+            },
+            {
+                "score": "49%",
+                "title": "1642-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5657"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Morgan, Anna (fl. 1643-1684)",
+        "senderLoc": "Sint-Gillis-Waas (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4438",
+        "extra": {},
+        "date": "1646-08-30",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4438",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.392\">Ik wensch u alle geluk bij uw tweede huwelijk.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">S.<span class=\"sup\">t</span> Gille, 30 Aoust 1646.</p>\n</div>\n</div>\n"
+}

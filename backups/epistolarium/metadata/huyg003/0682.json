@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0682"
+            },
+            {
+                "score": "78%",
+                "title": "1656 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0259"
+            },
+            {
+                "score": "76%",
+                "title": "1659-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0685"
+            },
+            {
+                "score": "72%",
+                "title": "1631-12-28 (Schickard, Wilhelm - Groot, Hugo de)",
+                "id": "groo001/1720"
+            },
+            {
+                "score": "70%",
+                "title": "1641-10~ (Wendelinus, Godfried - Huygens, Constantijn)",
+                "id": "huyg001/2900"
+            },
+            {
+                "score": "68%",
+                "title": "1654-11-26 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0205"
+            },
+            {
+                "score": "68%",
+                "title": "1654-09-16 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/0199"
+            },
+            {
+                "score": "67%",
+                "title": "1673-03-25 (Huygens, Christiaan - Louis XIV, king of France)",
+                "id": "huyg003/1927"
+            },
+            {
+                "score": "67%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "66%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "horarum",
+            "initium",
+            "tabulae",
+            "graduum",
+            "obseruauit",
+            "philolaicae",
+            "altitudines",
+            "exhibent",
+            "digiti",
+            "nubibus",
+            "alto",
+            "centri",
+            "luna",
+            "medium",
+            "initio",
+            "tempus",
+            "tota",
+            "finem"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0681",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0682",
+        "extra": {},
+        "date": "1659",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0682",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Octobris 29.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.391\"><table>\n<tr>\n<th>Altitudines marginis infer. \u263e</th>\n<th>Altitudines Centri correctae</th>\n<th>Tempus</th>\n<th/>\n</tr>\n<tr>\n<td>gr. \u2032.</td>\n<td>gr. \u2032. \u2033.</td>\n<td>H. \u2032. \u2033.</td>\n<td/>\n</tr>\n<tr>\n<td>47. 32.</td>\n<td>48. 26. 42.</td>\n<td>13. 48. 12.</td>\n<td>Initium penumbrae</td>\n</tr>\n<tr>\n<td>46. 24.</td>\n<td>47. 19. 29.</td>\n<td>13. 57. 40.</td>\n<td>jnitium verum.</td>\n</tr>\n<tr>\n<td>46. 12.</td>\n<td>47. 7. 38.</td>\n<td>13. 59. 32.</td>\n<td>Initium transierat</td>\n</tr>\n<tr>\n<td>43. 32.</td>\n<td>44. 29. 32.</td>\n<td>14. 23. 0.</td>\n<td>Digiti III \u00bd</td>\n</tr>\n<tr>\n<td>41. 28.</td>\n<td>42. 10. 53.</td>\n<td>14. 43 0.</td>\n<td>Digiti V</td>\n</tr>\n</table></p>\n<p lang=\"la\" n=\"p3\" r=\"1.191\">coelum non omnino clarum fuit, nam ante medium defectus sub nubibus Luna tota latuit. Initio nullae stellae comparebant, sed Luna clare satis sub tenuibus nubibus cernebatur. a Digitis V. decrescentibus fixae videbantur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.013\"><table>\n<tr>\n<td>Alto Procyone ad ortum 44. 0.</td>\n<td>15. 45.</td>\n<td>Digiti V</td>\n</tr>\n<tr>\n<td>Alto corde \u264c ad ortum 34. 21.</td>\n<td>16. 3.</td>\n<td>Digiti III & vltra</td>\n</tr>\n<tr>\n<td>36. 15.</td>\n<td>16. 16.</td>\n<td>Digiti III fere</td>\n</tr>\n<tr>\n<td>37. 38.</td>\n<td>16. 26.</td>\n<td>Digiti I & amplius.</td>\n</tr>\n<tr>\n<td>39. 7.</td>\n<td>16. 37.</td>\n<td>Finis verus</td>\n</tr>\n<tr>\n<td>40. 7.</td>\n<td>16. 43.</td>\n<td>Finis penumbrae</td>\n</tr>\n</table></p>\n<p lang=\"la\" n=\"p5\" r=\"1.210\">Tota duratio ex obseruatione colligitur Horarum 2.\u203239.\u203320. et medium seu maxima obscuratio Horarum 15.\u203217.\u203320. Attigit digitos VII. At vero Tabulae Philolaicae exhibent vt sequitur.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.337\"><table>\n<tr>\n<th colspan=\"3\">Tabulae Philolaicae.</th>\n<th/>\n</tr>\n<tr>\n<td/>\n<td>H. \u2032. \u2033.</td>\n<td>Latitudo \u263e</td>\n<td/>\n</tr>\n<tr>\n<td>Initium</td>\n<td>13. 55. 53.</td>\n<td>Initio 43.\u203334.</td>\n<td/>\n</tr>\n<tr>\n<td>Veram \u260d</td>\n<td>15. 16. 51.</td>\n<td>Fine 35. 23.</td>\n<td/>\n</tr>\n<tr>\n<td>Maximam obscurationem</td>\n<td>15. 23. 51.</td>\n<td/>\n<td/>\n</tr>\n<tr>\n<td>Finem</td>\n<td>16. 51. 50.</td>\n<td/>\n<td/>\n</tr>\n</table></p>\n<p lang=\"la\" n=\"p7\" r=\"1.414\">Totam durationem 2. 55. 57.</p>\n\n<p lang=\"la\" n=\"p8\" r=\"1.276\">Differt a Coelo tempus durationis \u203216.\u203337. quibus excedit calculus Tabularum. Punctum maximae obscurationis tardius exhibent Tabulae \u20326.\u203331.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.452\"><span class=\"upername\">Agarratus</span> obseruauit Parisiis Finem</p>\n<p lang=\"la\" n=\"p10\" r=\"1.224\">alto Corde \u264c. graduum 39.\u203220. Id est Horarum 16.\u203238.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.287\"><span class=\"upername\">Antonius Marchais</span> Vir Clarissimus Serenissimi Ducis Aurelianensis Astronomus obseruauit Blaesis initium</p>\n<p lang=\"la\" n=\"p12\" r=\"1.122\">alto margine \u263e superiori graduum 48.\u203215 id est altitudine centri correcta graduum 48.\u203238. 9. Id est Horarum 13.\u203251.\u203324.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.425\">Quod tempus congruit nam Blaesarium castrum, \u20326 circiter occidentalior est Lutetia.</p>\n</div>\n"
+}

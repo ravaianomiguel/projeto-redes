@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1639-06-12 (Semet - Huygens, Constantijn)",
+                "id": "huyg001/2125"
+            },
+            {
+                "score": "62%",
+                "title": "1629-04-08 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1384"
+            },
+            {
+                "score": "62%",
+                "title": "1650-06-16 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/5046"
+            },
+            {
+                "score": "62%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "61%",
+                "title": "1675-07-25 (Huybert, Justus de - Huygens, Constantijn)",
+                "id": "huyg001/6978"
+            },
+            {
+                "score": "61%",
+                "title": "1648-01-20 (Spronssen, Johan - Huygens, Constantijn)",
+                "id": "huyg001/4740"
+            },
+            {
+                "score": "61%",
+                "title": "1635-11-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2347"
+            },
+            {
+                "score": "61%",
+                "title": "1635-05-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2078"
+            },
+            {
+                "score": "61%",
+                "title": "1627-07-25 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1162"
+            },
+            {
+                "score": "61%",
+                "title": "1629-05-27 (Reigersberch, Nicolaas van - Reigersberch, Maria van)",
+                "id": "groo001/1403-01"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "morgen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Semet (fl. 1639)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Oss (nl)",
+        "recipientLoc": "[Heerewaarden, Fort Voorne (nl)]",
+        "pid": "huyg001/2125",
+        "extra": {},
+        "date": "1639-06-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2125",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.311\">Na de ontvangst van uw brief heb ik dadelijk in den Bosch geinformeerd en gehoord, dat zij, die mij morgen te Uden moeten vinden, eerst morgen zullen optrekken. Het is te hopen, dat zij op tijd zijn.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Osse, se 12 de Juin 1639.</p>\n</div>\n</div>\n"
+}

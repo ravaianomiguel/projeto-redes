@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "diff",
+            "getallen",
+            "thirnhaus",
+            "merkelijk",
+            "eygenschap",
+            "wezen",
+            "regel",
+            "waarin"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-04-17 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2674"
+            },
+            {
+                "score": "65%",
+                "title": "1615-09-12 (Matelief de Jonge, Cornelis - Groot, Hugo de)",
+                "id": "groo001/0420"
+            },
+            {
+                "score": "64%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "63%",
+                "title": "1691-01-01 (Graaf, Abraham de - Huygens, Christiaan)",
+                "id": "huyg003/2656"
+            },
+            {
+                "score": "63%",
+                "title": "1641-05-31 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2723"
+            },
+            {
+                "score": "63%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "62%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "62%",
+                "title": "1690-02-11 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/2562"
+            },
+            {
+                "score": "62%",
+                "title": "1662-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5796"
+            },
+            {
+                "score": "62%",
+                "title": "1625-04-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0963"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-04-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Graaf, Abraham de (1635-1717)",
+        "pid": "huyg003/2674",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2674",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mijn Heer</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">17 April 1691.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.232\">Sende VE hier nevens het kasie, het Loot, 2 pennen en de strik, zoude het eerder gesonden hebben, maar ben seer belemmert geweest met de Exames der Stierlieden, het welk ook oorsaak is geweest dat ik VE Tractatiens, mij laast gesonden, maar even heb ingesien: ik bedank daarvoor VE hartelijk: bij occasie sal ik hen, en voornamelijk het laatste, wat naukeuriger nazien: maar het is beschreven in een taal waarvan ik gansch onkundig ben; en t'en ware het de Mathesis raakte, ik zoud er geheel niets uit konnen verstaan.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.420\">Ik hebbe niet de minste tijding van mijn zoon, noch en verwacht ze ook niet als met de Retourvloot.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.345\">Ik zie dat VE memory niet onfeylbaar is, of ik moeste VE qualijk onderricht hebben, dat ik niet kan geloven. 't is niet deze eygenschap waarin Thirnhaus geabuseert is, die VE mij voordraagt, welke ik mede goet bevonden hebbe, maar de eerste, waarin hij wil dat altijt HD \u221e DK zal wezen.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.491\">Mijne calculatie heeft mij gegeven de volgende getallen</p>\n<p n=\"p7\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill28.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill28.gif\"/></div></p>\n<p lang=\"nl\" n=\"p8\" r=\"1.073\"><table>\n<tr>\n<td>als EC is 90.0 \u226b DK 50000 en DH 50000, diff: 0</td></tr>\n<tr>\n<td>85.0 \u226b DK 49432 en DH 48000, diff: 1432</td></tr>\n<tr>\n<td>80.0 \u226b DK 47789 en DH 44990, diff: 2799</td></tr>\n<tr>\n<td>70.0 \u226b DK 41943 en DH 38379, diff: 3564</td></tr>\n<tr>\n<td>60.0 \u226b DK 34263 en DH 31880, diff: 2383</td></tr>\n<tr>\n<td>50.0 \u226b DK 26456 en DH 25789, diff: 667</td></tr>\n<tr>\n<td>45.0 \u226b DK 22830 en DH 22904, diff: 74</td></tr>\n<tr>\n<td>40.0 \u226b DK 19466 en DH 20115, diff: 649</td></tr>\n<tr>\n<td>30.0 \u226b DK 13534 en DH 14788, diff: 1254</td></tr>\n<tr>\n<td>20.0 \u226b DK 8509 en DH 7918, diff: 1209</td></tr>\n<tr>\n<td>10.0 \u226b DK 4098 en DH 4820, diff: 722</td></tr>\n<tr>\n<td>5.0 \u226b DK 2030 en DH 2405, diff: 375</td></tr>\n<tr>\n<td>0.0 \u226b DK 0 en DH 0, diff: 0</td></tr>\n</table></p>\n<p lang=\"nl\" n=\"p9\" r=\"1.311\">Waar uyt blijkt het merkelijk verschil met het geene Thirnhaus daarvan affirmeert. daar zoude wel eenige misrekening in konnen wezen, alzoo ik het zelfde alleen, en dat maar eens, uytgerekent hebbe: doch het kan niet merkelijk wezen. Ik hebbe ook vaak instuytstraalen getrokken, in een groote en net verdeelde Cirkel, die ik gedrukt hadde, en daarin quam het oogschijnlijk overeen met de voornoemde getallen.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.294\">En zoo ik 't wel onthouden hebbe; de autheur gaat deze eygenschap ook voorbij in de Acta van Lypzig, alwaar hij nochtans de andere aantekent en bewijst.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.312\">Ik hadde het abuys aan Monsr. <span class=\"rpername\" title=\"Makreel, Dirck (fl. 1687)\">Macreel</span> gecommuniceert, welke zeyde met hem te corresponderen, en ik vertrouwe dat die hem daarvan kennisse zal gegeven hebben.</p>\n<p lang=\"nl\" n=\"p12\" r=\"1.223\">Ik hebbe voor omtrent 2 jaren eens nagespeurt zijn Regel op de Quadrature der kromlinische figuren: doch kon der niet door komen, omdat ik niet kon vinden de getallen die hij voegt bij <span class=\"i\">i</span>, <span class=\"i\">k</span>, en <span class=\"i\">l</span>.</p>\n<p lang=\"it\" n=\"p13\" r=\"1.441\"><table>\n<tr>\n<td>hij stelt <span class=\"i\">i</span> \u221e <span class=\"i\">ca</span>+2<span class=\"i\">dx</span></td></tr>\n<tr>\n<td><span class=\"i\">k</span> \u221e 2<span class=\"i\">eaa</span>+3<span class=\"i\">fax</span>+4<span class=\"i\">gxx</span></td></tr>\n<tr>\n<td><span class=\"i\">l</span> \u221e 3<span class=\"i\">ha</span><span class=\"sup\">3</span>+4<span class=\"i\">iaax</span>+5<span class=\"i\">kaxx</span>+6<span class=\"i\">lx</span><span class=\"sup\">3</span></td></tr>\n</table></p>\n<p lang=\"nl\" n=\"p14\" r=\"1.245\">naar mijn gissing moesten der andere getallen bijstaan kleender als deze doch omdat de geheele zaak mij duyster bleef, zoo geloof ik dat ik hem niet wel zal gevat hebben: hierom, zoo VE mij dies aangaande eenige onderrichting kon geven, het zoude mij aangenaam zijn.</p>\n<p lang=\"nl\" n=\"p15\" r=\"1.227\">Zijn Regel op de Tangenten heb ik gevonden en zijn methode op de wegneming der tussentermen scheen mij toe dat ik zoude hebben konnen magtig werden; doch ben niet tot de uytrekening gekomen.</p>\n<p lang=\"nl\" n=\"p16\" r=\"1.316\">Ik hebbe de Hr. <span class=\"rpername\" title=\"Blocquery, Salomon van de (1641-1701)\">Bloquery</span> laten lezen hetgeene UE wegens de horologymaker schrijft: zijn E. geliefde te antwoorden dat aan de Hr. <span class=\"upername\">van Dam</span>, in den haag zijnde, zoude geschreven werden om de Rekening te betalen.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p17\" r=\"1.321\">Afkortende, verblijve, naar cordiale groeten,\n<br/>Mijn Heer\n<br/>Sijn ootmoed.<span class=\"sup\">en</span> Dienaar <span class=\"rpername\" title=\"Graaf, Abraham de (1635-1717)\">Abraham de Graaff</span>.</p>\n<p lang=\"?\" n=\"p18\" r=\"1.000\">Amsterdam den 17 April 1691.</p>\n</div>\n</div>\n"
+}

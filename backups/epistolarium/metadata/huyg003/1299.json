@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664 (Cassagnes, Jacques - Huygens, Christiaan)",
+                "id": "huyg003/1299"
+            },
+            {
+                "score": "56%",
+                "title": "1693-02-26 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2792"
+            },
+            {
+                "score": "55%",
+                "title": "1673-02-26 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1924a"
+            },
+            {
+                "score": "55%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "54%",
+                "title": "1669-02-06 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1700"
+            },
+            {
+                "score": "54%",
+                "title": "1673-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1923"
+            },
+            {
+                "score": "54%",
+                "title": "1630-12-02 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1035"
+            },
+            {
+                "score": "53%",
+                "title": "1682-07-11 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2269"
+            },
+            {
+                "score": "53%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "53%",
+                "title": "1648-02-07 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/8622"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Cassagnes, Jacques (1636-1679)",
+        "pid": "huyg003/1299",
+        "language": "French"
+    },
+    "pid": "huyg003/1299",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.645\">Ie Vous attens \u00e0 la Bibliotheque royale et comme peutestre n'y viendriez vous pas si je ne vous donnois cet auis I'ay cru vous le deuoir ecrire estant</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.450\">Monsieur\n<br/>Vostre tres humble & tres obeissant seruiteur <span class=\"rpername\" title=\"Cassagnes, Jacques (1636-1679)\">Cassagnes</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.652\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulcon</span>.</p>\n</div>\n"
+}

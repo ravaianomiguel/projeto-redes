@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "teste",
+            "courant",
+            "riviere",
+            "cours",
+            "autheur",
+            "eau",
+            "maniere",
+            "long"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-12-03 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1566"
+            },
+            {
+                "score": "81%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "81%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "81%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "81%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "81%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "81%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "79%",
+                "title": "1673-02-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1922"
+            },
+            {
+                "score": "79%",
+                "title": "1692-01-26 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2731"
+            },
+            {
+                "score": "79%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-12-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1566",
+        "language": "French"
+    },
+    "pid": "huyg003/1566",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Louis Huygens</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.406\">Vous ne me feriez pas des reproches de ce que j'escris si peu souuent, si vous scaviez combien le temps passe viste en cette vie Parisienne, surtout a des gens qui ont un peu d'occupation et un peu de paresse comme moy, qui d'ailleurs apres ma maladie n'ay cherch\u00e8 qu'a me bien remettre en travaillant le moins qu'il m'a est\u00e8 possible. Je vous croyois encore tous deux a Zuylichem occupes a la reparation des digues et de la Teste.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.416\">Il faut qu'a propos de cela, je vous propose une nouvelle maniere de bastir ces Testes, que j'ay trouv\u00e9e dans un autheur Italien nouvellement imprim\u00e8, et qui\ndans la Theorie ne semble pas mauvaise. Soit <span class=\"math\">ABCD</span> la Riviere et le courant de <span class=\"math\">D</span>\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill21.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill21.gif\"/></div>\nvers <span class=\"math\">C</span>. Vous scavez que voulant faire une Teste en <span class=\"math\">B</span>, on la fait toujours en biaisant suivant le cours de l'eau comme <span class=\"math\">BE</span>. Mais mon autheur soustient, qu'il faut la placer tout au contraire comme en <span class=\"math\">BF</span>, par ce que l'eau courant avec vehemence le long de <span class=\"math\">BE</span> dans l'ancienne maniere. mange necessairement et emporte le fonds <span class=\"upername\">de la Riviere</span> le long de <span class=\"math\">BE</span>, et aussi la terre dont la teste est en partie compof\u00e9e. Au lieu qu'estant estendue en <span class=\"math\">BF</span>, l'eau n'y aura presque point de mouvement par ce que son cours est tout a fait rompu. Il me semble qu'il ne raisonne pas mal, et il vaudroit peut estre la peine de l'essayer, ce qui jamais n'a est\u00e8 fait chez nous comme je croy.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.023\">Mandez moy quel en est vostre sentiment.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.000\">A Paris ce 3<span class=\"sup\">e</span> Decembre 1666.</p>\n</div>\n</div>\n"
+}

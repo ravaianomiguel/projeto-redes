@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "crommon",
+            "cousin",
+            "creu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-11-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1072"
+            },
+            {
+                "score": "81%",
+                "title": "1662-11-09 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1073"
+            },
+            {
+                "score": "79%",
+                "title": "1667-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1592"
+            },
+            {
+                "score": "79%",
+                "title": "1650-01-24 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/XXX"
+            },
+            {
+                "score": "79%",
+                "title": "1688-01-25 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2511"
+            },
+            {
+                "score": "79%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "79%",
+                "title": "1655-10-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0238"
+            },
+            {
+                "score": "78%",
+                "title": "1668-08-10 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1657"
+            },
+            {
+                "score": "78%",
+                "title": "1675-09 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2054"
+            },
+            {
+                "score": "78%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-11-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Zuilichem (nl)",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1072",
+        "language": "French"
+    },
+    "pid": "huyg003/1072",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Zulichem ce 9 Novembre 1662.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.421\">Vostre premier et second pacquet m'ont est\u00e8 delivrez quoy qu'assez tard. dans le premier il n'y avoit pour tout qu'une lettre du Sieur <span class=\"rpername\" title=\"Petit, Pierre (1598-1677)\">du Portail</span>, et partant rien a quoy je deusse me haster de faire response.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.457\">J'eusse pourtant escrit plustost pour vous informer de ce qui se passe icy, si je n'eusse creu tous les jours de m'en retourner moy mesme. Mais maintenant a cause de l'Exploit contre Herwyne qui n'a pas encore voulu reussir, comme vous verrez par ce que j'en escris a mon Pere je suis contraint de m'arrester icy plus longtemps que je n'avois creu. Par la mesme lettre vous connoistrez aussi l'estat du\nreste de nos affaires. J'ay est\u00e8 a Bolduc comme je vous manday que j'en avois le dessein et j'ay pass\u00e8 assez bien 3 ou 4 jours a Hanewyck, ou Monsieur <span class=\"rpername\" title=\"Crommon, Gerard van (-1677)\">Crommon</span> avec sa femme, mais non pas Mademoiselle <span class=\"upername\">de Geer</span> estoient arrivez peu auparavant. Vous scavez comme l'on s'y divertit quand ce cher Cousin y est, c'est pourquoy je ne vous en diray rien. Les fontanes alloient fort bien avec les petis seaux attachez a une chaine et il faut avouer que c'est un grand ornement en une maison de campagne.\nLa Cousine <span class=\"upername\">Marie</span> ne se portoit pas trop bien, ainsi qu'elle fait la plus part du temps et avoit beaucoup a souffrir du Cousin <span class=\"upername\">Crommon</span> a qui tout est permis.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.514\">Il faut croire que Monsieur <span class=\"rpername\" title=\"Leiden van Leeuwen, Dirck van (1628-1682)\">van Leeuwen</span> ignore la methode de faire des garcons, et je m'imagine que quand il luy vient une fille il se fasche de mesme que nous faisions quand nous avions fait un mauvais verre.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.277\">Myn Heer\n<br/>Myn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1628-1697)\">van Zeelhem</span>, ten huyse vande Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuylichem</span>.\n<br/>In 's gravenhage.</p>\n</div>\n"
+}

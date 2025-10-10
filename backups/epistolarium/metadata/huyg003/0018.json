@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-11-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0018"
+            },
+            {
+                "score": "84%",
+                "title": "1652-03-29 (Brereton, William - Huygens, Christiaan)",
+                "id": "huyg003/0123"
+            },
+            {
+                "score": "84%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "84%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "83%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "83%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "83%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tenebris",
+            "die"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0018",
+        "extra": {},
+        "date": "1646-11-21",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0018",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Ludovico</span> fratri S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.383\">Accepi heri sub vesperam particulam ligni putridi, quam confestim in lectum conjeci, ubi principio quidem nullam lucem edidit sed postquam aliquandiu stetissem expectans, tenuem fulgorem laetissimus adverti, qui tantus post evasit (hodie man\u00e8 nempe cum expergiscerer ut magnos impressos characteres quales in titulis librorum sunt ut in Ovidio satis bene legere potuerim.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.131\">Secunda autem observatio tua, meae adversatur, nam expertus sum de die in tenebris aeque lucere ac de nocte sed prius aliquantum temporis in tenebris vel oculis clausis fuisse oportet, cujus ratio opticis satis nota est: partim enim ex dilatatione pupillae procedit quae omnino necessaria est ad debiles luces, qualis haec est recipiendas, partim ex alijs causis quae magis \u00e0 communi sensu remotae sunt. Librum hunc quaeso meo nomine cognatae dones, dicasque tribus florenis et totidem sestertijs mihi constare, per summum Calistum, cui <span class=\"rpername\" title=\"Bruno, Henrick (1617-1664)\">Bruno</span> similem nunquam habuit, ut aliquando audies; forte enim die saturni ad vos transcurro. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lugduni, 21 Nov. 1646.</p>\n</div>\n</div>\n"
+}

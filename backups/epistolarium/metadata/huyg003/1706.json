@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "anguli",
+            "angulus",
+            "angulum",
+            "refractum",
+            "sinus",
+            "assumpti",
+            "sphaerae",
+            "assumptum",
+            "refracti",
+            "datae",
+            "complemento",
+            "complementa",
+            "refringatur",
+            "angulo",
+            "differentia",
+            "datus",
+            "radius",
+            "refractus",
+            "rectam",
+            "lineam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-02-16 (Nulandt, Franciscus Gulielmus de - Huygens, Christiaan)",
+                "id": "huyg003/1706"
+            },
+            {
+                "score": "80%",
+                "title": "? (Roberval, Gilles Personne de - Mylon, Claude)",
+                "id": "huyg003/0355"
+            },
+            {
+                "score": "78%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "76%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "73%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "72%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "72%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/0611"
+            },
+            {
+                "score": "72%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "72%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            },
+            {
+                "score": "71%",
+                "title": "1653-10-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0165"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-02-16",
+        "extraFields": [],
+        "appendixOf": "huyg003/1705",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Nulandt, Franciscus Gulielmus de (fl. 1668-1669)",
+        "pid": "huyg003/1706",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1706",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.240\">Sit data lens <span class=\"math\">ACB</span> cuius superficies <span class=\"math\">ABC</span> sit portio sphaerae cuius centrum <span class=\"math\">F</span> & diuiso arcu <span class=\"math\">ABC</span> bifariam in <span class=\"math\">B</span>, ducatur <span class=\"math\">FB</span> & producatur quantum opus, & assumpto in dicta superficie ad libitum puncto <span class=\"math\">D</span> ex quo exiens radius <span class=\"math\">ED</span> parallelus\nrectae <span class=\"math\">FB</span> refringatur in <span class=\"math\">I</span>, ductaque Tangente <span class=\"math\">GD</span>, erit recta <span class=\"math\">FDK</span> ipsi ad angulos rectos, si iam detur refractionem vitri ad aerem esse vt lineam <span class=\"math\">M</span> ad lineam <span class=\"math\">L</span> datas,\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill82.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill82.gif\"/></div>\nerit iuxta <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesium</span> vt <span class=\"math\">M</span> ad <span class=\"math\">L</span> ita sinus anguli <span class=\"math\">FDE</span> ad Sinum anguli <span class=\"math\">IDK</span>, dato ergo angulo <span class=\"math\">FDE</span> datur & angulus <span class=\"math\">IDK</span> sed angulus <span class=\"math\">FDE</span> propter paralelismum linearum <span class=\"math\">FB</span>, <span class=\"math\">ED</span> aequatur angulo <span class=\"math\">BFD</span>, qui mensuratur per arcum <span class=\"math\">BD</span> assumptum quare tam angulus <span class=\"math\">FDE</span> quam angulus refractus <span class=\"math\">IDK</span> sunt cogniti; quare & illarum complementa <span class=\"math\">FGD</span>, <span class=\"math\">GDI</span> cognita erunt. Sed angulus <span class=\"math\">FGD</span> externus cum sit aequatur duobus <span class=\"math\">GDI</span> complemento anguli refracti, & <span class=\"math\">GID</span> erit ergo angulus <span class=\"math\">GID</span> excessus quo complementum anguli refracti superatur a Complemento anguli arcus assumpti, quare cum eadem sit differentia inter angulos, quae est inter illorum complementa, erit quoque angulus <span class=\"math\">GID</span> differentia inter angulum arcus assumpti & angulum refractum; in Triangulo ergo <span class=\"math\">FID</span> noti sunt omnes anguli vna cum latere <span class=\"math\">FD</span> radio nempe Sphaerae datae, quare erit iuxta doctrinam Triangulorum ut Sinus anguli <span class=\"math\">FID</span> differentia inter angulum datum & refractum ad rectam <span class=\"math\">FD</span> radium Sphaerae datae ita Sinus anguli <span class=\"math\">FDI</span> aequalis Sinui anguli refracti <span class=\"math\">IDK</span> ad rectam <span class=\"math\">FI</span> a qua ablata recta <span class=\"math\">FB</span> aequali radio dato reliqua erit <span class=\"math\">BI</span> longitudo foci.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill83.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill83.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.382\">Verum si radius <span class=\"math\">ED</span> ex aere refringatur in vitrum <span class=\"math\">ABC</span> & progrediatur in <span class=\"math\">I</span>, factis omnibus vt supra patet angulum <span class=\"math\">EDK</span> aequari angulo <span class=\"math\">BFD</span> qui assumitur, datus est ergo, cum itaque sit iuxta <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesium</span> vt linea <span class=\"math\">L</span> ad lineam <span class=\"math\">M</span>. ita Sinus anguli <span class=\"math\">EDK</span> ad Sinum anguli <span class=\"math\">FDI</span> refractum, si lineae <span class=\"math\">L</span> & <span class=\"math\">M</span> sint datae, datus erit et angulus refractus <span class=\"math\">FDI</span>, patet itaque cum angulus <span class=\"math\">BFD</span> assumptus, sit externus, angulum <span class=\"math\">FID</span> esse differentiam inter angulum <span class=\"math\">BFD</span> assumptum, & <span class=\"math\">FDI</span> refractum. In Triangulo ergo <span class=\"math\">FDI</span> dantur omnes anguli, cum latere <span class=\"math\">FD</span>, erit ergo vt Sinus anguli differentiae inter angulum assumptum & refractum ipsi competentem, ad radium Sphaerae datae ita Sinus anguli assumpti, ad rectam quandam cui si addatur radius datus, componetur tota longitudo foci.</p>\n</div>\n"
+}

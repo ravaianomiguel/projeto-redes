@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "behagen",
+            "observatien",
+            "circulatie",
+            "verscheijde",
+            "komen",
+            "laten",
+            "bloet"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "92%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "91%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            },
+            {
+                "score": "91%",
+                "title": "1691-11-27 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0116"
+            },
+            {
+                "score": "90%",
+                "title": "1701-08-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0228"
+            },
+            {
+                "score": "90%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "90%",
+                "title": "1679-02-21 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0042"
+            },
+            {
+                "score": "90%",
+                "title": "1699-06-09 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0200"
+            },
+            {
+                "score": "90%",
+                "title": "1694-09-14 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0139"
+            },
+            {
+                "score": "90%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "8-58"
+        },
+        "date": "1688-09-23",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[Issy (fr)]",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0111",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0111",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Delft in Holl<span class=\"sup\">t</span> den 23. 7mb. 88.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mons<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span></p>\n<p lang=\"nl\" n=\"p3\" r=\"1.439\">Wel Edele Hoogh geleerde Heer.</p>\n</div>\n<p lang=\"nl\" n=\"p4\" r=\"1.334\">Ik hebbe eenige jaren geleden de vrijheijt genomen van eenige van mijne geringe gedagten en observatien te laten toe komen, waar op sijn Wel Ed: mij in beleefde termen antwoorde. Nu ist sulks dat ik onder verscheijde observatien, ontdekt heb de circulatie van het bloet, ende alsoo verscheijde seer geleerde Heeren, daar in een groot behagen hadden, als oordeelende dat het een seer nutte uijt vindinge is, daar veel maal te vergeefs na gesogt is, soo heb ik op het verzoek van eenige Heeren dese nevens gaande mijne eerste ontdekkingen ontrent de circulatie van het bloet met den druk gemeen gemaakt. Ik wil \nhoopen dat die UE. Wel Ed: sullen behagen, en soo ik sijn Ed: dienst kan doen, de volgende observatien (als die gedrukt sijn) te laten toe komen, ik sal sulks gaarne doen, ende onder des blijven.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p5\" r=\"1.252\">Wel Ed: Hoog geleerde Heer.\n<br/>Sijn Wel Ed: onderdanige dienaar\n<br/><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span>.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,85 @@
+{
+    "keywords": {
+        "words": [
+            "ricciolo",
+            "mercurij",
+            "quidni",
+            "planetarum",
+            "diameter",
+            "diametro",
+            "veneris",
+            "inventa",
+            "alijs",
+            "bene"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-05-18 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1407"
+            },
+            {
+                "score": "86%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "86%",
+                "title": "1663-02-19 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1099"
+            },
+            {
+                "score": "81%",
+                "title": "1656-05 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0294"
+            },
+            {
+                "score": "81%",
+                "title": "1661-08-22 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0885"
+            },
+            {
+                "score": "81%",
+                "title": "1658-09-06 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0512"
+            },
+            {
+                "score": "80%",
+                "title": "1656-09-07 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0331"
+            },
+            {
+                "score": "80%",
+                "title": "1656-06-22 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0302"
+            },
+            {
+                "score": "80%",
+                "title": "1654-03-07 (Huygens, Christiaan - Lipstorp, Daniel)",
+                "id": "huyg003/0183"
+            },
+            {
+                "score": "80%",
+                "title": "1661-10-20 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0909a"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-05-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Gdansk (pl)]",
+        "recipient": "Hevelius, Johannes (1611-1687)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1407",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1407",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Amplissimo, Clarissimo Viro. <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelio</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.020\">Amplissime Clarissime Vir</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">18 maij.</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.389\">Mitto libellum <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzotij</span> jussu autoris. addo meum de usu Horologiorum ad Longitudines.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.009\">ad literas ejus ultimas datas 19 februarii 1663. quod de diametris Planetarum contendit, gratias de Antelio. Rogo ut mittat siquid exinde observavit de pareliis.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.271\"> Respondere poteram haec. De Mercurij diametro ab ipso in sole visi licet concedatur tam pusillam fuisse methodum tamen qua ex mercurij diametro reliquorum planetarum colligit diametros, oculi estimatione et comparatione cum circellis innixam, admodum incertam ac fallacem arbitror. Atqui, inquis, diameter Veneris hoc modo inventa recte se habet, quum conveniat illi quae ab <span class=\"rpername\" title=\"Horrocks, Jeremiah (1619-1641)\">Horroxio</span> in disco solis inventa fuit. ergo et reliquae diametri quidni aeque bene definitae sint?\nEquidem et <span class=\"rpername\" title=\"Horrocks, Jeremiah (1619-1641)\">Horroxianam</span> Veneris diametrum bene dimensam non nego, sed fieri potest ut in hac casu consentiat methodus tua cum rei veritate, in alijs vero aberret. Similiter enim et ego de mea dicere possum, cum Venerem satis prope eadem magnitudine qua <span class=\"rpername\" title=\"Horrocks, Jeremiah (1619-1641)\">Horroxius</span> edat, nam ille 1.\u203216\u2033, ego 1.\u203225\u2033 habeo in minima distantia, quidni et in alijs planetarum diametris ei credatur. de tua autem justiorem dubitandi causam habes quod in Jove ac Saturno tam longe ab aliorum et tuis ipsius prioribus observatis recedat, quibuscum mea satis prop\u00e9 quoque consentit. Tibi enim diameter Jovis est 24.\u203322.\u2034 Saturni cum ansis 19.\u203340.\u2034, quae <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolo</span> sunt 68.\u2033 et 72.\u2033 mihi 72\u2033 et 78\u2033.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.282\">de cometis expecto quae editurus dicitur, ubi accuratas observationes omnes\ntibi pollicentur; et ego pridem professus sum illas nisi ab <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelio</span> aut <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolo</span> non expectandas. Ubi ego trajectoriam cometae primi collocaverim. Positionem plus negotij daturam.</p>\n</div>\n"
+}

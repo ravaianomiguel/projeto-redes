@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "solis",
+            "diameter",
+            "centro"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1677-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2111"
+            },
+            {
+                "score": "75%",
+                "title": "? (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0866"
+            },
+            {
+                "score": "75%",
+                "title": "1663-02-19 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1099"
+            },
+            {
+                "score": "73%",
+                "title": "1677-11-18 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2109"
+            },
+            {
+                "score": "73%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "73%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "73%",
+                "title": "1656 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0259"
+            },
+            {
+                "score": "73%",
+                "title": "1665-05-18 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1407"
+            },
+            {
+                "score": "73%",
+                "title": "1659-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0685"
+            },
+            {
+                "score": "72%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1677-11",
+        "extraFields": [],
+        "appendixOf": "huyg003/2110",
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "R\u00f6mer, Ole (1644-1710)",
+        "pid": "huyg003/2111",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2111",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.014\">Series Observationis Mercurij sub sole visi.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.082\"><table>\n<tr>\n<th>Num phas. obseruatarum.</th>\n<th colspan=\"2\">Declin. mercur. boreal. a parallel. aequat. descripto a centro solis.</th>\n<th colspan=\"4\">Differen. temporis inter limbum solis occidentalem et mercurium.</th>\n<th colspan=\"3\">Distantia Mercurij a centro solis. Seu diacentron.</th>\n<th colspan=\"2\">Altitudo solis apparens.</th>\n<th colspan=\"3\">Hora ex altitudine solis.</th></tr>\n<tr>\n<th/>\n<th>M.</th>\n<th>S.</th>\n<th>Vib.pend.</th>\n<th>M.</th>\n<th>S.</th>\n<th>T.</th>\n<th>M.</th>\n<th>S.</th>\n<th>T.</th>\n<th>G.</th>\n<th>M.</th>\n<th>H.</th>\n<th>M.</th>\n<th>S.</th></tr>\n<tr>\n<td>1</td>\n<td>0</td>\n<td>0</td>\n<td>345</td>\n<td>1</td>\n<td>55</td>\n<td>0</td>\n<td>11</td>\n<td>20</td>\n<td>37</td>\n<td>27</td>\n<td>45</td>\n<td>10</td>\n<td>53</td>\n<td>58</td></tr>\n<tr>\n<td>2</td>\n<td>2</td>\n<td>3</td>\n<td>276</td>\n<td>1</td>\n<td>32</td>\n<td>0</td>\n<td>6</td>\n<td>0</td>\n<td>55</td>\n<td>29</td>\n<td>36</td>\n<td>12</td>\n<td>0</td>\n<td>0</td></tr>\n<tr>\n<td>3</td>\n<td>2</td>\n<td>45</td>\n<td>258</td>\n<td>1</td>\n<td>26</td>\n<td>0</td>\n<td>5</td>\n<td>9</td>\n<td>20</td>\n<td>29</td>\n<td>34</td>\n<td>0</td>\n<td>9</td>\n<td>55</td></tr>\n<tr>\n<td>4</td>\n<td>3</td>\n<td>40</td>\n<td>224</td>\n<td>1</td>\n<td>14</td>\n<td>40</td>\n<td>4</td>\n<td>7</td>\n<td>30</td>\n<td>29</td>\n<td>3</td>\n<td>0</td>\n<td>35</td>\n<td>50</td></tr>\n<tr>\n<td>5</td>\n<td>5</td>\n<td>30</td>\n<td>164</td>\n<td>0</td>\n<td>54</td>\n<td>40</td>\n<td>7</td>\n<td>13</td>\n<td>7</td>\n<td>25</td>\n<td>0</td>\n<td>1</td>\n<td>44</td>\n<td>10</td></tr>\n<tr>\n<td>6</td>\n<td>6</td>\n<td>30</td>\n<td>148</td>\n<td>0</td>\n<td>49</td>\n<td>20</td>\n<td>8</td>\n<td>15</td>\n<td>0</td>\n<td>24</td>\n<td>5</td>\n<td>1</td>\n<td>55</td>\n<td>22</td></tr>\n<tr>\n<td>7</td>\n<td>6</td>\n<td>53</td>\n<td>132</td>\n<td>0</td>\n<td>44</td>\n<td>0</td>\n<td>9</td>\n<td>16</td>\n<td>45</td>\n<td>22</td>\n<td>30</td>\n<td>2</td>\n<td>11</td>\n<td>58</td></tr>\n<tr>\n<td>8</td>\n<td>8</td>\n<td>14</td>\n<td>100</td>\n<td>0</td>\n<td>33</td>\n<td>20</td>\n<td>12</td>\n<td>1</td>\n<td>45</td>\n<td>19</td>\n<td>30</td>\n<td>2</td>\n<td>39</td>\n<td>14</td></tr>\n<tr>\n<td>9</td>\n<td>8</td>\n<td>55</td>\n<td>80</td>\n<td>0</td>\n<td>26</td>\n<td>40</td>\n<td>14</td>\n<td>5</td>\n<td>30</td>\n<td>17</td>\n<td>17</td>\n<td>2</td>\n<td>57</td>\n<td>28</td></tr>\n<tr>\n<td>10</td>\n<td>9</td>\n<td>38</td>\n<td>39</td>\n<td>0</td>\n<td>13</td>\n<td>0</td>\n<td>16</td>\n<td>30</td>\n<td>0</td>\n<td>13</td>\n<td>23</td>\n<td>3</td>\n<td>26</td>\n<td>56</td></tr>\n<tr>\n<td colspan=\"3\"/>\n<td colspan=\"4\">Tempus transitus</td>\n<td colspan=\"3\">Diameter in parallelo</td>\n<td colspan=\"5\">Diameter in maximo circulo</td></tr>\n<tr>\n<td/>\n<td colspan=\"2\">Disci Solis mercurii.</td>\n<td>414</td>\n<td>2</td>\n<td>18</td>\n<td/>\n<td>34</td>\n<td>30</td>\n<td>0</td>\n<td>\u2032</td>\n<td>33\u2032.</td>\n<td>0\u2032.</td>\n<td>0\u2033</td>\n<td/></tr>\n<tr>\n<td colspan=\"3\"/>\n<td>3\u00bd</td>\n<td>1</td>\n<td>0</td>\n<td>10)</td>\n<td>0</td>\n<td>17</td>\n<td>30</td>\n<td colspan=\"5\"/></tr>\n</table></p>\n</div>\n"
+}

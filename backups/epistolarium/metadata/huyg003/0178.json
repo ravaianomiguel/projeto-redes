@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1654-03-02 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0178"
+            },
+            {
+                "score": "76%",
+                "title": "1660-08-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0770"
+            },
+            {
+                "score": "75%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "74%",
+                "title": "1651-10-16 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0099"
+            },
+            {
+                "score": "74%",
+                "title": "1658-07-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0495"
+            },
+            {
+                "score": "74%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "74%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "74%",
+                "title": "1632-09-08 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/1785"
+            },
+            {
+                "score": "74%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "74%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "74%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vbi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0178",
+        "extra": {},
+        "date": "1654-03-02",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0178",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.134\"><span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorius a Sancto Vincentio</span> Clarissimo Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> Salutem optat.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.220\">Exemplar ad te destinandum vt accepj mitto, per fratrem nostrum <span class=\"upername\">Zegherum</span>: haesit in via longiore, praeter mentem et mittentis et deferentis, mora; vigesimaseptima <span class=\"corr\">februarij</span> Louanio scribebatur, <span class=\"i\">Silesiates Polonj aut Bohemj potius</span>, <span class=\"i\">nondum h\u00eec apparuerunt; vbi appulerint Reverentiam <span class=\"corr\">Vestram</span> faciam certiorem</span>. Quae verba jndicant me culpa vacare, quin potius jnnuunt promptum tibj gratificandi animum. decurrj cursim argumentum, dedique Patri <span class=\"rpername\" title=\"Aynscom, Fran\u00e7ois Xavier (1624-1660)\">Aynscombe</span> vt jdem praestaret; vbi scrutatus libellum fueris, sensum tuum praestolabor; nisi prius eum authorj jndicare decreueris.\nPerge porro Vir Clarissime, tuam Spartam diligenter excolere, et Mathesim, speciosis tuis lucubrationibus exornare. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Gandauj 2 Martij. 1654.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p4\" r=\"1.466\">Clarissimo Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hughenio</span>.\n<br/>Hagae Comitis.</p>\n</div>\n"
+}

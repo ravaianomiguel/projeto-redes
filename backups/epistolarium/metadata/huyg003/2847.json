@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "inflexion",
+            "courbe",
+            "developp\u00e9e",
+            "infiniment",
+            "zero",
+            "baisant",
+            "leibnitz",
+            "rayon",
+            "reponce",
+            "bernoulli",
+            "point",
+            "deviennent",
+            "parabolo\u00efdes",
+            "bac",
+            "cercle",
+            "pretend",
+            "nul",
+            "sommet",
+            "lorsqu",
+            "clair"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-03-22 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2847"
+            },
+            {
+                "score": "82%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "81%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "80%",
+                "title": "1694-06-16 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2859"
+            },
+            {
+                "score": "80%",
+                "title": "1693-11-25 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2838"
+            },
+            {
+                "score": "80%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "79%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            },
+            {
+                "score": "79%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "79%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "79%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-03-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2848"
+        ],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2847",
+        "language": "French"
+    },
+    "pid": "huyg003/2847",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 22 Mars 1694.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.365\">Je vous envoye, Monsieur, la reponce de Mr <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span>; vous me ferez plaisir de m'en mander v\u00f4tre sentiment, je n'ai pas encore eu le loisir de l'examiner, car elle ne vient que de paroistre et de plus la mort de Mr <span class=\"upername\">d'Autremonts</span>, oncle de ma femme, m'engage dans beaucoup d'affaires qui ne me laissent quasi point de temps. Je vous prie cependant de m'eclaircir une difficult\u00e9 qui regarde les developp\u00e9es.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.306\">Mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> dans les actes de Leipsic de l'ann\u00e9e 1692, page 116 pretend qu'au point d'inflexion le rayon de la developp\u00e9e, ou du cercle baisant, devient toujours infiniment grand. Mr <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span>, dans la page 443, dit aussi la mesme chose. Or je trouve qu'il peut estre aussi infiniment petit ou zero, car soit une\nligne courbe BAC, qui ait un point d'inflexion en A, et pour tangente en ce point la droite FAG; il est clair qu'en commen\u00e7ant de developper au point\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill197.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill197.gif\"/></div>\nA, on decrira la courbe AE par le developpement de la partie CA et la courbe AD par celui de la partie AB:de sorte que la courbe entiere DAE aura aussi un point d'inflexion en A, quoi que dans ce point le rayon de sa developp\u00e9e BAC soit zero. Supposons par exemple que la courbe EAD soit la parabolo\u00efde <span class=\"i\">aax</span><span class=\"sup\">3</span>==<span class=\"i\">y</span><span class=\"sup\">5</span>, qui a un point d'inflexion en A, je puis demontrer que le rayon de sa developp\u00e9e en ce point sera nul ou zero. La raison qu'aporte Mr <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> dans la mesme pag. 443 ne fait rien contre moi, car avant que deux perpendiculaires \u00e0 une courbe infiniment proches l'une de l'autre deviennent de convergentes divergentes, il faut necessairement ou qu'elles deviennent paralelles, comme \u00e0 remarqu\u00e9 Mr <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span>, ou bien qu'elles deviennent nulles ou zero ce qu'il n'a point remarqu\u00e9. Le premier cas arrive lorsque les rayons de la developp\u00e9e vont en croissant \u00e0 mesure qu'ils aprochent du point d'inflexion et le second lorsqu'ils vont en diminuant. Mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> fait encore ici une faute considerable lorsqu'il dit que dans toutes les parabolo\u00efdes (except\u00e9 la parabole commune) le cercle baisant du sommet est infiniment grand, car il y a une infinit\u00e9 de ces parabolo\u00efdes ou il est infiniment petit. En voici la regle. Soit en general <span class=\"i\">m</span> l'exposant des abscisses et <span class=\"i\">n</span> celui des appliqu\u00e9es (je suppose <span class=\"i\">m</span> moindre que <span class=\"i\">n</span>, afin que ces courbes soient convexes par raport \u00e0 leurs axes), je dis que si 2<span class=\"i\">m</span> surpasse <span class=\"i\">n</span> le rayon de la develop\u00e9e au sommet est nul, et qu'au contraire si 2<span class=\"i\">m</span> est moindre que <span class=\"i\">n</span> il sera infiniment grand. Je vous en enverrai la demonstration si vous le souhaitez.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.423\">Au reste il me paroist evident que Mr <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> se trompe lorsqu'il pretend que les quatre intersections d'un cercle avec une ligne courbe doivent se reunir en une afin que le cercle devienne le plus proche qu'il est possible de la courbe ce\nqu'il appelle baisant: au contraire il est clair, ce me semble qu'il n'y en doit avoir que trois et que le\ncercle doit alors couper la courbe, comme le pretend Mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.487\">Faites moi, je vous prie, le plaisir de me mander v\u00f4tre pens\u00e9e sur tout cela.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.472\">J'ai ecrit \u00e0 Mr <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, comme je vous l'avois marqu\u00e9 pour savoir quel etoit son sentiment sur la courbure de la voile lorsque l'on suppose le nombre des parallelogrammes, qui la composent sini; mais il ne m'a fait reponce que depuis peu et il me mande qu'il n'a point le loisir de songer \u00e0 ces matieres parce qu'il est sur le point de se faire passer docteur en medecine pour se marier ensuitte. Il me promet cependant qu'apr\u00e8s que cela sera pass\u00e9 il me rendra reponce sur cet article. Je ne manquerai pas de vous la faire savoir aussitost. Je suis tres parfaitement Monsieur v\u00f4tre tres humble et tres obeissant serviteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">M. de l'Hospital</span>.</p>\n</div>\n</div>\n"
+}

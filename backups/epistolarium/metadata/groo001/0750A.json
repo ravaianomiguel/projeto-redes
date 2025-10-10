@@ -1,0 +1,77 @@
+{
+    "meta": {
+        "sender": "Zevecote, Jacob van (1596-1642)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0750A",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1622-05-01",
+        "language": "Latin"
+    },
+    "pid": "groo001/0750A",
+    "keywords": {
+        "words": [
+            "dotes",
+            "animi"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-05-01 (Zevecote, Jacob van - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/0750A"
+            },
+            {
+                "title": "1635-10-28 (Cappel, Louis - Groot, Hugo de)",
+                "score": "81%",
+                "id": "groo001/2324"
+            },
+            {
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "score": "81%",
+                "id": "groo001/3191"
+            },
+            {
+                "title": "1638-02 (Gronovius, Johannes Fredericus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/3442A"
+            },
+            {
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "80%",
+                "id": "groo001/0666"
+            },
+            {
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/5617"
+            },
+            {
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/1803"
+            },
+            {
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "80%",
+                "id": "groo001/1879"
+            },
+            {
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/0469"
+            },
+            {
+                "title": "1629-01-13 (Groot, Hugo de - Bernegger, Matthias)",
+                "score": "80%",
+                "id": "groo001/1366"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.123\">Clarissime <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Groti</span>,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.309\">Ignotus ad ignotum scribo, si faciem spectemus; verum si eximias animi tui dotes, quas mecum animi tui dotes considerem, notissimus mihi es, quippe quem tot scripta concelebrant, tot maximorum virorum elogia extollunt.\nLibellum mitto, exiguum quidem et qui vix tanti viri lectionem meretur, sed qui meae erga te observantiae testis erit et index.\nSuscipe igitur et si amicum me esse non sinis, notum tamen esse permitte.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.123\">Vale, vir clarissime,\n<br/>aeternum tuus,\n<br/>s[ignavit] <span class=\"rpername\" title=\"Zevecote, Jacob van (1596-1642)\">Jacobus Zevecotius</span> Gand[ensis].</p>\n<p lang=\"it\" n=\"p4\" r=\"1.165\">Ex urbe patria, Kal[endis] Mai[i] 1622.</p>\n</div>\n</div>\n"
+}

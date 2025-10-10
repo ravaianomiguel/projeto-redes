@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-09-29 (Does, P. van der - Huygens, Constantijn)",
+                "id": "huyg001/3410"
+            },
+            {
+                "score": "52%",
+                "title": "1626-11-02 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1106"
+            },
+            {
+                "score": "52%",
+                "title": "1626-10-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1100"
+            },
+            {
+                "score": "51%",
+                "title": "1636-12-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2895"
+            },
+            {
+                "score": "50%",
+                "title": "1624-04-05 (Hoefnagel, Susanna - Huygens, Constantijn)",
+                "id": "huyg001/0226"
+            },
+            {
+                "score": "50%",
+                "title": "1644-11-08 (Hondius, Hendrik - Huygens, Constantijn)",
+                "id": "huyg001/3834"
+            },
+            {
+                "score": "50%",
+                "title": "1658-08-17 (Huygens, Christiaan - Bie, Alexander de)",
+                "id": "huyg003/0507"
+            },
+            {
+                "score": "49%",
+                "title": "1640-06-04 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4678"
+            },
+            {
+                "score": "49%",
+                "title": "1637-01-20 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2926"
+            },
+            {
+                "score": "49%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Does, P. van der (fl. 1643)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Bergen op Zoom (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3410",
+        "extra": {},
+        "date": "1643-09-29",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3410",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.326\">U ed. sal gelieve in memory te halden, dat van <span class=\"upername\">Steenberge</span> [verlangt], om eens ut de gevanckenisse van Babelonie verlost te mogen werden.\nHetselfde heb ick aen den heere <span class=\"rpername\" title=\"Polyander van Kerckhoven, Johannes (1594-1660)\">van Heenvliet</span> geschreven, om aen Ued. te doen gedencken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Ut Bergen, den 29 Sept. 1643 .....</p>\n</div>\n</div>\n"
+}

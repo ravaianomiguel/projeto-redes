@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "mons",
+            "eest",
+            "imprime",
+            "luij",
+            "supplie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1680-02-16 (Guenellon, Pierre - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0169"
+            },
+            {
+                "score": "74%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "72%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "72%",
+                "title": "1639-03-31 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4045A"
+            },
+            {
+                "score": "72%",
+                "title": "1659-02-05 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0581"
+            },
+            {
+                "score": "71%",
+                "title": "1639~ (Peyrar\u00e8de, Jean de - Huygens, Constantijn)",
+                "id": "huyg001/x0023"
+            },
+            {
+                "score": "71%",
+                "title": "1670-04-10 (Mouton, Gabriel - Huygens, Christiaan)",
+                "id": "huyg003/1798"
+            },
+            {
+                "score": "71%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "71%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "71%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1680-02-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Guenellon, Pierre (1611-)",
+        "pid": "swam001/0169",
+        "language": "French"
+    },
+    "pid": "swam001/0169",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Amsterd. Le 16</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Nous n'avons pas encore receu les Bouteilles de Mons. <span class=\"upername\">monganot</span>, cependant nostre malade est a l'agonie, sans nous avoir rien communiqu\u00e9 d'importance, il eest tout jours flatt\u00e9 de surmonter son mal, est eest voulu referer ces pensees, presentent quil est aux abois, il seroit mesme criminel de l'importuner sur les choses du monde, pour lesquelles il a tout jours eu du mespris, mesme dans le temps de sa plus parfaite sant\u00e9. il a pourtant dispos\u00e9 de ces masuscripts, une partie a ce que j'apprends, vont [...] estre envoijez, le traitt\u00e9 des mouches a miel sera mis entre les mains de Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Ortt, Johan (1642-1701)\">Oort</span>. &c Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Sladus, Matthaeus (1628-1689)\">Sladus</span> vous supplie de nous dire si le columella de cet ancien manuscript est imprime. si les oeuvres de <span class=\"rpername\" title=\"Hippocrates, of Cos (460 BC-370 BC)\">hippocr</span>. & <span class=\"rpername\" title=\"Galenus, Claudius (129-195)\">galien</span> en 13 volumes se rend par pieces dont il a 8 tomes imprime du temps que Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Chartier, Ren\u00e9 (fl. 1680)\">Chartier</span> vivoit. Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">de Beuningen</span> est presentement bourgemaistre regent de cette ville. et ainsy dans le plein pouvoir de me favo[riser] comme il a toutjours est\u00e9 a la [...] jusqu'a present je nay p[as eu l']occasion de luij rendre vostre li[vre par] recommendation, & comme je croy [...] [quil] me seroit plus avantageux que vous me [faites] la grace de luij escrire une lettre de congratulation et en mesme temps me recommendant a sa faveur et le suppliant de me gratifier de l'avantage d'avoir des corps de l'hospital, et de aijder a mes desseins, je vous supplie bien humblement, de m'en envoijer une par le prochaine ordinaire, je vous en auray une obligation singuliere toute ma vie</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\"><span class=\"rpername\" title=\"Guenellon, Pierre (1611-)\">Guenellon</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.459\">Sur le quai Pettier proche la Grue\n<br/>Monsieur\n<br/>Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Th\u00e9venot, Melchis\u00e9dec (1620-1692)\">Thevenot</span>\n<br/>rue <span class=\"sup\">St</span> Martin\n<br/>au coin des celle des\n<br/>vieilles estuves\n<br/>a Paris.</p>\n</div>\n"
+}

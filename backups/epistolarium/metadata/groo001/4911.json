@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-11-03 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4911"
+            },
+            {
+                "score": "85%",
+                "title": "1640-09-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4815"
+            },
+            {
+                "score": "85%",
+                "title": "1644-01-09 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6636"
+            },
+            {
+                "score": "84%",
+                "title": "1644-10-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7074"
+            },
+            {
+                "score": "84%",
+                "title": "1636-01-10 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2430"
+            },
+            {
+                "score": "84%",
+                "title": "1638-01-02 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3409"
+            },
+            {
+                "score": "84%",
+                "title": "1641-05-04 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/5171"
+            },
+            {
+                "score": "84%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "84%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            },
+            {
+                "score": "84%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "semestri",
+            "excellentia",
+            "epistolam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/4911",
+        "extra": {},
+        "date": "1640-11-03",
+        "language": "Latin"
+    },
+    "pid": "groo001/4911",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.139\">Cum injecta mihi sit suspicio literas cera signatas saepe hic recludi iterumque obsignari, ita ut aperturae vestigium nullum appareat, in hac epistola ad magnum cancellarium impressi signum in eam materiam quae minus revelli posse creditur aut, si revellatur, facilius semet prodat. Rogo igitur observet Excellentia vestra, an fractura ulla conspiciatur, epistolam reseret, legat ac magno D. cancellario mittat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.113\">Retinui hic de pecunia semestri Gallica tantum, quantum mihi pro semestri salario debebatur, cum a D. <span class=\"rpername\" title=\"Spiring Silvercrona, Petter (1600-1652)\">Spiringio</span> nec rem nec certa promissa acciperem, secutus exempla ante me legatorum ac consensum tacitum magni D. cancellarii. Ea de re epistolam meam Gallicam accipiet Excellentia vestra, nisi jam acceperit. Spero me favore Excellentia  vestrae facile impetraturum, ut id, quod feci, etiam necessitate cogente boni aequique consulatur.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.031\">Ero semper, illustrissime domine,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.076\">Excellentiae vestrae cultor observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 3 Novembris 1640.</p>\n</div>\n</div>\n"
+}

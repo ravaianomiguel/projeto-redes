@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06-28 (Huygens, Constantijn - Sandilands, James)",
+                "id": "huyg001/1864"
+            },
+            {
+                "score": "50%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "50%",
+                "title": "1675-09-19 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6986"
+            },
+            {
+                "score": "49%",
+                "title": "1645-02-20 (Goffe, Stephen - Huygens, Constantijn)",
+                "id": "huyg001/3900"
+            },
+            {
+                "score": "49%",
+                "title": "1631-08-31 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1671"
+            },
+            {
+                "score": "49%",
+                "title": "1634-08-15 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/0981"
+            },
+            {
+                "score": "49%",
+                "title": "1639-04-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4076"
+            },
+            {
+                "score": "49%",
+                "title": "1636-10-13 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1478"
+            },
+            {
+                "score": "49%",
+                "title": "1639-02-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3966"
+            },
+            {
+                "score": "49%",
+                "title": "1646-05-04 (Broucke, Walburg van den - Huygens, Constantijn)",
+                "id": "huyg001/4331"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "losgeld",
+            "antwerpen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Sandilands, James (fl. 1637-1638)",
+        "senderLoc": "Bergen op Zoom, Noordgeest (nl)",
+        "recipientLoc": "?",
+        "pid": "huyg001/1864",
+        "extra": {},
+        "date": "1638-06-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1864",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.219\">Z.H. beveelt mij u te melden, dat uwe vrienden uw losgeld reeds naar Antwerpen hebben gezonden. Wij wachten nog de lijst der gevangen officieren met de sommen, als losgeld gevraagd; dan wordt het geld uitbetaald.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.200\">Au camp de Noordgeest, le 28<span class=\"sup\">e</span> de Juin 1638.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.130\">Commissaris <span class=\"rpername\" title=\"Ruysch, Johan (-1657)\">Ruysch</span> gaat naar Antwerpen, om alles te regelen.</p>\n</div>\n"
+}

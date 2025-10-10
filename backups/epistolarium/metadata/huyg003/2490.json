@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "quadr",
+            "curvae",
+            "quadratorum",
+            "applicatae",
+            "aequalibus",
+            "parabola",
+            "referent",
+            "particulas",
+            "particula",
+            "ace",
+            "differentiam",
+            "horizontales",
+            "semiparabolae",
+            "rectum",
+            "incipiendo",
+            "censetur",
+            "respondentes",
+            "latus",
+            "horizontem",
+            "longitudines"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "88%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "88%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "84%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "84%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "82%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "82%",
+                "title": "1653-12-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0168"
+            },
+            {
+                "score": "81%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "81%",
+                "title": "1690 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2612"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-09",
+        "extraFields": [],
+        "appendixOf": "huyg003/2489",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2490",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2490",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.138\">Problema propositum a D. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitz</span> in diario Eruditorum (nouvelles de la R\u00e9publique des Lettres) mensis Sept. 1687.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.253\">Solutionem, quae admodum extat in libro F versus finem, misi ad authorem diarii, qui eam inseruit mense Oct. ejusdem anni 1687. Vide quae hac de re habet\n<span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibnitsius</span> in Actis Erud. Lipsiensibus a.<span class=\"sup\">i</span> 89 pag. 195 et a<span class=\"sup\">i</span> 90. p. 358.\nItemque <span class=\"upername\">Bernoulius</span> in iisdem Actis a.<span class=\"sup\">i</span> 1690. p. 218.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.080\">Sit invenienda curva ACE, per quam devolutum grave corpus descendat aequalibus spatiis horizontem versus per temporis partes aequales.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.086\">Hoc fieri nequit incipiendo descensum a summo curvae puncto A, quia sive per rectam inclinatam ad horizontem, sive perpendicularem, semper, per prima tempora minima aequalia, erunt spatia peracta ut 1, 3, 5, 7, etc. Curvae autem minima particula tamquam recta censetur. Oportet itaque celeritatem aliquam mobili jam acquisitam priusquam ab A descendat. Ponatur ergo descendisse per BA.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv09ill52.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill52.gif\"/></div></p>\n<p lang=\"la\" n=\"p6\" r=\"1.141\">Et in perpend. AD intelligantur particulae aequales AT, TV, VX, XF etc., et ducantur ad curvam horizontales TR, VS, XH, FC, etc. Jam accipiendo particulas curvae AR, RS, SH, HC tanquam rectas, per quas mobile descendere pergat post casum per BA, peragi oportet has particulas temporibus aequalibus, quia sic mobile aequalibus intervallis horizontali plano appropinquabit. Peragentur autem tempo ribus aequalibus, si eadem proportione crescant earum longitudines, qu\u00e2 augentur\nceleritates, ut facile perspicitur. Sunt autem celeritates in punctis curvae singulis sicut ipsis respondentes applicatae in parabola KNM, posito vertice parabolae K eadem altitudine ac punctum B, et axe KO parallelo BD. Ergo et longitudines particularum curvae, AR, RS, SH, HC, eadem proportione crescere debent atque applicatae illae incipiendo ab LM. Sit MP parallela LO. Et referent partes aequales applicatarum, rectangulo MO inclusae, rectas omnes particulas AT, TV, VX, etc. ipsae vero applicatae in parabola integrae inter LM et ON, referent omnes particulas curvae, AR, RS, SH, etc. Eritque semper ut YZ ad \u0394Z, quae aequalis ML, ita particula respondens curvae HC ad rectam XF, quia prima particula AR aequalis censetur AT, sicut applicata ML aequalis est lateri ML rectanguli MO. Sit SG perpend. in HX, similiterque a caeteris curvae intersectionibus in proxime subjectas horizontales ductae intelligentur perpendiculares. Jam cum sint inter se YZ ad Z\u0394, sicut SH ad VX sive SG, erit et quadr. SG ad differentiam quadratorum SH, SG, hoc est ad quadr. HG, sicut quadr. \u0394Z ad differentiam quadratorum YZ, \u0394Z; sive ut quadr. ML ad differentiam quadratorum YZ, ML. Sit vertice L axe LO parabola L\u03a0Q similis KMY, hoc est idem latus rectum habens, quae secet applicatam ZY in \u03a0, erit jam quadr. \u03a0Z aequale differentiae quadratorum YZ, \u0394Z sive quadratorum YZ, ML, ut facile ostenditur. Ergo erit jam quadratum \u0394Z ad quadr. \u03a0Z, ut quadr. SG ad quadr. HG. Et proinde etiam \u0394Z ad \u03a0Z longitudine, ut SG sive VX ad HG, atque ita omnes applicatae in parabola L\u03a0Q referent omnes SV, HG, etc., sibi respondentes altitudine. Ideoque erit spatium semiparabolae L\u03a0QO ad rectang. MO sicut omnes SV, HG, etc., hoc est recta ex iis composita ED ad rectam DA.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.249\">Sit BA vel KL = <span class=\"i\">a</span>. Latus rectum parabolarum <span class=\"i\">r</span>. Item AD = <span class=\"i\">x</span>. DE = <span class=\"i\">y</span>. Est ergo OQ = \u221a<span class=\"i\">rx</span>, et spat. semiparabolae LQO = \u2154 rectang. LO, OQ, hoc est = \u2154 <span class=\"i\">x</span>\u221a<span class=\"i\">rx</span>. Rectangulum vero MO = <span class=\"i\">x</span>\u221a<span class=\"i\">ar</span>. Ergo \u2154 <span class=\"i\">x</span>\u221a<span class=\"i\">rx</span> ad <span class=\"i\">x</span>\u221a<span class=\"i\">ar</span> ut <span class=\"i\">y</span> ad <span class=\"i\">x</span>; unde 9/4 <span class=\"i\">ay</span><span class=\"sup\">2</span> = <span class=\"i\">x</span><span class=\"sup\">3</span>. Unde liquet curvam ACE esse paraboloidem, in qua quadrata applicatarum ad axem AD sunt ut cubi abscissarum inter applicatas et verticem A, cujus latus rectum = 9/4 BA.</p>\n</div>\n"
+}

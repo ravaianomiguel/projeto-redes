@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-08 (Estrades, Godefroi d' - Huygens, Constantijn)",
+                "id": "huyg001/1832"
+            },
+            {
+                "score": "54%",
+                "title": "1638-06-30 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/1866"
+            },
+            {
+                "score": "52%",
+                "title": "1637-04-21 (Langes de Montmirail, Louis de - Huygens, Constantijn)",
+                "id": "huyg001/1546"
+            },
+            {
+                "score": "50%",
+                "title": "1652-01-23 (Huygens, Christiaan - Seghers, Dani\u00ebl)",
+                "id": "huyg003/0115"
+            },
+            {
+                "score": "49%",
+                "title": "1644-08-30 (Surck, Anthonis van - Huygens, Constantijn)",
+                "id": "huyg001/3721"
+            },
+            {
+                "score": "49%",
+                "title": "1631-02-12 (Huygens, Constantijn - Tuldenus, Diodorus)",
+                "id": "huyg001/0576"
+            },
+            {
+                "score": "49%",
+                "title": "1638-01-05 (Huygens, Constantijn - Beverwijck, Johan van)",
+                "id": "huyg001/1782"
+            },
+            {
+                "score": "48%",
+                "title": "1652-11-04 (Huygens, Christiaan - Seghers, Dani\u00ebl)",
+                "id": "huyg003/0132"
+            },
+            {
+                "score": "48%",
+                "title": "1652-02-20 (Huygens, Christiaan - Seghers, Dani\u00ebl)",
+                "id": "huyg003/0121"
+            },
+            {
+                "score": "47%",
+                "title": "1640-06-03 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "id": "huyg001/2389"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Estrades, Godefroi d' (1607-1686)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/1832",
+        "extra": {},
+        "date": "1638-05-08",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1832",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.217\">Ik heb met genoegen kennis gemaakt met uw vriend pater <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Paris, ce 8<span class=\"sup\">e</span> de May 1638.</p>\n</div>\n</div>\n"
+}

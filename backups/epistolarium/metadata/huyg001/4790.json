@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-03-20 (Gerbier, Balthasar - Huygens, Constantijn)",
+                "id": "huyg001/4790"
+            },
+            {
+                "score": "67%",
+                "title": "1624-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0893"
+            },
+            {
+                "score": "67%",
+                "title": "1642-04-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5685"
+            },
+            {
+                "score": "67%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "66%",
+                "title": "1665-12-31 (Huygens, Constantijn - Sobirats, de)",
+                "id": "huyg001/6501"
+            },
+            {
+                "score": "66%",
+                "title": "1639-02-21 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3987"
+            },
+            {
+                "score": "66%",
+                "title": "1633-06-13 (Witte, Boudewijn de - Huygens, Constantijn)",
+                "id": "huyg001/0787"
+            },
+            {
+                "score": "66%",
+                "title": "1642-02-13 (Wachtendonck, Elisabeth van - Huygens, Constantijn)",
+                "id": "huyg001/2950"
+            },
+            {
+                "score": "65%",
+                "title": "1627-02-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1137"
+            },
+            {
+                "score": "65%",
+                "title": "1631-11-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1692"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Gerbier, Balthasar (1591-1667)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4790",
+        "extra": {},
+        "date": "1648-03-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4790",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.218\">Wilt gij bijgaand verzoekschrift aan Z.H. geven? Twee jaren geleden hebt gij beloofd mij te zullen helpen, als ik het verzocht.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Paris, 20<span class=\"sup\">me</span> Mars 1648.</p>\n</div>\n</div>\n"
+}

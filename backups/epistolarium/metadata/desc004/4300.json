@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4300"
+            },
+            {
+                "score": "87%",
+                "title": "1641-05 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4299"
+            },
+            {
+                "score": "85%",
+                "title": "1641-12 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5316"
+            },
+            {
+                "score": "85%",
+                "title": "1648-07-29 (Descartes, Ren\u00e9 - Arnauld, Antoine)",
+                "id": "desc004/8641"
+            },
+            {
+                "score": "85%",
+                "title": "1641-08 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/5311"
+            },
+            {
+                "score": "85%",
+                "title": "1641-12 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5317"
+            },
+            {
+                "score": "84%",
+                "title": "1643 (Descartes, Ren\u00e9 - Buytendyck, Gosuinus van)",
+                "id": "desc004/6418"
+            },
+            {
+                "score": "84%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "84%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6488"
+            },
+            {
+                "score": "83%",
+                "title": "1649-08 (Descartes, Ren\u00e9 - More, Henry)",
+                "id": "desc004/8683"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "passio",
+            "tant\u00f9m",
+            "vegetativa",
+            "creatam",
+            "homine",
+            "differunt",
+            "corporis",
+            "motrix",
+            "alteratur",
+            "aethereos",
+            "cerebro",
+            "actio",
+            "volitio",
+            "sensitiva",
+            "immediatum",
+            "intellectio",
+            "principium",
+            "paradoxum",
+            "operationis",
+            "chylum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Regius, Henricus (1598-1679)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "[Utrecht (nl)]",
+        "pid": "desc004/4300",
+        "extra": {
+            "alt_id": [
+                "AM4-346-300",
+                "AT240",
+                "EJB335"
+            ]
+        },
+        "date": "1641-05",
+        "language": "Latin"
+    },
+    "pid": "desc004/4300",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir Clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.149\">Queri sane non possum de tu\u00e2 et Domini <span class=\"rpername\" title=\"Raay, Johannes de (1622-1702)\">de Raey</span>\nhumanitate, quod meum nomen vestris Thesibus praemittere\nvolueritis; sed neque etiam scio qu\u00e2 ratione a me gratiae\nvobis agendae sint; et tantum video novum opus mihi\nimponi, quod nempe homines inde sint credituri, meas opiniones \u00e0 vestris non dissentire, atque adeo ab iis quae\nasservistis, pro viribus defendendis, me imposterum excusare\nnon debeam; et tanto diligentius ea quae legenda misisti\ndebeam examinare, ne quid in iis praetermittam, quod tueri\nrecusem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.259\">Primum itaque, quod ibi minus probo, est quod dicas\n<span class=\"i\">Animam homini esse triplicem;</span> hoc enim verbum, in me\u00e2\n<span class=\"pageBreak\"/>\nreligione, est haeresis; et rever\u00e0, seposit\u00e0 religione, contra\nLogicam etiam est, <span class=\"i\">animam</span> concipere tanquam genus, cujus\nspecies sint <span class=\"i\">mens, vis vegetativa, et vis motrix animalium.</span>\nPer <span class=\"i\">animam</span> enim <span class=\"i\">sensitivam</span> non aliud debes intelligere,\npraeter <span class=\"i\">vim motricem,</span> nisi illam cum <span class=\"i\">rationali</span> confundas.\nHaec autem <span class=\"i\">vis motrix \u00e0 vi vegetativ\u00e2</span> ne specie quidem differt;\nutraque autem toto genere a <span class=\"i\">mente</span> distat. Sed quia in re non\ndissentimus, ego rem ita explicarem.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.179\"><span class=\"i\">Anima</span> in homine unica est, nempe <span class=\"i\">rationalis;</span> neque\nenim actiones ullae humanae censendae sunt, nisi quae \u00e0\nratione dependent. <span class=\"i\">Vis</span> autem <span class=\"i\">vegetandi, et corporis movendi,</span>\nquae in plantis et brutis <span class=\"i\">anima vegetativa et sensitiva</span> appellantur, sunt quidem etiam in homine, sed non debent in\neo <span class=\"i\">animae</span> appellari, quia non sunt primum ejus actionum\nprincipium, et toto genere differunt ab <span class=\"i\">anim\u00e2 rationali.</span></p>\n<p lang=\"la\" n=\"p5\" r=\"1.327\"><span class=\"i\">Vis</span> autem <span class=\"i\">vegetativa</span> in homine nihil aliud est qu\u00e0m\ncerta partium corporis constitutio, quae etc.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p6\" r=\"1.103\">Et paulo post: <span class=\"i\">Vis</span> autem <span class=\"i\">sensitiva</span> est, etc.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.106\">Et postea: Hae duae itaque nihil aliud sunt qu\u00e0m corporis\nhumani, etc.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.048\">Et postea: Cumque <span class=\"i\">mens, sive anima rationalis,</span> \u00e0\ncorpore sit distincta etc., non immerito <span class=\"i\">sola</span> \u00e0 nobis <span class=\"i\">anima</span>\nappellatur.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.261\">Denique, ubi ais: <span class=\"i\">Volitio vero et intellectio differunt\ntantum, ut diversi circa diversa objecta agendi modi,</span> mallem:\n<span class=\"i\">differunt tantum ut actio et passio ejusdem substantiae.</span> Intellectio enim proprie mentis passio est, et volitio ejus actio;\nsed quia nihil unquam volumus, quin simul intelligamus, et\nvix etiam quicquam intelligimus, quin simul aliquid velimus, ideo non facile en iis passionem ab actione distinguimus.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.366\">Quod autem tuus <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Vo\u00ebtius</span> h\u00eec annotavit, nullo modo\ntibi adversatur. C\u00f9m enim dicunt Theologi nullam substantiam creatam esse immediatum suae operationis principium,\nhoc ita intelligunt, ut nulla creatura possit absque concursu\n<span class=\"pageBreak\"/>\nDei operari, non autem quod debeat habere facultatem\naliquam creatam, \u00e0 se distinctam, per quam operetur;\nabsurdum enim esset dicere istam facultatem creatam esse\nposse immediatum alicujus operationis principium, et\nipsam substantiam non posse.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.109\">Alia vero quae annotavit, in iis quae misisti non reperio,\nideoque nihil possum de ipsis judicare.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.236\">Ubi agis <span class=\"i\">de coloribus,</span> non video cur nigredinem ex\nillorum numero eximas, c\u00f9m alii etiam colores sint tant\u00f9m\nmodi. Sed dicerem tant\u00f9m: <span class=\"i\">nigredo etiam inter colores censeri\nsolet, sed tamen nihil aliud est qu\u00e0m certa dispositio, etc.</span></p>\n<p lang=\"la\" n=\"p13\" r=\"1.108\"><span class=\"i\">De judicio,</span> ubi ais: <span class=\"i\">Haec nisi accurata et exacta fuerit,\nnecessario in decidendo etc.,</span> pro <span class=\"i\">necessario</span> ponerem <span class=\"i\">facile.</span>\nEt paulo post, pro <span class=\"i\">itaque haec potest suspendi</span> etc., ponerem\n<span class=\"i\">atque haec</span> etc.; neque enim quae subjungis ex praecedentibus\ndeducuntur, ut verbum <span class=\"i\">itaque</span> videtur significare.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.196\">Quod dicis de affectibus, <span class=\"i\">illorum sedem esse in cerebro,</span>\n<span class=\"pageBreak\"/>\nest valde paradoxum, atque etiam, ut puto, contra tuam\nopinionem. Etsi enim spiritus moventes musculos veniant\n\u00e0 cerebro, sedes tamen affectuum sumenda est pro parte\ncorporis quae maxime ab illis alteratur, quae proculdubio est\ncor; et idcirco dicerem: <span class=\"i\">Affectuum, quatenus ad corpus\npertinent, sedes praecipua est in corde, quoniam illus praecipue\nab illis alteratur; sed quatenus etiam mentem afficiunt, est\ntant\u00f9m in cerebro, quoniam ab illo solo mens immediate pati\npotest.</span></p>\n<p lang=\"la\" n=\"p15\" r=\"1.203\">Paradoxum etiam est dicere, <span class=\"i\">receptionem esse actionem,</span>\nc\u00f9m rever\u00e2 tant\u00f9m sit passio actioni contraria; sed eadem\ntamen quae posuisti, videntur sic posse retineri: <span class=\"i\">Receptio\nest actio (vel potius passio) animalis automatica, qu\u00e2 motus\nrerum recipimus; hic enim, ad omnia quae in homine peraguntur sub uno genere comprehendenda, passiones cum actionibus\nconjunximus.</span></p>\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p16\" r=\"1.139\">Quae denique habes in fine <span class=\"i\">de temperie ad calidum aut\nfrigidum etc. deflectente,</span> non examinavi; quia nullis talibus,\ntanquam Evangelio, credendum puto.</p>\n<p lang=\"la\" n=\"p17\" r=\"1.164\">Gaudeo tuum respondentem recte functum fuisse officio,\nnec puto quicquam tibi esse metuendum ab iis qui contra\nte stilum exercebunt. Quaecumque mittes libenter legam, et\ncum solit\u00e2 me\u00e2 libertate, quicquid sensero, rescribam.\nNihil scripsi <span class=\"i\">de Centro gravitatis,</span> sed <span class=\"i\">de vario pondere gravium,</span> secundum varia \u00e0 centro terrae intervalla. Quod non\nhabeo nisi in libro, in quo multa alia simul compacta sunt;\nsed tamen, si legere vis, prim\u00e2 occasione qu\u00e2 D. <span class=\"rpername\" title=\"Surck, Anthonis van (1606-1666)\">Van Surck</span>\nUltrajectum ibit, illum ad te per ipsum transmittam.</p>\n<p lang=\"la\" n=\"p18\" r=\"1.310\">Non probo quod nolis <span class=\"i\">squammas piscium etc. vocari\ncorpora lucida, quia non impellunt ipsoemet globulos aethereos.</span>\n<span class=\"pageBreak\"/>\nId enim etiam non facit carbo ignitus, sed sola materia\nsubtilissima, quae tunc carbonis partes terrestres, tunc globulos illos aethereos impellit.</p>\n<p lang=\"la\" n=\"p19\" r=\"1.083\">Quod etiam <span class=\"i\">venae Mezera\u00efcae Chylum in Pancreate \u00e0\nvenis lacteis accipiant,</span> mihi non constat; nec sane affirmare\ndebes, nisi certissim\u00e2 experienti\u00e2 cognoveris, nec etiam e\u00e2\nde re scribere, tanquam si nullae venae lacteae ad hepar usque\nchylum deferant, quoniam sunt qui affirmant se id expertos,\net admodum verisimile mihi videtur.</p>\n<p lang=\"?\" n=\"p20\" r=\"1.012\">Vellem etiam ut ea deleres quae habes contra <span class=\"upername\">Waleum</span>\n<span class=\"i\">de motu cordis,</span> quia vir ille est pacificus, et tibi nihil gloriae\npotest accedere, ex eo quod ipsi contradicas.</p>\n<p lang=\"la\" n=\"p21\" r=\"1.234\">Non etiam tibi assentior, cum definis <span class=\"i\">actiones esse operationes ab homine vi animae et corporis factas;</span> sum enim\nunus ex illis qui negant hominem corpore intelligere. Nec\n<span class=\"pageBreak\"/>\nmoveor argumento quo contrarium probare contendis;\netsi enim mens impediatur \u00e0 corpore, ab illo tamen ad\nintellectionem rerum immaterialium juvari plane non potest,\nsed tantummodo impediri.</p>\n<p lang=\"la\" n=\"p22\" r=\"1.437\">De <span class=\"i\">Anim\u00e2</span> hominis <span class=\"i\">triplici</span> jam respondi in praecedentibus\nquas misi nudius-tertius, et idcirco h\u00eec tant\u00f9m addo, me\ntibi addictissimum semper futurum.</p>\n</div>\n"
+}

@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-05-20 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7433"
+            },
+            {
+                "score": "88%",
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0223"
+            },
+            {
+                "score": "88%",
+                "title": "1643-02-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6112"
+            },
+            {
+                "score": "88%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "88%",
+                "title": "1631-05-10 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1634"
+            },
+            {
+                "score": "88%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "88%",
+                "title": "1644-12-03 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7176"
+            },
+            {
+                "score": "88%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "87%",
+                "title": "1637-07-03 (Groot, Hugo de - Witten, Johan)",
+                "id": "groo001/3148"
+            },
+            {
+                "score": "87%",
+                "title": "1644-10-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7074"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lubecae",
+            "animi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "L\u00fcbeck (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7433",
+        "extra": {},
+        "date": "1645-05-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/7433",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.239\">Lubecae haec scribo, ubi a magistratibus maximi mihi honoris et animi summe benevoli exhibita sunt officia, paratus cras ire Wismariam, ut prima commoditate cum bono praesidio eam Colmariam, ubi nunc est dominus regni cancellarius, inde Stockholmiam. <span class=\"upername\">Christianus Cassius</span>, cum in via essem ad hanc urbem, obviam mihi processit et mecum hic fuit. Multa mihi signa dedit animi pergrati, et est in re bona, magna in gratia apud <span class=\"upername\">principem Holsatiae Johannem</span>, urbis Lubecae episcopum, ut nunc mos est loqui. Non credas quot in his locis nostri amantes repererim.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.239\">Deus uxorem tuam et liberos et <span class=\"rpername\" title=\"Losecaat, Frederik van (1583-1669)\">Losecatios</span> sospitet amicosque alios,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae [<span class=\"i\">sic</span>], 20 Maii novi Calendarii anni 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.125\"><span class=\"i\">Adres (volgens de uitgave der Epist):</span> <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmo Grotio</span>, iurisconsulto.</p>\n</div>\n"
+}

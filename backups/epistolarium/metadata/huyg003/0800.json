@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "nouuelles",
+            "response"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-04 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/0800"
+            },
+            {
+                "score": "77%",
+                "title": "1667-08-12 (Chapelain, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1596"
+            },
+            {
+                "score": "75%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "75%",
+                "title": "1669-10-17 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1765"
+            },
+            {
+                "score": "75%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "74%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "74%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "74%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "74%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "74%",
+                "title": "1659-02-23 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0591"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-11-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Chapelain, Jean (1595-1674)",
+        "pid": "huyg003/0800",
+        "language": "French"
+    },
+    "pid": "huyg003/0800",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Jeudy martin 4 Nouembre.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.377\">J'enuoye, Monsieur, apprendre des nouuelles de vostre sante et vous prier de vouloir mettre sous vostre enueloppe de demain la Response que je fais a nostre Amy et de bien recommander quon la rende auec soin a son addresse. Elle ne grossira guere vostre paquet, lequel vous m'enuoyer\u00e9s par vostre valet afin que je le face conduire par le mien a la rue Quiquempoix au bureau de cette poste.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.483\">Si vous trouu\u00e9s aussi a propos de menuoyer vn Exemplaire de vostre response a <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachio de diuinis</span> pour Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Monmor</span> je le luy enuoyerois de vostre part et cela me semble de la bienseance.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.365\">Quand vous visiter\u00e9s Monsieur vostre Ambassadeur presses le au nom de tous les habiles curieux de donner enfin sa Relation des nouuelles Descouuertes au Midy. Il sen fera honneur et a son Pa\u00efs en faisant ce present au public.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.444\">Je suis a vous sans reserue.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\"><span class=\"rpername\" title=\"Chapelain, Jean (1595-1674)\">Chapelain</span>.</p>\n</div>\n</div>\n"
+}

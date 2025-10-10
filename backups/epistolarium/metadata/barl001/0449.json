@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-08-20 (Barlaeus, Caspar - Neuhusius, R.)",
+                "id": "barl001/0449"
+            },
+            {
+                "score": "82%",
+                "title": "1634 (Groot, Hugo de - Conring, Hermann)",
+                "id": "groo001/1906"
+            },
+            {
+                "score": "81%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "80%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "80%",
+                "title": "1620-11-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0607"
+            },
+            {
+                "score": "80%",
+                "title": "1607-01 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0093"
+            },
+            {
+                "score": "80%",
+                "title": "1614-05-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0334"
+            },
+            {
+                "score": "80%",
+                "title": "1612-02-22 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0226"
+            },
+            {
+                "score": "80%",
+                "title": "1614-05-13 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0337"
+            },
+            {
+                "score": "79%",
+                "title": "1630-06-01 (Groot, Hugo de - Mesmes, Henri de)",
+                "id": "groo001/1509"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "loqui",
+            "involvere",
+            "eloquentiae",
+            "dicendi",
+            "poetae"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Neuhusius, R. (fl. 1639-1642)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "?",
+        "pid": "barl001/0449",
+        "extra": {},
+        "date": "1642-08-20",
+        "language": "Latin"
+    },
+    "pid": "barl001/0449",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.209\">Pergis, doctissime <span class=\"upername\">Neuhusi</span>, bene mereri de juventute. Nuper Poetam egisti, & quae in Parnasso somniasti vates publici juris fecisti. Placuere haec ob facilitatem & perspicuitatem, quae duo uti in pluribus hujus seculi poetis merito desideres, ita in tuo versu apparent maxime. Saxa & lapides loqui infra laudem boni Poetae est, uti & tenebris involvere veritatem apertam. Utrumque mecum caves, qui nec salebrosus esse studeo, nec obscurus. Nunc quae Rhetorum pulpam sapiant promittis, & eloquentiae tyrocinium. Ita veterem artem revocas, & illud dicendi genus, quo</p>\n<div class=\"poem\" lang=\"?\">\nAgrestes homines sacer interpresque Deorum<br/>\nSedibus & foedo victu deterruit Orpheus.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.262\">Loqui omnium est: sed ita loqui, uti tu loquentes facis tuos, paucorum. Nempe doces bellariis & crustulis involvere quae persuasa vis, & sesama & papavera spargere in minus sapidam orationem, illos imitatus, qui saccharo incrustant amariorem medicinam, & dum dulcedine aliqua alliciunt, ingerunt valetudini salutaria. Omnes mimi sumus & agyrtae, hic carmine, alter oratione trahit auditorem. fascinum quisque suum adhibet, ut fidem inveniat & gratiam. Habent suum Poetae, habent suum Oratores. Vox & dictio omnis ad lenocinia componitur, nec satis est haec nos scire, docemus ea juventutem & tyronibus instillamus. Suadae medullam, quae expectoret \u03c4\u1f70 \u03c0\u1f71\u03b8\u03b7 [<span class=\"i\">affectus,</span>] & leniat animi impetus. Utilia haec sunt iis, quorum muneris est ad alios loqui. Quamobrem gratias tibi debent quotquot tuis artibus discent, vel meliora suadere peccanti populo, vel jus suum cuique asserere, vel Principibus salubria consulere, vel ad gloriam famamque publice de quovis argumento verba facere. Addis Epistolarum tuarum libris Gymnasium Eloquentiae parentis tui, ut ostendas fortes fortibus, etiam Rhetores Rhetoribus nasci. Mirum illam dicendi vim etiam cum sanguine propagari. Adeo bene loqui vobis proprium est, ut natus videaris Rhetor potius, quam factus. A me vicissim accipe poematia haec, quae saepius egerimus quasi pituitam matutinam. Sin minus elaborate sunt, crede esse de fungorum genere, quos natura praecipitat verius, quam studio efformat.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.014\">Vale, & saepius procellis istiusmodi litterariis e Septentrione in me irrue. Amstelod. 19 Aug. 1642.</p>\n</div>\n</div>\n"
+}

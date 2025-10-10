@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "liures",
+            "somme"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-11-20 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1497"
+            },
+            {
+                "score": "75%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "73%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "73%",
+                "title": "1661-09-16 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0888"
+            },
+            {
+                "score": "73%",
+                "title": "1665-10-04 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1474"
+            },
+            {
+                "score": "73%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "73%",
+                "title": "1688-02-05 (Huygens, Christiaan - Lannion, de)",
+                "id": "huyg003/2513"
+            },
+            {
+                "score": "72%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            },
+            {
+                "score": "72%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "72%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-11-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Habert de Montmort, Henri Louis (1600-1679)",
+        "pid": "huyg003/1497",
+        "language": "French"
+    },
+    "pid": "huyg003/1497",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.524\">Vous receurez les dix liures restans par la mesme voye que jay enuoye la lettre des trente Louis. J'aurois fourni non seulement cette somme mais telle autre qui meust est\u00e9 prescripte. Mais on mauoit asseur\u00e9 que cette somme estoit suffisante pour tout le Payement. Je suis bien fach\u00e9 de tous ces retardemens qui ne viennent point de ma faute. Jescris a Monsieur vostre pere par la Poste Et jattends auec jmpatience lhonneur quon me faict esperer de vous veoir icy. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.413\">Vostre treshumble et tresobeissant Seruiteur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Paris ce 20 Nouembre 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.261\">Jay donn\u00e9 ici dix liures</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.477\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zuylichen</span> demeurant chez Monsieur <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span> A la Haye.</p>\n</div>\n"
+}

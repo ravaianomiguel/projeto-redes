@@ -1,0 +1,100 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-12-08 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0023"
+            },
+            {
+                "score": "80%",
+                "title": "1646-05-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7537"
+            },
+            {
+                "score": "79%",
+                "title": "1646-03-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7522"
+            },
+            {
+                "score": "78%",
+                "title": "1647-01-08 (Mersenne, Marin - Huygens, Christiaan)",
+                "id": "huyg003/0025"
+            },
+            {
+                "score": "78%",
+                "title": "1646-03-22 (Mersenne, Marin - Descartes, Ren\u00e9)",
+                "id": "desc004/8528"
+            },
+            {
+                "score": "78%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "78%",
+                "title": "1646-10-12 (Mersenne, Marin - Huygens, Constantijn)",
+                "id": "huyg003/0013"
+            },
+            {
+                "score": "77%",
+                "title": "1646-12-23 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0023b"
+            },
+            {
+                "score": "77%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "77%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "77%",
+                "title": "1646-09 (Roberval, Gilles Personne de - Descartes, Ren\u00e9)",
+                "id": "desc004/7551"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "triangle",
+            "funependule",
+            "site",
+            "exemple",
+            "agitation",
+            "suspendu",
+            "gle",
+            "balancant",
+            "vibrations",
+            "centre",
+            "scoten",
+            "vniverselle",
+            "oubien",
+            "percussion",
+            "filet",
+            "trouuer",
+            "vibration",
+            "pendu",
+            "source",
+            "corps"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Mersenne, Marin (1588-1648)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "huyg003/0023",
+        "extra": {},
+        "date": "1646-12-08",
+        "language": "French"
+    },
+    "pid": "huyg003/0023",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.556\">i'eusse plustost satisfait \u00e0 vostre desir pour ce qui concerne le centre de percussion, ou d'agitation des corps suspendus qui ont leurs vibrations libres comme le plomb pendu \u00e0 vn filet suspendu lequel i'appelle <span class=\"i\">funependule</span>, pour fuyre les circonlucutions, mais parcequ'il y a tant de differentes figures dans les corps qui font tousiours de nouuelles dificultez, ie ne voy pas q'une seule regle y puisse satisfaire, si ce n'est celle que Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>, le plus excellent esprit du monde \u00e0 mon aduis, a donn\u00e9, la quelle ie vous repeterois icy, si ie ne croiois qu'ayant cette source inepuisable \u00e0 commandement, puisque ie scay qu'il est vostre amy jntime, ce seroit vous faire tort comme \u00e0 luy aussi, de vous enuoyer d'icy ce que vous auez bien plus proche & de vous faire boire d'un ruisseau, quand vous auez la source chez vous.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.339\">Ie vous diray seulement que pour la pratique, si tost que ie veux trouuer le centre d'agitation d'un corps donn\u00e9, par exemple d'une sphere, demisphere, cylindre, cone, secteur de cercle, triangle, etc. lesquels ie suppose mat\u00e9rielles comme de plomb, de bois, etc. ie prens vne funependule que ie peux alonger ou accourcir en vn moment que ie veux par le moyen d'un noeud coulant et si tost que i'ay trouue la longueur de ce filet, en sorte que ses vibrations se sont en mesme temps que celles du corps suspendu, par exemple d'un triangle, ie conclus\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill41.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill41.gif\"/></div>\nque ce triangle a son centre de percussion ou d'agitation, au lieu o\u00f9 ce funependule descend sur ce triangle. Vn exemple vous fera comprendre tout cecy, mieux q'un discours plus long. Soit done le triangle <span class=\"math\">ABC</span>, pendu a quelque clou par vn trou qui luy donne la libert\u00e9 de se balancer hinc inde, si le funependule dont chasque tour ou vibration est egal a chaque vibration de ce triangle, estant apliqu\u00e9 sur l'axe <span class=\"math\">BD</span> prolong\u00e9 \u00e0 l'infini vers <span class=\"math\">E</span>, monstre le centre de percussion, s'il descend de <span class=\"math\">B</span> en <span class=\"math\">D</span>, le centre d'agitation est au point <span class=\"math\">D</span> dans le triangle, si au point <span class=\"math\">E</span>, il est en <span class=\"math\">E</span> hors le triangle, et ainsi des autres corps.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.238\">Et de cela i'en attends vostre jugement, pour la demonstration si vous pouuez la trouuer <span class=\"math\">A</span> quoy Mr. <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Scoten</span>, lequel ie sal\u00fce, vous pourra ayder auec son heu reuse Analyse, oubien Mr. <span class=\"rpername\" title=\"Pell, John (1610-1685)\">Pell</span> tresexcellent Analyste.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.429\">Et pour ce suiet ie m'en vais vous descouurir tous les biais, suiuant lesquels il faut considerer ces corps balancez, affin que vostre demonstration, ou maniere\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill42.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill42.gif\"/></div>\nde trouver lesdictes centres sans vniverselle, ou qu'elle ayt du moins gle <span class=\"math\">ABC</span>. par exemple de 160 deassin de fuir l'irregularit\u00e9.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.300\">Ce triangle se peut mouuoir en l'axe <span class=\"math\">DE</span>, auquel il est suspendu en <span class=\"math\">C</span> aille et monte vers <span class=\"math\">E</span>, et puis de se balancant autour dun aissieu <span class=\"math\">DE</span>, tornast autour de <span class=\"math\">DE</span>, en sorte <span class=\"math\">DE</span>, mais luy fust tousiours paral ment ou les vibrations de ce trian-2<span class=\"sup\">d</span> site. Car au j<span class=\"sup\">r</span> site le funependule <span class=\"math\">AF</span>, est a dire qu'il viendra par ou centre d'agitation de ce trianses vibrations si viste, que le funcl'ayde de mes funependules soit des cas differents. soit dans le triangrez \u00e0 l'angle A; et soit jsoscele,</p>\n\n<p lang=\"fr\" n=\"p7\" r=\"1.348\">2 facons, o\u00f9 en s'approchant de <span class=\"math\">A</span>, en sorte que la corne ou l'angle <span class=\"math\">B</span> vers <span class=\"math\">D</span>, en se balancant. oubien comme si vous imaginiez que <span class=\"math\">BC</span> que <span class=\"math\">BC</span> ne s'approchast point de lele. Au premier site le mouuegle sont beaucoup plus lentes qu'au sera plus que quadruple de l'axe exemple en <span class=\"math\">G</span>, qui sera le poinct gle: et au 2<span class=\"sup\">d</span> site, le triangle sera pendule sera plus court que <span class=\"math\">AF</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.419\">Comme vous pouuez aysement experimenter auec dit triangle de carton, ou de bois, qui vous feront tourner le tout au doigt, comme l'on dit ordinairement. Or outre ces 2 considerations, le triangle peut aussi estre suspendu par d'autres lieux, par exemple par la base en cette fa\u00e7on, en <span class=\"math\">A</span>, ou bien par l'une des\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill43.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill43.gif\"/></div>\ncornes ascauoir par <span class=\"math\">B</span> ou par <span class=\"math\">C</span>; ce qui donne des nouuelles considerations ausquelles vous penserez. Et si quelque regle se peut trouuer aussi vniverselle pour le desterminer geometriquement comme est mon filet pour le trouuer par experiment vous m'en ferez part, I' attends cependant ce que vous m'auez fait esperer de la chorde ou chaisne, qui press\u00e9e fait la parabole.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.549\">J'ay bien peur que mon griffonement soit si mauuais, que vous ne puissiez le lire, Mr. <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Scoten</span> vous aydera; si vous estiez aussi bien \u00e0 la Haye qu' \u00e0 Leyden Monsieur vostre pere vous osteroit de cette peine.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.352\">Nous sommes icy a dautres speculations, ascavoir de donner telle distance qu'on voudra entre des nombres donnez, dans laquelle distance ou difference il ne se rencontre aucun nombre premier: par exemple donner 100000000000 nombres qui se\nsuiuent immediatement, dont nul ne soit premier. C'est vne chose effroyable que cette speculation de nombres tant pour la difficult\u00e9 que pour l'immensit\u00e9. Et ie croy que dieu est si immense que si nous envisagions vn seul rayon de son jmmensit\u00e9, nous mourions tout soudain ou d'effroy, ou d'admiration et desperation.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.639\">Excusez s'il vous plaist ma longueur et me croyez tousiours tant pour l'affection que ie porte a Monsieur vostre pere, que pour vos vertus que i'admire</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p12\" r=\"1.438\">Vostre treshumble seruiteur <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne M.</span></p>\n<p lang=\"?\" n=\"p13\" r=\"1.000\">Ce 8 Decembre 1646.</p>\n</div>\n<p lang=\"fr\" n=\"p14\" r=\"1.461\">Je vous souhaitte le nouuel an fauorable.</p>\n</div>\n"
+}

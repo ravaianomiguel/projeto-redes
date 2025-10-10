@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-05-01 (Huygens, Constantijn - B\u00e9ranger, Pierre de)",
+                "id": "huyg001/6971"
+            },
+            {
+                "score": "61%",
+                "title": "1657-06-04 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5543"
+            },
+            {
+                "score": "60%",
+                "title": "1679-06-21 (Huygens, Constantijn - Brederode, Hedwig Agnes van)",
+                "id": "huyg001/7123"
+            },
+            {
+                "score": "60%",
+                "title": "1668-10-11 (Huygens, Constantijn - Boreel)",
+                "id": "huyg001/6681"
+            },
+            {
+                "score": "60%",
+                "title": "1663-03-30 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6054"
+            },
+            {
+                "score": "59%",
+                "title": "1667-02-03 (Huygens, Constantijn - Beuningen, Coenraad van)",
+                "id": "huyg001/6599"
+            },
+            {
+                "score": "58%",
+                "title": "1676-06-18 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/7024"
+            },
+            {
+                "score": "57%",
+                "title": "1673-03-16 (Huygens, Constantijn - Leiden van Leeuwen, Dirck van)",
+                "id": "huyg001/6888"
+            },
+            {
+                "score": "55%",
+                "title": "1665-11-20 (Huygens, Constantijn - Salm, Frederik van)",
+                "id": "huyg001/6474"
+            },
+            {
+                "score": "54%",
+                "title": "1642-12-17 (Duyck, Cornelia - Huygens, Constantijn)",
+                "id": "huyg001/3199"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-05-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "B\u00e9ranger, Pierre de (fl. 1664-1682)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6971",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6971",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.193\">Ik condoleer u met het verlies van uw zoon; houd u als een dapper soldaat onder al de slagen, die u treffen.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.221\">A la Haye, ce prem.<span class=\"sup\">r</span> de May 1675.</p>\n</div>\n</div>\n"
+}

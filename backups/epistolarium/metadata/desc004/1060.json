@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Stampioen, Jan Janszn. (1610-1653)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1060",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Rotterdam (nl)]",
+        "extra": {
+            "alt_id": [
+                "AM1-246-060",
+                "AT051",
+                "EJB069"
+            ]
+        },
+        "date": "1633-12",
+        "language": "French"
+    },
+    "pid": "desc004/1060",
+    "keywords": {
+        "words": [
+            "c\u00f4t\u00e9s",
+            "unit\u00e9s",
+            "pentagones",
+            "algebra",
+            "faces",
+            "contienne",
+            "triangles",
+            "nombres",
+            "expriment",
+            "triangle",
+            "sph\u00e8res",
+            "figur\u00e9",
+            "chercher",
+            "rationaux",
+            "question",
+            "nombre",
+            "racine",
+            "corps",
+            "\u00e9gal",
+            "pappus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1633-12 (Descartes, Ren\u00e9 - Stampioen, Jan Janszn.)",
+                "score": "100%",
+                "id": "desc004/1060"
+            },
+            {
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Fr\u00e9nicle de Bessy, Bernard)",
+                "score": "84%",
+                "id": "desc004/3189"
+            },
+            {
+                "title": "1638-11/1639-02 (Descartes, Ren\u00e9 - Schooten, Frans van)",
+                "score": "84%",
+                "id": "desc004/3188"
+            },
+            {
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "84%",
+                "id": "desc004/2166"
+            },
+            {
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "83%",
+                "id": "desc004/2165"
+            },
+            {
+                "title": "1643-11 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "83%",
+                "id": "desc004/6408"
+            },
+            {
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "score": "83%",
+                "id": "desc004/5339"
+            },
+            {
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "82%",
+                "id": "desc004/3198"
+            },
+            {
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "score": "81%",
+                "id": "desc004/3193"
+            },
+            {
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "score": "81%",
+                "id": "desc004/8682"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.608\">Encore que j'aie fort peu \u00e9tudi\u00e9 aux Math\u00e9matiques et\nm\u00eame que je fuie les occasions de m'y exercer le plus qu'il\nm'est possible, \u00e0 cause du temps qu'elles emportent, toutefois j'ai cru \u00eatre oblig\u00e9 d'examiner votre question, puisque\nvous avez pris la peine de me l'envoyer tout expr\u00e8s. Et je\ntrouve que la proportion, qui est entre le moindre c\u00f4t\u00e9 du\ntriangle <span class=\"math\">ABC</span> et le plus grand, est comme l'unit\u00e9 \u00e0 l'une des\ndeux racines qui peuvent \u00eatre tir\u00e9es de cette \u00e9quation:\n<span class=\"figure\"><img alt=\"[AM1L060F002.gif]\" height=\"17\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM1L060F002.gif\" width=\"536\"/></span></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.432\">Ensuite de quoi il est ais\u00e9 de trouver la quantit\u00e9 des\n<div class=\"figure\"><img alt=\"[AT1-276a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-276a.gif\"/></div>\ntrois c\u00f4t\u00e9s de ce triangle, d'autant que, prenant <span class=\"math\">BH</span> \u00e9gal \u00e0\n<span class=\"math\">BG</span> et <span class=\"math\">CI</span> \u00e9gal \u00e0 <span class=\"math\">CF</span>, le carr\u00e9 de <span class=\"math\">GF</span> multipli\u00e9 par le qua<span class=\"pageBreak\"/>druple de <span class=\"math\">HD</span> est \u00e9gal au carr\u00e9 de <span class=\"math\">MN</span> multipli\u00e9 par\n<span class=\"math\">BC + 2GF</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.456\">Je ne d\u00e9termine point plus pr\u00e9cis\u00e9ment la valeur de cette\nracine; car, encore que je puisse savoir des r\u00e8gles g\u00e9n\u00e9rales et\nsuffisantes pour la trouver, telle qu'elle puisse \u00eatre, toutefois\nparce que je n'en sache point qui ne soient longues, principalement s'il est question d'examiner si cette racine s'exprime par quelques binomes ou autres nombres irrationaux,\nje me dispense volontiers de ce travail. Que si pourtant\nvous n'\u00eates pas satisfait sans cela, je m'offre de prendre\n\u00e0 quelque jour le loisir de la chercher, ou bien de la faire\nchercher par quelque autre.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.497\">Mais, puisque vous d\u00e8sirez que je vous propose aussi\nquelque question, je demande quel est le diam\u00e8tre d'une\nsph\u00e8re creuse ou concave, la plus petite qui se puisse trouver,\ndans laquelle soient enferm\u00e9es quatre autres sph\u00e8res, dont\nl'une contienne un corps solide qui ait 26 faces, \u00e0 savoir\n8 triangulaires et 18 carr\u00e9es, et que l'autre contienne un\nautre corps solide qui ait pour ses faces 20 triangles et\n12 d\u00e9cagones, que la troisi\u00e8me en contienne un qui ait\n20 hexagones et 12 pentagones, et la quatri\u00e8me un qui ait\n20 triangles, 30 carr\u00e9s et 12 pentagones.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.605\">Pour les c\u00f4t\u00e9s de ces faces, tous ceux d'un m\u00eame corps\nsont \u00e9gaux entre eux, et pour d\u00e9terminer la proportion qui\nest entre ceux des divers corps, j'ai un triangle dont les trois\nc\u00f4t\u00e9s sont l'un \u00e0 l'autre comme trois nombres rationaux, et\noutre ce, l'un des angles est aussi \u00e0 l'angle droit comme un\nnombre \u00e0 un autre, et je sais qu'il ne se peut trouver d'autres\ntels triangles, c'est-\u00e0-dire dont les trois c\u00f4t\u00e9s et l'un des\nangles se puissent exprimer par nombres rationaux, desquels\nla circonf\u00e9rence soit moindre que celle de celui-ci.</p>\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p7\" r=\"1.333\">Cherchant combien les termes d'algebra, qui expriment la\nracine du nombre figur\u00e9 qui repr\u00e9sente le corps compos\u00e9 de\n20 triangles et 12 pentagones, contiennent d'unit\u00e9s:</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.352\">(Lequel est nombre figur\u00e9 comme 5, 12, 22, sont nombres\npentagonaux et <span class=\"figure\"><img alt=\"[AM1L060F011.gif]\" height=\"41\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AM1L060F011.gif\" width=\"82\"/></span> sont les termes d'algebra qui\nexpriment leurs racines, et ils contiennent 6 unit\u00e9s).</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.559\">Or le c\u00f4t\u00e9 de l'un des corps inscrits ou contenus dans\nles quatre sph\u00e8res s'exprime par un nombre entier qui\ncontient autant d'unit\u00e9s que ce nombre d'algebra qu'il faut\nchercher, et ceux des trois autres s'expriment par les m\u00eames\nnombres que les trois c\u00f4t\u00e9s de ce triangle.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.262\">Il n'y a rien en tout ceci qui ne soit simple ni qui aille\njusques aux \u00e9quations cubiques.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.469\">Si vous d\u00e9sirez une question qui s'\u00e9tende plus loin, je ne\nvous en saurais envoyer de plus c\u00e9l\u00e8bre que celle qui a \u00e9t\u00e9\npropos\u00e9e \u00e0 toute la post\u00e9rit\u00e9 par <span class=\"rpername\" title=\"Pappus (290-350)\">Pappus</span>, et dont je fus particuli\u00e8rement averti, il y environ deux ans, par M. <span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golius</span>,\nprofesseur \u00e0 Leyden. Je la mettrai ici aux m\u00eames termes que\n<span class=\"pageBreak\"/>\nje la con\u00e7us pour lui en la r\u00e9ponse que je lui envoyai, car\nil me semble que ceux de <span class=\"rpername\" title=\"Pappus (290-350)\">Pappus</span> sont plus obscurs et je n'en\nai pas le livre.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.679\">Au reste je vous prie de croire que je ne vous envoie\npoint ces questions pour vous donner la peine de les chercher,\nmais seulement pour satisfaire \u00e0 votre d\u00e9sir; car, \u00e9tant particuli\u00e8rement affectionn\u00e9 aux Math\u00e9matiques, je vous assure\nque toutes les personnes qui y excellent me sont ch\u00e8res, et je suis,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p13\" r=\"1.000\">Monsieur...</p>\n</div>\n</div>\n"
+}

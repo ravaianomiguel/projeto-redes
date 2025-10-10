@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6948"
+            },
+            {
+                "score": "90%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "90%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            },
+            {
+                "score": "90%",
+                "title": "1640-05-26 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4662"
+            },
+            {
+                "score": "90%",
+                "title": "1640-05-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4665"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-28 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6109"
+            },
+            {
+                "score": "89%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "89%",
+                "title": "1637-02-12 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/2959"
+            },
+            {
+                "score": "89%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "89%",
+                "title": "1639-08-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4258"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "parlamentum",
+            "legati",
+            "spes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6948",
+        "extra": {},
+        "date": "1644-07-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/6948",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.170\">De Gravelinga spes omnes bonae sunt. Mensis adhuc unius labor restat. Sed <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">principem Arausionensem</span> nihil aliud quam spectatorem agere dolet Gallis. Avide exspectabo noscere quousque itura sit classis armata Batavorum, in septentrionem missa, quomodoque se gestura adversum Suedos et Danos. Regis Angliae res non optimae sunt et si in Hiberniam abit, evertet Anglorum pro se studia. Interim non Batavi tantum legati, sed et Hispanicus id quod Londinii est parlamentum pro vero legitimoque agnovit, non sine aliquo in res regis praeiudicio.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.167\">Miror in tanta edictorum copia non potuisse omitti privilegium in me latum contra XII tabulas. Signum id est esse ibi adhuc multos in nos male animatos. Dominum <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogardum</span> velim leniter interpellari et promoveri omnibus modis editiones nostras. De\nCerizantio nihildum liquidi video; attamen mihi non metuo.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.084\">Deus te, tuam tuosque servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 9 Iulii 1644.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.133\">Seditio plebis adversum tributum ad nova aedificia nescio an plane exstincta sit; consedit sane ad reginae huc reditum, et parlamentum laborat, ut rationes inveniantur placandae plebi. De Gravelingae obsidione spes pulchrae. De quadringentis quos in urbem intromittere <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Picolominaeus</span> voluerat, aegre XX penetrarunt; caeteri aut capti aut caesi. Et opera bene procedunt Batavis monstratoribus. Legati Hispanici nomine regnorum Castellae, Arragoniae et aliorum gravissimas Romam querelas detulere de aulae Romanae rapinis ad canonum eversionem comparatis.</p>\n</div>\n"
+}

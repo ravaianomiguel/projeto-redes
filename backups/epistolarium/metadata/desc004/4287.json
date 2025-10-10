@@ -1,0 +1,105 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-01-21 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4287"
+            },
+            {
+                "score": "94%",
+                "title": "1641-02-07 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4289"
+            },
+            {
+                "score": "85%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "84%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "79%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "78%",
+                "title": "1670-11 (Leibniz, Gottfried Wilhelm - Oldenburg, Henry)",
+                "id": "huyg003/1821"
+            },
+            {
+                "score": "77%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "77%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Ciermans, Johannes)",
+                "id": "desc004/2151"
+            },
+            {
+                "score": "77%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "77%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "pilae",
+            "qu\u00e0m",
+            "c\u00f9m",
+            "pila",
+            "velocitatis",
+            "null\u00e0",
+            "deorsum",
+            "celeritatis",
+            "angulos",
+            "reflexionem",
+            "aquam",
+            "plan\u00e8",
+            "anguli",
+            "terram",
+            "resultum",
+            "facili\u00f9s",
+            "mulctari",
+            "permeat",
+            "sinum",
+            "computandam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id",
+            "intermediary"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Hobbes, Thomas (1588-1679)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/4287",
+        "extra": {
+            "intermediary": "mersenne.marin.1588-1648",
+            "alt_id": [
+                "AM4-257-287",
+                "AT228",
+                "EJB323"
+            ]
+        },
+        "date": "1641-01-21",
+        "language": "Latin"
+    },
+    "pid": "desc004/4287",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Reverendissime Pater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.149\">Legi partem epistolae ad Vestram Reverentiam ex Angli\u00e2\nmissae, h6icque \u00e0 D. <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">de Zuylichem</span> mihi concessae; et valde\nmiratus sum quod, c\u00f9m ex modo scribendi ejus author\ningeniosus et doctus appareat, in null\u00e0 tamen re, quam ut\nsuam proponat, \u00e0 veritate non aberrare videatur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.171\">Omittam initium de anim\u00e2 et Deo corporeis, de spiritu\ninterno, et reliquis quae me non tangunt. Etsi enim dicat\nmateriam meam subtilem eamdem esse cum suo spiritu\ninterno, non possum tamen id agnoscere: primo, quia\n<span class=\"pageBreak\"/>\nillud facit causam duritiei, c\u00f9m mea poti\u00f9s e contra mollitiei\nsit causa; deinde, quia non video qu\u00e2 ratione iste spiritus\nvalde mobilis corporibus duris ita includi possit, ut nun<div class=\"figure\"><img alt=\"[AT3-288a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT3-288a.gif\"/></div>\nquam ex iis egrediatur, nec quomodo ingrediatur\nmollia, c\u00f9m durescunt. Sed venio ad ea quae\nscribit contra <span class=\"i\">Dioptricam.</span></p>\n<p lang=\"la\" n=\"p4\" r=\"1.335\">In primis ait me clari\u00f9s locutum fuisse, si,\npro <span class=\"i\">determinatione, motum determinatum</span> dixissem. Qu\u00e2 in re ipsi non assentior: etsi enim\ndici possit velocitatem pilae ab <span class=\"math\">A</span> ad <span class=\"math\">B</span> componi\nex duabus aliis, ab <span class=\"math\">A</span> ad <span class=\"math\">H</span>, et ab <span class=\"math\">A</span> ad <span class=\"math\">C</span>,\nabstinendum tamen esse putavi ab isto modo\nloquendi, ne fort\u00e8 ita intelligeretur, ut istarum\nvelocitatum in motu sic composito quantitas, et unius ad\nalteram proportio, remaneret; quod nullo modo est verum.\nNam si, exempli caus\u00e2, ponamus pilam ab <span class=\"math\">A</span> ferri dextrorsum\nuno gradu celeritatis, et deorsum uno etiam gradu, perveniet\nad <span class=\"math\">B</span> cum duobus gradibus celeritatis, eodem tempore quo\n<span class=\"pageBreak\"/>\nalia, quae feretur etiam ab <span class=\"math\">A</span> dextrorsum uno gradu celeritatis et deorsum duobus, perveniet ad <span class=\"math\">G</span> cum tribus gradibus celeritatis: unde sequeretur lineam <span class=\"math\">AB</span> esse ad <span class=\"math\">AG</span>\nut 2 ad 3, quae tamen est ut 2 ad <span class=\"math\">\u221a10</span>, etc.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.147\">Quod ait postea, <span class=\"i\">terram tollere celeritatem deorsum,</span> est\ncontra hypothesim: supposui enim nihil plan\u00e8 de celeritate\ndetrahi; et contra omnem experientiam: alioqui enim pila,\nperpendiculariter in terram incidens, nunquam resiliret.\nNull\u00e0 igitur in parte laborat mea demonstratio; sed ille\nseipsum valde fefellit, quia motum \u00e0 determinatione non\ndistinxit: motus enim ipse nullo modo minui debet, ut\nreflexio fiat ad angulos accurat\u00e8 aequales.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.253\">Praetere\u00e0 id quod assumpsit, <span class=\"i\">null\u00e0 vi amoveri quod non\ncedit levissimae,</span> nullam habet speciem veritatis; quis enim\ncredat, exempli grati\u00e0, in bilance pondus centum librarum\n<span class=\"pageBreak\"/>\naliquantulum cedere ponderi unius librae in ali\u00e0 lancis parte\npositae, quoniam cedit ponderi 200 librarum? Concedo\ntamen libenter partem terrae, in quam pila impingit, aliquantulum vi cedere, ut etiam partem pilae in terram impingentem non nihil introrsum recurvari, ac deinde, quia terra et\npila restituunt se post ictum, ex hoc juvari resultum pilae;\nsed affirmo hunc resultum magis semper impediri ab ist\u00e0\nincurvatione pilae et terrae, qu\u00e0m ab ejus restitutione juvetur; atque ex eo posse demonstrari reflexionem pilae,\naliorumque ejusmodi corporum non extrem\u00e8 durorum, nunquam fieri ad angulos accurat\u00e8 aequales. Sed, absque demonstratione, facil\u00e8 est experiri pilas molliores non tam alt\u00e8\nresilire, nec ad tam magnos angulos, qu\u00e0m duriores. Inde\npatet qu\u00e0m perper\u00e0m adducat istam terrae mollitiem ad\naequalitatem angulorum demonstrandam; praesertim c\u00f9m\nex e\u00e2 sequatur, si terra et pila tam durae essent, ut nullo\nmodo cederent, nullam fore reflexionem; quod est incredibile. Patet etiam qu\u00e0m merit\u00f2 ego et terram et pilam per<span class=\"pageBreak\"/>fect\u00e8 duras assumpserim, ut res sub examen mathematicum\ncadere possit.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.216\">Non foelicior est circa reflexionem, c\u00f9m distinguit eam\nquae fit quando corpus motum permeat media ipsummet,\nab e\u00e0 quae fit quando non permeat; utraque enim fit versus\neamdem partem, \u00e0 corpore ejusdem generis. Nec satis\nintellexit id quod scripsi e\u00e0 de re. Non enim dico lumen\nfacili\u00f9s propagari in denso qu\u00e0m in raro; sed in duro (in\nquo scilicet materia subtilis non communicat motum suum\nparietibus meatuum quibus inest) qu\u00e0m in molli, sive hoc\nsit rarius, sive densius; habeoque ejus rei et experientiam et\ndemonstrationem, tam de ipso lumine, qu\u00e0m de corporibus\nquae tactu sentiuntur. Nec valet exceptio ex tapetis asperitate desumpta; in tapete enim ex serico vel vorio nullo\nmodo aspero idem continget. Quod ait ab amico suo esse\n<span class=\"pageBreak\"/>\ndemonstratum non vidi, nec ideo possum de eo judicare.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.232\">Miror ver\u00f2 quod subjungat meam demonstrationem\nnon esse legitimam, c\u00f9m tamen nihil plan\u00e8 afferat ad eam\nimpugnandam, nisi quod dicat quaedam repugnare experientiae, quae cum experienti\u00e0 consentiunt, et sunt verissima.\nSed non videtur advertisse differentiam quae est inter\nrefractionem pilae, aliorumve corporum in aquam incidentium, et refractionem luminis, c\u00f9m tamen sit duplex et\nmaxima. Primo, quia una refractio fit versus perpendicularem, alia modo contrario; et c\u00f9m radii luminis terti\u00e0 sui\nimpet\u00f9s parte, aut circiter, facili\u00f9s per aquam transeant\nqu\u00e0m per a\u00ebrem, non tamen ideo pila mulctari debet, ab\ne\u00e2dem aqu\u00e2, terti\u00e2 parte suae velocitatis, nullaque est inter\nista duo connexio. Deinde, quia lumen quidem debile non ad\nalios angulos, qu\u00e0m forte, ab e\u00e2dem aqu\u00e2 refringitur; sed\n<span class=\"pageBreak\"/>\nplan\u00e8 aliud est de pil\u00e0 quae, magn\u00e0 vi in aquam impulsa,\nnon tant\u00e2 parte suae velocitatis ab e\u00e2 potest mulctari, qu\u00e0m\nsi lenti\u00f9s procedat. Ideoque non mirum est, quod expertus\nsit globum plumbeum, maxim\u00e2 vi sclopeto emissum, aquam\ningredi in elevatione quinque graduum, quia tunc fort\u00e8\nnon millesim\u00e2 suae velocitatis parte mulctabitur.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.195\">Affingit mihi postea quod supposuerim omnem jacturam\nvelocitatis computandam esse in motu deorsum: dixi enim\nconstantissim\u00e8 computandam esse in toto motu simpliciter\nsumpto.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.314\">Modus ver\u00f2 quo ipse utitur ad refractionis causam\nexplicandam, vel ex eo apparet non esse accuratus, qu\u00f2d\napert\u00e8 pugnet cum eo quod ant\u00e8 admisit, ut ab amico suo\ndemonstratum: nempe esse in refractione, ut sinus anguli\ninclinationis unius ad sinum anguli inclinationis alterius, ita\nsinum anguli refracti in un\u00e2 inclinatione ad sinum anguli\n<span class=\"pageBreak\"/>\nrefracti in alter\u00e2; excurgit enim ex ejus parallelogrammo\nplan\u00e8 alia, et quidem maxim\u00e8 irrationalis, inter istos sinus\nproportio. Reliquum epistolae nondum vidi, nec ideo possum\nrespondere. Sum,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p11\" r=\"1.152\">R. Pater,\n<br/>V.<span class=\"sup\">ae</span> R.<span class=\"sup\">ae</span> Addictissimus famulus,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

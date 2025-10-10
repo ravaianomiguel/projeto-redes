@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "alanson",
+            "bernard"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-12-10 (Serres, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5992"
+            },
+            {
+                "score": "45%",
+                "title": "1638-04-03 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3515"
+            },
+            {
+                "score": "44%",
+                "title": "1662-12-06 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/5987"
+            },
+            {
+                "score": "44%",
+                "title": "1641-07-27 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5298"
+            },
+            {
+                "score": "44%",
+                "title": "1662-12-06 (Berger, G\u00e9d\u00e9on de - Huygens, Constantijn)",
+                "id": "huyg001/5985"
+            },
+            {
+                "score": "44%",
+                "title": "1626-04-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1074"
+            },
+            {
+                "score": "44%",
+                "title": "1639-01-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3952"
+            },
+            {
+                "score": "44%",
+                "title": "1663-08-15 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6143"
+            },
+            {
+                "score": "44%",
+                "title": "1642-08-02 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5818"
+            },
+            {
+                "score": "44%",
+                "title": "1631-07-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1661"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-12-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Serres, Jean (fl. 1662-1665)",
+        "pid": "huyg001/5992",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5992",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.321\">De heer <span class=\"rpername\" title=\"Bernard (fl. 1666-1686)\">Bernard</span>, die eenigen tijd op het kasteel gevangen was gehouden,\nis door den heer <span class=\"rpername\" title=\"Berger, G\u00e9d\u00e9on de (fl. 1662-1668)\">d'Alanson</span> ondervraagd en naar de gewone gevangenis overgebracht. Er is een heel gedoe geweest over eene kopie van de \u2018lettre de prinse de corps.\u2019\nOok heeft de heer <span class=\"rpername\" title=\"Bernard (fl. 1666-1686)\">Bernard</span> den heer <span class=\"rpername\" title=\"Berger, G\u00e9d\u00e9on de (fl. 1662-1668)\">d'Alanson</span> toegevoegd, \u2018qu'il estoit appellant de toutes ses procedures.\u2019</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p2\" r=\"1.267\">A Orange, ce dimanche, 10<span class=\"sup\">e</span> 10bre 1662.</p>\n</div>\n</div>\n"
+}

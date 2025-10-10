@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "83%",
+                "title": "1643-10-10 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6474"
+            },
+            {
+                "score": "83%",
+                "title": "1643-11-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6513"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-03 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6115"
+            },
+            {
+                "score": "82%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "82%",
+                "title": "1643-10-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6508"
+            },
+            {
+                "score": "82%",
+                "title": "1643-12-22 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6609"
+            },
+            {
+                "score": "82%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "81%",
+                "title": "1643-11-21 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6548"
+            },
+            {
+                "score": "81%",
+                "title": "1643-07-14 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6319"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "secours",
+            "parlement",
+            "ailleurs",
+            "angleterre",
+            "comte",
+            "duc"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6501",
+        "extra": {},
+        "date": "1643-10-27",
+        "language": "French"
+    },
+    "pid": "groo001/6501",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">[Monsieur,]</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.615\">Je vous ay escrit il y a huict jours la constitution des affaires d'icy et d'ailleurs. Depuis j'ay receu la vostre du 27 de Septembre, de laquelle je vous remercie, et ai donn\u00e9 l'adresse \u00e0 celle qui estoit pour la Suede.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.304\">Nous attendons le succes de l'arm\u00e9e du roy qui est en Allemaigne et a pass\u00e9, comme on dict, le Rhin. On croit que monsieur <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">de Guebrian</span> a \u00e0 present douze mille hommes. Monsieur <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">d'Avaux</span> et monsieur <span class=\"rpername\" title=\"Servien, Abel (1593-1659)\">Servien</span> sont en chemin, mais tarderont quelque temps en Hollande pour s'estraindre avecq ces messieurs-l\u00e0. On espere avoir icy en peu de temps trois mareschaux de France reform\u00e9s, le [fils du] <span class=\"rpername\" title=\"Caumont, Armand de (1580-1675)\">duc de La Force</span>, le <span class=\"rpername\" title=\"Tour d'Auvergne, Henri de la (1611-1675)\">viscomte de Turaine</span> et <span class=\"rpername\" title=\"Gassion, Jean de (1609-1647)\">Gassion</span>, et un lutherien, qui est le <span class=\"rpername\" title=\"Rantzau, Josias van (1609-1652)\">comte de Ransou</span>. La sedition continue en Rouargue et aux pays voisins. La reine se porte mieux. Le <span class=\"upername\">duc d'Orleans</span> et le <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">prince de Cond\u00e9</span> sont ici et travaillent pour avoir des grands\ngouvernements.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.367\">Les Escossois sont arriv\u00e9s au secours du parlement d'Angleterre. Jusqu'\u00e0 six mille seront suivis de quatorze mille, et pour l'asseurance de leur payement ont la ville de Barwyc, qui est frontiere, en ostage. Neantmoins le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> ne desespere pas d'un accommodement, croyant que le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span> apprehendra ce secours venu aux parlamentaires et le parlement la cessation du traffic et la difficult\u00e9 de trouver de l'argent.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.617\">Je prie Dieu qu'il donne la paix l\u00e0 et ailleurs, et demeure, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">le vostre.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">3 Novembre [<span class=\"i\">sic</span>] 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Groningen, University of)",
+                "id": "desc004/6466"
+            },
+            {
+                "score": "88%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "88%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "88%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            },
+            {
+                "score": "88%",
+                "title": "1614-01-27 (Groot, Hugo de - Sande, Frederick van den)",
+                "id": "groo001/0312"
+            },
+            {
+                "score": "88%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "88%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "88%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "87%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "87%",
+                "title": "1613-10-31 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0297"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aequitatis",
+            "nulla",
+            "judicium",
+            "gratiam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Groningen, University of",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "Groningen (nl)",
+        "pid": "desc004/6466",
+        "extra": {
+            "alt_id": [
+                "AM6-204-466",
+                "AT369",
+                "EJB499"
+            ]
+        },
+        "date": "1645-02-17",
+        "language": "Latin"
+    },
+    "pid": "desc004/6466",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.028\">Magnifico Rectori\n<br/>et\n<br/>Amplissimo Senatui\n<br/>Academiae Groningo-Omlandicae\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Renatus Descartes</span>\n<br/>S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.217\">Cum ab uno ex vestris ita sim laesus editione libre cui\ntitulus <span class=\"i\">Admiranda Methodus novae Philosophiae etc.,</span> ut Excellentissimus Dominus <span class=\"rpername\" title=\"Thuillerie, Gaspard Coignet de la (1594-1653)\">de la Thuillerie</span>,\nRegis Christanissimi Legatus, causam meam satis magni momenti esse duxerit\nad eam Nobilissimis et Praepotentibus vestrae Provinciae\n<span class=\"pageBreak\"/>\nOrdinibus commendandam, hi autem ipsam ad vos remiserint, meas jam partes esse puto vos, quantum possum,\norare atque obtestari, ut ne diutius judicium de illa vestrum\nproferre differatis. Nihil addo amplius; neque enim vereor\nne adversarii gratia plus valeat apud viros eruditos et prudentes, quales vos esse scio, quam cura officii et aequitatis.\nNullum vero majus crimen esse potest, quam Atheismi, quod\nille mihi objecit. Nulla manifestior calumnia, quam cujus\nnulla probatio est, nisi ex qua contrarium ejus quod affirmatur possit inferri: ut ille non alio argumento me Atheum\nprobat, quam quod scripserim contra Atheos, et, multorum\njudicio, non male. Nulla odiosior et intolerabilior maledicendi\nlascivia, quam quod hominem aggressus sit, qui nullo\nunquam nec dicto nec facto eum laeserat, nec quidem\nnatum esse sciebat. Denique vix ulla celebrior, et quae lapsu\ntemporis oblivioni tradi minus possit, non modo quia libris\n<span class=\"pageBreak\"/>\ncommissa est per totum terrarum orbem sparsis, sed praecipue quia inquietus quorumdam animus eam identidem\nrenovare non omittet. Jamque nuper Ultrajecti ediderunt\nea de re novum libellum Belgica lingua, quem etsi ego plane\ncontemnam, adverto tamen esse permultos, qui tanto ardent\nzelo aequitatis, tamque indigne hactenus in isto negotio\nmecum actum esse arbitrantur, ut verear ne, me licet inscio\nvel dissuadente, publico aliquo scripto refellant. Doleremque\nsi forte ibi quererentur, nihil a vobis Ex(cellentissimi)\nD(omini) Legati Gal(lici) petitionem in justissima causa, et\nmea, obtinere potuisse. Sic enim me de iis omnibus, quibus\nvera eruditio curae est, meritum putant, ut non malo ab\nordine vestro aequum judicium, sed gratiam quoque aliquam\nexpectare posse sibi persuadeant. Atque hanc ego gratiam,\n<span class=\"pageBreak\"/>\nquibuscunque potero officiis et obsequiis, promereri conabor.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.045\">Valete. XIII Kal. Martias, Egmunda.</p>\n</div>\n</div>\n"
+}

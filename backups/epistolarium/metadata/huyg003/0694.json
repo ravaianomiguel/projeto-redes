@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-12-12 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0694"
+            },
+            {
+                "score": "84%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "84%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "83%",
+                "title": "1665-02-06 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1325"
+            },
+            {
+                "score": "83%",
+                "title": "1659-09-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0671"
+            },
+            {
+                "score": "83%",
+                "title": "1665-05-29 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1411"
+            },
+            {
+                "score": "83%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "83%",
+                "title": "1660-04-22 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0743"
+            },
+            {
+                "score": "83%",
+                "title": "1660-01-01 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0704"
+            },
+            {
+                "score": "83%",
+                "title": "1661-06-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0865"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "estonne",
+            "heuelius",
+            "addresse",
+            "liures",
+            "trouu\u00e9",
+            "trouue",
+            "coeur",
+            "ordre",
+            "rendre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0694",
+        "extra": {},
+        "date": "1659-12-12",
+        "language": "French"
+    },
+    "pid": "huyg003/0694",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 12. Decembre 1659.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.514\">j'accuseray par la presente la reception de deux de vos lettres du 20 & 27 du pass\u00e9. Je vous remercie de tout mon coeur & vn million de fois de la bont\u00e9 que vous auez eue d'enuoyer vn de vos liures du Systeme de Saturne \u00e0 Monsieur <span class=\"upername\">Des Noyers</span> Secretaire de la Serenissime <span class=\"rpername\" title=\"Gonzaga, Maria Luisa (1611-1667)\">Reine de Pologne</span>. J'ay enfin receu le jour d'hier les exemplaires de vostre liure que vous m'auez enuoyez, que je ne manqueray pas de distribuer selon que vous me l'auez ordonn\u00e9. Dans la balle ou estoit le pacquet de vos liures l'on y a trouu\u00e9 deux horologes, mais sans addresse a personne, & ainsi le libraire ne scait a qui les rendre, & encores que je luy aye dit qu'il y en a vne pour moy il n'a pas voulu me la rendre, & il veut auoir vn ordre de Monsieur <span class=\"upername\">Elzeuir</span>. Je m'estonne que l'on n'ayt point mis l'addresse dessus. Le Sieur <span class=\"upername\">Hannet</span> qui les deuoit receuoir n'est pas icy, il s'en est all\u00e9 a Rouen, & je ne scay quand il reuiendra. Je vous prie que le Marchand donne ordre pour me la faire deliurer. c'est vne sonnante. & je donneray l'argent ou il faudra suiuant le prix que vous m'auez cydeuant faict scauoir.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.287\">J'ay mesur\u00e9 le diametre de \u2642 compar\u00e9 au Mont de Sinai de la \u263e selon la description de Monsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Heuelius</span> & je l'ay trouu\u00e9 de \u203354.\u203457. peu deuant son \u260d au \u2609.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.413\">Il me semble que l'estoile du Cygne n'esclatte & ne brille pas tant qu'elle faisoit l'annee passee, je la trouue plus blaffarde.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.478\">Je m'estonne qu'il se trouue si peu de gens a Leyden qui regardent le ciel & je m'estonne que vous n'auez faict vn quart de cercle dun pied & demi ou de deux\npieds de demidiametre. Monsieur <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Heuelius</span> s'est appliqu\u00e9 a obseruer les lieux des estoilles fixes, & a corriger ce qui manque dans <span class=\"rpername\" title=\"Brahe, Tycho (1546-1601)\">Tycho Brahe</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.263\">Je suis de tout mon coeur & tres veritablement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p9\" r=\"1.428\">Monsieur\n<br/>Vostre treshumble & tresobeissant seruiteur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Boulliau</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> A la Haye.</p>\n</div>\n"
+}

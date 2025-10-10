@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-02-28 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/5395"
+            },
+            {
+                "score": "44%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            },
+            {
+                "score": "44%",
+                "title": "1667-11-04 (Huygens, Constantijn - Walta, Lucia)",
+                "id": "huyg001/6630"
+            },
+            {
+                "score": "43%",
+                "title": "1625-05 (Groot, Hugo de - Nassau, Frederik Hendrik van)",
+                "id": "groo001/0975"
+            },
+            {
+                "score": "42%",
+                "title": "1660-02-09 (Baerle, David van - Huygens, Constantijn)",
+                "id": "huyg001/5633"
+            },
+            {
+                "score": "41%",
+                "title": "1641-04-06 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5133"
+            },
+            {
+                "score": "41%",
+                "title": "1660-04-30 (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/5645"
+            },
+            {
+                "score": "41%",
+                "title": "1635-04-08 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "id": "groo001/2051"
+            },
+            {
+                "score": "40%",
+                "title": "1686-03-25 (Huygens, Constantijn - Arnhem, Johanna Margaretha van)",
+                "id": "huyg001/7239"
+            },
+            {
+                "score": "40%",
+                "title": "1663-07-30 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6135"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Brandenburg, Friedrich Wilhelm von (1620-1688)",
+        "senderLoc": "Voorburg, Hofwijck (nl)",
+        "recipientLoc": "[Berlin (de)]",
+        "pid": "huyg001/5395",
+        "extra": {},
+        "date": "1655-02-28",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5395",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.268\">Ik waag het u geluk te wenschen met de heugelijke gebeurtenis, die van belang is niet alleen voor uw eigen rijk, maar ook voor het keizerrijk en de geheele Christenheid.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hofwijck, ce dern. de Feb. 1655.</p>\n</div>\n</div>\n"
+}

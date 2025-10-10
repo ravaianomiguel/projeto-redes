@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-24 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6050-01"
+            },
+            {
+                "score": "90%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "90%",
+                "title": "1643-01-24 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/6049"
+            },
+            {
+                "score": "90%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "90%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "90%",
+                "title": "1641-11-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/5479"
+            },
+            {
+                "score": "89%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "89%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "89%",
+                "title": "1625-08-01 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0998"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rev",
+            "annotationes",
+            "finem",
+            "dei"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6050",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Uytenbogaert, Johannes (1557-1644)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6050-01",
+        "extra": {},
+        "date": "1643-01-24",
+        "language": "Latin"
+    },
+    "pid": "groo001/6050-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.385\">Vir reverende,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.269\">Bonum quod Reverentia tua mihi semper dedit consilium in crescente, stata et decrescente aetate, in rebus adversis ac prosperis, saepe etiam auxilium consilio iunctum, obligant me, ut Rev. tuae rationem reddam temporis quod mihi a negotiis publicis superest.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.258\">Annotationes meae in Vetus Testamentum impressae sunt usque ad finem Esaiae; restat quod in reliquos prophetas scripsi, et in libros Graecos qui Veteri Testamento adiungi solent. Interea dum opus hoc sub praelo est, ad finem perduxi, singulari Dei auxilio, Annotationes meas in Acta et Epistolas apostolorum, et in Apocalypsin scriptoris tibi cognominis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.381\">Quaero amanuenses, ut, si fieri possit, horum editio mox praecedentis operis editionem sequatur, quod trium circiter mensium spatio ad finem perduci posse credo. Precor ut Rev. tua precibus suis mihi adsit, ut omnia faciam ad gloriam Dei, promotionem pietatis ac pacis.</p>\n<p lang=\"it\" n=\"p5\" r=\"1.059\">Deus omnipotens Rev. tuam in decrepita sua aetate continuo sancto suo Spiritu consoletur,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.226\">tuus omni affectu,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae Parisiorum, 24 Ianuarii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.101\"><span class=\"i\">Adres (volgens de uitgave der Epist. eccl.):</span> <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Joanni Uytenbogardo</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span> S.P.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.176\"><span class=\"i\">Onderaan de uitgave der Epist. eccl.:</span> Versa ex Belgico.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Joanni Uytenbogardo</span>.</p>\n</div>\n"
+}

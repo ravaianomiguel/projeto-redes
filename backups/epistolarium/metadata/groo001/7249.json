@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-01-14 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/7249"
+            },
+            {
+                "score": "90%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "89%",
+                "title": "1639-02-05 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3960"
+            },
+            {
+                "score": "89%",
+                "title": "1633-06-01 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1846"
+            },
+            {
+                "score": "89%",
+                "title": "1643-11-14 (Groot, Hugo de - Rosenhane, Gustaf)",
+                "id": "groo001/6530"
+            },
+            {
+                "score": "89%",
+                "title": "1641-08-31 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/5344"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-28 (Groot, Hugo de - ?)",
+                "id": "groo001/6112-01"
+            },
+            {
+                "score": "89%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "89%",
+                "title": "1640-01-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/4472"
+            },
+            {
+                "score": "89%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Camerarius, Joachim (1603-1687)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "groo001/7249",
+        "extra": {},
+        "date": "1645-01-14",
+        "language": "Latin"
+    },
+    "pid": "groo001/7249",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.267\">Accepi literas Nobilitatis vestrae in quibus mentio est praedii Burweileriani. Nihil malim ego quam rata esse omnia maximi regis <span class=\"upername\">Gustavi</span> beneficia, quia hoc non tantum ad famam eorum qui bene sunt meriti, sed ad ipsius quoque memoriam ornandam pertinet. Quare ubi sciero qua via optime vobis inservire possim, experiemini me esse, qui semper fui, summum cultorem <span class=\"upername\">Camerarii</span> nominis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.323\">Deus illustrissimum dominum parentem vestrum et Nobilitatem vestram et hoc et alii[s] multis annis servet incolumes et florentes,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.340\">Nobilitati vestrae addictissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">XIV Ianuarii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.569\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Camerarius, Joachim (1603-1687)\">Camerarius</span>, \u00e0 La Haie. Port.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Camerarius, Joachim (1603-1687)\">Joachimo Camerario</span>.</p>\n</div>\n"
+}

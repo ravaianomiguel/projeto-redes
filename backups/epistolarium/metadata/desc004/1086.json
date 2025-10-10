@@ -1,0 +1,84 @@
+{
+    "meta": {
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1086",
+        "senderLoc": "Sprang (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "extra": {
+            "alt_id": [
+                "AM1-315-086",
+                "AT",
+                "EJB095"
+            ]
+        },
+        "date": "1636-10-23",
+        "language": "French"
+    },
+    "pid": "desc004/1086",
+    "keywords": {
+        "words": [
+            "voir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-10-23 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "score": "100%",
+                "id": "desc004/1086"
+            },
+            {
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "78%",
+                "id": "desc004/7555"
+            },
+            {
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "score": "77%",
+                "id": "desc004/2138"
+            },
+            {
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "score": "77%",
+                "id": "desc004/3201"
+            },
+            {
+                "title": "1641-06-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "76%",
+                "id": "desc004/4304"
+            },
+            {
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "76%",
+                "id": "desc004/4254"
+            },
+            {
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Deriennes, Jean)",
+                "score": "76%",
+                "id": "desc004/2142"
+            },
+            {
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "76%",
+                "id": "desc004/4285"
+            },
+            {
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "score": "76%",
+                "id": "huyg003/2279"
+            },
+            {
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "76%",
+                "id": "desc004/7560"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.302\">J'emploie beaucoup d'heures \u00e0 compter celles que nous\nvivrons sans voir l'\u00e9dition de vos oeuvres achev\u00e9e. Et\nm'est avis que, s'il n'est arriv\u00e9 de la traverse, <span class=\"i\">in umbilico\nversaris.</span> J'avais d\u00e9lib\u00e9r\u00e9 d'en envoyer savoir nouvelle chez\nl'imprimeur; mais la souvenance de votre humanit\u00e9 et bonne\nvolont\u00e9 en mon endroit m'a rappel\u00e9. Obligez-moi, s'il vous\npla\u00eet, de m'en faire voir la suite, par un mot de r\u00e9ponse de\nvotre main, que j'honore sans r\u00e9serve, et comme doit,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.347\">Monsieur,\n<br/>Votre tr\u00e8s humble\n<br/>et tr\u00e8s affectionn\u00e9 serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n</div>\n<div class=\"postscriptum\">\n<p lang=\"fr\" n=\"p4\" r=\"1.310\">Chez moi on prend soin de toutes lettres qui s'adressent \u00e0\nmoi.</p>\n</div>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.387\">Au camp, \u00e0 Sprang, le 23<span class=\"sup\">e</span> d'Octobre 1636.</p>\n</div>\n</div>\n"
+}

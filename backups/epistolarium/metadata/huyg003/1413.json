@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-06-03 (Huygens, Christiaan - Gouffier de Roanez, Artus)",
+                "id": "huyg003/1413"
+            },
+            {
+                "score": "66%",
+                "title": "1665-02-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1338"
+            },
+            {
+                "score": "66%",
+                "title": "1664-12-31 (Huygens, Christiaan - Gouffier de Roanez, Artus)",
+                "id": "huyg003/1296"
+            },
+            {
+                "score": "65%",
+                "title": "1665-01-20 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1318"
+            },
+            {
+                "score": "64%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "63%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "63%",
+                "title": "1665-11-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1491"
+            },
+            {
+                "score": "63%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "63%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "63%",
+                "title": "1675-01-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2009"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-06-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Gouffier de Roanez, Artus (1627-1696)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1413",
+        "language": "French"
+    },
+    "pid": "huyg003/1413",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">Duc de Roannes</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">le 3 Juin.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.606\">Il est vray que je suis tresmauvais correspondant.\nje vous ay pourtant escrit 2 lettres si je ne me trompe, et pour ce qui est des nouuelles de mon horologe j'ay creu qu'il n'estoit pas necessaire que je vous en donnasse puisque elles ont est\u00e8 publiees dans le Journal des Scavants que vous ne pouvez manquer d'avoir veu.\nJ'en envoieray une dans peu a Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavi</span> et a Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span>. de sa chaise Roulante. sur sa proposition de ma cariole.</p>\n</div>\n"
+}

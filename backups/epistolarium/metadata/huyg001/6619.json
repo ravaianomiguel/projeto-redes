@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-10-06 (Huygens, Constantijn - Nieupoort, Willem)",
+                "id": "huyg001/6619"
+            },
+            {
+                "score": "62%",
+                "title": "1686-04-23 (Huygens, Christiaan - Helder, Thomas)",
+                "id": "huyg003/2423"
+            },
+            {
+                "score": "53%",
+                "title": "1655-03-04 (Huygens, Christiaan - Staten-Generaal)",
+                "id": "huyg003/0214"
+            },
+            {
+                "score": "46%",
+                "title": "1688-04-24 (Huygens, Christiaan - Verenigde Oost-Indische Compagnie)",
+                "id": "huyg003/2519"
+            },
+            {
+                "score": "45%",
+                "title": "1686 (Huygens, Christiaan - Helder, Thomas)",
+                "id": "huyg003/2520"
+            },
+            {
+                "score": "44%",
+                "title": "1690-12-26 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2650"
+            },
+            {
+                "score": "44%",
+                "title": "1693-02-10 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2786"
+            },
+            {
+                "score": "43%",
+                "title": "1693-04-19? (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2803"
+            },
+            {
+                "score": "43%",
+                "title": "1672-11-24 (Huygens, Constantijn - Riomal, Fran\u00e7ois)",
+                "id": "huyg001/6868"
+            },
+            {
+                "score": "43%",
+                "title": "1690-09-28 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2621"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-10-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Nieupoort, Willem (1607-1678)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6619",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6619",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.357\">Wees zoo goed, het hierbij gaande gedicht aan de Heeren van de Rekening aan te bieden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(6<span class=\"sup\">en</span> Oct. 1667).</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "affaires",
+            "orange",
+            "parler",
+            "roy"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-01-31 (Blumenthal, Joachim Friedrich von - Huygens, Constantijn)",
+                "id": "huyg001/6213"
+            },
+            {
+                "score": "80%",
+                "title": "1664-03-27 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6238"
+            },
+            {
+                "score": "80%",
+                "title": "1664-11-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6350"
+            },
+            {
+                "score": "79%",
+                "title": "1663-06-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6114"
+            },
+            {
+                "score": "79%",
+                "title": "1636-04-28 (Groot, Hugo de - Otto)",
+                "id": "groo001/2569"
+            },
+            {
+                "score": "78%",
+                "title": "1664-10-31 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6342"
+            },
+            {
+                "score": "78%",
+                "title": "1664-11-28 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6362"
+            },
+            {
+                "score": "78%",
+                "title": "1622-06-20 (Groot, Hugo de - Oldenbarnevelt, Willem van)",
+                "id": "groo001/0769"
+            },
+            {
+                "score": "78%",
+                "title": "1664-12-11 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6366"
+            },
+            {
+                "score": "78%",
+                "title": "1664-12-25 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6378"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-01-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Blumenthal, Joachim Friedrich von (1609-1657)",
+        "pid": "huyg001/6213",
+        "language": "French"
+    },
+    "pid": "huyg001/6213",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.517\">J'escrivis \u00e0 ce matin une lettre \u00e0 M. <span class=\"rpername\" title=\"Lionne, Hugues de (1611-1671)\">de Lionne</span>, et apres luy avoir soigneusement recommand\u00e9 les affaires d'Orange, le priois de me procurer une prompte depesche, mais il s'en faict excuser, \u00e0 cause de son mal, qu'il n'en pourroit parler au Roy sur mes affaires. J'attens donc d'avoir une heure pour conferer avec luy. Mais comme je prevois que je ne pourray pas encor partir en cinq ou six jours, Mons.<span class=\"sup\">r</span> de <span class=\"rpername\" title=\"Boreel, Willem (1591-1668)\">Boreel</span> aura encor du temps, pour parler au Roy des affaires d'Orange. Vueille Dieu que ce soit avec l'effect que souhaitte .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">31 Jan. 1664.</p>\n</div>\n</div>\n"
+}

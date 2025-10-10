@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-09-10 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/3759"
+            },
+            {
+                "score": "88%",
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1892"
+            },
+            {
+                "score": "87%",
+                "title": "1642-09-06 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/5875"
+            },
+            {
+                "score": "87%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "87%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "87%",
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2302"
+            },
+            {
+                "score": "87%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "87%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "87%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "87%",
+                "title": "1613-06-21 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0271"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "britannias",
+            "haut",
+            "mox",
+            "studiis",
+            "germaniae",
+            "consilio",
+            "prius",
+            "saltem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vossius, Gerardus Johannes (1577-1649)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3759",
+        "extra": {},
+        "date": "1638-09-10",
+        "language": "Latin"
+    },
+    "pid": "groo001/3759",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.027\">Illustrissimo et Incomparabili Viro <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, Legato\n<br/>Ordinario Regni Suecici ad Regem Christianissimum S.P.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Lutetiam Parisiorum.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.157\">Qui hasce, Illustrissime Domine, litteras perfert, is est <span class=\"upername\">Christophorus Bernhardus Seuberlich</span> Thuringus, cujus parens uni ex Thuringis comitibus aulicus ecclesiastes fuit. Ipse in variis Germaniae academiis studiis nobilium iuvenum praefuit praecipueque jurisprudentiae operam dedit. Ex pacta autem mercede tantum comparsit, ut videatur sibi aliquantisper suo posse succo vivere. Nihil autem aeque in votis habet quam ut cuiquam e principibus Germaniae viris aliive dignitate illustri a consiliis aut secretis esse possit. Proximum est, ut saltem curae suae iterum commendentur iuvenes facile agentes, non quo iis doctor, sed domesticus; sed quibuscum continuo, vel mox terras lustret exteras.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.401\">Hoc fine fortunam quaerens prius Britannias, mox Gallias visit: utrum ex suo an alterius consilio, haut sat scio. Significavi illi, satis mihi arduum videri, quod petit in tanta exsulum Germanorum copia, in his tot eruditis iuvenibus, quorum quilibet pene conditionem hujusmodi deposcit.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.300\">Roganti ei, ut aliquid ad te litterarum dare vellem, non potui id denegare, praesertim cum idem peteret <span class=\"rpername\" title=\"Fabricius, Vincentius (1612-1667)\">Vincentius Fabricius</span>, iuvenis ut carmine pollens, sic aliis etiam studiis excultus et, quod caput est, moribus perhonestis: quicum non exiguus mihi, maior liberis meis usus intercedit. Is eum ut optime novit - nam aliquamdiu cum eo Coloniae Agrippinae vixit - ita mihi a virtutibus et doctrina commendavit atque ut idem apud te facere vellem, omni studio contendit. Etsi autem plane persuasum habeo te commendationibus aliorum tantum non obrui, confido tamen hanc utriusque nostri haut fore ingratam, imo nec inutilem, modo iuvare eum in aliquo, si non auxilio, saltem consilio, possis.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.160\">De rebus privatis aut publicis, nihil addo, quia cum Seuberlingus hic prius Britannias adeat atque istic dies aliquot sit haesurus: omnino ante has jam alias a me acceperis. Illis igitur potius caetera hac ipsa hebdomade complectar.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p7\" r=\"1.293\">Illustrissime nominis tui cultor\n<br/><span class=\"rpername\" title=\"Vossius, Gerardus Johannes (1577-1649)\">Ger. Jo. Vossius</span>.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.473\">Amstedolodami, MDCXXXVIII, IV Eid. Septembris.</p>\n</div>\n</div>\n"
+}

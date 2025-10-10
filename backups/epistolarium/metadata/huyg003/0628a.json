@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-06-19 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0628a"
+            },
+            {
+                "score": "63%",
+                "title": "1643-01 (Descartes, Ren\u00e9 - Maresius, Samuel)",
+                "id": "desc004/5363"
+            },
+            {
+                "score": "63%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "61%",
+                "title": "1647-03 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7583"
+            },
+            {
+                "score": "61%",
+                "title": "1643-05-30 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5380"
+            },
+            {
+                "score": "61%",
+                "title": "1642-10-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5357"
+            },
+            {
+                "score": "61%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "61%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7569"
+            },
+            {
+                "score": "60%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "60%",
+                "title": "1688-06-29 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2526"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vente",
+            "lettre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0628a",
+        "extra": {},
+        "date": "1659-06-19",
+        "language": "French"
+    },
+    "pid": "huyg003/0628a",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.258\">La lettre, de 3 pages in-4<span class=\"sup\">o</span>, fut achet\u00e9e \u00e0 la vente <span class=\"upername\">Charon</span> du 7 f\u00e9vrier 1844, Rue Neuve Saint-Augustin, Paris, par un libraire de Lyon, mort depuis.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.214\">Dans le catalogue de la vente, le contenu est d\u00e9crit en ces termes:</p>\n\n<p lang=\"fr\" n=\"p3\" r=\"1.327\">Lettre affectueuse et scientisique. Il s'excuse sur sa n\u00e9gligence en l'observation de la derni\u00e8re \u00e9clipse, et lui annonce qu'il a re\u00e7u les six exemplaires du livre de <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span>, etc.</p>\n</div>\n"
+}

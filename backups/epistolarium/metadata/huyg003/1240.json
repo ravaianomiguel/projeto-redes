@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "brasses",
+            "profondeur",
+            "compression",
+            "lair",
+            "scauoir",
+            "eau",
+            "experience"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-07-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1240"
+            },
+            {
+                "score": "85%",
+                "title": "1664-07-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1242"
+            },
+            {
+                "score": "81%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "80%",
+                "title": "1662-03-13 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0993"
+            },
+            {
+                "score": "80%",
+                "title": "1675-06-08 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2034"
+            },
+            {
+                "score": "80%",
+                "title": "1663-01-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1093"
+            },
+            {
+                "score": "80%",
+                "title": "1664-07-31 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1247"
+            },
+            {
+                "score": "80%",
+                "title": "1662-07-14 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1032"
+            },
+            {
+                "score": "79%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "79%",
+                "title": "1662-12-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1080"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-07-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Moray, Robert (1610-1673)",
+        "pid": "huyg003/1240",
+        "language": "French"
+    },
+    "pid": "huyg003/1240",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Whitehall ce 30. Juin 1664.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.618\">En suite de ce que vous m'ordonnez dans votre derniere du 4 Juillet Je feray payer a Monsieur votre pere les 110. liures que vous m'y marquez. Je m'informeray aussi du poids du Contrepoids de l'Horologe et vous le feray scauoir.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.504\">Je seray rauy de scauoir cette nouuelle inuention dont vous me parlez. Monsieur <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> nous fait une petite machine pour mesurer exactement la vistesse des corps descendants. dont vous s\u00e7aurez la structure aussi tost qu'il est acheu\u00e9. Nous sommes aussi bien empressez \u00e0 trouuer un moyen pour faire respirer une personne soubs l'eau le plus profond et le plus longtemps qu'il se peut. Nous auons desia trouu\u00e9 par une experience assez jolie qu'un passereau, ou un sourris respire et meuue a son aise dans de lair comprim\u00e9 a la douziesme partie de l'espace qu'il occupoit auparauant: qui respond a la compression que l'air soustient dans la profondeur denuirons 200. Brasses d'Eau. et les animaux aquatiles se meuuent auec la mesme facilit\u00e9 dans l'eau qui est comprimee au mesme degr\u00e9 de qui estoit lair dont Je viens de parler, que si elle\nne l'estoit point du tout. Mais nous ne sommes pas encore satisfait qu'un homme en pourroit faire de mesme en la profondeur de 200. Brasses. J'entends principalement pour ce qui est de la respiration, y ayant apparence que le mouuement luy seroit assez libre: seulement la compression que soustiendront tous les membres de son corps l'incommoderoit, \u00e0 ce que nous craignons, \u00e0 un point qu'il ne scauroit endurer, ayant appris d'une personne qui en a ou fait, ou veu, l'experience, \u00e0 la profondeur d'enuirons 25. Brasses, que le sang luy sortoit par les narines et autres ouuertures de la teste except\u00e9 la bouche.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.426\">En voyl\u00e0 assez pour vous faire comprendre cette matiere. si vous auez enuie d'en s\u00e7auoir d'auantage vous n'auez qu'\u00e0 le dire \u00e0</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.439\">Monsieur\n<br/>Vostre treshumble et tresobeissant et tres affection\u00e9 Seruiteur <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">R. Moray</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Hugens de Zulichem</span> A la Haye.\n<br/>XII\n<br/>1 \u03b2</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "interim"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-08-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0772"
+            },
+            {
+                "score": "83%",
+                "title": "1636-01-10 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2435"
+            },
+            {
+                "score": "83%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "83%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "82%",
+                "title": "1637-05-22 (Groot, Hugo de - Fabry de Peiresc, Nicolas-Claude)",
+                "id": "groo001/3089"
+            },
+            {
+                "score": "82%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "82%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            },
+            {
+                "score": "82%",
+                "title": "1639-05-17 (Groot, Hugo de - Ruarus, Martinus)",
+                "id": "groo001/4114"
+            },
+            {
+                "score": "82%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-08-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/0772",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0772",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.277\">Libellum de quo scripseram iam ad te peruenisse gaudeo sed illud magis nihil in eo continerj quod Systematis Tuj fundamenta conuellat. Prodeat itaque, cum bono Deo Apologia quam moliris; et caetera quae promouendis Geometriae finibus elaborasti. <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Vallisij</span>, <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermatij</span>, <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuratij</span> libros adeo non vidi, vt ne editos quidem esse hactenus sciuerim. Versari enim me in ea vrbe non ignoras in qu\u00e2 similium amoenitatum librj vel rar\u00f2 vel nunquam comparent. Dabo interim operam vt ad me perferantur, et propositiones, quas innuis simul conferam: atque vtinam eodem tempore tuis inuentis etiam potirj posse, quae vtrisque, sat scio, subtilitatis palmam praeripient. Felix interim iter in Galliam Tibi precor, vbi Te Viris illis doctis fore expectatissimum mihi persuadeo. Vale Vir amicissime ab eo qui animitus est</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.561\">Tuj obseruantissimus <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatus Franciscus Slusius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Dabam Leodij 20 Augusti 1660.</p>\n</div>\n</div>\n"
+}

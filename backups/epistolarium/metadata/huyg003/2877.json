@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "objets",
+            "avantage",
+            "\u00e9crire",
+            "verres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-09-18 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2877"
+            },
+            {
+                "score": "83%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "81%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "81%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "80%",
+                "title": "1648-02-21 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8624"
+            },
+            {
+                "score": "80%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "80%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "80%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "80%",
+                "title": "1648-05 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8631"
+            },
+            {
+                "score": "80%",
+                "title": "1656-06-01 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0297"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-09-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hannover (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2877",
+        "language": "French"
+    },
+    "pid": "huyg003/2877",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.737\">Je me suis donn\u00e9 l'honneur de vous \u00e9crire il y a quelques jours, o\u00f9 j'ay marqu\u00e9 d'auoir satifait \u00e0 vos ordres, en envoyant \u00e0 Leipzig ce que vous avi\u00e9s destin\u00e9 aux Acta. J'ay tach\u00e9 aussi de satisfaire aux autres points de vostre lettre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.375\">Maintenant je profite de l'occasion favorable que M. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span> me fournit pour vous \u00e9crire cellecy, et je ne me s\u00e7aurois dispenser de vous dire que jay v\u00fb avec admiration les effects de ses verres ardens. sur tout sur des objets,\nqui ont paru indomtables aux fourneaux des chymistes. Mais comme vous en verr\u00e9s des objets incomparablement plus grands par le moyen des verres qu'il a d\u00e9ja envoy\u00e9s en Hollande, je n'en diray point d'avantage.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.426\">Il m'a aussi monstr\u00e9 des Theoremes de Geometrie, d'une grande beaut\u00e9 et generalit\u00e9, et plusieurs autres belles pens\u00e9es. Mais vous en estes meilleur juge que moy, et j'espere qu'en retournant, il me fera part du profit qu'il aura fait chez vous. Car si j'estois capable de luy porter envie, ce seroit de l'avantage qu'il aura de vous voir.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.328\">Je suis avec zele</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.430\">Monsieur\n<br/>Votre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Hanover 8 Septemb. 1694.</p>\n</div>\n</div>\n"
+}

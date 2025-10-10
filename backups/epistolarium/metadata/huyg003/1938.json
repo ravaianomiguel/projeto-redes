@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "avril",
+            "lettres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-05-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1938"
+            },
+            {
+                "score": "78%",
+                "title": "1673-08-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1969"
+            },
+            {
+                "score": "78%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "78%",
+                "title": "1670-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1820"
+            },
+            {
+                "score": "76%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "76%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "76%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "76%",
+                "title": "1672-07-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1896"
+            },
+            {
+                "score": "76%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "76%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-05-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1938",
+        "language": "French"
+    },
+    "pid": "huyg003/1938",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 8. May 1673.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.652\">Voicy, Monsieur, les Transactions du mois d'Avril je ne doubte pas, que vous n'ayez receu toutes mes dernieres lettres, particulierement celles du 7 et 14 Avril; celle du 7<span class=\"sup\">me</span> contenant la responce de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> \u00e0 la vostre du 14<span class=\"sup\">me</span> janvier. J'espere, que nous aurons bientost icy vostre Trait\u00e9 des Pendules, qui, \u00e0 ce qu'on m'a dit, est achev\u00e9 d'estre imprim\u00e9. Je crois, que vous aurez v\u00fb les petits traitez de Monsieur <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boyle</span>, nouuellement sortis de la presse; dont on a envoy\u00e9 quelques Exemplaires \u00e0 Paris. Vous ayant assez importun\u00e9 cydevant des longes lettres, ie seray court icy, n'y adjoustant rien si non que ie demeure</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.281\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulechem</span> a la Bibliotheque du roy \u00e0 Paris.</p>\n</div>\n"
+}

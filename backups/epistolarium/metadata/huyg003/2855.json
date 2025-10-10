@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "estudes",
+            "recommander",
+            "capitaine",
+            "avoient",
+            "mort",
+            "temps"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-06-06 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2855"
+            },
+            {
+                "score": "80%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "79%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "79%",
+                "title": "1671-10-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1846"
+            },
+            {
+                "score": "79%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "79%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "79%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "78%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "78%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "78%",
+                "title": "1661-01-20 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0830"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-06-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Voorburg, Hofwijck (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Huygens, Constantijn (1628-1697)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2855",
+        "language": "French"
+    },
+    "pid": "huyg003/2855",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Hofwijc ce 6 juin 1694.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.349\">Je vous ay pri\u00e8 cy devant de vous souvenir du Capitaine <span class=\"rpername\" title=\"Asten, van (fl. 1694)\">van Asten</span> lors que l'occasion s'offriroit de le recommander au Roy. Il me mande quil est mort dans son Regiment, scavoir celuy du Brigadier <span class=\"upername\">l'Ecluse</span>, un Capitaine nomm\u00e9 <span class=\"upername\">Fumal</span>, et souhaiteroit bien de pouvoir avoir sa compagnie vacante, au lieu de celle qu'il a, qui est charg\u00e9e d'une pension incommode.\nJe ne puis luy refuser mon intercession aupres de vous, puis que je luy suis oblig\u00e8 de ce qu'il a soin de mes affaires de Zeelhem, comme cydevant son frere, et qu'il m'en a fait depuis peu toucher de l'argent, et une somme assez considerable, que sans luy je ne s\u00e7ay comment j'aurois pu avoir de mon impertiment receveur.\nIl ne manquera pas de vous recommander sa propre affaire, dans la quelle si vous le pouvez faire reussir vous me ferez un fort grand et singulier plaisir.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.476\">J'ay appris ces jours pass\u00e9 une chose que je m'estonne, que vous n'aiez sceue estant a Londres, qui est que le celebre Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> a eu une atteinte de phrenesie, qui luy a dur\u00e9 18 mois. Je le tiens d'un Ecossois, venu depuis peu d'Angleterre, qui m'en a mesme racont\u00e9 des circonstances. Il me dit aussi que ses bons amis l'avoient tenu enferm\u00e8 quelque temps, et tant fait a force de remedes, qu'il estoit a la fin gueri de ce mal, et qu'il commen\u00e7oit a entendre derechef son livre Principia Philosophiae Mathematica. Voila pourtant un homme confisqu\u00e8 et comme mort pour les Estudes, comme je crois, ce qui est grand dommage. M.<span class=\"sup\">rs</span> les Anglois, a ce qu'il semble, avoient tasch\u00e8 de cacher cet accident mais en vain. Outre ses estudes trop vehementes, on croit qu'un malheur qu'il a eu d'une incendie, qui a emport\u00e8 son Laboratoire et quelques escrits, aura contribu\u00e8 a luy troubler ainsi l'esprit, qui est bien le pire de tous les maux, qui peuvent arriver a un homme.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.327\">Je ne suis pas encore delivr\u00e8 de ces interruptions et battemens inordonnez du pouls, mais les ressens de temps en temps. Je suis bien fasch\u00e8 de n'y trouver point d'autre remede que l'abstinence des estudes, que je compte pour autant de temps perdu. Ma Traduction de Verisimilia de Planetis s'avance pourtant.</p>\n</div>\n"
+}

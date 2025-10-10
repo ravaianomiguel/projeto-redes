@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-02-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0462"
+            },
+            {
+                "score": "96%",
+                "title": "1657~ (Fermat, Pierre de - Mylon, Claude)",
+                "id": "huyg003/0374"
+            },
+            {
+                "score": "86%",
+                "title": "1657-02-17 (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0377"
+            },
+            {
+                "score": "75%",
+                "title": "1657-02-17? (Schooten, Frans van - Fermat, Pierre de)",
+                "id": "huyg003/0378"
+            },
+            {
+                "score": "71%",
+                "title": "1658-02-26 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0466"
+            },
+            {
+                "score": "69%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "68%",
+                "title": "1661-12-20 (Fr\u00e9nicle de Bessy, Bernard - Wallis, John)",
+                "id": "huyg003/0972"
+            },
+            {
+                "score": "65%",
+                "title": "1661-12 (Wallis, John - Fr\u00e9nicle de Bessy, Bernard)",
+                "id": "huyg003/0971"
+            },
+            {
+                "score": "64%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "64%",
+                "title": "1659-08-01 (Boddens, Abraham - Huygens, Christiaan)",
+                "id": "huyg003/0644"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aliquotis",
+            "cubus",
+            "additus",
+            "cubum",
+            "conficiat",
+            "quaeritur",
+            "numerus",
+            "quadratum",
+            "partibus"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0461",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Li\u00e8ge (be)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0462",
+        "extra": {},
+        "date": "1658-02-19",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0462",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.247\">Inuenire cubum qui additus omnibus suis partibus aliquotis conficiat quadratum. Exempli gratia: numerus 343 est cubus a radice 7. partes eius aliquotae\nsunt 1. 7. 49 quae adiunctae ipsi 343 conficient 400 quadratum a latere 20. Quaeritur alius cubus eiusdem naturae.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.593\">Quaeritur etiam numerus quadratus qui additus omnibus suis partibus aliquotis conficiat numerum cubum &c.</p>\n</div>\n"
+}

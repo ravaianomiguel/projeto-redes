@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1655-01-01 (Huygens, Constantijn - Wassenaer, Jacob van)",
+                "id": "huyg001/5383"
+            },
+            {
+                "score": "71%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "71%",
+                "title": "1643-07-11 (Rivet de Montdevis, Claude - Huygens, Constantijn)",
+                "id": "huyg001/3310"
+            },
+            {
+                "score": "70%",
+                "title": "1649-10-09 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg003/XXVIII"
+            },
+            {
+                "score": "70%",
+                "title": "1670-04-11 (Huygens, Constantijn - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1799"
+            },
+            {
+                "score": "70%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "69%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "69%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "69%",
+                "title": "1666-01-21 (Huygens, Constantijn - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/1516"
+            },
+            {
+                "score": "69%",
+                "title": "1659-03-07 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0594"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fort"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Wassenaer, Jacob van (1610-1665)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/5383",
+        "extra": {},
+        "date": "1655-01-01",
+        "language": "French"
+    },
+    "pid": "huyg001/5383",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.281\">Tout cecy est fort bon et fort beau, ce qui ne se retrouve pas tousjours aux femmes,</p>\n<div class=\"poem\" lang=\"nl\">\n<span class=\"i\">En ick segg dat het veel is;</span><br/>\n<span class=\"i\">Maer evenwel soo is t Trijntje Cornelis</span>;<br/>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.456\">et il y paroist en quelques petits endroits, moins masles que d'autres. Je vous rens graces de la communication, et vous supplie tres-humblement de vous souvenir que vous avez l'honneur et la fortune de mon cher aisn\u00e9 en main, et que le pere:\n<div class=\"blockquote\"><span class=\"i\">Helas Tirsis, ne m'entendez vous pas?</span></div></p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">1 Janv.<span class=\"sup\">r</span> 1655.</p>\n</div>\n<div class=\"blockquote\"><span class=\"i\">Guerissez moy; sans doubte</span>, etc.</div>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-05-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/4645"
+            },
+            {
+                "score": "89%",
+                "title": "1640-05-19 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4653"
+            },
+            {
+                "score": "88%",
+                "title": "1640-03-31 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4581"
+            },
+            {
+                "score": "88%",
+                "title": "1636-04-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2544"
+            },
+            {
+                "score": "88%",
+                "title": "1640-05-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4663"
+            },
+            {
+                "score": "87%",
+                "title": "1621-08-19 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0677"
+            },
+            {
+                "score": "87%",
+                "title": "1639-12-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4431"
+            },
+            {
+                "score": "87%",
+                "title": "1640-11-24 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4941"
+            },
+            {
+                "score": "87%",
+                "title": "1635-05-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2091"
+            },
+            {
+                "score": "87%",
+                "title": "1641-01-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4995"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "missa",
+            "rogo",
+            "scripta",
+            "venit",
+            "gratias"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Vossius, Gerardus Johannes (1577-1649)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/4645",
+        "extra": {},
+        "date": "1640-05-12",
+        "language": "Latin"
+    },
+    "pid": "groo001/4645",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.402\">Vir cordi meo proxime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.221\">Si scirem, ubi esset nunc V.N. <span class=\"rpername\" title=\"Junius, Franciscus (1591-1677)\">Franciscus Iunius</span> mihi et paterno et suo et tuo nomine carissimus, gratias ei agerem maximas nec minores ei cognomini Patricio, quod hic ex vetustissimo codice, qui ex Graecia in Angliam venit et rumore augente vetustatem Theclae esse dicitur, variantes scriptiones in usum meum ac publicum describi permiserit, ille autem et descripserit mihique miserit. Cum autem ex literis ipsius <span class=\"upername\">Francisci Iunii</span> cognoverim iter ab eo cogitatum in Bataviam, si et jam venit, rogo, ut gratias agendi officio pro me defungaris ac pro me spondeas quicquid ipsi gratum a me proficisci potest. Feci ex\nillis variantibus scripturis aliquam \u03c0\u03c1\u03bf\u03c3\u03d1\u1f75\u03f0\u03b7\u03bd ad mostra Ammptata ad Evangelia; ea ad fratrem misi. Cupio autem inchoetur editio Annotatorum illorum, postquam tria \u1f00\u03bd\u1f7d\u03bd\u03c5\u03bc\u03b1 scripta ubique prostare et in oras exteras missa certo cognovero; de forma, qua edenda sint illa Annotata, tu et frater meus constituetis. Ut autem quam emendatissime prodeant, spero etiam filios tuos, mei amantissimos, nobis adjutores fore. Te vero peculiariter rogo, ut mea illa scripta, priusquam edantur, quod per particulas majore tuo commodo fieri poterit, legas et, si qua mutanda censeas, me admoneas.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.066\">D. <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Zulichemius</span> epistola ad <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mercennum</span> ostendit se vidisse partem tuorum de Gentium cultu et illa mirifice, ut debet, praedicat.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.012\">Valeas quam optime uxore quoque ac liberis optime valentibus.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.640\">Tibi obligatissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae XII Maii MDCXL.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.328\">Rogo certus fiam an prostent et ad exteros missa sint \u03c4\u1f70 \u1f00\u03bd\u1f7d\u03bd\u03c5\u03bc\u03b1. Alioqui ego hic novam editionem curabo.</p>\n</div>\n"
+}

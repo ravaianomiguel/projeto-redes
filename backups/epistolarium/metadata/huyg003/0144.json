@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-12-26 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0144"
+            },
+            {
+                "score": "86%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "85%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "85%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "85%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            },
+            {
+                "score": "85%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "85%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "84%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "84%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "84%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "interjectorum",
+            "tertia",
+            "nona",
+            "quinta",
+            "interjiciendos",
+            "crescentium",
+            "partium",
+            "wallis",
+            "impossibilem",
+            "sumptae",
+            "majores",
+            "curvam",
+            "curva",
+            "lineam",
+            "quintus",
+            "linea",
+            "numerorum",
+            "minor",
+            "partes",
+            "prima"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0144",
+        "extra": {},
+        "date": "1652-12-26",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0144",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.423\">Clarissimo Viro Domino <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco \u00e0 Schoten</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.250\">Ecce remitto tibi literas Domini <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> quas ante biduum mecum me ferre voluisti, ut Problema quod de Linea Curva proposuit accuratius perpenderem. Feci id\nquidem diligenter, et videtur sic responderi posse. Nimirum non cujusvis naturae lineas curvas existere, et hanc quam fingit plan\u00e8 esse impossibilem; quod facile est ostendere. Ponit siquidem lineam curvam AC quae istam habeat proprietatem, ut sumptis quotcunque partibus aequalibus in recta AT quae ab extremo axis AX perpendicularis exit, ductisque secundum acceptas partes lineis axi AX parallelis et in curva proposita terminatis, ut sit, inquam, ea quae ab axe prima est partis 1, qualium\n<div class=\"figure\"><img alt=\"[huyg003oeuv01ill94.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill94.gif\"/></div>\ntertia est 6, quinta 30, septima 140, nona 630, atque aliae deinceps tot partium quot obveniunt ex progressione quam statuit. Si igitur talis naturae est haec linea eaedem illae linearum proportiones contingerent, etiamsi ab initio partes majores in perpendiculari AT fuissent sumptae, sicut in parabola et alijs multis curvis haec se habere constat. Ponantur partes eae triplo majores sumptae; hoc est, pro prima linearum parellelarum sumatur quae fuit tertia, et consequenter pro tertia quae fuerat nona, et pro quinta quae fuisset decima quinta. Quia igitur prima nunc est partium 6, debebit tertia esse partium 36, ut locum habeat proportio 1, 6, 30, 140 &c. Sed tertia quae prius erat nona est partium 630. Ergo 630 aequalia 36. Quod est absurdum. Quare patet lineam ejus proprietatis nullam dari. Quod si quis \u00e0 principio lineam curvam non ponat, sed ductis lineis aequidistantibus ut prius, faciat primam partis unius, tertiam 6, quintam 30 &c. et per harum terminos curvam quandam ducat ex vertice A, quaeratque longitudines 2<span class=\"sup\">dae</span>, 4<span class=\"sup\">tae</span>, 6<span class=\"sup\">tae</span> &c. dicendum est eas determinatas non esse, quia diversae lineae curvae per puncta ista duci possunt, ctiam quae ad easdem partes cavae sint. Porro cum arithmetic\u00e8 idem problema proponit Dominus <span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span> et in serie numerorum crescentium 1, 6, 30, 140, 630 &c. quaerit, numeros interjiciendos inter binos quosque additum oportuit qu\u00e2 conditione interjectos velit. Nam si simpliciter interjiciendos quaerit, possunt quilibet numeri interjici, si tantum praecedente majores et consequente minores sumantur ut 3, 16, 50 &c. vel 2, 8, 100, 300. At si tales interjiciendi quaeruntur, ut interjectorum primus, 3<span class=\"sup\">tius</span> 5<span class=\"sup\">tus</span> 7<span class=\"sup\">tus</span> eodem modo se habeant ut 1, 6, 30, 140 &c. quod san\u00e8 exigere ipsum\nexistimo, tum rursus ad impossibile deveniemus. Nam cum primus interjectorum debeat minor esse quam 6, erit interjectorum tertius minor quam 36, quintus minor quam 180, sed quintus interjectorum est qui cadit inter 630 et 2772. Ergo jam turbata erit series\nnumerorum crescentium. atque ita patet conditionem adjectam impossibilem fuisse; quod etiam e\u00e2 ratione ostendi poterat, qua paulo ante in linea curva usi sumus. Haec sunt quae in praesentia mihi occurrunt, quibus te assensurum opinor. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae 26 Dec. 1652.</p>\n</div>\n</div>\n"
+}

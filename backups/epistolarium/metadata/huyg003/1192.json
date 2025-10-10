@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "beuf",
+            "tacher",
+            "lon"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-12 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1192"
+            },
+            {
+                "score": "60%",
+                "title": "1669-07-10 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1749"
+            },
+            {
+                "score": "59%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "58%",
+                "title": "1669-06-26 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1744"
+            },
+            {
+                "score": "58%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "58%",
+                "title": "1665-10-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1481"
+            },
+            {
+                "score": "57%",
+                "title": "1662-01-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0952"
+            },
+            {
+                "score": "57%",
+                "title": "1679-06-04 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2174"
+            },
+            {
+                "score": "57%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "57%",
+                "title": "1664-05-09 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1231"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Auzout, Adrien (1622-1691)",
+        "pid": "huyg003/1192",
+        "language": "French"
+    },
+    "pid": "huyg003/1192",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.442\">Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> est suppli\u00e9 damener aucc luy a deux heures son petit chirurgien auec les jnstrumens necessaires pour erater vn chien ou deux & pour\nmontrer les Glandules Saliuaires de <span class=\"upername\">Warthon</span> dans vne teste de beuf ou de veau, ou de lenuoier chez Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Montmor</span> sil ny peut pas venir parceque nous ne pouuons pas faire auiourdhuy les experiences de chymie que lon auoit resolues. nous en ferons aussi quelques vnes dans la machine si elle va vien & jenuoie chez Monsieur <span class=\"rpername\" title=\"Petit, Pierre (1598-1677)\">Petit</span> afin quil aporte son miroir de refraction pour voir si nous pourrons faire celle de la Pastille. il faut tacher doccuper les assembl\u00e9es a ce recommencement et ie croy Monsieur que vous prendrez plaisir dy contribuer</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.384\">cest votre tres obeissant serviteur\n<br/><span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.405\">Nous pourrons aussy faire la dissection dun eil de beuf pour tacher de voir si lon peut se passer de cristallin comme quelques vns croient.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</p>\n</div>\n"
+}

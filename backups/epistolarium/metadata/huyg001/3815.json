@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-19 (Huygens, Constantijn - Loewenstein, Elisabeth von)",
+                "id": "huyg001/3815"
+            },
+            {
+                "score": "62%",
+                "title": "1686-02-07 (Huygens, Constantijn - Blisson)",
+                "id": "huyg001/7237"
+            },
+            {
+                "score": "59%",
+                "title": "1639-05-23 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/4125"
+            },
+            {
+                "score": "58%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "58%",
+                "title": "1638-06-18 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3632"
+            },
+            {
+                "score": "58%",
+                "title": "1636-07-07 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2663"
+            },
+            {
+                "score": "58%",
+                "title": "1694-03-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0134"
+            },
+            {
+                "score": "58%",
+                "title": "1678-06-13 (Huygens, Constantijn - Nassau, Willem Adriaan van)",
+                "id": "huyg001/7084"
+            },
+            {
+                "score": "57%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "57%",
+                "title": "1689-04-26 (Volder, Burchardus de - Huygens, Christiaan)",
+                "id": "huyg003/2537"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Loewenstein, Elisabeth von (fl. 1634-1646)",
+        "senderLoc": "Bergen op Zoom (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3815",
+        "extra": {},
+        "date": "1644-10-19",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3815",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.186\">Wilt gij den heer <span class=\"rpername\" title=\"Knightly, Ferdinand (fl. 1616-1646)\">Knightly</span> dit papier ter hand stellen, waarbij hij tot kolonel benoemd is? Hij is uit Bergen vertrokken, om u op te zoeken.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Berghe, 19 Octob. 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "corps",
+            "vitesse",
+            "mouuemant",
+            "supposition",
+            "conflict",
+            "rancontre",
+            "meu",
+            "prevision",
+            "air",
+            "chass\u00e9",
+            "comprim\u00e9",
+            "puissance",
+            "vitesses",
+            "meme",
+            "repousse",
+            "elastique",
+            "frapp\u00e9",
+            "egale",
+            "ditte",
+            "cost\u00e9"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669 (Renier, Vincentius - Huygens, Christiaan)",
+                "id": "huyg003/1791"
+            },
+            {
+                "score": "62%",
+                "title": "1690-04-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2581"
+            },
+            {
+                "score": "62%",
+                "title": "1642-11-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5360"
+            },
+            {
+                "score": "61%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2605"
+            },
+            {
+                "score": "60%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            },
+            {
+                "score": "60%",
+                "title": "1645-02-17 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6468"
+            },
+            {
+                "score": "59%",
+                "title": "1690-07-06 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2598"
+            },
+            {
+                "score": "58%",
+                "title": "1643-02-23 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5371"
+            },
+            {
+                "score": "57%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "57%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7561"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Renier, Vincentius (fl. 1669)",
+        "pid": "huyg003/1791",
+        "language": "French"
+    },
+    "pid": "huyg003/1791",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"fr\">Sisteme de la Percussion conforme aux Regles du mouuemant donn\u00e9ez par Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</h4>\n<h4 lang=\"?\">Suppositions.</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.556\">1<span class=\"sup\">er</span>....Le mesme mouuemant dans deux corps differans en poids y produit des vitesses, qui sont reciproquemant comme les Poids de ces Corps.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.565\">2<span class=\"sup\">me</span>....La mesme Puissance pousse et meut deux differans corps avec des vitesses, qui sont reciproquement comme les Poids de ces Corps.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.288\">3<span class=\"sup\">me</span>....L'air a une vertu ou puissance Elastique.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.301\">4<span class=\"sup\">me</span>....Lorsque deux corps durs etans en mouuemant viennent a se rancontrer dune vitesse assez grande; L'air qui estoit entre ces deux corps est chass\u00e9 et comprim\u00e9 par le moyen de leur conflict; Et cet air comprim\u00e9 uoulant se remettre\nen son premier Estat repousse ces deux corps auec la mesme force dont il auoit et\u00e9 chass\u00e9 et comprim\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.295\">5<span class=\"sup\">me</span>....Si le corps A est meu auec la vitesse <span class=\"i\">d</span>+<span class=\"i\">e</span>, et le corps B de mesme\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill121.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill121.gif\"/></div>\ncost\u00e9 auec la vitesse <span class=\"i\">e</span>; ces deux corps se rancontreront auec la vitesse <span class=\"i\">d</span>; et l'air, qui est entre ces deux corps sera chass\u00e9 auec la meme vitesse <span class=\"i\">d</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.263\">6<span class=\"sup\">me</span>....Si le corps A est meu auec la vitesse <span class=\"i\">d</span>, et le corps B d'un mouuemant\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill122.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill122.gif\"/></div>\ncontraire auec la vitesse <span class=\"i\">e</span>; ces deux corps se rancontreront auec la vitesse <span class=\"i\">d</span>+<span class=\"i\">e</span>; et dans leur conflict l'air sera chass\u00e9 auec la meme vitesse <span class=\"i\">d</span>+<span class=\"i\">e</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.415\">7<span class=\"sup\">me</span>....Si deux mouuemans contraires auec les vitesses AB, BC se rancontrent\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill123.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill123.gif\"/></div>\ndans un mesme corps; il sera meu du cost\u00e9 ou le plus grand mouuemant le portoit, et auec une vitesse AC egale a la differance des deux premieres.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.318\">8<span class=\"sup\">me</span>....Si deux mouuemans vers vn meme cost\u00e9, auec les vitesses AB, BC\n<div class=\"figure\"><img alt=\"[huyg003oeuv06ill124.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill124.gif\"/></div>\nse Rancontrent dans un meme corps; Il en resultera un mouuemant du mesme cost\u00e9, dont la vitesse AC sera egalle a laggreg\u00e9 des deux premieres vistesses AB, BC.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">Aduertissement.</h4>\n<p lang=\"fr\" n=\"p9\" r=\"1.397\">Not\u00e9z que quand une vitesse est marqu\u00e9e par deux lettres, la premiere designe le commencemant du mouuemant ou le terme du depart, et la seconde lettre le terme ou finit le mouuemant. Ainsy la vitesse AB fait conoitre que le mobile se meut de A en B; au contraire la vitesse BA montre que le mouuemant se fait de B en A.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">Theoreme.</h4>\n<p lang=\"fr\" n=\"p10\" r=\"1.466\">Que le corps A meu auec la vitesse AD, rancontre directemant le corps B me\u00fb ou du mesme cost\u00e9 ou dun mouuemant contraire auec la vitesse BD; que C soit le centre de grauit\u00e9 des corps A, B; et soit faire CE egale a CD; Je dis que EB, EA denoteront les vitesses ou de meme cost\u00e9, ou opposeez auec lesquelles les corps B, et A seront meus apres leur rancontre.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.250\">1<span class=\"sup\">ere</span> partie..Preuue....par la 5<span class=\"sup\">e</span> ou 6<span class=\"sup\">e</span> supposition. Le corps A rancontrera le corps B auec la vistesse AB; et par la 1<span class=\"sup\">re</span> supposition faisant prevision du mouuemant du corps B, et de la puissance Elastique de l'air, le corps B etant frapp\u00e9 du corps A receuroit une vitesse comme CB; Mais il auoit auant la ditte\nrancontre une uistesse comme BD; donc par la 7<span class=\"sup\">e</span> ou 8<span class=\"sup\">e</span> supposition apres la ditte rancontre et faisant touiours prevision de la puissance elastique de l'air, Il auroit une uitesse comme CD, ou, EC son Egale; Mais par la 3<span class=\"sup\">e</span>, 4<span class=\"sup\">e</span> et 2<span class=\"sup\">e</span> supposition l'ors du conflict des deux corps A, B, l'air chass\u00e9 et comprim\u00e9 auec une vitesse comme AB, repousse le corps B auec une vistess\u00e9 comme CB; donc par la 8<span class=\"sup\">e</span> supposition le corps B apres le conflict sera me\u00fb d'une vitesse comme EC + CB, scauoir comme EB,....ce qu 'il falloit premierement prouuer.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.277\">2<span class=\"sup\">e</span> partie....De mesme par la 5<span class=\"sup\">e</span> ou 6<span class=\"sup\">e</span> supposition, le corps B rancontrera le corps A auec la vitesse BA; et par la 1<span class=\"sup\">ere</span> supposition faisant prevision du mouuemant propre de A, et de la puissance de l'air, le corps A etant frapp\u00e9 du corps B receuroit une uitesse comme CA; Mais le corps A auant que detre frapp\u00e9 auoit une vitesse comme AD; donc par la 7<span class=\"sup\">e</span> et 8<span class=\"sup\">e</span> supposition, apres la ditte rancontre et faisant touiours prevision de la puissance de l'air, ce corps A auroit une vitesse comme CD ou EC son Egale; Mais par les 3<span class=\"sup\">e</span> 4<span class=\"sup\">e</span> et 2<span class=\"sup\">e</span> suppositions l'ors du conflict de ces deux corps, L'air repousse le corps A quec une vitesse comme CA; donc par la 8<span class=\"sup\">e</span> supposition apres ce conflict le corps A sera meu auec une vitesse comme EA,....ce qu'il falloit prouuer en derier lieu.</p>\n<p n=\"p13\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill125.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill125.gif\"/></div></p>\n</div>\n</div>\n"
+}

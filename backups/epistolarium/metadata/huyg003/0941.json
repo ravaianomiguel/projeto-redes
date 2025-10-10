@@ -1,0 +1,90 @@
+{
+    "keywords": {
+        "words": [
+            "semen",
+            "impone",
+            "hermetice",
+            "locum",
+            "repone",
+            "planta",
+            "ros",
+            "instar",
+            "priorem",
+            "bene",
+            "aliquem",
+            "postea",
+            "loco"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-12 (Southwell, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0941"
+            },
+            {
+                "score": "76%",
+                "title": "1661-12 (Kircher, Athanasius - Southwell, Robert)",
+                "id": "huyg003/0942"
+            },
+            {
+                "score": "64%",
+                "title": "1642-03 (Descartes, Ren\u00e9 - Jumeau, Andr\u00e9)",
+                "id": "desc004/5337"
+            },
+            {
+                "score": "64%",
+                "title": "1660-07-30 (Boulliau, Isma\u00ebl - Heinsius, Nicolaas)",
+                "id": "huyg003/0762a"
+            },
+            {
+                "score": "64%",
+                "title": "1610-10-14 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/0200"
+            },
+            {
+                "score": "63%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "63%",
+                "title": "1638-05-28 (Groot, Hugo de - Saumaise, Claude de)",
+                "id": "groo001/3600"
+            },
+            {
+                "score": "63%",
+                "title": "1644-08-15 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/7003"
+            },
+            {
+                "score": "63%",
+                "title": "1621-11-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0705"
+            },
+            {
+                "score": "63%",
+                "title": "1623-12-11 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/0863"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0942"
+        ],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Southwell, Robert (1635-1702)",
+        "pid": "huyg003/0941",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0941",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.247\">Operatio eadem cum sequente <span class=\"rpername\" title=\"Kircher, Athanasius (1602-1680)\">Kircheri</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.074\">Collige semen coelo sereno bene maturum, cujus vegetabile habere cupis. Contere hoc semen in mortario vitreo, imponeque cucurbitae bene purgatae, longitudinem viri habente, juxta magnitudinem plantae, quam in ea generare expetis, cujus orificium latum sit pollice ut hermetice signari poterit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.141\">His praemissis vitrum repone ad locum separatum bene firmatum ne evaporet; interim adverte quo vespere caelum sit valde serenum, ut judicare possis de rore copiose ista nocte lapsuro. quod si animadvertes aperi cucurbitam semenque contritum impone tabulae vitreae eamque pone in prato vel horto sub dio. Nota quod tabula haec vitrea immittenda sit in patinam, nequid effundas, et ita ros ille cadet supra semen, idque humefacit, eique suam naturam participat.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.213\">Interim et lintea bene lota extendantur, ut et in ijs ros colligatur, ut accipias 6 roris mensuras; humectatum semen ante solis exortum reponas ad priorem locum beneque firmetur.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.028\">Collectus interea ros bene filtretur, rectificetur, ut faeces separentur, faeces calcinentur, et sal extrahatur, hicque sal in rectificato rore dissolvatur.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.227\">Hunc rorem sale suo impregnatum infunde super semen stratum ad eminentiam 3 digitorum; sigilles postea hermetice cum pulvere vitri et borace, sepelianturque in loco tepido, vel fimo equino per 14 dies. Eritque mutatum in gelatinam, spiritusque instar pellis supernatabit. Postea impone ad locum aliquem ubi per diem sol, per noctem luna et stellae radios communicare possint. Tempore autem pluvioso reponatur ad locum aliquem tepidum vel hypocaustum usque dum sequentia se prodant signa. Materiam in fundo stantem distilles <span class=\"figure\"><img alt=\"[huyg003oeuv03fi09.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv03fi09.gif\"/></span> autem indies deficit ita ut reddatur instar terrae exsiccatae, paulatim exsurgit planta instar telarum araneae, quae tamen evanescit subito, donec cinericum colorem induat, ex qua tandem terra exurgit planta cum flore ad naturalem optime accedens, quae tam diu germinat quam diu in loco subcalido tenetur, quoties autem amovetur, deflorescit et corruit. Quam si iterum germinare cupias, repone ad locum priorem mediocriter calidum.</p>\n</div>\n"
+}

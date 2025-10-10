@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-05-13 (Orange, burgemeesters van - Huygens, Constantijn)",
+                "id": "huyg001/6086"
+            },
+            {
+                "score": "54%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            },
+            {
+                "score": "53%",
+                "title": "1640-01-30 (Puteanus, Erycius - Huygens, Constantijn)",
+                "id": "huyg001/2306"
+            },
+            {
+                "score": "52%",
+                "title": "1663-05-16 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6087"
+            },
+            {
+                "score": "52%",
+                "title": "1628-11-23 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1341"
+            },
+            {
+                "score": "51%",
+                "title": "1663-05-31 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6098"
+            },
+            {
+                "score": "51%",
+                "title": "1637-06-30 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/3142"
+            },
+            {
+                "score": "51%",
+                "title": "1629-08-31 (Reigersberch, Johan van - Groot, Hugo de)",
+                "id": "groo001/1420"
+            },
+            {
+                "score": "51%",
+                "title": "1645? (Voys, Pieter Alewijnsz. de - Huygens, Constantijn)",
+                "id": "huyg001/4121"
+            },
+            {
+                "score": "51%",
+                "title": "1642-05-03 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/5705"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-05-13",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Orange, burgemeesters van",
+        "pid": "huyg001/6086",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6086",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.281\">De Orde van Malta heeft van 1601 tot het vorige jaar altijd belasting betaald en er is geen reden, om daarvan vrijstelling te verleenen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Orange, ce 13<span class=\"sup\">e</span> May 1663.</p>\n</div>\n</div>\n"
+}

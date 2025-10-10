@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "newton",
+            "assurer",
+            "responce",
+            "davantage",
+            "veux",
+            "receu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-04-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1930"
+            },
+            {
+                "score": "84%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "84%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "84%",
+                "title": "1673-03-20 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1926"
+            },
+            {
+                "score": "83%",
+                "title": "1672-01-25 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1860"
+            },
+            {
+                "score": "83%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "83%",
+                "title": "1673-08-14 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1969"
+            },
+            {
+                "score": "83%",
+                "title": "1691-12-28 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2723"
+            },
+            {
+                "score": "83%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "83%",
+                "title": "1669-03-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1725"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-04-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1931"
+        ],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1930",
+        "language": "French"
+    },
+    "pid": "huyg003/1930",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 7<span class=\"sup\">me</span> Avril 1673.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.525\">Pour executer la promesse que ie vous fis dans ma lettre du 10 Fevrier dernier ie vous envoye la responce de Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> sur les considerations, que vous auiez la bont\u00e9 de mettre dans la vostre du 14 janvier touchant sa nouvelle theorie des couleurs. Je veux croire, que vous ne la lirez pas sans plaisir, et qu'elle vous donnera occasion de mediter davantage sur cete belle et importante matiere. Je vous puis assurer, que Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> est vne personne de grande candeur, comme il est homme qui ne dit l\u00e9gerement des choses qu'il avance.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.567\">Je ne doubte pas que vous n'ayez aussi receu la mienne du 10 Mars auec le nombre 91. des Transactions, o\u00f9 il y a entre autres choses, la methode de Monsieur <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Sluse</span> pour tirer des tangentes \u00e0 toutes sortes de lignes courbes sans calcul; dont i'attends tous les iours la demonstration. Je ne veux pas vous interrompre davantage a present, mais vous assurer que ie suis tousiours</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p6\" r=\"1.545\">Monsieur <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> a est\u00e9 plusieurs semaines absent de Cambridge; sans cela vous eussiez bien plustost receu sa responce.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>, dans la Bibliotheque du Roy \u00e0 Paris.</p>\n</div>\n"
+}

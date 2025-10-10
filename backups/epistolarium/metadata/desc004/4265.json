@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-10-08 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/4265"
+            },
+            {
+                "score": "78%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "78%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "78%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "78%",
+                "title": "1680-10-24 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/2231"
+            },
+            {
+                "score": "78%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "78%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "78%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "78%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            },
+            {
+                "score": "77%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "beau"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Leiden (nl)",
+        "pid": "desc004/4265",
+        "extra": {
+            "alt_id": [
+                "AM4-177-265",
+                "AT",
+                "EJB301"
+            ]
+        },
+        "date": "1640-10-08",
+        "language": "French"
+    },
+    "pid": "desc004/4265",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.407\">Le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, qui amasse du bon et du mauvais de\nlous c\u00f4t\u00e9s, a fait copier ces Trait\u00e9s pour moi, par un homme\n\u00e0 qui j'ai fait donner ordre \u00e0 Paris de transcrire ce qu'il\nvoudra parfois me communiquer. Les restes de la campagne\nm'occupent si fort encore, que je ne puis songer \u00e0 me divertir\nen ces douceurs. Si entre temps que mon loisir vienne, vous\nen avez pour si peu de lecture, je vous en fais le ma\u00eetre; et\nserai bien aise, qu'en trois mots je puisse savoir en quelle\nestime vous sont ces pi\u00e8ces. J'esp\u00e8re qu'elles vaudront un\npeu mieux vos peines que le joli trait\u00e9 qu'un charlatan vient\nde publier ici contre vous. Mon beau-fr\u00e8re <span class=\"rpername\" title=\"Leu de Wilhem, David le (1588-1658)\">de Wilhem</span> le\nconna\u00eet et me promit hier de vous le nommer. Son beau style\nm'en avait fait douter. Adieu, Monsieur; j'\u00e9cris en grande\nh\u00e2te, et suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.298\">Votre tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A La Haye, ce 8<span class=\"sup\">e</span> d'Octobre 1640.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,88 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Meursius, Johannes (1579-1639)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/0002",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "Leiden (nl)",
+        "extra": {},
+        "date": "1597",
+        "language": "Latin"
+    },
+    "pid": "groo001/0002",
+    "keywords": {
+        "words": [
+            "lib",
+            "olivi",
+            "demoretur",
+            "flaminem",
+            "cornutus",
+            "canteri",
+            "iners",
+            "codicis",
+            "lectio",
+            "nati",
+            "graece",
+            "die",
+            "animi"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1597 (Groot, Hugo de - Meursius, Johannes)",
+                "score": "100%",
+                "id": "groo001/0002"
+            },
+            {
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "65%",
+                "id": "groo001/0552"
+            },
+            {
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "score": "65%",
+                "id": "groo001/0724A"
+            },
+            {
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "65%",
+                "id": "groo001/1879"
+            },
+            {
+                "title": "1639-09-17 (Groot, Hugo de - Groot, Willem de)",
+                "score": "65%",
+                "id": "groo001/4298"
+            },
+            {
+                "title": "1615-11-27 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "64%",
+                "id": "groo001/0434"
+            },
+            {
+                "title": "1636-10-28 (Groot, Hugo de - Calixtus, Georg)",
+                "score": "64%",
+                "id": "groo001/2814"
+            },
+            {
+                "title": "1630-06-01 (Groot, Hugo de - Mesmes, Henri de)",
+                "score": "64%",
+                "id": "groo001/1509"
+            },
+            {
+                "title": "1633-07-04 (M\u00fcller, Georg - Groot, Hugo de)",
+                "score": "64%",
+                "id": "groo001/1857"
+            },
+            {
+                "title": "1622-06-01 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "score": "64%",
+                "id": "groo001/0761"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Meursius, Johannes (1579-1639)\">Meursio</span> suo <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span> S.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.280\">Quoniam et occasio, et amicitiae nostrae necessitudo flagitabant, ut tibi <span class=\"corr\">literulas</span> meas mitterem, id ipsum praetermittere non potui ne vel <span class=\"i\">\u03bc\u1f73\u03b3\u03b1\u03bd \u03f0\u03b1\u03b9\u03c1\u1f78\u03bd</span>, vel <span class=\"i\">\u03b4\u03b9\u1f70 \u03d5\u1f77\u03bb\u03b9\u03bf\u03bd</span> offenderem. Cum itaque Die Lunae patrem domi non invenirem, die hoc - qui Lucripotis Dei est - reversurum, die Martis navi Roterodamum profectus sum in qua perlegi Notas Canteri ex Codice Romano, ad <span class=\"rpername\" title=\"Arnobius (fl. 303)\">Varronem</span> nostrum; conatus sum itaque aliquot in locis propius ad veritatem Romani codicis accedere, quam vel <span class=\"upername\">Gelenium</span>, vel Canterum factitasse videmus.\nNisus hos tibi mitto, adiecta numeri nota, qua et in contextu, et in notis pro <span class=\"i\">\u03bc\u03b7\u03bd\u1f7b\u03c4\u03b7\u0329</span> uteris. Libro itaque primo ad notam 1. ex collatione codicis legere malim: <span class=\"i\">Exterminati sumus dudum quasi p. n. e. t. m. m. i. sint s.</span> Illud enim <span class=\"i\">dum</span> ex repetitione <span class=\"i\">longe</span> eius glossa. Ad n. 2. <span class=\"i\">nec madidari imbribus arva succedit: \u1f11\u03bb\u03bb\u03b7\u03bd\u03b9\u03f0\u1ff6\u03c2 \u03bf\u1f50\u03b4\u1fbd \u1f00\u03c1\u03bf\u03c5\u03c1\u1f70\u03c2 \u1f44\u03bc\u03b2\u03c1\u03bf\u03b9\u03c2 \u03b2\u03c1\u1f73\u03c7\u03b5\u03c3\u03d1\u03b1\u03b9 \u03c3\u03c5\u03bc\u03b2\u03b1\u1f77\u03bd\u03b5\u03b9</span>. A.n. 11. m. <span class=\"i\">Et tamen o. m. c. a. a. n. cum irasci p. C. a. i. a. d.</span> ita, sublata interrogatione. 14. tibi coram dixi. 16. Canterus interponit distinctionem male nam princeps dominus est <span class=\"i\">\u1f55\u03c0\u03b1\u03c4\u03bf\u03c2 \u03f0\u03c1\u03b5\u03b9\u1f79\u03bd\u03c4\u03c9\u03bd</span>. 25. Locus valde corruptus. <span class=\"upername\">Gelenii</span> lectio hic nimis abscidit: substituo: <span class=\"i\">Tisianera Buceroque nati</span>. Tisianiara est Laeda, vel Nemesis, ut ultrix Latinis, Bucerus est cornutus, vel admodum cornutus Ammon, ut Phestius Graecus:\n<span class=\"i\">\u03a4\u1f70\u03c2 \u03bb\u03b9\u03b2\u1f7b\u03b7\u03c2 \u1f04\u03bc\u03bc\u03c9\u03bd \u03f0\u03b5\u03c1\u03b1\u03c4\u03b7\u03d5\u1f79\u03c1\u03b5 \u03f0\u03bb\u03c5\u03d1\u1f76 \u03bc\u1f71\u03bd\u03c4\u03b9</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.219\">Ex quo nati Castores Dioscuri. 28 <span class=\"i\">ex olivi unguine adipatum</span>, sic <span class=\"i\">adipata oratio</span> <span class=\"rpername\" title=\"Cicero (106 BC-43 BC)\">Ciceroni</span>, nam hic olivi unguen non est <span class=\"i\">\u03b5\u1f54\u03bf\u03b4\u03bc\u03bf\u03bd</span>, neque lectio Canteri <span class=\"i\">\u03b5\u1f54\u03bf\u03b4\u03bc\u03bf\u03c2</span> mihi. 35. <span class=\"i\">f. quoius est</span>. Iupiter enim ad flaminem propritim pertinebat, vel, <span class=\"i\">qui eius est</span>, ut referatur ad flaminem. 39. <span class=\"i\">et munera nudis animi hominibus deportabant</span>. Nudi animi homines, sine fuco, ut supra, <span class=\"i\">Asseverationes nudae</span>. 41. <span class=\"i\">glabre</span>, pro glabrum, quemadmodum hilare et hilarum, affabre et affabrum. 52. <span class=\"i\">dilacerare (si potessetis Deum) vultis.</span> Graece <span class=\"i\">\u03f0\u03b1\u03c4\u03b1\u03c4\u1f71\u03bc\u03bd\u03b5\u03b9\u03bd</span> (<span class=\"i\">\u1f10\u1f70\u03bd \u03d1\u03b5\u1f78\u03bd \u1f44\u03bd\u03c4\u03b1 \u03b4\u1f7b\u03bd\u03b1\u03b9\u03c4\u03b5</span>) <span class=\"i\">\u03b2\u03bf\u1f7b\u03bb\u03b5\u03c3\u03d1\u03b5</span>, Lib. II. 27. <span class=\"i\">demoretur iners, quamvis</span>, nam, <span class=\"i\">valeat in a\u00ebre</span> sunt glossae ineptissimae <span class=\"i\">\u03c4\u03bf\u1fe6</span> <span class=\"i\">demoretur</span>, et <span class=\"i\">iners</span>. 43. <span class=\"i\">aut velle, scire contendere esse id verum quod p.</span> Lib. III. 14. <span class=\"i\">Nam si liquido sciretur quin esset u. v. o. e. i. e. s. f. c. p. e. conveniret assensio</span>? 17. <span class=\"i\">memorationis parcissimae</span>, nam dixit <span class=\"i\">nominibus ignotis</span>. Lib. IV. 10, <span class=\"i\">pro aliis</span>. Lib. V. 4. <span class=\"i\">exantlatus ille vi</span>. 11. <span class=\"i\">quantum fias</span>. Graece <span class=\"i\">\u1f43\u03c3\u03bf\u03bd \u03b3\u1f73\u03bd\u03bf\u03b9\u03bf \u03b2\u03c1\u03bf\u03c4\u03bf\u1fd6\u03c2 \u03b3\u03b5\u03bb\u03bf\u1fd6\u03b1</span>. 38. <span class=\"i\">nec ad verum rerum vocare contextum</span>. Lib. VI. 6. <span class=\"i\">non in Cereris Eleusinae humatae omnibus perhibentur officiis</span>? 27. <span class=\"i\">discere</span> lego. 33. <span class=\"i\">ne unum quidem haberet scripulum, quo hirundinibus hospitis (Varro dicit) Tennites se ostentaret</span>, factum enim hoc in Sicilia in qua Apollinis Tennitae fanum a <span class=\"rpername\" title=\"Cicero (106 BC-43 BC)\">Cicerone</span> in Verrinis refertur. Lib. VII. 8. <span class=\"i\">atque animum dexteritate</span>. Salve mi <span class=\"rpername\" title=\"Meursius, Johannes (1579-1639)\">Meursi</span>, et me ama.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p4\" r=\"1.041\"><span class=\"i\">Adres:</span> <span class=\"rpername\" title=\"Meursius, Johannes (1579-1639)\">Iohanni Meursio</span> habenti in lata platea Leidis.</p>\n</div>\n"
+}

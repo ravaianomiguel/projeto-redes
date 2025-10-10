@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "deux",
+            "sermonis",
+            "minore",
+            "pen",
+            "deele"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-12-23 (Westerbaen, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/5671"
+            },
+            {
+                "score": "80%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "80%",
+                "title": "1629-01-07 (Lansius, Thomas - Groot, Hugo de)",
+                "id": "groo001/1356"
+            },
+            {
+                "score": "79%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "79%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "79%",
+                "title": "1608-04-13 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0128"
+            },
+            {
+                "score": "79%",
+                "title": "1639-06-11 (Groot, Hugo de - Graswinckel, Dirck)",
+                "id": "groo001/4156"
+            },
+            {
+                "score": "79%",
+                "title": "1628-05-13 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/1257"
+            },
+            {
+                "score": "79%",
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "barl001/0111"
+            },
+            {
+                "score": "79%",
+                "title": "1635-08-01 (Groot, Hugo de - Thou, Fran\u00e7ois Auguste de)",
+                "id": "groo001/2208"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-12-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag, Ockenburgh (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Westerbaen, Jacob (1599-1670)",
+        "pid": "huyg001/5671",
+        "language": "Latin"
+    },
+    "pid": "huyg001/5671",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.180\">Ex quo Dorpiae, magna minorque, e vivis excessere, nulllum inter nos neque sermonis neque literarum fuit commercium. Debeo utique hoc illarum manibus, quod, dum viverent, paulo familiarius te usus fui, salva tamen ea, quae tibi debetur et qua te semper colui, observantia, quam erga viros ingenio, eruditione, virtute ac dignitate praestantes violasse, odi <span class=\"i\">cane pejus et angue</span>.\nNunc <span class=\"rpername\" title=\"Vergilius (70 BC-19 BC)\">Virgilio</span>, qui temeritate mea Belgice balbutire coepit, acceptum fero, quod molles apud te nactus aditus rupit hoc silentium tuumque mihi reclusit Helicona, ita ut temerarios istos ausus meos versiculis aliquot prosequi dignatus fueris. Si foliola haec ex tuis lauris opusculo huic praefixa fuissent, mirum ni typographus inde fuisset auguratus fore ut venalibus suis chartis facilius emptores inveniret; mihi certe erat quam gratissimum manum tuam et veteris vestigia vatis in chart\u00e2 agnoscere, non quod ejusmodi elogijs afficiar aut mihi ipsi palper aut blandiar propterea,</p>\n<div class=\"poem\" lang=\"nl\">\n<span class=\"i\">Dien 't niet is onbekent</span>, <span class=\"i\">hoe 't gaen plagh met de pen</span>,<br/>\n<span class=\"i\">De Rym-pen: want sy lieght ten deele van gewen</span>,<br/>\n<span class=\"i\">Ten deele om de kunst</span>,<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.225\">sed quod inde conjecturam facio, virum tantum non dedignatum fuisse haec qualiacunque inspicere, quae non literatis, sed Belgis nostris, Latini sermonis ignaris, a me scribuntur in solitudinis meae solatium. Do tibi nunc Davum reductum in eorundem gratiam in proscenium, mox daturus <span class=\"i\">Eunuchum</span>, sed minore scena, quam est ista versatilis, quam subito totam machinis suis vertunt machinistae Galli, minore etiam spectatorum dispendio, quorum nemo in affixis schedis monetur <span class=\"i\">de n'oublier pas de donner deux escalins a la premiere porte et deux autres a la seconde</span>. Sunt haec, vir nobilissime, et quae ejus sunt generis, non noctes, sed vesperae brumales Ockenburgicae, quarum taedia subinde supero otiosis infructuosis his negotijs et studio inutili.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Ex arenis Ockenburgicis, X Kal. Ianu. CI\u0186I\u0186CLX.</p>\n</div>\n</div>\n"
+}

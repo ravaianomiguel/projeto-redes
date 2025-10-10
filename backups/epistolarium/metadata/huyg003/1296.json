@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-12-31 (Huygens, Christiaan - Gouffier de Roanez, Artus)",
+                "id": "huyg003/1296"
+            },
+            {
+                "score": "68%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "66%",
+                "title": "1665-06-03 (Huygens, Christiaan - Gouffier de Roanez, Artus)",
+                "id": "huyg003/1413"
+            },
+            {
+                "score": "66%",
+                "title": "1658-06-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0490"
+            },
+            {
+                "score": "65%",
+                "title": "1665-01-20 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1318"
+            },
+            {
+                "score": "65%",
+                "title": "1664-08-05 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1252"
+            },
+            {
+                "score": "65%",
+                "title": "1664-10-30 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1265"
+            },
+            {
+                "score": "64%",
+                "title": "1672-08 (Huygens, Christiaan - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/1904"
+            },
+            {
+                "score": "64%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "64%",
+                "title": "1665-11-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1491"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-12-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Gouffier de Roanez, Artus (1627-1696)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1296",
+        "language": "French"
+    },
+    "pid": "huyg003/1296",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">31 decembre 1664.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">au <span class=\"rpername\" title=\"Gouffier de Roanez, Artus (1627-1696)\">duc de Roanetz</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.362\">Mespris des anglois de sa chaise roulante. Extrait des lettres <span class=\"rpername\" title=\"Moray, Robert (1610-1673)\">de Moray</span>. je leur communiqueray ce qu'il m'a escrit du bon succes. je luy envoieray l'invention de <span class=\"rpername\" title=\"Esson, d' (1604-)\">Deslons</span> quand je l'auray. Le privilege obtenu de mon horologe. En France vaudroit la peine.</p>\n</div>\n"
+}

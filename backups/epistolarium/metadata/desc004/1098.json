@@ -1,0 +1,103 @@
+{
+    "meta": {
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1098",
+        "senderLoc": "Toulouse (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {
+            "alt_id": [
+                "AM1-341-098",
+                "AT072",
+                "EJB111"
+            ]
+        },
+        "date": "1637-04/1637-05",
+        "language": "French"
+    },
+    "pid": "desc004/1098",
+    "keywords": {
+        "words": [
+            "r\u00e9fraction",
+            "balle",
+            "fondements",
+            "mouvement",
+            "dioptrique",
+            "beaugrand",
+            "maurolic",
+            "r\u00e9flexion",
+            "inclination",
+            "raisonnement",
+            "convenance",
+            "ligne",
+            "obtus",
+            "d\u00e9termination",
+            "lumi\u00e8re",
+            "suppos\u00e9",
+            "diaphanes",
+            "preuve",
+            "compos\u00e9e",
+            "cons\u00e9quences"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1637-04/1637-05 (Fermat, Pierre de - Mersenne, Marin)",
+                "score": "100%",
+                "id": "desc004/1098"
+            },
+            {
+                "title": "1637-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "90%",
+                "id": "desc004/2124"
+            },
+            {
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "score": "87%",
+                "id": "desc004/3199"
+            },
+            {
+                "title": "1641-04-21 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "score": "87%",
+                "id": "desc004/4295"
+            },
+            {
+                "title": "1640-10-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/4266"
+            },
+            {
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/3180"
+            },
+            {
+                "title": "1638-05-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/2157"
+            },
+            {
+                "title": "1645-06 (Descartes, Ren\u00e9 - ?)",
+                "score": "85%",
+                "id": "desc004/6479"
+            },
+            {
+                "title": "1636-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "score": "85%",
+                "id": "desc004/1078"
+            },
+            {
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "score": "85%",
+                "id": "desc004/3181"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Mon R\u00e9v\u00e9rend P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.508\">Vous me demandez mon jugement sur le trait\u00e9 de <span class=\"i\">Dioptrique</span> de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>. Il est vrai que le peu de temps que\nM. <span class=\"rpername\" title=\"Beaugrand, Jean de (1584-1640)\">de Beaugrand</span> m'a donn\u00e9 pour le parcourir, semble me\ndispenser de l'obligation de vous satisfaire exactement et\npar le menu; outre que la mati\u00e8re \u00e9tant de soi tr\u00e8s subtile\net tr\u00e8s \u00e9pineuse, je n'ose pas esp\u00e9rer que des pens\u00e9es informes,\net non encore bien dig\u00e9r\u00e9es, puissent vous donner une grande\nsatisfaction. Mais d'ailleurs, quand je consid\u00e8re que la\nrecherche de la v\u00e9rit\u00e9 est toujours louable, et que nous trouvons souvent \u00e0 t\u00e2tons et parmi les t\u00e9n\u00e8bres ce que nous\ncherchons, j'ai cru que vous ne trouveriez pas mauvais que\nje t\u00e2chasse \u00e0 vous d\u00e9brouiller une mienne imagination sur ce\nsujet, laquelle, \u00e9tant encore obscure et embarrass\u00e9e, j'\u00e9claircirai peut-\u00eatre davantage une autre fois, si mes fondements\nsont approuv\u00e9s, ou si je ne change pas moi-m\u00eame d'avis.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.385\">La connaissance des r\u00e9fractions a toujours \u00e9t\u00e9 recherch\u00e9e,\nmais inutilement. <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhasen</span> et <span class=\"rpername\" title=\"Witelo, Erazmus Ciolek (1230-1280)\">Vitellion</span> y ont travaill\u00e9 sans\navancer beaucoup; et ceux qui sont venus depuis ont tr\u00e8s\nbien remarqu\u00e9 que tout se r\u00e9duisait \u00e0 \u00e9tablir une certaine\nproportion, par le moyen de laquelle une r\u00e9fraction \u00e9tant\n<span class=\"pageBreak\"/>\nconnue, on p\u00fbt ais\u00e9ment trouver toutes les autres. De sorte\nque tous les fondements de la <span class=\"i\">Dioptrique</span> doivent consister\nen ce point: c'est-\u00e0-dire en la convenance et au rapport qu'une\nr\u00e9fraction connue a \u00e0 toutes les autres.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.323\">Cela suppos\u00e9, il a \u00e9t\u00e9 n\u00e9cessaire que ceux qui ont voulu\n\u00e9tablir les principes de la <span class=\"i\">Dioptrique</span> aient cherch\u00e9 cette\nconvenance et ce rapport.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.518\"><span class=\"upername\">Maurolic</span>, abb\u00e9 de Messine, en son Trait\u00e9 posthume <span class=\"i\">De\nlumine et umbr\u00e2,</span> a soutenu que les angles qu'il appelle\nd'incidence, sont proportionnaux \u00e0 ceux qu'il nomme de\nr\u00e9fraction. Si cette proposition \u00e9tait vraie, elle suffirait pour\nnous marquer les vraies figures que doivent avoir les corps\ndiaphanes qui produisent tant de merveilles. Mais, parce\nqu'elle n'a pas \u00e9t\u00e9 bien d\u00e9montr\u00e9e par <span class=\"upername\">Maurolic</span>, et que l'exp\u00e9rience m\u00eame semble la convaincre de faux, il en est rest\u00e9\nassez \u00e0 M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> pour exercer son esprit, et pour nous\nd\u00e9couvrir de nouvelles lumi\u00e8res dans ces corps, qui, pour en\n\u00eatre seuls capables, n'ont pas laiss\u00e9 de produire jusques \u00e0\npr\u00e9sent de grandes obscurit\u00e9s.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.433\">Son trait\u00e9 de la <span class=\"i\">Dioptrique</span> est divis\u00e9 en plusieurs <span class=\"i\">Discours,</span>\ndesquels les principaux sont, ce me semble, les deux premiers,\nqui parlent <span class=\"i\">de la Lumi\u00e8re</span> et <span class=\"i\">de la R\u00e9fraction,</span> parce qu'ils\ncontiennent les fondements de la science, dont on voit\nensuite les belles conclusions et cons\u00e9quences qu'il en tire.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.653\">Voici \u00e0 peu pr\u00e8s son raisonnement. La lumi\u00e8re n'est autre\nchose que l'inclination que les corps lumineux ont \u00e0 se\nmouvoir. Or cette inclination au mouvement doit probablement suivre les m\u00eames lois que le mouvement m\u00eame. Et\npartant, nous pouvons r\u00e9gler les effets de la lumi\u00e8re, par la\nconnaissance que nous pouvons avoir de ceux du mouvement.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.334\">Il consid\u00e8re ensuite le mouvement d'une balle dans la\nr\u00e9flexion et dans la r\u00e9fraction. Et parce qu'il serait inutile\net ennuyeux de copier ici tout son Discours, je me contenterai\nde vous marquer simplement les observations que j'y ai\nfaites.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.408\">Je doute, premi\u00e8rement, et avec raison, ce me semble,\nsi l'inclination au mouvement doit suivre les lois du mouve<span class=\"pageBreak\"/>ment m\u00eame, puisqu'il y a autant de diff\u00e9rence de l'un \u00e0\nl'autre, que de la puissance \u00e0 l'acte. Outre qu'en ce sujet il\nsemble qu'il y a une particuli\u00e8re disconvenance, en ce que le\nmouvement d'une balle est plus ou moins violent, \u00e0 mesure\nqu'elle est pouss\u00e9e par des forces diff\u00e9rentes, l\u00e0 o\u00f9 la lumi\u00e8re\np\u00e9n\u00e8tre en un instant les corps diaphanes et semble n'avoir\nrien de successif. Mais la G\u00e9om\u00e9trie ne se m\u00eale point d'approfondir davantage les mati\u00e8res de la Physique.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.391\">En la figure par laquelle il explique la raison de la r\u00e9flexion,\n<div class=\"figure\"><img alt=\"[AT1-358a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-358a.gif\"/></div>\npage 15 de la <span class=\"i\">Dioptrique,</span> il dit\nque la d\u00e9termination \u00e0 se mouvoir vers quelque c\u00f4t\u00e9 peut,\naussi bien que le mouvement et\ng\u00e9n\u00e9ralement que toute autre\nquantit\u00e9, \u00eatre divis\u00e9e en toutes\nles parties desquelles on peut\nimaginer qu'elle est compos\u00e9e;\net qu'on peut ais\u00e9ment imaginer que celle de la balle qui se\nmeut d'<span class=\"math\">A</span> vers <span class=\"math\">B</span>, est compos\u00e9e\nde deux autres, dont l'une la fait descendre de la ligne <span class=\"math\">AF</span>\nvers la ligne <span class=\"math\">CE</span>, et l'autre en m\u00eame temps la fait aller de\nla gauche <span class=\"math\">AC</span> vers la droite <span class=\"math\">FE</span>, en sorte que ces deux\njointes ensemble la conduisent jusques \u00e0 <span class=\"math\">B</span>, suivant la ligne\ndroite <span class=\"math\">AB</span>.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.282\">Cela suppos\u00e9, il en tire la cons\u00e9quence de l'\u00e9galit\u00e9 des\nangles d'incidence et de r\u00e9flexion, qui est le fondement de la\nCatoptrique.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.412\">Pour moi, je ne saurais admettre son raisonnement pour\nune preuve et d\u00e9monstration l\u00e9gitime. Car, par exemple, en\nla figure ci-jointe, en laquelle <span class=\"math\">AF</span> n'est plus parall\u00e8le \u00e0 <span class=\"math\">CB</span>,\net o\u00f9 l'angle <span class=\"math\">CAF</span> est obtus, pourquoi ne pouvons-nous pas\nimaginer que la d\u00e9termination de la balle qui se meut d'<span class=\"math\">A</span>\nvers <span class=\"math\">B</span>, est compos\u00e9e de deux autres, dont l'une la fait descendre de la ligne <span class=\"math\">AF</span> vers la ligne <span class=\"math\">CE</span>, et l'autre la fait\navancer vers <span class=\"math\">AF</span>? Car il est vrai de dire qu'\u00e0 mesure que la\nballe descend dans la ligne <span class=\"math\">AB</span>, elle s'avance vers <span class=\"math\">AF</span>;\n<span class=\"pageBreak\"/>\net que cet avancement doit \u00eatre mesur\u00e9 par les perpendiculaires tir\u00e9es des divers points qui peuvent \u00eatre pris entre <span class=\"math\">A</span>\net <span class=\"math\">B</span> sur la ligne <span class=\"math\">AF</span>. Et ceci pourtant se doit entendre\nlorsqu'<span class=\"math\">AF</span> fait un angle aigu avec <span class=\"math\">AB</span>; autrement, s'il \u00e9tait\ndroit ou obtus, la balle n'avancerait pas vers <span class=\"math\">AF</span>, comme\nil est ais\u00e9 de comprendre. Cela suppos\u00e9, par le m\u00eame raisonnement de l'auteur, nous conclurons que le corps poli <span class=\"math\">CE</span>\n<div class=\"figure\"><img alt=\"[AT1-358b.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT1-358b.gif\"/></div>\nn'emp\u00eache que le premier mouvement, ne lui \u00e9tant oppos\u00e9 qu'en ce\nsens-l\u00e0; de sorte que, ne donnant point\nd'emp\u00eachement au second, la perpendiculaire <span class=\"math\">BH</span> \u00e9tant tir\u00e9e, et <span class=\"math\">HF</span> faite\n\u00e9gale \u00e0 <span class=\"math\">HA</span>, il s'ensuit que la balle\ndoit r\u00e9fl\u00e9chir au point <span class=\"math\">F</span>; et ainsi\nl'angle <span class=\"math\">FBE</span> sera plus grand qu'<span class=\"math\">ABC</span>.\nIl est donc \u00e9vident que, de toutes\nles divisions de la d\u00e9termination au\nmouvement, qui sont infinies, l'auteur n'a pris que celle\nqui lui peut servir pour sa conclusion; et partant il a\naccommod\u00e9 son <span class=\"i\">medium</span> \u00e0 sa conclusion, et nous en savons\naussi peu qu'auparavant. Et certes il semble qu'une division\nimaginaire, qu'on peut diversifier en une infinit\u00e9 de fa\u00e7ons,\nne peut jamais \u00eatre la cause d'un effet r\u00e9el.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.444\">Nous pouvons, par un m\u00eame raisonnement, r\u00e9futer la\npreuve de ses fondements de Dioptrique, puisqu'ils sont\n\u00e9tablis sur un pareil discours.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.671\">Voil\u00e0 mon sentiment sur ces nouvelles propositions, dont\nles cons\u00e9quences qu'il en tire, lorsqu'il traite de la figure\nque doivent avoir les lunettes, sont si belles, que je souhaiterais que les fondements sur lesquels elles sont \u00e9tablies fussent mieux prouv\u00e9s qu'ils ne sont pas. Mais\nj'appr\u00e9hende que la v\u00e9rit\u00e9 leur manque, aussi bien que la\npreuve.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.505\">J'avais fait dessein de vous discourir ensuite de mes\npens\u00e9es sur ce sujet; mais, outre que je ne puis encore me\nsatisfaire moi-m\u00eame exactement, j'attendrai toutes les exp\u00e9riences que vous avez faites, ou que vous ferez \u00e0 ma pri\u00e8re,\nsur les diverses proportions des angles d'inclination et ceux\nde r\u00e9fraction. Vous m'obligerez beaucoup de m'en faire part\n<span class=\"pageBreak\"/>\nau plus t\u00f4t, et je vous promets en revanche de vous dire de\nnouvelles choses sur cette mati\u00e8re.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.484\">Tout ce que je viens de vous dire n'emp\u00eache pas que je\nn'estime beaucoup l'esprit et l'invention de l'auteur; mais\nil faut de commune main chercher la v\u00e9rit\u00e9, que je crois nous\n\u00eatre encore cach\u00e9e sur ce sujet.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.573\">Vous m'avez encore envoy\u00e9 deux discours, l'un contre\nM. <span class=\"rpername\" title=\"Beaugrand, Jean de (1584-1640)\">de Beaugrand</span>, et l'autre de M. <span class=\"rpername\" title=\"Desargues, Girard (1591-1661)\">Desargues</span>. J'avais vu\nd\u00e9j\u00e0 le second, qui est agr\u00e9able et fait de bon esprit. Pour\nle premier, il ne peut pas \u00eatre mauvais, si nous en retranchons\nles paroles d'aigreur; car la cause de M. <span class=\"rpername\" title=\"Beaugrand, Jean de (1584-1640)\">de Beaugrand</span> est\ntout \u00e0 fait d\u00e9plor\u00e9e. Je lui \u00e9crivis les m\u00eames raisons de votre\nimprim\u00e9 \u00e0 lui-m\u00eame, d\u00e8s qu'il m'e\u00fbt envoy\u00e9 son livre.</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.556\">J'attends la faveur que vous me faites esp\u00e9rer de voir\npar votre moyen les autres livres de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, et le livre\nde <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> <span class=\"i\">De motu.</span> Je suis,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p19\" r=\"1.280\">Mon R.P.,\n<br/>Votre tr\u00e8s humble serviteur, <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span>.</p>\n</div>\n</div>\n"
+}

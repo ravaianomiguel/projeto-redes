@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "sommet",
+            "av\u00e9s",
+            "horizontale",
+            "courbe",
+            "uniformement",
+            "descente",
+            "solution",
+            "tombant",
+            "principales",
+            "octobre",
+            "principale",
+            "pourquoy",
+            "descendre",
+            "abb\u00e9",
+            "appelle",
+            "souhaitte",
+            "sentiment",
+            "double",
+            "voudrois",
+            "passe"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1688-01 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2512"
+            },
+            {
+                "score": "83%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "83%",
+                "title": "1694-07-09 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2866"
+            },
+            {
+                "score": "82%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "82%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "82%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "82%",
+                "title": "1691-03-26 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2667"
+            },
+            {
+                "score": "82%",
+                "title": "1693-10-21 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2830"
+            },
+            {
+                "score": "82%",
+                "title": "1693-09-17 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2822"
+            },
+            {
+                "score": "82%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1688-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Hannover (de)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2512",
+        "language": "French"
+    },
+    "pid": "huyg003/2512",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Janvier 1688.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.486\">Je ne m'attendois pas \u00e0 voir mon probleme honnor\u00e9 de vostre solution. C'est \u00e0 vous et \u00e0 vos semblables, dont le nombre est tres petit, d'estre plustost juges de ce que font les autres. On s\u00e7ait assez que ces problemes ne vous arrestent pas. Il est\ninutile de dire, que vostre solution s'accorde exactement avec la mienne. Mon dessein avoit est\u00e9 de tailler un peu de besoigne \u00e0 ces bons Cartesiens qui pour avoir leu les Elemens de <span class=\"rpername\" title=\"Bartholin, Erasmus (1625-1698)\">Bartholin</span>, ou du P. <span class=\"rpername\" title=\"Malebranche, Nicolas de (1638-1715)\">Malebranche</span> croyent de pouvoir tout faire en Analyse. Cependant M. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> doit estre bien aise d'estre degag\u00e9, il auroit peut estre souvent mordu les ongles inutilement. Il est vray que vostre solution est encore un peu enigmatique en ce qui regarde ces autres lignes isochrones moins principales, que vostre figure dans les Nouvelles de la republique des lettres mois d'octobre 1687 appelle BE, BF, BG. C'est pourquoy vous juger\u00e9s, Monsieur, si j'ay rencontr\u00e9 vostre sentiment. Voicy ce que j'en pense. Soit une de ces moins principales AB<span class=\"i\">\u03b4</span>E passant par B sommet de la principale BD. Soit <span class=\"i\">\u03b1\u03b2</span> egale \u00e0 4/9 du parametre de <span class=\"i\">\u03b4\u03b2</span>, et soit A<span class=\"i\">\u03b1</span> une droite horizontale et AB, <span class=\"i\">\u03b1\u03b2</span> perpendiculaires chacune touchant sa courbe au sommet. Or nous scavons que\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill53.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill53.gif\"/></div>\nle poids tombant de la hauteur ou horizontale qui passe par A sur quelque point de la courbe BD que ce soit, c'est \u00e0 dire sur le sommet B ou sur quelqu'autre point D, pourra descendre uniformement par la courbe. Donc de m\u00eame, le poids tombant d'A, c'est a dire de l'horizontale qui passe par <span class=\"i\">\u03b1</span>, sur un point B de la courbe <span class=\"i\">\u03b2</span>B<span class=\"i\">\u03b4</span> pourra descendre uniformement par B<span class=\"i\">\u03b4</span>. Mais la descente par la principale BD et qui commence par le sommet, retient le plus de vistesse. Aussi la perpendiculaire AB touche BD, et coupe <span class=\"i\">\u03b2\u03b4</span>. J'adjouteray aussi que generalement le temps de la descente par BD est au temps de la descente par AB, comme BC est au double d'AB, dont le corollaire est ce que vous av\u00e9s voulu remarquer que BC estant double d'AB, les temps sont egaux. [Nous verrons si M. l'Abb\u00e9 C y voudra mordre, quoy qu'il soit ais\u00e9 en effect \u00e0 un Analyste ordinaire de trouver le reste apres ce que vous en av\u00e9s dit. Car le noeud de l'affaire estoit de determiner la nature de la courbe].</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.565\">Je souhaitte de tout mon coeur, que vous donni\u00e9s au public tant de belles decouvertes que vous av\u00e9s faites depuis long temps dans la Geometrie, dans les M\u00e9caniques, dans la Dioptrique, et autres sciences. Pourquoy ne vous seru\u00e9s vous pas de la commodit\u00e9 de tant de journaux des S\u00e7avans. Mais ce que je souhaitte le plus, c'est vostre sant\u00e9. Je ne connois personne, qu'on vous puisse substituer. En attendant la publication de vos ouvrages, je voudrois avoir au moins quelque connoissance de ce que vous av\u00e9s dessein de donner. Il me semble d'avoir ouy dire que vous pouvi\u00e9s rendre raison enfin de la refraction du crystal d'Islande. Je voudrois s\u00e7avoir vostre sentiment sur le flus et reflus, sur la variation de l'aimant, qui apparemment a quelque regle, sur la nature des couleurs fixes qu'on appelle reelles. Item sur la generations des sels.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.528\">J'aurois \u00e9crit plustost, mais je suis en voyage depuis trois mois \u00e0 voir quelques Archives pour en tirer des lumieres Historiques, et c'est pourquoy je n'ay vu les Nouvelles d'octobre qu'il y a quelques semaines.</p>\n</div>\n"
+}

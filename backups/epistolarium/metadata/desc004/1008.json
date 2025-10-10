@@ -1,0 +1,90 @@
+{
+    "meta": {
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Descartes, Joachim (1563-1640)",
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "pid": "desc004/1008",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "extra": {
+            "alt_id": [
+                "AM1-025-008",
+                "AT002",
+                "EJB016"
+            ]
+        },
+        "date": "1622-05-22",
+        "language": "French"
+    },
+    "pid": "desc004/1008",
+    "keywords": {
+        "words": [
+            "bobini\u00e8re",
+            "perron",
+            "poitiers",
+            "contrat",
+            "fief",
+            "livres",
+            "maison"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1622-05-22 (Descartes, Ren\u00e9 - Descartes, Joachim)",
+                "score": "100%",
+                "id": "desc004/1008"
+            },
+            {
+                "title": "1622-04-03 (Descartes, Ren\u00e9 - Descartes, Pierre)",
+                "score": "52%",
+                "id": "desc004/1007"
+            },
+            {
+                "title": "1649-08-30 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "score": "47%",
+                "id": "desc004/8685"
+            },
+            {
+                "title": "1690-08-30 (Hire, Philippe de la - Huygens, Christiaan)",
+                "score": "47%",
+                "id": "huyg003/2616"
+            },
+            {
+                "title": "1685-05-23 (Hamel, Jean Baptiste du - Huygens, Christiaan)",
+                "score": "46%",
+                "id": "huyg003/2386"
+            },
+            {
+                "title": "1690-02-24 (Huygens, Constantijn - Huygens, Christiaan)",
+                "score": "46%",
+                "id": "huyg003/2565"
+            },
+            {
+                "title": "1671-10-29 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "score": "45%",
+                "id": "huyg003/1850"
+            },
+            {
+                "title": "1640-10-05 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "score": "45%",
+                "id": "desc004/4263"
+            },
+            {
+                "title": "1671-11-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "score": "45%",
+                "id": "huyg003/1852"
+            },
+            {
+                "title": "1662-02-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "score": "45%",
+                "id": "huyg003/0983"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"comment\">\n<p lang=\"fr\" n=\"p1\" r=\"1.258\">(/En marge:/ V. les Contrats divers pass\u00e9s entre M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> et ses coh\u00e8ritiers. -- <span class=\"i\">Item</span> la lettre de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>\n\u00e0 son p\u00e8re du 22 mai 1622, et son obligation \u00e0 son fr\u00e8re du 3 avril 1622.)</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.395\">Son p\u00e8re lui avait donn\u00e9 d'abord, sur le bien de sa m\u00e8re,\nle fief modique du Perron, avec une maison assez\nconsid\u00e9rable dans la ville de Poitiers; et sur les acquisitions\nde la communaut\u00e9 de son premier mariage, il l'avait encore\ngratifi\u00e9 de trois fermes ou m\u00e9tairies dans le voisinage de\nCh\u00e2tellerault, et dans la paroisse d'Availle, dont une s'appelait La Bobini\u00e8re, l'autre la Grand'Maison, et la troisi\u00e8me Le\nMarchais. Il vendit les deux derni\u00e8res pour onze mille livres\ntournois, par un contrat du 5 de juin 1623, \u00e0 un marchand\nnomm\u00e9 <span class=\"upername\">Pierre Dieu-le-Fils</span>, ou <span class=\"upername\">Dieullefit</span>; et le fief du Perron\navec les droits seigneuriaux et la terre de la Bobini\u00e8re \u00e0\nM. <span class=\"upername\">de Ch\u00e2tillon</span>, gentilhomme poitevin, pour trois mille livres\nseulement, par contrat du 8 de juillet de la m\u00eame ann\u00e9e. Sa\nmaison de Poitiers fut vendue quelque temps apr\u00e8s, pour la\nsomme de dix \u00e0 onze mille livres.</p>\n</div>\n"
+}

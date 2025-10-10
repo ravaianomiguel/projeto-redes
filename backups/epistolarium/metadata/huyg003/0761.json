@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "payer",
+            "ordre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-07-15 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0761"
+            },
+            {
+                "score": "77%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "76%",
+                "title": "1664-03-28 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1223"
+            },
+            {
+                "score": "75%",
+                "title": "1667-08-12 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1595"
+            },
+            {
+                "score": "75%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "75%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "75%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "75%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "75%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "75%",
+                "title": "1664-03-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1221"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-07-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Gast, du (fl. 1659-1660)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0761",
+        "language": "French"
+    },
+    "pid": "huyg003/0761",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">15 Iulii 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Gast, du (fl. 1659-1660)\">du Gast</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.482\">que le feray volontiers et ay donne ordre desia. avec poids, mais eut beaucoup affaire. La vefv\u00e8 de <span class=\"rpername\" title=\"Coster, Salomon (1622-1659)\">Coster</span> n'a pas encore receu l'argent pour la derniere pour Monsieur <span class=\"rpername\" title=\"Albert, Louis Charles d' (1620-1699)\">de luynes</span>. <span class=\"upername\">Elsevir</span> disoit n'avoir point ordre de luy payer. J'ay dit a la vefve qu'elle fit dire au Sieur <span class=\"upername\">Petit</span> le libraire, qu'il ordonnast \u00e0 <span class=\"upername\">Elsevier</span> de payer.\nJ'aurois un extreme regret si Monsieur <span class=\"rpername\" title=\"Pascal, Blaise (1623-1662)\">Pascal</span> n'estoit pas \u00e0 Paris. mais j'espere qu'il y sera puis que nostre voyage ne sera que en septembre et que apparemment y passerons nous l'hiver ou une bonne partie.</p>\n</div>\n"
+}

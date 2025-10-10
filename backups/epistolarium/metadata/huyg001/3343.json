@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-08-01 (Bouckhorst, Amelis van den - Huygens, Constantijn)",
+                "id": "huyg001/3343"
+            },
+            {
+                "score": "73%",
+                "title": "1634-07-11 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/0951"
+            },
+            {
+                "score": "61%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "59%",
+                "title": "1637-07-25 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1589"
+            },
+            {
+                "score": "58%",
+                "title": "1644-08-19 (Boreel, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/3697"
+            },
+            {
+                "score": "56%",
+                "title": "1635-02-28 (Stavenisse, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/1081"
+            },
+            {
+                "score": "52%",
+                "title": "1629-09-28 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1429"
+            },
+            {
+                "score": "52%",
+                "title": "1636-01-24 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2452"
+            },
+            {
+                "score": "52%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "52%",
+                "title": "1631-02-25 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1594"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bouckhorst, Amelis van den (-1669)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3343",
+        "extra": {},
+        "date": "1643-08-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3343",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.222\">Wilt gij dit pakket aan Z.H. geven?</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.279\">De la Haye, ce 1<span class=\"sup\">r</span> d'Aout 1643.</p>\n</div>\n</div>\n"
+}

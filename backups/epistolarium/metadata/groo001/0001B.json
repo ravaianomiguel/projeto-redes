@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Cornelis de (1546-1610)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/0001B-01"
+        ],
+        "pid": "groo001/0001B",
+        "senderLoc": "?",
+        "recipientLoc": "[Leiden (nl)]",
+        "extra": {},
+        "date": "1594",
+        "language": "Latin"
+    },
+    "pid": "groo001/0001B",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1594 (Groot, Hugo de - Groot, Cornelis de)",
+                "score": "100%",
+                "id": "groo001/0001B"
+            },
+            {
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "score": "78%",
+                "id": "groo001/5617"
+            },
+            {
+                "title": "1637-08-03 (Slupecki de Konary, Jerzy - Groot, Hugo de)",
+                "score": "77%",
+                "id": "groo001/3191"
+            },
+            {
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "score": "77%",
+                "id": "groo001/0469"
+            },
+            {
+                "title": "1602-02-03 (Lipsius, Justus - Groot, Hugo de)",
+                "score": "76%",
+                "id": "groo001/0028"
+            },
+            {
+                "title": "1614-02-05 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "score": "76%",
+                "id": "groo001/0315"
+            },
+            {
+                "title": "1642-11-29 (Barlaeus, Caspar - Myle, Adriaan van der)",
+                "score": "76%",
+                "id": "barl001/0458"
+            },
+            {
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "score": "76%",
+                "id": "groo001/4514"
+            },
+            {
+                "title": "1634-07-15 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "76%",
+                "id": "groo001/1936"
+            },
+            {
+                "title": "1618-06-25 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "76%",
+                "id": "groo001/0573"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.140\">Venerande patrue,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.273\">Voti mei memor iudicavi hasce qualescunque oratiunculas tibi offerre, ut hae exstarent monumentum grati mei erga te animi.\nSuscipe igitur primitias studiorum meorum benevolo animo, nec tam muneris tenuitatem quam animum specta,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.386\">tuus obsequiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo Grotius</span>.</p>\n</div>\n</div>\n"
+}

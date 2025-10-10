@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "propositionis",
+            "rei",
+            "illius",
+            "solutionem",
+            "libenter",
+            "nobilissime",
+            "fidem",
+            "vir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-01-20 (Huygens, Hubertus - Huygens, Christiaan)",
+                "id": "huyg003/2730"
+            },
+            {
+                "score": "89%",
+                "title": "1673-06-09 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/1947"
+            },
+            {
+                "score": "88%",
+                "title": "1657-07-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0396"
+            },
+            {
+                "score": "88%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "87%",
+                "title": "1673-07-10 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/1960"
+            },
+            {
+                "score": "87%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "87%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "87%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "87%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "87%",
+                "title": "1658-10-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0533"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-01-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Huygens, Hubertus (1651-1705)",
+        "pid": "huyg003/2730",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2730",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.163\">Viro nobilissimo <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Huighenio</span> S.P.d. <span class=\"rpername\" title=\"Huygens, Hubertus (1651-1705)\">Hubertus Huighenius</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.479\">Si parvus, qui has comitatur literas, fidem inveniat libellus, magnum momentum habebit ad obtinendum scopum suum, nempe solutionem cujusdam propositionis,\nquam ab omnibus quidem peto, sed a te, Vir nobilissime, certo exspectare possum,</p>\n<p lang=\"la\" n=\"p3\" r=\"1.277\">incrementum, quod per te scientiae acceperunt, certum me reddit, quod etiam libenter per solutionem illius propositionis, in qua non nisi ex rectis lineis quaerenda est longitudo rectae lineae, cognitam reddes proportionem, quae est inter circulum, et quadratum ejus diametri,</p>\n<p lang=\"la\" n=\"p4\" r=\"1.166\">quin imo tanta me tenet ejus rei fiducia, ut in totum supersederem me hic excusare, quod tibi ignotus ea de re molestus sim, nisi vererer, ne magnitudo rei, quam promitto de solutione illius propositionis, omnem mihi fidem adimat,</p>\n<p lang=\"la\" n=\"p5\" r=\"1.092\">quod si illa, et nulla alia causa impediat, quo minus lubebit manum illi operi admovere, libenter illam per demonstrationem tollam,</p>\n<p lang=\"?\" n=\"p6\" r=\"1.035\">literae tuae, si de voluntate vestra digneris me certum facere, mihi transmitti\npoterunt per libelli mei bibliopolam, cujus nomen, et locum domicilii pagina tituli indicabit:</p>\n<p lang=\"la\" n=\"p7\" r=\"1.176\">sed vereor, ne nimium abutar humanitate vestra, quare aliud nihil hic addam, quam quod velis illius rei culpam adscribere desiderio, quo teneor, videndi, ut per te, Vir nobilissime, ultima manus imponatur rei tam diu frustra quaesitae. Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.119\">dabam Medioburgi\n<br/>20 Januarii 1692.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p9\" r=\"1.222\">Ed: gestr: welgebore Heer\n<br/>d'heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Huighens</span>,\n<br/>wonende op het pleyn\n<br/>In den Haagh.\n<br/>franco.</p>\n</div>\n"
+}

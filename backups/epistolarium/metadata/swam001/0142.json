@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "fourmage",
+            "attendrois",
+            "graveur",
+            "figures",
+            "jespere",
+            "re\u00e7eu",
+            "microscope",
+            "monsr",
+            "envoy\u00e9",
+            "icij",
+            "grace",
+            "dieu",
+            "nature"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678-10/1678-11 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0142"
+            },
+            {
+                "score": "74%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "74%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "74%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "74%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "74%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "74%",
+                "title": "1637-03-29 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1096"
+            },
+            {
+                "score": "73%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "73%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "73%",
+                "title": "1690-06-18 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2595"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678-10/1678-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0142",
+        "language": "French"
+    },
+    "pid": "swam001/0142",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.578\">Jay re\u00e7eu le microscope et les figures, mais c'est une brutalite du graveur, qu'il a fait dans la IV Tab. fig. VII dans la mesme mouche, deux ailes differentes, c'est contre la nature, et pienture: il faut cela sur tout corriger; et aussi le pectus, ne convient en chaque cost\u00e9. les autres fautes, se corrigent facilement. Quand il fait beau jour j'esprouveray le miscroscope, et j'attendrois les deux autres avec les figures correctes. je ne suis avec vous, tout a fait satisfait du graveur, les liniamens sont trop distantes, l'une de l'autre; mais ces gens ne cherchent que leur profit. je suis bein aise que vous aviez re\u00e7eu, tout ce que je vois avois envoy\u00e9. jespere que vous mentionnerez tout cela, en la preface, et aussi la figure de l'ovarium, laquelle ne vaut pas beaucoup, mais pourtant l'idee qu elle donne de la realit\u00e9 de la chose, suffit pour cette fois. jespere que mes autres figures seront beaucoup plus et mieux faitez, que celle que vous m'aviez envoy\u00e9. je vous prie de saluer Mons<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Malebranche, Nicolas de (1638-1715)\">Malebranche</span> de ma part, et luy assurer que je suis son serviteur a c\u0153ur ouvert; je souhaite fort de le voir et sur tout pour vous dire mons<span class=\"sup\">r</span>, que je vous aime. j'attendrois les cinq ou six endroit, pour les consulter, et les emender. apres que je vous ay envoy\u00e9 l'istoire du ver dans le fourmage, je veu tres distinctement, que que la <span class=\"i\">vulva recipitur a cavitate penis</span>, ce qui est extraordinaire, mais Dieu, qui se ait peint dans la nature, est tout puissant, pour faire ce que sa sapience divine a voulu monstrer, aux creatures intelligibles, qui se meuvent et vivent en luy. Je ne [comprends] pas ce que vous me voulez dire pour voir la fibre musculeuse, avec le pitet microscope, peut estre, que vous me parliez, des fibres musculeuses dans le vers a fourmage. Monsieur le profeseur <span class=\"rpername\" title=\"Seyen, Arnoldus (1640-1678)\">Syen</span> dan la botanique est mort le maladie reigne icij sur les hommes de toute qualit\u00e9. Mais les morts ne reviennent en rien, avec la quntit\u00e9 des malades. Dieu me fait la grace, de me donner aussi quatres acces de la fiebre, et sa grace m'a aussi resitu\u00e9. ce qui travers mes occupations, et m'enseigne aussi, que nostre veritable bien, n'est pas a chercher icij. \u00d4 bien heureux les pauvres d'esprit, qui n'ont autre bien, que la volont\u00e9 de Dieu:</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.583\">ce que je vous souhaite monsieur et a tous nos amis.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">amen.</p>\n</div>\n</div>\n"
+}

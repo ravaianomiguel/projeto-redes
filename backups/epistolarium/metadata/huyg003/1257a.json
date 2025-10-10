@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-10-06 (Huygens, Christiaan - Campani, Matteo)",
+                "id": "huyg003/1257a"
+            },
+            {
+                "score": "72%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "71%",
+                "title": "1658-07-17 (Conradus, Balthasar - ?)",
+                "id": "huyg003/0498"
+            },
+            {
+                "score": "69%",
+                "title": "1656-09-07 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0331"
+            },
+            {
+                "score": "69%",
+                "title": "1664-12-02 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1304"
+            },
+            {
+                "score": "69%",
+                "title": "1687-03-10 (Huygens, Christiaan - Tschirnhaus, Ehrenfried Walther von)",
+                "id": "huyg003/2452"
+            },
+            {
+                "score": "69%",
+                "title": "1682-09-11 (Tschirnhaus, Ehrenfried Walther von - Huygens, Christiaan)",
+                "id": "huyg003/2276"
+            },
+            {
+                "score": "69%",
+                "title": "1653-03-24 (Huygens, Constantijn - Westerbaen, Jacob)",
+                "id": "huyg001/5283"
+            },
+            {
+                "score": "69%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "69%",
+                "title": "1642-09-07 (Descartes, Ren\u00e9 - Bourdin, Pierre)",
+                "id": "desc004/5352"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-10-06",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Campani, Matteo (1620-)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1257a",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1257a",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.146\">Sed his omissis de mirabili illo fratris tui artificio videamus, quo sine formis sphaerice cavatis perfectissimae lentes, se perficere asserit, quod quidem adeo captum meum superat, ut paene impossibile dixerim. Quare vellem, candide denuo id te mihi affirmare; nunc enim nonnulla suspicio est, idcirco id \u00e0 vobis in vulgus edi, ut facilius eadem quaerentes frustremini.</p>\n</div>\n"
+}

@@ -1,0 +1,86 @@
+{
+    "keywords": {
+        "words": [
+            "bckl",
+            "omnium",
+            "extenso",
+            "infinite",
+            "singulae",
+            "summa",
+            "nempe",
+            "infinitum",
+            "spatio",
+            "maxima",
+            "natura"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-07 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2811"
+            },
+            {
+                "score": "80%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "78%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2781"
+            },
+            {
+                "score": "78%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "78%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "77%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "76%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "76%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            },
+            {
+                "score": "76%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "76%",
+                "title": "1691-03 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2671"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-07",
+        "extraFields": [],
+        "appendixOf": "huyg003/2810",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2811",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2811",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.041\">Ad colligendas summas.</p>\n\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"math\">2m dm = dy / y<span class=\"sup\">3</span></span> sive <span class=\"math\">dy . y<span class=\"sup\">-3</span></span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.026\">Summae sunt <span class=\"math\">mm = \u00bdy<span class=\"sup\">-2</span></span> sive <span class=\"math\">1/2yy</span>.</p>\n\n<p lang=\"?\" n=\"p4\" r=\"1.038\">Regula universalis est ut pro <span class=\"i\">dm</span> vel <span class=\"i\">dy</span> vel qualibet alia differentia, ponatur ipsa <span class=\"i\">m</span> vel ipsa <span class=\"i\">y</span>, ac porro divisio fiat per exponentem incognitae qualisque tunc erit.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill139.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill139.gif\"/>\n</div></p>\n<p lang=\"la\" n=\"p6\" r=\"1.323\">Singulae AB, AC, AD etc. sunt <span class=\"i\">m</span>, et AH maxima ipsarum. Singulae particulae aequales AB, BC, CD etc. sunt <span class=\"i\">dm</span>. Jam apparet summam omnium <span class=\"i\">mdm</span> esse triangulum AHK=\u00bd qu. ex AH, hoc est \u00bd <span class=\"i\">mm</span>, ut nempe <span class=\"i\">m</span> hic intelligatur esse maxima omnium <span class=\"i\">m</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.613\">Itaque summa omnium 2<span class=\"i\">mdm</span> erat=<span class=\"i\">mm</span>.</p>\n<p n=\"p8\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill140.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill140.gif\"/>\n</div></p>\n<p lang=\"la\" n=\"p9\" r=\"1.101\">Sed <span class=\"i\">dy</span>/<span class=\"i\">y</span><span class=\"sup\">3</span> idem quod <span class=\"i\">b</span><span class=\"sup\">4</span><span class=\"i\">dy</span>/<span class=\"i\">y</span><span class=\"sup\">3</span>, adscito <span class=\"i\">b</span><span class=\"sup\">4</span>, ut fiat homogeneum <span class=\"i\">\u03c4\u03bf\u03c5</span> 2<span class=\"i\">mdm</span>.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.540\">Et summa omnium <span class=\"i\">dy</span>/<span class=\"i\">y</span><span class=\"sup\">3</span>=-\u00bd <span class=\"i\">y</span><span class=\"sup\">-2</span> sive-1/2<span class=\"i\">yy</span> idem quod-<span class=\"i\">b</span><span class=\"sup\">4</span>/2<span class=\"i\">yy</span>.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.203\">Si enim HDC sit hyperboloides cujus asymptoti GA, AB. AEDF quadr.<span class=\"sup\">m</span> cujus latus AE=<span class=\"i\">b</span>. AB=<span class=\"i\">y</span>. BC=<span class=\"i\">\u03b8</span>=<span class=\"i\">b</span><span class=\"sup\">4</span>/<span class=\"i\">y</span><span class=\"sup\">3</span> ex natura hyperboloidis hujus. Erit \u25ad CA=\n=<span class=\"i\">\u03b8y</span>=<span class=\"i\">b</span><span class=\"sup\">4</span>/<span class=\"i\">yy</span>. Cujus dimidium <span class=\"i\">b</span><span class=\"sup\">4</span>/2<span class=\"i\">yy</span> erit aequale spatio infinite extenso BCKL. Hic nempe AB est minima omnium <span class=\"i\">y</span>, quae crescunt aequalibus particulis <span class=\"i\">dy</span>.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.067\">Si BC sive <span class=\"i\">\u03b8</span> fuisset ex natura curvae=<span class=\"i\">b</span><span class=\"sup\">3</span>/<span class=\"i\">y</span><span class=\"sup\">2</span>, fuisset \u25ad AC hoc est <span class=\"i\">b</span><span class=\"sup\">3</span>/<span class=\"i\">y</span><span class=\"sup\">2</span> in <span class=\"i\">y</span>, hoc est <span class=\"i\">b</span><span class=\"sup\">3</span>/<span class=\"i\">y</span>=spatio infinite extenso BCKL nempe=summae omnium <span class=\"i\">dy</span>/<span class=\"i\">yy</span> sive <span class=\"i\">dy y</span><span class=\"sup\">-2</span>, ubi addita unitate ad exponentem fit-1, tumque divisio facienda per-1. Itaque-1/<span class=\"i\">y</span> hoc est-<span class=\"i\">b</span><span class=\"sup\">3</span>/<span class=\"i\">y</span> erit summa.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.250\">Si BC sive <span class=\"i\">\u03b8</span>=<span class=\"i\">bb</span>/<span class=\"i\">y</span> fuisset \u25ad AC=<span class=\"i\">bb</span>, idque divisum per 0 qui hic est exponens <span class=\"i\">y</span>, fit <span class=\"i\">bb</span>/0=spat. hyperb. infinitum BCKL, quod est magnitudine infinitum.</p>\n</div>\n"
+}

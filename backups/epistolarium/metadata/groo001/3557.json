@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-05-02 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/3557"
+            },
+            {
+                "score": "83%",
+                "title": "1638-01-30 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3436"
+            },
+            {
+                "score": "83%",
+                "title": "1637-03-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2989"
+            },
+            {
+                "score": "83%",
+                "title": "1637-04-10 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3022"
+            },
+            {
+                "score": "83%",
+                "title": "1637-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3183"
+            },
+            {
+                "score": "83%",
+                "title": "1635-03-08 (Groot, Hugo de - Skytte, Johan)",
+                "id": "groo001/2002"
+            },
+            {
+                "score": "83%",
+                "title": "1636-11-21 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2849"
+            },
+            {
+                "score": "83%",
+                "title": "1641-12-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/5503"
+            },
+            {
+                "score": "82%",
+                "title": "1637-01-01 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2914"
+            },
+            {
+                "score": "82%",
+                "title": "1637-09-12 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3247"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rebus",
+            "dominus",
+            "unde"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Cornelius de (1613-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Gen\u00e8ve (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3557",
+        "extra": {},
+        "date": "1638-05-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/3557",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.225\">Venerande Pater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.194\"><span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Baronem Crusium</span>, qui ante me triduo Lutetia decesserat, peropportune Lugduni inveni atque ei me Genevam usque junxi comitem itineris, ubi nunc per biduum haereo tum reficiendo equo tum meis quoque rebus prospiciendo, praesertim cum dominus <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mullerus</span>, cui me meaque commendaveras, Basilea jam cum familia discessisse nuntient mihi hi, quibus nota sunt ejus negotia, cui accedit tardus domini Smitsbergii progressus, qui a Rheno etiamnum abesse dicitur. Unde non male rebus meis consulturus videor, si ejus adventum hic opperiar compositurus me quantum possum ad ejus consilia.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.266\">Castellum Slusam nomine non longe ab hac urbe ad Rhodani ripam situm cum transveheremur rogassetque nos is, cui mandatae erant portarum custodiae, quod\nnobis nomen quaeve esset patria, respondit dominus <span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Crusius</span> esse me legati Suecici filium; quo audito laxatis bombardis inexspectatum nobis honorem Suecico nomini exhibuerunt adjeceruntque mandatum id ipsis a loci praefecto, quem de adventu nostro jam certiorem aliqui fecerant; ipse inde aberat, unde contigit, ut nemo nostrum cum eo colloquia miscuerit.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.093\">De <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duce Bernhardo</span> pauca hic nova, nisi quod dicitur capto Friburgo redactaque in potestatem Wirtembergensis ducatus ingenti parte praemisisse qui adventanti <span class=\"rpername\" title=\"G\u00f6tz, Johann von (1599-1644)\">Goetzio</span> aditus clauderent.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.052\">Deus te, venerande pater, nostris publicisque rebus invigilantem longos per annos non inglorium servet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.384\">Tuus tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Cornelius de (1613-1661)\">C. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Genevae, XXII Apr./II Maj. 1638.</p>\n</div>\n</div>\n"
+}

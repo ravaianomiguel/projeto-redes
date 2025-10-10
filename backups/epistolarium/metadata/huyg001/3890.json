@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-01 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/3890"
+            },
+            {
+                "score": "60%",
+                "title": "1633-07-18 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/0802"
+            },
+            {
+                "score": "56%",
+                "title": "1628-02-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1230"
+            },
+            {
+                "score": "56%",
+                "title": "1640-06-01 (Zuerius Boxhorn, Marcus - Huygens, Constantijn)",
+                "id": "huyg001/2382"
+            },
+            {
+                "score": "56%",
+                "title": "1642-07-02 (Huygens, Constantijn - Bannius, Johannes Albertus)",
+                "id": "huyg001/3044"
+            },
+            {
+                "score": "56%",
+                "title": "1636-01-23 (Huygens, Constantijn - Barlaeus, Caspar)",
+                "id": "huyg001/1343"
+            },
+            {
+                "score": "55%",
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "groo001/1454"
+            },
+            {
+                "score": "55%",
+                "title": "1629-12-06 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "barl001/0111"
+            },
+            {
+                "score": "55%",
+                "title": "1609-01-11 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0156"
+            },
+            {
+                "score": "55%",
+                "title": "1633-06-06 (Groot, Hugo de - Dupuy, Pierre)",
+                "id": "groo001/1847"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Heinsius, Dani\u00ebl (1580-1655)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/3890",
+        "extra": {},
+        "date": "1645-02-01",
+        "language": "Latin"
+    },
+    "pid": "huyg001/3890",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.122\">\u2018Triumviris, qui ad opera <span class=\"rpername\" title=\"Gomarus, Franciscus (1563-1641)\">Gomari</span> praefati sunt,\nprospectum est ut decuit et tu monuisti; simul atque illos nummulos a thesaurario nactus fuero, tibi transmittentur, ut porro Groningam, nisi grave est, cures; graves quidem non esse, ut clitellas frangant, facile conjicies.\nE\u00e2dem oper\u00e2 tibi quoque ingens donum tradetur pro affectu, quo de Sassa expugnata triumphanti gratulatus es.\n<span class=\"rpername\" title=\"Zuerius Boxhorn, Marcus (1612-1653)\">Boxhornio</span> item nostro, pro grandi oratione eiusdem argumenti\u2019.\nHierbij gaat een werkje van mij, door <span class=\"rpername\" title=\"Barlaeus, Caspar (1584-1648)\">Barlaeus</span> uitgegeven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">1 Febr. 45.</p>\n</div>\n</div>\n"
+}

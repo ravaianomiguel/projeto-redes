@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Mesmes, Claude de)",
+                "id": "groo001/3417A-07"
+            },
+            {
+                "score": "87%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Bullion, Claude de)",
+                "id": "groo001/3417A-09"
+            },
+            {
+                "score": "87%",
+                "title": "1636-02-07 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/2464"
+            },
+            {
+                "score": "86%",
+                "title": "1638-01-09 (Kristina, queen of Sweden - Bouthillier, L\u00e9on)",
+                "id": "groo001/3417A-10"
+            },
+            {
+                "score": "86%",
+                "title": "1636-07-09 (Oxenstierna, Axel - Chevri\u00e8res, Melchior Mitte de)",
+                "id": "groo001/2724-01"
+            },
+            {
+                "score": "86%",
+                "title": "1635-01-06 (Oxenstierna, Axel - Richelieu)",
+                "id": "groo001/1964A-02"
+            },
+            {
+                "score": "85%",
+                "title": "1639-06-09 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/4153"
+            },
+            {
+                "score": "85%",
+                "title": "1643-09-19 (Kristina, queen of Sweden - Oostenrijk, Anna van)",
+                "id": "groo001/6434-02"
+            },
+            {
+                "score": "85%",
+                "title": "1635-08-10 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2229"
+            },
+            {
+                "score": "85%",
+                "title": "1621-10-23 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0702"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "illustritatis",
+            "rort\u00e9",
+            "adventum",
+            "communem",
+            "dominum"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/3417A",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Mesmes, Claude de (1595-1650)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "?",
+        "pid": "groo001/3417A-07",
+        "extra": {},
+        "date": "1638-01-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/3417A-07",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.209\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span>, etc., etc., etc.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.075\">Illustrissime domine legate, nobis sincere dilecte,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.357\">Reddidit nobis dominus <span class=\"rpername\" title=\"Salles, Claude de (-1648)\">baro de Rort\u00e9</span> literas Illustritatis vestrae, Hamburgi XVI Calenda[s] Septemb[res] scriptas, quibus suum in eas oras adventum, obeundae per Germaniam legationis extraordinariae initium, promptissimam erga nos regnumque nostrum voluntatem significat ac consiliorum nostrorum communicationem officiose petit. Gratum imprimis accidit percipere iteratum in viciniam adventum Illustritatis vestrae, et quidem tam augusto legati nomine denuo conspicuae, cum quia de honoribus ei et subministrato tam largo virtutibus illius campo gratulemur, tum quod ea proni in nos\nadfectus\net animi documenta edita habeamus, quae nos virtuti et meritis eins plurinium devinciunt et ad quidvis rem communem spectans porro concredendum incitant et invitant, non solum eius quam christianissimo regi debemus confidentiae et amicitiae respectu, verum etiam quod operam Illustritatis vestrae et optimam intentionem circa rem communem fovendam speciali in gratia et recommendatione teneamus. In praesenti id modo significandum habemus transmisisse nos mandata et resolutiones nostras in negotio mutui foederis ad legatum nostrum dominum <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Joh. Salvium</span>, ea spe Illustritatem vestram ita se declaraturam ex voluntate sui regis, prout necessitates praesentis rerum status et communis causae commoda postulant. Iniunximus etiam eidem legato nostro, ut consilia et intentiones nostras, prout occurrerint, confidenter cum eadem communicet ac eius vicissim recipiat, praeterquam quod non defuturae sumus eorum quae digna videbuntur dominum <span class=\"rpername\" title=\"Salles, Claude de (-1648)\">baronem de Rort\u00e9</span> per occasiones quoque participem hic facere. De vobis nomine christianissimi regis similia nobis pollicentur.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.257\">De caetero favorem nostrum regium et gratiam Illustritati vestrae deferimus ac eandem protectioni divinae diligenter commendamus,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.051\">G[abriel] O[xenstierna] G[ustavi filius], J[acobus] d[e] L[a] G[ardie], C[arolus] C[aroli\n<br/>filius] G[ylldenhielm], A[xelius] O[xenstierna].</p>\n<p lang=\"?\" n=\"p6\" r=\"1.032\">Dab[antur], etc.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.086\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Ad legatum Gallicum, <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">comitem Davauxium</span>. 30 Decembris anno 1637.</p>\n</div>\n"
+}

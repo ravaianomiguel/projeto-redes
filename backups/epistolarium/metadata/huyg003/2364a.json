@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "feuille",
+            "exemplaire",
+            "servir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-09-01 (Huygens, Christiaan - Vegelin van Claerbergen, Philip Ernst)",
+                "id": "huyg003/2364a"
+            },
+            {
+                "score": "87%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "87%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "85%",
+                "title": "1669-06-26 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1744"
+            },
+            {
+                "score": "85%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "85%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "85%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "84%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "84%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "84%",
+                "title": "1684-06-08 (Huygens, Christiaan - Hautefeuille, Jean de)",
+                "id": "huyg003/2339"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-09-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leeuwarden (nl)]",
+        "recipient": "Vegelin van Claerbergen, Philip Ernst (1613-1693)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2364a",
+        "language": "French"
+    },
+    "pid": "huyg003/2364a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce premier Sept. 1684.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.533\">Je prens la libert\u00e8 de vous envoier ce pacquet pour Monsieur <span class=\"rpername\" title=\"Fullenius, Bernhardus (1640-1707)\">Fullenius</span>, vous suppliant de le luy faire tenir surement. J'y ay mis entre autres une feuille imprimee qui doit estre mise a la place de celle qui est au commencement de mon Astroscopia dans l'exemplaire que je luy ay envoi\u00e8 cydevant. Et j'adjoute une pareille feuille pour faire le mesme supplement dans vostre exemplaire. Je vous suis tres oblig\u00e8 Monsieur du sentiment avantageux qu'il vous a plu me tesmoigner pour ce petit Trait\u00e8 et je souhaite fort qu'un jour je vous puisse faire voir l'effect de l'invention que j'y propose. Pour ce qui est de vous faire avoir des instrumens semblables a ceux que j'y emploie il m'a sembl\u00e8 qu'ils ne vous pourroient servir de rien, n'ayant pas la principale piece qui est le grand verre objectif. Et en tout cas je crois qu'il seroit fort necessaire que vous vissiez auparavant la maniere de ces sortes d'observations. Je re\u00e7us hier les Poesies et descriptions composees a l'occasion de vos illustres Nop\u00e7es dont vous avez eu la bont\u00e8 de me faire part. Il paroit que cette feste s'est pass\u00e9e avec beaucoup de magnificence, et je ne doute pas qu'elle ne vous ait donn\u00e8 assez d'occupation. Je ne s\u00e7ay si vous n'aurez rien appris d'avantage du dessein de Mons. <span class=\"upername\">Freibergue</span>. Ce qui m'empesche d'en attendre de grands effects, c'est que nous avons desia ces excellents principes de mouvement, s\u00e7avoir le vent, les eaux, les animaux, pour servir\ndans tous les besoins. Et il est malais\u00e8 de s'imaginer des occurrences ou son moteur seroit preferable a ceux la. Je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.</p>\n</div>\n</div>\n"
+}

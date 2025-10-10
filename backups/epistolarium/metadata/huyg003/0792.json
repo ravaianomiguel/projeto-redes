@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "declinatio",
+            "meridian\u00e2",
+            "acubus",
+            "azymuthis",
+            "azymuthales",
+            "ijsdem",
+            "applicatis",
+            "altitudines",
+            "alter\u00e2",
+            "solis",
+            "meridiem",
+            "anguli"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-10 (Petit, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0792"
+            },
+            {
+                "score": "68%",
+                "title": "1677-11-18 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2109"
+            },
+            {
+                "score": "68%",
+                "title": "1655 (Placentius, Johann - ?)",
+                "id": "huyg003/0215"
+            },
+            {
+                "score": "66%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            },
+            {
+                "score": "66%",
+                "title": "1659-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0685"
+            },
+            {
+                "score": "66%",
+                "title": "1665-09-15 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/1459"
+            },
+            {
+                "score": "66%",
+                "title": "1677-11-01 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2107"
+            },
+            {
+                "score": "66%",
+                "title": "1677-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2111"
+            },
+            {
+                "score": "66%",
+                "title": "1659-06 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0626"
+            },
+            {
+                "score": "66%",
+                "title": "1656-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0318"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Petit, Pierre (1598-1677)",
+        "pid": "huyg003/0792",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0792",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.128\">Obseruatio Declinationis Magneticae 1660.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.347\">Anno 1660 Mense Junio circa solsticium in plano Lowideo exquisite horizontali, delineatis pluribus Azymuthis ante & post Meridiem Sole existente in ijsdem altitudinibus & jteratis etiam pluries in diuersis diebus ijsdem Observationibus ope quadrantis aerei sex pedum diametri, tandem ducta fuit exactissim\u00e8 linea Meridiana Parisijs in meis aedibus citra luparam: cui applicatis saepius & vicissim binis Pixidibus jnstructis suis acubus Magnete Vinari jllitis, alter\u00e2 septem alter\u00e2 decem digitorum longitudinis, obseruata fuit jllarum Declinatio ad Orientem constantissime Vnius gradus cum 10 Minutis circiter.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.188\">Die vero 14 Mensis Octobris sequentis, Ante Meridiem, cum litterati plures & Mathematicarum Professores, hujus rei explorandae cauf\u00e2 me jnuisissent, nec fidem dictae lineae Meridianae praebere tenerentur, cum prae manibus esset experimentum, me ipso jnstigante, observatae fuerunt altitudines Solis cum ipsius Azymuthis, quibus, applicatis ijsdem acubus, emerserunt Declinationes Magnetis\njnfrascriptae, minores aliquantulum superiori, cui tamen meo judicio fidendum magis est quam istis utpote circa solstitium aestiuale duct\u00e2 line\u00e2 meridian\u00e2, cum Parallaxis et Refractio nullae, aut exiguae, locus jtem Solis & ejus declinatio certiores & minus variantes.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.183\"><table>\n<tr>\n<th>Altitudines Solis Ante Merid. Octob. 14.</th>\n<th>Anguli Azymuthales ad Meridianum.</th>\n<th>Anguli Azymuthales ad Acum Magneticum.</th>\n<th>Declinatio Acus a Meridian\u00e2.</th>\n</tr>\n<tr>\n<td>18. 5\u2032</td>\n<td>52. 36\u2032</td>\n<td>53. 40\u2032</td>\n<td>1. 4\u2032</td>\n</tr>\n<tr>\n<td>18. 45\u2032</td>\n<td>51. 30\u2032</td>\n<td>52. 30\u2032</td>\n<td>1. 0</td>\n</tr>\n<tr>\n<td>19. 50\u2032</td>\n<td>49. 31\u2032</td>\n<td>50. 30\u2032</td>\n<td>0. 59\u2032</td>\n</tr>\n<tr>\n<td>20. 40\u2032</td>\n<td>47. 59\u2032</td>\n<td>49. 0\u2032</td>\n<td>1. 1\u2032</td>\n</tr>\n</table></p>\n</div>\n"
+}

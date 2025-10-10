@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "82%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "81%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "81%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "81%",
+                "title": "1659-09-18 (Huygens, Christiaan - Bellair, Charles)",
+                "id": "huyg003/0667"
+            },
+            {
+                "score": "80%",
+                "title": "1657-04-27 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0410"
+            },
+            {
+                "score": "80%",
+                "title": "1684-09-06 (Huygens, Constantijn - Oudaen, Joachim)",
+                "id": "huyg001/7221"
+            },
+            {
+                "score": "80%",
+                "title": "1658-02-24 (Heuraet, Hendrik van - Huygens, Christiaan)",
+                "id": "huyg003/0464"
+            },
+            {
+                "score": "80%",
+                "title": "1690-09-28 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2621"
+            },
+            {
+                "score": "80%",
+                "title": "1675-07-12 (Pyle, Cornelis - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0048"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ketting",
+            "sende",
+            "horologie",
+            "stellen",
+            "lang"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Brandt, Geraert (1626-1685)",
+        "senderLoc": "Egmond aan den Hoef (nl)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "desc004/6394",
+        "extra": {
+            "alt_id": [
+                "AM6-020-394",
+                "AT317",
+                "EJB439"
+            ]
+        },
+        "date": "1643-07-18",
+        "language": "Dutch"
+    },
+    "pid": "desc004/6394",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Brandt, Geraert (1626-1685)\">Gerrit Brandt</span>,</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.378\">Ick sende u. E. myn Horologie, om u. E. te bidden de\nketting te willen laeten maecken, en de selve aen te stellen,\ngeliick wy met malkanderen gesprooken hebben, behalven\ndat ick hadde geseyt van een ketting van 12 elen, welcke\nick vreese dat te lang wesende sie soude te veel moeyte\ngeven om te stellen, ende lichter verwerren. Daerom ick\nmeine dat het sal beter wesen dat men se maer de halve so\nlang maeckt, te weten so langhe als de touwe welcke ick\nhebbe by de horologie gelaten. Ick sende oock de gewichten,\n<span class=\"pageBreak\"/>\nen de katerrol, aen de welcke het kleinste gewicht moet\nhanghen. Excuseert my dat ick soo quaet Duytsch schriive.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p3\" r=\"1.060\">Ick ben,\n<br/>U.E. seer goedwilligen vriendt,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.298\">Van Egmond op de Hoeff,\n<br/>den 18 Julii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.122\"><span class=\"i\">Adresse:</span>\n<br/>Aan Monsieur,\n<br/>Monsieur <span class=\"rpername\" title=\"Brandt, Geraert (1626-1685)\">Gerrit Brandt</span>,\n<br/>In de twaelf uren, op het Rockinne, bij de beurse,\n<br/>tot Amsterdam.\n<br/>Port is betaelt.</p>\n</div>\n"
+}

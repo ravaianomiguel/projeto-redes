@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "boloigne",
+            "maler",
+            "laux",
+            "fameux",
+            "costes",
+            "memoire"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679-02-23 (Chie\u0300ze, Sebastien - Huygens, Constantijn)",
+                "id": "huyg001/7103"
+            },
+            {
+                "score": "54%",
+                "title": "1679-01-11 (Chie\u0300ze, Sebastien - Huygens, Constantijn)",
+                "id": "huyg001/7100"
+            },
+            {
+                "score": "50%",
+                "title": "1638-01-28 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3434"
+            },
+            {
+                "score": "48%",
+                "title": "1659-08-14 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0650"
+            },
+            {
+                "score": "47%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "47%",
+                "title": "1660-09-15 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/5657"
+            },
+            {
+                "score": "47%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "47%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "47%",
+                "title": "1660-08-19 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0771"
+            },
+            {
+                "score": "47%",
+                "title": "1648-10-15 (Barre, Joseph de la - Huygens, Constantijn)",
+                "id": "huyg001/4886"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679-02-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Madrid (es)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Chie\u0300ze, Sebastien (1625-1679)",
+        "pid": "huyg001/7103",
+        "language": "French"
+    },
+    "pid": "huyg001/7103",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.415\"><span class=\"rpername\" title=\"Mahler, Lucas (fl. 1550)\">Laux Maler</span> n'est pas mort; il vient d'aparoistre en chair, et en onze costes \u00e0 mes amis de Boloigne - ainsi que vous verrez par le memoire incluz - en compaignie d'un sien frere \u00e0 neuf costes qu'on dit estre le fameux Cristofle, qui est, comme vous savez, un article de foy pour tous les bons Lutheriens.\nAinsy j'escris \u00e0 ces Messieurs, qu'incessamment ils les adressent tous deux \u00e0 mon correspondant de Lyon, auquel en mesme tems je donne ordre de les faire passer \u00e0 Paris al Se\u00f1or Don <span class=\"upername\">Cristiano</span> qui aura soin <span class=\"i\">d</span>'<span class=\"i\">immanicar ambedue</span>. Et si l'on peut encor deterrer \u00e0 Boloigne le fameux <span class=\"upername\">Hans Fray</span> et l'autre dont il est parl\u00e9 dans ledit memoire, comme plus estimez que <span class=\"rpername\" title=\"Mahler, Lucas (fl. 1550)\">Laux Maler</span>, vous les aurez, Monsieur, fussent ils en poussiere .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Madrit, le 23<span class=\"sup\">e</span> Feb. 1679.</p>\n</div>\n</div>\n"
+}

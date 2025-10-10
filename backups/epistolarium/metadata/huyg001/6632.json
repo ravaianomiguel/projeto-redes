@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "gedicht",
+            "oranje"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-11-30 (Huygens, Constantijn - Gruterus, Isaac)",
+                "id": "huyg001/6632"
+            },
+            {
+                "score": "55%",
+                "title": "1632-02-13 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/0659"
+            },
+            {
+                "score": "51%",
+                "title": "1662-04-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5789"
+            },
+            {
+                "score": "50%",
+                "title": "1665-03-05 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6421"
+            },
+            {
+                "score": "49%",
+                "title": "1637-05-22 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3090"
+            },
+            {
+                "score": "49%",
+                "title": "1662-05-31 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5825"
+            },
+            {
+                "score": "49%",
+                "title": "1670-06-16 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/6758"
+            },
+            {
+                "score": "48%",
+                "title": "1678-12-01 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/7095"
+            },
+            {
+                "score": "48%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "48%",
+                "title": "1628-03-30 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1245"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-11-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Rotterdam (nl)]",
+        "recipient": "Gruterus, Isaac (1610-1680)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6632",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6632",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.227\">Het gedichtje, waarvan gij eene verklaring vraagt, slaat op een kring om de zon, te Oranje waargenomen.\nMijn zoon <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan</span> heeft nooit een gedicht uitgegeven. <span class=\"upername\">Chapelain</span> schreef een Fransch gedicht over het meisje te Oranje.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Prid. Cal. Dec. 1667.</p>\n</div>\n</div>\n"
+}

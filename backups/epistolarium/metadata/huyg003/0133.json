@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-11-04 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0133"
+            },
+            {
+                "score": "86%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "85%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "85%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "85%",
+                "title": "1651-10-06 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0096"
+            },
+            {
+                "score": "85%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1638-02-26 (Bernegger, Matthias - Groot, Hugo de)",
+                "id": "groo001/3469"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "85%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ijs",
+            "clarissime",
+            "vir",
+            "spem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0134"
+        ],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Tacquet, Andr\u00e9 (1612-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leuven (be)]",
+        "pid": "huyg003/0133",
+        "extra": {},
+        "date": "1652-11-04",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0133",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Tacquet, Andr\u00e9 (1612-1660)\">A. Tacquet</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.206\">Misit ad me Dominus <span class=\"rpername\" title=\"Seghers, Dani\u00ebl (1590-1661)\">Segherus</span> exemplaria tria Propositionum tuarum Vir Clarissime doctarum hercul\u00e8 et dignarum ea magnificentia qua sunt expressa. quae Ego e vestigio distribui sicut fuerat imperatum. atque ecce \u00e0 <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span> nostro responsum. quod mod\u00f2 huc allatum est. nolui autem hoc incomitatum hinc ad te deferri, sed simul et pro munere tuo debitas gratias agendas censui et excusandam tenuitatem mei, quod dudum ad te eodem internuncio pervenit, neque merebatur ut tanto post tempore adhuc ejus meminisses. Rescivi equidem ex ijs, quae tunc ad Patrem <span class=\"rpername\" title=\"Seghers, Dani\u00ebl (1590-1661)\">Segherum</span> rescripsisti, non te piguisse tempus impendere quo pagellas meas percurreres; quale autem de ijs judicium tuum fuerit non penitus cognovi, nisi quod bonam quodammodo spem de autore concepisse testabaris, cui utinam quandoque respondeat. Non multi mihi posteriorem libelli partem examinare videntur, quos inter si Tu fueris Vir Clarissime lubens quodcunque statueris audiam. De <span class=\"rpername\" title=\"Gutschoven, Gerard van (1615-1668)\">Gotschovio</span> aliunde comperi, quod <span class=\"i\"><span class=\"corr\">\u03b5\u03be\u03b5\u03c4\u03b1\u03c3\u03b9\u03bd</span></span> meam Quadraturae Gregorianae approbavit. Atque eo fine has literas ad eum dedi, ut quae ab alijs accepi ipse mihi confirmet. Menses aliquot effluxere cum Patri <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorio</span> coram adfui, et multa sane disputavimus. inter quae vacillabat ad pleraque vir optimus, atque interdum non se sed discipulos totum opus contexuisse causabatur, aliquando in priori quidem quadratura errorem confiteri videbatur sed ut in reliquis spem haberet. Quantum autem ex verbis ipsius conjicere licebat sera erit expectatio responsi. et si denique prodeat, cujus sit futurum momenti, quivis puto vaticinari potest qui argumenta mea expenderit. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">4 Nov. 1652.</p>\n</div>\n</div>\n"
+}

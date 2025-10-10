@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "secantes",
+            "somme",
+            "degrez",
+            "snellius",
+            "loxodromique",
+            "rayons",
+            "regle",
+            "ain\u00e8",
+            "courbure",
+            "hyperbole",
+            "table",
+            "rayon",
+            "bernoulli",
+            "girard",
+            "etude",
+            "chainette",
+            "calcul",
+            "methode",
+            "logarithmes",
+            "jul"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-11-16 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2709"
+            },
+            {
+                "score": "90%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "86%",
+                "title": "1694-08-24 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2873"
+            },
+            {
+                "score": "86%",
+                "title": "1691-09-21 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2699"
+            },
+            {
+                "score": "86%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "85%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "85%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "85%",
+                "title": "1691-09-01 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2693"
+            },
+            {
+                "score": "85%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-11-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2710"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2709",
+        "language": "French"
+    },
+    "pid": "huyg003/2709",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye, ce 16 Novembre 1691.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.369\">Je me suis ces deux derniers mois abstenu de l'etude et du travail, ayant de la peine \u00e0 conserver ma sant\u00e9 dans un temps ou une infinit\u00e8 de monde dans ce pais est tomb\u00e9e malade. C'est ce qui est cause que je respons si tard \u00e0 voste derniere lettre du 11/21 Sept. Je m'en vais maintenant le faire par ordre pour ne rien oublier; mais auparavant je vous remercieray d'avoir repar\u00e8 l'erreur de Mrs. de Leipsich, touchant ma Progression dans l'Hyperbole, et surtout de l'honneur que vous m'avez fait dans les Acta de Sept. dernier en publiant que mes escrits autrefois vous ont est\u00e8 de quelque utilit\u00e8.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.523\">Vous me parlez \u00e0 propos de la courbure de la chainette, de vostre <span class=\"i\">discours de angulo Contactus et Osculi</span>. Vous pouvez bien croire qu'en ce lisant je ne trouvay pas cette consid\u00e9ration nouvelle, parce que ces sortes de contact entrent naturellement dans mes Evolutions des Lignes courbes.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.496\">Je me souviens aussi que longtemps devant que de publier ce Trait\u00e9 j'avois communiqu\u00e8 \u00e0 <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">van Schoten</span> quelque remarque l\u00e0 dessus, scavoir de la circonference, qui coupant une parabole, semble la toucher au mesme point, c'est \u00e0 dire que dans la parabole comme aussi dans les autres sections coniques il n'y a que le point du sommet o\u00f9 une circonference la puisse baiser; cela arrive encore en plusieurs cas d'autres lignes courbes, quoy qu'il me semble que vous n'en avez rien dit.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.381\">Puisque j'ay bien jug\u00e8 en quoy doit consister l'avantage que donne vostre nouveau calcul, je souhaiterois fort de voir comment il vous a fait trouver directement et sans essort d'imagination l'<span class=\"i\">\u1f00\u03c0\u03b1\u03b3\u03c9\u03b3\u1f74</span> de la Construction de la Chainette \u00e0 la quadrature de l'Hyperbole ou aux Logarithmes. En effet vous devez donner au public cet exemple de vostre methode, a fin qu'on voie de plus en plus son utilit\u00e8 et que les Geometres puissent profiter de nostre exercitation. Pour moy si je trouve en suite que j'aye quelque chose de different dans mes recherches et qui merite d'estre sceu, je le publieray aussi tres volontiers. Cela sera peu, mais il y aura pourtant une maniere fort belle pour parvenir \u00e0 la construction de la Courbe et que je scay estre differente de la vostre par les choses que vous me mandez, comme aussi diff\u00e9rente de celle de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoully</span>, par ce que je conjecture de son escrit inser\u00e8 aux Acta.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.549\">Pour ce qui est du doute que j'avois propos\u00e8, je me tiens plus que satisfait apres avoir vu vostre exacte justification. Il est vray que quand j'ay lu ces mots de <span class=\"i\">querelle</span> et d'avoir <span class=\"i\">perverti</span> le sens des paroles de Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, j'ay dit <span class=\"i\">bona verba</span>, car en effet j'y estois all\u00e8 de bonne foy, et le soup\u00e7on qui m'estoit rest\u00e8 estoit de trop peu d'importance pour que vous usassiez de tels termes en le resutant. Quand je vous en parlay, c'estoit que j'aurois est\u00e8 bien aise de trouver que vous eussiez est\u00e8 aussi peu clairvoiant que moy, dans cette question. <span class=\"i\">Socium tarditatis meae quaerebam</span>. Ce que vous me dites de n'avoir rien pu tirer de France ni d'Italie sur ce probleme, peut servir \u00e0 me consoler, et marque qu'il n'est pas des plus faciles.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.311\">Ce n'est pas le jeune <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, mais l'ain\u00e8 qui a travaill\u00e8 sur la ligne Loxodromique, et j'ay trouv\u00e8 etrange, qu'apres que vous eussiez donn\u00e8 la bonne Construction pour trouver la longitude par la quadrature de l'Hyperbole, il se soit avis\u00e8 trois mois apres, d'en donner une qui demande la dimension d'un espace inconnu et qui comprend une \u00e9tendue infinie, cela s'appelle expliquer <span class=\"i\">ignotum</span> per <span class=\"i\">ignotius</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.445\">J'ay regard\u00e8 dans le <span class=\"i\">Tiphys Batavus de <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span></span>, depuis que vous m'en avez averti, comment il demontre par des propositions ais\u00e9es, que cette invention des Longitudes, scavoir quand la Latitude et l'angle Loxodromique est donn\u00e8, depend de la somme des secantes. Il n'est pas all\u00e8 plus loin; mais scaviez vous, Monsieur, que Jac. <span class=\"rpername\" title=\"Gregory, James (1638-1675)\">Gregorius</span> dans ses Exercitations Geometriques a reduit cette somme \u00e0 l'espace qui chez vous est VMCA, et qu'il a egal\u00e8 cet espace \u00e0 un espace hyperbolique? Je crois certainement que vous ne vous en estes point souvenu, non plus que moy; car j'aurois pu par l\u00e0 achever de trouver la construction de la Chainette, et plus facilement que par vostre calcul sur la Loxodromique, que je n'entendois pas, et que je n'ay demesl\u00e8 que longtemps apres. Il\nparoit par un passage dans les notes de <span class=\"rpername\" title=\"Girard, Albert (1595-1632)\">Albert Girard</span> sur <span class=\"rpername\" title=\"Stevin, Simon (1548-1620)\">Stevin</span>, qu'il doit avoir s\u00e7u la solution de cette mesme question des Longitudes. Car il parle de la difference entre la methode de <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span> par la Table des sommes des secantes et la methode parfaite, qu'il dit estre beaucoup plus courte; et il propose la dessus ce probleme, dont il promet la solution: scavoir quand l'angle loxodromique est donn\u00e9 de 89 degr\u00e9s, combien de tours entiers et de degrez de longitude par dessus fera un vaisseau, en partant d'un point sous l'Equateur pour arriver \u00e0 la latitude de 89 degrez, et combien le point o\u00f9 il entrera dans ce parallele sera distant alors du lieu de son depart, le tout sans Tables. Je l'ay calcul\u00e8 par plaisir et j'y trouve 43 tours, 85 deg. 57 min.. On ne connoissoit pas encore en ce temps\nl\u00e0 la quadrature de l'Hyperbole; mais ce <span class=\"rpername\" title=\"Girard, Albert (1595-1632)\">Girard</span> avoit penetr\u00e8 bien avant en plusieurs matieres de Geometrie, comme je vois par quelques endroits de ces m\u00eames notes. Il se trompe pourtant au commentaire sur la Statique par cordages au sujet de la courbure de la ligne qui plie par son poids, la quelle courbure il pretend estre parabolique, et qu'il en a la demonstration.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.501\">Ma maniere pour trouver les sommes des secantes, que vous voulez scavoir, est telle. J'ajoute ensemble les secantes des arcs croissant par degrez entiers, ou par demi-degrez, jusques \u00e0 l'angle donn\u00e8. De leur somme je soustrais la moiti\u00e8 de l'exces dont la plus grande de ces secantes surpasse le rayon. Alors le reste aura \u00e0 la somme d'autant de rayons fort pres la mesme raison (toutefois un peu plus grande) que la somme du nombre infini de secantes comprises dans l'angle donn\u00e8, \u00e0 la somme d'un pareil nombre de rayons. Par exemple au rayon\n10000 la somme des secantes par demi-degrez jusques \u00e0 45 degrez inclusivement est 1012061, d'o\u00f9 j'oste 2071, moiti\u00e8 de l'exces de la secante de 45<span class=\"sup\">o</span> par dessus le rayon, reste 1009990, qui aura \u00e0 la somme de 90 rayons qui fait 900000, un peu plus grande raison que le nombre infini des secantes \u00e0 pareil nombre de rayons. Je trouve aussi un terme mineur qui est 1009976, et qui est plus pr\u00e8s du vray, mais il y a une regle de trois \u00e0 faire. Suivant la Table de <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span> la somme des secantes jusqu'\u00e0 45 degrez par minutes est 30297320, quand le rayon est 10000. Il l'a pos\u00e9 de 10000000, pour faire le calcul de la somme plus juste, mais apres il a retranch\u00e9 3 chifres. Or je trouve par ma regle que sa Table est fautive, car non seulement la raison de la somme des secantes 30297320 \u00e0 autant de rayons, qui font 27000000, mais aussi la raison de 30297320 moins 2071 \u00e0 27000000 devroit estre plus grande que celle des secantes infinies \u00e0 autant de rayons. La quelle par la Regle parfaite des Logarithmes je trouve estre comme de 30299392 \u00e0 27000000. Donc la somme de <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span> est trop petite, et devroit avoir est\u00e8 30301463, scavoir 30299392 plus 2071. En supputant selon ma regle et par demi-degrez, je trouve 30299700 pour le terme majeur et 30299295 pour le mineur, ce qui confirme mon calcul, quoyque <span class=\"rpername\" title=\"Snellius, Willibrord (1588-1626)\">Snellius</span> dit qu'il a fait le sien deux fois, Il y a peut-estre quelque faute dans la Table des Secantes. J'ay la demonstration de ma Regle mais cecy est desia trop long. De quoy au reste peut servir le calcul de ces sommes, ou leur Table, puisque par les logarithmes les Problemes se resolvent beaucoup plus parfaitement?</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.596\">Ce sera quelque chose de fort beau que vostre reduction des quadratures \u00e0 la quadrature du Cercle ou de l'Hyperbole, quand cela est possible, et j'espere que vous nous la communiquerez que vous l'aurez perfectionn\u00e9e, ou quand mesme il\ny manqueroit encore quelque chose. J'aimerois bien aussi de pouvoir reduire les dimensions des espaces inconnus \u00e0 la mesure de quelque ligne courbe quand ces deux quadratures n'ont point de lieu, mais je le crois le plus souvent tres difficile.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.407\">Vous aviez remarqu\u00e8 que la soutangente de la Logarithmique est constante, mais non pas, que je scache, qu'elle representoit le quarr\u00e9 de l'Hyperbole.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.299\">Il me tarde de voir ce que produira Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> l'ain\u00e8 touchant la courbure du ressort. Je n'ay pas os\u00e8 esperer qu'on y aboutist \u00e0 rien de clair ni d'elegant; c'est pourquoy je n'ay rien tent\u00e9.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.291\">Dans la recherche des nombres, le plus utile seroit de s'arrester aux Theoremes dont il y en a des beaux et qui peuvent servir dans des rencontres.\nUn certain Mr. <span class=\"rpername\" title=\"Rolle, Michel (1652-1719)\">Rolle</span> de l'Academie des Sciences \u00e0 Paris a fait imprimer quelque trait\u00e8 en cette matiere, que je tascheray d'avoir, car on dit qu'il est fort habile.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.408\">Vous croiez, \u00e0 ce qu'il semble, qu'il ne seroit pas extrement difficile d'achever de tout point la Science des Lignes et des Nombres. En quoy je ne suis pas jusqu'icy de vostre avis, ni mesme qu'il seroit \u00e0 souhaiter qu'il ne restast plus rien \u00e0 chercher en matiere de Geometrie. Mais cette etude ne doit pas nous empescher de travailler \u00e0 la physique, pour la quelle je crois que nous scavons assez, et plus de geometrie qu'il n'est besoin; mais il faudroit raisonner avec methode sur les experiences, et en amasser de nouvelles, \u00e0 peu pres suivant le projet de <span class=\"rpername\" title=\"Bacon, Francis (1561-1626)\">Verulamius</span>.</p>\n<p lang=\"fr\" n=\"p16\" r=\"1.579\">J'attendois depuis longtemps, selon ce que vous aviez promis, vostre methode pour les Tangentes, et je vois avec deplaisir que vous prenez \u00e0 cette heure des precautions, comme doutant que je ne tiene pas ma parole. Mais quand nous envoierions en mesme temps nos escrits \u00e0 Mr. <span class=\"upername\">Meier</span>, comment serez vous assur\u00e8 que j'auray dress\u00e8 le mien de bonne foy? Si vous fuiez peut-estre le travail, j'ay encore plus de raison de l'apprehender. Car Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span>, en partant il y a deux mois pour l'Angleterre, a repris la longue lettre o\u00f9 il m'avoit expliqu\u00e8 son invention; cette lettre aiant est\u00e8 si fort chang\u00e9e et repetass\u00e9e, depuis que nous avions travaill\u00e8 ensemble sur cette matiere, qu'elle estoit devenue tout autre. Ainsi je n'ay plus que les solutions des questions que nous nous proposames, et il faudra que de\nl\u00e0 je tire la regle. Il faut donc s'il vous plait m'exciter par vostre exemple et m'envoier sans defiance ce que vous avez promis, ou laissons l\u00e0 nostre march\u00e8.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.470\">Vous aurez vu ce que Mr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> \u00e0 annonc\u00e8 dans le mois de Jul. de la part de son frere, qui auroit trouv\u00e8, qu'outre ma Cycloide il y a une infinit\u00e8 de courbes qui servent aux reciprocations isochones. Je n'y vois pas d'impossibilit\u00e8, mais je ne scaurois croire qu'il nous construise aucune de ces courbes, si ce n'est peutestre par des espaces d'etendue infinie et inconnue, ce qui vaut autant que rien. Je le tiens cependant fort habile ce frere, et il me revient mieux que son ain\u00e8, qui est grandement obstin\u00e8 \u00e0 soutenir ce qu'il a une fois avanc\u00e8. Temoin ce dernier escrit du mois de Jul., ou il nous voudroit faire accroire que sa demonstration du Centre d'Oscillation (qui apres tout ne regarde que des poids enfilez en ligne droite) est plus evidente que la miene.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p18\" r=\"1.227\">Je vous en fais juge et demeure de tout mon coeur etc.</p>\n</div>\n</div>\n"
+}

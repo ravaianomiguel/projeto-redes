@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-02-04 (Huygens, Christiaan - Gouffier de Roanez, Artus)",
+                "id": "huyg003/1521"
+            },
+            {
+                "score": "62%",
+                "title": "1664-12-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1287"
+            },
+            {
+                "score": "60%",
+                "title": "1667-02-25 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1578"
+            },
+            {
+                "score": "58%",
+                "title": "1664-11-07 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1268"
+            },
+            {
+                "score": "57%",
+                "title": "1665-01-20 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1318"
+            },
+            {
+                "score": "56%",
+                "title": "1664-12-05 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1280"
+            },
+            {
+                "score": "56%",
+                "title": "1669-04-05 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1723"
+            },
+            {
+                "score": "56%",
+                "title": "1668-01-20 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1619"
+            },
+            {
+                "score": "55%",
+                "title": "1664-09-23 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1256"
+            },
+            {
+                "score": "55%",
+                "title": "1665-01-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1301"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-02-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Gouffier de Roanez, Artus (1627-1696)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1521",
+        "language": "French"
+    },
+    "pid": "huyg003/1521",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">au <span class=\"upername\">duc de Rouanois</span>.</p>\n<p n=\"p2\">Eodem die</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.196\">pour avoir un dessein de la derniere facon des chaises roulantes.</p>\n</div>\n"
+}

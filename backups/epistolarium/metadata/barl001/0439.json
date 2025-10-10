@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-10 (Barlaeus, Caspar - Wicquefort, Joachim de)",
+                "id": "barl001/0439"
+            },
+            {
+                "score": "79%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "79%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "79%",
+                "title": "1634 (Groot, Hugo de - Conring, Hermann)",
+                "id": "groo001/1906"
+            },
+            {
+                "score": "79%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "79%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "79%",
+                "title": "1636-07-12 (Beverwijck, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/1406"
+            },
+            {
+                "score": "79%",
+                "title": "1615-11-30 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0437"
+            },
+            {
+                "score": "78%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            },
+            {
+                "score": "78%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sententiam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Wicquefort, Joachim de (1600-1670)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "?",
+        "pid": "barl001/0439",
+        "extra": {},
+        "date": "1642-03-10",
+        "language": "Latin"
+    },
+    "pid": "barl001/0439",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.238\">Gratias tibi maximas ago, nobilissime <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicoforti</span>, quod chartas illas polemicas mihi transmiseris. Legi ea aviditate, qua recens advecta ostrea solemus vorare. Verum, ignosce fasso, non tanti apud me sunt Formae substantiales aut essentiales, ut jam tempestivum putem aperire sententiam. Scis, nec eum me esse, qui <span class=\"rpername\" title=\"Aristoteles (384 BC-322 BC)\">Aristotelem</span> inauditum damnare possim, nec eum quoque qui in verba ejus juraverim. Habeo quaedam dicenda ad sententiam doctissimi <span class=\"upername\">Cartesii</span>, sed dicam, ubi erit opportunum, & plura planiusque locutus fuerit. Statim ab abitu tuo tribus me viduis expedivi. Excessere omnes adytis. In <span class=\"rpername\" title=\"Roemers Visscher, Maria Tesselschade (1594-1649)\">Tesselae</span> ocellum sinistrum scripsi querelam, vestro hortatu. Ubi legeris, da <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Zulechemi Domino</span>. Placuit <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Satrapae</span>. Ejus lectionem noli invidere D. <span class=\"upername\">Brasetto</span>, & si res ita feret D. Catsio.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.284\">Vale, amicorum integerrime, & uxorem lectissimam saluta. Amstel. 10 Martii, 1642.</p>\n</div>\n</div>\n"
+}

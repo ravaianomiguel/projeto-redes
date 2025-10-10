@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "problema",
+            "telescopium",
+            "leguntur",
+            "libro",
+            "parabola",
+            "propositione",
+            "planum",
+            "verbis",
+            "opus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-04-07 (Huygens, Christiaan - Heinsius, Nicolaas)",
+                "id": "huyg003/0739"
+            },
+            {
+                "score": "86%",
+                "title": "1659-08-05 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0646"
+            },
+            {
+                "score": "86%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "85%",
+                "title": "1657-08-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0401"
+            },
+            {
+                "score": "85%",
+                "title": "1659-09-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0663"
+            },
+            {
+                "score": "85%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            },
+            {
+                "score": "85%",
+                "title": "1659-01-10 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0563"
+            },
+            {
+                "score": "85%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "85%",
+                "title": "1656-07-25 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0317"
+            },
+            {
+                "score": "85%",
+                "title": "1653-09-20 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0163"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-04-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Heinsius, Nicolaas (1620-1681)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0739",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0739",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolao Heinsio</span> Viro Clarissimo <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.300\">Cujusmodi esset telescopium meum, quaeque in eo vitrorum forma et qui effectus in libello de Systemate Saturni satis exposuisse me putabum. Attamen quia Serenissimus Princeps alio insuper experimento illud cognoscere cupit en tibi tum characterum specimen, tum distantiae ex qua leguntur mensuram. Versus nimirum hi typis excusi non difficile leguntur telescopio meo (etiam ab eo qui prius illos non viderit) ex interuallo 360 pedum Rhenolandiae quorum haec linea semissem unius exhibet.</p>\n\n<p lang=\"la\" n=\"p3\" r=\"1.339\">Sed sciendum est ad nocturnas observationes hoc telescopium comparatum esse, interdiu vero propemodum nullius esse usus eo quod veluti nebulam quandam rebus visis offundat. Memineris quaeso Illustrissimo <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolo Dato</span> meis quoque verbis\ngratias agere de <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Vincentii Viviani</span> opere ad nos misso. In quo, licet id raptim tantum adhuc, ut scis, perlegerim, egregias multas Conicarum Sectionum et Conoidum proprietates offendi. Ingeniosam quoque demonstrationem in appendice de lineis ex puncto uno ad plura data ducendis quarum summa sit minima. In libro autem 2<span class=\"sup\">do</span> propositione 20 animadverti ad constructionem problematis hyperbolam adhiberi, cum tantum circulo opus sit, quanquam existimo hunc errorem <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Viviano</span> cum ipso <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonio</span> communem esse. Hujus enim ni fallor similis quaedam in codem problemate constructio \u00e0 Pappo reprehenditur libro 4 propositione 30, his verbis.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.167\">Videtur autem quodammodo peccatum non parvum esse apud Geometras cum Problema planum per conica vel linearia ab aliquo invenitur, et ut summatim dicam cum ex improprio solvitur genere, quale est in 5<span class=\"sup\">o</span> libro Conicorum <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij</span> Problema in Parabola.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.148\">Ut videat autem Clarissimus Vir circuli solius descriptione problema illud suum componi addo h\u00eec <span class=\"i\">\u03f0\u03b1\u03c4\u03b1\u03c3\u03f0\u03b5\u03c5\u1f74\u03bd</span> jam olim a me repertam Golioque nostro et <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span> exhibitam, una cum demonstratione. Neque vero in parabola tantum sed et in hyperbola et ellipsi problema hoc planum esse si opus sit ostendere possim.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Vale</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Datum Hagae Comitis 7 Aprilis 1660.</p>\n</div>\n</div>\n"
+}

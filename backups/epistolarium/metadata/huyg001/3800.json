@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-10-09 (Huygens, Constantijn - Noot, Lamoraal van der)",
+                "id": "huyg001/3800"
+            },
+            {
+                "score": "64%",
+                "title": "1665-03-06 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6423"
+            },
+            {
+                "score": "64%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "64%",
+                "title": "1692-01-01 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2725"
+            },
+            {
+                "score": "63%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Fl\u00e9celles, Nicolas de)",
+                "id": "desc004/8702"
+            },
+            {
+                "score": "63%",
+                "title": "1670-04-11 (Huygens, Constantijn - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1799"
+            },
+            {
+                "score": "63%",
+                "title": "1655-07-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/0229"
+            },
+            {
+                "score": "63%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "63%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "63%",
+                "title": "1677-06-05 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2101"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Noot, Lamoraal van der (-1644)",
+        "senderLoc": "Assenede (be)",
+        "recipientLoc": "?",
+        "pid": "huyg001/3800",
+        "extra": {},
+        "date": "1644-10-09",
+        "language": "French"
+    },
+    "pid": "huyg001/3800",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.237\">Je me souvien d'avoir gueri Monsieur <span class=\"rpername\" title=\"Wassenaer, Jacob van (1610-1665)\">d'Obdam</span> d'une assez griefve maladie, au moyen d'une emplastre de papier, dont la composition n'estoit que d'une compagnie de cavallerie.\nLes ingrediens de celle cy sont sept fois plus forts.\nSi vostre mal n'excede le sien en plus haut degr\u00e9, il y a lieu de bien esperer de vostre reconvalescence.\nJe souhaitte et prie Dieu que le medecin, qui est son Alt.<span class=\"sup\">e</span>, reuscisse en ceste cure par la main de l'apothicaire qui est, et sera tousjours .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Assenede, 9 Octob. 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-04-18 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6175"
+            },
+            {
+                "score": "90%",
+                "title": "1643-09-26 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6443"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "90%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "90%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "90%",
+                "title": "1644-04-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6813"
+            },
+            {
+                "score": "90%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "90%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-03 (Groot, Hugo de - Jaski, Israel)",
+                "id": "groo001/4908"
+            },
+            {
+                "score": "90%",
+                "title": "1624-01-21 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0873"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rerum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/6175",
+        "extra": {},
+        "date": "1643-04-18",
+        "language": "Latin"
+    },
+    "pid": "groo001/6175",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.163\">Quid Galli velint hoc rerum statu difficile dictu est. Rege aegrotante nutat publica auctoritas, magisque nutatura est, si quid regi humanitus evenerit. <span class=\"rpername\" title=\"Mazarin, Jules (1602-1661)\">Mazarinus</span> et <span class=\"rpername\" title=\"Bouthillier, L\u00e9on (1608-1652)\">Chavigniacus</span> rerum potiuntur, sed norunt stare se lubrico in loco unde cecidit <span class=\"rpername\" title=\"Sublet, Fran\u00e7ois (1589-1645)\">Noyerius</span>. Ego, qui semper pacis amans fui, nunc eam vel maxime exopto, ut vitentur non tantum ea quae sentiuntur mala, sed et ea quae mihi videntur prospici. Sed quia deliberationum harum momenta mihi non satis sunt cognita, ad Deum me vertam, eumque precabor ut hoc negotium ad bonum commune dirigat, simulque, illustrissime domine, omnes res Excellentiae vestrae prosperet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.191\">Excellentiae vestrae ad servitia paratissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, VIII/XVIII Aprilis 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvio</span>.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.468\"><span class=\"i\">Bovenaan de copie te Den Haag:</span> D. <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvio</span>.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.089\"><span class=\"i\">Bovenaan de brief in de copie te Leipzig:</span> Argumentum. <span class=\"rpername\" title=\"Sublet, Fran\u00e7ois (1589-1645)\">Noyerius</span> gratia excidit. Anceps rerum status.</p>\n</div>\n"
+}

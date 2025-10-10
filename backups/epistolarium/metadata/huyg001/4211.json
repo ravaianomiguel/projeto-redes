@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-11-18 (Vliet, Johannes van - Huygens, Constantijn)",
+                "id": "huyg001/4211"
+            },
+            {
+                "score": "64%",
+                "title": "1641-10-21 (Sohnius, Johann Wilhelm - Huygens, Constantijn)",
+                "id": "huyg001/2899"
+            },
+            {
+                "score": "64%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "64%",
+                "title": "1649-05-09 (Nassau-Siegen, Ernestine van - Huygens, Constantijn)",
+                "id": "huyg001/4946"
+            },
+            {
+                "score": "64%",
+                "title": "1670-06-16 (Plante, Franciscus - Huygens, Constantijn)",
+                "id": "huyg001/6758"
+            },
+            {
+                "score": "64%",
+                "title": "1646-03-10 (Palts-Landsberg, Frederik Lodewijk van - Huygens, Constantijn)",
+                "id": "huyg001/4290"
+            },
+            {
+                "score": "63%",
+                "title": "1627-07-25 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1162"
+            },
+            {
+                "score": "63%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "63%",
+                "title": "1621-09-09 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0685"
+            },
+            {
+                "score": "63%",
+                "title": "1665-12-17 (Huygens, Constantijn - Vaurose, de)",
+                "id": "huyg001/6488"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vliet, Johannes van (1622-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Hulst (nl)]",
+        "pid": "huyg001/4211",
+        "extra": {},
+        "date": "1645-11-18",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4211",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.375\">Vriendelijk dank voor uw brief en uw lofdicht. Mijn boek hoop ik uit te geven bij de <span class=\"upername\">Elzevier</span>'s.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., XIV Kal.<span class=\"sup\">s</span> Decembr. M I\u0186C XLV.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.384\">De zaak van de gezanten is uitgesteld tot de komst van den Prins.</p>\n</div>\n"
+}

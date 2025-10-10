@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-05-16 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7431"
+            },
+            {
+                "score": "88%",
+                "title": "1640-11-03 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4909"
+            },
+            {
+                "score": "88%",
+                "title": "1637-02-19 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2966"
+            },
+            {
+                "score": "88%",
+                "title": "1644-09-17 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7052"
+            },
+            {
+                "score": "88%",
+                "title": "1635-12-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2399"
+            },
+            {
+                "score": "87%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "87%",
+                "title": "1638-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3700"
+            },
+            {
+                "score": "87%",
+                "title": "1636-08-26 (Groot, Hugo de - Sachsen-Weimar, Bernhard von)",
+                "id": "groo001/2726"
+            },
+            {
+                "score": "87%",
+                "title": "1637-03-07 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/2982"
+            },
+            {
+                "score": "87%",
+                "title": "1640-09-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4815"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "legatos",
+            "batavos",
+            "naves"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Hamburg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7431",
+        "extra": {},
+        "date": "1645-05-16",
+        "language": "Latin"
+    },
+    "pid": "groo001/7431",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.138\">Venti adversi diu nos detenuere, ita ut octavo die pervenerimus Hamburgum, ubi me invisit dominus <span class=\"upername\">Schrasvius</span>, residens pro Batavis, et amice mecum de horum temporum rebus collocutus est. Helmstadienses naves nos tuto passae sunt praetervehi, forte in navi nostra putantes Batavos esse legatos. Cras cogitamus Lubecam, aut ibi aut Vismariae, ut spero, naves reperturi quae nos vehant Calmariam, ubi nunc audimus esse dominum magnum cancellarium et legatum Galliae et legatos Batavos.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.342\">Deus iter nostrum secundet, non nostro tantum, sed et publico bono, teque et uxorem servet cum liberis et amicis.\nSi in Suediam ad me mittes literas, non alio uteris titulo quam Consiliarii reginae,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae [<span class=\"i\">sic</span>], 16 Maii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.125\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmo Grotio</span>, iurisconsulto.</p>\n</div>\n"
+}

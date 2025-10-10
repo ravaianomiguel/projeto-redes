@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            },
+            {
+                "score": "84%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "84%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "84%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "83%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/3201"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "83%",
+                "title": "1646-03-11 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7527"
+            },
+            {
+                "score": "83%",
+                "title": "1685-05-23 (Hamel, Jean Baptiste du - Huygens, Christiaan)",
+                "id": "huyg003/2386"
+            },
+            {
+                "score": "82%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "82%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "j\u00e9suite",
+            "libraire",
+            "longtemps",
+            "occasion",
+            "honneur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Oegstgeest (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/5343",
+        "extra": {
+            "alt_id": [
+                "AM5-191-343",
+                "AT",
+                "EJB386"
+            ]
+        },
+        "date": "1642-04-26",
+        "language": "French"
+    },
+    "pid": "desc004/5343",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.485\">C'est le P\u00e8re <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span> qui me donne occasion de vous\nsaluer par lettres, parce qu'il m'a envoy\u00e9 l'enclose comme\nun appendice \u00e0 celles qu'il me mande vous avoir d\u00e9j\u00e0\n\u00e9crites \u00e0 ce m\u00eame voyage. Il y a longtemps que j'ai esp\u00e9r\u00e9\nde vous envoyer ma r\u00e9ponse au J\u00e9suite, mais le libraire est\nfort lent; et ce retardement me donnera occasion d'y ins\u00e9rer\nun mot en faveur de <span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Voetius</span> qui a condamn\u00e9 ma Philosophie\npar un jugement imprim\u00e9 sous le nom de l'Acad\u00e9mie\nd'Utrecht, qui m\u00e9rite que vous le voyez, si vous ne l'avez\nencore vu, afin que vous puissiez admirer la force des raisons qu'il contient. J'esp\u00e8re qu'on jugera bien que mon\ndessein n'est pas de m'engager dans les controverses de la\nreligion, lorsqu'on verra comment je joins le ministre au\nj\u00e9suite. En effet, je ne demande que la paix des uns et des\nautres, mais je vois bien que pour l'obtenir il me faut un peu\nfaire la guerre. Je me suis propos\u00e9, il y a d\u00e9j\u00e0 assez longtemps,\nde faire une course jusques \u00e0 La Haye pour vous y aller\noffrir mon tr\u00e8s humble service, et de me donner l'honneur de\nvous voir, au moins une fois avant que vous alliez en campagne, mais le libraire qui m'envoie ici d'Amsterdam les\n<span class=\"pageBreak\"/>\n\u00e9preuves de ce qu'il imprime pour moi m'a retenu jusques\nici. Je vous supplie de me continuer l'honneur de votre\namiti\u00e9, et de croire que je suis passionn\u00e9ment,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.387\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s ob\u00e9issant serviteur,\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"fr\" n=\"p4\">D'Endegeest, le Dimanche \u00e0 midi.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-11-21 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/6413"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "80%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "80%",
+                "title": "1691-04-20 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2676"
+            },
+            {
+                "score": "80%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1106"
+            },
+            {
+                "score": "80%",
+                "title": "1637-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2129"
+            },
+            {
+                "score": "80%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "79%",
+                "title": "1649-06-11 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8679"
+            },
+            {
+                "score": "79%",
+                "title": "1648-05 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8631"
+            },
+            {
+                "score": "79%",
+                "title": "1646-11-02 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7560"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "effets",
+            "solution",
+            "donne"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Pfalz, Elisabeth von der (1618-1680)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Egmond aan den Hoef (nl)]",
+        "pid": "desc004/6413",
+        "extra": {
+            "alt_id": [
+                "AM6-068-413",
+                "AT327",
+                "EJB459"
+            ]
+        },
+        "date": "1643-11-21",
+        "language": "French"
+    },
+    "pid": "desc004/6413",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.493\">Si j'avais autant d'habilet\u00e9 \u00e0 suivre vos avis, que d'envie,\nvous trouveriez d\u00e9j\u00e0 les effets de votre charit\u00e9 aux progr\u00e8s\nque j'aurais fait dans le raisonnement et dans l'Alg\u00e8bre,\ndesquels, \u00e0 cette heure, je ne vous puis montrer que les\nfautes. Mais je suis si accoutum\u00e9e de vous en faire voir,\nqu'il m'arrive, comme aux vieux p\u00eacheurs, d'en perdre\ntout \u00e0 fait la honte. Pourquoi j'avais fait dessein de vous\nenvoyer la solution de la question que vous m'avez donn\u00e9e,\npar la m\u00e9thode qu'on m'a enseign\u00e9e autrefois, tant pour\nvous obliger de m'en dire les manquements, que parce que\nje ne suis pas si bien vers\u00e9e en la v\u00f4tre. Car je remarquais\nbien qu'il y en avait \u00e0 ma solution, n'y voyant assez clair\npour en conclure un th\u00e9or\u00e8me; mais je n'en aurais jamais\ntrouv\u00e9 la raison sans votre derni\u00e8re lettre, qui m'y donne\ntoute la satisfaction que je demandais, et m'apprend plus\nque je n'aurais fait en six mois de mon ma\u00eetre. Je vous en\nsuis tr\u00e8s redevable et n'aurais jamais pardonn\u00e9 \u00e0\nM. <span class=\"rpername\" title=\"Pollotti, Alfonso (1603-1668)\">de Palloti</span>, s'il en e\u00fbt us\u00e9 selon votre ordre. Toutefois il ne\n<span class=\"pageBreak\"/>\nme l'a voulu bailler, qu'\u00e0 condition que je vous envoyerais\nce que j'ai fait. Ne trouvez donc point mauvais que je vous\ndonne une incommodit\u00e9 superflue, puisqu'il y a peu de\nchoses que je ne ferais, pour obtenir ces effets de votre\nbonne volont\u00e9, qui est infiniment estim\u00e9e de</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.352\">Votre tr\u00e8s affectionn\u00e9e amie \u00e0 vous servir,\n<br/><span class=\"rpername\" title=\"Pfalz, Elisabeth von der (1618-1680)\">Elisabeth</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Ce 21 de 9.<span class=\"sup\">bre</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n</div>\n</div>\n"
+}

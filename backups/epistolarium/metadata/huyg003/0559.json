@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-12-27 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0559"
+            },
+            {
+                "score": "83%",
+                "title": "1658-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0514"
+            },
+            {
+                "score": "83%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "82%",
+                "title": "1630-02-21 (Groot, Hugo de - Schickard, Wilhelm)",
+                "id": "groo001/1480"
+            },
+            {
+                "score": "82%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "82%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "82%",
+                "title": "1659-11-28 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0686"
+            },
+            {
+                "score": "82%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            },
+            {
+                "score": "82%",
+                "title": "1661-10-20 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0909a"
+            },
+            {
+                "score": "82%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "arbitror"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0559",
+        "extra": {},
+        "date": "1658-12-27",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0559",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.195\">Redditae sunt mihi hac ips\u00e2 hor\u00e2 litterae Clarissimi <span class=\"upername\">Riccij</span>, quibus se curaturum pollicetur, ut Tuae tuto in manus Domini <span class=\"rpername\" title=\"Hodierna, Giovanni Battista (1597-1660)\">Hodiernae</span> perueniant: idque per Dominum Caramuelem, a quo eiusdem Astronomj quam ad Te transmisi Diatribam, acceperat. Laudat mirific\u00e9 Horologium tuum, tam ipse, quam quotquot Romae e\u00e2 de re censere possunt.\nAddit etiam, Septem <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonij Pergaej</span> Conicorum libros ex Arabico versos, Principum Mediceorum cur\u00e2 et sumptu breuj edendos, quos ex autographo desumptos esse arbitror, de quo ad Te alias scripsisse meminj. Circa Problemata Parisiensia infeliciter operam lusisse videntur ij, qui praepoper\u00e2 festinatione conceptus suos exposuerunt. Quod et Te scire arbitror.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.225\">Vale Vir praestantissime hoc annj nouj auspicio, quem Tibi Tuisque faustum ac felicem precatur ex animo</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.652\">Tui obseruantissimus <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Renatus Franciscus Slusius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Leodij 27 10bris 1658.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p6\" r=\"1.284\">Nobilissimo Clarissimoque Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio de Zulichem</span> A la Haye.\n<br/>VI</p>\n</div>\n"
+}

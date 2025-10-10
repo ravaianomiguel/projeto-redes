@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-11-30 (Groot, Hugo de - Courcelles, Etienne de)",
+                "id": "groo001/5485"
+            },
+            {
+                "score": "62%",
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1056"
+            },
+            {
+                "score": "62%",
+                "title": "1638-02-12 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/2138"
+            },
+            {
+                "score": "61%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            },
+            {
+                "score": "61%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "61%",
+                "title": "1642-10-10 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5356"
+            },
+            {
+                "score": "61%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "61%",
+                "title": "1637-06-08/1637-06-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1105"
+            },
+            {
+                "score": "61%",
+                "title": "1638-01 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2130"
+            },
+            {
+                "score": "61%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "61%",
+                "title": "1646-11-29 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/7566"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "oevres",
+            "annotations",
+            "guerres",
+            "haine",
+            "fautes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Courcelles, Etienne de (1586-1659)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/5485",
+        "extra": {},
+        "date": "1641-11-30",
+        "language": "French"
+    },
+    "pid": "groo001/5485",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.508\">Je vous remercie de la peine que vous avez voulu prendre pour moy en la correction de mes oevres. Que la pluspart de fautes est advenue par la nonchalance des compositeurs, de cela j'ay une preuve tr\u00e8s-certaine en ce que dans les errates corrig\u00e9es par rabbi Manasse il y a presque autant de nouvelles fautes qu'il y a des mots h\u00e9breux. Messieurs Bleau ne feront jamais de bonnes \u00e9ditions en cette sorte d'escrits, s'ils n'ont un bon correcteur chez eux. Je recognoys vostre tr\u00e8s-grande affection envers moy au jugements que vous faites de mes Annotations par dessus les m\u00e9rites. Cependant je ne laisse point d'esp\u00e9rer que les lecteurs qui ne seront passionnez ny pour ny contre moy trouvent quelque utilit\u00e9 en cet oevre, en quoy comme aussi au reste de mes oevres je n'ay eu autre desseing que de servir \u00e0 la chrestient\u00e9. Je ne doute point qu'il n'y ait de gens qui prenants de la main gauche ce que je donne de la droicte escrivent contre moy avec aigreur. Quand je verray ce qu'ils auront dit, je prendray conseil de moymesme et de mes amis, s'il faut respondre ou non.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.508\">Les Annotations sur Cassander sont assez bien receu icy parmy les mod\u00e9rez et s\u00e7avans de part et d'autre. Ceux qui consid\u00e9reront comme il fault la haine que la division apporte, les guerres proc\u00e9d\u00e9[es] de la haine et la corruption des meurs des guerres, croiront que ceux-l\u00e0 ne m\u00e9ritent point de bl\u00e2me qui cerchent des moyens tol\u00e9rables pour la r\u00e9union.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.412\">Je demeureray tousjours\n<br/>vostre serviteur de bon coeur.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Le 30 de Novembre 1641.</p>\n</div>\n</div>\n"
+}

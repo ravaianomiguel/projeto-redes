@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1c"
+            },
+            {
+                "score": "86%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1a"
+            },
+            {
+                "score": "75%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "75%",
+                "title": "1641-02-18 (Descartes, Ren\u00e9 - Hobbes, Thomas)",
+                "id": "desc004/4290"
+            },
+            {
+                "score": "75%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            },
+            {
+                "score": "74%",
+                "title": "1637-12-20 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2128"
+            },
+            {
+                "score": "74%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "73%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "73%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2119"
+            },
+            {
+                "score": "73%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "attolleret",
+            "vecte",
+            "resistit",
+            "nempe"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f1c",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-401-f1c",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f1c",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.244\">De vecte scripsi quod sentio, nempe celeritatem non esse\ncausam augmentationis virium, etsi semper illam concomitetur. In trochle\u00e2 autem ineptum mihi videtur vectem\nquaerere; quod, si bene memini, <span class=\"rpername\" title=\"Monte, Guidobaldo del (1545-1607)\">Guidonis Ubaldi</span> figmentum\nest.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.194\">Credere non possum me id scripsisse de vecte quod objicis,\nneque id unquam sensi; sed tant\u00f9m, si pondus in <span class=\"math\">F</span>, verbi\ngrati\u00e2, quod esset centum librarum (et linea <span class=\"math\">BG</span> sit centupla\nipsius <span class=\"math\">BF</span>), attolleret unam libram in <span class=\"math\">G</span>, si celeritas non\nimpediret, non tamen attolleret propter ipsam: quia nempe,\nquo celerius aliquod corpus movetur, tanto magis a\u00ebr illi\nresistit, ideoque magis resistit ponderi in <span class=\"math\">G</span>, qu\u00e0m in <span class=\"math\">F</span>.</p>\n</div>\n"
+}

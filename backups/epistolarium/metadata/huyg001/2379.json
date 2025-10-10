@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-05-28 (Huygens, Constantijn - Rivet, Andr\u00e9)",
+                "id": "huyg001/2379"
+            },
+            {
+                "score": "85%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "83%",
+                "title": "1663-04-06 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1106"
+            },
+            {
+                "score": "82%",
+                "title": "1665-04-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1386"
+            },
+            {
+                "score": "82%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "82%",
+                "title": "1663-06-01 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1119"
+            },
+            {
+                "score": "82%",
+                "title": "1642-01-25 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5329"
+            },
+            {
+                "score": "82%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "82%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "82%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "mersenne",
+            "s\u00e7avoir",
+            "mains",
+            "chose",
+            "dire"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Rivet, Andr\u00e9 (1572-1651)",
+        "senderLoc": "Maldegem (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2379",
+        "extra": {},
+        "date": "1640-05-28",
+        "language": "French"
+    },
+    "pid": "huyg001/2379",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.456\">Vous jugez fort bien du P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, et je me suis estonn\u00e9, comme vous avez tant dur\u00e9 dans la liberalit\u00e9 de luy donner du passetemps. Mais les repliques des adversaires qu'il vous a suscitez vous y auront anim\u00e9, car, \u00e0 vray dire, j'ay tousjours trouv\u00e9 qu'ils n'estoyent pas gens de commune estoffe. -\nJ'ay leu icy par boutades ce que <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> a comment\u00e9 sur les passages <span class=\"i\">de</span>\n<span class=\"i\">Antichristo</span>, et me tarde bien d'en s\u00e7avoir vostre jugement, si avez prins la peine de le lire. Il me semble vous avoir ouy dire, que M. <span class=\"rpername\" title=\"Moulin, Cyrus du (1608-1671)\">du Moulin</span> auroit occasion d'en toucher quelque chose, en achevant quelque piece qu'il a soubs la presse. Mais cela sera, peut estre, encor bien du temps \u00e0 venir. Cependant je n'entens pas vous presser; vous pourriez vous plaindre d'estre retomb\u00e9 entre les mains d'un second <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>. A beaucoup de loisir, et quand il vous prendra envie de vous delasser de voz travaulx, vous me marquerez bien en peu de lignes le compte que je doibs faire de ce livret. Quoy qu'il en soit, il me semble qu'un homme ayant le zele qu'il fault pour la cause de la religion, se passeroit bien de publier aujourdhuy quelques sentiments paradoxes qu'il pourroit avoir contre ce que son parti a soustenu jusques \u00e0 present, en choses, peut estre, non essentielles au salut. Mais j'en ose desj\u00e0 trop determiner envers vous. Je vous baise les mains et demeure \u00e0 tousjours ....</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.236\">Au camp \u00e0 Maldeghem, ce 28<span class=\"sup\">e</span> de May 1640.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.353\">Ce n'est pas peu de chose qu'on vous a impos\u00e9 de faire la paix entre la Bourgogne et la Flandre. Cela est digne toutefois de vostre soin; la chose passoit en scandale. Il y aura de la fa\u00e7on \u00e0 faire taire M. <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">de Saumaise</span>, qui croid en avoir tout \u00e0 dire, et M. <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsius</span>, qui n'a encor rien dit. Nous attendrons s\u00e7avoir, quel sera le succ\u00e8s de vostre entremise.</p>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-12-25 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1291"
+            },
+            {
+                "score": "65%",
+                "title": "1642 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/5358"
+            },
+            {
+                "score": "63%",
+                "title": "1659-03-05 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0593"
+            },
+            {
+                "score": "62%",
+                "title": "1683-04-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2299"
+            },
+            {
+                "score": "62%",
+                "title": "1638-01-25 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2134"
+            },
+            {
+                "score": "61%",
+                "title": "1668-04-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1635"
+            },
+            {
+                "score": "61%",
+                "title": "1663-04-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1108"
+            },
+            {
+                "score": "61%",
+                "title": "1629-10-08 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1018"
+            },
+            {
+                "score": "60%",
+                "title": "1683-03-28 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2294"
+            },
+            {
+                "score": "60%",
+                "title": "1664-11 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1273"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-12-25",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1291",
+        "language": "French"
+    },
+    "pid": "huyg003/1291",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"2.113\">\u00e0 Monsieur <span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">Auzout</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">25 d\u00e9cembre 1664.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.420\">l'explication du Cercle de fer pour travailler les verres.</p>\n</div>\n"
+}

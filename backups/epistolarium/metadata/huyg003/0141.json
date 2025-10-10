@@ -1,0 +1,90 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-12-18 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0141"
+            },
+            {
+                "score": "82%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "81%",
+                "title": "1652-12 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0142"
+            },
+            {
+                "score": "81%",
+                "title": "1691-11-16 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2711"
+            },
+            {
+                "score": "81%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            },
+            {
+                "score": "81%",
+                "title": "1658-10-11 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0533"
+            },
+            {
+                "score": "81%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2119"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-22 (Descartes, Ren\u00e9 - Hayneuve, Julien)",
+                "id": "desc004/4249"
+            },
+            {
+                "score": "81%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "81%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aequale",
+            "thesim",
+            "deductione",
+            "assertio",
+            "infertur",
+            "quaesiti",
+            "quamuis",
+            "sensum",
+            "deduci",
+            "thesibus",
+            "absoluta",
+            "siue",
+            "scientia",
+            "impossibile",
+            "dicas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Tacquet, Andr\u00e9 (1612-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leuven (be)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0141",
+        "extra": {},
+        "date": "1652-12-18",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0141",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime Domine!</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.228\">Gauisus sum tuis litteris, quae vel eo nomine mihi sunt gratissimae, quod scribls liber\u00e8, quae sentias. Rect\u00e8 notasti affectionem illam non esse propriam hyperbolae neque opus habere vt ex cylindris nostris demonstretur. Jnuentum quodammodo extemporale, cum ex propositione quadam nostra, viderem facile deduci, vlteriori examine non adhibito adscripseram, occasione eorum quae in praefatione de hyperbole disserueras. Quae super thesi nostr\u00e2 ratiocinaris, eadem mihi iam pridem inciderant. Arguis itaque tu quidem erudit\u00e8, sed tamen thesim non oppugnas; quando alium plane sensum illa habet, ab eo, quem tibi proposuisti. Haec igitur assertio est: Posse ex falso verum per legitimas directasque illationes deduci. Ad hoc vero impertinens est, siue e\u00e2 deductione absoluta obtineatur scientia quaesiti, siue non. Hunc sensum etiam colliges ex ratione philosophica a me nuper allata. Porro quod hoc ipsum multis viris doctis admirabile, nonnullis etiam impossibile videretur, placuit ea de re thesim ponere, non vt Geometras docerem, quibus id scirem esse notissimum, sed vt Matheseos imperitis obsequerer. Jn ijsdem thesibus, alia sunt plurima, quae potius sunt proposita ad exercitium adolescentis, quam peritioribus edocendis. Caeterum, quamuis in thesibus id non agam, videtur etiam absoluta gigni scientia quaesiti, citra deductionem vllam ad impossibile, quando ex contradictorio assertionis, infertur assertio, modo ratiocinatio formetur hunc in modum. velim probare A esse aequale B. Jta arguam: A vel est aequale B, vel non aequale, Si dicas A esse aequale B, habetur propositum: Si A dicas non esse aequale B, infertur A aequale esse B. Ergo A est aequale B. Haec illatio videtur veram parere scientiam, nulla ulterius fact\u00e2 deductione ad absurdum; quia lumine naturae notum est quod ex vtroque contradictionis membro consequitur verum esse. Haec scripta sint ad pleniorem disquisitionem, non ad sensum theseos explanandum, quem dedi\nsupra.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.402\">In dioptrica nihil magnopere nunc quidem habeo noui. Tuum inuentum praeclarum est, si (quod reor) habeas demonstratum.\nDoctissimo <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schootenio</span> hic non assentior. Quamuis enim et illius iudicio multum tribuam, et <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesium</span> ipsum faciam plurimi: Tamen non existimo, in materijs quas tractauit, ita perspexisse eum omnia, vt nihil alijs inueniendum aut emendandum reliquerit. Deus egregios tuos in nobili argumento conatus secundet, vt quae feliciter et acut\u00e8 repereris, quam primum luce donata videamus. Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.301\">Tuus in Christo seruus <span class=\"rpername\" title=\"Tacquet, Andr\u00e9 (1612-1660)\">Andreas Tacquet</span>, Societatis Jesv.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Louanij 18 Dec. 1652.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p6\" r=\"1.387\">Erudito ac Generoso Domino Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio C.F.</span> Hagae.</p>\n</div>\n"
+}

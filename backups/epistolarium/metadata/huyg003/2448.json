@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "epistolam",
+            "literas"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1686-12-17 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2448"
+            },
+            {
+                "score": "83%",
+                "title": "1683-03-02 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2290"
+            },
+            {
+                "score": "80%",
+                "title": "1683-10-09 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2325"
+            },
+            {
+                "score": "79%",
+                "title": "1683-09-28 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2323"
+            },
+            {
+                "score": "79%",
+                "title": "1634-06-26 (Groot, Hugo de - Cordes, Jean de)",
+                "id": "groo001/1931"
+            },
+            {
+                "score": "79%",
+                "title": "1635-07-17 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/2186"
+            },
+            {
+                "score": "79%",
+                "title": "1687-05-18 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2459"
+            },
+            {
+                "score": "79%",
+                "title": "1605-08-27 (Groot, Hugo de - Rutgersius, Janus)",
+                "id": "groo001/0067"
+            },
+            {
+                "score": "79%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "79%",
+                "title": "1606-11-11 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0087"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1686-12-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gent, Pieter van (1640-)",
+        "pid": "huyg003/2448",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2448",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">Nobilissime Vir</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.172\">Constitutum mihi est literas mittere ad D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span>, ut ejus postulato faciam satis: quoniam vero ex tuis intellexi, quas 28 Octob. ad me dedisti, Vir. Nob. velle Meditationes Tschirnhausij perlegere et expendere, et tunc ad eum Epistolam exarare in qu\u00e2 dubio procul habebitur de illo Tract. sententia tua, meum esse judicavi N.V. per epistolam convenire ex expiscari, num Auctorem nostrum perlegerit, et expenderit; quod si factum literas suas meis jungere poterit, ut proxime die veneris Lipsias amandentur. Si quid habes, quod ipsum scire desideras, quaeso mihi indica. Vale hisce.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.147\">Tuus omni studio <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">Petrus \u00e0 Gent</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Raptim Amst. 17 Decemb. 1686.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.267\">Achter de Groote Hal in de witte poort.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.241\">Wel Edele Geboren Heer Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Hugens</span>, Heer van Zelem In 's Gravenhage.\n<br/>pt.</p>\n</div>\n"
+}

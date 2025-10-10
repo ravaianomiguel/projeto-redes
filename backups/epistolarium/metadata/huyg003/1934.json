@@ -1,0 +1,98 @@
+{
+    "keywords": {
+        "words": [
+            "planete",
+            "orbite",
+            "lieu",
+            "filet",
+            "ecliptique",
+            "tables",
+            "latitude",
+            "orbites",
+            "tendu",
+            "regle",
+            "planetes",
+            "chemin",
+            "entour",
+            "ephemerides",
+            "longit",
+            "terre",
+            "degr\u00e8",
+            "longitude",
+            "distances",
+            "coupera"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1934"
+            },
+            {
+                "score": "95%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1936"
+            },
+            {
+                "score": "74%",
+                "title": "1691-11-02 (Huygens, Christiaan - Gousset, Jacques)",
+                "id": "huyg003/2708"
+            },
+            {
+                "score": "74%",
+                "title": "1665-01-29 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1317"
+            },
+            {
+                "score": "73%",
+                "title": "1682-08-27 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/2273"
+            },
+            {
+                "score": "72%",
+                "title": "1691-01-13 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2657"
+            },
+            {
+                "score": "71%",
+                "title": "1658-03-28 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0477"
+            },
+            {
+                "score": "69%",
+                "title": "1665-01-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1311"
+            },
+            {
+                "score": "68%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "67%",
+                "title": "1687-05-01 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2455"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1936",
+            "huyg003/1935"
+        ],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Angers (fr)]",
+        "recipient": "Royer, Fran\u00e7ois de (-1686)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1934",
+        "language": "French"
+    },
+    "pid": "huyg003/1934",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.546\">Pour M. <span class=\"rpername\" title=\"Royer, Fran\u00e7ois de (-1686)\">Royer</span> qui avait copi\u00e9 mes Tables pour les imprimer.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.415\">Ces tables Representent Orbites, proportion et distances de la terre et des autres planetes a l'entour du soleil selon <span class=\"rpername\" title=\"Copernicus, Nicolaus (1473-1543)\">Copernic</span> avec leurs excentricitez et aphelies. Et servent l'Ephemeride perpetuelle au moins pour 200 ans, pour savoir le lieu ou elles paroissent dans le ciel, en longit. et latit. et leur position et distances tant entre elles qu'a l'esgard du soleil, comme il se verra par l'explication.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.336\">Dans la premiere table le \u2609 est au milieu de toutes: apres le plus proche est celuy de Mercure et en suite de Venus la Terre Mars & Jupiter Saturne et un cercle a l'entour qui represente l'Ecliptique.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.573\">La lune n'est point icy non plus que les 4 satellites a l'entour de Jup. ni les 2 ou 3 a l'entour de \u2644 outre son anneau qui l'environnent parce que les planetes subalternes ou compagnes des planetes ou lunes, sont si pres de celles qu'ils accompagnent a proportion des distances de ces planetes principales du soleil que leur petites orbites estant representees proportionellement ne seroient point ou a peine visibles, car par ex. le plus distant des compagnons de \u2643 n'auroit pas son cercle icy de la grosseur d'une teste d'epingle.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.430\">la 2 table represente les orbites des 4 planetes Mercure \u2640, la terre, \u2642 en plus grande forme afin que les divisions soient plus grandes.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.574\">Pour se servir de ces tables pour cela il faut seulement que les lieux soient connus une fois de chasque planete dans son orbite, que l'on trouve ou par les Tables astronomiques comme il sera dit, ou par les Ephemerides qui marquent le lieu apparent du quel par le moyen de ces tables on trouve facilement le lieu dans le chemin. Et ce lieu estant trouv\u00e9 une fois pour l'avoir quelque autre temps donn\u00e8 on n'a qu'a conter par mois ou par jours selon la division des orbites et cela suivant l'ordre des signes, si c'est pour l'avenir ou au contraire, si c'est pour le temps pass\u00e8.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.329\">Pour trouver a un temps donn\u00e9 par le moyen des Ephemerides le lieu d'une planete dans son chemin orbite ou Eccentrique, (car tous ces noms signifient la mesme chose) il faut tendre le fil qui est attach\u00e8 au centre, sur le degr\u00e8 de longit. [dans] l'Ecliptique qui leur est attribu\u00e8 a ce temps. Et du lieu de la terre a ce mesme temps qui est marqu\u00e8 par le jour du mois dans son chemin, il faut poser une regle parallele au dit filet et a l'endroit qu'elle coupera le chemin de la planete, vers le mesme cost\u00e8 qu'est tendu le fil, ce sera la le lieu de la planete dans son chemin, ou l'on mettra une marque par exemple &c. Il est a noter que d'autant plus que le lieu de la planete pris dans les Ephemerides sera plus proche de sa conjonction ou opposition avec le soleil d'autant plus precisement se trouvera par cette maniere le lieu veritable dans l'orbite. Et si l'on prend le temps de la conjonction ou opposition mesme le filet tendu sur le degr\u00e8 de longitude en coupant luy mesme le chemin de la planete y montrera le lieu que l'on cherche.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.316\">L'autre maniere de trouver ce lieu dans l'orbite qui est par les Tables Astronomiques est telle. L'on calcule seulement le mouvement moyen de la planete, c'est a dire le degr\u00e9 de sa distance depuis le commencement d'Aries selon ce moyen mouvement, qui n'est qu'une addition a faire. Et ayant tendu le filet sur ce degr\u00e9 de l'Ecliptique il faut poser la regle parall. au filet et qu'elle passe par le centre du moyen mouvement de la planete et la ou elle coupera le chemin de la planete ce sera son lieu au temps donn\u00e8.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.306\">Le lieu de la planete dans son orbite estant connu, l'on en trouve le lieu apparent selon sa longitude et latitude de cette maniere. L'on pose une regle en sorte qu'elle passe par le lieu de la planete qu'elle a dans l'orbite; et en mesme temps par le lieu de la terre dans le sien, qui est marqu\u00e8 par le jour du mois, puis l'on tend le fil parallele a cette regle, qui montre dans l'Ecliptique le degr\u00e8 de longitude que l'on cherche. Et pour avoir en suite la latitude, l'on prend la distance entre le lieu de la terre et celuy de la planete dans son orbite, et on la pose depuis le centre ou est attach\u00e8 le filet vers quelque degr\u00e9 de l'Ecliptique que l'on veut et au point ou arrive l'autre bout du compas, l'on dresse une ligne perpendiculaire sur la regle egale a l'intervalle qui est entre le lieu de la planete dans son orbite et son cercle de declinaison a cet endroit. Et enfin ayant tendu le filet par le bout de cette perpendiculaire vers l'Ecliptique les degrez qui seront compris entre la regle et ce filet marqueront la latitude de la planete qu'il falloit trouver. laquelle latitude est Septentr. si le cercle qui la marque a l'endroit ou se trouve la planete passe en dedans de son orbite. Mais s'il passe en dehors, la latitude sera meridionale.</p>\n</div>\n"
+}

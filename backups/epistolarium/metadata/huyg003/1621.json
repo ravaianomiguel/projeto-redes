@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "mouuement",
+            "vistesse",
+            "pesantes",
+            "resistance",
+            "tombent",
+            "vent",
+            "galil\u00e9e",
+            "demonstrations",
+            "costez",
+            "boule",
+            "propositions",
+            "puissance",
+            "facilement",
+            "pendules",
+            "proposition",
+            "lire",
+            "suitte",
+            "air"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-02-01 (Mariotte, Edme - Huygens, Christiaan)",
+                "id": "huyg003/1621"
+            },
+            {
+                "score": "84%",
+                "title": "1662-02-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0976"
+            },
+            {
+                "score": "83%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "82%",
+                "title": "1690-07-19 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2600"
+            },
+            {
+                "score": "82%",
+                "title": "1639-04-30 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3199"
+            },
+            {
+                "score": "81%",
+                "title": "1640-09-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4261"
+            },
+            {
+                "score": "81%",
+                "title": "1662-03-14 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0994"
+            },
+            {
+                "score": "81%",
+                "title": "1668-01 (Mariotte, Edme - Huygens, Christiaan)",
+                "id": "huyg003/1622"
+            },
+            {
+                "score": "81%",
+                "title": "1629-10-08 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1017"
+            },
+            {
+                "score": "81%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1715"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-02-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1622"
+        ],
+        "senderLoc": "Dijon (fr)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Mariotte, Edme (1620-1684)",
+        "pid": "huyg003/1621",
+        "language": "French"
+    },
+    "pid": "huyg003/1621",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">de dijon le 1<span class=\"sup\">er</span> feburier 1668.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.595\">J'ay creu que vous aggr\u00e9eriez que je vous fisse part de quelques demonstrations que j'ay trouu\u00e9e sur le mouuement des pendules et des choses pesantes qui tombent vers le centre, j'auois fait autres fois quelques petits escrits pour rendre raison pourquoy les cordes de luy jmpriment leur mouuement dans celles qui leur sont en vnisson et en octaue lesquels je leus dans l'assembl\u00e9e, mais vous m'aduertistes que <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> auoit dit la mesme chose, ce qui m'a donn\u00e9 la curiosit\u00e9 de le lire depuis quelque temps et j'ay trouu\u00e9 en effect que ses pens\u00e9es estoient tellement conformes aux miennes sur ce suject, que vous pouuiez croire auec beaucoup de raison que j'auois emprunt\u00e9 de luy ce que j'en auois escrit, mais pour ce qui est du mouuement des pendules et des choses pesantes, quoy que mes propositions soient les mesmes que les siennes, il y a pourtant vne difference toute entiere entre les facons de demonstrer et l'ordre et suitte des propositions comme vous le pourrez juger facilement, s'il vous plaist de lire l'escrit cy joint car vous verrez que dans ma premiere proposition je donne (ou crois donner) la vraye cause de l'acceleration du mouuement, au lieu que <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> se contente de la supposer et en faire vne definition, que dans ma 5<span class=\"sup\">e</span> je prouue ce qu'il prend pour principe et qu'il demande luy estre accord\u00e9 au commencement de son traitt\u00e9, et que dans ma 8<span class=\"sup\">e</span> je donne la proportion du temps par le cost\u00e9 du\nquarre, auec le\ntemps par les 2 costez de l'octogone, et par celuy des 3 costez du dodecagone, ce qu'il n'a pas fait.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.427\">Je fais vne abstraction aussy bien que luy de la resistance de l'air, car en la supposant je me suis encor rencontr\u00e9 dans ses mesmes sentiments auparavant que de l'auoir leu, et je crois que les poids qui tombent, augmentent leur vistesse jusques a vn certain point, pass\u00e9 lequel elles vont d'vn mouuement esgal, et voicy comme je determine ou commence ceste esgalit\u00e9, je suppose qu'vn vent soufflant de bas en haut puisse soustenir vne boule de lieige en l'air, alors si le vent cesse ceste boule tombant augmentera sa vistesse jusques a ce qu'elle soit esgale a celle du vent qui la soustenoit et en suitte elle continuera sa descente auec vne vistesse vniforme puisque la resistance de l'air luy ostera precisement sa puissance naturelle de descendre et ne luy restera que la puissance acquise, je n'ay pas fait mes demonstrations bien exactes, ny dans toute leur estendue, parce que je scay que vous les suppl\u00e9erez facilement et que j'aurois est\u00e9 trop long, c'est par cette mesme consideration que je ne monstre pas la facon dont j'ay calcul\u00e9 les nombres enoncez en ma 8e proposition et que la conclusion est sans demonstration, et parce que je crains que ceste lettre ne soit aussy trop longue et qu'elle ne vous soit ennuyeuse, je la finis en vous asseurant de mes treshumbles respects et que je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Mariotte, Edme (1620-1684)\">Mariotte</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.363\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens</span>. Rue <span class=\"upername\">Viuien</span>\n<br/>A paris.</p>\n</div>\n"
+}

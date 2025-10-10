@@ -1,0 +1,97 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-11 (Schooten, Frans van - Mylon, Claude)",
+                "id": "huyg003/0350"
+            },
+            {
+                "score": "81%",
+                "title": "1642-03-25 (Descartes, Ren\u00e9 - Dotzen, Roderich)",
+                "id": "desc004/5339"
+            },
+            {
+                "score": "80%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "80%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "80%",
+                "title": "1639-02-20 (Descartes, Ren\u00e9 - Beaune, Florimond de)",
+                "id": "desc004/3193"
+            },
+            {
+                "score": "80%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            },
+            {
+                "score": "80%",
+                "title": "1657-04-12 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0382"
+            },
+            {
+                "score": "80%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "80%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "80%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "79%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aequations",
+            "cubiques",
+            "trouv\u00e8e",
+            "cas",
+            "pailleur",
+            "terme",
+            "reigle",
+            "construire",
+            "oster",
+            "generale",
+            "fa\u00e7on",
+            "quarr\u00e8",
+            "cartes",
+            "trouve",
+            "aye",
+            "cercle",
+            "moyen"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0349",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Leiden (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0350",
+        "extra": {},
+        "date": "1656-11",
+        "language": "French"
+    },
+    "pid": "huyg003/0350",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.503\">Touchant la Methode de Monsieur <span class=\"rpername\" title=\"Pailleur, F. le (-1654)\">le Pailleur</span>, pour resoudre les aequations cubiques sans oster le 2<span class=\"sup\">nd</span> terme, je trouve qu'il y a plusieurs cas qui y manquent; car de 13 ou 14 cas qu'il y a en tout, on ne trouve que les suivans, qui selon la fa\u00e7on de Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>, s'expriment ainsy:</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill164.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill164.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.511\">Dans lesquels cas il est \u00e0 remarquer, que la fa\u00e7on dont le feu Monsieur <span class=\"rpername\" title=\"Pailleur, F. le (-1654)\">Le Pailleur</span> a construit le 3, 6, et 8<span class=\"sup\">me</span> cas n'est gueres differente de celle, que Monsieur <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span> a donn\u00e8 et ce qui concerne le 2 et 5<span class=\"sup\">me</span> cas, les mesmes ne sont que fort particuliers, d'autant que rarement il arrivera que <span class=\"i\">pp</span>, la quantit\u00e8 connue du 3<span class=\"sup\">me</span> terme, sera esgale au quarr\u00e8 de <span class=\"i\">p</span>, la moiti\u00e8 de celle du 2<span class=\"sup\">nd</span>; et que je trouve aussy difficile, l'equation n'estant pas telle, comment on l'y pourra reduire. Outre que dans iceux il n'est pas fait aucune mention des racines fausses; de sorte qu'ayant travaill\u00e8 \u00e0 les parfaire j'ay trouv\u00e8 tant de difficult\u00e8, que par le peu de temps que j'avois j'aye est\u00e8 contraint de le laisser, apres avoir expliqu\u00e8 une reigle generale \u00e0 construire les Aequations Cubiques et Quarr\u00e8-quarr\u00e8es par le moyen d'un Cercle et une Hyperbole, trouv\u00e8e par Monsieur <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">J. Hudde</span>, y adjoustant une reigle generale pour construire les Aequations Cubiques, sans oster le 2<span class=\"sup\">nd</span> terme, par le moyen d'un\ncercle et Parabole, de la fa\u00e7on dont je l'ay trouv\u00e8e. De sorte, Monsieur, que je regrette de n'y pas avoir pu venir \u00e0 bout, pour satisfaire \u00e0 vostre desir, encore que j'aye fait mon mieux, &c.</p>\n</div>\n"
+}

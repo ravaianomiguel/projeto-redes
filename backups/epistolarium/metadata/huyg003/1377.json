@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "ceinture",
+            "degre",
+            "declinaison",
+            "ditte",
+            "latitude",
+            "longitude",
+            "droite"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-24 (Fabri, Honor\u00e9 - Aix de la Chaise, Fran\u00e7ois d')",
+                "id": "huyg003/1377"
+            },
+            {
+                "score": "72%",
+                "title": "1665-03-03 (Fabri, Honor\u00e9 - Aix de la Chaise, Fran\u00e7ois d')",
+                "id": "huyg003/1378"
+            },
+            {
+                "score": "67%",
+                "title": "1667-08 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1599"
+            },
+            {
+                "score": "63%",
+                "title": "1665-03-20 (Fabri, Honor\u00e9 - Aix de la Chaise, Fran\u00e7ois d')",
+                "id": "huyg003/1380"
+            },
+            {
+                "score": "60%",
+                "title": "1665-01-29 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1317"
+            },
+            {
+                "score": "60%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1934"
+            },
+            {
+                "score": "59%",
+                "title": "1660-01-02 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0706"
+            },
+            {
+                "score": "58%",
+                "title": "1667-08 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/1600"
+            },
+            {
+                "score": "58%",
+                "title": "1665-01-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1311"
+            },
+            {
+                "score": "58%",
+                "title": "1665-03 (Gottignies, Gilles-Fran\u00e7ois de - Bertet, Jean)",
+                "id": "huyg003/1382"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-24",
+        "extraFields": [],
+        "appendixOf": "huyg003/1376",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Aix de la Chaise, Fran\u00e7ois d' (1624-1709)",
+        "sender": "Fabri, Honor\u00e9 (1607-1688)",
+        "pid": "huyg003/1377",
+        "language": "French"
+    },
+    "pid": "huyg003/1377",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Du 24<span class=\"sup\">me</span> Feurier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.390\">Despuis 5 iours ie n'obserue plus le Comete puisque ie ne le vois plus. ie l'ay laiss\u00e9 au 25<span class=\"sup\">me</span> degr\u00e9 d'\u2648 &c. Mais nous en decouurons vn autre quj est a l'extremit\u00e9 de la Ceinture d'Andromede. Longitude 25 degres \u2648. Declinaison 41. degre. Latitude 34. Ascension droite 6 degrez et ce quj est toutafait extraordinaire, la derniere boreale des trois quj sont dans la ditte ceinture s'est esloign\u00e9e de celle du milieu d'vn degre 40\u2032. enuiron, ie l'ay confront\u00e9 auec toutes les tables de <span class=\"rpername\" title=\"Brahe, Tycho (1546-1601)\">Tycho</span>, <span class=\"upername\">Grimberger</span>, <span class=\"upername\">Bager</span> &c. Je vous prie de le voir et de l'examiner...Cette estoile a diminu\u00e9 sa longitude, mais augment\u00e9 sa latitude et declinaison. Les deux plus Australes de la ditte ceinture sont en ligne droite, et <span class=\"i\">cum interuallis aequalibus.</span></p>\n</div>\n"
+}

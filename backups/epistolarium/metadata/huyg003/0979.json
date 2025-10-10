@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "mensis",
+            "dies"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0979"
+            },
+            {
+                "score": "60%",
+                "title": "1617-01-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0502"
+            },
+            {
+                "score": "60%",
+                "title": "1658-10-26 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0540"
+            },
+            {
+                "score": "60%",
+                "title": "1635-03-22 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2020"
+            },
+            {
+                "score": "60%",
+                "title": "1640-07-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/4730"
+            },
+            {
+                "score": "60%",
+                "title": "1621-05-28 (Groot, Johan Hugo de - Groot, Hugo de)",
+                "id": "groo001/0646"
+            },
+            {
+                "score": "60%",
+                "title": "1640-10-08 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/4869"
+            },
+            {
+                "score": "60%",
+                "title": "1641-05-04 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/5171"
+            },
+            {
+                "score": "59%",
+                "title": "1618-01-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0560"
+            },
+            {
+                "score": "59%",
+                "title": "1639-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3916"
+            },
+            {
+                "score": "59%",
+                "title": "1643-06-28 (Oxenstierna, Johan Axelsson - Groot, Hugo de)",
+                "id": "groo001/6291"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662",
+        "extraFields": [],
+        "appendixOf": "huyg003/0977",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0979",
+        "language": "French"
+    },
+    "pid": "huyg003/0979",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.273\">Table de l'equation du Temps.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.060\"><table>\n<tr>\n<th>Dies mensis.</th>\n<th colspan=\"2\">Januarii.</th>\n<th colspan=\"2\">Februarii.</th>\n<th colspan=\"2\">Martii.</th>\n<th colspan=\"2\">Aprilis.</th>\n<th colspan=\"2\">Maji.</th>\n<th colspan=\"2\">Junii.</th></tr>\n<tr>\n<th/>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th></tr>\n<tr>\n<td>1</td>\n<td>10\u2032</td>\n<td>40\u2033</td>\n<td>0\u2032</td>\n<td>32\u2033</td>\n<td>2\u2032</td>\n<td>15\u2033</td>\n<td>11\u2032</td>\n<td>18\u2033</td>\n<td>18\u2032</td>\n<td>32\u2033</td>\n<td>18\u2032</td>\n<td>10\u2033</td></tr>\n<tr>\n<td>2</td>\n<td>10</td>\n<td>10</td>\n<td>0</td>\n<td>24</td>\n<td>2</td>\n<td>28</td>\n<td>11</td>\n<td>37</td>\n<td>18</td>\n<td>39</td>\n<td>18</td>\n<td>1</td></tr>\n<tr>\n<td>3</td>\n<td>9</td>\n<td>41</td>\n<td>0</td>\n<td>18</td>\n<td>2</td>\n<td>42</td>\n<td>11</td>\n<td>56</td>\n<td>18</td>\n<td>46</td>\n<td>17</td>\n<td>51</td></tr>\n<tr>\n<td>4</td>\n<td>9</td>\n<td>13</td>\n<td>0</td>\n<td>13</td>\n<td>2</td>\n<td>56</td>\n<td>12</td>\n<td>15</td>\n<td>18</td>\n<td>53</td>\n<td>17</td>\n<td>41</td></tr>\n<tr>\n<td>5</td>\n<td>8</td>\n<td>45</td>\n<td>0</td>\n<td>9</td>\n<td>3</td>\n<td>11</td>\n<td>12</td>\n<td>34</td>\n<td>18</td>\n<td>59</td>\n<td>17</td>\n<td>30</td></tr>\n<tr>\n<td>6</td>\n<td>8</td>\n<td>17</td>\n<td>0</td>\n<td>6</td>\n<td>3</td>\n<td>26</td>\n<td>12</td>\n<td>53</td>\n<td>19</td>\n<td>4</td>\n<td>17</td>\n<td>19</td></tr>\n<tr>\n<td>7</td>\n<td>7</td>\n<td>50</td>\n<td>0</td>\n<td>3</td>\n<td>3</td>\n<td>41</td>\n<td>13</td>\n<td>12</td>\n<td>19</td>\n<td>9</td>\n<td>17</td>\n<td>8</td></tr>\n<tr>\n<td>8</td>\n<td>7</td>\n<td>23</td>\n<td>0</td>\n<td>1</td>\n<td>3</td>\n<td>56</td>\n<td>13</td>\n<td>31</td>\n<td>19</td>\n<td>14</td>\n<td>16</td>\n<td>57</td></tr>\n<tr>\n<td>9</td>\n<td>6</td>\n<td>58</td>\n<td>0</td>\n<td>0</td>\n<td>4</td>\n<td>12</td>\n<td>13</td>\n<td>49</td>\n<td>19</td>\n<td>18</td>\n<td>16</td>\n<td>46</td></tr>\n<tr>\n<td>10</td>\n<td>6</td>\n<td>34</td>\n<td>0</td>\n<td>0</td>\n<td>4</td>\n<td>29</td>\n<td>14</td>\n<td>6</td>\n<td>19</td>\n<td>22</td>\n<td>16</td>\n<td>35</td></tr>\n<tr>\n<td>11</td>\n<td>6</td>\n<td>10</td>\n<td>0</td>\n<td>0</td>\n<td>4</td>\n<td>46</td>\n<td>14</td>\n<td>23</td>\n<td>19</td>\n<td>25</td>\n<td>16</td>\n<td>24</td></tr>\n<tr>\n<td>12</td>\n<td>5</td>\n<td>47</td>\n<td>0</td>\n<td>2</td>\n<td>5</td>\n<td>4</td>\n<td>14</td>\n<td>39</td>\n<td>19</td>\n<td>28</td>\n<td>16</td>\n<td>13</td></tr>\n<tr>\n<td>13</td>\n<td>5</td>\n<td>24</td>\n<td>0</td>\n<td>4</td>\n<td>5</td>\n<td>22</td>\n<td>14</td>\n<td>55</td>\n<td>19</td>\n<td>29</td>\n<td>16</td>\n<td>1</td></tr>\n<tr>\n<td>14</td>\n<td>5</td>\n<td>2</td>\n<td>0</td>\n<td>8</td>\n<td>5</td>\n<td>40</td>\n<td>15</td>\n<td>10</td>\n<td>19</td>\n<td>29</td>\n<td>15</td>\n<td>49</td></tr>\n<tr>\n<td>15</td>\n<td>4</td>\n<td>41</td>\n<td>0</td>\n<td>12</td>\n<td>5</td>\n<td>58</td>\n<td>15</td>\n<td>25</td>\n<td>19</td>\n<td>29</td>\n<td>15</td>\n<td>37</td></tr>\n<tr>\n<td>16</td>\n<td>4</td>\n<td>21</td>\n<td>0</td>\n<td>16</td>\n<td>6</td>\n<td>16</td>\n<td>15</td>\n<td>39</td>\n<td>19</td>\n<td>28</td>\n<td>15</td>\n<td>24</td></tr>\n<tr>\n<td>17</td>\n<td>4</td>\n<td>2</td>\n<td>0</td>\n<td>21</td>\n<td>6</td>\n<td>33</td>\n<td>15</td>\n<td>53</td>\n<td>19</td>\n<td>26</td>\n<td>15</td>\n<td>11</td></tr>\n<tr>\n<td>18</td>\n<td>3</td>\n<td>44</td>\n<td>0</td>\n<td>26</td>\n<td>6</td>\n<td>51</td>\n<td>16</td>\n<td>7</td>\n<td>19</td>\n<td>24</td>\n<td>14</td>\n<td>58</td></tr>\n<tr>\n<td>19</td>\n<td>3</td>\n<td>27</td>\n<td>0</td>\n<td>32</td>\n<td>7</td>\n<td>9</td>\n<td>16</td>\n<td>21</td>\n<td>19</td>\n<td>21</td>\n<td>14</td>\n<td>45</td></tr>\n<tr>\n<td>20</td>\n<td>3</td>\n<td>11</td>\n<td>0</td>\n<td>40</td>\n<td>7</td>\n<td>27</td>\n<td>16</td>\n<td>34</td>\n<td>19</td>\n<td>18</td>\n<td>14</td>\n<td>32</td></tr>\n<tr>\n<td>21</td>\n<td>2</td>\n<td>55</td>\n<td>0</td>\n<td>48</td>\n<td>7</td>\n<td>45</td>\n<td>16</td>\n<td>47</td>\n<td>19</td>\n<td>15</td>\n<td>14</td>\n<td>19</td></tr>\n<tr>\n<td>22</td>\n<td>2</td>\n<td>39</td>\n<td>0</td>\n<td>57</td>\n<td>8</td>\n<td>3</td>\n<td>16</td>\n<td>59</td>\n<td>19</td>\n<td>11</td>\n<td>14</td>\n<td>6</td></tr>\n<tr>\n<td>23</td>\n<td>2</td>\n<td>23</td>\n<td>1</td>\n<td>6</td>\n<td>8</td>\n<td>22</td>\n<td>17</td>\n<td>11</td>\n<td>19</td>\n<td>7</td>\n<td>13</td>\n<td>53</td></tr>\n<tr>\n<td>24</td>\n<td>2</td>\n<td>7</td>\n<td>1</td>\n<td>16</td>\n<td>8</td>\n<td>41</td>\n<td>17</td>\n<td>22</td>\n<td>19</td>\n<td>2</td>\n<td>13</td>\n<td>40</td></tr>\n<tr>\n<td>25</td>\n<td>1</td>\n<td>52</td>\n<td>1</td>\n<td>26</td>\n<td>9</td>\n<td>1</td>\n<td>17</td>\n<td>33</td>\n<td>18</td>\n<td>57</td>\n<td>13</td>\n<td>27</td></tr>\n<tr>\n<td>26</td>\n<td>1</td>\n<td>38</td>\n<td>1</td>\n<td>37</td>\n<td>9</td>\n<td>21</td>\n<td>17</td>\n<td>43</td>\n<td>18</td>\n<td>51</td>\n<td>13</td>\n<td>15</td></tr>\n<tr>\n<td>27</td>\n<td>1</td>\n<td>25</td>\n<td>1</td>\n<td>49</td>\n<td>9</td>\n<td>41</td>\n<td>17</td>\n<td>53</td>\n<td>18</td>\n<td>45</td>\n<td>13</td>\n<td>3</td></tr>\n<tr>\n<td>28</td>\n<td>1</td>\n<td>13</td>\n<td>2</td>\n<td>2</td>\n<td>10</td>\n<td>1</td>\n<td>18</td>\n<td>3</td>\n<td>18</td>\n<td>39</td>\n<td>12</td>\n<td>52</td></tr>\n<tr>\n<td>29</td>\n<td>1</td>\n<td>2</td>\n<td colspan=\"2\"/>\n<td>10</td>\n<td>21</td>\n<td>18</td>\n<td>13</td>\n<td>18</td>\n<td>33</td>\n<td>12</td>\n<td>41</td></tr>\n<tr>\n<td>30</td>\n<td>0</td>\n<td>51</td>\n<td colspan=\"2\"/>\n<td>10</td>\n<td>40</td>\n<td>18</td>\n<td>23</td>\n<td>18</td>\n<td>26</td>\n<td>12</td>\n<td>30</td></tr>\n<tr>\n<td>31</td>\n<td>0</td>\n<td>41</td>\n<td colspan=\"2\"/>\n<td>10</td>\n<td>59</td>\n<td colspan=\"2\"/>\n<td>18</td>\n<td>18</td>\n<td colspan=\"2\"/></tr>\n</table></p>\n<p lang=\"la\" n=\"p3\" r=\"1.091\"><table>\n<tr>\n<th>Dies mensis.</th>\n<th colspan=\"2\">Julij.</th>\n<th colspan=\"2\">Augusti.</th>\n<th colspan=\"2\">Septembris.</th>\n<th colspan=\"2\">Octobris.</th>\n<th colspan=\"2\">Novembris.</th>\n<th colspan=\"2\">Decembris.</th></tr>\n<tr>\n<th/>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th>\n<th>\u2032</th>\n<th>\u2033</th></tr>\n<tr>\n<td>1</td>\n<td>12\u2032</td>\n<td>19\u2033</td>\n<td>10\u2032</td>\n<td>4\u2033</td>\n<td>16\u2032</td>\n<td>23\u2033</td>\n<td>26\u2032</td>\n<td>30\u2033</td>\n<td>31\u2032</td>\n<td>55\u2033</td>\n<td>25\u2032</td>\n<td>34\u2033</td></tr>\n<tr>\n<td>2</td>\n<td>12</td>\n<td>8</td>\n<td>10</td>\n<td>8</td>\n<td>16</td>\n<td>42</td>\n<td>26</td>\n<td>49</td>\n<td>31</td>\n<td>55</td>\n<td>25</td>\n<td>10</td></tr>\n<tr>\n<td>3</td>\n<td>11</td>\n<td>58</td>\n<td>10</td>\n<td>13</td>\n<td>17</td>\n<td>1</td>\n<td>27</td>\n<td>8</td>\n<td>31</td>\n<td>54</td>\n<td>24</td>\n<td>45</td></tr>\n<tr>\n<td>4</td>\n<td>11</td>\n<td>48</td>\n<td>10</td>\n<td>18</td>\n<td>17</td>\n<td>21</td>\n<td>27</td>\n<td>26</td>\n<td>31</td>\n<td>52</td>\n<td>24</td>\n<td>20</td></tr>\n<tr>\n<td>5</td>\n<td>11</td>\n<td>38</td>\n<td>10</td>\n<td>23</td>\n<td>17</td>\n<td>41</td>\n<td>27</td>\n<td>43</td>\n<td>31</td>\n<td>50</td>\n<td>23</td>\n<td>55</td></tr>\n<tr>\n<td>6</td>\n<td>11</td>\n<td>28</td>\n<td>10</td>\n<td>28</td>\n<td>18</td>\n<td>1</td>\n<td>28</td>\n<td>0</td>\n<td>31</td>\n<td>47</td>\n<td>23</td>\n<td>30</td></tr>\n<tr>\n<td>7</td>\n<td>11</td>\n<td>18</td>\n<td>10</td>\n<td>34</td>\n<td>18</td>\n<td>21</td>\n<td>28</td>\n<td>16</td>\n<td>31</td>\n<td>43</td>\n<td>23</td>\n<td>4</td></tr>\n<tr>\n<td>8</td>\n<td>11</td>\n<td>9</td>\n<td>10</td>\n<td>41</td>\n<td>18</td>\n<td>41</td>\n<td>28</td>\n<td>32</td>\n<td>31</td>\n<td>37</td>\n<td>22</td>\n<td>38</td></tr>\n<tr>\n<td>9</td>\n<td>11</td>\n<td>0</td>\n<td>10</td>\n<td>49</td>\n<td>19</td>\n<td>1</td>\n<td>28</td>\n<td>47</td>\n<td>31</td>\n<td>30</td>\n<td>22</td>\n<td>11</td></tr>\n<tr>\n<td>10</td>\n<td>10</td>\n<td>52</td>\n<td>10</td>\n<td>58</td>\n<td>19</td>\n<td>21</td>\n<td>29</td>\n<td>2</td>\n<td>31</td>\n<td>22</td>\n<td>21</td>\n<td>43</td></tr>\n<tr>\n<td>11</td>\n<td>10</td>\n<td>45</td>\n<td>11</td>\n<td>7</td>\n<td>19</td>\n<td>41</td>\n<td>29</td>\n<td>16</td>\n<td>31</td>\n<td>13</td>\n<td>21</td>\n<td>14</td></tr>\n<tr>\n<td>12</td>\n<td>10</td>\n<td>38</td>\n<td>11</td>\n<td>16</td>\n<td>20</td>\n<td>1</td>\n<td>29</td>\n<td>30</td>\n<td>31</td>\n<td>3</td>\n<td>20</td>\n<td>44</td></tr>\n<tr>\n<td>13</td>\n<td>10</td>\n<td>31</td>\n<td>11</td>\n<td>25</td>\n<td>20</td>\n<td>22</td>\n<td>29</td>\n<td>43</td>\n<td>30</td>\n<td>53</td>\n<td>20</td>\n<td>14</td></tr>\n<tr>\n<td>14</td>\n<td>10</td>\n<td>25</td>\n<td>11</td>\n<td>36</td>\n<td>20</td>\n<td>43</td>\n<td>29</td>\n<td>56</td>\n<td>30</td>\n<td>43</td>\n<td>19</td>\n<td>44</td></tr>\n<tr>\n<td>15</td>\n<td>10</td>\n<td>19</td>\n<td>11</td>\n<td>48</td>\n<td>21</td>\n<td>4</td>\n<td>30</td>\n<td>9</td>\n<td>30</td>\n<td>32</td>\n<td>19</td>\n<td>14</td></tr>\n<tr>\n<td>16</td>\n<td>10</td>\n<td>13</td>\n<td>12</td>\n<td>1</td>\n<td>21</td>\n<td>25</td>\n<td>30</td>\n<td>22</td>\n<td>30</td>\n<td>20</td>\n<td>18</td>\n<td>44</td></tr>\n<tr>\n<td>17</td>\n<td>10</td>\n<td>7</td>\n<td>12</td>\n<td>14</td>\n<td>21</td>\n<td>47</td>\n<td>30</td>\n<td>34</td>\n<td>30</td>\n<td>8</td>\n<td>18</td>\n<td>14</td></tr>\n<tr>\n<td>18</td>\n<td>10</td>\n<td>2</td>\n<td>12</td>\n<td>28</td>\n<td>22</td>\n<td>9</td>\n<td>30</td>\n<td>45</td>\n<td>29</td>\n<td>55</td>\n<td>17</td>\n<td>44</td></tr>\n<tr>\n<td>19</td>\n<td>9</td>\n<td>58</td>\n<td>12</td>\n<td>42</td>\n<td>22</td>\n<td>31</td>\n<td>30</td>\n<td>55</td>\n<td>29</td>\n<td>40</td>\n<td>17</td>\n<td>14</td></tr>\n<tr>\n<td>20</td>\n<td>9</td>\n<td>54</td>\n<td>12</td>\n<td>57</td>\n<td>22</td>\n<td>52</td>\n<td>31</td>\n<td>4</td>\n<td>29</td>\n<td>23</td>\n<td>16</td>\n<td>44</td></tr>\n<tr>\n<td>21</td>\n<td>9</td>\n<td>51</td>\n<td>13</td>\n<td>12</td>\n<td>23</td>\n<td>13</td>\n<td>31</td>\n<td>12</td>\n<td>29</td>\n<td>6</td>\n<td>16</td>\n<td>14</td></tr>\n<tr>\n<td>22</td>\n<td>9</td>\n<td>49</td>\n<td>13</td>\n<td>27</td>\n<td>23</td>\n<td>33</td>\n<td>31</td>\n<td>19</td>\n<td>28</td>\n<td>48</td>\n<td>15</td>\n<td>44</td></tr>\n<tr>\n<td>23</td>\n<td>9</td>\n<td>47</td>\n<td>13</td>\n<td>43</td>\n<td>23</td>\n<td>53</td>\n<td>31</td>\n<td>26</td>\n<td>28</td>\n<td>30</td>\n<td>15</td>\n<td>14</td></tr>\n<tr>\n<td>24</td>\n<td>9</td>\n<td>46</td>\n<td>13</td>\n<td>59</td>\n<td>24</td>\n<td>13</td>\n<td>31</td>\n<td>32</td>\n<td>28</td>\n<td>11</td>\n<td>14</td>\n<td>43</td></tr>\n<tr>\n<td>25</td>\n<td>9</td>\n<td>46</td>\n<td>14</td>\n<td>16</td>\n<td>24</td>\n<td>33</td>\n<td>31</td>\n<td>38</td>\n<td>27</td>\n<td>51</td>\n<td>14</td>\n<td>12</td></tr>\n<tr>\n<td>26</td>\n<td>9</td>\n<td>46</td>\n<td>14</td>\n<td>33</td>\n<td>24</td>\n<td>53</td>\n<td>31</td>\n<td>43</td>\n<td>27</td>\n<td>30</td>\n<td>13</td>\n<td>41</td></tr>\n<tr>\n<td>27</td>\n<td>9</td>\n<td>47</td>\n<td>14</td>\n<td>50</td>\n<td>25</td>\n<td>13</td>\n<td>31</td>\n<td>47</td>\n<td>27</td>\n<td>8</td>\n<td>13</td>\n<td>10</td></tr>\n<tr>\n<td>28</td>\n<td>9</td>\n<td>49</td>\n<td>15</td>\n<td>8</td>\n<td>25</td>\n<td>33</td>\n<td>31</td>\n<td>50</td>\n<td>26</td>\n<td>45</td>\n<td>12</td>\n<td>40</td></tr>\n<tr>\n<td>29</td>\n<td>9</td>\n<td>52</td>\n<td>15</td>\n<td>26</td>\n<td>25</td>\n<td>52</td>\n<td>31</td>\n<td>53</td>\n<td>26</td>\n<td>22</td>\n<td>12</td>\n<td>10</td></tr>\n<tr>\n<td>30</td>\n<td>9</td>\n<td>56</td>\n<td>15</td>\n<td>45</td>\n<td>26</td>\n<td>11</td>\n<td>31</td>\n<td>55</td>\n<td>25</td>\n<td>58</td>\n<td>11</td>\n<td>40</td></tr>\n<tr>\n<td>31</td>\n<td>10</td>\n<td>0</td>\n<td>16</td>\n<td>4</td>\n<td colspan=\"2\"/>\n<td>31</td>\n<td>55</td>\n<td colspan=\"2\"/>\n<td>11</td>\n<td>10</td></tr>\n</table></p>\n</div>\n"
+}

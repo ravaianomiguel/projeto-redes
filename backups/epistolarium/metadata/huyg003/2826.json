@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "vent",
+            "vaisseau",
+            "quille",
+            "voile",
+            "angle",
+            "auteur",
+            "pointe",
+            "ligne",
+            "tems",
+            "derive",
+            "vitesses",
+            "c\u00f4tez",
+            "eau",
+            "facilit\u00e9",
+            "c\u00f4t\u00e9",
+            "fendoit",
+            "bkg",
+            "avantageuse",
+            "route",
+            "position"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-09 (Huygens, Christiaan - Clerc, Jean le)",
+                "id": "huyg003/2826"
+            },
+            {
+                "score": "90%",
+                "title": "1694-06 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2869"
+            },
+            {
+                "score": "90%",
+                "title": "1694-01 (Renau, Bernard - Huygens, Christiaan)",
+                "id": "huyg003/2848"
+            },
+            {
+                "score": "73%",
+                "title": "1693-11-25 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2838"
+            },
+            {
+                "score": "72%",
+                "title": "1694-09-29 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXXII"
+            },
+            {
+                "score": "70%",
+                "title": "1694-11~ (Renau, Bernard - Huygens, Christiaan)",
+                "id": "huyg003/2881"
+            },
+            {
+                "score": "68%",
+                "title": "1637-11 (Fermat, Pierre de - Mersenne, Marin)",
+                "id": "desc004/2126"
+            },
+            {
+                "score": "67%",
+                "title": "1687-10-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2489"
+            },
+            {
+                "score": "67%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "67%",
+                "title": "1694-11 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2882"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2827"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Clerc, Jean le (1657-1736)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2826",
+        "language": "French"
+    },
+    "pid": "huyg003/2826",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.311\">Remarque de M. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huguens</span> sur le livre de la Manoeuvre des Vaisseaux imprim\u00e9 \u00e0 Paris en 1689, in-8<span class=\"sup\">o</span>. Pagg. 117.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.454\">Le Livre, dont l'Auteur est Mr. <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span>, Ingenieur G\u00e9n\u00e9ral de la Marine, est \u00e9crit avec beaucoup de soin, de nettet\u00e9 & de methode, & marque du s\u00e7avoir dans la Geometrie & dans l'Analyse. On n'y suppose point de principes que je n'avo\u00fce \u00eatre v\u00e9ritables; & si toute la Th\u00e9orie \u00e9toit tir\u00e9e de l\u00e0 par des cons\u00e9quences legitimes, il n'y auroit rien \u00e0 reprendre. Mais cela n'\u00e9tant pas, je crois que pour l'utilit\u00e9 du public, il est bon d'avertir d'une erreur considerable que j'y ay reconn\u00fce, parce que se r\u00e9pandant dans la plus grande partie des R\u00e9gles qu'on donne ici aux Pilotes, elles pourroient les mener dans des erreurs tres grandes & dangereuses.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.258\">Je commencerai en raportant le contenu de l'Article I du 2. Chapitre o\u00f9 l'Auteur suppose le vaisseau HBM; dans lequel la ligne droite DC represente la position de la Voile, que l'on con\u00e7oit comme une surface plane, \u00e9lev\u00e9e perpendiculairement sur cette ligne. AB est la ligne du vent qui pousse la voile. BG est perpendiculaire sur DC; GK perpendiculaire sur BK, qui est la quille du vaisseau\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill171.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill171.gif\"/></div>\nprolong\u00e9e. GEA est un arc de cercle decrit du centre B. BKG une circonference ayant BG pour diametre.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.287\">Il est vrai ce que dit l'Auteur, que la superficie CD est pouss\u00e9e par le vent AB suivant la ligne BG, de sorte que si le vaisseau fendoit l'eau de tous c\u00f4tez avec la m\u00eame facilit\u00e9 qu'il la fend avec sa pointe, il iroit au point G suivant la ligne BG. Il ajo\u00fbte que parcourant cette ligne il avanceroit de pointe de la quantit\u00e9 BK, & de c\u00f4t\u00e9 de la quantit\u00e9 KG; mais que comme le vaisseau trouve beaucoup plus de difficult\u00e9 a fendre l'eau avec le c\u00f4t\u00e9 qu'avec la pointe, il n'avancera pas dans la determination KG de la quantit\u00e9 KG, mais qu'il s'en faudra une quantit\u00e9 proportionn\u00e9e \u00e0 la difficult\u00e9 qu'il a de plus \u00e0 fendre l'eau avec le c\u00f4t\u00e9 qu'avec la pointe. Par exemple si la difficult\u00e9 par le c\u00f4t\u00e9 \u00e0 celle par la pointe \u00e9toit comme dix \u00e0 un, si l'on proportionne KG \u00e0 KL comme 10. \u00e0 1, & qu'on tire la ligne BL, il dit que le vaisseau ira au point L, suivant la ligne BL, dans le m\u00eame tems qu'il auroit \u00e9t\u00e9 au point G, s'il fendoit l'eau de tous c\u00f4tez avec la m\u00eame facilit\u00e9.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.247\">Il suffit d'avoir suivi l'Auteur jusqu'ici. Je dis que sa m\u00e9prise consiste dans ce qu'il veut que le vaisseau soit parvenu de B en K <span class=\"i\">dans le m\u00eame tems</span> qu'il seroit parvenu de B en G. Car si nous supposons que la derive est nulle, pour avoir moins d'embarras, il est certain que, selon l'Auteur, le vaisseau ira encore de B en K dans le m\u00eame temps qu'il iroit de B en G, prenant toujours qu'il fend l'eau de tous c\u00f4tez avec la m\u00eame facilit\u00e9; ou bien en le faisant avancer de pointe, aussi bien en allant par BG qu'en allant par BK.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.288\">Il semble qu'en cela il ait raisonn\u00e9 de cette fa\u00e7on, s\u00e7avoir que si en allant de B en G, le vaisseau avance de c\u00f4t\u00e9 de la quantit\u00e9 KG, & de pointe de la quantit\u00e9 BK, il saut que le mouvement dans le sens KG lui etant \u00f4t\u00e9, il lui reste le mouvement dans le sens BK par lequel la ligne BK \u00e9toit parcourr\u00fce en m\u00eame tems que BG.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.531\">Mais il falloit considerer que bien qu'on puisse imaginer que le mouvement du vaisseau par BG est compos\u00e9 des mouvemens par BK & par KG, il ne s'ensuit pas que si dans l'effet on lui laisse le seul mouvement suivant BK; (soit que la figure & la position du vaisseau en soit cause, soit qu'on le suppose attach\u00e9 par une corde infiniment longue BR, qui soit perpendiculaire \u00e0 BM) il ne s'ensuit pas, disje, que le vent qui, en pressant la voile CD, le pousseroit de B en G, le poussera dans un tems \u00e9gal de B en K. Car pour s\u00e7avoir quel espace il parcourra par BK, il faut voir avec quelle force il est pouss\u00e9 dans cette route, & de plus avoir \u00e9gard \u00e0 la resistence qu'il souffre de l'eau. Or il est certain, par les regles de Mechanique, que la force avec laquelle la voile DC pousse le vaisseau par BK, est \u00e0 celle dont la m\u00eame voile, & dans la m\u00eame position \u00e0 l'\u00e9gard du vent, le pousseroit par BG, comme BK \u00e0 BG; & l'Auteur en convient dans ce qu'il explique des impressions de l'eau contre le Gouvernail, au 5. Article de ce second Chapitre. Mais les vitesses seroient aussi comme BK \u00e0 BG, puis que l'on veut que ces deux lignes soient parcour\u00fces dans des tems \u00e9gaux. Donc les forces seroient comme les vitesses; ce qui ne s\u00e7auroit \u00eatre, & repugne \u00e0 ce que l'Auteur \u00e0 demontr\u00e9 au 13. Art. du I Chap. o\u00f9 il dit, que <span class=\"i\">pour faire mouvoir un corps avec diff\u00e9rens degrez de vitesse dans une matiere\nfluide</span>, <span class=\"i\">il faut que les puissances que le font mouvoir soient en raison des quarrez des vitesses</span>. Donc les lignes BK, BG ne sont pas parcour\u00fces en des tems \u00e9gaux. Mais pour s\u00e7avoir quel espace le vaisseau doit parcourir dans la route BK, il faut prolonger BK en S, en sorte que BS soit moienne proportionelle entre BK, BG. Alors BS sera l'espace qu'il parcourra dans le m\u00eame tems qu'il iroit par BG, s'il fendoit l'eau dans ce sens avec la m\u00eame facilit\u00e9. Car icy les quarrez des vitesses par BG & BS, & par cons\u00e9quent aussi les resistences de l'eau, seront comme BG \u00e0 BK; mais, comme je viens de dire, la proportion des forces est encore comme BG \u00e0 BK; donc les forces seront comme les resistences & aussi comme les quarrez des vitesses. Et par consequent ce sont ces vitesses, qui sont comme BG \u00e0 BS, que le vaisseau doit acquerir dans ces deux routes, selon la maxime de l'Auteur que je viens de citer, & qui ne re\u00e7oit point de doute.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.405\">Ce n'est donc pas, comme il a cru, la circonference du cercle BKG qui determine les espaces que le vaisseau doit parcourir dans les diverses positions de sa quille, avec la m\u00eame disposition de la voile CD \u00e0 l'\u00e9gard de la ligne du vent; mais c'est la courbe BISGT, dont on trouve facilement les points de m\u00eame qu'on a trouv\u00e9 S. Et il est \u00e0 noter que les espaces qu'elle donne, different d'autant plus de\nceux que l'Auteur termine par la circonference BKG, que l'angle de la quille avec la ligne du vent devient plus aigu. Ainsi dans la route par BN, le vaisseau ira par BI, qui sera double de BN enferm\u00e9e dans le cercle, si BN est \u00bc de BG; & il sera le triple de BN, si BN est 1/9 de BG.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.423\">La m\u00eame erreur que je viens de remarquer infl\u00fce dans presque tout le reste du Trait\u00e9, & emp\u00eache de subsister plusieurs Theor\u00eames qui autrement paroissent fort \u00e9legants. Comme entre autres celui qui dit que quand l'Angle de la voile avec le vent, OBA, est donn\u00e9; la plus avantageuse situation de la quille, pour gagner au vent, est celle qui divise \u00e9galement son complement OBE, d'o\u00f9 l'Auteur trouve en suite, en supposant que la derive est nulle, que la plus avantageuse situation de la quille & de la voile ensemble pour cela, seroit lorsque l'angle du vent & de la quille est de 60. degrez, & celuy du vent & de la voile de 30. Ce qui n'est point, car par une Regle que je s\u00e7ai \u00eatre vraie, quand l'angle du vent & de la quille est de 60. degrez, si on fait l'angle de la voile & du vent de 39. degrez 23. le vaisseau avancera plus dans sa route, & par consequent gagnera plus au vent, que quand la voile avec le vent fait un angle de 30 degr.. Cette Regle par laquelle je trouve la plus avantageuse situation de la voile quand l'angle de la quille & du vent est donn\u00e9, pour faire le plus de chemin, est telle <span class=\"i\">x</span><span class=\"sup\">4</span>=<span class=\"i\">aaxx</span>+1/3 <span class=\"i\">ppxx</span>-4/9<span class=\"i\">aapp</span>.\ns\u00e7avoir si <span class=\"i\">x</span> signifie le sinus OQ de l'angle de la voile & du vent, <span class=\"i\">a</span> le Rayon BA, <span class=\"i\">p</span> le sinus FP de l'angle de la quille & du vent. Et elle s'accorde avec celle que Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> a trouv\u00e9e ci-devant, avec beaucoup d'autres belles choses en cette matiere; comme j'ai reconnu par une Table o\u00f9 il avoit marqu\u00e9 le raport de quelques-uns de ces angles. Il y a deux vraies racines \u00e0 cette Equation, qui servent aux deux cas que la quille avec la ligne du vent fait un m\u00eame angle: s\u00e7avoir en allant pr\u00e8s du vent, ou vent largue. Au reste Mr. <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span> ne pourra guere douter que n\u00f4tre Regle ne soit vraie, puisque par elle on trouve le meilleur angle du Gouvernail avec la quille pour faire tourner le vaisseau le plus promptement, tout \u00e0 fait tel qu'il l'a determin\u00e9 dans le Chapitre 7. En quoi il a fait une d\u00e9couverte fort utile. Car en prenant <span class=\"i\">p</span>=<span class=\"i\">a</span>, c'est-\u00e0-dire en faisant la ligne du vent perpendiculaire sur la quille, on trouve par cette regle le sinus <span class=\"i\">x</span>=\u221a\u2154<span class=\"i\">aa</span>,\nde m\u00eame qu'il trouve le Sinus de l'angle que la quille, ou la ligne du mouvement de l'eau, fait avec le gouvernail: ce qui doit \u00eatre ainsi, comme il est ais\u00e9 de voir.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.446\">Quoique toute cette Theorie devienne plus difficile, apr\u00e8s la reforme que j'ai indiqu\u00e9e, qu'elle n'\u00e9toit au Trait\u00e9 de Mr. <span class=\"rpername\" title=\"Renau, Bernard (1652-1719)\">Renaud</span>, je vois toutefois qu'il y auroit moyen de determiner par Regle la position du vaisseau & de la voile la plus avantageuse pour gagner au vent, mais la longueur du calcul ne me le permet pas presentement; outre que la consideration de la derive du vaisseau n'y seroit\npas comprise, qui aporte beaucoup de difficult\u00e9; parce qu'il est necessaire d'avoir \u00e9gard non seulement au plus de facilit\u00e9 que le vaisseau a en fendant l'eau avec sa pointe qu'avec le c\u00f4t\u00e9, ainsi qu'a fait l'Auteur, mais encore \u00e0 l'impulsion differente que re\u00e7oit le corps du vaisseau par le vent, sur tout par les c\u00f4tez, ce qui fait qu'une seule experience ne pourroit pas suffire pour servir de fondement dans le reste, en ce qui est de la derive.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "rectarum",
+            "summae",
+            "spatii",
+            "aequ",
+            "aequalia",
+            "curvae",
+            "internodia",
+            "aequalis",
+            "spatio",
+            "secantes",
+            "avoc",
+            "recta",
+            "cadentium",
+            "divisae",
+            "numerum",
+            "hyperbolico",
+            "divisa",
+            "angulorum",
+            "rectae",
+            "centri"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "88%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "88%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "87%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "87%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "85%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "85%",
+                "title": "1659-01-26 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0577"
+            },
+            {
+                "score": "85%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "84%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            },
+            {
+                "score": "84%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/2693",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2694",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2694",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.094\">Sit catena AV; vertex A; axis CAM; A<span class=\"i\">\u03bb</span> tangens in vertice; V<span class=\"i\">\u03c0</span> tangens in\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill38.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill38.gif\"/></div>\nV. Sit A<span class=\"i\">\u03bb</span> aequ. catenae AV, et fiat angulus A<span class=\"i\">\u03bb</span>C aequ. V<span class=\"i\">\u03c0</span>A. Et divisa sit A<span class=\"i\">\u03bb</span> in totidem partes aequales quae sunt internodia aequalia in AV.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.167\">Ex demonstratis pag. 92, scimus angulos <span class=\"i\">c</span>A<span class=\"i\">o</span>, <span class=\"i\">dcl</span>, <span class=\"i\">kdh</span> tales esse ut tangentes eorum crescant aequaliter ut numeri 1, 2, 3, 4, etc.; cumque ulterius V<span class=\"i\">bn</span> sit aequalis ang.<span class=\"sup\">o</span> <span class=\"i\">\u03bb</span>CA, eo quod A<span class=\"i\">\u03bb</span>C factus sit aequ. <span class=\"i\">n</span>V<span class=\"i\">b</span>, sequitur internodia A<span class=\"i\">c</span>, <span class=\"i\">cd</span>, <span class=\"i\">dk</span> etc. inclinari ad perpendiculares seu axi MC parallelas, sicut respective inclinantur C<span class=\"i\">i</span>, C<span class=\"i\">m</span>, C<span class=\"i\">p</span>, etc. ad rectam A<span class=\"i\">\u03bb</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.083\">Porro est AV curva, seu A<span class=\"i\">\u03bb</span> recta, ad VY, ut \u25ad C<span class=\"i\">\u03bb</span> ad spatium C<span class=\"i\">\u03be\u03c8\u03c6</span>, quod aequale esse ostendimus rectang.<span class=\"sup\">o</span> CR<span class=\"i\">\u03bb</span>. Ergo A<span class=\"i\">\u03bb</span> ad VY ut \u25ad C<span class=\"i\">\u03bb</span> ad \u25ad CR<span class=\"i\">\u03bb</span>, hoc est ut A<span class=\"i\">\u03bb</span> ad <span class=\"i\">\u03bb</span>R. Ergo VY=<span class=\"i\">\u03bb</span>R. Et tota VO aequ. C<span class=\"i\">\u03bb</span>, nam CR=YO seu CA ex constr.<span class=\"sup\">ne</span> Eodem modo ostenditur <span class=\"i\">bg</span> aequalis C<span class=\"i\">e</span>, atque ita de\ncaeteris.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.235\">Notatu dignum quod spatia <span class=\"i\">c</span>C, <span class=\"i\">dr</span>, <span class=\"i\">ks</span> etc. sunt omnia inter se aequalia si portiones curae A<span class=\"i\">c</span>, <span class=\"i\">cd</span>, <span class=\"i\">dk</span>, etc. sint aequales. Nam si has tanquam internodia recta consideremus, et tanquam radios circuli habeamus, erunt A<span class=\"i\">o</span>, <span class=\"i\">cl</span>, <span class=\"i\">dh</span>, etc. sinus complementorum angulorum AC<span class=\"i\">i</span>, AC<span class=\"i\">m</span>, AC<span class=\"i\">p</span>, etc. eoque erunt inter se sicut sinus compl. angulorum horum in quadrante CA<span class=\"i\">q</span>; sed hi sinus in secantes istorum angulorum ducti essiciunt quadratum radii, (velut <span class=\"i\">\u03bb</span>C in C<span class=\"i\">t</span> facit \u25ad aequale qu. CR, quia <span class=\"i\">\u03bb</span>C ad CA seu RC, ut RC ad C<span class=\"i\">t</span>). Ergo eaedem secantes ductae unaquaeque in rectas A<span class=\"i\">o</span>, <span class=\"i\">cl</span>, <span class=\"i\">dh</span> etc. sibi respondentes, hoc est quae subjacent internodiis tantundem ab A distantibus, quantum secantes quaeque, efficient quoque rectangula acqualia inter se A<span class=\"i\">r</span>, <span class=\"i\">cs</span>, <span class=\"i\">du</span> etc., ac singula aequalia \u25ad A<span class=\"i\">r</span>, unde sequitur spatium totum AVOC aequari rectang.<span class=\"sup\">o</span> A<span class=\"i\">\u03c6</span>. Unde dimensio cognoscitur spatii AMV.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"la\" n=\"p5\" r=\"1.109\">Si super C<span class=\"i\">\u03c6</span> erigatur perpend.<span class=\"sup\">s</span> <span class=\"i\">\u03c1\u03b6</span> aequalis C<span class=\"i\">\u03bb</span>, ieu OV, constat punctum <span class=\"i\">\u03b6</span> esse in hyperb.<span class=\"sup\">a</span> aequilatera A<span class=\"i\">\u03b6</span>, cujus centrum C, semidiameter CA, vertex A. Similiterque si statuatur 3<span class=\"sup\">e2</span> aequ. C<span class=\"i\">e</span>, hoc est <span class=\"i\">bg</span>, etiam punctum 2, esse in eadem hyperbola. Unde liquet, descripta ejusmodi hyperbol\u00e2 A<span class=\"i\">\u03b6</span>, si ad eam producatur applicata catenariae quaelibet VM, fore M<span class=\"i\">\u03b6</span> applicata in hyperbola, aequalem curvae interceptae VA, quod invenit <span class=\"upername\">Jo. Bernoulius</span>.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 III.</h4>\n<p lang=\"la\" n=\"p6\" r=\"1.219\">Ad inveniendum centrum grav. curvae AV, cogitandum e medio singulorum internodiorum aequalium A<span class=\"i\">c</span>, <span class=\"i\">cd</span>, <span class=\"i\">dk</span>, etc. rectas axi parallelas cadere in CO parallelam tangenti AY. Et quoniam hae rectae onerantur singulae pondere aequali unius internodii, facile intelligitur centrum gr. curvae AV tantum distare ab OC recta, quanta est summa omnium earundem rectarum divisa per numerum ipsarum. Sed eaedem rectae sunt erectae super C<span class=\"i\">\u03c6</span> in hyperbolico spatio A<span class=\"i\">\u03b6\u03c6</span>C,secantes nempe in duo aequalia singulas partes in recta C<span class=\"i\">\u03c6</span> acceptas, atque aeque magnas iis quae sunt in vatena AV; ac porro patet quod si \u25ad L<span class=\"i\">\u03c6</span> ponatur aequale spatio A<span class=\"i\">\u03b6\u03c6</span>C, summa rectarum totidem, in eo rectangulo, iisdem divisionibus rectae C<span class=\"i\">\u03c6</span> insistentium, aequalis erit summae dictae rectarum in spatio A<span class=\"i\">\u03b6\u03c6</span>C, ac proinde quoque summae rectarum in spatio ACOV. LC vero est aequalis summae rectarum in \u25ad L<span class=\"i\">\u03c6</span> divisae per numerum ipsarum. Ergo eadem LC aequalis quoque summae rectarum spatii ACOV divisae per ipsarum numerum; ac proinde aequalis distantiae centri gr. curvae AV ab recta CO.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.160\">Distantia autem centri gr. curvae AV ab MA est AX, si X sit intersectio tangentium curvae in V et A; quia si catena AV obrigescere ponatur, eo nihil mutatur figura ejus; tunc vero intersectio filorum <span class=\"i\">\u03c1</span>V, <span class=\"i\">\u03bb</span>A curvam AV sustinentium necessario cadet in perpendicularem per ejus centrum grav. transeuntem. Ergo et antequam rigesceret.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 IV.</h4>\n<p lang=\"la\" n=\"p8\" r=\"1.297\">Porro facile quoque ipsius spatii VAW centr. gr. invenitur; quod nempe cognoscitur ex centro gr. spatii VACO. Hoc autem datur ex eo quod rectangula omnia minima A<span class=\"i\">r</span>, <span class=\"i\">cs</span>, <span class=\"i\">du</span> etc. sunt inter se aequalia et centra gr. singulorum in mediis earum altitudinibus. Hinc enim sicut summae omnium rectarum a mediis internodiis A<span class=\"i\">c</span>, <span class=\"i\">cd</span>, <span class=\"i\">dk</span> in CO cadentium, aequabatur summa totidem rectarum in spatio hyperbolico A<span class=\"i\">\u03b6\u03c6</span>C aequaliter distantium; ita summa omnium e centris gr. rectangulorum A<span class=\"i\">r</span>, <span class=\"i\">cs</span>, <span class=\"i\">du</span> etc., in CO cadentium, aequabitur dimidio summae istarum rectarum in spatio hyperbolico A<span class=\"i\">\u03b6\u03c6</span>C; hoc est summae partium istarum rectarum quae sunt in \u25ad <span class=\"i\">\u03b7</span>\u03c6, si hoc aequale ponatur \u00bd spatii A<span class=\"i\">\u03b6\u03c6</span>C, sive \u00bd \u25ad L<span class=\"i\">\u03c6</span>. Et summa illarum e centris gr. rectangulorum A<span class=\"i\">r</span>, <span class=\"i\">cs</span> etc. in CO cadentium per numerum ipsarum divisa, quae dat distantia gravitatis spatii AVOC ab recta CO, aequabitur summae harum rectarum in \u25ad <span class=\"i\">\u03b7</span>\u03c6 per ipsarum numerum divisae, hoc est ipsi rectae \u03b7C, quam apparet dimidiam esse CL, quia \u25ad <span class=\"i\">\u03b7\u03c6</span> dimidium fecerimus \u25ad L<span class=\"i\">\u03c6</span>.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.152\">Denique perspicuum est spatii AVOC distantiam centri gr. esse eandem AX quae et curvae AV, cum rectanguli A<span class=\"i\">r</span>, <span class=\"i\">cs</span>, <span class=\"i\">du</span> sint aequalia sicut internodia ipsis respondentia A<span class=\"i\">c</span>, <span class=\"i\">cd dk</span> etc.</p>\n</div>\n</div>\n"
+}

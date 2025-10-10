@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "lecliptique",
+            "sinus",
+            "complement",
+            "tangente",
+            "larc",
+            "repond",
+            "lhorison",
+            "sommet",
+            "scauoir",
+            "supplement",
+            "rayon",
+            "trouuer",
+            "degr\u00e9",
+            "base",
+            "lascendant",
+            "lobliquit\u00e9",
+            "anneau",
+            "latitude",
+            "longitude",
+            "plan"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-08 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/1598"
+            },
+            {
+                "score": "86%",
+                "title": "1667-08 (Buot, Jacquet - Huygens, Christiaan)",
+                "id": "huyg003/1600"
+            },
+            {
+                "score": "64%",
+                "title": "1667-08 (Auzout, Adrien - Huygens, Christiaan)",
+                "id": "huyg003/1599"
+            },
+            {
+                "score": "51%",
+                "title": "1668 (Maubuisson, Louise de - Huygens, Christiaan)",
+                "id": "huyg003/LIII"
+            },
+            {
+                "score": "51%",
+                "title": "1665-02-24 (Fabri, Honor\u00e9 - Aix de la Chaise, Fran\u00e7ois d')",
+                "id": "huyg003/1377"
+            },
+            {
+                "score": "49%",
+                "title": "1692-03-19 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2746"
+            },
+            {
+                "score": "47%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "46%",
+                "title": "1665-01-16 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1311"
+            },
+            {
+                "score": "46%",
+                "title": "1691-01-13 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2657"
+            },
+            {
+                "score": "45%",
+                "title": "1673-04 (Huygens, Christiaan - Royer, Fran\u00e7ois de)",
+                "id": "huyg003/1934"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Buot, Jacquet (-1675)",
+        "pid": "huyg003/1598",
+        "language": "French"
+    },
+    "pid": "huyg003/1598",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.247\">Calcul de l'angle du grand diametre de l'anneau de \u2644 auec son cercle de longitude et de langle de ljnclination de son plan auec le plan de lEcliptique, supposant lobseruation du 16. Juillet 1667. du grand diametre de l'anneau qui estoit parallele a lhorison a 13 heures 15\u2032 a Paris, en posant aussy que le plan du mesme anneau prolong\u00e9 a ljnfiny coupe lEcliptique au 20. 30\u2032 de \u264d.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill24.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill24.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.342\"><table>\n<tr>\n<td>La longitude de \u2644 est</td>\n<td>29<span class=\"sup\">o</span>. 10\u2032. \u2643.</td></tr>\n<tr>\n<td>Sa latitude meridionale</td>\n<td>0. 19.</td></tr>\n<tr>\n<td colspan=\"2\"/></tr>\n<tr>\n<td>Le lieu du soleil</td>\n<td>24. 10. 30. \u264b.</td></tr>\n<tr>\n<td>Son ascension droitte</td>\n<td>116. 7. 10.</td></tr>\n<tr>\n<td>Le temps reduit depuis mydy</td>\n<td>198. 48. 0+les 3\u2032</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td>Ascension Droitte du MC le \u2648K.</td>\n<td>314. 52. 10 scauoir</td></tr>\n<tr>\n<td>Lascension oblique pour Paris larc \u2648C.</td>\n<td>44. 52. 10 scauoir</td></tr>\n<tr>\n<td>\u2220 de lobliquit\u00e9 C\u2648D</td>\n<td>23. 31. 0</td></tr>\n<tr>\n<td>\u2220 de lhorison a lequateur scauoir \u2220 C</td>\n<td>41. 7. 0</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.495\">Il faut trouuer \u2220 de lEcliptique a lhorison, et le point ascendant soit par les tables, ou par ces analogues.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.010\"><table>\n<tr>\n<td>Comme rayon / Tangente de \u2220 C 41. 7\u2032</td>\n<td>9.9409486</td></tr>\n<tr>\n<td>// Sinus Complement de larc C \u2648 44. 52. 10\u2033</td>\n<td>9.8504723</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td>/ Tangente Complement de \u2220 du sommet C \u2648 O</td>\n<td>19.7914209</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p6\" r=\"1.232\"><table>\n<tr>\n<td>ou repond</td>\n<td>58. 15. 30\u2033. auquel si on adjouste \u2220 de lobliquit\u00e9</td></tr>\n<tr>\n<td>scauoir</td>\n<td>23. 31. 0. on aura</td></tr>\n<tr>\n<td colspan=\"2\">_____</td></tr>\n<tr>\n<td/>\n<td>81. 46. 30. pour \u2220 du sommet du 2<span class=\"sup\">o</span> \u0394 D \u2648 O.</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p7\" r=\"1.054\">En suitte comme le Sinus de \u2220 du sommet du 1<span class=\"sup\">er</span> \u0394. 58. 15\u2032. 30\u2033.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.241\">/ Sinus Complement de son \u2220 sur la base C. hauteur de lequateur</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.205\"><table>\n<tr>\n<td>41. 7\u2032. 0\u2033</td>\n<td>9.8770096</td></tr>\n<tr>\n<td>// Sinus de \u2220 du sommet du 2<span class=\"sup\">d</span> \u0394 81. 46. 30\u2033</td>\n<td>9.9955097</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>19.8725193</td></tr>\n<tr>\n<td/>\n<td>9.9296379</td></tr>\n<tr>\n<td/>\n<td>_____</td></tr>\n<tr>\n<td>/ Sinus Complement de \u2220 sur la base D</td>\n<td>9.9428814</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p10\" r=\"1.374\">ou repond 28<span class=\"sup\">o</span>. 44\u2032. 40\u2033 pour \u2220 de lEcliptique a lhorison ou la hauteur du 90<span class=\"sup\">e</span> degr\u00e9 de lEcliptique</p>\n\n<p lang=\"fr\" n=\"p11\" r=\"1.203\">Et comme le Sinus Complement de \u2220 du sommet du 1r. \u0394 58<span class=\"sup\">o</span>. 15\u2032. 30\u2033.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.076\"><table>\n<tr>\n<td>/ Tangente Complement de larc \u2648 C</td>\n<td>44. 52. 10</td>\n<td>10.0019792</td></tr>\n<tr>\n<td colspan=\"2\">// Sinus Complement de \u2220 du sommet du 2 \u0394 81. 46. 30\u2033</td>\n<td>9.1555206</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>19.1574998</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>9.7210602</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\">/ Tangente Complement de larc de lEcliptique \u2648 D</td>\n<td>9.4364396</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p13\" r=\"1.401\"><table>\n<tr>\n<td colspan=\"3\">Ou repond 74<span class=\"sup\">o</span>. 43\u2032. 15\u2033. ou 14<span class=\"sup\">o</span>. 43\u2032. 15\u2033 11 pour lascendant.</td></tr>\n<tr>\n<td/>\n<td colspan=\"2\">ou 2<span class=\"sup\">s</span>. 14. 43. 15 d'ou ostant</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>3. 0. 0. 0 Reste</td></tr>\n<tr>\n<td colspan=\"3\">_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>11. 14. 43. 15\u2033 scauoir le 14<span class=\"sup\">o</span>. 43\u2032. 15\u2033 de \u2653 pour le 90<span class=\"sup\">e</span> degr\u00e9 de</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p14\" r=\"1.516\">l'Ecliptique.</p>\n<div class=\"section\">\n<h4 lang=\"fr\">Pour trouuer l'jnclination du grand diametre de l'anneau le supposant parallele a lhorison.</h4>\n<p n=\"p15\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill25.gif\"/></div></p>\n<p lang=\"fr\" n=\"p16\" r=\"1.604\">HZO. est \u2609 nonagenaire passant par les poles de l'Ecliptique P et par le Zenith. Z.</p>\n<p lang=\"fr\" n=\"p17\" r=\"1.297\">HO. est l'horison et EC. lecliptique. A. est le point descendant oppos\u00e9 et lascendant qui par consequent est le 14<span class=\"sup\">o</span>. 43\u2032. 15\u2033 \u21f8</p>\n<p lang=\"fr\" n=\"p18\" r=\"1.346\"><table>\n<tr>\n<td>C. est le 90<span class=\"sup\">e</span> degr\u00e9 de lecliptique a</td>\n<td colspan=\"2\">14<span class=\"sup\">o</span>. 43\u2032. 15\u2033\u2653 ou 11s. 14<span class=\"sup\">o</span>. 43\u2032. 15\u2033</td></tr>\n<tr>\n<td>Q est le lieu de \u2644 reduit a lecliptique a oster</td>\n<td colspan=\"2\">29. 10. 0 \u2643 ou 9. 29. 10. 0.</td></tr>\n<tr>\n<td/>\n<td colspan=\"2\">_____</td></tr>\n<tr>\n<td>Reste QC. mesure de \u2220 P.</td>\n<td>45. 33. 15.</td>\n<td>1. 15. 33. 15.</td></tr>\n<tr>\n<td>et CO. ou PZ. distance du Pole au Zenith est</td>\n<td>28<span class=\"sup\">o</span>. 44\u2032. 40\u2033.</td>\n<td/></tr>\n</table></p>\n<p lang=\"fr\" n=\"p19\" r=\"1.485\">C'est pourquoy au \u0394 PDZ. on aura</p>\n<p lang=\"fr\" n=\"p20\" r=\"1.114\"><table>\n<tr>\n<td>Comme le rayon / Tangente de PZ.</td>\n<td>28. 44\u2032. 40\u2033</td>\n<td>9.7391708</td></tr>\n<tr>\n<td>// Sinus Complement de \u2220 P.</td>\n<td>45. 33. 15\u2033</td>\n<td>9.8452430</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>/ Tangente de la base PD</td>\n<td/>\n<td>19.5844138</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p21\" r=\"1.277\">ou repond 21<span class=\"sup\">o</span>. 0\u2032. 40\u2033 quil faut oster de P \u2644 compos\u00e9 du quadrant PQ et de la latitude Q \u2644 19\u2032 meridionale, et reste D \u2644. 69. 18\u2032. 20\u2033. et partant</p>\n<p lang=\"fr\" n=\"p22\" r=\"1.148\"><table>\n<tr>\n<td>Comme le Sinus de D \u2644.</td>\n<td>69. 18\u2032. 20\u2033.</td>\n<td/></tr>\n<tr>\n<td>/ Sinus de PD base du 1 \u0394</td>\n<td>21. 0. 40\u2033</td>\n<td>9.5545485</td></tr>\n<tr>\n<td>// Tangente de \u2220 P</td>\n<td>45. 33. 15</td>\n<td>10.0084100</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>19.5629585</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>9.9710337</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>/ Tangente de \u2220 \u2644</td>\n<td/>\n<td>9.5919248</td></tr>\n<tr>\n<td>Ou repond 21. 20\u2032. 40\u2033.</td>\n<td colspan=\"2\"/></tr>\n</table></p>\n</div>\n<div class=\"section\">\n<h4 lang=\"fr\">Pour trouuer \u2220 B. compris de lecliptique et du plan de lanneau leqnel passant en B. au 20<span class=\"sup\">e</span> degr\u00e9 30\u2032 de \u264d coupe le vertical Z \u2644 a \u2220 doit en F.</h4>\n<p lang=\"fr\" n=\"p23\" r=\"1.147\">Au \u0394 K \u2644 Q. rectangle en Q. auquel \u2220 \u2644. est 21<span class=\"sup\">o</span>. 20\u2033. 40\u2033 par la precedente et la latitude Q \u2644. de 19\u2032.</p>\n<p lang=\"fr\" n=\"p24\" r=\"1.194\"><table>\n<tr>\n<td>Comme rayon /S de \u2220 \u2644</td>\n<td>21. 20\u2032. 40\u2033</td>\n<td>9. 5610702</td></tr>\n<tr>\n<td>// Sinus Cpmplement de la \u22a5 Q \u2644</td>\n<td>0.19\u2032</td>\n<td>9.9999934</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>/ Sinus Complement de \u2220 K</td>\n<td/>\n<td>19.5610636</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p25\" r=\"1.056\">ou repond 68. 38\u2032. 20\u2033 supplement de \u2220 BKF.</p>\n<p lang=\"fr\" n=\"p26\" r=\"1.145\"><table>\n<tr>\n<td>Et comme le rayon /Tangente de \u2220 \u2644.</td>\n<td>21. 20. 40\u2033</td>\n<td>9.5919296</td></tr>\n<tr>\n<td>// Sinus de la \u22a5 Q \u2644.</td>\n<td>0. 19\u2032. 0\u2033</td>\n<td>7.7424775</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>/ Tangente de la \u22a5 QK.</td>\n<td>0. 7\u2032. 30\u2033</td>\n<td>17.3344071</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p27\" r=\"1.410\">Nota. qu'aux \u0394 qui ont les costez si tres petits, on pourroit prendre le complement de \u2220 \u2644 pour \u2220 K et trouuer le cost\u00e9 QK comme aux rectilignes ou par la derniere analogie.</p>\n<p lang=\"fr\" n=\"p28\" r=\"1.353\"><table>\n<tr>\n<td>Ensin Q. longitude de \u2644. est</td>\n<td colspan=\"2\">29. 10\u2032 \u2643 ou 9. 29. 10\u2032. 0\u2033.</td></tr>\n<tr>\n<td>B. est le</td>\n<td colspan=\"2\">20. 30\u2032 \u264d ou 5. 20. 30. 0.</td></tr>\n<tr>\n<td/>\n<td colspan=\"2\">_____</td></tr>\n<tr>\n<td>donc larc de lecliptique BQ. est</td>\n<td>128. 40\u2033</td>\n<td>4. 8. 40. 0 au quel jl faut</td></tr>\n<tr>\n<td>adjouster larc de lecliptique QK.</td>\n<td>7. 30\u2033</td>\n<td/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td>vient pour larc BK</td>\n<td colspan=\"2\">128. 47. 30\u2033 dont le supplement est 51. 12\u2032. 30\u2033.</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p29\" r=\"1.147\"><table>\n<tr>\n<td>Et partant comme le rayon / Tangente de \u2220 K</td>\n<td>68. 38. 20</td>\n<td>10.4076978</td></tr>\n<tr>\n<td colspan=\"2\">// Sinus Complement de lhypothenuse BK. scauoir de son supplement 51. 12. 30</td>\n<td>9.7969144</td></tr>\n<tr>\n<td colspan=\"2\"/>\n<td>_____</td></tr>\n<tr>\n<td>/ Tangente Complement de \u2220 requis B.</td>\n<td>31. 38. 35\u2033</td>\n<td>10. 2046122</td></tr>\n<tr>\n<td>ce qui estoit propos\u00e9 a trouuer.</td>\n<td colspan=\"2\"/></tr>\n</table></p>\n</div>\n</div>\n"
+}

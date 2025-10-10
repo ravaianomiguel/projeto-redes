@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "qqba",
+            "zqqe",
+            "radius",
+            "zqq",
+            "reflexus",
+            "qqne",
+            "bzqq",
+            "punctum",
+            "c\u00fam",
+            "supponatur",
+            "aequatio",
+            "normalis",
+            "aequationes",
+            "productus",
+            "puncti",
+            "reflexionis",
+            "analysin",
+            "hyperbolas",
+            "igitur",
+            "asymptotos"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1672-01-06 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1869"
+            },
+            {
+                "score": "88%",
+                "title": "1672-06-22 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1897"
+            },
+            {
+                "score": "84%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "82%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "82%",
+                "title": "1671-08-01 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1837"
+            },
+            {
+                "score": "81%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "81%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "81%",
+                "title": "1657-10-23? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0418"
+            },
+            {
+                "score": "81%",
+                "title": "1694-08 (Huygens, Christiaan - Acta Eruditorum)",
+                "id": "huyg003/2875"
+            },
+            {
+                "score": "80%",
+                "title": "1672-06-20 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1887"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1672-01-06",
+        "extraFields": [],
+        "appendixOf": "huyg003/1868",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "pid": "huyg003/1869",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1869",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.349\">Copia Epistolae Clarissimi <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusii</span> ad H.O. die 6. Cal. Jan. 1672 circa Problema <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhazeni</span>; etc.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv07ill24.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill24.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.328\">Caeterum \u00e0 Clarissimo <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenio</span> nihil adhuc accepi, aliis, ut existimo, studiis occupato. Quoniam autem Tu, Vir Clarissime, videri vis, meas esse aliquid putare nugas, accipe, quae circa <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhazeni</span> problema, curis secundis, meditatus sum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.091\">Datus sit circulus, cujus centrum A; puncta data sint D et <span class=\"i\">d</span>. Supponatur factum quod quaeritur, sitque radius incidens DE, reflexus E<span class=\"i\">d</span>; et ex puncto reflexionis E cadat in junctam DA normalis EI, et in eandem, ex <span class=\"i\">d</span>, normalis <span class=\"i\">d</span>N, occurrantque eidem tangens EC, et radius <span class=\"i\">d</span>E productus in B.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.047\">Sit nunc DA//<span class=\"i\">z</span>. AI//<span class=\"i\">a</span>. NA//<span class=\"i\">n</span>. EI//<span class=\"i\">e</span>. <span class=\"i\">d</span>N//<span class=\"i\">b</span>. BA//<span class=\"i\">y</span>. AE//<span class=\"i\">q</span>. CA//<span class=\"i\">x</span>. Igitur cum anguli DEC, CEB, sint aequales, et angulus CEA rectus, ex hypothesi, erunt tres DA, CA, BA, harmonic\u00e8 proportionales (hoc enim facile ostenditur). Erit itaque ut DA ad BA, ita DC ad CB. Sive in terminis analyticis, <span class=\"i\">z</span>/<span class=\"i\">y</span>/<span class=\"i\">z</span>-<span class=\"i\">x</span>/<span class=\"i\">x</span>-<span class=\"i\">y</span>. et 2<span class=\"i\">zy-xy//zx</span> sive 2<span class=\"i\">zy</span>/<span class=\"i\">z</span> + <span class=\"i\">y</span>//<span class=\"i\">x</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.014\">C\u00f9m autem rectangulum CAI, sive\n<span class=\"i\">xa</span> sit aequale quadrato AE sive <span class=\"i\">qq</span>, erit <span class=\"i\">x</span>//<span class=\"i\">qq</span>/<span class=\"i\">a</span>, et per consequens 2<span class=\"i\">zy</span>/<span class=\"i\">z</span> + <span class=\"i\">y</span>//<span class=\"i\">qq</span>/<span class=\"i\">a</span> sive <span class=\"i\">zqq</span>/2<span class=\"i\">za</span>-<span class=\"i\">qq</span>//<span class=\"i\">y</span>. Porr\u00f3 est ut <span class=\"i\">d</span>N ad EI, ita NB ad IB, sive <span class=\"i\">b</span>/<span class=\"i\">e</span>/<span class=\"i\">y</span>-<span class=\"i\">n</span>/<span class=\"i\">y</span>-<span class=\"i\">a</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.095\">Itaque <span class=\"i\">ye</span>-<span class=\"i\">ne</span>//<span class=\"i\">by</span>-<span class=\"i\">ba</span>; et <span class=\"i\">y</span>//<span class=\"i\">ba</span>-<span class=\"i\">ne</span>/<span class=\"i\">b</span>-<span class=\"i\">e</span>. Igitur <span class=\"i\">zqq</span>/2<span class=\"i\">za</span>-<span class=\"i\">qq</span>//<span class=\"i\">ba</span>-<span class=\"i\">ne</span>/<span class=\"i\">b</span>-<span class=\"i\">e</span> sive 2<span class=\"i\">zbaa</span> - 2<span class=\"i\">znae</span> - <span class=\"i\">qqba</span> + <span class=\"i\">qqne</span>//<span class=\"i\">bzqq</span> - <span class=\"i\">zqqe</span>. Quae aequatio est ad hyperbolam circa asymptotos, cujus constructio cum circulo dato, problemati satisfacit. Cum vero, ob circulum, sit <span class=\"i\">qq</span>//<span class=\"i\">aa</span> + <span class=\"i\">ee</span>, si loco 2<span class=\"i\">bzaa</span> ponatur ejus valor 2<span class=\"i\">bzqq</span> - 2<span class=\"i\">bzee</span>, habebitur alia pariter ad hyperbolam circa asymptotos, <span class=\"i\">bzqq</span> - 2<span class=\"i\">bzee</span> - 2<span class=\"i\">znae</span> - <span class=\"i\">qqba</span> + <span class=\"i\">qqne</span>//- <span class=\"i\">zqqe</span>: et hac methodo, atque ill\u00e2, quam in libello nostro de Analysi exposuimus, prodibunt infinitae aequationes ad hyperbolas et ellipses, quae cum circulo dato problema absolvent; nisi quod effectiones plaerunque intricatiores evadant, quam ut operae precium sit illas aggredi. Construi tamen poterunt eo modo, quo usi sumus in Ellipsi, ejusdem libelli nostri p. 62.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.212\">Retulimus, ut vides, calculi nostri summam ad lineam DA, sed satis animadvertis, non majori difficultate referri potuisse ad <span class=\"i\">d</span>A (quae pariter data est) ductis scilicet lineis, quas in schemate punctis adumbravimus. Verum novo calculi labore non est opus. Si enim rectae <span class=\"i\">d</span>A ejusque partibus eosdem, ac prius, terminos analyticos adhibeas, hoc est, si ipsam <span class=\"i\">d</span>A facias aequalem <span class=\"i\">z</span>, D<span class=\"i\">n</span>//<span class=\"i\">b</span>, <span class=\"i\">n</span>A//<span class=\"i\">n</span>. A<span class=\"i\">i</span>//<span class=\"i\">a</span>. <span class=\"i\">i</span>E//<span class=\"i\">e</span> &c. prodibit eadem aequatio quae prius; et infinitas alias hyperbolas et ellipses obtinebis, quae cum circulo dato Problemati satisfacient.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.262\"><span class=\"i\">\u03a6\u03bf\u03c1\u03c4\u03b9\u03f0\u1f78\u03c2</span> essem, si singulos casus prosequi vellem, c\u00fam illorum aequationes sol\u00e2 signorum + et - variatione discernantur. Unum tamen excipio, nimirum cum angulus <span class=\"i\">d</span>AD est rectus; ejus enim aequatio habetur, ex punctis \u00e0 priori aequatione partibus, in quibus <span class=\"i\">n</span> (quae in nihilum abit) invenitur: nempe haec 2<span class=\"i\">zbaa</span> - <span class=\"i\">qqba</span>//<span class=\"i\">bzqq</span> - <span class=\"i\">zqqe</span>, vel (pro 2<span class=\"i\">zbaa</span> posito ejus valore) <span class=\"i\">zbqq</span> - <span class=\"i\">qqba</span>//2<span class=\"i\">zbee</span> - <span class=\"i\">zqqe</span>. Sed animadvertendum est, quod, licet referendo analysin ad rectam DA, statim sese offerant in aequatione duae Hyperbolae; et aliae totidem \u00e0 prioribus diversae, c\u00fam refertur ad rectam <span class=\"i\">d</span>A; easdem tamen omnin\u00f3 parabolas haberi, ad utramvis rectarum <span class=\"i\">d</span>A vel DA referatur analysis: cujus rei ratio levi consideratione tibi occurret.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.241\">Patere nunc V.C. ut superiorem analysin omnibus, quae circa speculorum sphaericorum reflexionem proponi solent, Problematibus applicem, novo facto schemate.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.073\">Sit igitur, ut prius, circulus cujus centrum A, punctum D datum, et ab eo radius incidens DE, cujus reflexus sit EQ; junct\u00e2 DA, ducatur ad illam tangens EC, et normalis EI; et producatur ad eandem, recta QEB. Denominentur partes ut prius, DA//<span class=\"i\">z</span>. CA//<span class=\"i\">x</span>. AE//<span class=\"i\">q</span>. BA//<span class=\"i\">y</span>. AI//<span class=\"i\">a</span>. IE//<span class=\"i\">e</span>. Igitur propter tres DA, CA, BA, harmonic\u00e8 proportionales, et tres CA, AE, AI, Geometric\u00e8, semper habebitur aequatio <span class=\"i\">y</span>//<span class=\"i\">zqq</span>/2<span class=\"i\">za</span> - <span class=\"i\">qq</span>, in quodcumque circuli punctum cadat radius\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill25.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill25.gif\"/></div>\nDE. Itaque si quaeratur punctum E, in quod si radius DE incidat, reflectatur <span class=\"i\">\u03c0\u03b1\u03c1\u03b1\u03bb\u03bb\u03ae\u03bb\u03c9\u03c2</span> diametro LAV normali ad DA; reflexus QE productus transibit per I, ut patet, et I ac B coincident. Igitur <span class=\"i\">a</span>//<span class=\"i\">y</span>//<span class=\"i\">zqq</span>/2<span class=\"i\">za</span> - <span class=\"i\">qq</span>, sive <span class=\"i\">aa</span> - \u00bd<span class=\"i\">qqa</span>/<span class=\"i\">z</span>//\u00bd<span class=\"i\">qq</span>, et problema per plana solvetur.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.036\">Si quaeratur punctum, \u00e0 quo radius reflectatur parallelus alteri cuilibet lineae, ut AK (ducta ex centro A;) ducatur ad illam ex puncto I, tangens KL//<span class=\"i\">d</span>; evidens est, triangula ALK, EIB, fore similia, cum omnia latera unius parallela sint lateribus alterius &c. Itaque AL ad LK ut EI ad IB, sive <span class=\"i\">q</span>/<span class=\"i\">d</span>/<span class=\"i\">e</span>/<span class=\"i\">a</span> - <span class=\"i\">y</span>. et <span class=\"i\">qa</span> - <span class=\"i\">de</span>/<span class=\"i\">q</span> //<span class=\"i\">y</span>// <span class=\"i\">zqq</span>/2<span class=\"i\">za</span> - <span class=\"i\">qq</span>. et <span class=\"i\">zq</span><span class=\"sup\">3</span>//2<span class=\"i\">qzaa</span> - 2<span class=\"i\">zdae</span> - <span class=\"i\">q</span><span class=\"sup\">3</span><span class=\"i\">a</span> - <span class=\"i\">qqde</span>. Sive, pro <span class=\"i\">aa</span> posito <span class=\"i\">qq</span>-<span class=\"i\">ee</span>, <span class=\"i\">zq</span><span class=\"sup\">3</span>//2<span class=\"i\">zq</span><span class=\"sup\">3</span> - 2<span class=\"i\">zqee</span> - 2<span class=\"i\">zdae</span> - <span class=\"i\">q</span><span class=\"sup\">3</span><span class=\"i\">a</span> + <span class=\"i\">qqde</span>. Utraque autem aequatio est ad hyperbolam circa Asymptotos, quae cum circulo dato Problema absolvit.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.110\">Proponatur nunc efficere, ut radius reflexus transeat per datum punctum N (ut in problemate <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhazeni</span>) vel ut productus vers\u00f9s punctum reflexionis E occurrat dato puncto N. Ex N cadat in AL normalis NO//<span class=\"i\">n</span>, sitque AO//<span class=\"i\">b</span>. Patet esse ut AO ad differentiam ipsarum ON, AB, ita EI ad IB, hoc est, <span class=\"i\">b</span>/<span class=\"i\">n</span> - <span class=\"i\">y</span>/<span class=\"i\">e</span>/<span class=\"i\">a</span> - <span class=\"i\">y</span>, vel <span class=\"i\">b</span>/<span class=\"i\">y</span> - <span class=\"i\">n</span>/<span class=\"i\">e</span>/<span class=\"i\">a</span> - <span class=\"i\">y</span>. Igitur <span class=\"i\">ba-ne</span>/<span class=\"i\">b-e</span>//<span class=\"i\">y</span>//<span class=\"i\">zqq</span>/2<span class=\"i\">za-qq</span>. Unde 2<span class=\"i\">zbaa</span> - 2<span class=\"i\">znae</span> - <span class=\"i\">qqba</span> + <span class=\"i\">qqne</span> //<span class=\"i\">bzqq</span> - <span class=\"i\">zqqe</span>, nimirum illa aequatio Problematis <span class=\"rpername\" title=\"Alhazen (865-1040)\">Alhaseniani</span>, quam supra invenimus. Vel 2<span class=\"sup\">do</span> casu <span class=\"i\">ba</span> + <span class=\"i\">ne</span> / <span class=\"i\">b</span> + <span class=\"i\">e</span>//<span class=\"i\">y</span>//<span class=\"i\">zqq</span>/2<span class=\"i\">za</span> - <span class=\"i\">qq</span> sive 2<span class=\"i\">zbaa</span> + 2<span class=\"i\">znae</span> - <span class=\"i\">qqba</span> - <span class=\"i\">qqne</span>//<span class=\"i\">zbqq</span> + <span class=\"i\">zqqe</span>: de quibus aequationibus plura non addo, cum vel nimia sint fortasse quae supra diximus.</p>\n<p lang=\"la\" n=\"p14\" r=\"1.175\">Atque haec sunt problemata, quae circa punctum reflexionis proponi solent, in quibus tamen finitam puncti D dati distantiam supposuimus. Sed facilior erit Analysis, si supponamus infinitam. Sect\u00e2 enim CA bifariam in G, constat ex proprietate trium DA, CA, BA, harmonic\u00e8 proportionalium, tres DG, CB, BG, fore geometric\u00e8 proportionales, supposit\u00e2 quacunque puncti D distanti\u00e2. Itaque si supponatur infinita, BG abibit in nihilum, et punctum B cum puncto G coincidet. Igitur AB erit perpetu\u00f2 aequalis BC. Erit itaque CA//2<span class=\"i\">y</span>, et rectangulum CAI, aequale quadrato AE, dabit in terminis analyticis, 2<span class=\"i\">ay</span>//<span class=\"i\">qq</span>, sive <span class=\"i\">y</span>//<span class=\"i\">qq</span>/2<span class=\"i\">a</span>; cumque distantia puncti D supponatur infinita, erit ED parallela AC. Itaque si quaeratur radius reflexus parallelus AL, quoniam eo casu <span class=\"i\">a</span> et <span class=\"i\">y</span> coincidunt, erit <span class=\"i\">a</span>//<span class=\"i\">y</span>//<span class=\"i\">qq</span>/2<span class=\"i\">a</span> sive <span class=\"i\">aa</span>//\u00bd<span class=\"i\">qq</span>.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.102\">Si quaeratur ut parallelus sit AK, erit rursus <span class=\"i\">q</span>/<span class=\"i\">d</span>/<span class=\"i\">e</span>/<span class=\"i\">a</span> - <span class=\"i\">y</span>, et <span class=\"i\">qa</span> - <span class=\"i\">de</span>/<span class=\"i\">q</span>//<span class=\"i\">y</span>//<span class=\"i\">qq</span>/2<span class=\"i\">a</span>. Sive 2<span class=\"i\">qaa</span> - 2<span class=\"i\">dae</span>//<span class=\"i\">q</span><span class=\"sup\">3</span>.</p>\n<p lang=\"?\" n=\"p16\" r=\"1.017\">Si petatur, ut transeat per N, erit ut supra <span class=\"i\">ba</span> \u00b1 <span class=\"i\">ne</span> / <span class=\"i\">b</span> \u00b1 <span class=\"i\">e</span>//<span class=\"i\">y</span>//<span class=\"i\">qq</span>/2<span class=\"i\">a</span> et 2<span class=\"i\">baa</span> \u00b1 2<span class=\"i\">nae</span>//<span class=\"i\">bqq</span> \u00b1 <span class=\"i\">qqe</span>.</p>\n<p lang=\"la\" n=\"p17\" r=\"1.244\">Quae aequationes sunt quoque ad hyperbolas circa asymptotos, nisi N punctum esse supponatur in AL: nam cum tunc <span class=\"i\">n</span> abeat in nihilum, sublatis ab aequatione partibus in quibus <span class=\"i\">n</span> continetur, residuae dant aequationem ad parabolam, ut supra quoque monuimus.</p>\n<p lang=\"la\" n=\"p18\" r=\"1.158\">Non exspectas, ut c\u00fam specula concava hactenus in exemplum adduxerim, nunc agam de convexis. Scis enim, eandem esse prorsus analysin, et aequationes sol\u00e2 signorum + et - variatione distingui. Scis, parabolam vel ellipsin, quae uni satisfacit, satisfacere alteri; et si hyperbola in convexo Problema absolvat, ejus oppositam paria facere in concavo.</p>\n<p n=\"p19\"><div class=\"figure\"><img alt=\"[huyg003oeuv07ill26.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill26.gif\"/></div></p>\n<p lang=\"la\" n=\"p20\" r=\"1.280\">His itaque omissis, addo tantum, e\u00e2dem analysi haberi in speculis concavis focos et spatia, quae radii occupant in axe, dat\u00e2 qualibet puncti lucentis distanti\u00e2: sed mira facilitate c\u00fam radii supponuntur paralleli; quod tamen nonnullo circuitu a quibusdam demonstrari vidi. Nam in speculo concavo EE, cujus centrum A, si radius extremus reflecti intelligatur ad axem AR in B, duct\u00e2 tangente E, erit CB aequalis BA. Bisecetur semi-axis AR in Q; erit itaque Q focus et QB spatium quaesitum. Est autem QB dimidia CR (ob aequales AQ, QR, AB, BC), hoc est, dimidia excess\u00fbs secantis arc\u00fbs ER supra sinum totum.\nIgitur si arcus ER sit exempli gratia grad. 9, erit AC 101246, et BQ 623/1000000 ipsius AR.</p>\n<p lang=\"la\" n=\"p21\" r=\"1.089\">Sed nimium te moror &c.</p>\n</div>\n"
+}

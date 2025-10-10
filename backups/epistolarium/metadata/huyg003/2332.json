@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "hauteurs",
+            "poids",
+            "somme",
+            "grandeurs",
+            "quarrez",
+            "catelan",
+            "hugens",
+            "descendus",
+            "\u00e9gale",
+            "oscillation",
+            "hauteur",
+            "planche",
+            "\u00e9gaux",
+            "racines",
+            "centre",
+            "abb\u00e9",
+            "parties",
+            "ligne",
+            "vitesse",
+            "pied"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1684-04 (Bernoulli, Jacques - Roque, Jean-Paul de la)",
+                "id": "huyg003/2332"
+            },
+            {
+                "score": "92%",
+                "title": "1684-09 (Catelan, de - ?)",
+                "id": "huyg003/2365"
+            },
+            {
+                "score": "91%",
+                "title": "1682 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2267"
+            },
+            {
+                "score": "90%",
+                "title": "1684-06-08 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2341"
+            },
+            {
+                "score": "89%",
+                "title": "1681 (Catelan, de - ?)",
+                "id": "huyg003/2260"
+            },
+            {
+                "score": "89%",
+                "title": "1682-07 (Catelan, de - Roque, Jean-Paul de la)",
+                "id": "huyg003/2270"
+            },
+            {
+                "score": "89%",
+                "title": "1682-04-16 (Huygens, Christiaan - Roque, Jean-Paul de la)",
+                "id": "huyg003/2259"
+            },
+            {
+                "score": "84%",
+                "title": "1690-07 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2606"
+            },
+            {
+                "score": "84%",
+                "title": "? (Catelan, de - ?)",
+                "id": "huyg003/2261"
+            },
+            {
+                "score": "84%",
+                "title": "1682-09 (Catelan, de - ?)",
+                "id": "huyg003/2281"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1684-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "sender": "Bernoulli, Jacques (1655-1705)",
+        "pid": "huyg003/2332",
+        "language": "French"
+    },
+    "pid": "huyg003/2332",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.397\">Extrait d'une lettre du Sr. <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span>, \u00e9crite de B\u00e2le \u00e0 l'Auteur du Journal, sur le dem\u00eal\u00e9 de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> avec Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, touchant le centre d'Oscillation.</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.625\">N'ayant pas encore remarqu\u00e9 que Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span> ait r\u00e9pondu \u00e0 la replique de Mr. l'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Abb\u00e9 Catelan</span> que vous avez inser\u00e9e dans vos Journaux de 1682. touchant sa principale proposition du centre d'Oscillation, je crois que vous ne trouverez pas mauvais que je vous \u00e9crive un mot pour sa justification.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.542\">Tout le discours de Mr. <span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">Catelan</span> ne tend qu'\u00e0 prouver <span class=\"i\">que la somme des Racines de deux grandeurs quelconques</span>, <span class=\"i\">ne peut estre coup\u00e9e en deux parties; en sorte qu'elles soient proportionnelles aux grandeurs donn\u00e9es</span>, <span class=\"i\">& que la somme de leurs quarrez soit \u00e9gale \u00e0 celle de ces m\u00e8mes grandeurs:</span> ce qui ne luy est pas contest\u00e9 par Mr. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>, qui so\u00fbtient seulement que <span class=\"i\">la somme de ces deux grandeurs peut bien estre \u00e9gale \u00e0 la somme des deux autres qui ne sont que proportionelles aux quarrez desdites parties</span>, ce qui est aussi tres-vray. Et pour vous montrer que la dispute ne revient qu'\u00e0 cela, je me serverai du m\u00eame exemple de deux poids \u00e9gaux, en rendant ces veritez abstraites plus sensibles par des nombres.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.484\">Soient A & B deux corps suspendus \u00e0 l'axe D, l'un \u00e0 la distance quatre fois plus grande que l'autre: ainsi si la hauteur perpendiculaire BI d'o\u00f9 descend le corps B, en d\u00e9crivant l'arc BG, est pos\u00e9e de quatre pieds, l'autre AH d'o\u00f9 tombe le corps A sera d'un pied. Les vitesses donc qu'ils acquierent en tombant separ\u00e9ment, estant comme les racines de ces hauteurs seront en raison de 2, \u00e0 1. la somme 3. qui marque la vitesse totale du pendule estant partag\u00e9e proportionellement aux hauteurs, ou aux arcs BG & AF donne les degrez de vitesse qu'obtiennent les poids lors qu'ils tombent conjointement sur la planche DG s\u00e7avoir 12/5 & 3/5 les quarrez desquels sont 144/25 & 9/25 dont la somme est assur\u00e9ment differente de celle des hauteurs, d'o\u00f9 les poids sont descendus; mais ce quarrez ne marquent que la\n<div class=\"figure\"><img alt=\"[huyg003oeuv08ill119.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv08ill119.gif\"/></div>\nproportion des hauteurs OM & NL ausquelles montent les poids apr\u00e9s la rencontre de la planche, & non pas les hauteurs m\u00eames; lesquelles peuvent bien estre en raison de 144/25 \u00e0 9/25 c'est \u00e0 dire de 16 \u00e0 1. sans que leur somme laisse pour cela d'estre \u00e9gale \u00e0 5. qui est celle des hauteurs BI & AH, d'o\u00f9 les m\u00eames poids sont descendus; car si je fais la hauteur OM de 4 12/17 pieds, l'autre NL de 5/17 OM sera \u00e0 NL comme 16 \u00e0 1. & OM + NL sera \u00e9gal \u00e0 BI + AH, & par consequent le centre de pesanteur commun des poids AB montez en LM, sera \u00e0 m\u00eame hauteur qu'il estoit devant que le balancement fut commenc\u00e9; ce qui paro\u00eet facilement par l'inspection de la <span class=\"i\">fig.</span> car le poids M estant autant au dessus de la ligne horisontale BD que L en est au dessous, s\u00e7avoir de 12/17 parties d'un pied, il s'ensuit que dans les triangles semblables MPQ & LQR les c\u00f4tez MQ, & QL sont \u00e9gaux, c'est \u00e0 dire que le milieu de la ligne ML qui joint les deux poids se trouve dans l'intersection de la ligne horizontale. Voila Mr. ce que j'avois \u00e0 vous dire sur ce sujet.</p>\n</div>\n"
+}

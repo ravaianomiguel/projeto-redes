@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-08-17 (Huygens, Christiaan - Boddens, Abraham)",
+                "id": "huyg003/0508"
+            },
+            {
+                "score": "84%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "84%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "84%",
+                "title": "1658-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0514"
+            },
+            {
+                "score": "84%",
+                "title": "1697-11-02 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0189"
+            },
+            {
+                "score": "84%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "84%",
+                "title": "1654-07-03 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0192"
+            },
+            {
+                "score": "84%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "84%",
+                "title": "1652-11-04 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0133"
+            },
+            {
+                "score": "84%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "epistolam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Boddens, Abraham (1638-1661)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "huyg003/0508",
+        "extra": {},
+        "date": "1658-08-17",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0508",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.180\">Juvenis Ornatissime</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.294\">Quod ad humanissimas tuas literas hactenus non responderim non alia causa est quam quod adscribere in ijsdem neglexeris quo loco in tam vasta urbe habites, neque enim dubitabam quin et epistola si quam ad te dedissem et argentum simul mihi periturum esset. Verum cum diutius in aere tuo esse nollem, visum est tandem Clarissimo Domino <span class=\"rpername\" title=\"Bie, Alexander de (1620-1690)\">de Bie</span> (quem tibi non ignotum esse scio neque te illi,) hasce committere quas tibi tradendas curet. Ecce itaque praetium quod pro Ephemeridum\nvolumine numerasti lubens restituo et persoluto licet pecuniario debito plurimum insuper ob diligenter navatam operam tibi me obstrictum profiteor. Quod de libellis nostris quaeris, neque tanti sunt ij quos vidisti ut aliorum tibi desiderium parere debeant, neque san\u00e8 quidquam postea typis edidi, nisi de Ratiocinijs aleae quaedam quae ad calcem operum <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. Schotenij</span> adjecta sunt.\nItemque epistolam ad <span class=\"rpername\" title=\"Aynscom, Fran\u00e7ois Xavier (1624-1660)\">Xaverium Ainscom</span> qu\u00e2 respondi ad ea quibus <span class=\"i\">\u1f10\u03be\u1f73\u03c4\u03b1\u03c3\u03b9\u03bd</span> meam refutare conatus erat. quam tamen epistolam frustra legas nisi et illius librum videris. Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.175\">Tibi ad omnia officia paratissimus <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huijgens de Zul.</span></p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Dabam Hagae Comitis 17 Aug. 1658.</p>\n</div>\n</div>\n"
+}

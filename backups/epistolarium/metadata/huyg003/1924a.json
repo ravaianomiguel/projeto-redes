@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "ecrit",
+            "auis",
+            "journal",
+            "propos",
+            "hier",
+            "donner",
+            "voir"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-02-26 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/1924a"
+            },
+            {
+                "score": "85%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "84%",
+                "title": "1672-09-27 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1912"
+            },
+            {
+                "score": "84%",
+                "title": "1693-11-12 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2836"
+            },
+            {
+                "score": "84%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "84%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "84%",
+                "title": "1688-02-05 (Huygens, Christiaan - Lannion, de)",
+                "id": "huyg003/2513"
+            },
+            {
+                "score": "84%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "84%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "84%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-02-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gallois, Jean (1632-1707)",
+        "pid": "huyg003/1924a",
+        "language": "French"
+    },
+    "pid": "huyg003/1924a",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.659\">Comme vous auez le principal interest, Monsieur, a un ecrit que Monsieur <span class=\"upername\">de la Reynie</span> m'envoia hier pour scavoir de moy si je juge qu'on le puisse imprimer, i'ay trouu\u00e9 \u00e0 propos de vous le communiquer. Je vous supplie de le voir, et si vous auez quelque auis \u00e0 me donner l\u00e0 dessus, vous m'obligerez de me le mander. Au reste je ne diray point que je vous aye fait voir cet ecrit, parce qu'il est \u00e0 propos que l'on voye qu'il s'est fait \u00e0 vostre insceu. Je suis Monsieur, vostre tres humble et tres obeissant seruiteur</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Gallois, Jean (1632-1707)\">Galloys</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Ce dimanche 26 f\u00e9vrier.</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.604\">Dans le dernier Journal d'Angleterre que je receus hier, il y a une maniere de trouuer les tangentes des lignes courbes, qui est ce me semble, la mesme que vous proposastes il y a cinq ans \u00e0 l'Academie. J'ay cru que ie deuois vous en donner auis, de peur que vous n'ayez pas encore v\u00fb ce Journal.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.899\">Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens</span>.</p>\n</div>\n"
+}

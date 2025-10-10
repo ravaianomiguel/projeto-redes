@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664 (Campani, Giuseppe - Huygens, Christiaan)",
+                "id": "huyg003/1305"
+            },
+            {
+                "score": "59%",
+                "title": "1665-09-26 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/1473"
+            },
+            {
+                "score": "58%",
+                "title": "1677-12-11 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2112"
+            },
+            {
+                "score": "58%",
+                "title": "1677-12 (R\u00f6mer, Ole - Acad\u00e9mie des Sciences)",
+                "id": "huyg003/2116"
+            },
+            {
+                "score": "56%",
+                "title": "1677-09-30 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2104"
+            },
+            {
+                "score": "51%",
+                "title": "1678-02 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2115"
+            },
+            {
+                "score": "49%",
+                "title": "1658-10-26 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0540"
+            },
+            {
+                "score": "49%",
+                "title": "1670-05 (Cassini, Giovanni Domenico - Huygens, Christiaan)",
+                "id": "huyg003/1809"
+            },
+            {
+                "score": "46%",
+                "title": "1677-12-03 (R\u00f6mer, Ole - Huygens, Christiaan)",
+                "id": "huyg003/2110"
+            },
+            {
+                "score": "45%",
+                "title": "1677-11-11 (Huygens, Christiaan - R\u00f6mer, Ole)",
+                "id": "huyg003/2108"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664",
+        "extraFields": [],
+        "appendixOf": "huyg003/1303",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Campani, Giuseppe (1635-1715)",
+        "pid": "huyg003/1305",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1305",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.099\">Romae nonis Julij 1664. delineatae phases sunt inuerse sitae.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.150\">Julij die 30 hora 2\u00bd noctis latiorem Jouis fasciam perambulabant maculae duae obscuriores quas celeberrimus astronomus <span class=\"upername\">Cassinius</span> authori primum indigitauit easque vmbras satellitum dixit Jouem subeuntium, qui deinde ab ejus occiduo margine vero emergere visi sunt.</p>\n</div>\n"
+}

@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "possum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-09-17 (Huygens, Constantijn - Spanheim, Ezechi\u00ebl)",
+                "id": "huyg001/6465"
+            },
+            {
+                "score": "56%",
+                "title": "1662-06-02 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5828"
+            },
+            {
+                "score": "55%",
+                "title": "1659-03-27 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0602"
+            },
+            {
+                "score": "55%",
+                "title": "1685-08-10 (Hamel, Jean Baptiste du - Huygens, Christiaan)",
+                "id": "huyg003/2390"
+            },
+            {
+                "score": "55%",
+                "title": "1662-11-21 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/5970"
+            },
+            {
+                "score": "54%",
+                "title": "1691-03-12 (Huet, Pierre Daniel - Huygens, Christiaan)",
+                "id": "huyg003/2665"
+            },
+            {
+                "score": "54%",
+                "title": "1632-03-05 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1749"
+            },
+            {
+                "score": "54%",
+                "title": "1690-02-28 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2567"
+            },
+            {
+                "score": "54%",
+                "title": "1662-04-17 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/5795"
+            },
+            {
+                "score": "54%",
+                "title": "1663-04-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6074"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-09-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Frankfurt am Main (de)",
+        "recipientLoc": "[Gen\u00e8ve (ch)]",
+        "recipient": "Spanheim, Ezechi\u00ebl (1629-1710)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6465",
+        "language": "French"
+    },
+    "pid": "huyg001/6465",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.445\">Je ne s\u00e7ay ce qui arrivera cy apres, mais jusques \u00e0 present toutes les eaux du Rhin, qui sont si rapides, n'ont p\u00fb m'amener hors de la port\u00e9e de mes importunitez en vostre endroit. En voyci une recharge inopin\u00e9e, mais consolez vous, comme faict <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Seneque</span> de la mort: <span class=\"i\">Illam</span>, <span class=\"i\">inquit</span>, <span class=\"i\">si possum ferre</span>, <span class=\"i\">levis est</span>, <span class=\"i\">si non possum</span>, <span class=\"i\">brevis</span>. Car je pretens de faire fin de vous tourmenter apres que vous aurez voulu prendre la peine de rendre ce pacquet \u00e0 S.A.E. .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">F[ranc]fort, le 7/17 Sept. 1665.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "spatio",
+            "lhm",
+            "quadratorum",
+            "rectangulum",
+            "verl",
+            "subtangens",
+            "asymptoto",
+            "aequatur",
+            "vdml",
+            "vdf",
+            "subtangentem",
+            "logarithmica",
+            "logarithmicae",
+            "distantia",
+            "applicatis",
+            "summa",
+            "hyperbolicum",
+            "asymptoton",
+            "puncto",
+            "solido"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-12-18 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2780"
+            },
+            {
+                "score": "82%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "82%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "81%",
+                "title": "1691-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2763"
+            },
+            {
+                "score": "80%",
+                "title": "1690-09 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2490"
+            },
+            {
+                "score": "79%",
+                "title": "1678 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/LXVI"
+            },
+            {
+                "score": "78%",
+                "title": "1692-12 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2779"
+            },
+            {
+                "score": "78%",
+                "title": "1691 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2661"
+            },
+            {
+                "score": "78%",
+                "title": "1692-10 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2781"
+            },
+            {
+                "score": "78%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-12-18",
+        "extraFields": [],
+        "appendixOf": "huyg003/2777",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2780",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2780",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill96.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill96.gif\"/></div></p>\n<p lang=\"en\" n=\"p2\" r=\"1.665\">2<span class=\"i\">aaz</span>/<span class=\"i\">aa</span>-<span class=\"i\">zz</span>=<span class=\"i\">y</span>, MH.</p>\n<p lang=\"it\" n=\"p3\" r=\"1.082\">Aequatio Curvae LH:</p>\n<ul lang=\"?\">\n<li><span class=\"i\">zzy</span>+2<span class=\"i\">aaz</span>=<span class=\"i\">aay</span>; sit <span class=\"i\">\u03c9z</span>/<span class=\"i\">a</span>=<span class=\"i\">y</span></li>\n<li><span class=\"i\">zzz\u03c9</span>/<span class=\"i\">a</span>+2<span class=\"i\">aaz</span>=<span class=\"i\">a\u03c9z</span></li>\n<li><span class=\"i\">zz\u03c9</span>+2<span class=\"i\">a</span><span class=\"sup\">3</span>=<span class=\"i\">aa\u03c9</span></li>\n<li><span class=\"i\">zz</span>=<span class=\"i\">aa\u03c9</span>-2<span class=\"i\">a</span><span class=\"sup\">3</span>/<span class=\"i\">\u03c9</span>; 2<span class=\"i\">a</span><span class=\"sup\">3</span>/<span class=\"i\">aa</span>-<span class=\"i\">zz</span>=<span class=\"i\">\u03c9</span> [MD]</li>\n</ul>\n<p lang=\"la\" n=\"p4\" r=\"1.207\">Ergo <span class=\"i\">\u03c9</span> sunt erectae in spatio VDML, quod potest quoque ad quadraturam hyperbolae reduci. Sed hic nihil opus est.</p>\n\n<p lang=\"?\" n=\"p5\" r=\"1.021\">Sit <span class=\"i\">zz</span>=<span class=\"i\">a\u03b2</span>; <span class=\"i\">zz</span>/<span class=\"i\">a</span>=<span class=\"i\">\u03b2</span>, FE.</p>\n<ul lang=\"it\">\n<li><span class=\"i\">a\u03b2</span>=<span class=\"i\">aa\u03c9</span>-2<span class=\"i\">a</span><span class=\"sup\">3</span>/<span class=\"i\">\u03c9</span></li>\n<li><span class=\"i\">\u03c9\u03b2</span>+2<span class=\"i\">aa</span>=<span class=\"i\">a\u03c9</span></li>\n<li>2<span class=\"i\">aa</span>=<span class=\"i\">a\u03c9</span>-<span class=\"i\">\u03b2\u03c9</span>.</li>\n</ul>\n<p lang=\"la\" n=\"p6\" r=\"1.206\"><span class=\"i\">\u03b2</span> ergo est applicata in hyperbola ad perpend. asymptoto, FL; <span class=\"i\">\u03c9z</span>=<span class=\"i\">ay</span>. Ergo si haberem <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">\u03c9z</span> haberem quoque <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">ay</span> unde et <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">y</span>, hoc est quadraturam quaesitam.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.185\">Haberem <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">\u03c9z</span> si haberem <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">zz</span> in spatio VDF. Quod sic ostenditur <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">\u03c9z</span> est ungula super spatio VDML abscissa per LVF angulo semirecto; cui ungulae aequatur \u00bd summa quadratorum ab rectis in rectangulo LFDM ad FL applicatis, minus \u00bd summa quadratorum ab applicatis ad FV in spatio curvilinea VDF.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.150\">Porro haec posterior \u00bd summa aequatur solido cujus basis est spatium hyperbolicum EVF altitudo=\u00bd FC sive \u00bd <span class=\"i\">a</span>; quia ubique <span class=\"i\">\u03b2</span>=<span class=\"i\">zz</span>/<span class=\"i\">a</span> ideoquesingula \u00bd <span class=\"i\">\u03b1\u03b2</span>==\u00bd <span class=\"i\">zz</span>, nempe earum <span class=\"i\">z</span> quae sunt in spatio DVF applicatae ad FV.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.261\">Sed prior \u00bd summa quadratorum ab rectis in\u00b7\u25ad FDML, aequatur toti \u25ad<span class=\"sup\">o</span> EFLR ducto in altitudem \u00bd <span class=\"i\">a</span>, quia videlicet proportionales CF, DF, EF. Ergo differentia dictarum \u00bd summarum quadratorum aequabitur solido cujus basis spatium hyperb. EVLR, altitudo \u00bd <span class=\"i\">a</span>; quod igitur=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">\u03c9z</span>, hoc est <span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">ay</span>; sive spatio LHM in <span class=\"i\">a</span>.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.169\">Itaque cum spat. hyperbolicum VERL in \u00bd <span class=\"i\">a</span> sit=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">\u03c9z</span>=<span class=\"figure\"><img alt=\"[huyg003oeuv10fi32.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi32.gif\"/></span> <span class=\"i\">ay</span>: Erit spat. LHM=\u00bd sp. VERL.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"la\" n=\"p11\" r=\"1.248\">Si describeretur Logarithmica cujus subtangens AS=\u221a2<span class=\"i\">aa</span>, quantum est latus quadrati in angulo hyperbolae TVE. ET ad illam applicarentur duae rectae\nrationem habentes quam DM ad VL, hoc est quam <span class=\"i\">\u03c9</span> ad 2<span class=\"i\">a</span>, vel quam MH ad 2LM, hoc est quam <span class=\"i\">y</span> ad 2<span class=\"i\">z</span>, istarum rectarum distantia in asymptoto Logarithmicae ducta in AS subtangentem, faceret rectangulum=spatio hyperbolico VERL quod duplum esset spatii LHM. Si vero in logarithmica cujus subtangens LA sive <span class=\"i\">a</span> duae rectae in eadem dicta proportione statuantur ad asymptoton, earum distantia ducta in subtangentem AL, faciet rectangulum dimidium prioris, quia alterum illud rectangulum erit ad hoc in duplicata ratione laterum. Ergo posterius rectangulum fiet aequale spatio LHM. Hinc brevissima constructio.</p>\n<p lang=\"la\" n=\"p12\" r=\"1.093\">Ductu enim tangente in L puncto curvae LH (sumpta nempe AB dupla LA) \u00e0 puncto <span class=\"i\">\u03c0</span> ubi secat applicatum MH ducatur asymptoto parallela ad Logarithmicam <span class=\"i\">\u03c1\u03c3</span> cujus subtangens=LA, eique occurrat in <span class=\"i\">\u03c1</span>. Item \u00e0 puncto H similis parallela occurrat Logarithmicae eadem in <span class=\"i\">\u03c3</span>. Jam distantia [<span class=\"i\">\u03c1\u03c4</span>] duarum perpendicularium in asymptoton ex punctis <span class=\"i\">\u03c1</span> et <span class=\"i\">\u03c3</span> ductarum cum recta LA faciet rectangulum aequale spatio LMH.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.143\">Convenit cum quadratura Hospitalij sed est brevior conctructio.</p>\n</div>\n</div>\n"
+}

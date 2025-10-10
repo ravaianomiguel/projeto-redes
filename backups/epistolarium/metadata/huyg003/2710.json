@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "secantium",
+            "summam",
+            "summa",
+            "singulos",
+            "totidem",
+            "gradus",
+            "graduum",
+            "major",
+            "radiorum",
+            "aufertur",
+            "producto",
+            "ratio",
+            "auferatur",
+            "duplicemus",
+            "auferamus",
+            "radios",
+            "proxime",
+            "pauxillo",
+            "auferendo",
+            "vera"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2710"
+            },
+            {
+                "score": "73%",
+                "title": "1690-11 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2634"
+            },
+            {
+                "score": "73%",
+                "title": "1693-07 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2811"
+            },
+            {
+                "score": "70%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "69%",
+                "title": "1659-01-26 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0577"
+            },
+            {
+                "score": "69%",
+                "title": "1654-01-03 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/0172"
+            },
+            {
+                "score": "69%",
+                "title": "1691-08 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2694"
+            },
+            {
+                "score": "68%",
+                "title": "1654-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0204"
+            },
+            {
+                "score": "68%",
+                "title": "1653-03-06 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0153"
+            },
+            {
+                "score": "68%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691~",
+        "extraFields": [],
+        "appendixOf": "huyg003/2709",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2710",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2710",
+    "text": "\n<div class=\"letter\">\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 I.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.073\">Ad inveniendam summam secantium ad angulos crescentes uno gradu, vel gradu dimidio vel 4<span class=\"sup\">a</span> parte, vel 8<span class=\"sup\">a</span>. vel 16. etc.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill46.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill46.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.407\">Summa secantium ad singulos gradus superat summam totidem secantium ad angulos dimidio gradu minores, paulo plus quam dimidi\u00e2 CD, qua maxima priorum secantium superat radium cum omnes differentiolae secantium <span class=\"i\">de</span> sint paulo plus quam dimidiae differentiolarum <span class=\"i\">oe</span>, quae simul faciunt DC totam.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.460\">Ergo si duplicetur summa secantium ad singulos gradus, et \u00e0 producto auferatur tantum dimidia differentia CD, habebimus pauxillo plus quam summam secantium ad singulos semigradus. Quod si jam rursus duplicemus hanc summam, et a producto auferamus dimidium DC, habebimus proxime, et pauxillo plus, quam summam secantium ad singulos graduum quadrantes.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.475\">Et rursus si hanc summam duplicemus et a producto auferamus dimidium DC, habebimus summam proximam majorem secantium ad singulos graduum octantes; atque ita porro.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.336\">Sit summa secantium ad singulos gradus=<span class=\"i\">s</span>; dimidia DC=<span class=\"i\">d</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.136\"><table>\n<tr>\n<td>Ergo secunda summa=2<span class=\"i\">s</span>-<span class=\"i\">d</span> secantium ad \u00bd gr.</td>\n<td>} vera major.</td></tr>\n<tr>\n<td>et tertia+4<span class=\"i\">s</span>-3<span class=\"i\">d</span> secantium ad \u00bc gr.</td>\n<td>} vera major.</td></tr>\n<tr>\n<td>et quarta=8<span class=\"i\">s</span>-7<span class=\"i\">d</span> secantium ad \u215b gr.</td>\n<td>} vera major.</td></tr>\n<tr>\n<td>et quinta=16<span class=\"i\">s</span>-15<span class=\"i\">d</span> secantium ad 1/16 gr.</td>\n<td>} vera major.</td></tr>\n</table></p>\n<p lang=\"la\" n=\"p8\" r=\"1.394\">Sed quia semper tantum unam <span class=\"i\">d</span> amplius auferendo, oritur <span class=\"i\">s</span>-<span class=\"i\">d</span> multiplex per numerum competentem progressionis 1, 2, 4, 8, 16, etc.+<span class=\"i\">d. d</span> autem infinite parvum fit respectu multiplicis <span class=\"i\">s</span>: hinc patet multiplicem <span class=\"i\">s</span>-<span class=\"i\">d</span>, seu <span class=\"i\">ms</span>-<span class=\"i\">md</span>, tandem accipi posse pro <span class=\"i\">ms</span>-<span class=\"i\">md</span>+<span class=\"i\">d. m</span> numerus seriei 1, 2, 4, 8, 16 etc.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.423\">Itaque si velim comparare primum summam secantium ad gradus integros, cum summa totidem radiorum, erit earum ratio ut <span class=\"i\">s</span> ad <span class=\"i\">nr</span> ponendo <span class=\"i\">n</span>=numero graduum in arcu proposito; at si velim comparare summam secantium ad infinite parvas particulas graduum, cum summa totidem radiorum, earum ratio erit proxime quam <span class=\"i\">ms</span>-<span class=\"i\">md</span> ad <span class=\"i\">nmr</span>, hoc est quam <span class=\"i\">s</span>-<span class=\"i\">d</span> ad <span class=\"i\">nr</span>; cum alioqui ratio ista esset ut <span class=\"i\">s</span> ad <span class=\"i\">nr</span>.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.541\">Itaque cum ad arcum 45 gr. summa secantium ad gradus singulos seu <span class=\"i\">s</span>, sit inventa 507081503 ad datum radium 10000000 et totidem radii faciant 450000000=<span class=\"i\">nr. d</span> autem seu \u00bd DC tunc sit 2071068: Si ab <span class=\"i\">s</span> auferatur haec <span class=\"i\">d</span>, fiet 505010435 quae ad 450000000 proxime majorem rationem habebunt quam summa secantium crescentium cum minimis particulis graduum, usque ad 45 gradus ad summam totidem radiorum.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.391\">Sed adhuc propius accedemus si sit <span class=\"i\">s</span> summa secantium ad singulos dimidios gradus quam invenimus additione ex tab. sinuum esse 1012061091; tunc enim <span class=\"i\">n</span>=90 et <span class=\"i\">nr</span>=900000000 et <span class=\"i\">s</span>-<span class=\"i\">d</span>=1009990023. Eritque ratio summae secantium ad minimas particulas graduum ad summam totidem radiorum proxime major ut 1009990023 ad 900000000, hoc est ut 504995012 ad 450000000.</p>\n</div>\n<div class=\"section\">\n<h4 lang=\"?\">\u00a7 II.</h4>\n<p lang=\"la\" n=\"p12\" r=\"1.251\">Inventio termini minoris summae infin. secantium ad totidem radios.</p>\n<p n=\"p13\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill47.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill47.gif\"/></div></p>\n<p lang=\"la\" n=\"p14\" r=\"1.149\">Ut GD ad DI differentiam inter DA, EA ita sit CD ad aliam P. H\u00e2c ablat\u00e2 a summa secantium DA, HA, KA, reliquum minus erit summa secantium EA, LA, MA.</p>\n<p lang=\"la\" n=\"p15\" r=\"1.112\">Adeoque si a dupla summa secantium DA, HA, KA auferatur P, reliquum minus erit summ\u00e2 tangentium DA, EA, HA, LA, KA, MA. Unde (per progressionem sicut pag. 26 lib. G) erit ratio summae secantium DA, HA, KA, minus P, ad totidem radios, semper minor ratione infinitarum secantium ad totidem radios.</p>\n<p lang=\"la\" n=\"p16\" r=\"1.449\">Ratio est quod auferendo DI ab DA, fit quidem EA, sed in caeteris nimium aufertur, cum ab HN ex. gratia aufertur pars proportionalis ejus in eadem ratione GD ad DI. Hoc autem fit in caeteris omnibus secantium primarum differentiis, quandoquidem totius CD pars proportionalis ejusmodi aufertur.</p>\n<p lang=\"it\" n=\"p17\" r=\"1.121\"><table>\n<tr>\n<td>sec. 45<span class=\"sup\">o</span></td>\n<td>14142136</td>\n<td>14142136</td></tr>\n<tr>\n<td>sec. 44<span class=\"sup\">o</span> 30\u2032</td>\n<td>14020321 sec. 44<span class=\"sup\">o</span> 45\u2032</td>\n<td>14080831</td></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>121815 GD:</td>\n<td>61305 DI=4142136 DC: 2084584</td></tr>\n<tr>\n<td/>\n<td>1012061091</td>\n<td/></tr>\n<tr>\n<td/>\n<td>2084584</td>\n<td/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td/>\n<td>1009976507</td>\n<td/></tr>\n<tr>\n<td/>\n<td>3</td>\n<td/></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td/></tr>\n<tr>\n<td/>\n<td>3029929521 minor vero</td>\n<td>30299392 verus</td></tr>\n<tr>\n<td/>\n<td>30299392 verus</td>\n<td>30299700 major</td></tr>\n<tr>\n<td/>\n<td>_____</td>\n<td>_____</td></tr>\n<tr>\n<td/>\n<td>97 diff.<span class=\"sup\">a</span></td>\n<td>308 diff.<span class=\"sup\">a</span></td></tr>\n</table></p>\n<p lang=\"la\" n=\"p18\" r=\"1.302\">minor terminus propior quam terminus major.</p>\n</div>\n</div>\n"
+}

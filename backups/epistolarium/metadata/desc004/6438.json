@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-05-27 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6438"
+            },
+            {
+                "score": "78%",
+                "title": "1645-05-26 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6475"
+            },
+            {
+                "score": "76%",
+                "title": "1645-02-07 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6458"
+            },
+            {
+                "score": "76%",
+                "title": "1645-09-29 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/6502"
+            },
+            {
+                "score": "73%",
+                "title": "1644-01-08 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6423"
+            },
+            {
+                "score": "73%",
+                "title": "1645-05-05 (Descartes, Ren\u00e9 - Andreae, Tobias)",
+                "id": "desc004/6471"
+            },
+            {
+                "score": "73%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "72%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "72%",
+                "title": "1644-04-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6433"
+            },
+            {
+                "score": "72%",
+                "title": "1645-08-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/6493"
+            },
+            {
+                "score": "71%",
+                "title": "1644-01-15 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6424"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "professeur"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Andreae, Tobias (1604-1676)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Groningen (nl)",
+        "pid": "desc004/6438",
+        "extra": {
+            "alt_id": [
+                "AM6-150-438",
+                "AT349",
+                "EJB482"
+            ]
+        },
+        "date": "1644-05-27",
+        "language": "French"
+    },
+    "pid": "desc004/6438",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.340\">\u00abM. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> jugeant que <span class=\"rpername\" title=\"Schoock, Martinus (1614-1669)\">Schoockius</span>, sa partie, et\n<span class=\"rpername\" title=\"Voetius, Gisbertus (1589-1676)\">Voetius</span>, qui se faisait solliciteur pour lui, ne s'endormiraient\npas pendant son voyage de France, et t\u00e2cheraient de profiter de son absence, avait \u00e9crit, le 27 de Mai, \u00e0 un Professeur de Groningue, nomm\u00e9 le sieur <span class=\"i\"><span class=\"rpername\" title=\"Andreae, Tobias (1604-1676)\">Tobie d'Andr\u00e9</span>,</span> qu'il\nn'avait vu qu'une seule fois de sa vie, mais en qui il avait\nremarqu\u00e9 assez de bonne volont\u00e9 pour le servir. Il avait\npri\u00e9 ce Professeur de lui donner avis de tout ce qui se passerait, par l'adresse de M. <span class=\"rpername\" title=\"Hogelande, Cornelis van (1590-1662)\">de Hoogelande</span>, son correspondant\n\u00e0 Leyde, pendant qu'il serait hors des Provinces unies.\u00bb</p>\n</div>\n"
+}

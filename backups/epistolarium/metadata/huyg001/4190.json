@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-11-01 (Graswinckel, Dirck - Huygens, Constantijn)",
+                "id": "huyg001/4190"
+            },
+            {
+                "score": "73%",
+                "title": "1645-10-27 (Huygens, Constantijn - Graswinckel, Dirck)",
+                "id": "huyg001/4174"
+            },
+            {
+                "score": "39%",
+                "title": "1678-11-10 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2147"
+            },
+            {
+                "score": "35%",
+                "title": "1678-12-15 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2153"
+            },
+            {
+                "score": "34%",
+                "title": "1679-11-14 (Leeuwenhoek, Antoni van - Velthuysen, Lambert van)",
+                "id": "leeu027/0052"
+            },
+            {
+                "score": "34%",
+                "title": "1678-07-28 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2131"
+            },
+            {
+                "score": "33%",
+                "title": "1679-08-10 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2184"
+            },
+            {
+                "score": "32%",
+                "title": "1678-08-25 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2134"
+            },
+            {
+                "score": "31%",
+                "title": "1679-06-08 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2175"
+            },
+            {
+                "score": "28%",
+                "title": "1679-01-12 (Huygens, Susanna - Huygens, Christiaan)",
+                "id": "huyg003/2157"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Graswinckel, Dirck (1601-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Hulst (nl)]",
+        "pid": "huyg001/4190",
+        "extra": {},
+        "date": "1645-11-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4190",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.094\">Hierbij gaat de thee. Voor u heb ik alles over.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Kal. Nov. 1645. Hagae.</p>\n</div>\n</div>\n"
+}

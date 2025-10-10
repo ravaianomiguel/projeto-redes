@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1653-01-25 (Huygens, Constantijn - Zuerius Boxhorn, Marcus)",
+                "id": "huyg001/5268"
+            },
+            {
+                "score": "48%",
+                "title": "1625-05-27 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0268"
+            },
+            {
+                "score": "46%",
+                "title": "1644-07-14 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/3613"
+            },
+            {
+                "score": "46%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "46%",
+                "title": "1679-03-11 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7109"
+            },
+            {
+                "score": "46%",
+                "title": "1639-09-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4302"
+            },
+            {
+                "score": "46%",
+                "title": "1659-02-22 (Huygens, Christiaan - Conradus, Balthasar)",
+                "id": "huyg003/0590"
+            },
+            {
+                "score": "46%",
+                "title": "1614-05-13 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0338"
+            },
+            {
+                "score": "46%",
+                "title": "1659-12-19 (Boulliau, Isma\u00ebl - Medici, Leopoldo de)",
+                "id": "huyg003/0697"
+            },
+            {
+                "score": "46%",
+                "title": "1600 (Groot, Hugo de - Vulcanius, Bonaventura)",
+                "id": "groo001/0014"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "heinsium"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Zuerius Boxhorn, Marcus (1612-1653)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg001/5268",
+        "extra": {},
+        "date": "1653-01-25",
+        "language": "Latin"
+    },
+    "pid": "huyg001/5268",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.325\">Hierbij gaan eenige versjes van mij.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">IIX Cal. Feb. 1653.</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.191\">Waarom antwoordt <span class=\"rpername\" title=\"Saumaise, Claude de (1588-1653)\">Salmasius</span> mij niet? \u2018<span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsium</span>, quamdiu spirat, quaeso te, meminiscamur <span class=\"rpername\" title=\"Heinsius, Dani\u00ebl (1580-1655)\">Heinsium</span> esse. Inscripsi et illi chartulas, ut, sive capiatur his, sive non capiat, veluti ad aram putris ac vetusti numinis deponantur.\u2019</p>\n</div>\n"
+}

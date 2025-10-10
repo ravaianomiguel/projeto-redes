@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "ridiculus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-08 (Gottignies, Gilles-Fran\u00e7ois de - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0787"
+            },
+            {
+                "score": "75%",
+                "title": "1642-09-07 (Descartes, Ren\u00e9 - Bourdin, Pierre)",
+                "id": "desc004/5352"
+            },
+            {
+                "score": "75%",
+                "title": "1645-07 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/6488"
+            },
+            {
+                "score": "74%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "74%",
+                "title": "1644-03-15 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6765"
+            },
+            {
+                "score": "74%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "74%",
+                "title": "1613-11-23 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0305"
+            },
+            {
+                "score": "74%",
+                "title": "1643-06-09 (Colvius, Andreas - Descartes, Ren\u00e9)",
+                "id": "desc004/5382"
+            },
+            {
+                "score": "74%",
+                "title": "1617-11-08 (Lingelsheim, Georg Michael - Groot, Hugo de)",
+                "id": "groo001/0538"
+            },
+            {
+                "score": "73%",
+                "title": "1640-09-18 (Sarrau, Claude - Groot, Hugo de)",
+                "id": "groo001/4840"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-08",
+        "extraFields": [],
+        "appendixOf": "huyg003/0786",
+        "appendices": [],
+        "senderLoc": "[Roma (it)]",
+        "recipientLoc": "[Gent (be)]",
+        "recipient": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "sender": "Gottignies, Gilles-Fran\u00e7ois de (1630-1689)",
+        "pid": "huyg003/0787",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0787",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.167\">Scripseram alias quae h\u00eec passim spargebat <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachius Diuinus</span>; montes parturire videbantur, et tandem natus est ridiculus mus: paruus scilicet libellus, qui saltem hoc ex capite dicj meretur ridiculus, quod latin\u00e8 scriptus sit et <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachium</span> authorem sui asserat, qui ne verbum quidem latinae linguae jntelligit.</p>\n</div>\n"
+}

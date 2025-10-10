@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-09-07 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0332"
+            },
+            {
+                "score": "63%",
+                "title": "1658 (Wren, Christopher - Neile, Paule)",
+                "id": "huyg003/0934"
+            },
+            {
+                "score": "62%",
+                "title": "1656-04-17 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0280"
+            },
+            {
+                "score": "59%",
+                "title": "1661-12 (Fr\u00e9nicle de Bessy, Bernard - Wren, Christopher)",
+                "id": "huyg003/0970"
+            },
+            {
+                "score": "56%",
+                "title": "1656-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0318"
+            },
+            {
+                "score": "54%",
+                "title": "1656-08-22 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0326"
+            },
+            {
+                "score": "53%",
+                "title": "1656-04-01 (Wallis, John - Huygens, Christiaan)",
+                "id": "huyg003/0277"
+            },
+            {
+                "score": "53%",
+                "title": "1658-10-26 (Hevelius, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/0540"
+            },
+            {
+                "score": "52%",
+                "title": "1656-05 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0294"
+            },
+            {
+                "score": "52%",
+                "title": "1664-12-02 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1304"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": "huyg003/0331",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Hevelius, Johannes (1611-1687)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Gdansk (pl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0332",
+        "extra": {},
+        "date": "1656-09-07",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0332",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.280\"><span class=\"math\">aaaaa b ccc d eeee g h iiiiiiiiii ll mm nnnnn ooo p q rrrrrr ssss ttttt uuuuuuu</span>.\nIntegra phasium Saturni revolutio absolvitur quindecim circiter annis 62.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p2\" r=\"1.216\">Studiosissimus <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Johannes Hevelius</span>. Consul Gedanensis.</p>\n</div>\n</div>\n"
+}

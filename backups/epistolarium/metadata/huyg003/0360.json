@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-12-20 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/0360"
+            },
+            {
+                "score": "82%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "82%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "82%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "82%",
+                "title": "1630-06-02 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1513"
+            },
+            {
+                "score": "81%",
+                "title": "1642-11-29 (Groot, Hugo de - Hogerbeets, Adriaen)",
+                "id": "groo001/5972"
+            },
+            {
+                "score": "81%",
+                "title": "1627-07-10 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1156"
+            },
+            {
+                "score": "81%",
+                "title": "1621-07-20 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0666"
+            },
+            {
+                "score": "81%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "81%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0360",
+        "extra": {},
+        "date": "1656-12-20",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0360",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"la\">\nQui Tua cumque meis impendes otia, lector;<br/>\nUna fer autoris frons sit et una Libri.<br/>\nSi pater es, cape quod cupias: cui Filius ortum<br/>\nDebet, huic vitam prorogat arte Patri,<br/>\nQuanta fides, quantae virtutis dextra, Parentem<br/>\nQuem satis est vivum velle, vetare mori!<br/>\n</div>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">20 Dec. 1656.</p>\n</div>\n</div>\n"
+}

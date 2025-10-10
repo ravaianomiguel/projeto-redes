@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "florentini",
+            "apollonii",
+            "prodiisse",
+            "apollonium",
+            "jampridem",
+            "prodiit",
+            "observationes",
+            "terrarum",
+            "operis",
+            "toto",
+            "quicquid",
+            "literarum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-06-26 (Heinsius, Nicolaas - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0757a"
+            },
+            {
+                "score": "84%",
+                "title": "1661-12-27 (Heinsius, Nicolaas - Dati, Carlo Roberto)",
+                "id": "huyg003/0936"
+            },
+            {
+                "score": "84%",
+                "title": "1639-09-03 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/4279"
+            },
+            {
+                "score": "84%",
+                "title": "1660-07-30 (Boulliau, Isma\u00ebl - Heinsius, Nicolaas)",
+                "id": "huyg003/0762a"
+            },
+            {
+                "score": "83%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "83%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "83%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "83%",
+                "title": "1634-08-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1946"
+            },
+            {
+                "score": "83%",
+                "title": "1612-02-27 (Bertius, Petrus - Groot, Hugo de)",
+                "id": "groo001/0224B"
+            },
+            {
+                "score": "83%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-06-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/0757a",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0757a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\"><span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Ismaeli Bullialdo</span> Viro Clarissimo <span class=\"rpername\" title=\"Heinsius, Nicolaas (1620-1681)\">Nicolaus Heinsius</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.351\">Spes jampridem cum facta nobis sit, vir celeberrime, de tuo in hocse terrarum tractus excursu, intermisi scriptionis officium, ne inani verborum ambage traherem et frustrarer accinctum itineri, quem jam jam nobis adfuturum augurabar. Sed cum differri profectionem in dies agnoscam, in antecessum quicquid hoc est alloquii ab homine tui studiosissimo habe, praesertim cum ad jucundissimas literas tuas die quinto mensis Martii proxime elapsi exaratas responsis nihil hactenus pararim. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenio</span> nostro gratias egisse Principem Hetruscorum <span class=\"rpername\" title=\"Medici, Leopoldo de (1617-1675)\">Leopoldum</span> pro Systemate Saturnio noli persuasum habere, ut credas. Falsus omnino rumor ille fuit, qui virum illustrissimum induxit, ut id tibi nunciaret. Aliud scis comitatis legem postulasse; nec officii neglecti rationem ullam excogitare possum. Nisi quod aut indignatus est frigidius in ipso scripto <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galileum</span> suum laudari, aut quod terrarum motum asserenti veritus est subscribere hac tempestate, qua ad honores ecclesiasticos in aul\u00e2 Romana creditur aspirare. Quicquid sit, ego litem istam meam non facio. Peti a <span class=\"rpername\" title=\"Dati, Carlo Roberto (1619-1676)\">Carolo Dato</span> nostro, ut ingenue causas silentii mihi aperiret, sed is, cum frequenter me per literas conveniat, et caetera accuratus sit, hic tamen Harpocratem agit. Interim Itali in amicum nostrum insurgunt magno conatu, jamque Bononiam cecinisse signa intelligo, <span class=\"i\">ac librum</span>\n<span class=\"i\">prodiisse \u1f10\u03c1\u03b9\u03c2\u03b9\u03f0\u1f78\u03bd, quem alius mox sit excepturus, ab <span class=\"rpername\" title=\"Divini, Eustachio (1610-1685)\">Eustachio Divino</span>, et <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Honorato Fabro</span></span> conjunctis operis contextus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.294\">Nos Schotenum nuper extulimus, magno cum mathematicorum studiorum damno. Prodiit proximis diebus in hac civitate Florentinum Concilium graece descriptum a delegatis ecclesiae orientalis, qui ipsi Synodo interfuerunt. Caeterum cum haec historia multum sit diversa ab illa narratione, quam Romae jam pridem prodiisse haud ignoras, cumque in contraria omnia abeat, ac manifeste obloquatur iis commentariis quam immenso molimine <span class=\"i\">Leo <span class=\"upername\">Allatius</span></span> <span class=\"i\">de perpetuo</span> utriusque <span class=\"i\">ecclesiae consensu divulgavit</span>, <span class=\"i\">turbas hinc non mediocres fore concitandas praevideo. <span class=\"rpername\" title=\"Gronovius, Johannes Fredericus (1611-1671)\">Gronovius</span></span> noster <span class=\"rpername\" title=\"Seneca (4 BC-65)\">Senecae</span> Tragoedias plurimis locis castigatas ad fidem cum aliorum codicum tum Florentini optimi jam praelo commisit. <span class=\"i\">Tacitum</span> quoque partim a se, partim a <span class=\"rpername\" title=\"Lipsius, Justus (1547-1606)\">Lipsio</span> aliisque illustratum. Sed in Tacito minus laboris, credo, insumpsit. Audio etiam prodiisse doctissimum commentarium\n<span class=\"i\">Ratboldi <span class=\"upername\">Schelii</span></span> <span class=\"i\">de militia Roman\u00e2</span>, quem Amstelodamo indies hic expectamus. <span class=\"upername\">Ovidius</span> meus testudineo incedit gradu, idque typographorum culpa, cum in me jam nihil sit morae. <span class=\"i\">Florenti\u00e2 scribunt editionem</span> <span class=\"i\"><span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonii Pergaei</span> Arabicam valde urgeri.</span> Attulit nuper mihi ex ill\u00e2 urbe tabellarius observationes Geometricas <span class=\"rpername\" title=\"Viviani, Vincenzo (1622-1703)\">Vincentii Viviani</span>, quibus ille librum <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonii</span> quintum instaurare et supplere conjectur\u00e2 minime infelici est aggressus. De <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonio</span> tamen ipso mallem minus festinassent Florentini, quod in eadem Sparta adornanda jampridem occupetur <span class=\"i\">Clarissimus <span class=\"rpername\" title=\"Golius, Jacobus (1596-1667)\">Golius</span></span>, cui cum exhibuerim specimen operis <span class=\"i\">Florentini</span> is asseveravit mihi, non esse ipsum <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonium</span>, quem illi sint edituri, sed <span class=\"i\"><span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonii</span> compendium</span>, cum ipse <span class=\"rpername\" title=\"Apollonius (262 BC-190 BC)\">Apollonium</span> genuinum penes se Arabice extare affirmet.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.312\">Abiit hinc in Gallias praeterita hyeme doctissimus <span class=\"upername\">Gudius</span>, gente Holsatus, studia humaniorum literarum, quibus feliciter hactenus incumbit, promoturus. Is, si vobis etiamnum adest, et te convenire solet interdum, meo nomine quaeso meisque verbis salveat. Sollicitum me aliquamdiu habuit cura carissimi capitis, praesertim cum nihil toto, quo a nobis jam abest, tempore aut ad me aut ad alios amicos literarum dederit. Commendaram illum nostro Menagio. Sed ne ille quidem quicquam ad ista mihi reponit. qua tamen in re nihil insolenter fecit, sed antiquum obtinere mihi omnino est visus.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.335\">Si aut <span class=\"i\">Glossaria Labbaei</span> aut <span class=\"i\">Themistii nova</span> editio, aut quicquam hujus notum apud vos nuper prodiit, eorum exemplar ut tecum feras, etiam atque etiam rogo. Pretium librorum aut eo ipso, quo huc adveneris, momento tibi restituetur, aut jam nunc a me numerabitur, et Lutetiam ad te mittetur, si tempestivum est. Cur hoc a te sperare audeam, librariorum nostratium supinitate fit, qui libros apud vos editos toto nonnunquam biennio serius, quam fieri debebat, venales exponunt. De scriptis Theologicis minus sum sollicitus. <span class=\"i\">AElianum</span> tamen <span class=\"upername\">Fabri</span>, si jam publici iuris est factus, cupiam videre, et si qui <span class=\"i\">Menagianas ad Laertium</span>\n<span class=\"i\">observationes</span> typis descriptae sunt. Habes hic epistolium ad Clarissimum\n<span class=\"upername\">Medonium</span>, quod Tolosam perferri rogo cures. Vale, vir Eximie, et me tibi addictissimum amare perge.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Dabam Hagae Comitum A<span class=\"sup\">o</span>. CI\u0186I\u0186CLX a.d. XXVI Junii.</p>\n</div>\n</div>\n"
+}

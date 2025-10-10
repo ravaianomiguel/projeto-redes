@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "carmen",
+            "insuper",
+            "legi"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-03-31 (Wall, Hadrianus van der - Huygens, Christiaan)",
+                "id": "huyg003/1366"
+            },
+            {
+                "score": "83%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "83%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "82%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "82%",
+                "title": "1635-10-06 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2302"
+            },
+            {
+                "score": "82%",
+                "title": "1660-04 (Huygens, Constantijn - Graswinckel, Dirck)",
+                "id": "huyg001/5641"
+            },
+            {
+                "score": "82%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "82%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "82%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "82%",
+                "title": "1635-04-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2047"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-03-31",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1367",
+            "huyg003/1368"
+        ],
+        "senderLoc": "?",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Wall, Hadrianus van der (fl. 1665-1673)",
+        "pid": "huyg003/1366",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1366",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Wall, Hadrianus van der (fl. 1665-1673)\">Hadrianus Vander Wall</span> <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.280\">A quo tempore in Gallijs tu a patria procul hactenus abfuisti, Nobilissime <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugeni</span>, in Brabantia ego Spadanosque apud fontes et aquas Grani, nostraque demum in Nort-Hollandia potissimum degere coactus, nihil admodum rerum tuarum, quarum eram cupidissimus, potui inaudire. Tandem Hagam redux ut cognovi sospitem te super-esse et a morbo qualicunque liberatum valere, caussam unde et gauderem occasionemque cur tibi scriberem gratulabundus peroportunam mihi natam putavi; praesertim cum intelligerem aliquid novi operis te parturire, subiretque cogitatio fore ut huic forsan additum velles carmen meum cui tua praeclara inventa intexui. Ad omnem igitur eventum mitto illud quale legi optem, si et tu inter tua illud optes legi; siquidem inter Heinsiana adoptiva per absentiam meam non nimis feliciter editum video, tum ratione versuum aliter atque praescripseram ordine motorum, tum ob typothetarum menda et mutatiunculam non observatam; quae quidem negligi poterant, et ipsum item carmen insuper haberi si quidpiam quod te attinet insuper habendum aut negligendum putarem. Vale et salve, ac tui amantem ama.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.107\">Hagae pridie Kalendas Aprilis iterum discedens et post mensem unum aut duos reversurus.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chrestien Hughens de Zuylchem</span> &c. A Paris.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "binario",
+            "extractionem",
+            "radici",
+            "radix",
+            "vietae",
+            "radicum",
+            "numero",
+            "adriani",
+            "tabulae",
+            "propositae",
+            "apotomes",
+            "quaestio",
+            "binomij",
+            "inuentionem",
+            "infinitum",
+            "radicis",
+            "reducitur",
+            "casibus",
+            "aequationis",
+            "radicem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1661-12 (Fermat, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0947"
+            },
+            {
+                "score": "77%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Huygens, Christiaan)",
+                "id": "huyg003/1790"
+            },
+            {
+                "score": "69%",
+                "title": "1661-12-20 (Fr\u00e9nicle de Bessy, Bernard - Wallis, John)",
+                "id": "huyg003/0972"
+            },
+            {
+                "score": "68%",
+                "title": "1680 (Tschirnhaus, Ehrenfried Walther von - Huygens, Christiaan)",
+                "id": "huyg003/LXXII"
+            },
+            {
+                "score": "62%",
+                "title": "1662-08 (Huygens, Lodewijk - Huygens, Christiaan)",
+                "id": "huyg003/1052"
+            },
+            {
+                "score": "61%",
+                "title": "1659-08-01 (Boddens, Abraham - Huygens, Christiaan)",
+                "id": "huyg003/0644"
+            },
+            {
+                "score": "60%",
+                "title": "1655-06-05 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0223"
+            },
+            {
+                "score": "59%",
+                "title": "1661-03-09 (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0848"
+            },
+            {
+                "score": "58%",
+                "title": "1657-04-21 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0386"
+            },
+            {
+                "score": "57%",
+                "title": "1656-12-12 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0358"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1661-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "pid": "huyg003/0947",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0947",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.327\">Viro Clarissimo <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Huggenio</span> P.F.S.T.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.373\">Dum <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Francisci Vietae</span> celebre illud ad problema <span class=\"upername\">Adriani Romani</span> responsum accuratius anno superiore examinarem, et in uerba capitis sexti incidissem\nquibus profitetur subtilis ille mathematicus haud scire se an ipsemet <span class=\"upername\">Adrianus</span> nusquam proposuit aequationis genesim et symptomata pernouerit, subuereri cepi an ipsemet quoque <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vieta</span> aequationis illius famosae satis generalem tradiderit aut inuenerit solutionem.\nProponentis quippe <span class=\"upername\">Adriani Romani</span> uerba haec sunt, emendante <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Viet\u00e2</span>.\nDetur in numeris Algebricis 45 (1) - 3795 (3) + 95634 (5) - 1138500 (7) + 7811375 (9) - 34512075 (11) + 105306075 (13) - 232676280 (15) + 384942375 (17) - 488494125 (19) + 483841800 (21) - 378658800 (23) + 236030652 (25) - 117679100 (27) + 46955700 (29) - 14945040 (31) + 3764565 (33) - 740459 (35) + 11150 (37) - 12300 (39) + 945 (41) - 45 (43) + 1 (45) aequalis numero dato. Quaeritur ualor radicis. Sane perqu\u00e0m eleganter et doctissim\u00e8 suo more quaestionem propositam abduxit <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vieta</span> ad sectiones angulares et tabulam foeliciter construxit pagina 318 editionis <span class=\"upername\">Elzevirianae</span> ad quotlibet in infinitum terminos methodo qu\u00e2 usus est, facil\u00e8 extendendam cuius beneficio dignoscitur quaenam aequationes ad spetiales angulorum sectiones pertineant. Si enim in sedibus numerorum imparium sumatur prim\u00f2 1 <span class=\"i\">c</span> - 3 <span class=\"i\">n</span> aequalis numero dato qui non sit maior binario, reducitur quaestio ad trisectionem anguli: si deinde 1 <span class=\"i\">qc</span> - 5 <span class=\"i\">c</span> + 5 <span class=\"i\">n</span> aequetur numero dato\nqui non sit etiam binario maior, reducitur quaestio ad quintam sectionem anguli: Si 1 <span class=\"i\">qqc</span> - 7 <span class=\"i\">qc</span> + 14 <span class=\"i\">c</span> - 7 <span class=\"i\">n.</span> aequetur numero dato qui non sit item binario maior, reducitur quaestio ad sextam sectionem.\nEt si tabulam in infinitum extendas iuxta methodum a <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Viet\u00e2</span> praescriptam, terminus aequationis ab <span class=\"upername\">Adriano</span> propositae erit quadragesimus quintus tabulae.\nEt quaestionem ad inueniendam quadragesimam quintam anguli dati partem deducet.\nVerum obseruandum est in his omnibus aequationibus contingere, ut ijs solum ipsarum casibus inseruiant sectiones angulares et methodus <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietae</span> in quibus numerus datus cui proponitur aequandus quilibet in numeris Algebricis tabulae terminus binarium non excedit, ut iam diximus.\nSi enim numerus datus sit binario maior, silet statim omne sectionum angularium mysterium et ad quaestionis propositae solutionem inefficax dignoscitur.\nProposuerat tamen generaliter <span class=\"upername\">Adrianus</span> dato termino posteriore inueniendum esse priorem.\nAliunde igitur quam a <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Viet\u00e2</span> et a sectionibus angularibus petendum auxilium. proponatur in primo casu 1 <span class=\"i\">c</span> - 3 <span class=\"i\">n</span> aequari numero qui non sit binario maior, reducitur quaestio ad trisectionem ut iam indicauimus.\nSed si <span class=\"math\">1 c - 3 n</span> aequetur 4 vel alteri cuilibet numero binario maiori, tunc aequationis propositae solutionem per methodum <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> analystae expediunt. An autem in ulterioribus in infinitum casibus solutiones per radicum extractionem fieri possint,\nnondum ab analystis tentatum fuit.\nQuidni igitur in hac parte Algebram liceat promouere tuis praecipu\u00e8, <span class=\"upername\">Huggeni</span> clarissime auspicijs quem in his scientiis adeo conspicuum eruditi omnes merit\u00e8 venerantur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.302\">Proponatur itaque <span class=\"math\">1 qc - 5 c + 5 n</span> aequari numero 4 vel alteri cuilibet binario majori.\nObmutescet in hoc casu methodus <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietae</span>.\nNos itaque, ut generaliter <span class=\"upername\">Adriano</span> proponenti satissiat considenter pronuntiamus, in omnibus omnin\u00f2 tabulae praedictae casibus, quoties numerus datus est binario maior solutiones propositae quaestionis per extractionem radicum commodissim\u00e9 dari posse.\nObseruauimus quippe, im\u00f2 et demonstrauimus in omnibus illis casibus aequationes posse deduci sicut in cubicis ad quadraticas a radice cubica ex methodo <span class=\"rpername\" title=\"Cardanus, Hieronymus (1501-1576)\">Cardani</span> et <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietae</span>, sic in quadratocubicis ad quadraticas a radice quadratocubic\u00e2, in quadratoquadratocubicis ad quadraticas a radice quadratoquadratocubic\u00e2 et ita uniformi in infinitum progressu.\nSit <span class=\"math\">1 c - 3 n</span> aequalis 4 verbi grati\u00e1.\nNorunt omnes radicem quaesitam ex methodo praedict\u00e2 aequari radici cubicae binomij 2 + \u221a3 + radici cubicae apotomes 2 - \u221a3.\nSed proponatur in exemplo <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietae</span> et <span class=\"upername\">Adriani</span> <span class=\"math\">1 qc - 5 c + 5 n</span> aequari 4 vel alteri cuilibet numero binario majori.\nFingemus perpetu\u00e2 et ad omnes tabulae casus producend\u00e2 in infinitum methodo radicem quaesitam esse <span class=\"math\">1 q + 1/1 n</span> cuius beneficio resoluendo hypostases euanescent semper homogenea simplici per extractionem radicum quaestionis resolutioni contraria.\nEt in hoc casu ad exemplum praecedentis radix proposita aequabitur radici quadratocubicae binomij 2 + \u221a3 + radici quadratocubicae apotomes 2 - \u221a3.\nSi <span class=\"math\">1 qqc - 7 qc + 14 c - 7 n</span> qui est numerus tabulae septimus apud <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietam</span> (Ad exponentem namque maximae potestatis qui est in hoc casu 7 respicimus) aequetur similiter numero 4. fingatur, ut supra, radix quaesita esse <span class=\"math\">1 q + 1/1 n</span>.\nEuanescent pariter in hoc casu homogenea omnia solutioni per extractiones radicum aduersa.\nEt radix quaesita aequabitur radici quadratoquadratocubicae binomij 2 + \u221a3 + radici quadratoquadratocubicae apotomes 2 - \u221a3. Et sic in infinitum.\nQuod tu, vir eruditissime, non solum experiendo deprehendes, sed et demonstrando, quandocumque libuerit, assequ\u00earis.\nEa enim est aequationum ex tabul\u00e2 <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietae</span> deriuandarum specifica proprietas, ut semper ipsarum solutiones in ijs casibus in quibus homogeneum comparationis est binario maius, simplices omnin\u00f2 extractionis radicum beneficio euadant.\nVel igitur numerus datus termino tabulae analytico aequandus est binarius, uel minor binario, uel eodem binario major.\nPrimo casu semper radix proposita est ipse binarius, secundo deuolvitur quaestio proposita secundum <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vietam</span> ad angulares sectiones, tertio per nostram methodum iam expositam hoc est per\nextractionem\nradicum facil\u00e8 expeditur.\nSit itaque numerus ille Analyticus <span class=\"upername\">Adriani</span> superius expositus 45 (1) - 3795 (3) &c. aequalis numero 4. radix quaesita erit radix quadragesimae quintae potestatis binomij 2 + \u221a3 + radix quadragesimae quintae potestatis apotomes 2 - \u221a3.\nNec amplius in re perspicu\u00e2 et iam satis exemplificat\u00e2 immorandum, nisi quod monendum superest extractionem radicis quadragesimae quintae potestatis siue inuentionem quadraginta quatuor mediarum proportionalium inter duas quantitates datas expediri facillime per extractionem radicis cubicae bis factam et extractionem radicis quadratocubicae semel,\nquod numeri 5. et 9. qui numerum 45 metiuntur satis indicant. 5 enim ad radicem quadratocubicam refertur et 9 ad radicem cubicam bis sumptam.\nTernarius enim qui est cubi exponens bis ductus nouenarium producit, jdeoque per inuentionem duarum mediarum proportionalium inter duas bis factam et inuentionem quatuor mediarum inter duas semel, inueniuntur quadraginta quatuor mediae et quaestioni nostrae satissit, quemadmodum <span class=\"rpername\" title=\"Vi\u00e8te, Fran\u00e7ois (1540-1603)\">Vieta</span> inuentionem sectionis anguli in 45 partes quae est quaestio uel aequatio <span class=\"upername\">Adriani</span> ad aequationem cubicam bis factam et ad quadratocubicam semel, siue ad duplicem trisectionem et ad unicam quintusectionem abduxit.\nNihil de multiplicibus aequationis uel quaestionis propositae solutionibus adiungimus.\nPrimogeniam tantum repraesentamus, de reliquis quarum operosior est disquisitio, ali\u00e0s fortasse, si otium suppetat, fusius acturi.\nVale, Vir clarissime. Et me ama.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p4\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-10-30 (Vinnius, Arnoldus - Huygens, Constantijn)",
+                "id": "huyg003/0008"
+            },
+            {
+                "score": "69%",
+                "title": "1679-05-15 (Leeuwenhoek, Antoni van - Huygens, Christiaan)",
+                "id": "leeu027/0046"
+            },
+            {
+                "score": "68%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "68%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "68%",
+                "title": "1625-05-12 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/0978"
+            },
+            {
+                "score": "68%",
+                "title": "1649-09-05 (Willeborts Bossaert, Thomas - Huygens, Constantijn)",
+                "id": "huyg001/4976"
+            },
+            {
+                "score": "67%",
+                "title": "1645-10-04 (Myle, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/4142"
+            },
+            {
+                "score": "67%",
+                "title": "1669-12-06 (Nierop, Dirck Rembrantsz van - Huygens, Constantijn)",
+                "id": "huyg003/1782"
+            },
+            {
+                "score": "67%",
+                "title": "1647-07-12 (Nannir, J. - Huygens, Constantijn)",
+                "id": "huyg001/4621"
+            },
+            {
+                "score": "67%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "collegium",
+            "cunnen",
+            "theses",
+            "voegen",
+            "alrede",
+            "eynde"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Vinnius, Arnoldus (1588-1657)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "[Hulst (nl)]",
+        "pid": "huyg003/0008",
+        "extra": {},
+        "date": "1645-10-30",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0008",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mynheer.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.290\">Also ses ofte seven jonge luyden my versocht hebben, om een Collegium Pandectarum onder my te houden, heb ick geraden gevonden, dat U.E. sonen sich daer by souden voegen, dewyle het Collegium Institutionum, 't welck sy hebben, nu ten eynde liep, ende meyne dat het selvige haer vorderlick sal syn.\nDit Collegium sal een geheel jaer dueren, ende sal interim met de hulpe Godts door myne directie de jeught cunnen gebracht worden tot een generale kennisse van alle materien, ende bequaemheyt, omme daer van met oordeel ende goede termen te cunnen discoureren.\nTot welcken eynde ick voorgenomen heb, ende alrede begonnen haer voor te lesen ende expliceren Theses <span class=\"rpername\" title=\"Treutler, Hieronymus (1565-1607)\">Treutleri</span>, sulcx ende naede ordre, als deselve zyn geconcipieert, in welcker explicatie ick doorgaens sal blyven by de principia sonder verre te extravageren ende heb haer geraeden, als my oorbaerlick dunckende, dat sy daer by zouden voegen, ende met de selve Theses confereren Paratitla <span class=\"rpername\" title=\"Wesenbeke, Mathijs van (1531-1586)\">Wesenbecii</span>.\nDit zal haer oeffeninge zijn 't mynen huyse, ende om de acht ofte tien dagen sullen wy inde Academie met gesloten deuren in Auditorio nostro Juridico selectam aliquam materiam ex iis, quae explicatae erunt, disputeren, waer van wij alrede een preuve genomen hebben, respondente filio meo et tuis inter alios opponentibus;\n't welck al met goet fa\u00e7oen is toegegaen. U.E. 't huys comende ['t gunt ick hope eer lange te sullen geschieden, Godt de Heer het voornemen van zyne Hoochheyt zegenende] sal zelfts van haer progres ende toenemen in onse gemeyne studien cunnen oordelen, Hier entusschen sal ick niet naerlaeten alle vlyt ende neersticheyt aen te wenden, omme haer te seconderen, \u039a<span class=\"i\">\u03b1\u03b9 \u03f0\u03b1\u03bb\u1ff6\u03c2 \u03c4\u03c1\u03ad\u03c7\u03bf\u03bd\u03c4\u03b1\u03c2 \u1f40\u03c4\u03c1\u03ae\u03bd\u03b5\u03b9\u03bd</span>.\nEnde wil hiermede U.E. Mynheer, den Almogenden in genade bevelen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">In Leyden desen XXX<span class=\"sup\">sten</span> Octobris, XVI<span class=\"sup\">c</span> XLV.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.299\">U.E. Ootmoedige Dienaer <span class=\"rpername\" title=\"Vinnius, Arnoldus (1588-1657)\">A. Vinnen</span>.</p>\n</div>\n</div>\n"
+}

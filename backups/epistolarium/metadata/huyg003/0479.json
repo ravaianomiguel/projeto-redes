@@ -1,0 +1,93 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1658-04-05 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0479"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            },
+            {
+                "score": "81%",
+                "title": "1658-03-26 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0476"
+            },
+            {
+                "score": "79%",
+                "title": "1658-01-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0450"
+            },
+            {
+                "score": "79%",
+                "title": "1657-09-03 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0403"
+            },
+            {
+                "score": "79%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "79%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "78%",
+                "title": "1658-05-28 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0487"
+            },
+            {
+                "score": "78%",
+                "title": "1658-03-14 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0473"
+            },
+            {
+                "score": "78%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "asymptoton",
+            "cissoides",
+            "cissoidem",
+            "infinitum",
+            "quadratura",
+            "portionis",
+            "spatio",
+            "asymptotos",
+            "infiniti",
+            "conversione",
+            "solidi",
+            "trianguli",
+            "hyperbolae",
+            "gravitatis",
+            "centrum",
+            "circuli",
+            "spatium",
+            "nunquam"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "pid": "huyg003/0479",
+        "extra": {},
+        "date": "1658-04-05",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0479",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">5 Apr. 1658.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span>.</p>\n<p lang=\"la\" n=\"p3\">Nobilissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p4\" r=\"1.196\">Quod scribis de dimensione solidi Hyperbolici ex conversione circa ordinatim applicatam per centrum sectionis, pridem adverteram, quum manifest\u00e8 sequatur ex aequiponderatione portionis hyperbolae et trianguli oppositi ab asymptotis comprehensi quae ut scis quadraturae meae extitit fundamentum. de altero autem solido tuo quod sit conversione circa ipsum asymptoton nunquam equidem cogitaveram sed video ex eadem illa aequali gravitatione portionis et trianguli deduci posse. Vel ex illa quoque Hyperbolae proprietate, qua parallelogramma inter asymptotos et sectionem inter se aequalia habentur.\nE qua et <span class=\"rpername\" title=\"Torricelli, Evangelista (1608-1647)\">Toricellius</span>\n<div class=\"figure\"><img alt=\"[huyg003oeuv02ill91.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv02ill91.gif\"/></div>\ninfiniti solidi mensuram olim invenit. Et ego primam connexionem gravitatis centri cum quadratura, licet diversam ejus demonstrationem tradiderim. Fusum autem Hyperbolicum quod dicis si cylindro aequare possemus quadratura haud dubi\u00e8 reperta esset. Sed hoc ego inter <span class=\"i\">\u1f00\u03b4\u1f7b\u03bd\u03b1\u03c4\u03b1</span> habui jam diu.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.551\">Venio ad Cissoidis proprietatem plane insignem, quam quidem eo libentius tecum communico quod nisi prior hanc Lineam in medium produxisses, nunquam fortasse examinandam sumsissem.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.301\">Esto Cissoides <span class=\"math\">AEBC</span>. Circulus \u00e0 quo genita <span class=\"math\">ABD</span>. Asymptotos <span class=\"math\">DG</span>. Dico spatium infinitum inter hanc et Cissoidem lineamque <span class=\"math\">AD</span> interjectum, triplum esse semicirculi <span class=\"math\">ABD</span>. Cui simile quid in nullis adhuc alijs curvis reperi. Nam spatium inter hyperbolam et asymptoton, uti extensione ita magnitudine quoque infinitum est, uti et in Conchoide, licet solida utra que certam magnitudinem non excedant. Jam si ab altera parte lineae <span class=\"math\">AD</span> replicetur eadem Cissoides spatij infiniti utrimque centrum gravitatis erit <span class=\"math\">L</span> ita dividens <span class=\"math\">AD</span> ut pars <span class=\"math\">AL</span> sit quintupla <span class=\"math\">LD</span>. quod ex conjunctis tuo meoque inventis innotescit. Ergo et revolvendo Cissoidem et asymptoton circa huic parallelum axem <span class=\"math\">AM</span>, orietur solidum infinitum \u00e0 spatio <span class=\"math\">ABCGD</span>, quintuplum semispirae \u00e0 semicirculo <span class=\"math\">ABD</span>. Quae quidem omnia liquid\u00e8 perspicis.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.347\">Adjungo <span class=\"i\">\u1f00\u03c0\u03b1\u03b3\u03bf\u03b3\u1f74\u03bd</span> ad circuli quadraturam, quales non multae obtingunt. Nempe si spatio <span class=\"math\">AEBM</span> a Cissoide Dioclis (nam productam Slusianam appellare debemus) et rectis <span class=\"math\">AM</span>, <span class=\"math\">MB</span> contentum, quarum haec tangit semicirculum in vertice; huic inquam spatio si quadratum vel circulum aequalem exhibere possimus, de Circuli Quadratura confectum negotium erit.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.174\">Plura addere propter temporis angustiam non licet. Nisi id unum me esse</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p9\" r=\"1.730\">Tui observantissimum</p>\n</div>\n</div>\n"
+}

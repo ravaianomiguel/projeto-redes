@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-19 (Rivet, Andr\u00e9 - Descartes, Ren\u00e9)",
+                "id": "desc004/7441bis"
+            },
+            {
+                "score": "82%",
+                "title": "1637-10-03 (Descartes, Ren\u00e9 - Fournet, Fran\u00e7ois)",
+                "id": "desc004/2121"
+            },
+            {
+                "score": "82%",
+                "title": "1638-02-22 (Descartes, Ren\u00e9 - Vatier, Antoine)",
+                "id": "desc004/2141"
+            },
+            {
+                "score": "82%",
+                "title": "1646-10-05 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7552"
+            },
+            {
+                "score": "81%",
+                "title": "1642-10-10 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5356"
+            },
+            {
+                "score": "81%",
+                "title": "1640-07-31 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4254"
+            },
+            {
+                "score": "81%",
+                "title": "1645-06 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6479"
+            },
+            {
+                "score": "80%",
+                "title": "1640-11-11 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/4272"
+            },
+            {
+                "score": "80%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7541"
+            },
+            {
+                "score": "80%",
+                "title": "1645-05 (Descartes, Ren\u00e9 - Mesland, Denis)",
+                "id": "desc004/6476"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "plupart",
+            "plu",
+            "principes",
+            "envoyer",
+            "prie"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Rivet, Andr\u00e9 (1572-1651)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "pid": "desc004/7441bis",
+        "extra": {
+            "alt_id": [
+                "AM7-391-441bis",
+                "EJB509"
+            ]
+        },
+        "date": "1644-07-19",
+        "language": "French"
+    },
+    "pid": "desc004/7441bis",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.628\">J'ai re\u00e7u les trois exemplaires qu'il vous a plu m'envoyer de vos principes de philosophie. Sit\u00f4t que la navigation sera propre, je travaillerai pour envoyer ceux que vous\ndestinez \u00e0 <span class=\"rpername\" title=\"Gillot, Jean (1613-1661)\">Jean Gillot</span>, et vous remercie humblement de\ncelui qu'il vous a plu me donner. J'en ai d\u00e9j\u00e0 lu les deux\npremi\u00e8res parties avec attention.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.486\">Je les trouve bien m\u00e9thodiques et bien accommod\u00e9es aux\nprincipes pos\u00e9s, la plupart desquels, autant que je les\ncomprends, me semblent assez clairs pour en bien juger;\nil y faut repasser plus d'une fois, et, pour ce que la plupart d\u00e9pendent des math\u00e9matiques desquelles j'ai fort peu\nconnaissance, je n'y p\u00e9n\u00e8tre pas si avant. N\u00e9anmoins, je\nn'ai pas lu sans fruit ce que j'ai lu, et particuli\u00e8rement ce\nque vous faites fort bien d'estendre tout l'ordre de nature,\net toutes les causes secondes, de la premi\u00e8re seule infinie\n<span class=\"pageBreak\"/>\net ind\u00e9pendante, en la volont\u00e9 de laquelle vous arr\u00eatez\ntoutes questions; philosophant ainsi, on ne peut pas s'\u00e9garer\ndangereusement. Je prie Dieu qu'il vous conduise de plus en\nplus en la recherche de sa v\u00e9rit\u00e9, et qu'il b\u00e9nisse les dons que\nvous avez re\u00e7us de lui pour sa gloire, et vous prie de croire,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.347\">Monsieur,\n<br/>Votre tr\u00e8s humble et tr\u00e8s affectionn\u00e9\n<br/>serviteur,\n<br/><span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Andr\u00e9 Rivet</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.177\">De La Haye, le 19<span class=\"sup\">e</span> de ... l'an 1644.</p>\n</div>\n</div>\n"
+}

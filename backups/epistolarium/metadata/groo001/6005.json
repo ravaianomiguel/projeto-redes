@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-12-20 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6005"
+            },
+            {
+                "score": "91%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "90%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "90%",
+                "title": "1638-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3550"
+            },
+            {
+                "score": "90%",
+                "title": "1640-11-17 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4930"
+            },
+            {
+                "score": "90%",
+                "title": "1643-01-03 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6021"
+            },
+            {
+                "score": "90%",
+                "title": "1637-10-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3309"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "90%",
+                "title": "1642-08-23 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5848"
+            },
+            {
+                "score": "89%",
+                "title": "1639-01-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3938"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dolorem",
+            "maiestatis",
+            "regi"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/6005",
+        "extra": {},
+        "date": "1642-12-20",
+        "language": "Latin"
+    },
+    "pid": "groo001/6005",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.043\">Serenissima ac potentissima regina,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.192\">Tradidi regi literas augustae Maiestatis tuae, datas X et XI[I] Octobris, testantes et dolorem ob mortem regiae matris et gaudium ob captum Perpinianum. Utrumque regi gratum fuit, ut narratio a me addita de proelio nostrorum felice apud <span class=\"upername\">Lipsiam</span>, ita ut diceret rex se Maiestatis tuae prosperis non minus quam suis laetari. Rogatus a me ut rebus suis tam felicibus communem in Germania rem valide sustentaret, quod optime fieri posse aucto <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">Guebriani</span> peditatu sive ex novis delectibus Germanicis, sive aliunde, dixit id se velle facere. Super morte <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinalis Riceliaci</span> nullum dolorem testatus est. Regis facies valetudinem indicabat non optimam. Mutationes in aula multi praesagiunt. Utinam ne et in regno motus nascantur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.232\">Deus, serenissima ac potentissima regina, domina clementissima, Maiestatem tuam servet valentem, vegetam, florentem,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.066\">augustae Maiestatis tuae obedientissimus devotissimusque subditus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.102\">Lutetiae, X/XX Decembris 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p6\" r=\"1.136\"><span class=\"i\">Bovenaan de brief in de copie te Leipzig:</span> Argumentum. Colloquium cum rege habitum exponit. Maerorem regis ex cardinalis obitu nullum existimat.</p>\n</div>\n"
+}

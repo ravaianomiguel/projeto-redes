@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-03-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5645"
+            },
+            {
+                "score": "83%",
+                "title": "1638-12-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3905"
+            },
+            {
+                "score": "83%",
+                "title": "1641-04-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5149"
+            },
+            {
+                "score": "81%",
+                "title": "1644-01-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6646"
+            },
+            {
+                "score": "81%",
+                "title": "1641-09-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5360"
+            },
+            {
+                "score": "80%",
+                "title": "1641-02-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5068"
+            },
+            {
+                "score": "80%",
+                "title": "1639-05-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4135"
+            },
+            {
+                "score": "80%",
+                "title": "1641-05-16 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5185"
+            },
+            {
+                "score": "79%",
+                "title": "1642-04-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5672"
+            },
+            {
+                "score": "79%",
+                "title": "1639-01-27 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/3949"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "heuf",
+            "tel",
+            "horn",
+            "disposer",
+            "mareschal",
+            "seigneur",
+            "vie",
+            "cas",
+            "ordre"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5645",
+        "extra": {},
+        "date": "1642-03-20",
+        "language": "French"
+    },
+    "pid": "groo001/5645",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.407\">Vous s\u00e7avez que nostre bon <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span> se trouve \u00e0 Tubinghen, o\u00f9 il attend l'ordre du roy, o\u00f9 l'eschange se doit faire avec le baron <span class=\"upername\">de Vert</span>. Je suis d'advis de l'accompagner en Suede, s'il me le permet et cependant ne m'arrive aucun argent pour avoir de quoy vivre, ou bien iray avec luy jusques \u00e0 Paris pour disposer monsieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> qu'il me paye le reste de ce qu'il me doit, car asseurement monsieur le mareschal en tel cas luy procureroit ses descomtes. Que, si ledit seigneur me promettra d'y disposer luy-mesme le sieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span>, je demeureray icy ayant autrement tel ordre, et en tel cas vous supplieray, monsieur, de travailler avec monsieur dit [<span class=\"i\">sic</span>] seigneur <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Horn</span> que le sieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> me contente au plustost du reste. Vous ne s\u00e7auriez croire en quelles extremitez que je suis icy avec neuf personnes et la despence qu'il faut faire sur les correspondants et d'autres choses extraordinaires. Je suis certes las de telle vie que je mene en ceste charge, qui me cause tant de dommage, et si est-ce que je ne puis estre pay\u00e9 de ce peu de gage qu'on me doit.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.550\">Ce qu'il y a de nouveau, vous l'apprendray de cy-joint paquet ouvert, qu'il vous plairra fermer et envoyer \u00e0 son addresse. Continue[z]-moy, s'il vous plait, l'honneur de vos bonnes graces et me croyez toute ma vie, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.406\">vostre serviteur redevable,\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">C. Marin</span> m.p.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.152\">De Zurig, ce X/XX de Mars l'an 1642.</p>\n</div>\n<p lang=\"?\" n=\"p6\" r=\"1.036\">Il y a eu icy un gentilhomme suedois nomm\u00e9 Schuz, qui me semble de fort bon esprit et s'en va en France.</p>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.042\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 20 Martii 1642 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "anglic\u00e8",
+            "hugenium",
+            "dominum",
+            "principiis",
+            "saturnum",
+            "qu\u00f2d",
+            "tractatum",
+            "domino",
+            "causam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-05 (Spinoza, Baruch - Oldenburg, Henry)",
+                "id": "huyg003/1410"
+            },
+            {
+                "score": "82%",
+                "title": "1659-12 (Huygens, Christiaan - Hesius, Guilielmus)",
+                "id": "huyg003/0701"
+            },
+            {
+                "score": "81%",
+                "title": "1656-03 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0272b"
+            },
+            {
+                "score": "81%",
+                "title": "1662-07-25 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/1037"
+            },
+            {
+                "score": "81%",
+                "title": "1659-11-28 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0686"
+            },
+            {
+                "score": "81%",
+                "title": "1665-10-09 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1478"
+            },
+            {
+                "score": "81%",
+                "title": "1659-10-17 (Huygens, Christiaan - Hevelius, Johannes)",
+                "id": "huyg003/0676"
+            },
+            {
+                "score": "81%",
+                "title": "1659-07-05 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/0635"
+            },
+            {
+                "score": "81%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0085a"
+            },
+            {
+                "score": "81%",
+                "title": "1666-06-22 (Huygens, Christiaan - Medici, Leopoldo de)",
+                "id": "huyg003/1548"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Voorburg (nl)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Oldenburg, Henry (1619-1677)",
+        "sender": "Spinoza, Baruch (1632-1677)",
+        "pid": "huyg003/1410",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1410",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.032\">Amice integerrime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.278\">Paucis ante diebus amicus quidam epistolam tuam 28. Aprilis, quam \u00e0 Bibliopol\u00e2 Amstelaedamensi, qui eam sine dubio \u00e0 Domino <span class=\"rpername\" title=\"Serrurier, Petrus (1636-)\">Serrario</span> acceperat, sibi traditam ajebat.\nGavisus sum summoper\u00e8, qu\u00f2d tandem ex te ipso intelligere licuit, te bene valere, tuumque erga me animum benevolum eundem atque olim esse.\nEgo sani, quotiescunque data fuit occasio, Domini <span class=\"rpername\" title=\"Serrurier, Petrus (1636-)\">Serrarum</span> et <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianum Hugenium Zuylichemi</span> Dominum, qui etiam te novisse mihi dixerat, de te, tu\u00e2que valetudine rogare non desii.\nAb eodem Domino <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenio</span> etiam intellexi eruditissimum Dominum <span class=\"rpername\" title=\"Boyle, Robert (1627-1691)\">Boylium</span> vivere, in lucem emisisse Tractatum illum insignem de Coloribus Anglic\u00e8, quem ille mihi commodato daret, si linguam Anglicam callerem.\nGaudeo igitur ex te scire, hunc Tractatum simul cum illo altero de Frigore et Thermometris, de quo nondum audiveram Latin\u00e2 civitate donatos, et publici juris factos.\nLiber de observationibus microscopicis etiam penes Dominum <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugenium</span> est,\nsed ni fallor Anglic\u00e8. Mira quidem mihi de hisce microscopiis narravit, & simul de Telescopiis quibusdam in Itali\u00e2 elaboratis, quibus Eclypses in Jove ab interpositione Satellitum observare potuerunt, ac etiam umbram quandam in Saturno, tanquam ab annulo factam.\nQuorum occasione non satis possum mirari <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesii</span> praecipitantiam, qui ait causam, cur Planetae juxta Saturnum (ejus enim ansas Planetas esse putavit, fort\u00e8 quia eas Saturnum tangere nunquam observavit) non moventur, posse esse, qu\u00f2d Saturnus circa proprium axem non gyret, c\u00f9m hoc cum suis principiis parum conveniat, tum quia ex suis principiis facillim\u00e8 ansarum causam explicare potuerat, nisi praejudicio laboraret, &c.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "grandeur",
+            "tesmoigner",
+            "escrire",
+            "prendre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-06-22 (Voye, de la - Colbert, Jean Baptiste)",
+                "id": "huyg003/1645"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "81%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "81%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "81%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "80%",
+                "title": "1659-03-07 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0594"
+            },
+            {
+                "score": "80%",
+                "title": "1661-07-15 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0874"
+            },
+            {
+                "score": "80%",
+                "title": "1682-08-27 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/2272"
+            },
+            {
+                "score": "80%",
+                "title": "1659-12-04 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0687"
+            },
+            {
+                "score": "80%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-06-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Voye, de la (1619-1684)",
+        "pid": "huyg003/1645",
+        "language": "French"
+    },
+    "pid": "huyg003/1645",
+    "text": "\n<div class=\"letter\">\n<div class=\"comment\">\n<p lang=\"fr\" n=\"p1\" r=\"1.317\">Copie d'une lettre du Sieur <span class=\"rpername\" title=\"Voye, de la (1619-1684)\">de la Voye</span> a Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p2\" r=\"1.303\">Monseigneur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.373\">L'honneur que Vostre Grandeur m'a fait de me choisir pour faire l'experience des Longitudes par le moyen des Pendules, me fait prendre la liberte de luy tesmoigner par avance le succes presque assur\u00e9 d'une invention si belle, et si utile a la navigation et a la construction exacte <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des cartes</span> tant marines que terrestres.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.420\">Je me sens a mesme temps oblige de luy tesmoigner les courtoisies et les bons traitemens que je recois journellement de Mon Seigneur l'Admiral en consideration de la lettre qu'il a pleu a vostre Grandeur de luy escrire.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.415\">L'affection et le zele que j'ay pour le service du Roy me fait prendre la libert\u00e9 d'escrire a Vostre Grandeur que j'ay remarqu\u00e9 plusieurs choses essentielles qui manquent a la Marine que je luy deduiray amplement quand elle me sera la grace d'escouter</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.303\">Monseigneur</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.234\">Son treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Voye, de la (1619-1684)\">de la Voye</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.291\">De Vignes a bord du St. Philippe Vaisseau admiral ce 22 de Juin 1668.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-08-17 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/5061"
+            },
+            {
+                "score": "72%",
+                "title": "1662-03-25 (Huygens, Constantijn - Lom\u00e9nie, Henri Louis de)",
+                "id": "huyg001/5778"
+            },
+            {
+                "score": "63%",
+                "title": "1673-03-18 (Swammerdam, Jan - Tiellens, Johan)",
+                "id": "swam001/0044"
+            },
+            {
+                "score": "59%",
+                "title": "1620-10-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0605"
+            },
+            {
+                "score": "59%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "58%",
+                "title": "1635-02-28 (Stavenisse, Cornelis van - Huygens, Constantijn)",
+                "id": "huyg001/1081"
+            },
+            {
+                "score": "58%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "58%",
+                "title": "1636-08-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2735"
+            },
+            {
+                "score": "58%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            },
+            {
+                "score": "58%",
+                "title": "1652-11-14 (Blaeu, Joan - Huygens, Constantijn)",
+                "id": "huyg001/5253"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huyghens, Rutger (1586-1666)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5061",
+        "extra": {},
+        "date": "1650-08-17",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5061",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.469\">Hierbij gaat eene memorie, met het verzoek haar aan de Heeren van het kapittel te geven.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Haghe, den 17 Augusti 1650.</p>\n</div>\n</div>\n"
+}

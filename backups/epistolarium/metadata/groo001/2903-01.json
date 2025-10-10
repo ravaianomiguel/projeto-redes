@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "sender": "Bourbon, Louis de (1604-1641)",
+        "recipient": "Louis XIII, king of France (1601-1643)",
+        "appendixOf": "groo001/2903",
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2903-01",
+        "senderLoc": "Sedan (fr)",
+        "recipientLoc": "?",
+        "extra": {},
+        "date": "1636-11-27",
+        "language": "French"
+    },
+    "pid": "groo001/2903-01",
+    "keywords": {
+        "words": [
+            "lieu"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-11-27 (Bourbon, Louis de - Louis XIII, king of France)",
+                "score": "100%",
+                "id": "groo001/2903-01"
+            },
+            {
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "score": "75%",
+                "id": "desc004/8665"
+            },
+            {
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "score": "74%",
+                "id": "desc004/8678"
+            },
+            {
+                "title": "1647-12-08 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "score": "73%",
+                "id": "desc004/7613"
+            },
+            {
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "score": "73%",
+                "id": "huyg003/0631"
+            },
+            {
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "score": "73%",
+                "id": "desc004/8635"
+            },
+            {
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "score": "73%",
+                "id": "huyg001/6448"
+            },
+            {
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Brasset, Jean)",
+                "score": "73%",
+                "id": "desc004/8668"
+            },
+            {
+                "title": "1633-02-07 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "score": "73%",
+                "id": "desc004/1056"
+            },
+            {
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "score": "73%",
+                "id": "desc004/8667"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Sire,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.504\">Ie ne me puis assez pleindre de mon malheur, qu'apr\u00e8s avoir servy vostre\nMajest\u00e9 avec l'affection et la fid\u00e9lit\u00e9 que j'ay fait, Je me treuve contraint pour assurer ma libert\u00e9, ayant receu plusieurs avis et de lieu tr\u00e8s certain quelle me devoit estre ost\u00e9e, de me retirer.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.122\">I'ay choisy \u00e0 lieu, qui est \u00e0 un de mes amis, sujet de V.M. et en sa protection o\u00f9 Je luy demande encore la sienne. Ie n'y ay autre dessein que d'y vivre en suret\u00e9.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.585\">Je la supplie de le croire, et que je suis avec tout le respect que je dois, sire,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.305\">Vostre tr\u00e8s humble, tr\u00e8s ob\u00e9issant, tr\u00e8s fid\u00e8le serviteur et sujet\n<br/><span class=\"rpername\" title=\"Bourbon, Louis de (1604-1641)\">Louis de Bourbon</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">De Sedan, ce 27 Novembre 1636.</p>\n</div>\n</div>\n"
+}

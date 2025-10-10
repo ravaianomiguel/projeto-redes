@@ -1,0 +1,87 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-24 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6050"
+            },
+            {
+                "score": "77%",
+                "title": "1644-03-12 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6755"
+            },
+            {
+                "score": "74%",
+                "title": "1640-05-12 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/4646"
+            },
+            {
+                "score": "73%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            },
+            {
+                "score": "72%",
+                "title": "1644-12-05 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/7180"
+            },
+            {
+                "score": "72%",
+                "title": "1642-09-22 (Vreelandt, Geraerd van - Groot, Hugo de)",
+                "id": "groo001/5890"
+            },
+            {
+                "score": "72%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5755"
+            },
+            {
+                "score": "71%",
+                "title": "1630-10-25 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1554"
+            },
+            {
+                "score": "71%",
+                "title": "1626-01-23 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1050"
+            },
+            {
+                "score": "71%",
+                "title": "1626-08-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1092"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "eerw",
+            "annotati\u00ebn",
+            "resteert",
+            "testament",
+            "druck",
+            "godes",
+            "raed",
+            "altijd",
+            "oude",
+            "werck"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/6050-01"
+        ],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Uytenbogaert, Johannes (1557-1644)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6050",
+        "extra": {},
+        "date": "1643-01-24",
+        "language": "Dutch"
+    },
+    "pid": "groo001/6050",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Mijnheer,</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.384\">Den goeden raed die uwe Eerwaerde mij altijd gegeven heeft in jonge ende in\nmiddelbaere\nende in daelende jaeren, in tegenspoet ende in voorspoet, oock dicmael hulp nevens den raed, verbinden mij uwe Eerw. reeckenschap te geven van den tijd die mij van de publique affairen resteert.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.403\">Mijne Annotati\u00ebn op het Oude Testament sijn gedruckt tot het einde van Esaias toe; resteert 'tgunt ick [heb] geschreven op de andere propheten, ende dan op de Griecksche boucken die men gewent is bij te vougen bij het Oude Testament. Dewijle dit werck onder de persze is, heb ick ten ende gebracht met de zonderlinge hulpe Godes mijne Annotati\u00ebn op de Handelingen ende Brieven der apostelen, ende oock op de Openbaeringe van uwer Eerw. genan.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.365\">Ick zoeck uitschrijvers om zoo het mogelijck is dezen druck te doen volgen nae den druck van het voorgaende werck, 'twelck men gist noch drie maenden zal aenloopen. Ick bidde uwe Eerw. dat dezelve mij wil helpen met zijne gebeden om alles te mogen doen ter eere Godes, tot vordering van de godzaelicheit ende vrede.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.170\">God almachtigh wil uwe Eerw. in zijne hoogen ouderdom gestaedigh met zijnen geest vertroosten.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.406\">Ick zal altijd zijn, mijnheer,</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p7\" r=\"1.288\">uwer Eerw. ootmoedige ende zeer geobligeerde dienaer,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. de Groot</span>.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.088\">Tot Parijs, 24 Ianuarii 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p9\" r=\"1.203\"><span class=\"i\">Adres:</span> Mijnheer/mijnheer <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Utenbogard</span>.</p>\n<p lang=\"nl\" n=\"p10\" r=\"1.356\"><span class=\"i\">Bovenaan de brief staat in een onbekende hand:</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugo de Groot</span> aen <span class=\"rpername\" title=\"Uytenbogaert, Johannes (1557-1644)\">Joannes Uytenbogaert</span>.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.220\"><span class=\"i\">In dorso schreef <span class=\"upername\">Wtenbogaert</span>:</span> Van mijnheer d'ambassadeur <span class=\"upername\">de Groot</span>, rec. 1 Februarii 1643, [<span class=\"i\">doorgehaald:</span>] met een extract om yet te stellen tot com[mende] [?] vereeniging der christelicke kereke. <span class=\"i\">En:</span> Respondi 21 Februarii 1644.</p>\n</div>\n"
+}

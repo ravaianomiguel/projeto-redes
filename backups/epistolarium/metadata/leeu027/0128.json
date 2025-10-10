@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "gedrukt",
+            "voorteelinge",
+            "london",
+            "tijd",
+            "gelieft",
+            "nieuw",
+            "ontfangen",
+            "geschreven",
+            "brieven"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "92%",
+                "title": "1697-02-19 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0182"
+            },
+            {
+                "score": "91%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "90%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "90%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "90%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "89%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "89%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "88%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "87%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "9-264"
+        },
+        "date": "1693-12-08",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Delft (nl)",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Waller, Richard (1650-1715)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0128",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0128",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">D' H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Waller, Richard (1650-1715)\">Ric: Waller</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.306\">Ik hebbe de Philosophical Transactions over Amsterdam wel ontfangen, ik blijve dankbaar voor het present, en versoeke dat wanneer UE. de goetheijt gelieft te hebben, om ijets weder aan mij te senden, dat het selvige op Rotterdam aan de H<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Leeuwen, Philips van (1667-1713)\">Philip van Leeuwen</span> gelieft te addresseren, die mijn susters soon is, en de welke met ijder Convoij dat op London gaat, of daar van daan komt, altijts waren op London afscheept, ofte ontfangt.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.403\">Ik wil niet twijfelen of UE. sult mijne Brieven, die inde Latijnse Taal sijn gedrukt, op sijn tijd wel ontfangen hebben.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.267\">Hier nevens gaan mijne waarnemingen die ik ontrent de Voorteelinge vande Vloo, nu vande Somer, weder op nieuw hebbe genomen, die ik gedagt hadde dat ik deselve over ses weken, al soude af gesonden hebben. Dog ik ben door den Drukker dus lang op gehouden.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.457\">Ik sal soo ras als de bladeren gedrukt sijn, UEd: laten toe komen de Voorteelinge van sekere Worm, die groote schade int lant doet, als ook vande Voorteelinge van het veragte Dierke de Mijt.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.286\">Dat ik dese observatien gedrukt, en niet geschreven de Co: Soci: ben toe sendende, is om geen andere redenen, als dat het mij lastig valt, het geene ik eens geschreven hebbe, weder op nieuw uijt te schrijven, en wil ook hoopen, dat dit mijn doen, ten goede sal geduijt werden.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.236\">Wanneer 5. \u00e0. 6. Brieven, die ik van tijd tot tijd, sal overgesonden hebben, gedrukt sijn, sullen deselvige eerst int Publijcq comen. En ik sal onder des blijven.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p8\" r=\"1.261\">Wel Edele Heer.\n<br/>UE: Wel Edele onderdanige Dienaar <span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span>.\n<br/>Delft desen 8. Xmb. 93</p>\n</div>\n</div>\n"
+}

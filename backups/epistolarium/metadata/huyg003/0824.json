@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "uos"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-12 (Fermat, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0824"
+            },
+            {
+                "score": "78%",
+                "title": "1659-02-05 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0581"
+            },
+            {
+                "score": "78%",
+                "title": "1662-08-30 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1053"
+            },
+            {
+                "score": "78%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "77%",
+                "title": "1665-07-09 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1429"
+            },
+            {
+                "score": "77%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "77%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "77%",
+                "title": "1659-07-04 (Bellair, Charles - Huygens, Christiaan)",
+                "id": "huyg003/0631"
+            },
+            {
+                "score": "77%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Toulouse (fr)]",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fermat, Pierre de (1601-1665)",
+        "pid": "huyg003/0824",
+        "language": "French"
+    },
+    "pid": "huyg003/0824",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.517\">J'ai appris auec ioye mais non pas sans quelque espece de ialousie que mes amis de Paris ont l'honeur de uous posseder depuis quelque temps. Je uous asseure, Monsieur, que si ma samt\u00e9 estoit ass\u00e9s forte pour les uoyages, ijrois auec grand plaisir prendre ma part de leur bonheur.\nCe n'est pas daujourdhui, ni par la relation seulle de Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcaui</span> que ie suis persuad\u00e9 de uos qualit\u00e9s tout extraordinaires. Jestois a uous auant que vous fussi\u00e9s en france. Et lors qu'on m'a demend\u00e9 mon sentiment de uostre Saturne, i'ai respondu hardiment, et sans mesme l'auoir encore ueu que puis qu'il partoit de uostre main il ne pouuoit manquer, quoy que ce soit, a sa perfection. Vos autres ouurages que i'ai ueus et admir\u00e9s m'ont oblig\u00e9 d'en parler de la sorte. Et i'ai eu plus de raison d'en user ainsi que celuy</p>\n\n<p lang=\"la\" n=\"p3\" r=\"1.083\">Qui nunquam uisae flagrabat amore puellae.</p>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.346\">Vostre grande et iuste reputation est le seul et ueritable garend de touts uos liures. Jl me tarde de les uoir et de me confirmer par leur lecture au iugement que i'en ai faict par aduance, et en la passion que uos autres escrits m'ont donn\u00e9e, d'estre toute ma uie auec grand respect,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant seruiteur <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.370\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huggens de Zuylichem</span>, A Paris.</p>\n</div>\n"
+}

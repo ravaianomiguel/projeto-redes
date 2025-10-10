@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "blocard",
+            "geld"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1662-10-23 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/5942"
+            },
+            {
+                "score": "56%",
+                "title": "1636-08-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2705"
+            },
+            {
+                "score": "56%",
+                "title": "1638-04-30 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3552"
+            },
+            {
+                "score": "55%",
+                "title": "1640-02-04 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4503"
+            },
+            {
+                "score": "55%",
+                "title": "1642-06-18 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5756"
+            },
+            {
+                "score": "55%",
+                "title": "1639-11-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/4369"
+            },
+            {
+                "score": "54%",
+                "title": "1636-11-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2857"
+            },
+            {
+                "score": "54%",
+                "title": "1635-11-16 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2353"
+            },
+            {
+                "score": "54%",
+                "title": "1663-05-30 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6095"
+            },
+            {
+                "score": "54%",
+                "title": "1635-10-19 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2320"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1662-10-23",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Avignon (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/5942",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5942",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.230\">De vice-legaat wil 14 \u00e0 1500 livres hebben voor het vrijlaten der gevangenen, maar de heer <span class=\"rpername\" title=\"Blocard, Jacques (fl. 1654-1665)\">Blocard</span> beweert, dat hij het wel voor 60 pistolen zal doen.\n<span class=\"rpername\" title=\"Blocard, Jacques (fl. 1654-1665)\">Blocard</span> wil het geld wel uitschieten.\nWij zullen ons best doen, het geld in Oranje bijeen te krijgen, maar ik vrees, dat het niet gaan zal.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Avignon, ce 23<span class=\"sup\">e</span> Octobre 1662.</p>\n</div>\n</div>\n"
+}

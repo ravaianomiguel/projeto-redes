@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "ellipse",
+            "espere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676-09-05 (Dierkens, Salomon - Huygens, Christiaan)",
+                "id": "huyg003/2094"
+            },
+            {
+                "score": "84%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "84%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "83%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "83%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "83%",
+                "title": "1690-06-29 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2597"
+            },
+            {
+                "score": "83%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "83%",
+                "title": "1669 (Dulaurens, Fran\u00e7ois - Huygens, Christiaan)",
+                "id": "huyg003/1789"
+            },
+            {
+                "score": "83%",
+                "title": "1659-05-22 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0621"
+            },
+            {
+                "score": "82%",
+                "title": "1648/1649 (Beaune, Florimond de - Schooten, Frans van)",
+                "id": "desc004/3227bis"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676-09-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2095",
+            "huyg003/2096"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Dierkens, Salomon (1641-1703)",
+        "pid": "huyg003/2094",
+        "language": "French"
+    },
+    "pid": "huyg003/2094",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.453\">Puisque vous m'avez tegmoingn\u00e9 de prendre quelque fois du plaisir a remarquer des paralogismes: je vous envoye une demonstration de la R\u00eagle de mons <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> dans son discours de l'arc-en-ciel, que j'ay receue de Leyde, dans laquelle j'ay trouv\u00e9 deux grandes fautes. la premiere est, que l'inventeur de cette grande operation se sert d'un Ellipse pour faire voir les lignes qui marquent la refraction dans un cercle, quod est, simplicia demonstrare per magis composita. La seconde est, qu'il n'a pas bien plac\u00e9 un des points brulants de cet Ellipse au bout de la perpendiculaire FH in H, au lieu que ce point devroit estre mis en L, comme j'espere que vous jugerez avec moy. Je mettray cependant aussi a votre censure mon invention sur ce mesme suject & la solution d'une de vos questions, sur laquelle je ne vous avois pas entierement satisfaict, sur l'esperance que je n'auray pas commis les mesmes beveues, dont j'ay volu taxer mon operateur. Au reste, Monsieur, je me dispense des compliments envers vous, dont la reputation est establie si generalement, que l'assurance particuliere de mes respects & de mon estime vous pourroit paroistre une conqueste de peu de prix. mais puisque votre vertu surpasse encor v\u00f4tre science; j'espere que vous prendrez de bonne part, que je cherche des occasions pour vous montrer, que je suis veritablement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur <span class=\"rpername\" title=\"Dierkens, Salomon (1641-1703)\">S: Dierquens</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">1676.\n<br/>a la Haye le 5 Septemb. 1676.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.896\">Pour Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Huguens de Zulichem</span>, \u00e0 la Haye.</p>\n</div>\n"
+}

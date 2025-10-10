@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "estendue",
+            "effort",
+            "luij",
+            "partie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1687-10-26 (Freybergen - Huygens, Christiaan)",
+                "id": "huyg003/2505"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "77%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "77%",
+                "title": "1684-03-09 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg003/2331"
+            },
+            {
+                "score": "77%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "77%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "76%",
+                "title": "1684-02-10 (Perrault, Claude - Huygens, Christiaan)",
+                "id": "huyg003/2328"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "76%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "76%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1687-10-26",
+        "extraFields": [],
+        "appendixOf": "huyg003/2504",
+        "appendices": [],
+        "senderLoc": "Dessau (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Freybergen (fl. 1687)",
+        "pid": "huyg003/2505",
+        "language": "French"
+    },
+    "pid": "huyg003/2505",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">du 26 Oct. 87 Dessau.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.343\">Monsieur de <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huijguens</span> se peut assurer de mes treshumbles respects, et que je luij aij beaucoup d'obligations, de ses offres sur tout de ce, qu'il me veut donner plus d'information; mais il scaura, sil luij plaist, qu'il ij a bien long temps, que jen attens, sur le sujet de sa machine, et que celle, (que je concoijs en partie, par la delineation d'un certain tuijau, que m'aviez envoij\u00e9 cij devant; en partie par une relation d'un amij, qui est de la Societ\u00e9 Roijale des sciences, que ce grand effet se treuuoit en enfermant, (par le moijen d'une soupappe) l'estendue de l'effort de la poudre \u00e0 canon, pour la moderer en suite, lors qu'on le relache tout doucement), ne me contente point de tout; puis que je scaij de certitude, et le peux demontrer \u00e0 l'oeil, que cette dite grande estendue, qui cause l'effort, se fait, et se perd, dans le mesme moment; il faut donc de necessit\u00e9, qu'il ij aijt quelque autre ressort, que je ne dois s\u00e7avoir, - touchant l'impression des curiosit\u00e9s, je m'en remets \u00e0 vous, si vous juges ces problemes dignes, d'estre de ce nombre; mais je vous conjure que mon nom n'y soit exprim\u00e9, c'est ass\u00e9s de donner occasion aux curieux de s'appliquer \u00e0 la recherche des merveilles du Createur.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.588\">Monsieur\n<br/>Vostre tresobeissant <span class=\"rpername\" title=\"Freybergen (fl. 1687)\">Freybergen</span>.</p>\n</div>\n</div>\n"
+}

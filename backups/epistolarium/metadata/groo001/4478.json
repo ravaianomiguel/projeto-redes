@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-18 (Groot, Hugo de - Sarrau, Claude)",
+                "id": "groo001/4478"
+            },
+            {
+                "score": "87%",
+                "title": "1640-04-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4599"
+            },
+            {
+                "score": "86%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "86%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "86%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "86%",
+                "title": "1638-09-30 (Groot, Hugo de - Johnson, Samson)",
+                "id": "groo001/3781"
+            },
+            {
+                "score": "86%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "86%",
+                "title": "1623-11-07 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0858"
+            },
+            {
+                "score": "86%",
+                "title": "1612-12-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0249"
+            },
+            {
+                "score": "86%",
+                "title": "1617-09-18 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0532"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "observat",
+            "federis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Sarrau, Claude (1600-1651)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/4478",
+        "extra": {},
+        "date": "1640-01-18",
+        "language": "Latin"
+    },
+    "pid": "groo001/4478",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.053\">Vir nobilissime et amplissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.341\"><span class=\"rpername\" title=\"Blondel, David (1591-1655)\">Blondelli</span> diligentiam pridem admiratus quo plura ejus lego, eo admiror magis. Remitto igitur cum gratiis has chartas, quarum de singulis partibus judicium ferre nobis neque legationis negotia neque operum quaedam a nobis inchoata permittunt.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.309\">Recte fecit <span class=\"rpername\" title=\"Fabricius, Vincentius (1612-1667)\">Vincentius Fabricius</span>, quod vir doctissimus veris laudibus ornavit doctissimum senatorem.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.140\">Exiguus noster, vir bonus eruditusque, nodum in scirpo quaerit, non metuenda metuens. Nam si novi federis auctoritati non obstant tot, quae olim deprehensae sunt et quotidie deprehenduntur discrepantes scripturae, quid mali facit qui in veteris federis libris sive ex orientalibus Iudaeis sive ex interpretibus antiquis aliquas fuisse praeter eas, in quas inciderunt masoretae, sedulo observat et verecunde docet?</p>\n<p lang=\"la\" n=\"p5\" r=\"1.312\">Hellenistarum idioma quod attinet, egregia sunt et magnam hebraismi peritiam testantia quae observat <span class=\"upername\">Boschardus</span>. Sane <span class=\"rpername\" title=\"Hi\u00ebronymus (347-420)\">Hieronymus</span>, cum in apostolis barbarismos notat, cum ab Aquila non voces tantum hebraeas, sed et vocum origines ait redditas, non idem significat quod <span class=\"upername\">Tremellius</span>, quod <span class=\"rpername\" title=\"Scaliger, Josephus Justus (1540-1609)\">Scaliger</span>, quod <span class=\"rpername\" title=\"Casaubonus, Isaac (1559-1614)\">Casaubonus</span>, quod is, qui multa ex eo illustravit, <span class=\"upername\">Drusius</span>. Ergo hic quoque \u03bc\u1f73\u03c4\u03c1\u03bf\u03bd \u1f04\u03c1\u03b9\u03c3\u03c4\u03bf\u03bd.\nViros illos magnos duos, qui tanto inter se fragore colliduntur, si potestis, sistite; si id obtineri nequit, refrigerate eos, ne nimius impetus judicationis veritati obstet. \u03a4\u1f78 \u03b3\u1f70\u03c1 \u03bc\u03b7\u03b4\u1f72\u03bd\n\u1f04\u03b3\u03b1\u03bd, \u1f04\u03b3\u03b1\u03bd \u03bc\u03b5 \u03c4\u1f73\u03c1\u03c0\u03b5\u03b9.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.344\">Tuus tuis meritis\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, XVIII Ianuarii MDCXXXVIIIII.</p>\n</div>\n</div>\n"
+}

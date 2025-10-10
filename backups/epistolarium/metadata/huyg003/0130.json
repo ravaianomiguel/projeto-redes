@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "87%",
+                "title": "1652-11-04 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0135"
+            },
+            {
+                "score": "87%",
+                "title": "1652-11-04 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0131"
+            },
+            {
+                "score": "86%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "86%",
+                "title": "1657-12-18 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0438"
+            },
+            {
+                "score": "86%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-12 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0414"
+            },
+            {
+                "score": "85%",
+                "title": "1657-10-19 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0416"
+            },
+            {
+                "score": "85%",
+                "title": "1653-12-16 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0171"
+            },
+            {
+                "score": "84%",
+                "title": "1657-09-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0406"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "cartesius",
+            "duplo",
+            "inventum",
+            "majus",
+            "ope",
+            "puncto",
+            "punctum",
+            "corpus",
+            "multo",
+            "versus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0130",
+        "extra": {},
+        "date": "1652-10-29",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0130",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.305\"><span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugenius</span> Clarissimo Viro D. <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Francisco Schotenio</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.212\">Hesterna die Antwerpia literas accepi cum ternis harum Exemplarijs pictarum thesium quarum nos participes voluit Dominus <span class=\"rpername\" title=\"Tacquet, Andr\u00e9 (1612-1660)\">Tacquet</span>, cujus et Epistolam mitto. de eo quod dicit ex falsis vera direct\u00e8 elici posse, quid sit ex te scire velim, quaeve in hanc rem exempla afferri putes. In staticis est quod inquirere certius statui ab ipso autore; neque enim id capio quod de solido corpore in humidum immerso <span class=\"corr\">asserit</span>.\nScis me hoc argumentum anteh\u00e0c pertractasse. Nunc autem in dioptricis totus sum, et nuperrime elegans inventum obtigit, cujus ope telescopium multo quam cetera perfectius me constructurum arbitror, si modo artificem reperire queam experientem. Illud autem inventum est, quod radios ad punctum unum tendentes ope superficiei sphaericae ad aliud punctum propius vel longinquius cogi posse demonstravi, idque <span class=\"corr\">praecis\u00e8</span>. Et consequenter quod venientes \u00e0 puncto uno, simili superficie inflectere licet quasi \u00e0 puncto veniant propiori vel remotiori. Haec autem <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesius</span> per superficies curvas antea ignotas artificiose molitus est, sed quae nulla ratione expoliri possent.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.216\">Si leges motus ab ipso traditas adhuc defendis, hunc unum casum quaeso mihi expedi quem nescio qua de causa omisit.</p>\n<p n=\"p4\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill85.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill85.gif\"/></div></p>\n<p lang=\"la\" n=\"p5\" r=\"1.155\">Corpus A fertur versus B, simulque B versus A. Estque B duplo majus quam A, sed A duplo celerius movetur quam B. Quid fiet post occursum mutuum in C. Ego dico utrumque e\u00e2dem qua venit celeritate retro actum iri. Quod si tibi quoque videtur vide qui cum caeteris conveniat. Vult enim <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Cartesius</span> corpus A nullo pacto movere posse B majus existens, si hoc quiescat. Quomodo igitur ipsum repellet sibi occurrens? nam hoc quidem multo videtur <span class=\"corr\">difficilius</span>. Ne te pigeat super hisce sententiam tuam depromere et Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Hagae 29 Octob. 1652.</p>\n</div>\n</div>\n"
+}

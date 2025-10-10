@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0613"
+            },
+            {
+                "score": "81%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            },
+            {
+                "score": "80%",
+                "title": "1656-06-01 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/0297"
+            },
+            {
+                "score": "80%",
+                "title": "1659-03-14 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0599"
+            },
+            {
+                "score": "79%",
+                "title": "1659-01-31 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0576"
+            },
+            {
+                "score": "79%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "79%",
+                "title": "1679-11-22 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2203"
+            },
+            {
+                "score": "79%",
+                "title": "1673-06-24 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1951"
+            },
+            {
+                "score": "79%",
+                "title": "1659-02-05 (Huygens, Christiaan - Pascal, Blaise)",
+                "id": "huyg003/0580"
+            },
+            {
+                "score": "79%",
+                "title": "1656-05-20 (Carcavy, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/0291"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "courbes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0614"
+        ],
+        "sender": "Pascal, Blaise (1623-1662)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0613",
+        "extra": {},
+        "date": "1659-01",
+        "language": "French"
+    },
+    "pid": "huyg003/0613",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsievr,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.664\">Comme I'ay s\u00e7eu que Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcauy</span> vous deuoit enuoyer mes solutions des probl\u00e9mes que i'auois propos\u00e9s touchant la Roulette, ie l'ay pri\u00e9 d'y ioindre la dimension des courbes de toutes sortes de Roulettes, que ie luy ay donn\u00e9e pour vous l'addresser, parce qu'il m'a dit que vous auez tesmoign\u00e9 d'auoir quelque enuie de la voir. Ie voudrois, Monsieur, que ce vous p\u00fbt estre vne marque de l'estime que i'ay tousiours faite de vostre merite. Ie croyois qu'on n'y pouuoit rien adiouster: mais vous l'auez encore augment\u00e9e par cet horloge incomparable, & par ces merueilleuses dimensions des surfaces courbes des Cono\u00efdes, que vous\nvenez de produire, & qui sont vn suiet d'admiration \u00e0 tous nos Geometres. Pour moy ie vous aduo\u00fce que i'en ay est\u00e9 rauy, par la part toute particuliere que ie prends \u00e0 ce qui peut aggrandir vostre reputation, & par la passion auec laquelle ie suis, &c.</p>\n</div>\n"
+}

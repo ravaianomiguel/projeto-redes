@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7604"
+            },
+            {
+                "score": "83%",
+                "title": "1637-10-05 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/2122"
+            },
+            {
+                "score": "83%",
+                "title": "1638-09-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3176"
+            },
+            {
+                "score": "82%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "80%",
+                "title": "1632-05-03 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1050"
+            },
+            {
+                "score": "80%",
+                "title": "1632-02-02 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1048"
+            },
+            {
+                "score": "79%",
+                "title": "1638-11-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3184"
+            },
+            {
+                "score": "79%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "79%",
+                "title": "1638-07-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2166"
+            },
+            {
+                "score": "79%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3180"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "muraille",
+            "chevron",
+            "poids",
+            "levier",
+            "galil\u00e9e",
+            "points",
+            "ligne",
+            "soutien",
+            "force",
+            "retiennent",
+            "livres",
+            "puissance",
+            "quarteron",
+            "quarterons",
+            "tenneur",
+            "joints",
+            "distants",
+            "pend",
+            "\u00e9galement",
+            "joint"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Mersenne, Marin (1588-1648)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7604",
+        "extra": {
+            "alt_id": [
+                "AM7-355-604",
+                "AT492",
+                "EJB660"
+            ]
+        },
+        "date": "1647-09",
+        "language": "French"
+    },
+    "pid": "desc004/7604",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.031\">Mon R\u00e9v.<span class=\"sup\">nd</span> P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.435\">J'ai vu ce que <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> a \u00e9crit en la page 114 de son\nlivre des mouvements, et aussi ce que Mons. <span class=\"rpername\" title=\"Tenneur, Jacques-Alexandre le (1604-1659)\">Le Tenneur</span>\nvous en a mand\u00e9; mais, pour ce que vous y trouvez encore\nde la difficult\u00e9, je dirai ici en quelle sorte il me semble que\nla pens\u00e9e de <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> se peut expliquer.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.499\">Premi\u00e8rement, au lieu d'un levier ordinaire, qui est tout\ndroit, j'en consid\u00e8re un comme <span class=\"math\">EBC</span> dont le soutien est au\npoint <span class=\"math\">B</span> et les deux bras sont <span class=\"math\">EB</span> et <span class=\"math\">BC</span> qui font un angle\ndroit, et je vois que sa force est semblable \u00e0 celle du levier\ndroit en ce que la puissance qui est en <span class=\"math\">C</span> doit \u00eatre \u00e0 celle qui\n<div class=\"figure\"><img alt=\"[AT5-74a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT5-74a.gif\"/></div>\nest en <span class=\"math\">E</span> comme la ligne <span class=\"math\">EB</span> \u00e0 la\nligne <span class=\"math\">BC</span>, afin que ces deux puissances soient \u00e9gales; et cela est\ntr\u00e8s facile \u00e0 prouver. Apr\u00e8s cela,\nje compare avec les deux bras de\nce levier les deux lignes <span class=\"math\">EB</span> et <span class=\"math\">BC</span>\ndu chevron <span class=\"math\">AC</span> qui est joint \u00e0 la\nmuraille <span class=\"math\">HG</span>, supposant que le point <span class=\"math\">E</span> est le milieu de la\nligne <span class=\"math\">AB</span>. Pour calculer plus facilement la force dont ce\nchevron est joint \u00e0 cette muraille, je suppose que, par\nexemple, elle consiste en ce qu'il y a de petites cordes\nqui sortent de tous les points de la ligne <span class=\"math\">AB</span>, et passent au\ntravers de cette muraille <span class=\"math\">HG</span>, comme sont <span class=\"math\">A<span class=\"sub\">1</span></span>, <span class=\"math\">F<span class=\"sub\">2</span></span>, <span class=\"math\">E<span class=\"sub\">3</span></span>, <span class=\"math\">D<span class=\"sub\">4</span></span>,\n<span class=\"math\">B<span class=\"sub\">5</span></span>, et qu'au bout de toutes ces cordes il pend des poids\n\u00e9gaux, par exemple, qu'au bout de chacune il pend un poids\nde 4 livres, et ainsi que tous ces poids retiennent tous les\npoints du chevron <span class=\"math\">AB</span> \u00e9galement joints \u00e0 la muraille <span class=\"math\">HG</span>.\n<span class=\"pageBreak\"/>\nEn suite de quoi, je vois que, si <span class=\"math\">BC</span> est, par exemple, quadruple de <span class=\"math\">AB</span>, la puissance en <span class=\"math\">C</span> ne doit \u00eatre que d'une\nlivre pour \u00e9galer celle des deux poids 1 et 5 qui p\u00e8sent\nensemble 8 livres, pour ce que le poids 5, ne retenant que le\npoint <span class=\"math\">B</span> o\u00f9 est le soutien, n'y peut avoir aucune force. Je\nvois aussi que, les points <span class=\"math\">F</span> et <span class=\"math\">D</span> \u00e9tant \u00e9galement distants\ndu milieu <span class=\"math\">E</span>, les poids, de 4 livres chacun, qui les retiennent,\nne r\u00e9sistent ni plus ni moins \u00e0 la puissance qui est en <span class=\"math\">C</span> que\nfont les poids qui retiennent les deux points <span class=\"math\">A</span> et <span class=\"math\">B</span>; car,\nsi <span class=\"math\">BF</span> est, par exemple, <span class=\"math\">3/4</span> de la toute <span class=\"math\">AB</span>, il faudra en <span class=\"math\">C</span> un\npoids de trois quarterons pour soutenir celui de 4 livres\nqui est en <span class=\"math\">F</span>, et alors <span class=\"math\">BD</span> ne fera qu'un quart d'<span class=\"math\">AB</span>. C'est\npourquoi un quarteron en <span class=\"math\">C</span> soutiendra le poids de 4 livres\nqui est en <span class=\"math\">D</span>; et ce quarteron, joint aux autres trois quarterons, fait une livre, laquelle soutient les 8 livres des poids 2\net 4. On peut prouver le m\u00eame de tous les autres points de la\nligne <span class=\"math\">AB</span>, consid\u00e9r\u00e9s deux \u00e0 deux, \u00e9galement distants du\nmilieu <span class=\"math\">E</span>. D'o\u00f9 il suit que les r\u00e9sistances de tous les points\nde la ligne <span class=\"math\">AB</span> ont ensemble m\u00eame effet, au regard de la\npuissance qui est en <span class=\"math\">C</span>, que si elles \u00e9taient toutes assembl\u00e9es\nau point <span class=\"math\">E</span>, qui f\u00fbt le bout d'un levier dont le moindre\nbras f\u00fbt <span class=\"math\">EB</span>, et <span class=\"math\">BC</span> le plus grand; et que, par cons\u00e9quent,\nla force mise en <span class=\"math\">C</span> est \u00e0 la r\u00e9sistance de toute la ligne <span class=\"math\">AB</span>\ncomme <span class=\"math\">EB</span> est \u00e0 <span class=\"math\">BC</span>, ainsi qu'a \u00e9crit <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> \u00e0 la fin de sa\n114<span class=\"sup\">e</span> page.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.316\">Mais on voit ais\u00e9ment de ceci qu'il n'a pas bien expliqu\u00e9 son intention, et aussi que Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Tenneur, Jacques-Alexandre le (1604-1659)\">Le Tenneur</span> y a laiss\u00e9\nde l'obscurit\u00e9, en ce qu'il a s\u00e9par\u00e9 le soutien d'avec ce\nqu'il nomme le point de balancement, et met l'un au point\n<span class=\"math\">B</span>, l'autre au point <span class=\"math\">E</span>, bien que ces deux points soient\njoints dans le levier.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.421\">On peut aussi voir ici, \u00e9videmment, que toute cette\nproposition de <span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span> est tr\u00e8s fausse, \u00e0 cause que, pour\nla rendre vraie, il faudrait que le point <span class=\"math\">B</span> de la muraille\ne\u00fbt tout seul autant ou plus de force \u00e0 r\u00e9sister que tous les\nautres de la ligne <span class=\"math\">AB</span> joints ensemble, et que toutes les\nparties du chevron qui sont vers <span class=\"math\">B</span> en l'angle <span class=\"math\">ABC</span> fussent\n<span class=\"pageBreak\"/>\nsi dures qu'elles ne le pussent rompre ni s'enfoncer dans\nla muraille en aucune fa\u00e7on, pendant que le point <span class=\"math\">A</span> et\nensuite la ligne ou superficie <span class=\"math\">AB</span> du chevron seraient s\u00e9par\u00e9s\nde la muraille par la force qui est en <span class=\"math\">C</span>, au lieu que la raison\nveut que le chevron, se rompant vers <span class=\"math\">A</span>, se rompe aussi\n<div class=\"figure\"><img alt=\"[AT5-77a.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/desc004japa/AT5-77a.gif\"/></div>\nvers <span class=\"math\">B</span>, et que sa partie <span class=\"math\">B</span> s'approche quelque peu de la\nmuraille, lorsque sa partie <span class=\"math\">A</span> s'en \u00e9loigne; au moyen de\nquoi, la force mise en <span class=\"math\">C</span> ne doit pas \u00eatre si grande qu'a dit\n<span class=\"rpername\" title=\"Galilei, Galileo (1564-1642)\">Galil\u00e9e</span>.</p>\n</div>\n"
+}

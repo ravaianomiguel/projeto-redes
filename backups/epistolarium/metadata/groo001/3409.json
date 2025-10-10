@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-01-02 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3409"
+            },
+            {
+                "score": "93%",
+                "title": "1638-07-31 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3700"
+            },
+            {
+                "score": "93%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "93%",
+                "title": "1637-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3183"
+            },
+            {
+                "score": "93%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "92%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            },
+            {
+                "score": "92%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "92%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "92%",
+                "title": "1638-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3697"
+            },
+            {
+                "score": "92%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "hamburgi",
+            "hagae",
+            "legatis",
+            "solet",
+            "angli",
+            "cardinalem",
+            "magna"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Hamburg (de)]",
+        "pid": "groo001/3409",
+        "extra": {},
+        "date": "1638-01-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/3409",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.154\">Multum nimis confirmor sententiis literis, quas abs te 11 Decembris accepi; scripsit ad me ex Holmia <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalchius</span>, quem jam apud vos esse credo.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.246\">De <span class=\"rpername\" title=\"Kurz, Ferdinand Sigmund (1592-1659)\">Curtii</span> adventu et huc perlata est fama, quae in hanc aulam multum attulit trepidationis; neque desino eum alere rumorem, nimirum ut quod recte mones pluribus luctantibus inveniatur justum rei pretium.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.143\">Angli, si credendum est qui hic sunt legatis, mallent illud de suo sane periculoso federe negotium Hagae quam Hamburgi tractari; causam ei obtendunt consilio, quod et reginae Bohemicae auctoritate multum apud Batavos ob religionis consanguinitatem valente et <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">principis Arausionensis</span> ibi cunctipotentis non tam gratia quam imperio pro domo Palatina, cui ipse est proavunculus, uti se posse sperent. Accedunt forte causae et aliae; tamen paratos se ajunt aut Hagae agere aut Hamburgi, ut se res tulerit. Valde placet responsum sane festivum, quod Hamburgensibus a legatis, qui nunc ibi sunt, datum est.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.237\">Quid de vectigali isto ad Dantiscum sit futurum, in magna sum exspectatione. Non Prussia tantum regia et ducalis ad eam rem commovetur, sed et Batavi ut in re pecuniaria serio valde, Angli, ut solet, lente, Galli tanquam speculabundi. Doleo nostros in urbes cogi; id enim bellum nostris sumptuosum faciet, vereor ne et taediosum populis nostris, quorum in pupillari regno major quam alio tempore solet haberi ratio.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.037\">Quae his in locis aut aguntur aut disseruntur scripsi septimo quoque die aut ad te aut ad <span class=\"rpername\" title=\"Sch\u00f6rlings, Balthasar (-1638)\">Scorlingium</span>.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.248\">Novi in hac aula motus sunt adversus cardinalem. Prospicit is sibi quantum potest et magno motu magna odia compescit.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.313\">Ad <span class=\"rpername\" title=\"Ginetti, Marzio (1586-1671)\">cardinalem Ginettum</span> misit imperator tuti itineris literas pro Suedis et Batavis, pro Gallis ut ait missurus, ubi Galli suas dederint, nempe ita ut ipsum, quo ea res tendit, imperatorem vocent alioqui eas pro nullis habiturus.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.122\">Deum precor, Illustrissime Domine, hunc annum, cujus ut hic numeramus Lutetiae, die altera haec signo, prosperet Excellentiae Tuae, cui me proprium dico <span class=\"i\">\u03f0\u03bb\u1f75\u03c3\u03b5\u03b9 \u03f0\u03b1\u1f76 \u03c7\u03f1\u1f75\u03c3\u03b5\u03b9</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-09-26 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/4458"
+            },
+            {
+                "score": "64%",
+                "title": "1651-12-11 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5199"
+            },
+            {
+                "score": "63%",
+                "title": "1661-11-23 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0920"
+            },
+            {
+                "score": "63%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "63%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "63%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "63%",
+                "title": "1627-11-27 (Aubery du Maurier, Benjamin - Groot, Hugo de)",
+                "id": "groo001/1201"
+            },
+            {
+                "score": "63%",
+                "title": "1666-11-05 (Huygens, Christiaan - Doublet, Philips)",
+                "id": "huyg003/1562"
+            },
+            {
+                "score": "63%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "62%",
+                "title": "1662-08-30 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1053"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vorstius",
+            "alle",
+            "harangue",
+            "greffier",
+            "obtenu",
+            "instruction",
+            "article",
+            "joye",
+            "trouve",
+            "mot"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Bergen op Zoom (nl)]",
+        "pid": "huyg001/4458",
+        "extra": {},
+        "date": "1646-09-26",
+        "language": "French"
+    },
+    "pid": "huyg001/4458",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.410\">Tous vos amis se rejouissent extremement de vostre restauration et ma femme et moy tressaillons de joye. Elle me prie de vous escrire, <span class=\"i\">dat alle de wonden nu genesen syn</span>, et la dessus s'en est alle pour se resjouir avec sa soeur et les autres parens lesquels se trouveront la. Je l'ay adverti que vous ne desirez pas qu<span class=\"sup\">t</span>on face trop de bruit, ains qu'on debite cette bonne nouvelle avec retenue. Mais j'estime qu'il leur sera malaise de ne sonner haut et retentir partout cette glorieuse victoire, et je trouve que nous sommes excusables de recognoistre avec joye ce benefice, <span class=\"i\">'cha havuto del incredibile</span>. Monsieur <span class=\"upername\">Verbolt</span> n'est pas a la Haye, mais aussitost qu'il sera venu, je luy communiqueray vostre lettre. Il sera bon aussi que nostre greffier scache comme cela est alle, afin qu'il puisse estre destrompe et destromper les autres auxquels a voulu faire acroire que c'estoit par vostre moyen que ledit <span class=\"upername\">van Ruyven</span> avoit obtenu la survivance, et je me doubte fort que M. <span class=\"rpername\" title=\"Brasset, Jean (1591-)\">Brasset</span> n'aye aussi contribue par ses discours a vous rendre suspect de cette grace, s'il est vray, ce que j'ay entendu. Mais c'est en vain que la rets est estendue devant les yeux de tout ce qui a\naile. L'article - que vous nommez infame - qu'on a mis sus au greffier <span class=\"rpername\" title=\"Musch, Cornelis (1593-1650)\">Musch</span> se trouve aussi dans l'instruction du pensionnaire <span class=\"rpername\" title=\"Cats, Jacob (1577-1660)\">Cats</span>. Vostre remarque me donne subject de m'enquerir si le mesme article se trouve dans l'instruction de ses predecesseurs. Nostri reformatores politici, dum ad vivum omnia revocare student, multa incommode faciunt, et mutuo ne sint in caussa, ut veteres comediae aut potius tragediae in theatrum reducantur .....</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.244\">En haste, ce 26 de 7b. 1646, a la Haye.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.329\">M. <span class=\"rpername\" title=\"Vorstius, Adolphus (1597-1663)\">Vorstius</span> a dit a M. <span class=\"rpername\" title=\"Rivet, Andr\u00e9 (1572-1651)\">Rivet</span> qu'il n'avoit pas grand' envie d'aller a Breda pour entendre une sienne harangue, et je scay qu'il a emprunte quelques observations et entre autres qu'il a obtenu la harangue de <span class=\"rpername\" title=\"Vorstius, Adolphus (1597-1663)\">Vorstius</span>, laquelle il a dite quand il fut receu professeur <span class=\"i\">in botanicis</span>. S'il l'a ainsi prononcee mot a mot, <span class=\"i\">est plagiarius ingens noster <span class=\"rpername\" title=\"Brosterhuyzen, Johan van (1596-1650)\">Brosterhusius</span></span>, et de l'autre coste le traict de <span class=\"rpername\" title=\"Vorstius, Adolphus (1597-1663)\">Vorstius</span> est meschant .....</p>\n</div>\n"
+}

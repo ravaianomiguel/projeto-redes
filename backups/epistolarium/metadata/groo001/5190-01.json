@@ -1,0 +1,92 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (? - ?)",
+                "id": "groo001/5190-01"
+            },
+            {
+                "score": "69%",
+                "title": "1635-05-09 (Groot, Hugo de - Wolff, Hermann)",
+                "id": "groo001/2086"
+            },
+            {
+                "score": "69%",
+                "title": "1644-06-09 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6900"
+            },
+            {
+                "score": "69%",
+                "title": "1638-09-05 (Groot, Hugo de - Bouthillier, L\u00e9on)",
+                "id": "groo001/3757"
+            },
+            {
+                "score": "69%",
+                "title": "1633-06-30 (Dupuy, Jacques - Groot, Hugo de)",
+                "id": "groo001/1853"
+            },
+            {
+                "score": "69%",
+                "title": "1651-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5165"
+            },
+            {
+                "score": "69%",
+                "title": "1643-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6463"
+            },
+            {
+                "score": "68%",
+                "title": "1664-05-18 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg001/6274"
+            },
+            {
+                "score": "68%",
+                "title": "1638 (Sachsen-Weimar, Bernhard von - Groot, Hugo de)",
+                "id": "groo001/3402A"
+            },
+            {
+                "score": "68%",
+                "title": "1636-04-28 (Groot, Hugo de - Otto)",
+                "id": "groo001/2569"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "aud",
+            "grotius",
+            "r\u00e9sident",
+            "benfeld",
+            "gouverneur",
+            "exercice",
+            "su\u00e8de",
+            "religion",
+            "prisonnier",
+            "rendent",
+            "maison",
+            "parler",
+            "estrange",
+            "duc",
+            "lieu",
+            "trouv\u00e9",
+            "ville"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/5190",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "?",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "groo001/5190-01",
+        "extra": {},
+        "date": "?",
+        "language": "French"
+    },
+    "pid": "groo001/5190-01",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.450\">M\u00e9moire pour l'ambassadeur de Su\u00e8de.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.272\">Parler \u00e0 M. <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> \u00e0 ce que le gouverneur de Benfeld ou le s.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Mockhel, Friedrich Richard (-1646)\">Mokel</span>, r\u00e9sident de Su\u00e8de aud. lieu, rendent le jeune <span class=\"upername\">Bassompierre</span>, qui estoit prisonnier de deffunct M. le <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc de Veymar</span>, lequel l'avoit mis comme en d\u00e9post aud. lieu de Benfeld pour l'eschanger contre le comm[issai]re <span class=\"upername\">Schaveliski</span>, prisonnier des ennemis et qui estoit officier de l'arm\u00e9e dud. duc.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.448\">Parler aussy aud. s.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> pour faire que lesd. gouverneur ou r\u00e9sident rendent... pi\u00e8ces de canon que M. le <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc Bernard</span> avoit mises aussy dans Benfeld.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.317\">Parler en troisiesme lieu aud. s.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> de ce que le gouverneur de la ville de Stokolm en Su\u00e8de a fait dire par un secr\u00e9taire au s.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Salles, Claude de (-1648)\">de Rort\u00e9</span> que l'on ne pouvoit souffrir qu'il fist\nexercice de la religion catholique en sa maison. On a trouv\u00e9 estrange icy qu'un magistrat ordinaire comme le gouverneur de la ville se soit mesl\u00e9 de chose qui regarde le r\u00e9sident du roy, qui ne doit avoir affaire qu'aux r\u00e9gentz. De plus on a trouv\u00e9 estrange que l'on se soit formalis\u00e9 en Su\u00e8de qu'un ministre du roy, qui est personne publique, qui ne d\u00e9pend que de sa Ma.<span class=\"sup\">t\u00e9</span> et qui doit avoir enti\u00e8re libert\u00e9 en toutes choses, exerce sa religion dans sa maison et que quelques personnes de dehors s'y trouvent, veu que cela se prattique partout comme en France. On ne se formalise point de l'exercice que led. s.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> fait de sa religion quoyqu'elle ne soit point permise en France. On ne s'enquiert point aussy qui va dans sa maison pour le mesme exercice.</p>\n</div>\n"
+}

@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-11-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6450"
+            },
+            {
+                "score": "76%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "75%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "73%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "71%",
+                "title": "1644-05-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6435"
+            },
+            {
+                "score": "70%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8689"
+            },
+            {
+                "score": "69%",
+                "title": "1648-09-06 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8644"
+            },
+            {
+                "score": "69%",
+                "title": "1646-05-04 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7535"
+            },
+            {
+                "score": "68%",
+                "title": "1643-12-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/6417"
+            },
+            {
+                "score": "68%",
+                "title": "1643-02-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/5369"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "picot",
+            "abb\u00e9",
+            "principes",
+            "descartes",
+            "ville"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Calais (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/6450",
+        "extra": {
+            "alt_id": [
+                "AM6-171-450",
+                "AT360",
+                "EJB493"
+            ]
+        },
+        "date": "1644-11-08",
+        "language": "French"
+    },
+    "pid": "desc004/6450",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.438\">\u00abApr\u00e8s la f\u00eate de saint Simon, le P. <span class=\"rpername\" title=\"Mersenne, Marin (1588-1648)\">Mersenne</span>, d\u00e9livr\u00e9\nde l'impression du gros recueil de pi\u00e8ces physiques et math\u00e9matiques qu'il intitula <span class=\"i\">Cogitata Physico-Mathematica,</span> et\nn'ayant plus rien, au d\u00e9part de M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, qui p\u00fbt le\nretenir \u00e0 la ville, partit pour un voyage de huit ou neuf\nmois qu'il avait \u00e0 faire en Italie; et M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>, ayant\nlaiss\u00e9 le reste des exemplaires de ses <span class=\"i\">Principes,</span> sous la disposition de l'Abb\u00e9 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span>, chez la veuve <span class=\"upername\">Pel\u00e9</span>, Libraire de la\nrue S. Jacques, prit la route de Calais pour retourner en\nHollande. <span class=\"i\">[En marge: Lettr. \u00e0 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> MS. du 8 Novemb. 1644.</span>]\nIl fut arr\u00eat\u00e9 par les vents dans cette ville pendant pr\u00e8s de\nquinze jours, o\u00f9 il ne put s'occuper d'autre chose que de\nla lecture de la version fran\u00e7aise que l'Abb\u00e9 <span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> son h\u00f4te\navait faite de son livre des <span class=\"i\">Principes,</span> et dont il avait apport\u00e9\nles deux premi\u00e8res parties avec lui. Il en \u00e9crivit au traducteur le VIII de Novembre, pour lui marquer qu'il la trouvait\nexcellente, et qu'il ne pouvait la souhaiter meilleure.\u00bb</p>\n</div>\n"
+}

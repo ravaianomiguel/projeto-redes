@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "societ\u00e9",
+            "scauoir",
+            "sortes",
+            "experiences",
+            "compagnie",
+            "matiere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-10-26 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1668"
+            },
+            {
+                "score": "88%",
+                "title": "1668-11-13 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1670"
+            },
+            {
+                "score": "85%",
+                "title": "1669-02-06 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1700"
+            },
+            {
+                "score": "85%",
+                "title": "1668-11-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1675"
+            },
+            {
+                "score": "85%",
+                "title": "1669-01-05 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1692"
+            },
+            {
+                "score": "84%",
+                "title": "1669-03-18 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1716"
+            },
+            {
+                "score": "84%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            },
+            {
+                "score": "84%",
+                "title": "1669-04-26 (Huygens, Christiaan - Nulandt, Franciscus Gulielmus de)",
+                "id": "huyg003/1728"
+            },
+            {
+                "score": "84%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "84%",
+                "title": "1669-10-17 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1767"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-10-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1668",
+        "language": "French"
+    },
+    "pid": "huyg003/1668",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 26 Octobre 1668.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.508\">Quelques vns de la Societ\u00e9 Royale ayans dans la derniere Assemblee propos\u00e9, qu'il seroit \u00e0 propos de faire des Experiences touchant la nature et les loix du Mouuement, et d'autres de la mesme Compagnie ayans remarqu\u00e9 la dessus, que Monsieur <span class=\"upername\">Hugues</span> pensoit en auoir desia trouu\u00e9 la Theorie pour expliquer toutes sortes de phenomenes qui le regardent, ces Messieurs m'ordonnerent de vous faire scauoir ce que dessus, et de vous prier, comme vn de leur corps, que vous trouveriez bon de leur signifier, quand vous mettriez au public vos speculations et observations de la dite matiere, et en cas que vous ne fussiez pas port\u00e9 de les faire inprimer encore, que vous eussiez agreable de leur communiquer vostre hypothese la dessus, la quelle ils tascheroient d'examiner par toutes sortes d'experiences, et l'enregistrer comme la production de vostre Esprit. J'espere Monsieur, que vous ne ferez point aucun scrupule d'accorder \u00e0 la Societ\u00e9, dont\nvous estez vn des principaux membres, ce qui a est\u00e9 ainsi desir\u00e9 de vous; nos Philosophes suspendans expressement la poursuite de cete matiere, qui est si importante \u00e0 toute la Philosophie, pour ne vous y prevenir point, ny perdre le temps dans vne chose, qu'on suppose estre desia recherch\u00e9e et determin\u00e9e. Vous m'obligerez donc, Monsieur, de me faire scauoir vostre resolution l\u00e0 dessus, le plustost que vous pourrez commodement, a fin que ie rende raison \u00e0 la compagnie de la commission, qu'Elle a donn\u00e9e \u00e0</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.398\">Monsieur\n<br/>Vostre treshumble et tresaffectionn\u00e9 seruiteur\n<br/><span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">H. Oldenburg</span>\n<br/>Soc. R. Secr.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.314\">Monsieur, si vous plait de faire tenir seulement vostre response \u00e0 Monsieur <span class=\"rpername\" title=\"Justel, Henri (1620-1693)\">Justel</span>, elle me sera bien rendue.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.498\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span> dans la Bibliotheque du roy \u00e0 Paris.\n<br/>Paris.\n<br/>10 \u03b2.</p>\n</div>\n"
+}

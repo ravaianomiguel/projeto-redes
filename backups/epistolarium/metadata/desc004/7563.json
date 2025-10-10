@@ -1,0 +1,84 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-11-09 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/7563"
+            },
+            {
+                "score": "66%",
+                "title": "1645-04-10 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6470"
+            },
+            {
+                "score": "65%",
+                "title": "1647-06-08 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7603"
+            },
+            {
+                "score": "61%",
+                "title": "1645-12-20 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/6510"
+            },
+            {
+                "score": "59%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "58%",
+                "title": "1646-01-12 (Descartes, Ren\u00e9 - Clerselier, Claude)",
+                "id": "desc004/7517"
+            },
+            {
+                "score": "57%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "57%",
+                "title": "1645-06-01 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6478"
+            },
+            {
+                "score": "56%",
+                "title": "1644-05-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6435"
+            },
+            {
+                "score": "56%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8703"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "clerselier"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Clerselier, Claude (1614-1684)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/7563",
+        "extra": {
+            "alt_id": [
+                "AM7-218-563",
+                "AT458",
+                "EJB616"
+            ]
+        },
+        "date": "1646-11-09",
+        "language": "French"
+    },
+    "pid": "desc004/7563",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.325\">...M. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span> s'\u00e9tait d\u00e9charg\u00e9 sur lui (M. <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clerselier</span>)\nde tous les soins de l'impression (des <span class=\"i\">M\u00e9ditations</span> en fran\u00e7ais),\net de la distribution des exemplaires, sans se soucier d'en\nfaire donner de sa part \u00e0 d'autres personnes qu'\u00e0 ses trois\nni\u00e8ces religieuses, dont deux \u00e9taient en Bretagne, et la\ntroisi\u00e8me \u00e0 Poitiers <span class=\"i\">[en marge: Lettr. MS. du 9 Novembre 1646, \u00e0 <span class=\"rpername\" title=\"Clerselier, Claude (1614-1684)\">Clerselier</span>].</span></p>\n</div>\n"
+}

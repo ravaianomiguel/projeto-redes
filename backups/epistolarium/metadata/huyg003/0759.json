@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "apud",
+            "vos",
+            "send",
+            "quid"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-07-15 (Huygens, Christiaan - Wallis, John)",
+                "id": "huyg003/0759"
+            },
+            {
+                "score": "41%",
+                "title": "1629-07-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1412"
+            },
+            {
+                "score": "41%",
+                "title": "1627-10-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1191"
+            },
+            {
+                "score": "39%",
+                "title": "1631-02-21 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/1591"
+            },
+            {
+                "score": "39%",
+                "title": "1631-02-14 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1586"
+            },
+            {
+                "score": "39%",
+                "title": "1639-08-20 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/4262"
+            },
+            {
+                "score": "39%",
+                "title": "1644-03-05 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6744"
+            },
+            {
+                "score": "39%",
+                "title": "1626-01-08 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1048"
+            },
+            {
+                "score": "39%",
+                "title": "1642-02-13 (Liefferts, Helena - Huygens, Constantijn)",
+                "id": "huyg001/2949"
+            },
+            {
+                "score": "39%",
+                "title": "1637-07-31 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3184"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-07-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Oxford (gb)]",
+        "recipient": "Wallis, John (1616-1703)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0759",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/0759",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p n=\"p1\"><span class=\"rpername\" title=\"Wallis, John (1616-1703)\">Wallis</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.161\">ic send de apologie van Monsieur <span class=\"rpername\" title=\"Carcavy, Pierre de (1600-1684)\">de Carcavy</span>, en den brief ut videas quid in tuo libro reprehendant. dat ick uyt <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span> verstaen heb dat hij mijn laetste heeft ontfangen. <span class=\"rpername\" title=\"Fermat, Pierre de (1601-1665)\">Fermat</span> send my een boeck, forte etiam ad vos, de Curvarum cum rectis comparatione. precipuum in eo vande parabolois die <span class=\"rpername\" title=\"Heuraet, Hendrik van (1633-1660)\">Heuraet</span> hier en <span class=\"rpername\" title=\"Neile, Paule (1613-1686)\">Nelius</span> apud vos rectae aequavit. quorum scripta mirum est illum non vidisse. veruntamen et alias curvas ex illa paraboloide enatas subtili admodum ratione rectificare docet.\nscribe quid novi apud vestrates ubi jam studia si unquam florere incipient, restituta patriae tranquillitate, de qua tibi plurimum gratulor. Exemplaren van 't Systema alhoewel het laet is, waer daer nae te vernemen. <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schoten</span> doot.</p>\n</div>\n"
+}

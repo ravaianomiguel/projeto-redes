@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-08-09 (Leu de Wilhem, David le - Huygens, Constantijn)",
+                "id": "huyg001/1622"
+            },
+            {
+                "score": "60%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "59%",
+                "title": "1645-10-25 (Caron, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/4172"
+            },
+            {
+                "score": "57%",
+                "title": "1663-03-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6051"
+            },
+            {
+                "score": "57%",
+                "title": "1663-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6069"
+            },
+            {
+                "score": "56%",
+                "title": "1632-02-16 (Groot, Hugo de - Reigersberch, Maria van)",
+                "id": "groo001/1744"
+            },
+            {
+                "score": "56%",
+                "title": "1646-06-20 (Ruse, Johannes - Huygens, Constantijn)",
+                "id": "huyg001/4377"
+            },
+            {
+                "score": "56%",
+                "title": "1665-01-15 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6392"
+            },
+            {
+                "score": "55%",
+                "title": "1663-01-17 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6013"
+            },
+            {
+                "score": "55%",
+                "title": "1628-10-14 (Reigersberch, Maria van - Reigersberch, Nicolaas van)",
+                "id": "groo001/1322-01"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vogelaer",
+            "neef",
+            "brief"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Leu de Wilhem, David le (1588-1658)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda, Ginneken (nl)]",
+        "pid": "huyg001/1622",
+        "extra": {},
+        "date": "1637-08-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1622",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.223\">Hierbij gaat een brief van onzen neef <span class=\"rpername\" title=\"Vogelaer, Dani\u00ebl de (1599-1669)\">de Vogelaer</span>.\nUw brief heb ik laten lezen aan de heeren <span class=\"rpername\" title=\"Burgh, Albert Coenraedsz (1593-1647)\">Albert Coenraedsz Verburch</span> en <span class=\"rpername\" title=\"Boreel, Willem (1591-1668)\">Boreel</span>, en hem toen eerst aan neef <span class=\"rpername\" title=\"Vogelaer, Dani\u00ebl de (1599-1669)\">de Vogelaer</span> gezonden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">9 d'Aoust 1637, a la Haye.</p>\n</div>\n</div>\n"
+}

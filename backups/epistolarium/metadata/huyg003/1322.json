@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "a\u00ebre",
+            "descendere",
+            "tubo"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-05 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/1322"
+            },
+            {
+                "score": "83%",
+                "title": "1663-11-08 (Boyle, Robert - Oldenburg, Henry)",
+                "id": "huyg003/1171"
+            },
+            {
+                "score": "77%",
+                "title": "1665-02-04 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Huygens, Christiaan)",
+                "id": "huyg003/1320"
+            },
+            {
+                "score": "75%",
+                "title": "1662-09-08 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1059"
+            },
+            {
+                "score": "75%",
+                "title": "1664-10-13 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1259"
+            },
+            {
+                "score": "72%",
+                "title": "1665-02 (Schott, Caspar - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/1343"
+            },
+            {
+                "score": "72%",
+                "title": "1665-01-05 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/1307"
+            },
+            {
+                "score": "72%",
+                "title": "1662-09-25 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1065"
+            },
+            {
+                "score": "71%",
+                "title": "1665-02-04 (Kinner von L\u00f6wenthurn, Gottfried Aloys - Schott, Caspar)",
+                "id": "huyg003/1321"
+            },
+            {
+                "score": "70%",
+                "title": "1663-01-12 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/1091"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-05",
+        "extraFields": [],
+        "appendixOf": "huyg003/1321",
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Praha (cz)]",
+        "recipient": "Kinner von L\u00f6wenthurn, Gottfried Aloys (1610-)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1322",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1322",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.179\">Nescio an Experimenta Antliae pneumaticae ad te pervenerint; sed pervenisse puto, c\u00f9m celebria admodum ab annis aliquot esse coeperint. Machinam ejusmodi mihi quoque ante triennium fieri curavi, atque insigne phaenomenon primus animadverti, cujus ratio hucusque in obscuro latet: Nempe Mercurium, qui in <span class=\"rpername\" title=\"Torricelli, Evangelista (1608-1647)\">Torricellii</span> experimento in tubo vitreo descendere solet, ut scis, ad altitudinem 28 circiter pollicum, eundem triduo aut quatriduo ab a\u00ebre repurgatum, tuboque infusum, donec totus repleatur, non ut prius inverso tubo descendere, sed nullo facto vacuo suspensum manere in altitudine prioris dupla & amplius; nam nondum terminus innotuit. Purgatur autem ab a\u00ebre sol\u00e2 continuatione experimenti <span class=\"rpername\" title=\"Torricelli, Evangelista (1608-1647)\">Torricelliani</span>, affuso uno aut altero aquae digito, neque ad haec machina est opus, sed illa tant\u00f9m occasionem ad investigandum praebuit. Qui ver\u00f2 rationem phaenomeni reddere poterit (nam aequipondium a\u00ebris h\u00eec non satis facit) magnus mihi erit Apollo.</p>\n</div>\n"
+}

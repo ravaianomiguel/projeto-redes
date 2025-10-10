@@ -1,0 +1,95 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Roberval, Gilles Personne de - Mylon, Claude)",
+                "id": "huyg003/0355"
+            },
+            {
+                "score": "82%",
+                "title": "? (Chanut, Pierre - Huygens, Christiaan)",
+                "id": "huyg003/0827"
+            },
+            {
+                "score": "82%",
+                "title": "1651-06-30 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0094"
+            },
+            {
+                "score": "81%",
+                "title": "1650-09 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0086"
+            },
+            {
+                "score": "80%",
+                "title": "1669-02-16 (Nulandt, Franciscus Gulielmus de - Huygens, Christiaan)",
+                "id": "huyg003/1706"
+            },
+            {
+                "score": "80%",
+                "title": "1678 (Hire, Philippe de la - Huygens, Christiaan)",
+                "id": "huyg003/LXVI"
+            },
+            {
+                "score": "80%",
+                "title": "1653-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0164"
+            },
+            {
+                "score": "79%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "79%",
+                "title": "1656 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0365"
+            },
+            {
+                "score": "79%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rectos",
+            "superficiem",
+            "hemisphaerij",
+            "sphaerae",
+            "superficies",
+            "angulus",
+            "triangulum",
+            "aequalis",
+            "triangulo",
+            "sectoris",
+            "anguli",
+            "duos",
+            "angulorum",
+            "trianguli",
+            "sectorum",
+            "sphaerici",
+            "sumpti",
+            "triangulis",
+            "dempto",
+            "excessus"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0353",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Roberval, Gilles Personne de (1602-1675)",
+        "recipient": "Mylon, Claude (1618-1660)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "huyg003/0355",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0355",
+    "text": "\n<div class=\"letter\">\n<h4 lang=\"la\">Propositio.</h4>\n<p lang=\"la\" n=\"p1\" r=\"1.259\">Ratio maximi in sphaera circuli ad superficiem trianguli sphaerici, eadem est quae duorum angulorum rectorum ad differentiam sive excessum quo tres anguli trianguli sphaerici superant duos rectos.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv01ill166.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv01ill166.gif\"/></div></p>\n<p lang=\"la\" n=\"p3\" r=\"1.390\">Sit triangulum sphaericum <span class=\"math\">BAC</span>, dico &c. Producantur latera <span class=\"math\">BA</span>, <span class=\"math\">BC</span> donec concurrant in <span class=\"math\">D</span>.\nEt <span class=\"math\">AC</span> productum occurrat quidem ipsi <span class=\"math\">BA</span> in <span class=\"math\">F</span>, ipsi vero <span class=\"math\">BCD</span> in <span class=\"math\">E</span>.\nEst igitur <span class=\"math\">BADCB</span> sector sphaerae: item <span class=\"math\">ACFBA</span>, item <span class=\"math\">CDEFC</span>.\nEstque superficies sectoris <span class=\"math\">BADCB</span> ad superficiem sphaerae ut angulus <span class=\"math\">CBA</span> ad quatuor rectos.\nSimiliter superficies sectoris <span class=\"math\">ACFBA</span> ad superficiem sphaerae, ut angulus <span class=\"math\">BAC</span> ad 4 rectos.\nEt denique sectoris <span class=\"math\">CDEFC</span> superficies ad superficiem sphaerae ut angulus <span class=\"math\">FCD</span> vel <span class=\"math\">BCA</span> ad 4 rectos.\nTrium autem horum sectorum superficies simul aequantur superficiei hemisphaerij <span class=\"math\">BADF</span>, una cum duobus triangulis <span class=\"math\">BAC</span> et <span class=\"math\">FDE</span>, hoc est una cum triangulo <span class=\"math\">BAC</span> bis sumpto; nam triangulum <span class=\"math\">FDE</span> triangulo <span class=\"math\">BAC</span> aequale est et simile, ut postea ostendetur.\nErgo componendo, erit summa trium sectorum, hoc est, superficies hemisphaerij <span class=\"math\">BADF</span> cum trianguli <span class=\"math\">BAC</span> duplo ad superficiem sphaerae, ut anguli <span class=\"math\">B</span>, <span class=\"math\">A</span>, <span class=\"math\">C</span> simul sumpti ad 4 rectos; vel sumpto consequentium dimidio, erit superficies hemisphaerij <span class=\"math\">BADF</span> una cum duplo triangulo <span class=\"math\">BAC</span> ad ipsam hemisphaerij superficiem ut anguli <span class=\"math\">B</span>, <span class=\"math\">A</span>, <span class=\"math\">C</span>, simul sumpti ad 2 rectos.\nEt dividendo, duplum triangulum <span class=\"math\">BAC</span> ad superficiem hemisphaerij, sicut excessus angulorum <span class=\"math\">B</span>, <span class=\"math\">A</span>, <span class=\"math\">C</span>, supra duos rectos ad duos rectos.\nEt sumtis semissibus utriusque terminorum antecedentium; triangulum <span class=\"math\">BAC</span> ad maximum sphaerae circulum (per demonstrata ab <span class=\"rpername\" title=\"Archimedes (287 BC-212 BC)\">Archimede</span>), sicut excessus angulorum <span class=\"math\">B</span>, <span class=\"math\">A</span>, <span class=\"math\">C</span> supra duos rectos ad duos rectos.\nquod erat demonstrandum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.310\">Quod autem triangulum <span class=\"math\">BAC</span> sit aequale triangulo <span class=\"math\">DFE</span> sic ostenditur.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.154\">Angulus <span class=\"math\">E</span> aequalis est opposito <span class=\"math\">ECD</span>, ex <span class=\"rpername\" title=\"Theodosius (160 BC-100 BC)\">Theodosio</span>. hoc est <span class=\"math\">ACB</span>.\nSimiliter angulus <span class=\"math\">EDF</span> aequalis est ipsi <span class=\"math\">ADC</span>, hoc est, <span class=\"math\">ABC</span>.\ndenique angulus <span class=\"math\">EFD</span> aequalis <span class=\"math\">BFC</span>, hoc est, <span class=\"math\">BAC</span>.\nCum igitur omnes anguli omnibus aequales sint in triangulis <span class=\"math\">BAC</span>, <span class=\"math\">DFE</span> ipsa quoque triangula aequalia erunt.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.457\">Potuisset etiam laterum aequalitatem demonstrasse omissis angulis.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.196\">Nam quia <span class=\"math\">BAD</span> est semicirculus, itemque <span class=\"math\">ADF</span>, dempto arcu communi <span class=\"math\">AD</span> erit arcus <span class=\"math\">BA</span> aequalis <span class=\"math\">DF</span>.\nSic quoniam <span class=\"math\">BCD</span> et <span class=\"math\">CDE</span> sunt semicirculi dempto communi <span class=\"math\">CD</span> erit <span class=\"math\">BC</span> aequalis <span class=\"math\">DE</span>.\nEademque ratione <span class=\"math\">AC</span> aequalis <span class=\"math\">FE</span>.</p>\n</div>\n"
+}

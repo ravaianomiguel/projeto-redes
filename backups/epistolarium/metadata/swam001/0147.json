@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "kurk",
+            "arteria",
+            "aspera",
+            "dan",
+            "morseau",
+            "branche",
+            "verre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1678 (Swammerdam, Jan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "swam001/0147"
+            },
+            {
+                "score": "59%",
+                "title": "1678-03-26 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2119"
+            },
+            {
+                "score": "57%",
+                "title": "1668-06-07 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1641"
+            },
+            {
+                "score": "56%",
+                "title": "1683-08-14 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2313"
+            },
+            {
+                "score": "56%",
+                "title": "1678-07-30 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2132"
+            },
+            {
+                "score": "56%",
+                "title": "1685-08-11 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2390a"
+            },
+            {
+                "score": "56%",
+                "title": "1684-08-13 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2360"
+            },
+            {
+                "score": "56%",
+                "title": "1686-04-04 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2418"
+            },
+            {
+                "score": "55%",
+                "title": "1668-01-06 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1617"
+            },
+            {
+                "score": "55%",
+                "title": "1669-10-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1770"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1678",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Th\u00e9venot, Melchis\u00e9dec (1620-1692)",
+        "sender": "Swammerdam, Jan (1637-1680)",
+        "pid": "swam001/0147",
+        "language": "French"
+    },
+    "pid": "swam001/0147",
+    "text": "\n\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.264\">Je vous envoye icij une branche d'un aspera arteria d'[un] pediculus, ce n\u00e9st que de cette grandeur <span class=\"figure\"><img alt=\"[swam001-147-1.gif]\" height=\"243\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/swam001jori/swam001-147-1.gif\" width=\"196\"/></span> et encore plus petit, c'est plac\u00e9 sur un morseau du verre (a) et ce verre est mis, dan een petit morseau de kurk (B), et ce kurk est plac\u00e9e sur un papier noir (C), avec lequel, on le doit doucement tirer, hors du trouquarr\u00e9 que je fais dans le gran kurk <span class=\"figure\"><img alt=\"[swam001-147-2.gif]\" height=\"30\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/swam001jori/swam001-147-2.gif\" width=\"31\"/></span>. la figure de ce rameux de l'aspera arteria est sous le microscope, en cette forme (D) avec des annulis, comme dan les animaux a quatre piets.</p>\n<p n=\"p3\"><div class=\"figure\"><img alt=\"[swam001-147-3.gif]\" height=\"101\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/swam001jori/swam001-147-3.gif\" width=\"138\"/></div></p>\n<p lang=\"fr\" n=\"p4\" r=\"1.190\">l'ordinaire suivant, j'espere de vous envoyer ex vesica veneni des abeilles, tout entier.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.166\">Dans lautre endroit vous verrez une branmche de l'aspera arteria d'un poux pour la voir en libre arere, en cette maniere</p>\n<ul lang=\"fr\"><li><span class=\"listLabel\">a</span>le sube ou kurk,</li>\n<li><span class=\"listLabel\">b</span>la branche de l'art. <span class=\"figure\"><img alt=\"[swam001-147-4.gif]\" height=\"29\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/swam001jori/swam001-147-4.gif\" width=\"39\"/></span></li></ul>\n<p lang=\"fr\" n=\"p6\" r=\"1.673\">Tout ce que vous changes dan les choses de mes escrits, lesquelles ne sont essentielles, comme le titre et quelques autres choses, ce m'est tout un, et je vous suis oblig\u00e9 pour votre soin et amiti\u00e9!</p>\n</div>\n"
+}

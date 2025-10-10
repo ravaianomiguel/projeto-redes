@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "theologie",
+            "benoemd",
+            "professor"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1669-11-21 (Huygens, Constantijn - Chambrun, Jacques Pineton de)",
+                "id": "huyg001/6736"
+            },
+            {
+                "score": "39%",
+                "title": "1659-03-25 (Rusius, Albertus - Huygens, Constantijn)",
+                "id": "huyg001/5605"
+            },
+            {
+                "score": "38%",
+                "title": "1645-05-12 (Wijnbergen, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/3949"
+            },
+            {
+                "score": "34%",
+                "title": "1645-01-23 (Zaltbommel, regering van - Huygens, Constantijn)",
+                "id": "huyg001/3881"
+            },
+            {
+                "score": "34%",
+                "title": "1646-03-14 (Renesse, Lodewijk Gerard van - Huygens, Constantijn)",
+                "id": "huyg001/4292"
+            },
+            {
+                "score": "32%",
+                "title": "1644-01-12 (Hubert, Herman de - Huygens, Constantijn)",
+                "id": "huyg001/3447"
+            },
+            {
+                "score": "31%",
+                "title": "1640-05-07 (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/2358"
+            },
+            {
+                "score": "31%",
+                "title": "1643-08-01 (Zuerius Boxhorn, Marcus - Huygens, Constantijn)",
+                "id": "huyg001/3344"
+            },
+            {
+                "score": "30%",
+                "title": "1648-08-28 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/4860"
+            },
+            {
+                "score": "30%",
+                "title": "1674-04-23 (Huygens, Constantijn - Wallis, John)",
+                "id": "huyg001/6936"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1669-11-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Orange (fr)]",
+        "recipient": "Chambrun, Jacques Pineton de (-1689)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6736",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6736",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.196\">Z.H. vindt het goed, dat gij benoemd wordt tot professor in de theologie op een inkomen van 300 \u2114. Maar zal de bisschop daar nu niet tegen opkomen en eischen, dat er ook een professor in de katholieke theologie wordt benoemd?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 21<span class=\"sup\">e</span> Nov. 1669.</p>\n</div>\n</div>\n"
+}

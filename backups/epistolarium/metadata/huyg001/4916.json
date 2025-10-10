@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-02-27 (Rochechouart, Gabri\u00ebl de - Huygens, Constantijn)",
+                "id": "huyg001/4916"
+            },
+            {
+                "score": "68%",
+                "title": "1652-11-04 (Huygens, Christiaan - Seghers, Dani\u00ebl)",
+                "id": "huyg003/0132"
+            },
+            {
+                "score": "68%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "68%",
+                "title": "1691-12-18 (Blocquery, Salomon van de - Huygens, Christiaan)",
+                "id": "huyg003/2719"
+            },
+            {
+                "score": "67%",
+                "title": "1642-07-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5809"
+            },
+            {
+                "score": "67%",
+                "title": "1643-06-30 (Naerssen, Revixit van - Huygens, Constantijn)",
+                "id": "huyg001/3296"
+            },
+            {
+                "score": "67%",
+                "title": "1650-06-25 (Cats, Karel - Huygens, Constantijn)",
+                "id": "huyg001/5047"
+            },
+            {
+                "score": "67%",
+                "title": "1618-10-19 (Reigersberch, Maria van - Groot, Hugo de)",
+                "id": "groo001/0586"
+            },
+            {
+                "score": "67%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "67%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gewacht",
+            "zenden"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Rochechouart, Gabri\u00ebl de (1600-1675)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4916",
+        "extra": {},
+        "date": "1649-02-27",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4916",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.188\">Ik zou niet zoo lang gewacht hebben met u te bedanken voor het zenden uwer liederen, wanneer ik niet tevens mijn oordeel had willen zeggen. En daar ik mij daartoe niet volkomen in staat gevoel, heb ik gewacht tot Signor <span class=\"upername\">Marco</span> genezen was. Hij heeft ze gezongen en vindt ze erg goed, vooral <span class=\"i\">Gi\u00e0 ti chiesi un sospir</span>.\nAls er hier iets goeds is, zal ik het den heer <span class=\"rpername\" title=\"Beringhen, Henri de (1603-1692)\">de Beringhen</span> geven, om het u te zenden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Paris, le 27 Febvrier 1649.</p>\n</div>\n</div>\n"
+}

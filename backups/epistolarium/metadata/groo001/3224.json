@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-08-28 (Groot van Kraayenburg, Dirck de - Groot, Hugo de)",
+                "id": "groo001/3224"
+            },
+            {
+                "score": "51%",
+                "title": "1665-11-20 (Habert de Montmort, Henri Louis - Huygens, Christiaan)",
+                "id": "huyg003/1497"
+            },
+            {
+                "score": "47%",
+                "title": "1663-10-26 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1158"
+            },
+            {
+                "score": "44%",
+                "title": "1673-02-08 (Huygens, Constantijn - Nassau, Willem Adriaan van)",
+                "id": "huyg001/6879"
+            },
+            {
+                "score": "43%",
+                "title": "1659-01 (Pascal, Blaise - Huygens, Christiaan)",
+                "id": "huyg003/0614"
+            },
+            {
+                "score": "43%",
+                "title": "1667-02-04 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1574"
+            },
+            {
+                "score": "43%",
+                "title": "1665-05 (Huygens, Christiaan - Thuret, Isaac)",
+                "id": "huyg003/1409"
+            },
+            {
+                "score": "43%",
+                "title": "1622-05-22 (Descartes, Ren\u00e9 - Descartes, Joachim)",
+                "id": "desc004/1008"
+            },
+            {
+                "score": "43%",
+                "title": "1659 (Pascal, Blaise - Carcavy, Pierre de)",
+                "id": "huyg003/0585"
+            },
+            {
+                "score": "43%",
+                "title": "1660-07-15 (Huygens, Christiaan - Gast, du)",
+                "id": "huyg003/0761"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "tournois",
+            "somme",
+            "livres"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Wittenweier (de)",
+        "recipientLoc": "Paris (fr)",
+        "pid": "groo001/3224",
+        "extra": {},
+        "date": "1637-08-28",
+        "language": "French"
+    },
+    "pid": "groo001/3224",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.504\">Monsieur mon P\u00e8re,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.448\">Vous payerez si vous plaist contant par cette seconde de change si vous n'avez pay\u00e9 par la premi\u00e8re \u00e0 Madamoiselle Ferret \u00e0 Paris la somme de sept cens livres Tournois, pour pareille somme que j'ay icy receue de M.<span class=\"sup\">r</span> son mary.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\"><span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">D. de Groot</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.212\">Fait au Camp de Wittenweiz, le 18/28 d'Aoust MDCXXXVII.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.603\">Pour la somme de VII<span class=\"sup\">c</span> livres Tournois.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.453\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, Ambassadeur ordinaire pour la Royne et Couronne de Su\u00e8de prez de Sa Maiest\u00e9 Tr\u00e8s Chrestienne \u00e0 Paris.</p>\n</div>\n"
+}

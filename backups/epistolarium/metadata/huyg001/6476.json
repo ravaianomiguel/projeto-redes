@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-11-26 (Huygens, Constantijn - Orange, kerkenraad van)",
+                "id": "huyg001/6476"
+            },
+            {
+                "score": "51%",
+                "title": "1665-05-21 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6445"
+            },
+            {
+                "score": "51%",
+                "title": "1665-03-12 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6427"
+            },
+            {
+                "score": "50%",
+                "title": "1662-05-31 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5825"
+            },
+            {
+                "score": "48%",
+                "title": "1663-06-08 (Rivet, Fr\u00e9d\u00e9ric - Huygens, Constantijn)",
+                "id": "huyg001/6104"
+            },
+            {
+                "score": "48%",
+                "title": "1642-03-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5657"
+            },
+            {
+                "score": "48%",
+                "title": "1628-09-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1316"
+            },
+            {
+                "score": "47%",
+                "title": "1621-11-11 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0704"
+            },
+            {
+                "score": "47%",
+                "title": "1637-02-12 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/2958"
+            },
+            {
+                "score": "47%",
+                "title": "1665-01-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6396"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-11-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "Orange (fr)",
+        "recipient": "Orange, kerkenraad van",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6476",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6476",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.546\">Het verheugt mij, dat gij meent, dat mijne reis van eenig nut is geweest voor de Kerk te Oranje.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 26<span class=\"sup\">e</span> Nov. 1665.</p>\n</div>\n</div>\n"
+}

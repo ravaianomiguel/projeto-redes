@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-06-01 (Nassau-Siegen, Georg Frederik van - Huygens, Constantijn)",
+                "id": "huyg001/4953"
+            },
+            {
+                "score": "64%",
+                "title": "1664-12-26 (Huygens, Constantijn - Brandenburg, Friedrich Wilhelm von)",
+                "id": "huyg001/6380"
+            },
+            {
+                "score": "62%",
+                "title": "1641-10-21 (Sohnius, Johann Wilhelm - Huygens, Constantijn)",
+                "id": "huyg001/2899"
+            },
+            {
+                "score": "61%",
+                "title": "1656-05-06 (Huygens, Constantijn - Scharemberg, van)",
+                "id": "huyg001/5471"
+            },
+            {
+                "score": "61%",
+                "title": "1666-05-16 (Huygens, Constantijn - Solms-Braunfels, Louise Christina van)",
+                "id": "huyg001/6558"
+            },
+            {
+                "score": "60%",
+                "title": "1627-01-17 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/1121"
+            },
+            {
+                "score": "60%",
+                "title": "1644-07-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/6972"
+            },
+            {
+                "score": "60%",
+                "title": "1662-04-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5796"
+            },
+            {
+                "score": "59%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "59%",
+                "title": "1626-03-31 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1066"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "geschil"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Nassau-Siegen, Georg Frederik van (1606-1674)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Rheinberg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4953",
+        "extra": {},
+        "date": "1649-06-01",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4953",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.149\">Er is hier een geschil ontstaan tusschen twee officieren, die zwagers zijn, <span class=\"upername\">Lohausen</span> en <span class=\"upername\">Bonnefoy</span>, een geschil, dat allerlei moeilijkheden veroorzaakt.\nKan de Prins niet op de eene of andere wijze tusschen beide komen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Rynbergh, den 1 Junij 1649.</p>\n</div>\n</div>\n"
+}

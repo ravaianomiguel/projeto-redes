@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-31 (Anguetin, Jean - Groot, Hugo de)",
+                "id": "groo001/5581"
+            },
+            {
+                "score": "77%",
+                "title": "1644-01-04 (Huygens, Constantijn - Tour d'Auvergne, Marie de la)",
+                "id": "huyg001/3441"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-21 (Huygens, Constantijn - Jermyn, Henry)",
+                "id": "huyg001/5720"
+            },
+            {
+                "score": "75%",
+                "title": "1663-03-11 (Huygens, Constantijn - Tellier, Michel le)",
+                "id": "huyg001/6038"
+            },
+            {
+                "score": "75%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "75%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "75%",
+                "title": "1636-08-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2713"
+            },
+            {
+                "score": "75%",
+                "title": "1623-06-23 (Dupuy, Pierre - Groot, Hugo de)",
+                "id": "groo001/0840"
+            },
+            {
+                "score": "75%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "75%",
+                "title": "1651-08-07 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5165"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "looten",
+            "sieurs",
+            "rouen",
+            "marchand",
+            "faveurs",
+            "ville",
+            "parlement",
+            "lettres",
+            "amis",
+            "present",
+            "tenir"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Anguetin, Jean (1588-1644)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Rouen (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5581",
+        "extra": {},
+        "date": "1642-01-31",
+        "language": "French"
+    },
+    "pid": "groo001/5581",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.303\">Monseigneur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.395\">Les sieurs Looten, marchands demeurantz en la ville d'Anstredamme, ayants une affaire de consequence au parlement de Rouen pour ung achapt de marchandises qu'ilz ont faict pour le compte d'un marchand de cet[t]e ville et par son ordre, qui se monte \u00e0 plus de vingt mille escus, lequel n'a voulu accepter les lettres de change sur luy tir\u00e9es, m'ont faict l'honneur de me donner leur procuration. A present je poursuis ledict marchand, lequel a de grandes faveurs par de\u00e7a pour avoir est\u00e9 juge, consul et echevin de cet[t]e viile. [Ce] qui a donn\u00e9 lieu auxdictz sieur[s] Looten d'avoir recours \u00e0 vos amis pour vous supplier leur departir de vos faveurs et prieres envers ceux de vostre congn[oissance], qui sont de present en sceance en la Chambre de l'Edict de ce parlement, pour luy conserver son bon droit qui veritablement est equitable. C'est pourquoy ilz m'ont charg\u00e9 de vous faire tenir les lettres que je vous envoie, vous suppliant tres humblement de leur part les avoir pour agreables et leur donner quelques lettres de faveur, lesquelles, monseigneur, il vous plaira faire tenir monsieur <span class=\"upername\">Haye</span>, leur amy demeurant \u00e0 Rouen, ou en ma maison derriere Saint-Eloy en cet[t]e dicte\nville. Lesdictz sieurs Looten vous seront grandement oblig\u00e9s et \u00e0 vos amis, priant Dieu qu'il vous garde, estant, monseigneur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.425\">vostre tres humble et obeissant serviteur,\n<br/><span class=\"rpername\" title=\"Anguetin, Jean (1588-1644)\">Anguetin</span> m.p.</p>\n<p lang=\"de\" n=\"p4\" r=\"1.075\">A Rouen, dernier Janvier 1642.</p>\n</div>\n</div>\n"
+}

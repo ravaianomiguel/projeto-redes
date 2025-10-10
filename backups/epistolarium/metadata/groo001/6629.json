@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-01-02 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6629"
+            },
+            {
+                "score": "91%",
+                "title": "1645-01-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7254"
+            },
+            {
+                "score": "91%",
+                "title": "1644-01-02 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6627"
+            },
+            {
+                "score": "90%",
+                "title": "1638-06-19 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3634"
+            },
+            {
+                "score": "90%",
+                "title": "1644-04-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6805"
+            },
+            {
+                "score": "90%",
+                "title": "1643-04-11 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6168"
+            },
+            {
+                "score": "90%",
+                "title": "1644-01-09 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6640"
+            },
+            {
+                "score": "90%",
+                "title": "1642-03-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5659"
+            },
+            {
+                "score": "90%",
+                "title": "1638-08-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3726"
+            },
+            {
+                "score": "90%",
+                "title": "1639-11-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4366"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "angliam",
+            "dominus",
+            "mille"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Appelboom, Harald Andersson (1612-1674)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/6629",
+        "extra": {},
+        "date": "1644-01-02",
+        "language": "Latin"
+    },
+    "pid": "groo001/6629",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.188\">Magna sane clades Gallos afflixit. Capti enim ad Danubium sunt ad quater mille, Rotwila dedita ferme bis mille militiam mutarunt. Est quidem egregium nomen et virtus <span class=\"upername\">marescalli vicecomitis Turenae</span>, sed tantum damnum ut reparetur, magnis opus est pecuniis, quae non facile hic reperiuntur exhausto per <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinalem Riceliacum</span> ad suos ditandos aerario et postea multa per loca ortis motibus contra tributa, qui etiamnunc durant. Imperator nuntium de sua victoria misit Constantinopolim, ut prohibeat, si possit, quae <span class=\"rpername\" title=\"R\u00e1k\u00f3czi, Gy\u00f6rgy I (1593-1648)\">Ragoskius</span> ibi moliri posset.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.219\">Scoti in Angliam promovent; Hamiltonum et alios, qui regi faverant, hostes patriae iudicarunt. Legatio autem Batavica in Angliam exspectat, ni fallor, quid in Anglia <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">Harcurtius</span>, in Gallia dominus <span class=\"upername\">Gorinus</span> promoturi sint.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.050\">Scribebam haec Lutetiae die secunda anni 1644, quem, clarissime domine, Claritati vestrae opto felicissimum, quippe</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.139\">Claritati vestrae studiosissimus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n<p lang=\"la\" n=\"p6\" r=\"1.157\">Non carent ratione ea quae scribit dominus <span class=\"upername\">Chemnitius</span>. Habeo pro eis gratias.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p7\" r=\"1.301\"><span class=\"i\">Adres:</span> A monsieur/monsieur <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>, Suedois, \u00e0 Amsterdam. Port.</p>\n<p lang=\"it\" n=\"p8\" r=\"1.182\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>:</span> 1644 die secunda Ianuarii.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> D. <span class=\"rpername\" title=\"Appelboom, Harald Andersson (1612-1674)\">Appelboom</span>.</p>\n</div>\n"
+}

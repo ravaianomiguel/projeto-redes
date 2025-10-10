@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "notitiam"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-04-26 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/0745"
+            },
+            {
+                "score": "79%",
+                "title": "1643-10-19 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6486"
+            },
+            {
+                "score": "79%",
+                "title": "1634-08-11 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/1944"
+            },
+            {
+                "score": "79%",
+                "title": "1643-01-24 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6050-01"
+            },
+            {
+                "score": "79%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "79%",
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/3438"
+            },
+            {
+                "score": "79%",
+                "title": "1624-07-30 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0915"
+            },
+            {
+                "score": "79%",
+                "title": "1623-12-18 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0864"
+            },
+            {
+                "score": "79%",
+                "title": "1635-05-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2091"
+            },
+            {
+                "score": "79%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-04-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/0746"
+        ],
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "pid": "huyg003/0745",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0745",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Clarissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.221\">Pergo gratificarj; id enim jnsinuarunt postremae tuae et adiungo, quae Roma accepj a meo <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gottignies</span>. non dubito gratam hanc tibi fore notitiam, vt quantocius exemplar a Patre <span class=\"rpername\" title=\"Riccioli, Giovanni Battista (1598-1671)\">Ricciolo</span> editum, compares ex Italia; nisi iam ad manus tuas deuenerit. litteras tuas praelegi Domino <span class=\"rpername\" title=\"Nonancourt, Franciscus de (fl. 1669)\">Nonnancourtio</span>, qui exilijt, vbi intellexit, te hac aestate Parisijs futurum; quo & ipse sub finem Maij pergere statuit. Sperat illic cum varijs Matheseos peritis notitiam et amicitiam vna tecum jnire. finio argumenti vlterioris defectu; rogoque vt hanc interpellationem boni consulas, eo solo fine susceptam, vt pergam ostendere, eo erga te affectu, semper mansurum, quo fuit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.793\">Tui Amantissimum <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">G.A.S. Vincentio</span></p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Gandauj 26 Apr. 1660.</p>\n</div>\n</div>\n"
+}

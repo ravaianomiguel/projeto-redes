@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "sender": "Edmond, Thomas (fl. 1624)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "huyg001/0228",
+        "senderLoc": "Utrecht (nl)",
+        "recipientLoc": "[London (gb)]",
+        "extra": {},
+        "date": "1624-04-09",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/0228",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1624-04-09 (Edmond, Thomas - Huygens, Constantijn)",
+                "score": "100%",
+                "id": "huyg001/0228"
+            },
+            {
+                "title": "1624-03-27 (Edmond, Thomas - Huygens, Constantijn)",
+                "score": "52%",
+                "id": "huyg001/0224"
+            },
+            {
+                "title": "1642-02-11 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "51%",
+                "id": "groo001/5600"
+            },
+            {
+                "title": "1648-07-16 (Knuyt, Johan de - Huygens, Constantijn)",
+                "score": "51%",
+                "id": "huyg001/4841"
+            },
+            {
+                "title": "1632-08-31 (Huygens, Constantijn - Pallandt, Floris van)",
+                "score": "51%",
+                "id": "huyg001/0701"
+            },
+            {
+                "title": "1682? (Nierop, Dirck Rembrantsz van - Smit, Pieter Maassen)",
+                "score": "50%",
+                "id": "nier005/0080"
+            },
+            {
+                "title": "1645-06-27 (Raesfeld, Johan van - Huygens, Constantijn)",
+                "score": "50%",
+                "id": "huyg001/3996"
+            },
+            {
+                "title": "1622-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "50%",
+                "id": "groo001/0730"
+            },
+            {
+                "title": "1642-06-02 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "score": "50%",
+                "id": "groo001/5737"
+            },
+            {
+                "title": "1629-09-21 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "50%",
+                "id": "groo001/1425"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.205\">Wilt gij mij de twee boekjes zenden, waarover ik schreef? Als de degen en de sporen er bij waren, zou ik dat zeer aangenaam vinden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Utrecht, le 9 d'Avril 1624.</p>\n</div>\n</div>\n"
+}

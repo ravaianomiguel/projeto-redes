@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Groot, Pieter de (1615-1678)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2358",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Paris (fr)",
+        "extra": {},
+        "date": "1635-11-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/2358",
+    "keywords": {
+        "words": [
+            "avunculis",
+            "litteras",
+            "nunquam",
+            "nempe"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1635-11-22 (Groot, Pieter de - Groot, Hugo de)",
+                "score": "100%",
+                "id": "groo001/2358"
+            },
+            {
+                "title": "1638-02-01 (Groot, Willem de - Groot, Hugo de)",
+                "score": "83%",
+                "id": "groo001/3438"
+            },
+            {
+                "title": "1635-12-22 (Groot, Willem de - Groot, Hugo de)",
+                "score": "83%",
+                "id": "groo001/2410"
+            },
+            {
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "score": "83%",
+                "id": "groo001/1666-01"
+            },
+            {
+                "title": "1626-04-28 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/1072"
+            },
+            {
+                "title": "1635-12-12 (Groot, Willem de - Groot, Hugo de)",
+                "score": "82%",
+                "id": "groo001/2388"
+            },
+            {
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "score": "82%",
+                "id": "groo001/0645"
+            },
+            {
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/2025"
+            },
+            {
+                "title": "1642-08-02 (Groot, Hugo de - Groot, Willem de)",
+                "score": "82%",
+                "id": "groo001/5817"
+            },
+            {
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "score": "82%",
+                "id": "groo001/1189"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.207\">Venerande Parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.073\">Mitto tibi quas hesterno die hinc discedens mittendas ad te mihi frater reliquit literas.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.267\">Praeterea, quae scribit ille, visum fuit addere in Sueciam profectum esse. Oxestiernam, quod discedenti fratri significavit D.<span class=\"sup\">s</span> le Bon, ut prima occasione, quid agendum illi erit, significes, litteras ad <span class=\"rpername\" title=\"Oudart, Robert (1581-)\">Baudartium</span>, notarium Hamburgensem, mittas.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.108\">Novi hic praeter obitum Dorpii nihil. De arce Bilandia a nostris occupata, ut puto, iam audiveris.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.285\">Accepi ego nuper a matre litteras, ex quibus partim, partim ex avunculis animum vestrum intellexi. Unum respondebo: parentum nempe voluntati repugnandi mentem nunquam mihi fuisse, nunquam fore. Placebit ergo imprimis mihi itineris brevitas, cuius longitudo et corpori et animae meae damnosa foret. Unum, quod peto, spero me impetraturum, idem maxime placet avunculis, nempe ut possim ante abitum doctoratus gradu decorari. Forte et hoc aliquando non inutile erit.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.090\">Accipies a fratre <span class=\"rpername\" title=\"Groot van Kraayenburg, Dirck de (1618-1661)\">Diderico</span> Belgicum Sophompaneam et ex <span class=\"rpername\" title=\"Vondel, Joost van den (1587-1679)\">Vondelii</span> et ex mea versione.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Vale.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p8\" r=\"1.302\">Tuus tibi obedientis filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.292\">Raptim, Amstel. XXII Novemb. 1635.</p>\n</div>\n<p lang=\"la\" n=\"p10\" r=\"1.255\">Corporis mei mensuram, quam petiit mater, ex vestibus fratris <span class=\"upername\">Cornelii</span> cognoscet, cui et longitudine et latitudine non absimilis sum.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p11\" r=\"1.579\"><span class=\"i\">Adres:</span> A Monsieur Monsieur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>, ambassadeur de Su\u00e8de \u00e0 Paris. Port.</p>\n<p lang=\"de\" n=\"p12\" r=\"1.097\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 22 Nov. 1635 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "cylindre",
+            "eau",
+            "fond",
+            "pesanteur",
+            "mont\u00e8",
+            "gravit\u00e8",
+            "vaisseau",
+            "poids",
+            "hauteur",
+            "centre",
+            "tuyau",
+            "rempli",
+            "descente",
+            "pressera",
+            "fonds",
+            "mont\u00e9e",
+            "pesants",
+            "hausser",
+            "moiti\u00e8",
+            "manifeste"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-07-08 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1958"
+            },
+            {
+                "score": "78%",
+                "title": "1643-02-18 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5370"
+            },
+            {
+                "score": "76%",
+                "title": "1672 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1872"
+            },
+            {
+                "score": "76%",
+                "title": "1638-07-13 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2164"
+            },
+            {
+                "score": "75%",
+                "title": "1634-07-02 (Descartes, Ren\u00e9 - Reneri, Henricus)",
+                "id": "desc004/1064"
+            },
+            {
+                "score": "74%",
+                "title": "1646-03-30 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7529"
+            },
+            {
+                "score": "73%",
+                "title": "1662-02-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0977"
+            },
+            {
+                "score": "73%",
+                "title": "1672-07 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1899"
+            },
+            {
+                "score": "73%",
+                "title": "1662-02-03 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0963"
+            },
+            {
+                "score": "72%",
+                "title": "1673 (Huygens, Christiaan - Perrault, Pierre)",
+                "id": "huyg003/1944"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-07-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Gallois, Jean (1632-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1958",
+        "language": "French"
+    },
+    "pid": "huyg003/1958",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.400\"> Si sur le fonds de dessus d'un vaisseau cylindrique plein d'eau on dresse perpendiculairement quelque tuyau estroit, qui entre dans le vaisseau, et que l'on\nverse de l'eau dans ce tuyau jusqu'\u00e0 ce qu'il soit rempli, par ce moyen le fond de dessous du vaisseau sera autant press\u00e8 que si la hauteur du vaisseau dans toute sa largeur s'estendist jusqu'au bout du tuyau qu'on y a joint et que le vaisseau fust enti\u00e8rement rempli d'eau.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.320\">Soit le vaisseau cilindrique plein d'eau <span class=\"math\">AAGG</span> et dans le fonds d'enhaut <span class=\"math\">GG</span> soit adapt\u00e9 le tuyau <span class=\"math\">MH</span> et qu'en suite il soit rempli d'eau, je dis que par ce moyen le fonds <span class=\"math\">AA</span> etc.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.366\">Soit pos\u00e8 le vaisseau <span class=\"math\">AAGG</span> fermement arrest\u00e8 et le fond <span class=\"math\">AA</span> seulement\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill67.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill67.gif\"/></div>\nmobile et si juste dans qu'il puisse monter et descendre sans que l'eau eschape du vaisseau. Et qu'une corde attach\u00e9e \u00e0 ce fond comme <span class=\"math\">VOP</span> passant par dessus la poulie <span class=\"math\">S</span>, soustiene de l'autre cost\u00e8 un poids <span class=\"math\">R</span> egal \u00e0 la pesanteur d'autant d'eau qu'en contiendrait le cylindre <span class=\"math\">AALL</span>. Je dis que l'eau contenue dans le cylindre <span class=\"math\">AAGG</span> et dans le tuyau <span class=\"math\">MMHH</span> pressera de sorte contre le fond <span class=\"math\">AA</span> qu'elle fera \u00e9quilibre avec le poids <span class=\"math\">R</span>; d'ou il sera manifeste qu'elle pressera autant sur ce fond que ferait le cylindre d'eau <span class=\"math\">AALL</span>.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.361\">Si l'eau <span class=\"math\">HMA</span> ne fait point equilibre avec le poids <span class=\"math\">R</span>, supposons premierement que le poids fasse hausser quelque peu le fond <span class=\"math\">AA</span> jusqu'en <span class=\"math\">EE</span> d'ou s'en suivra que l'eau du cylindre <span class=\"math\">AAEE</span> montera en mesme temps par dessus la surface <span class=\"math\">HH</span>, comme jusqu'en <span class=\"math\">KK</span>, car il n'importe pas que ce soit precisement la mesme eau; et la hauteur <span class=\"math\">HK</span> sera necessairement plus grande que <span class=\"math\">AE</span>, parce que le cylindre <span class=\"math\">HHKK</span> a moins de diametre que le cylindre <span class=\"math\">AAEE</span>. Et la distance <span class=\"math\">NO</span>, depuis le centre de gravit\u00e8 du cylindre <span class=\"math\">AAEE</span> jusqu'au centre de gravit\u00e8 du cylindre <span class=\"math\">HHKK</span>, sera aussi plus grande que <span class=\"math\">VH</span> qui est la distance entre le fond <span class=\"math\">AA</span> et la surface <span class=\"math\">LL</span>. Donc l'espace <span class=\"math\">NO</span> auquel est mont\u00e8 l'eau <span class=\"math\">AAEE</span> aura plus grande raison \u00e0 l'espace <span class=\"math\">VE</span> qui egale la descente du poids <span class=\"math\">R</span>, que celle de <span class=\"math\">HV</span> \u00e0 <span class=\"math\">VE</span>, c'est a dire que celle de la pesanteur du cylindre d'eau <span class=\"math\">LLAA</span> a la pesanteur de l'eau du cylindre <span class=\"math\">AAEE</span>. c'est a dire que la pesanteur <span class=\"math\">R</span> \u00e0 la mesme eau du cylindre <span class=\"math\">AAEE</span>. Donc le centre de gravit\u00e8 de ce qui s'est meu auroit mont\u00e8, ce qui est impossible.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.386\">Que l'on dise maintenant que le fond <span class=\"math\">AA</span> descendra; par exemple\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill68.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill68.gif\"/></div>\njusqu'en <span class=\"math\">EE</span>, ce qui fera hausser le poids <span class=\"math\">R</span> de la mesme hauteur <span class=\"math\">EA</span>. Or pour remplir le cylindre <span class=\"math\">AAEE</span> il faudra qu'il en descende autant du cylindre donc la hauteur <span class=\"math\">HK</span> sera plus grande que <span class=\"math\">AE</span>. d'ou il est manifeste que l'intervalle <span class=\"math\">ON</span> entre les centres de gravit\u00e8 des cylindres <span class=\"math\">HK</span> et <span class=\"math\">AE</span> sera moindre que la hauteur <span class=\"math\">LA</span>, puisque en <span class=\"math\">AL</span> il faut adjouter la moiti\u00e8 de <span class=\"math\">AE</span> et oster la moiti\u00e8 de <span class=\"math\">HK</span> pour faire <span class=\"math\">ON</span>. Mais comme <span class=\"math\">LA</span> est \u00e0 <span class=\"math\">AE</span> ainsi la pesanteur de l'eau du cylindre <span class=\"math\">LA</span> ou bien du poids <span class=\"math\">R</span> \u00e0 la pesanteur de l'eau du cylindre <span class=\"math\">AE</span>, qui est la mesme de celle du cylindre <span class=\"math\">HK</span>, donc il y aura plus grande raison de la pesanteur <span class=\"math\">R</span> \u00e0 la pesanteur de l'eau descendue, que de la descente de cette eau qui est <span class=\"math\">ON</span>, a la mont\u00e9e du poids <span class=\"math\">R</span>, qui est \u00e9gale a <span class=\"math\">AE</span>. donc le centre de gravit\u00e9 de ce qui a remu\u00e8 seroit mont\u00e8 ce qui est impossible.</p>\n\n<p lang=\"fr\" n=\"p6\" r=\"1.484\">Je suppose que quand des corps pesants se meuvent par leur poids leur centre de gravit\u00e8 ne scauroit monter plus haut qu'il n'estoit devant le mouvement. Je suppose aussi que l'on scache que quand de deux corps pesants l'un est mont\u00e8 et l'autre descendu, et que la mont\u00e9e ait plus grande raison \u00e0 la descente, que la pesanteur de celuy qui descend \u00e0 la pesanteur de celuy qui monte, le centre de gravit\u00e8 commun est mont\u00e8.</p>\n</div>\n"
+}

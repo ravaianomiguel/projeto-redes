@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-16 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/3618"
+            },
+            {
+                "score": "53%",
+                "title": "1635-11-06 (Huygens, Constantijn - ?)",
+                "id": "huyg001/1285"
+            },
+            {
+                "score": "52%",
+                "title": "1635-06-11 (Bouckaert, Joost - Huygens, Constantijn)",
+                "id": "huyg001/1142"
+            },
+            {
+                "score": "50%",
+                "title": "1646-03-03 (Wassenaer, Jacob van - Huygens, Constantijn)",
+                "id": "huyg001/4279"
+            },
+            {
+                "score": "49%",
+                "title": "1634-10-02 (Huygens, Constantijn - Haestrecht, Karel Otto van)",
+                "id": "huyg001/1017"
+            },
+            {
+                "score": "49%",
+                "title": "1646-08-02 (Triest, Antoon - Huygens, Constantijn)",
+                "id": "huyg001/4420"
+            },
+            {
+                "score": "48%",
+                "title": "1634-10-08 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/1021"
+            },
+            {
+                "score": "46%",
+                "title": "1639-01-26 (Bawyr, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/2030"
+            },
+            {
+                "score": "46%",
+                "title": "1624-05-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0902"
+            },
+            {
+                "score": "46%",
+                "title": "1644-02-20 (Plasse, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/3470"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "paspoort"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Burgh, Jacob van der (1599-1659)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Li\u00e8ge (be)",
+        "recipientLoc": "[Maldegem (be)]",
+        "pid": "huyg001/3618",
+        "extra": {},
+        "date": "1644-07-16",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3618",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.254\">Ik kom u niet meer plagen om het paspoort voor <span class=\"upername\">Carancy</span>.\nAls de <span class=\"rpername\" title=\"Isenburg, Ernst von (1584-1664)\">graaf d'Isembourgh</span> een trompetter zendt, wilt gij dan uw best doen, dat ik ook een paspoort krijg?\nOok de heer <span class=\"rpername\" title=\"Henny, Egidio (fl. 1644)\">Aegidio Henny</span> wenscht er een.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Liege, ce 16<span class=\"sup\">e</span> Juillet 1644.</p>\n</div>\n</div>\n"
+}

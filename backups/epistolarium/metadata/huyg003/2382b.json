@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "freibergh",
+            "monsr",
+            "voir",
+            "machine",
+            "dessein"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1685-04-19 (Huygens, Christiaan - Vegelin van Claerbergen, Philip Ernst)",
+                "id": "huyg003/2382b"
+            },
+            {
+                "score": "85%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            },
+            {
+                "score": "85%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            },
+            {
+                "score": "85%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "84%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "84%",
+                "title": "1690-08-20 (Papin, Denis - Huygens, Christiaan)",
+                "id": "huyg003/2608"
+            },
+            {
+                "score": "84%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "84%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "84%",
+                "title": "1670-01-22 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1793"
+            },
+            {
+                "score": "84%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1685-04-19",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Leeuwarden (nl)]",
+        "recipient": "Vegelin van Claerbergen, Philip Ernst (1613-1693)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2382b",
+        "language": "French"
+    },
+    "pid": "huyg003/2382b",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye ce 19 Avr. 1685.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.443\">Je vous dois demander pardon aussi bien qu'a Monsieur <span class=\"rpername\" title=\"Fullenius, Bernhardus (1640-1707)\">Fullenius</span> de ce long silence, car toutes mes occupations ne scauroient me fournir d'excuse assez legitime. Vous aurez s'il vous plait la bont\u00e8 de luy envoier ma lettre, par la quelle je l'exhorte de nous venir voir, comme il m'a mand\u00e8 qu'il en avoit en dessein. Je vous assure Monsieur que j'ayme extremement ce personnage tant pour sa grande inclination pour les mathematiques, que pour sa candeur et autres rares qualitez.\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill224.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill224.gif\"/></div>\nVous me parlez dans vostre derniere de l'envie qu'auroit Monsr. <span class=\"upername\">Freibergh</span> de voir le modelle ou dessein de ma machine pour le nouvel usage de la poudre a canon. Mais comme la communication doit estre reciproque je souhaiterois aussi de scavoir ce que c'est qu'il a invent\u00e8 en ce genre, et si sa machine est differente de la miene. La figure de la principale pi\u00e8ce de celle que je fis voir a Monsr. <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span> est telle que je vous la represente icy. Mandez je vous prie a Mr. <span class=\"upername\">Freibergh</span> qu'il vous fasse de mesme voir quelque chose de la siene. La quelle si elle est bastie sur le mesme principe que cellecy il en comprendra aisement tout le mistere sans que j'y adjoute d'autre explication. Si non, je veux bien la luy donner entiere. Je crois vous avoir escrit cydevant que je ne voiois pas assez d'utilit\u00e8 dans cette invention pour m'y appliquer d'avantage mais il se peut que Mr. <span class=\"upername\">Freibergh</span> ait trouv\u00e8 quelque chose de meilleur, dont je seray bien aise d'avoir part. Je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.</p>\n</div>\n</div>\n"
+}

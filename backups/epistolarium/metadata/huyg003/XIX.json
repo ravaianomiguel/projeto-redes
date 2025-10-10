@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-21 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XIX"
+            },
+            {
+                "score": "75%",
+                "title": "1647-01-16 (Renesse, Lodewijk Gerard van - Huygens, Constantijn)",
+                "id": "huyg003/0028"
+            },
+            {
+                "score": "75%",
+                "title": "1631-08-20 (Groot, Hugo de - Barlaeus, Caspar)",
+                "id": "groo001/1668"
+            },
+            {
+                "score": "75%",
+                "title": "1641-06-18 (Barlaeus, Caspar - Myle, Cornelis van der)",
+                "id": "barl001/0423"
+            },
+            {
+                "score": "74%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f6"
+            },
+            {
+                "score": "74%",
+                "title": "1610-02-19 (Groot, Hugo de - Meursius, Johannes)",
+                "id": "groo001/0185"
+            },
+            {
+                "score": "74%",
+                "title": "1638-01-25 (Huygens, Constantijn - Hortensius, Martinus)",
+                "id": "huyg001/1789"
+            },
+            {
+                "score": "74%",
+                "title": "1635-10-13 (Groot, Hugo de - Cappel, Louis)",
+                "id": "groo001/2313"
+            },
+            {
+                "score": "74%",
+                "title": "1678-06-22 (Huygens, Constantijn - Heinsius, Nicolaas)",
+                "id": "huyg001/7087"
+            },
+            {
+                "score": "74%",
+                "title": "1610-04-04 (Groot, Hugo de - Thou, Jacques Auguste de)",
+                "id": "groo001/0195"
+            },
+            {
+                "score": "74%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rerum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg003/XIX",
+        "extra": {},
+        "date": "1644-08-21",
+        "language": "Latin"
+    },
+    "pid": "huyg003/XIX",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.116\">Perillustris domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.249\">Postquam de Phijsica pronunciasti, illam <span class=\"rpername\" title=\"Burgersdijk, Franck Pieterszoon (1590-1635)\">Burgersdicij</span>, tuo judicio limatissimo limatissimam, et mea opinione praestantem aggrediemur. Disputationem in ea XXIV silentio, quod prudenter jubes, equidem transmittam, et Davum me isthic, nusquam hercle, Oedipum professus, si curiosos studiososque rerum omnium adolescentes a lectione rerum talium non potero, me cert\u00e8 a praelectione studios\u00e8 prohibebo...De doctore et Philippulo nihil hodie quod scribam habeo, nisi quod ille Graecum Testamentum et sijntax. <span class=\"rpername\" title=\"Possel, Johann (1528-1591)\">Posselij</span>, Curtium ac <span class=\"upername\">Senecae</span> Tragoedias legat diligenter, et cum profectu insigni, hic verborum ac phraseos Latinae satis intelligens, sed ad structuram sermonis aliquanto sit tardior...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Hagae. Aug. XXI. MDCXLIV.</p>\n</div>\n</div>\n"
+}

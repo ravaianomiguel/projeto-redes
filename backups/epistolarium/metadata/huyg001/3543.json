@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-06-18 (Haersolte, S.H. van - Huygens, Constantijn)",
+                "id": "huyg001/3543"
+            },
+            {
+                "score": "72%",
+                "title": "1635-12-18 (Baeckx van Baerlandt, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1331"
+            },
+            {
+                "score": "71%",
+                "title": "1642-10-17 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/5919"
+            },
+            {
+                "score": "70%",
+                "title": "1645-10-04 (Myle, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/4142"
+            },
+            {
+                "score": "70%",
+                "title": "1636-12-01 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2861"
+            },
+            {
+                "score": "70%",
+                "title": "1691-12-18 (Blocquery, Salomon van de - Huygens, Christiaan)",
+                "id": "huyg003/2719"
+            },
+            {
+                "score": "70%",
+                "title": "1629-09-28 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1429"
+            },
+            {
+                "score": "69%",
+                "title": "1637-09-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3274"
+            },
+            {
+                "score": "69%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            },
+            {
+                "score": "69%",
+                "title": "1637-06-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/3136"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "gevangen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Haersolte, S.H. van (fl. 1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Limburg (be)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3543",
+        "extra": {},
+        "date": "1644-06-18",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3543",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.277\">Ik ben met den heer <span class=\"rpername\" title=\"Wijnbergen, Johan van (1590-1658)\">Van Wynbergen</span> gevangen genomen, terwijl mijn paspoort mij niet verbood, dicht bij de vijandelijke vestingen te komen, en word gevangen gehouden. Ik meende u daarvan kennis te moeten geven.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p2\" r=\"1.147\">A Limborg, ce 18<span class=\"sup\">me</span> de Juin 1644.</p>\n</div>\n</div>\n"
+}

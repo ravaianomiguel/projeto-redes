@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "hook"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1674-04-09 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1989"
+            },
+            {
+                "score": "72%",
+                "title": "1675-04-29 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2025"
+            },
+            {
+                "score": "70%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "70%",
+                "title": "1675-03-29 (Huygens, Constantijn - Oldenburg, Henry)",
+                "id": "huyg003/2019"
+            },
+            {
+                "score": "69%",
+                "title": "1669-02-18 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1707"
+            },
+            {
+                "score": "69%",
+                "title": "1665-10-07 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/1479"
+            },
+            {
+                "score": "69%",
+                "title": "1675-01-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2009"
+            },
+            {
+                "score": "69%",
+                "title": "1675-07-08 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2039"
+            },
+            {
+                "score": "68%",
+                "title": "1659-09-25 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0671"
+            },
+            {
+                "score": "68%",
+                "title": "1665-09-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1466"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1674-04-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Oldenburg, Henry (1619-1677)",
+        "pid": "huyg003/1989",
+        "language": "French"
+    },
+    "pid": "huyg003/1989",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.436\">C'est de la part de Monsieur <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>, que ie vous envoye l'imprim\u00e9 cy joint. Vous ayant escrit depuis peu et assez souvent, ie ne diray plus rien sauf que ie suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.426\">Vostre treshumble serviteur <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A Londres le 30 Mars 1674.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.699\">Il vous plaira de faire scauoir \u00e0 Monsieur <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span>, que ie vous ay fait tenir cet inprim\u00e9.</p>\n</div>\n"
+}

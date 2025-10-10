@@ -1,0 +1,89 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-12 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/6513"
+            },
+            {
+                "score": "60%",
+                "title": "1641-01-28 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4288"
+            },
+            {
+                "score": "58%",
+                "title": "1694-07-27 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2871"
+            },
+            {
+                "score": "58%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Fermat, Pierre de)",
+                "id": "desc004/3181"
+            },
+            {
+                "score": "58%",
+                "title": "1638-10-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3180"
+            },
+            {
+                "score": "58%",
+                "title": "1649-08-17 (Descartes, Ren\u00e9 - Carcavy, Pierre de)",
+                "id": "desc004/8682"
+            },
+            {
+                "score": "58%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "58%",
+                "title": "1638-05-17 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2157"
+            },
+            {
+                "score": "58%",
+                "title": "1646-06-15 (Descartes, Ren\u00e9 - Cavendish, Charles)",
+                "id": "desc004/7539"
+            },
+            {
+                "score": "58%",
+                "title": "1638-06-29 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/2160"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "radii",
+            "arcus",
+            "tangens",
+            "r\u00e9futation",
+            "quadratum",
+            "cercle"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "desc004/6513",
+        "extra": {
+            "alt_id": [
+                "AM6-341-513",
+                "AT416",
+                "EJB559"
+            ]
+        },
+        "date": "1645-12",
+        "language": "French"
+    },
+    "pid": "desc004/6513",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.261\">La r\u00e9futation de la quadrature du cercle de <span class=\"rpername\" title=\"Longomontanus, Christian Severin (1562-1647)\">Longomontanus</span>, faite par Monsieur <span class=\"rpername\" title=\"Pell, John (1610-1685)\">Pell</span>, est tr\u00e8s vraie et pleine\nd'esprit, ce qui para\u00eet tant en ce qu'il a su s'exempter enti\u00e8rement de l'embarras des nombres sourds, qui se rencontrent\nau calcul des polygones inscrits ou circonscrits au cercle,\nqu'en sa merveilleuse bri\u00e8vet\u00e9, laquelle ne cause point\nd'obscurit\u00e9: car toute la suite de son raisonnement est tr\u00e8s\nclaire \u00e0 ceux qui savent la v\u00e9rit\u00e9 de la proposition qu'il\nsuppose, \u00e0 savoir que: <span class=\"i\">si tangens cujuslibet arcus minoris\nquam 45 grad. ducatur in duplum quadratum radii, a quadrato\nradii auferatur tangentis quadratum, illud productum dividatur\nper hoc residuum, quotus erit tangens arcus dupli.</span> Et les\nfausses quadratures du cercle ne m\u00e9ritent pas une plus\nlongue r\u00e9futation.....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\"><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">D'Egmond.</p>\n</div>\n</div>\n"
+}

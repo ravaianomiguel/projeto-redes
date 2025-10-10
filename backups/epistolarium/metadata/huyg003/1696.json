@@ -1,0 +1,95 @@
+{
+    "keywords": {
+        "words": [
+            "faciunt",
+            "impulsum",
+            "velocitas",
+            "corporis",
+            "velocitates",
+            "corporum",
+            "librae",
+            "quaesita",
+            "corpora",
+            "proprias",
+            "impropri\u00e9",
+            "moventium",
+            "improprias",
+            "collisio",
+            "aequipollet",
+            "data",
+            "habentium",
+            "habentia",
+            "casus",
+            "gravitatis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-12-27 (Wren, Christopher - Royal Society)",
+                "id": "huyg003/1696"
+            },
+            {
+                "score": "71%",
+                "title": "? (Huygens, Christiaan - ?)",
+                "id": "huyg003/1734"
+            },
+            {
+                "score": "70%",
+                "title": "1657-12-07 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0433"
+            },
+            {
+                "score": "69%",
+                "title": "1689 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2542"
+            },
+            {
+                "score": "67%",
+                "title": "1641-03-30 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4293"
+            },
+            {
+                "score": "67%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "67%",
+                "title": "1641-02-07 (Hobbes, Thomas - Descartes, Ren\u00e9)",
+                "id": "desc004/4289"
+            },
+            {
+                "score": "66%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2541"
+            },
+            {
+                "score": "66%",
+                "title": "1689-08 (Newton, Isaac - Huygens, Christiaan)",
+                "id": "huyg003/2540"
+            },
+            {
+                "score": "65%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f2a"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-12-27",
+        "extraFields": [],
+        "appendixOf": "huyg003/1695",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "London (gb)",
+        "recipient": "Royal Society (London)",
+        "sender": "Wren, Christopher (1632-1723)",
+        "pid": "huyg003/1696",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1696",
+    "text": "\n<div class=\"letter\">\n<p lang=\"en\" n=\"p1\" r=\"1.561\">Dr. <span class=\"rpername\" title=\"Wren, Christopher (1632-1723)\">Christopher Wrens</span> Theory concerning the same Subject; imparted to the <span class=\"i\">Royal Society December</span> 17 last, though entertain'd by the Author divers years ago, and verified by many Experiments, made by Himself and that other excellent Mathematician Mister <span class=\"rpername\" title=\"Rooke, Lawrence (1622-1662)\">Rook</span>\nbefore\nthe said Society, as is attested by Many Worthy Members of that Illustrious Body.</p>\n<div class=\"section\">\n<h4 lang=\"?\">Lex Naturae de Collisione Corporum.</h4>\n<p lang=\"la\" n=\"p2\" r=\"1.109\">Velocitates Corporum propriae & maxim\u00e9 Naturales, sunt ad Corpora reciproc\u00e8 proportionales.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.236\"><table>\n<tr>\n<td>Lex Naturae. {</td>\n<td>Itaque Corpora R, S habentia proprias Velocitates, etiam post Impulsum retinent proprias.</td></tr>\n<tr>\n<td>Lex Naturae. {</td>\n<td>Et Corpora R, S improprias Velocitates habentia, ex Impulsu restituuntur ad Aequilibrium; hoc est, Quantum R superat, et S deficit \u00e0 propria velocitate ante Impulsum, tantum ex Impulsu abstrahitur ab R et additur ipsi S, et \u00e8 contra.</td></tr>\n</table></p>\n<p lang=\"la\" n=\"p4\" r=\"1.314\">Quare Collisio Corporum proprias Velocitates habentium aequipollet Librae <span class=\"corr\">oscillanti</span> super Centrum Gravitatis.</p>\n<p n=\"p5\"><div class=\"figure\"><img alt=\"[huyg003oeuv06ill80.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv06ill80.gif\"/></div></p>\n<p lang=\"la\" n=\"p6\" r=\"1.222\">Et Collisio Corporum improprias Velocitates habentium aequipollet Librae reciprocanti super bina Centra aequaliter huic inde \u00e0 Centro Gravitatis distantia: Librae ver\u00f2 Jugum ubi opus est producitur.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.522\">Itaque Corporum aequalium aequalium impropri\u00e9 moventium tres sunt casus.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.261\">Corporum ver\u00f2 inaequalium impropri\u00e9 moventium (sive ad contrarias sive ad easdem partes) decem sunt omnin\u00f2 casus, quorum quinque oriuntur ex Conversione.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.051\">R, S corpora aequalia, vel R corpus majus, S corpus minus.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.230\"><span class=\"i\">a</span> Centrum Gravitatis sive ansa Librae. Z summa Velocitatum utriusque Corporis.</p>\n<p lang=\"la\" n=\"p11\" r=\"1.257\"><table>\n<tr>\n<td>R<span class=\"i\">e</span></td>\n<td>} Velocitas corporis. {</td>\n<td>R</td>\n<td>} ante impulsum Data</td>\n<td>} vel {</td>\n<td>S<span class=\"i\">o</span></td>\n<td>} Velocitas corporis. {</td>\n<td>S</td>\n<td>} ante impulsum Data.</td></tr>\n<tr>\n<td>S<span class=\"i\">e</span></td>\n<td>} Velocitas corporis.{</td>\n<td>S</td>\n<td>} ante impulsum Data</td>\n<td>} vel{</td>\n<td>R<span class=\"i\">o</span></td>\n<td>} Velocitas corporis. {</td>\n<td>R</td>\n<td>} ante impulsum Data.</td></tr>\n<tr>\n<td><span class=\"i\">o</span>R</td>\n<td>} Velocitas corporis. {</td>\n<td>R</td>\n<td>} post impulsum Quaesita</td>\n<td>} vel {</td>\n<td><span class=\"i\">e</span>S</td>\n<td>} Velocitas corporis. {</td>\n<td>S</td>\n<td>} post impulsum Quaesita.</td></tr>\n<tr>\n<td><span class=\"i\">o</span>S</td>\n<td>} Velocitas corporis.{</td>\n<td>S</td>\n<td>} post impulsum Quaesita</td>\n<td>} vel{</td>\n<td><span class=\"i\">e</span>R</td>\n<td>} Velocitas corporis. {</td>\n<td>R</td>\n<td>} post impulsum Quaesita.</td></tr>\n</table></p>\n<p lang=\"fr\" n=\"p12\" r=\"1.142\">Regula. R<span class=\"i\">e</span>, S<span class=\"i\">e</span>, faciunt <span class=\"i\">o</span>R, <span class=\"i\">o</span>S: R<span class=\"i\">o</span>, S<span class=\"i\">o</span> faciunt <span class=\"i\">e</span>S, <span class=\"i\">e</span>R.</p>\n<p lang=\"la\" n=\"p13\" r=\"1.162\">Lege Syllabus (quamvis disjunctus) R<span class=\"i\">e</span> S<span class=\"i\">e o</span>R <span class=\"i\">o</span>S vel R<span class=\"i\">o</span> S<span class=\"i\">o e</span>S <span class=\"i\">e</span>R in Linea cujuslibet Casus, et harum quae scribitur in Schemate more Hebraico, ea indicat motum contrarium motui, quem notat cujusvis Syllabae scriptio Latina. Syllaba conjuncta quietem Corporis denotat.</p>\n<p lang=\"?\" n=\"p14\" r=\"1.000\">Calculus.</p>\n<p lang=\"it\" n=\"p15\" r=\"1.190\"><table>\n<tr>\n<td>R+S\u2236S\u2237Z\u2236R<span class=\"i\">a</span></td>\n<td>R<span class=\"i\">e</span>-2R<span class=\"i\">a</span>=<span class=\"i\">o</span>R</td>\n<td>S<span class=\"i\">o</span>-2S<span class=\"i\">a</span>=<span class=\"i\">e</span>S</td></tr>\n<tr>\n<td>R+S\u2236R\u2237Z\u2236S<span class=\"i\">a</span></td>\n<td>2S<span class=\"i\">a</span>\u00b1S<span class=\"i\">e</span>=<span class=\"i\">o</span>S</td>\n<td>2R<span class=\"i\">a</span>\u00b1R<span class=\"i\">o</span>=<span class=\"i\">e</span>R</td></tr>\n</table></p>\n<p lang=\"la\" n=\"p16\" r=\"1.224\">Natura observat regulas additionis & subductionis speciosae.</p>\n</div>\n</div>\n"
+}

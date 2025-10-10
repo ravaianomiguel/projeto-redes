@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "attachement",
+            "uos",
+            "abb\u00e9",
+            "journal",
+            "propos"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1682-07-11 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2269"
+            },
+            {
+                "score": "82%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "82%",
+                "title": "1685-05-23 (Hamel, Jean Baptiste du - Huygens, Christiaan)",
+                "id": "huyg003/2386"
+            },
+            {
+                "score": "82%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "81%",
+                "title": "1684-07-12 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2349"
+            },
+            {
+                "score": "81%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            },
+            {
+                "score": "81%",
+                "title": "1660-02-06 (Gast, du - Huygens, Christiaan)",
+                "id": "huyg003/0717"
+            },
+            {
+                "score": "81%",
+                "title": "1683-05-01 (Roque, Jean-Paul de la - Huygens, Christiaan)",
+                "id": "huyg003/2302"
+            },
+            {
+                "score": "81%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "81%",
+                "title": "1642-04-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5343"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1682-07-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2270"
+        ],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Roque, Jean-Paul de la (fl. 1678-1685)",
+        "pid": "huyg003/2269",
+        "language": "French"
+    },
+    "pid": "huyg003/2269",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a Paris ce 11 Juillet 1682.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.577\">Je uous aurois enuoy\u00e9 dez la sepmaine pass\u00e9e le Journal ou J'ay mis uostre reponse contre Mr. L'<span class=\"rpername\" title=\"Catelan, de (fl. 1681-1684)\">abb\u00e9 Catelan</span>, mais j'attendois que je peusse uous enuoier en meme temps la replique qu'il pretend y faire, mais Monsieur comme peut estre j'attendrois trop je n'ay pas uoulu differer a uous donner cette marque de mon attachement. Vous uerrez de quelle maniere je traite les libraires d Amsterdam personne ne doute icy que si uous uouliez appuyer auprez de Mr. le Prince d'Orange une requeste que je ferois presenter \u00e0 M.<span class=\"sup\">rs</span> les Etats Generaux par la voye de Monsieur L'ambassadeur de France, on n'ostat \u00e0 ces canailles l\u00e0 la libert\u00e9 d'imprimer le Journal pour ne la laisser qu'a un seul qui receuroit de moy. Vous en ferez Monsieur ce que uous jugerez \u00e0 propos pour le bien du Public. J'ay suivi exactement uos lettres que j'ay fait uoir \u00e0 Monsieur L'<span class=\"rpername\" title=\"Gallois, Jean (1632-1707)\">abb\u00e9 Galloys</span>.\nIl me dit quil deuoit uous \u00e9crire, je ne s\u00e7ay s'il l'aura fait. J'en scauray de nouuelles un de ces jours que ie dois aller \u00e0 Versailles. Je uous prie Monsieur desormais de rendre plus de justice a l'attachement que j'ay pour uous. Je ne donneray jamais rien o\u00f9 il soit parl\u00e9 de uous, que ie ne le communique icy \u00e0 uos amis pour me conduire suiuant quils le trouueront a propos. Si uous me faittes lhonneur de m'ecrire, je uous prie Mons.<span class=\"sup\">r</span> ou de le faire par quelque commodit\u00e9, ou de mettre la lettre que uous m'adresserez sous l'enueloppe de Monsieur <span class=\"upername\">Mong\u00e9</span> chez Monseig.<span class=\"sup\">r</span> L'<span class=\"upername\">archeuesque de Re\u00efms</span> a Paris. Je suis oblig\u00e9\nde uous demander cela a cause du prix epouuantable pour le port des lettres qui uiennent des pais etrangers. Je suis auec beaucoup de respect</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.491\">Monsieur\n<br/>Vostre tres humble et tresobeissant serviteur <span class=\"rpername\" title=\"Roque, Jean-Paul de la (fl. 1678-1685)\">De la Roque</span>.</p>\n</div>\n</div>\n"
+}

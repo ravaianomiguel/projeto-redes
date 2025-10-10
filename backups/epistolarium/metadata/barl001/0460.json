@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-01-11 (Barlaeus, Caspar - Goddaeus, Conradus)",
+                "id": "barl001/0460"
+            },
+            {
+                "score": "81%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "81%",
+                "title": "1615-09-04 (Bouricius, Hector van - Groot, Hugo de)",
+                "id": "groo001/0418"
+            },
+            {
+                "score": "81%",
+                "title": "1627-08-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0062"
+            },
+            {
+                "score": "81%",
+                "title": "1634-12-26 (Barlaeus, Caspar - Conring, Hermann)",
+                "id": "barl001/0265"
+            },
+            {
+                "score": "81%",
+                "title": "1628-10-02 (Barlaeus, Caspar - Molino, Domenico da)",
+                "id": "barl001/0094"
+            },
+            {
+                "score": "81%",
+                "title": "1602-02-03 (Lipsius, Justus - Groot, Hugo de)",
+                "id": "groo001/0028"
+            },
+            {
+                "score": "81%",
+                "title": "1627-10-23 (Bignon, J\u00e9r\u00f4me - Groot, Hugo de)",
+                "id": "groo001/1190"
+            },
+            {
+                "score": "81%",
+                "title": "1632-12-17 (Cunaeus, Petrus - Groot, Hugo de)",
+                "id": "groo001/1803"
+            },
+            {
+                "score": "81%",
+                "title": "1636-07-12 (Beverwijck, Johan van - Huygens, Constantijn)",
+                "id": "huyg001/1406"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ulularum",
+            "ululae",
+            "muydensis",
+            "suavitate",
+            "satrapa",
+            "libelli",
+            "ingenii",
+            "hominum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "recipient": "Goddaeus, Conradus (1612-1658)",
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "?",
+        "pid": "barl001/0460",
+        "extra": {},
+        "date": "1643-01-11",
+        "language": "Latin"
+    },
+    "pid": "barl001/0460",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Vir doctissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.247\">Concessit mihi lectionem Satyrae tuae nobilissimus <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Hoofdius</span>, Satrapa Muydensis. Valde me affecerunt Ululae tuae laudes, in quibus cum eruditione urbanitatem, cum utraque prudentiam junxisti. Prodes & delectas: prius facis saluberrimis monitis, posterius non illiteratis jocis & salibus. Doctrinam tuam per tot scriptorum paginas & latifundia diffusam prodis, apposite quae ad rem praesentem faciunt explicando, ut nusquam vel delphinum sylvis appingas, nec fluctibus aprum. Istiusmodi scribendi genus amo, & simili fere modo res serias dixi, in Orationibus meis de Ente Rationis & Reali, etiam in Nuptiis Peripateticis. Quae severitate dictionis persuaderi non possunt, incrustas venustate & verborum suavitate, ne fastidio sint. Multum tibi debent Ululae, quas aeternitati consecrasti, uti <span class=\"upername\">Moria</span> plurimum debet <span class=\"rpername\" title=\"Erasmus, Desiderius (1466-1536)\">Erasmo</span>, <span class=\"upername\">Calvitium</span> <span class=\"upername\">Synesio</span>, <span class=\"upername\">Umbra</span> <span class=\"upername\">Douzae</span>. Certe hae nugae seria ducunt, & ingenia mortalium moresque hominum depingunt, sub speciosi animalis imagine. Si verum est <span class=\"rpername\" title=\"Pythagoras (572 BC-500 BC)\">Pythagorae</span> placitum de animarum transmigratione, puto saepius ulularum animas in nostra corpora transire, ad quarum indolem mortales singuli plus minusve componuntur. Unum dicam: non debebas in ulularum sedibus, & desertis Velaviae locis vivere, verum in luce hominum, & quidem doctiorum, ne praclarae ingenii tui dotes cum jactura publica inter ruricolas evanescant. Fui nuper Hagae Comitis, & doctrinae tuae apud <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">Zulechemi</span> Dominum praeco fui. Exemplar illi mittas velim libelli tui. Vellet <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Muydensis Satrapa</span> te hic apud populum dicere, ut amoenissimi ingenii tui fructu propius frui liceret. Ego amore tui, & libelli suavitate captus, haec ad te scribere in animum duxi, ut credas non deesse alibi, quibus vis est dijudicandi bene dicta.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Vale, 11 Ianuar. 1643. .</p>\n</div>\n</div>\n"
+}

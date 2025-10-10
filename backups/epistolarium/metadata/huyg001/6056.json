@@ -1,0 +1,77 @@
+{
+    "keywords": {
+        "words": [
+            "kommies",
+            "pachters"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-04-03 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6056"
+            },
+            {
+                "score": "63%",
+                "title": "1663-04-11 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6064"
+            },
+            {
+                "score": "59%",
+                "title": "1663-05-10 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6084"
+            },
+            {
+                "score": "59%",
+                "title": "1663-05-30 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6096"
+            },
+            {
+                "score": "58%",
+                "title": "1663-09-26 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6155"
+            },
+            {
+                "score": "57%",
+                "title": "1664-10-28 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6341"
+            },
+            {
+                "score": "57%",
+                "title": "1664-05-11 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6268"
+            },
+            {
+                "score": "57%",
+                "title": "1663-04-15 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6067"
+            },
+            {
+                "score": "56%",
+                "title": "1664-04-16 (Sauzin, Jean - Huygens, Constantijn)",
+                "id": "huyg001/6249"
+            },
+            {
+                "score": "56%",
+                "title": "1663-02-21 (Langes de Montmirail, Fr\u00e9d\u00e9ric de - Huygens, Constantijn)",
+                "id": "huyg001/6031"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-04-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Orange (fr)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "sender": "Sauzin, Jean (fl. 1637-1682)",
+        "pid": "huyg001/6056",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/6056",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.272\">Hierbij gaat een brief van eenige leden van het parlement. De heer <span class=\"upername\">Denis</span>, kommies van de pachters, heeft het land verlaten wegens de bedreigingen van <span class=\"rpername\" title=\"B\u00e9darrides, Anthoine de (fl. 1662-1665)\">de Bedarrides</span>; den anderen kommies, <span class=\"upername\">Fauque</span>, die weigerde hem van den staat van inkomsten kopie te geven, heeft hij gedreigd gevangen te zetten. De pachters eischen van <span class=\"rpername\" title=\"Laurens, Philippe Guillaume de (fl. 1658-1670)\">Beauregard</span> eene verklaring, of hij van de clausule gebruik zal maken, maar hij is afwezig.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A Orange, ce 3 d'Apvril 1663.</p>\n</div>\n</div>\n"
+}

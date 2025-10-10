@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "fer",
+            "pierre",
+            "pole",
+            "aimant",
+            "attir\u00e8",
+            "magnetique",
+            "sortant",
+            "matiere",
+            "quantit\u00e8",
+            "sort",
+            "cas",
+            "air"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1679 (Huygens, Christiaan - Chamard, A.M.)",
+                "id": "huyg003/LXVIII"
+            },
+            {
+                "score": "72%",
+                "title": "1643-05-24 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5379"
+            },
+            {
+                "score": "68%",
+                "title": "1644-08 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/6445"
+            },
+            {
+                "score": "67%",
+                "title": "1687-05-01 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2455"
+            },
+            {
+                "score": "67%",
+                "title": "1640-06-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4245"
+            },
+            {
+                "score": "67%",
+                "title": "1639-01-09 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3190"
+            },
+            {
+                "score": "67%",
+                "title": "1639-08-27 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/3209"
+            },
+            {
+                "score": "66%",
+                "title": "1664-08-08 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1250"
+            },
+            {
+                "score": "66%",
+                "title": "1669-08-10 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1754"
+            },
+            {
+                "score": "66%",
+                "title": "1663-02-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1097"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1679",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "Chamard, A.M. (fl. 1679)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/LXVIII",
+        "language": "French"
+    },
+    "pid": "huyg003/LXVIII",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Chamard, A.M. (fl. 1679)\">A.M. Chamard</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.330\">Arrestez la main qui tient la pierre: Il n'y [a] donc que l'air chass\u00e8 d'entre deux. Si l'attraction se faisoit parce que la matiere magnetique chasse l'air d'entre les 2\n<div class=\"figure\"><img alt=\"[huyg003oeuv22ill24.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv22ill24.gif\"/></div>\naimants ou d'entre l'aimant et le fer, il attireroit aussi fort un autre aimant que le fer, ce qui est contre l'experience car le fer est attir\u00e8 incomparablement plus fort.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.290\">Le fer est capable de donner passage a plus grande quantit\u00e8 de matiere magnetique que non pas l'aimant, c'est pourquoi elle n'entre pas seulement directement de la pierre H dans le fer qui la joint au pole sortant, mais il en entre encore des 2 costez de celle qui sort de la pierre. Dans le cas du pole rentrant la matiere qui est en trop grande quantit\u00e8 dans le fer en sort en partie a cost\u00e8 aupres de la pierre pour y entrer.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.344\">Difficult\u00e8 pourquoy le fer A est attir\u00e8 tantost contre la pierre B, tantost contre le fer C, selon qu'on le met proche de l'un ou de l'autre. Et de mesme dans ce cas que \u00e0 celuy du pole sortant.</p>\n</div>\n"
+}

@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "courbe",
+            "xxyy",
+            "chifre",
+            "aay",
+            "trouve",
+            "progression",
+            "paroit",
+            "proportione",
+            "asie",
+            "witsen",
+            "tangentes",
+            "resistences",
+            "aax",
+            "velocitatis",
+            "aayy",
+            "leipsich",
+            "hyperbole",
+            "carte",
+            "dimension",
+            "aimant"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "89%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "89%",
+                "title": "1690 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/LXXVI"
+            },
+            {
+                "score": "88%",
+                "title": "1692-02-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2732"
+            },
+            {
+                "score": "88%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "88%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "88%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "88%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2813"
+            },
+            {
+                "score": "87%",
+                "title": "1638-02/1638-03 (Descartes, Ren\u00e9 - Haestrecht, Godefridus van)",
+                "id": "desc004/2143"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1690-11-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2634"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Hannover (de)]",
+        "recipient": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2633",
+        "language": "French"
+    },
+    "pid": "huyg003/2633",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Le 18 Novembre 1690.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.479\">Je repons \u00e0 deux de vos lettres, par la premiere des quelles j'ay est\u00e8 bien aise d'apprendre, que le paquet, ou estoit mon Trait\u00e8 de la Lumiere, s'est enfin trouv\u00e8 et je vois dans l'autre et que vous avez commenc\u00e8 d'en examiner le contenu, \u00e0 quoy je vous prie de continuer, vous assurant que je recevray avec joye non seulement vostre approbation mais aussi vos objections. Je ne vous avois pas envoi\u00e8 les deux questions des lignes courbes pour vous donner de la peine en cherchant les solutions, mais croiant que vous auriez une methode preste pour trouver les courbes par la propriet\u00e8 de leur Tangentes, ou pour determiner quand cela se peut ou non. Je commence \u00e0 croire maintenant que cela n'est point, puisque la courbe, dans laquelle AB estant <span class=\"i\">x</span> et sa perpend. BC <span class=\"i\">y</span>, on trouve BD, distance\ndu concours de la tangente \u00e9gale \u00e0 2<span class=\"i\">xxy</span> - <span class=\"i\">aax</span> / 3<span class=\"i\">aa</span> - 2<span class=\"i\">xy</span>; cette courbe, dis-je, \u00e0 pour equation qui exprime sa nature, <span class=\"i\">x</span><span class=\"sup\">3</span> + <span class=\"i\">xyy</span> \u221e <span class=\"i\">aay</span>. Car par la regle des Tangentes,\n<div class=\"figure\"><img alt=\"[huyg003oeuv09ill104.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv09ill104.gif\"/></div>\nBD se trouve premierement \u221e 2<span class=\"i\">xyy</span> - <span class=\"i\">aay</span> / <span class=\"i\">yy</span> + 3<span class=\"i\">xx</span>, et si pour <span class=\"i\">xx</span> on y substitue sa valeur <span class=\"i\">aay</span>/<span class=\"i\">x</span> - <span class=\"i\">yy</span>, on aura 2<span class=\"i\">xxy</span> - <span class=\"i\">aax</span> / 3<span class=\"i\">aa</span> - 2<span class=\"i\">xy</span>. J'ay fabriqu\u00e8 cette ligne en mettant AE \u221e <span class=\"i\">a</span>, EF perpendiculaire \u00e0 BAE, et en faisant que dans la droite FAC, le quarr\u00e9 de AC soit \u00e9gal au rectangle de AE, EF; car alors C est un point dans la courbe ACH, qui a son asymptote AG perpendic. \u00e0 AB. Elle n'est donc point de ces Transcendantes, comme vostre \u00e9quation l'a faite. Et vous examinerez s'il vous plait, comment peut subsister la demonstration que vous en donnez dans vostre derniere. Pour moy, j'avoue que la nature de cette sorte de lignes supertranscendentes, o\u00f9 les inconnues entrent dans l'Exposant, me paroit si obscure, que je ne serois pas d'avis de les introduire dans la geometrie, \u00e0 moins que vous n'y remarquiez quelque notable utilit\u00e8.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.510\">De ce que vous me mandez touchant vos speculations sur la ligne de la chaine pendante, qu'on peut nommer <span class=\"i\">Catenaria</span>, scavoir que certaines choses donn\u00e9es, vous en determinez les Tangentes, la dimension de la courbe, la surface du solide de sa rotation, et la dimension de l'espace compris de la courbe et de l'axe (vous ne dites pas de quelle ligne encore, car ces deux ne comprennent point d'espace) je croirois certainement que nous aurions trouv\u00e8 les mesmes choses; car tout cela est dans le chifre que je vous ay envoi\u00e8; si ce n'estoit cette difference dans nos equations d'une courbe auxiliaire, ou j'ay <span class=\"i\">xxyy</span> \u221e <span class=\"i\">a</span><span class=\"sup\">4</span> - <span class=\"i\">aayy</span>, au lieu que vous avez <span class=\"i\">xxyy</span> \u221e <span class=\"i\">a</span><span class=\"sup\">4</span> + <span class=\"i\">aayy</span>. Cela me paroit etrange, et s'il n'y a point d'abus dans vostre calcul, il faut que vous ayez suivi quelqu'autre chemin que moy par lequel peut estre vous serez all\u00e8 plus avant. C'est pourquoy je vous prie de m'envoier vostre chifre, o\u00f9 les grandeurs soient determin\u00e9es comme dans le mien, afin de voir si nous differons en quelque chose. Je trouve qu'au lieu de ma courbe, que je\nviens de marquer, je puis substituer cette autre <span class=\"i\">xxyy</span> \u221e 4<span class=\"i\">a</span><span class=\"sup\">4</span> - <span class=\"i\">x</span><span class=\"sup\">4</span>, mais non pas la vostre. Il y a une faute \u00e0 mon chifre que vous aurez la bont\u00e8 de corriger en mettant \u2159 <span class=\"i\">ec</span> o\u00f9 j'avois ecrit \u2154 <span class=\"i\">ec</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.481\">Vostre meditation pour les Tangentes par les foyers me paroit bien profonde. Elle suppose pourtant des choses qui ne peuvent estre admises comme evidentes. Et quoyque des tels raisonnemens puissent quelque fois servir \u00e0 inventer, l'on a besoin ensuite d'autres moiens pour des demonstrations plus certaines.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.575\">J'eus quelque part \u00e0 la regle de Mr. <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">Fatio</span> pour les centres de gravit\u00e8, comme il l'a avou\u00e8 luy mesme dans les Journaux. Mais ce fut luy qui me montra le premier la faute de Mr. D.T.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.408\">Pour ce qui est de la Cause du Reflus que donne Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span>, je ne m'en contente nullement, ni de toutes ses autres Theories qu'il bastit sur son Principe d'attraction, qui me paroit absurde, ainsi que je l'ay desia temoign\u00e8 dans l'Addition au Discours de la Pesanteur. Et je me suis souvent etonn\u00e8, comment il s'est pu donner la peine de faire tant de recherches et de calculs difficiles, qui n'ont pour fondement que ce mesme principe. Je m'accommode beaucoup mieux de son Explication des Cometes et de leur queues; et quoyque la chose ne soit pas sans cette grande difficult\u00e8, que vous remarquez fort bien, je ne trouve encore rien de meilleur que ce qu'il en dit, qui vaut mieux incomparablement, que ce qu'en a imagin\u00e8 <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">des Cartes</span>. Mr. <span class=\"upername\">Stair</span> a tort, s'il dit que les corps poussez dans le vuide ne vont guere loin. O\u00f9 est ce qu'il en a fait l'exp\u00e9rience? et que peut il dire \u00e0 celle, que moy et d'autres ont faite, de la plume qui tombe dans un tuyau de verre vuide d'air aussi viste que du plomb.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.584\">J'ay quelques meditations sur l'Aimant; mais la raison de la Variation de\nl'Eguille m'est inconnue, qui ne suit pas des loix certaines que je scache, quoy qu'il y en a qui en ont voulu etablir. Je trouve les effets de l'Ambre encore plus difficiles \u00e0 expliquer que ceux de l'Aimant, principalement \u00e0 l'\u00e9gard de quelques nouveaux phenomenes, que j'ay trouuez, il n'y a guere par mes experiences.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.544\">J'ay regard\u00e8 ce que vous avez donn\u00e8 dans les Acta de Leipsich, en Janv. 1689, art. 5 n. 3, ou je ne puis pas dire que je trouve que vous ayez consider\u00e8 les resistences du milieu qui soient comme les quarrez des vistesses, tout vostre raisonnement dans cette matiere m'estant obscur et inintelligible. Je vois au contraire qu'\u00e0 la teste de cet article 5<span class=\"sup\">e</span>, vous supposez <span class=\"i\">motum retardatum proportione velocitatis</span>, et non pas <span class=\"i\">duplicata proportione velocitatis</span>. Aussi ces Elemens egaux des temps, que vous croiez que Mr. <span class=\"rpername\" title=\"Newton, Isaac (1643-1727)\">Newton</span> et moy avons dissimulez, n'ont rien \u00e0 faire, \u00e0 mon avis, avec les resistences, puis qu'elles dependent uniquement des vitesses des corps. Vous me pardonnerez aussi, si aux nombres 4 et 6 de ce mesme article je ne trouve rien, d'o\u00f9 je puisse entrevoir la quadrature de l'hyperbole par la progression <span class=\"i\">a</span> + \u2153 <span class=\"i\">a</span><span class=\"sup\">3</span> + \u2155 <span class=\"i\">a</span><span class=\"sup\">5</span> etc., puis qu'il n'y est pas dit un mot ni de progression, ni d'hyperbole. Je vous assure que je n'ay pas pris cette progression de l\u00e0, et que je n'ay point sceu non plus que vous eussiez la Proposition generale qui comprend le cercle et l'hyperbole, qu'apres l'avoir appris dans vostre derniere lettre. Vous deviez bien l'avoir publi\u00e9e en suite de vostre premiere quadrature du cercle.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.271\">Ce qu'on vous aura dit de la carte de l'Asie Septentrionale, n'est pas sans fondement, M. <span class=\"rpername\" title=\"Witsen, Nicolaas (1641-1717)\">Witsen</span>, Bourguem. d'Amsterdam, estant sur le point de donner au public celle qu'il en a faite avec bien de la peine et de la depense; a quoy mesme il se trouve press\u00e8 parce qu'on dit qu'une autre personne en promet une pareille. J'ay vu, il y a plus d'un an, la carte de Mr. <span class=\"rpername\" title=\"Witsen, Nicolaas (1641-1717)\">Witsen</span>, mais elle n'avoit rien de certain touchant la contiguit\u00e9 de l'Asie et de l'Amerique.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.453\">Je n'ay plus \u00e0 me plaindre de Mrs. de Leipsich, ayant vu le raport exact qu'ils ont donn\u00e8 de mon trait\u00e8 de la lumiere avec des eloges plus grands que je ne merite.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.478\">Je m'estonne de ne recevoir aucunes nouvelles de Mr. <span class=\"upername\">Spener</span>, qui avoit promis qu'il m'escriroit. Il est vray qu'il doit estre bien occup\u00e8 \u00e0 tenir ce college du quel il m'a laiss\u00e8 un projet imprim\u00e8. Je ne scay s'il vous a debit\u00e8 une experience avec du mercure attir\u00e8 par un siphon, que je ne pus croire et que j'ay aussi trouv\u00e9e fausse et Mr. <span class=\"rpername\" title=\"Volder, Burchardus de (1643-1709)\">de Volder</span> de mesme.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.464\">Pour ce qui est de mes etudes, dont vous demandez des nouvelles, je tasche de mettre en estat de paroistre au jour divers traitez, o\u00f9 la forme manque plus que la matiere, mais je ne puis pas travailler avec assiduit\u00e8 sans incommoder ma sant\u00e8. Je ne crois pas que nous devions rien attendre de Mr. <span class=\"rpername\" title=\"Hudde, Johannes (1628-1704)\">Hudde</span>, quoy que je ne laisse pas de l'en presser quand je le vois. Mr. <span class=\"upername\">Arnaut</span> est en ce pais, ou fort peu loin. C'est une merveille que cet esprit, qui ne se sent pas de la vieillesse. J'attens vostre lettre sur le mouvement des planetes, et suis etc.</p>\n</div>\n"
+}

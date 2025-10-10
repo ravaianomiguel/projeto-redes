@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-03-29 (Colvius, Nikolaas - Huygens, Christiaan)",
+                "id": "huyg003/0273"
+            },
+            {
+                "score": "82%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "82%",
+                "title": "1662-05-18 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/1015"
+            },
+            {
+                "score": "82%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "81%",
+                "title": "1684-07-06 (Huygens, Christiaan - Cassini, Giovanni Domenico)",
+                "id": "huyg003/2346"
+            },
+            {
+                "score": "81%",
+                "title": "1665-04-10 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1385"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06 (Huygens, Christiaan - Bertet, Jean)",
+                "id": "huyg003/1425"
+            },
+            {
+                "score": "81%",
+                "title": "1682-10-27 (Gallois, Jean - Huygens, Christiaan)",
+                "id": "huyg003/2283"
+            },
+            {
+                "score": "81%",
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "id": "huyg003/1522"
+            },
+            {
+                "score": "81%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "observations",
+            "ciel",
+            "pere",
+            "heureux",
+            "lunettes"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0274",
+            "huyg003/0275"
+        ],
+        "sender": "Colvius, Nikolaas (1634-1717)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0273",
+        "extra": {},
+        "date": "1656-03-29",
+        "language": "French"
+    },
+    "pid": "huyg003/0273",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.457\">A la vostre du 18. de ce mois, mon Pere eut pl\u00fbt\u00f4t r\u00e9pondu, n'eut \u00e9t\u00e9 son indisposition, par la quelle il a \u00e9t\u00e9 emp\u00each\u00e9 de pouvoir manier la plume.\nMais ne pouvant plus dilayer le remerciement qu'il vous doit, pour l'envoy des observations a l'entour de la Lune de Saturne, il m'a command\u00e9 de vous envoyer ce petit mot, ayant livr\u00e9 a Monsieur <span class=\"rpername\" title=\"Paget, Robert (-1684)\">Paget</span>, Ministre Anglois, un exemplaire de vos Observations Saturnines, lequel vous remercie aussi tres-affectueusement, et vous envoye cet epigramme.\nMonsieur <span class=\"rpername\" title=\"Calthoff, Caspar (fl. 1639-1658)\">Kalt-hof</span>, se rejouit aussi des bons effets de sa platine et vous offre pour l'avenir son service, en semblables matieres.\nJe crois que ses lunettes sont en mains de l'<span class=\"rpername\" title=\"Sch\u00f6nborn, Johann Philipp von (1605-1673)\">Electeur de Mayence</span>, tellement que nous ne sommes pas si heureux en cette ville, de voir au Ciel, ce que vous y voyez.\nSi nous pouvions avoir seulement un ver concave, et convexe, nous mettrions bien ordre pour le reste du fabrique des lunettes.\nNous remettant au reste a vostre discretion, esperant a voir en bref vos excellentes observations, que vous avez fait au Ciel.\nPriant Dieu de vous maintenir en bonne sant\u00e9 par longues ann\u00e9es, pour le bien public, Je m'estimerai heureux de me nommer, toute ma vie, apres avoir present\u00e9 mes tres-humbles baisemains, comme aussi de la part de mon Pere, a Monsieur V\u00f4tre Pere, et a vous,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur,</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.355\">V\u00f4tre tres-humble, et tres-obe\u00efssant serviteur <span class=\"rpername\" title=\"Colvius, Nikolaas (1634-1717)\">N. Colvius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">De Dordrecht. le 29. Mars. 1656.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.334\">Mijn Heer, Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaen Huygens, de Zulichem</span>.\n<br/>S'Graven-Haghe.\n<br/>Port.</p>\n</div>\n"
+}

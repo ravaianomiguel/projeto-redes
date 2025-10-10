@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-20 (Nassau-Siegen, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/2935"
+            },
+            {
+                "score": "65%",
+                "title": "1639-07-10 (Spiring Silvercrona, Petter - Huygens, Constantijn)",
+                "id": "huyg001/2162"
+            },
+            {
+                "score": "65%",
+                "title": "1637-07-22 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/1583"
+            },
+            {
+                "score": "58%",
+                "title": "1627-05-31 (Brasser, Joost - Groot, Hugo de)",
+                "id": "groo001/1151"
+            },
+            {
+                "score": "58%",
+                "title": "1629-11-09 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1441"
+            },
+            {
+                "score": "57%",
+                "title": "1659-02-13 (Huygens, Constantijn - Genderen, Jan van)",
+                "id": "huyg001/5602"
+            },
+            {
+                "score": "57%",
+                "title": "1646-10-09 (Vosbergen, Caspar van - Huygens, Constantijn)",
+                "id": "huyg001/4468"
+            },
+            {
+                "score": "56%",
+                "title": "1628-04-10 (Brasser, Joost - Groot, Hugo de)",
+                "id": "groo001/1248"
+            },
+            {
+                "score": "56%",
+                "title": "1630-06-20 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1519"
+            },
+            {
+                "score": "56%",
+                "title": "1635-08-06 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2221"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Nassau-Siegen, Willem van (1592-1642)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Sluis (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/2935",
+        "extra": {},
+        "date": "1642-01-20",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2935",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.284\">Wilt gij de beide bijgaande requesten uit Brugge en uit \u2018le pays de contribution\u2019 aan Z.H geven?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A l'Escluse, ce 20 d'Janvier 1642.</p>\n</div>\n</div>\n"
+}

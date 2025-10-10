@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-01-05 (Wendelinus, Godfried - Huygens, Constantijn)",
+                "id": "huyg001/4512"
+            },
+            {
+                "score": "83%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            },
+            {
+                "score": "82%",
+                "title": "1612-05-11 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0237"
+            },
+            {
+                "score": "82%",
+                "title": "1634-06-26 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1932"
+            },
+            {
+                "score": "82%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "81%",
+                "title": "1629-02-23 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1372"
+            },
+            {
+                "score": "81%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "81%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "81%",
+                "title": "1637-04-06 (Casaubonus, Mericus - Groot, Hugo de)",
+                "id": "groo001/3012"
+            },
+            {
+                "score": "81%",
+                "title": "1617-12-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0548"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "chronicon",
+            "illic",
+            "invenio",
+            "editionem",
+            "certe"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Wendelinus, Godfried (1580-1667)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Herck (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4512",
+        "extra": {},
+        "date": "1647-01-05",
+        "language": "Latin"
+    },
+    "pid": "huyg001/4512",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.317\">Diestense chronicon, quod hic iam habes, sub finem Augusti curavit exscribi <span class=\"rpername\" title=\"Cools, Daniel (1592-1653)\">Coolsius</span>, virorum nobilissime, tuus; illud ego ad aedes meas detuli lecturus, et quidquid eius ad institutum meum faceret exscripturus, ac per idem tempus vocantibus me <span class=\"rpername\" title=\"Puteanus, Erycius (1574-1646)\">Puteani</span> <span class=\"i\">\u03c4\u03bf\u1fe6 \u03bc\u03b1\u03ba\u03b1\u03c1\u1f77\u03c4\u03bf\u03c5</span> literis suavissimis ad encoenia Lovaniensia, dum illic sum, et Bruxellam cogito nihil aliud quam excurrere, invenio illic quae adversum <span class=\"i\">Vindicias Hispanicas</span> <span class=\"upername\">Chifletij</span> scripsit assertor Gallicus M. <span class=\"upername\">Antonius Dominicy</span>, vir certe facundus, in quo quidem opere, etsi me nominatim non interpellat erroris aut mendacij, arguit tamen tacite vocalis, ubi pertendit scilicet <span class=\"i\">Legem Salicam</span> omnino latam trans <span class=\"upername\">Rhenum</span> in solo Germanico, non intra Mosam et Scaldim, et decus hoc a nobis abdicat, neque tamen suis vindicat, satis sibi egisse ratus, si nobis aegre faciat, quod certe non facit. Nam sane dum editionem primam illam expendo, quam ex Fuldensi Bibliotheca expromsit <span class=\"upername\">Heroldus</span>, et ad singulas paragraphos lego Malbergorum nomina, illa ego loco ferme omnia invenio intra nostram Taxandriam, sive, ut nunc loquuntur, Kempiniam. Itaque Bruxellae apud <span class=\"upername\">Chiffletium</span> haesi tres totos menses huic indagini curiose impensos. Editionem, spero, videbis propediem. Interim autem dum illic sum, Lovanij cum <span class=\"rpername\" title=\"Puteanus, Erycius (1574-1646)\">Puteano</span> <span class=\"i\">excessere omnes</span>, et chronicon tuum domi, procul me agente, iacuit, quod nunc cum meae culpae agnitione precatorem mitto .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Herc\u00e2, Nonis Ianuarijs 1647.</p>\n</div>\n</div>\n"
+}

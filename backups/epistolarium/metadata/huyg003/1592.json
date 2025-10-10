@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "voiage",
+            "envoier",
+            "beau",
+            "plaisir",
+            "passe",
+            "longtemps",
+            "frere"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1667-07-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1592"
+            },
+            {
+                "score": "85%",
+                "title": "1664-05-01 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/1230"
+            },
+            {
+                "score": "85%",
+                "title": "1662-03-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0996"
+            },
+            {
+                "score": "85%",
+                "title": "1664-03-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1221"
+            },
+            {
+                "score": "84%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "84%",
+                "title": "1662-09-21 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1063"
+            },
+            {
+                "score": "84%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "84%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "84%",
+                "title": "1663-06-15 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1121"
+            },
+            {
+                "score": "84%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1667-07-15",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1592",
+        "language": "French"
+    },
+    "pid": "huyg003/1592",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 15 Juillet 1667.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.522\">Je ne doute pas que vous n'ayez eu bien du plaisir a vostre voiage dont le seul recit m'a rejoui en me rappellant dans la memoire les beaux lieux et les belles qui me charmoient si fort il y a... ans. Il est vray que je ne dois pas me plaindre du temps present, qui se passe assez doucement, encore qu'il ne me soit pas permis de faire des voiages de 15 jours a cause de nos jours d'assembl\u00e9e, nobis non licet esse tam beatis.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.382\">J'ay est\u00e8 surpris de veoir madame <span class=\"upername\">de Breuckel</span> dans le petit chasteau de Oirschot, ne scachant pas pourquoy ni comment elle y estoit venue, seule ou accompagn\u00e9e, et il me vint la dessus des plaisantes idees.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.491\">Il y a longtemps que vostre perruque est faite et entre les mains de Monsieur <span class=\"upername\">Busero</span>, que je crois estre parti maintenant. J'en ay pay\u00e8 5 louis d'or. Elle est d'un meilleur maistre que celle que j'ay envoi\u00e9e au beau frere, et j'en ay eu deux du mesme qui m'ont rendu bon service.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.369\">Ce bon seigneur beau frere a propos devient bien paresseux de ne m'avoir point escrit depuis si longtemps, ni voulu donner satisfaction touchant ce que je luy avois demand\u00e8 des petits moulins.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.375\">Le tableau qu'il m'a promis doit estre achev\u00e8 maintenant, et si Monsieur <span class=\"upername\">Coustin</span> passe a la Haye devant que s'en retourner (car on dit que la paix est conclue) il pourroit me l'envoier, s'il luy plaisoit, par cette occasion, et me feroit grand plaisir.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.386\">Je ne laisseray pas eschapper celle du depart de Monsieur <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">van Beuningen</span> pour envoier le portrait du Roy, ou bien il Signor Padre me le defendra. a qui je n'escris pas cette fois parce qu'il est en voiage.</p>\n</div>\n"
+}

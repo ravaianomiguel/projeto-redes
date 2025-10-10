@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "equation",
+            "propriet\u00e9",
+            "courbe",
+            "parallele",
+            "tangentes",
+            "cercle",
+            "ligne"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "92%",
+                "title": "1687-12-22 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXIV"
+            },
+            {
+                "score": "91%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            },
+            {
+                "score": "91%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "90%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "87%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "86%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "85%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "84%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "84%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1691-04-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Fatio de Duillier, Nicolas (1664-1753)",
+        "pid": "huyg003/2673",
+        "language": "French"
+    },
+    "pid": "huyg003/2673",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.586\">Voici Monsieur de quelle maniere je fis mon calcul, suivant la theorie que j'ai eu quelquefois l'honneur de vous expliquer, lors que vous me proposates il y a quelque temps de trouver l'Equation d'une courbe Geometrique, que vous connoissiez, par la propriet\u00e9 que vous me donnates de sa quadrature.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill27.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill27.gif\"/>\n</div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.393\">Soit C le centre d'un quart de cercle ADSL, dont les lignes AFIG, LPGM sont tangentes en A et L. La propriet\u00e9 de la courbe AOHN est telle, que d'un de ses point O tirant la ligne OFD parallele \u00e0 ML, et par le point D la ligne BDRP \u00e9gale et parallele a AG, l'espace AOF est toujours \u00e9gal au rectangle AP.</p>\n\n<ul lang=\"en\">\n<li>OFIH=AG \u00d7 RS</li>\n</ul>\n\n<p lang=\"fr\" n=\"p4\" r=\"1.346\">C'est-\u00e0-dire <span class=\"i\">y</span>+\u00bd <span class=\"i\">u</span> \u00d7 <span class=\"i\">z</span>=<span class=\"i\">r \u03b2</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.230\">Or l'Equation au cercle ADL est <span class=\"i\">x</span><span class=\"sup\">2</span>-2<span class=\"i\">rv</span>+<span class=\"i\">v</span><span class=\"sup\">2</span>=o. Donc par ma methode des tangentes 2<span class=\"i\">xz</span>-2<span class=\"i\">r\u03b2</span>+2<span class=\"i\">v\u03b2</span>=o.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.128\">Donc <span class=\"i\">\u03b2</span>=<span class=\"i\">xz</span>/<span class=\"i\">r</span>-<span class=\"i\">v</span>. Or <span class=\"i\">v</span>=<span class=\"i\">r</span>-\u221a<span class=\"i\">r</span><span class=\"sup\">2</span>-<span class=\"i\">x</span><span class=\"sup\">2</span>.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.236\">Donc <span class=\"i\">\u03b2</span>=<span class=\"i\">xz</span>/\u221a<span class=\"i\">r</span><span class=\"sup\">2</span>-<span class=\"i\">x</span><span class=\"sup\">2</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.094\">On trouve donc <span class=\"i\">zy</span>=<span class=\"i\">rxz</span>/\u221a<span class=\"i\">r</span><span class=\"sup\">2</span>-<span class=\"i\">x</span><span class=\"sup\">2</span>.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.337\">Et par consequent <span class=\"i\">y</span><span class=\"sup\">2</span>=<span class=\"i\">r</span><span class=\"sup\">2</span><span class=\"i\">x</span><span class=\"sup\">2</span>/<span class=\"i\">r</span><span class=\"sup\">2</span>-<span class=\"i\">x</span><span class=\"sup\">2</span>. Qui est l'Equation \u00e0 la courbe AOH.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.594\">Ce que je vien d'\u00e9crire suffira Monsieur s'il vous plait pour le present, car j'ai l'esprit encore trop abbatu pour faire une plus longue lettre. Je suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p11\" r=\"1.501\">Monsieur\n<br/>Vostre tres humble et tres obeissant Seruiteur <span class=\"rpername\" title=\"Fatio de Duillier, Nicolas (1664-1753)\">N. Fatio de Duillier</span>.</p>\n<p lang=\"?\" n=\"p12\" r=\"1.000\">Ce 30 Mars 1691. S.V.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p13\" r=\"1.804\">Pour Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>.</p>\n</div>\n"
+}

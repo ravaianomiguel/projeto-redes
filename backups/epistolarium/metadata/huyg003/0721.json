@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "horologe",
+            "horologes",
+            "necessaire",
+            "contraire",
+            "scay",
+            "croy"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-02-26 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0721"
+            },
+            {
+                "score": "82%",
+                "title": "1669-03-13 (Huygens, Christiaan - Colbert, Jean Baptiste)",
+                "id": "huyg003/1711"
+            },
+            {
+                "score": "81%",
+                "title": "1659-08 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0649"
+            },
+            {
+                "score": "81%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            },
+            {
+                "score": "81%",
+                "title": "1660-03-04 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0724"
+            },
+            {
+                "score": "81%",
+                "title": "1659-03-13 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0598"
+            },
+            {
+                "score": "81%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "81%",
+                "title": "1662-06-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1022"
+            },
+            {
+                "score": "81%",
+                "title": "1664-11-21 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1274"
+            },
+            {
+                "score": "80%",
+                "title": "1658-11-01 (Huygens, Christiaan - Petit, Pierre)",
+                "id": "huyg003/0546"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-02-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Boulliau, Isma\u00ebl (1605-1694)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/0721",
+        "language": "French"
+    },
+    "pid": "huyg003/0721",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A la Haye le 26 Feb. 1660.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.546\">L'agente de la dame pour qui vous avez fait le genetliaque m'a dit de la part d'elle que j'eusse a vous faire ses remerciemens de la peine que vous aviez prise, et qu'elle ne manqueroit pas a vous en tesmoigner sa gratitude. J'espere que ce sera quelque chose de plus que des promesses.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.434\">Je suis marrij que vostre horologe a est\u00e8 endommag\u00e8 par le chemin, mais je croy que Monsieur <span class=\"rpername\" title=\"Hanet, Nicolas (fl. 1658-1660)\">Hanet</span> le reparera aisement lors qu'il sera arriv\u00e8. S'il n'est pas encore parti ce n'est que le vent contraire qui le retient, car il y a longtemps qu'il attend a Rotterdam pour s'embarquer. le pris est comme vous dites de 120 Livres. je ne scay pour quoy l'on n'a pas ost\u00e8 le verre en l'envoyant. J'ay jug\u00e8 depuis que le chassis n'estoit pas necessaire a ces horologes, et doresnavant l'on n'en met plus a ceux que j'ordonne. Ce que j'ay adjoust\u00e8 de nouueau est un secret que je n'ay encore dit a personne; mais vous le verrez dans une seconde edition de mon horologe ou je mettray aussi la maniere de la reduction du temps en tant qu'elle est necessaire pour les horologes quand elles vont de moyene vitesse. J'ay invent\u00e8 une construction mcchanique par la quelle je puis scavoir incontinent combien il faut adjouster ou oster de l'heure de l'horologe a chasque jour de l'an, estant donn\u00e8 celuy au quel j'ay adjust\u00e8 l'horologe avec le soleil ou avec un sciaterique. Ce que l'on ne peut pas faire par le moyen d'une table sans un peu de calcul ou bien elle ne servira qu'a une seule Epoche. Je vous ay propos\u00e8 quelques difficultez touchant cette matiere dans ma precedente, aux quelles j'attens vostre response. Je croy cependant que vous accusez sans suject la methode de <span class=\"rpername\" title=\"Ptolemaeus, Claudius (87-150)\">Ptolemee</span>, car pour convertir quelque espace de temps apparent en temps egal ou au contraire, elle est tres seure, Et je ne scay comment il vous est tomb\u00e8 dans l'esprit de chercher cette autre aequation par la quelle vous pretendez de reduire punctum temporis apparentis ad medium, ny de quoy cela pourroit servir. Je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.494\">Monsieur\n<br/>Vostre tres humble et tres obeissant serviteur</p>\n</div>\n</div>\n"
+}

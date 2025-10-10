@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-12-12? (Groot, Hugo de - ?)",
+                "id": "groo001/6588-01"
+            },
+            {
+                "score": "81%",
+                "title": "1624-01-26 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0876"
+            },
+            {
+                "score": "80%",
+                "title": "1622-04-08 (Groot, Hugo de - Haen, Johan de)",
+                "id": "groo001/0738"
+            },
+            {
+                "score": "79%",
+                "title": "1621-01-15 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0614"
+            },
+            {
+                "score": "78%",
+                "title": "1618-09-13 (Groot, Hugo de - Nassau, Maurits van)",
+                "id": "groo001/0583"
+            },
+            {
+                "score": "78%",
+                "title": "1633-01-05 (Oldenbarnevelt, Willem van - Groot, Hugo de)",
+                "id": "groo001/1811"
+            },
+            {
+                "score": "78%",
+                "title": "1621-11-23 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0707"
+            },
+            {
+                "score": "78%",
+                "title": "1643-04~ (Knuyt, Johan de - Huygens, Constantijn)",
+                "id": "huyg001/3245"
+            },
+            {
+                "score": "78%",
+                "title": "1622-03-11 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0730"
+            },
+            {
+                "score": "77%",
+                "title": "1631-11-29 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/1701"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "wetten",
+            "staten"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/6588",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "?",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "groo001/6588-01",
+        "extra": {},
+        "date": "1643-12-12?",
+        "language": "Dutch"
+    },
+    "pid": "groo001/6588-01",
+    "text": "\n<div class=\"letter\">\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p1\" r=\"1.238\"><span class=\"i\">... zoo verhaalt</span> [de heer <span class=\"upername\">De Groot</span>] <span class=\"i\">... in een ... brief:</span></p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.339\">De <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">prins van Cond\u00e9</span> heeft mij gesproken van mij wel te stellen met de Staten. Ik heb gezegt dat ik mij op hen niet vertrouwen kan, voordat of de Staten-Generaal, of die van Hollandt, verklaart zullen hebben de proceduren, tegens ons gehouden, gedaan te zijn tegens de wetten van 't landt, van welke wetten, ook ten tijde van de princen onderhouden, ik aan zijne Hoogheit de voornaamste heb verhaalt.</p>\n"
+}

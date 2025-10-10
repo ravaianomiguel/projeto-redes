@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "nob",
+            "epistolam",
+            "iterum"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1683-10-09 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2325"
+            },
+            {
+                "score": "80%",
+                "title": "1686-12-17 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2448"
+            },
+            {
+                "score": "78%",
+                "title": "1683-10-13 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2326"
+            },
+            {
+                "score": "78%",
+                "title": "1683-03-02 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2290"
+            },
+            {
+                "score": "77%",
+                "title": "1641-10-28 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5441"
+            },
+            {
+                "score": "77%",
+                "title": "1684-05-07 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2333"
+            },
+            {
+                "score": "77%",
+                "title": "1687-05-18 (Huygens, Christiaan - Gent, Pieter van)",
+                "id": "huyg003/2459"
+            },
+            {
+                "score": "77%",
+                "title": "1657-01-28 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0369"
+            },
+            {
+                "score": "77%",
+                "title": "1683-07-07 (Gent, Pieter van - Huygens, Christiaan)",
+                "id": "huyg003/2304"
+            },
+            {
+                "score": "77%",
+                "title": "1617-12-20 (Elmenhorst, Gerhardus - Groot, Hugo de)",
+                "id": "groo001/0552A"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1683-10-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Amsterdam (nl)]",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Gent, Pieter van (1640-)",
+        "pid": "huyg003/2325",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2325",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.162\">Nobilissimo Viro <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">Pet. \u00e0 Gent</span> S.P.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.225\">Nuper admodum ad Nob. Vir. dedi epistolam, cui inclusa erat epistola Nob. D. <span class=\"rpername\" title=\"Tschirnhaus, Ehrenfried Walther von (1651-1708)\">de Tschirnhaus</span>, quam tibi (ita nempe a me petierat) quo melius legere posses descripsi: petii statim responsum, quo certior fierem, num eae tibi redditae; verum nihil responsi hactenus vidi, quod miror. Hodie iterum epistolae ad me delatae, in quibus conclusa erat <span class=\"i\">prima ejus Logices pars</span>, quam denuo petijt ut tibi nitide exararem, id quod lubenti animo a me fiet, si percepero hoc tibi gratum esse: velim hoc mihi vel literula significes. Dedit et ad D. <span class=\"rpername\" title=\"Mariotte, Edme (1620-1684)\">Mariotte</span> Epistolam, quam una mittam, quo eam Parisios ableges.</p>\n<p lang=\"it\" n=\"p3\" r=\"1.085\">Plura non addam nisi me esse</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Raptim 9 Octob. 1683.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.788\">Nob. Viro humillimum servum <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">Pet. \u00e0 Gent</span>.</p>\n</div>\n<p lang=\"la\" n=\"p6\" r=\"1.145\">P.S. Iterum mihi ei scribendum proxima septimana, si quid per me curare velis, me tibi obsequentissimum invenies. Vale.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.164\">Wel Edele gebooren Heer Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiaan Hugens</span>, Heer van Zulichem\n<br/>In 's Gravenhage.\n<br/>pt.</p>\n</div>\n"
+}

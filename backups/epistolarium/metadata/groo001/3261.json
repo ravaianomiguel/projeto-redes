@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-09-19 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3261"
+            },
+            {
+                "score": "88%",
+                "title": "1637-09-12 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3251"
+            },
+            {
+                "score": "88%",
+                "title": "1637-09-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3273"
+            },
+            {
+                "score": "88%",
+                "title": "1637-01-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2938"
+            },
+            {
+                "score": "88%",
+                "title": "1637-10-09 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3292"
+            },
+            {
+                "score": "88%",
+                "title": "1637-02-12 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/2959"
+            },
+            {
+                "score": "87%",
+                "title": "1635-10-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2299"
+            },
+            {
+                "score": "87%",
+                "title": "1637-10-03 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/3284"
+            },
+            {
+                "score": "87%",
+                "title": "1635-07-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2197"
+            },
+            {
+                "score": "87%",
+                "title": "1637-03-07 (Groot, Hugo de - Bielke, Sten Svantesson)",
+                "id": "groo001/2982"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "felix",
+            "publico",
+            "literas"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Schmalz, Peter Abel (fl. 1635-1638)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Stockholm (se)",
+        "pid": "groo001/3261",
+        "extra": {},
+        "date": "1637-09-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/3261",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">Praestantissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.125\">Accepi recte, et quas per D. <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mullerum</span> misisti et posteriores 8 Augusti literas. Multum gaudeo ea, quae optima fide nuntio, publico non inutilia judicari. Opto tibi iter sit felix optatosque successus adferat. Et dissidia, de queis scribis, spero desaevitura, ut, quod oportet, unum sit certamen consulendi publico.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.014\">Quod scribis de D. <span class=\"upername\">Ioanne Oxenstiernio</span>, velim sane fiat eaque res Suediae felicior eveniat quam illa quondam de Prussia.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.042\">Quae scribis de D. <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Salvio</span> <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">Davausioque</span> multum cogito, quorsum sint evasura. <span class=\"rpername\" title=\"Chevri\u00e8res, Melchior Mitte de (1586-1649)\">Sanctichaumontius</span> hic creditur fecisse, quae Galli prope omnes, id est, quocumque modo rem facere voluisse.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.326\">Mittam posthac, si quid dignum significatu evenerit, literas Hamburgum, ut inde ad te aut in Germaniam, aut in patriam mittantur.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.460\">Scribebam Lutetiae, 9/19 Septembris 1637.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.019\">Tuae Praestantiae optime volens et observantissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n<p lang=\"la\" n=\"p8\" r=\"1.060\">Rogo, si quid ultra potes, pro D. <span class=\"rpername\" title=\"Diodati, Elia (1576-1661)\">Diodati</span> enitaris.</p>\n<p lang=\"la\" n=\"p9\" r=\"1.482\"><span class=\"rpername\" title=\"Rohan, Marie de (1600-1679)\">Chevreusii uxor</span> capi metuens in Angliam evasit. Gallis proelium felix ad Astam fuit et <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duci Bernhardo</span> apud Kinsingam. Hostis Languedociam populatur. Galli Capellam adhuc obsident et Dampvilleriam. Ego et D. <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mullerus</span> negotia <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">ducis Bernhardi</span> promovemus sedulo.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.280\"><span class=\"i\">Adres:</span> A Monsieur <span class=\"upername\">Schmalze</span>, Secr\u00e9taire de M. <span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">le Grand Chancelier de Su\u00e8de</span>, A Stockholm.</p>\n<p lang=\"nl\" n=\"p11\" r=\"1.065\"><span class=\"i\">In dorso:</span> Holmiae die 11/21 Novembris 1637.</p>\n</div>\n"
+}

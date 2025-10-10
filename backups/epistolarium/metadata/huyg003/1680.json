@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "s\u00e7aurois",
+            "doibs",
+            "supplie"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-12-20 (Huygens, Constantijn - Colbert, Jean Baptiste)",
+                "id": "huyg003/1680"
+            },
+            {
+                "score": "83%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "83%",
+                "title": "1671-05-26 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/6799"
+            },
+            {
+                "score": "83%",
+                "title": "1663-03-01? (Huygens, Constantijn - Tellier, Fran\u00e7ois Michel le)",
+                "id": "huyg001/6034"
+            },
+            {
+                "score": "82%",
+                "title": "1669-04-01 (Huygens, Constantijn - Pelnitz, Gerardt Bernard von)",
+                "id": "huyg001/6698"
+            },
+            {
+                "score": "82%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "82%",
+                "title": "1649-10-09 (Huygens, Constantijn - Nassau-Siegen, Hendrik van)",
+                "id": "huyg003/XXVIII"
+            },
+            {
+                "score": "81%",
+                "title": "1641-03-14 (Huygens, Constantijn - Dodock, Jean Casimir)",
+                "id": "huyg001/2666"
+            },
+            {
+                "score": "81%",
+                "title": "1655-03-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5397"
+            },
+            {
+                "score": "81%",
+                "title": "1666-04-19 (Huygens, Constantijn - Lionne, Hugues de)",
+                "id": "huyg003/1536"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-12-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Colbert, Jean Baptiste (1619-1683)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg003/1680",
+        "language": "French"
+    },
+    "pid": "huyg003/1680",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">20 decembre 1668.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.354\">A Monsieur <span class=\"rpername\" title=\"Colbert, Jean Baptiste (1619-1683)\">Colbert</span>.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p4\" r=\"1.454\">Je trouue d'ordinaire les lettres de mon fils, qui est pardel\u00e0, si remplies des tesmoignages qu'il ne cesse de me rendre de vos bontez en son endroict que je ne s\u00e7aurois plus obmettre de m'acquitter auec toutes les expressions possibles du parfaict ressentiment que j'en aij. Il est tres vraij, Monsieur que sa douce humeur joincte au grand s\u00e7auoir qu'il possede sont cause qu'\u00e0 l'aage o\u00f9 je suis parvenu et qui ne scauroit plus gueres durer, je me passe de sa conuersation auec assez de regret et de desplaisir. mais d'autre cost\u00e9 le voijant en si bonne main que la vostre, Monsieur par qui le Roij m'a faict l'honneur de me le faire demander pour son seruice, ie ne s\u00e7aurois dissimuler, que cela me tient lieu d'une forte consolation. Je vous supplie treshumblement Monsieur, d'aggreer que ces lignes puissent seruir de quelque marque des obligations que j'avou\u00eb vous auoir pour un si grand bienfaict, dont j'espere que vous daignerez nous continuer la grace, sans considerer le peu de pouuoir que nous auons de la reconnoistre par des seruices qui vous importent.\nSon Altesse Monseigneur vient de requerir l'entremise de ce Gar\u00e7on, en une Commission fort esloign\u00e9e de son naturel et de son Algebre. Permettez moij, s'il vous plaist, Monsieur, d'esperer, que comme la chose dont il s'agit est fort juste et raisonnable, Vous aurez bien la bont\u00e9 d'empescher s'il est possible que ce premier emploij dont on l'honore, mais qui n'aura point de suitte, si je suis capable de le preuenir, ne vienne pas \u00e0 s'eschou\u00ebr soubs sa conduitte. Je vous en supplie auec toute la submission que je doibs, et demeure, comme je doibs, sans reserue etc.</p>\n</div>\n"
+}

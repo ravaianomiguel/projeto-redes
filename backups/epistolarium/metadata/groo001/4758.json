@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-07-28 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4758"
+            },
+            {
+                "score": "73%",
+                "title": "1640-09-29 (Karl X Gustav, king of Sweden - Groot, Hugo de)",
+                "id": "groo001/4858"
+            },
+            {
+                "score": "72%",
+                "title": "1640-08-18 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4788"
+            },
+            {
+                "score": "72%",
+                "title": "1640-09-29 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4857"
+            },
+            {
+                "score": "72%",
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "id": "groo001/6557"
+            },
+            {
+                "score": "71%",
+                "title": "1644-01-04 (Huygens, Constantijn - Tour d'Auvergne, Marie de la)",
+                "id": "huyg001/3441"
+            },
+            {
+                "score": "71%",
+                "title": "1642-10-17 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5923"
+            },
+            {
+                "score": "70%",
+                "title": "1640-11-10 (Groot, Hugo de - Karl X Gustav, king of Sweden)",
+                "id": "groo001/4919"
+            },
+            {
+                "score": "70%",
+                "title": "1636-03-10 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/2504"
+            },
+            {
+                "score": "70%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "polhem",
+            "thurin",
+            "affaire",
+            "estoient",
+            "arras",
+            "dict",
+            "altesse"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Karl X Gustav, king of Sweden (1622-1660)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Stockholm (se)",
+        "pid": "groo001/4758",
+        "extra": {},
+        "date": "1640-07-28",
+        "language": "French"
+    },
+    "pid": "groo001/4758",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"fr\" n=\"p1\" r=\"1.293\">Tr\u00e8s excellent et tr\u00e8s illustre prince,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.420\">L'affaire de Poissy ne va pas comme il debvroit. On a pris des informations de la bouche de ceux qui estoient int\u00e9ressez dans l'affaire, sans entendre ceux qui estoient neutres et qui s\u00e7avoient comment tout l'affaire d\u00e8s le commencement estoit pass\u00e9. On a faict un acte \u00e0 l'honneur de monsieur <span class=\"rpername\" title=\"Polhelm, Winand von (fl. 1638-1645)\">Polhem</span>, mettant les Su\u00e9dois dans le tort, on a donn\u00e9 \u00e0 luy et au comte de Brulon un service d'argent, \u00e0 moy on ne parle point.\nMonsieur <span class=\"rpername\" title=\"Polhelm, Winand von (fl. 1638-1645)\">Polhem</span> m'a dict d'advantage que pour colorer une action si mauvaise on dict que votre Altesse et ceux de sa suitte n'estoient pas bien affectionnez pour la France. Outre les instances que j'ai faictes, monsieur <span class=\"upername\">du Maurier</span> a escript en cour, afin que votre Altesse puisse avoir quelque satisfaction sur cet affaire icy.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.226\">On esp\u00e8re bien des succ\u00e8s des si\u00e8ges de Thurin et d'Arras, le secours bien grand estant arriv\u00e9 au camp devant Thurin et quelques convois \u00e0 celui devant Arras.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.466\">Je demeure, tr\u00e8s excellent tr\u00e8s illustre prince,\n<br/>de vostre Altesse le tr\u00e8s humble serviteur\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. de Groot</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Le 28 de Juillet 1640, \u00e0 Paris.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.315\"><span class=\"i\">Adres:</span> Tr\u00e8s illustre et tr\u00e8s excellent Prince <span class=\"rpername\" title=\"Karl X Gustav, king of Sweden (1622-1660)\">Charles Gustaf</span>, comte Palatin du Rin, duc de Deux Ponts etc.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.057\"><span class=\"i\">Met andere hand:</span> \u00e0 Stockholm.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.171\"><span class=\"i\">Onder aan de brief enige berekeningen.</span></p>\n</div>\n"
+}

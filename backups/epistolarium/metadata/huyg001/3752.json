@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-09-13 (Haersolte, Willem van - Huygens, Constantijn)",
+                "id": "huyg001/3752"
+            },
+            {
+                "score": "66%",
+                "title": "1640-09-12 (Echten, Roelof van - Huygens, Constantijn)",
+                "id": "huyg001/2535"
+            },
+            {
+                "score": "64%",
+                "title": "1646-01-01 (Nassau-Siegen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/4236"
+            },
+            {
+                "score": "64%",
+                "title": "1647-09-03 (Solms-Braunfels, Johann Albrecht van - Huygens, Constantijn)",
+                "id": "huyg001/4659"
+            },
+            {
+                "score": "64%",
+                "title": "1646-10-19 (Tiel, burgemeesters, schepenen en raden van - Huygens, Constantijn)",
+                "id": "huyg001/4476"
+            },
+            {
+                "score": "64%",
+                "title": "1641? (Callenfels, Hartmann Gottfried - Huygens, Constantijn)",
+                "id": "huyg001/2690"
+            },
+            {
+                "score": "63%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "62%",
+                "title": "1645-10-04 (Myle, Adriaan van der - Huygens, Constantijn)",
+                "id": "huyg001/4142"
+            },
+            {
+                "score": "62%",
+                "title": "1635-11-06 (Reigersberch, Nicolaas van - Groot, Hugo de)",
+                "id": "groo001/2340"
+            },
+            {
+                "score": "62%",
+                "title": "1622-07-28 (Groot, Hugo de - Hogerbeets, Rombout)",
+                "id": "groo001/0775"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "komen"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Haersolte, Willem van (-1646)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Bredevoort (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg001/3752",
+        "extra": {},
+        "date": "1644-09-13",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3752",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.223\">Wilt gij uw best doen, dat de compagnie\u00ebn van de kapiteins <span class=\"rpername\" title=\"Merwen, Daniel van der (-1658)\">Merwe</span> en <span class=\"rpername\" title=\"Ploos van Amstel, Adriaan (1585-1639)\">Ploos</span> weder in mijn garnizoen komen? Als \u00e9\u00e9ne van beiden naar Sas van Gent gaat, zal hier eene andere compagnie moeten komen.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Bredevoort, den 13/3 7bris 1644.</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,80 @@
+{
+    "keywords": {
+        "words": [
+            "historicam",
+            "narrationem",
+            "praelo",
+            "observationes",
+            "meque"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-02-27 (Schuler, Johannes - Huygens, Christiaan)",
+                "id": "huyg003/1342"
+            },
+            {
+                "score": "78%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "78%",
+                "title": "1635-10-28 (Cappel, Louis - Groot, Hugo de)",
+                "id": "groo001/2324"
+            },
+            {
+                "score": "78%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            },
+            {
+                "score": "78%",
+                "title": "1654-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0173"
+            },
+            {
+                "score": "78%",
+                "title": "1636 (Gersdorff de Tundbyholm, Joachim - Groot, Hugo de)",
+                "id": "groo001/2661"
+            },
+            {
+                "score": "78%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "78%",
+                "title": "1635-10-13 (Groot, Hugo de - Cappel, Louis)",
+                "id": "groo001/2313"
+            },
+            {
+                "score": "78%",
+                "title": "1691-06 (Huygens, Christiaan - Meier, Gerhard)",
+                "id": "huyg003/2686"
+            },
+            {
+                "score": "78%",
+                "title": "1657-07-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0396"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-02-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Breda (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Schuler, Johannes (1606-1676)",
+        "pid": "huyg003/1342",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1342",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.014\">Amplissime, Nobilissime et Doctissime Vir.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.245\">Dum in Cometologia versor, et disquisitionem philosophicam de Cometarum natura, luce, motu, alijsque e\u00f2 pertinentibus instituo, communicavit mihi, Amicissimus noster Dominus <span class=\"rpername\" title=\"Vliet, Johannes van (1622-1666)\">Vlitius</span> doctissimas tuas de Cometa iam nuper sub praecedentis anni finem et praesentis initium viso observationes. Quae usque ade\u00f2 vehementer mihi placuere, ut easdem radiantis cuiusdam ornamenti instar meditationibus meis mox praelo subijciendis adiungere animus esset. Eo nempe consilio, ut inde obscurioribus meis laboribus saltem lucis aliquid accederet. Quia ver\u00f2 hic illic quaedam occurrebant, quae non absque figuris proponi poterant, cumque etiam aliorum <span class=\"i\">\u03c4\u03b7\u03c1\u1f75\u03c3\u03b5\u03b9\u03c2</span> mihi communicatae essent licet imperfectiores, poste\u00e0 ex ijs historicam hanc narrationem paulo contractius contexere visum fuit. Quum autem in ea nobilitatis tuae observationes imprimis, et ubique fere fuerim sequutus Te inscio eandem praelo subijcere nolui. Rogo ergo, Vir nobilissime, historicam hanc meam narrationem perlegere digneris, meque si alicubi erraverim, aut mentem tuam non recte expresserim, audacter monere, vel etiam\nipsemet pro tuo arbitrio corrigere, addendo vel demendo quaecunque addenda vel demenda Nobilitas tua judicaverit. Quod si feceris summo me abs Te beneficio affectum putabo, meque semper quoad vivam agnoscam</p>\n<p lang=\"?\" n=\"p3\" r=\"1.044\">Amplissime et Nobilissime Vir</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.209\">Nobilissimo et amplissimo tuo nomini devinctissimum <span class=\"rpername\" title=\"Schuler, Johannes (1606-1676)\">Joh. Schulerum</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Bredae 27 Februarii 1665.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.263\">Aan den Edelen Hoogh-geleerden Heere Mijn Heer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huygens</span> residerende in S' Gravenhaghe.</p>\n</div>\n"
+}

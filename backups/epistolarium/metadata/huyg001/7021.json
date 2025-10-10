@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1676-05-05 (Huygens, Constantijn - Roy, le)",
+                "id": "huyg001/7021"
+            },
+            {
+                "score": "58%",
+                "title": "1646-03-10 (Palts-Landsberg, Frederik Lodewijk van - Huygens, Constantijn)",
+                "id": "huyg001/4290"
+            },
+            {
+                "score": "57%",
+                "title": "1640-06-14 (Myle, Cornelis van der - Huygens, Constantijn)",
+                "id": "huyg001/2406"
+            },
+            {
+                "score": "57%",
+                "title": "1665-04-29~ (Laurens, Philippe Guillaume de - Huygens, Constantijn)",
+                "id": "huyg001/6440"
+            },
+            {
+                "score": "56%",
+                "title": "1649-11-30 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/5010"
+            },
+            {
+                "score": "56%",
+                "title": "1662-05-10 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5806"
+            },
+            {
+                "score": "55%",
+                "title": "1647-11-29 (Foscarini, Giovanni Paolo - Huygens, Constantijn)",
+                "id": "huyg001/4709"
+            },
+            {
+                "score": "54%",
+                "title": "1663-01-11 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6008"
+            },
+            {
+                "score": "53%",
+                "title": "1635-11-13 (Huygens, Constantijn - Leu de Wilhem, David le)",
+                "id": "huyg001/1290"
+            },
+            {
+                "score": "53%",
+                "title": "1649-04-02 (Foscarini, Giovanni Paolo - Huygens, Constantijn)",
+                "id": "huyg001/4933"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1676-05-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Roy, le (fl. 1676-1684)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/7021",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/7021",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.200\">Hierbij zend ik u mijn brief aan <span class=\"upername\">graaf d'Estrades</span>.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">(A la Haye, ce 5<span class=\"sup\">e</span> May 1676).</p>\n</div>\n</div>\n"
+}

@@ -1,0 +1,84 @@
+{
+    "keywords": {
+        "words": [
+            "systematis",
+            "annj",
+            "gottignies",
+            "saturnij",
+            "tuj",
+            "mej",
+            "tibj"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1664-12-26 (Sancto Vincentio, Gregorius a - Huygens, Christiaan)",
+                "id": "huyg003/1293"
+            },
+            {
+                "score": "76%",
+                "title": "1664-08-01 (Campani, Matteo - Huygens, Christiaan)",
+                "id": "huyg003/1248"
+            },
+            {
+                "score": "74%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "73%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "73%",
+                "title": "1660-08-03 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0766"
+            },
+            {
+                "score": "73%",
+                "title": "1616-08-11 (Rutgersius, Janus - Groot, Hugo de)",
+                "id": "groo001/0469"
+            },
+            {
+                "score": "73%",
+                "title": "1633-09-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1879"
+            },
+            {
+                "score": "73%",
+                "title": "1617-12-01 (Groot, Hugo de - Elmenhorst, Gerhardus)",
+                "id": "groo001/0546"
+            },
+            {
+                "score": "73%",
+                "title": "1665-01-05 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/1306"
+            },
+            {
+                "score": "73%",
+                "title": "1614-05-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0334"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1664-12-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1294"
+        ],
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Sancto Vincentio, Gregorius a (1584-1667)",
+        "pid": "huyg003/1293",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1293",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.058\">Praeclarissime Domine</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.240\">Nactus sum occasionem, felicia ineuntis annj auspicia deprecandi; quae etsi perexigua tibj viderj possit, mihi nihilominus solatio fuit. Aliquid simultatis jnter Patrem <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabrj</span>, et Systematis Saturnij authorem exstitisse, non ignoras: de qua re, pridem dolere me, tibi jndicauj. Modo ex litteris Patris <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gottignies</span>, qui Romae matheseos disciplinas profitetur, haec habeo quae officij mej, munerisque esse iudico, etiam tibj communicandj vt solatij mej participem faciam.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.400\">Ecce, jam habes plenissimam Systematis tuj publicam approbationem, Palinodia, aduersarij manifestatam. Optaret idem Pater <span class=\"rpername\" title=\"Gottignies, Gilles-Fran\u00e7ois de (1630-1689)\">Gottignies</span> sibj transmittj exemplar Systematis Saturnij; cogor ad te recurrere, vt saltem quo loco venalis sit, jnquiram: alioquin, donum quod a te recepj mittendum jlli foret, quo plane jnuitus carerem; cum tuj apud me affectus memoriam amplector obuiam, quoties seriem librorum Mathematicorum peruoluendj sese offert occasio. Vt autem finem jmponam felix annj jneuntis auspicium adprecor</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.299\">Tuus quem nostj <span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorius a S<span class=\"sup\">to</span>. Vincentio</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Gandauij 26 Decembris 1664.</p>\n</div>\n</div>\n"
+}

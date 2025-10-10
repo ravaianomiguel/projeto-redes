@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-08-02 (Triest, Antoon - Huygens, Constantijn)",
+                "id": "huyg001/4420"
+            },
+            {
+                "score": "64%",
+                "title": "1637-04-14 (Slavata, G.J. van - Huygens, Constantijn)",
+                "id": "huyg001/1543"
+            },
+            {
+                "score": "63%",
+                "title": "1646-04-19 (Kessel, Benedictus van - Huygens, Constantijn)",
+                "id": "huyg001/4316"
+            },
+            {
+                "score": "60%",
+                "title": "1646-07-13 (Bie, Guillaume de - Huygens, Constantijn)",
+                "id": "huyg001/4400"
+            },
+            {
+                "score": "59%",
+                "title": "1644-07-09 (Routart - Huygens, Constantijn)",
+                "id": "huyg001/3594"
+            },
+            {
+                "score": "57%",
+                "title": "1642-02-08 (Arnhem, Gerrit van - Huygens, Constantijn)",
+                "id": "huyg001/2944"
+            },
+            {
+                "score": "56%",
+                "title": "1648-09-18 (Wittgenstein, Bernard zu - Huygens, Constantijn)",
+                "id": "huyg001/4874"
+            },
+            {
+                "score": "55%",
+                "title": "1635-06-11 (Bouckaert, Joost - Huygens, Constantijn)",
+                "id": "huyg001/1142"
+            },
+            {
+                "score": "55%",
+                "title": "1635-03-16 (Stakenbroeck, Lucresse van - Huygens, Constantijn)",
+                "id": "huyg001/1090"
+            },
+            {
+                "score": "55%",
+                "title": "1638-04-03 (Maisonneuve, Pierre Perponcher de - Huygens, Constantijn)",
+                "id": "huyg001/1821"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Triest, Antoon (1576-1657)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Gent (be)",
+        "recipientLoc": "[Lokeren (be)]",
+        "pid": "huyg001/4420",
+        "extra": {},
+        "date": "1646-08-02",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4420",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.284\">De <span class=\"upername\">graaf de Noyelles</span> zou gaarne zijn paspoort verlengd zien.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Gand, 2<span class=\"sup\">e</span> Aoust 1646.</p>\n</div>\n</div>\n"
+}

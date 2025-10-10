@@ -1,0 +1,89 @@
+{
+    "keywords": {
+        "words": [
+            "hotman",
+            "rire",
+            "viole",
+            "escole",
+            "censure",
+            "oreilles",
+            "aucuns",
+            "main",
+            "donnent",
+            "auteur",
+            "pieces",
+            "envoye",
+            "copie",
+            "hollande"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-10-07 (Huygens, Constantijn - Mont, Henri du)",
+                "id": "huyg001/5658"
+            },
+            {
+                "score": "73%",
+                "title": "1665-10-08 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6466"
+            },
+            {
+                "score": "72%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "72%",
+                "title": "1644-10-08 (Huygens, Constantijn - Petersdorff, C.B. de)",
+                "id": "huyg001/3798"
+            },
+            {
+                "score": "72%",
+                "title": "1666-02-04 (Huygens, Constantijn - Habert de Montmort, Henri Louis)",
+                "id": "huyg001/6520"
+            },
+            {
+                "score": "72%",
+                "title": "1692-06-30 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2758"
+            },
+            {
+                "score": "72%",
+                "title": "1692-06-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2753"
+            },
+            {
+                "score": "72%",
+                "title": "1667-10-20 (Huygens, Constantijn - Pfalz, Luise Hollandine von der)",
+                "id": "huyg001/6625"
+            },
+            {
+                "score": "71%",
+                "title": "1636-09-09 (Huygens, Constantijn - Conrart, Valentin)",
+                "id": "huyg001/1435"
+            },
+            {
+                "score": "71%",
+                "title": "1663-04-27 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/6075"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1660-10-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "recipient": "Mont, Henri du (1610-1684)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/5658",
+        "language": "French"
+    },
+    "pid": "huyg001/5658",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.409\">Je ne s\u00e7auroy fermer la presente sans vous faire part de la copie que voyci d'une jolie lettre du Sr. <span class=\"rpername\" title=\"Hotman, Nicolas (-1663)\">Hotman</span>, accompagn\u00e9e de deux ou trois petites pieces de viande creuse qu'il m'envoye de sa fa\u00e7on, comme les maistres d'escole donnent aux petits enfans des exemplaires de leur escriture, pour commencer \u00e0 former la main. Apparemment on croid en France que la Hollande et la Moscovie sont esgalement brutales et barbares, et qu'il faut des coups de fou\u00ebt pour nous desniaiser en matiere de musique, et nomm\u00e9ment en ce qui est de la viole de gambe, que d'aucuns Hollandois entendent peut estre aussi bien que d'aucuns Fran\u00e7ois, apres la conversation qu'ils ont tant eu\u00eb avec des <span class=\"upername\">Walter Roes</span> et des <span class=\"rpername\" title=\"Stoeffken, Ditrich (fl. 1647-1662)\">Stefkins</span>, qui osoyent bien dire,\nqu'il n'y avoit point de <span class=\"rpername\" title=\"Hotman, Nicolas (-1663)\">Hotman</span> qui entreprist de mettre la main sur la viole en leur presence; et l'auteur de ces galimatias est bien satisfaict de ce que ces illustres ont faict grand cas de ses compositions, et les ont voulu executer de leurs precieuses mains.\nBref je ne vous envoye pas ceste copie par indignation, mais pour vous en faire rire, comme font icy les plus s\u00e7avans; et croyez moy qu'on a icy des oreilles, aussi bien qu'en France, et que l'arbitrage de ces oreilles ne tend point au prejudice du galimatiasseur, qui n'estant pas violon, ne se met guere en peine d'une ou d'autre censure, croyant pouvoir rendre compte de chasque passage et note de ses productions, s'il en valoit la peine, comme peut estre ne feroit pas son maistre d'escole.\nJe veux qu'il ayt la main mignarde; les Anglois ont la mesme perfection des leur naissance. Mais je demande le beau et le bon, le doux et le s\u00e7avant.\nSi vous autres Messieurs trouvez cela au Sr. <span class=\"rpername\" title=\"Hotman, Nicolas (-1663)\">Hotman</span>, il a beaucoup d'obligation \u00e0 vos bontez; et bon prou vous fasse.\nNe laissez pourtant pas de rire de la lettre; on en faict autant icy de quelques pieces que le mesme auteur m'a autrefois envoy\u00e9es pour le theorbe, pitoyables en effect, et qui ne debvoyent pas porter son nom.\nS'il touche l'instrument \u00e0 l'advenant, je vous prie de nous venir entendre en Hollande. C'est o\u00f9 vous me trouverez tant que je vivray .....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">7<span class=\"sup\">e</span> Octob. 1660.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.311\">Ne souffrez pas que le Sr. <span class=\"rpername\" title=\"Hotman, Nicolas (-1663)\">Hotman</span> me croye en colere de sa censure; je ne me fasche jamais contre ceux qui me donnent \u00e0 rire.</p>\n</div>\n"
+}

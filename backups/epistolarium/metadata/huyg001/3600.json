@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-07-12 (Goethem, J.C.K. van - Huygens, Constantijn)",
+                "id": "huyg001/3600"
+            },
+            {
+                "score": "45%",
+                "title": "1644-01-25 (Bielke, Hinric - Huygens, Constantijn)",
+                "id": "huyg001/3452"
+            },
+            {
+                "score": "43%",
+                "title": "1646-08-02 (Triest, Antoon - Huygens, Constantijn)",
+                "id": "huyg001/4420"
+            },
+            {
+                "score": "41%",
+                "title": "1633-03-08 (Merode, Florent Charles de - Huygens, Constantijn)",
+                "id": "huyg001/0766"
+            },
+            {
+                "score": "40%",
+                "title": "1644-08-28 (Prada y Muxica, Andres de - Huygens, Constantijn)",
+                "id": "huyg001/3717"
+            },
+            {
+                "score": "40%",
+                "title": "1644-10-04 (Bie, Guillaume de - Huygens, Constantijn)",
+                "id": "huyg001/3790"
+            },
+            {
+                "score": "40%",
+                "title": "1644-07-16 (Burgh, Jacob van der - Huygens, Constantijn)",
+                "id": "huyg001/3618"
+            },
+            {
+                "score": "39%",
+                "title": "1648 (Tegneius, Tobias - Huygens, Constantijn)",
+                "id": "huyg001/4801"
+            },
+            {
+                "score": "39%",
+                "title": "1647-08-29 (Portugal, Eleonore Maurice van - Huygens, Constantijn)",
+                "id": "huyg001/4653"
+            },
+            {
+                "score": "38%",
+                "title": "1620-04-13 (Huygens, Constantijn - Heinsius, Dani\u00ebl)",
+                "id": "huyg001/0076"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Goethem, J.C.K. van (fl. 1644)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Brugge (be)",
+        "recipientLoc": "[Maldegem (be)]",
+        "pid": "huyg001/3600",
+        "extra": {},
+        "date": "1644-07-12",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3600",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.226\">Wilt gij aan brenger dezes het paspoort meegeven?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Bruges, le 12 de Jullet 1644.</p>\n</div>\n</div>\n"
+}

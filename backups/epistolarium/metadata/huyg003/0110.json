@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1652-01-02 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0110"
+            },
+            {
+                "score": "85%",
+                "title": "1622-02-25 (Groot, Hugo de - Hemelarius, Joannes)",
+                "id": "groo001/0724A"
+            },
+            {
+                "score": "85%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "85%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "85%",
+                "title": "1698-08-14 (Leeuwenhoek, Antoni van - Magliabechi, Antonio)",
+                "id": "leeu027/0194"
+            },
+            {
+                "score": "84%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "84%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "84%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "84%",
+                "title": "1631-03-01 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/1597"
+            },
+            {
+                "score": "84%",
+                "title": "1631-05-10 (Groot, Hugo de - Crell, Johann)",
+                "id": "groo001/1633"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "qu\u00e0m"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Schooten, Frans van (1615-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0110",
+        "extra": {},
+        "date": "1652-01-02",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0110",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.305\">Clarissimo Viro D. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio</span> <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Fr. \u00e0 Schooten</span> S.D.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.196\">Gratijs qu\u00e0m plurimis de tuo libro aureo redditis, quid aliud Tibi magnificentius desiderare possum, qu\u00e0m ut laboribus tuis nobilissimis nos beare pergas. Accurationem enim tuam quod attinet cert\u00e8 tum vel ipsae figurae, tum typus indicant; quiquevel ipsum librum non nisi leviter perlegerit, perpenderitque quo <span class=\"corr\">pacto tam</span> paucis pagellis ea contineantur, quae in difficili ade\u00f2 materi\u00e2, tum doctissimos quosque hactenus latuere, vel si id invenire aggressi sint, conatus tamen eorum \u00e0 Te eludantur, judicare utique debet \u00e0 te non nisi magna quaeque esse exspectanda. Ad quae igitur speranda Deum ex animo praecor ut vitam Tibi longaevam ac incolumem elargiatur, inventisque faveat, qu\u00f2 et in boni publici usum atque commodum evulgare possis. Quare concludam cum adprecatione me\u00e0 felicis Tibi Tuisque ineuntis anni auspicij agoque simul gratias pro dono, quod mihi sicut et reliqua jndustriae tuae monumenta in delicijs erit. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Leydae 2 Januarij 1652.</p>\n</div>\n<p lang=\"?\" n=\"p4\" r=\"1.014\">Dominus <span class=\"rpername\" title=\"Gutschoven, Gerard van (1615-1668)\">Gutschovius</span> habitat Lovanij, ubi est Matheseos professor, ac Medicinae Doctor.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p5\" r=\"1.184\">Aen Monsieur Monsieur, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Huijgens</span>, ten huijse van Myn Heer <span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">van Zuijlichem</span>\n<br/>in S'gravenhage op t' plein.\n<br/>Cito\n<br/>port.</p>\n</div>\n"
+}

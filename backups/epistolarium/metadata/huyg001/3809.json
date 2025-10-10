@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644 (Westerbaen, Jacob - Huygens, Constantijn)",
+                "id": "huyg001/3809"
+            },
+            {
+                "score": "63%",
+                "title": "1636-03-07 (Barlaeus, Caspar - Cunaeus, Petrus)",
+                "id": "barl001/0317"
+            },
+            {
+                "score": "62%",
+                "title": "1620-10-29 (Heinsius, Dani\u00ebl - Huygens, Constantijn)",
+                "id": "huyg001/0095"
+            },
+            {
+                "score": "62%",
+                "title": "1638-02 (Gronovius, Johannes Fredericus - Groot, Hugo de)",
+                "id": "groo001/3442A"
+            },
+            {
+                "score": "62%",
+                "title": "1647? (Huygens, Constantijn - Schurman, Anna Maria van)",
+                "id": "huyg001/4715"
+            },
+            {
+                "score": "62%",
+                "title": "1639-05-07 (Groot, Hugo de - Gronovius, Johannes Fredericus)",
+                "id": "groo001/4096"
+            },
+            {
+                "score": "62%",
+                "title": "1643-04-13 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6171"
+            },
+            {
+                "score": "61%",
+                "title": "1628-08-27 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/1305"
+            },
+            {
+                "score": "61%",
+                "title": "1607-07-23 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0105"
+            },
+            {
+                "score": "61%",
+                "title": "1627-02-21 (Barlaeus, Caspar - Amama, Sixtinus)",
+                "id": "barl001/0055"
+            },
+            {
+                "score": "61%",
+                "title": "1644-09-05 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/7036"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "illos",
+            "aliquando"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Westerbaen, Jacob (1599-1670)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "?",
+        "pid": "huyg001/3809",
+        "extra": {},
+        "date": "1644",
+        "language": "Latin"
+    },
+    "pid": "huyg001/3809",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.338\">..... Hinc interdum aliquid conatuum nostrorum in publicum prorepit. Quod si horum nonnihil aliquando folijs mandatur, veniam fortasse promerebitur apud illos, qui sciunt, praeterquam quod thuri piperique sui debentur cnculli, petisugas quoque hoc genus chartae amare,</p>\n<div class=\"poem\" lang=\"?\">\n<span class=\"i\">Ne quando ellychnia desint</span><br/>\n<span class=\"i\">Queis tereti fragrans ardeat herba tubo</span>.<br/>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.239\">Quid quod videmus illos, qui ad caponum aut perdicum nomina nauseant, aliquando pane atro refici et in vili pisciculo cupedias et gulae irritamenta invenire?</p>\n<div class=\"poem\" lang=\"?\">\n<span class=\"i\">Post nimias distenta dapes cum viscera languent</span>, caet.<br/>\n</div>\n</div>\n"
+}

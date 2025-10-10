@@ -1,0 +1,103 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-03 (Plempius, Vopiscus Fortunatus - Descartes, Ren\u00e9)",
+                "id": "desc004/2148"
+            },
+            {
+                "score": "90%",
+                "title": "1638-02-15 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2139"
+            },
+            {
+                "score": "87%",
+                "title": "1638-03-23 (Descartes, Ren\u00e9 - Plempius, Vopiscus Fortunatus)",
+                "id": "desc004/2150"
+            },
+            {
+                "score": "83%",
+                "title": "1641-11 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/5313"
+            },
+            {
+                "score": "83%",
+                "title": "1638-01 (Plempius, Vopiscus Fortunatus - Descartes, Ren\u00e9)",
+                "id": "desc004/2132"
+            },
+            {
+                "score": "82%",
+                "title": "1643-07-05 (Descartes, Ren\u00e9 - Beverwijck, Johan van)",
+                "id": "desc004/6389"
+            },
+            {
+                "score": "79%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f5"
+            },
+            {
+                "score": "79%",
+                "title": "1643-06-19 (Descartes, Ren\u00e9 - Vorstius, Adolphus)",
+                "id": "desc004/5384"
+            },
+            {
+                "score": "79%",
+                "title": "1640-05-24 (Descartes, Ren\u00e9 - Regius, Henricus)",
+                "id": "desc004/4243"
+            },
+            {
+                "score": "76%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f8"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sanguinem",
+            "arteriae",
+            "cordibus",
+            "piscium",
+            "rarefaciet",
+            "vulnus",
+            "fermentum",
+            "impacta",
+            "delabi",
+            "animae",
+            "arteria",
+            "pulsare",
+            "arteriam",
+            "inest",
+            "vulgarem",
+            "celeriter",
+            "motum",
+            "calor",
+            "perinde",
+            "intus"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Plempius, Vopiscus Fortunatus (1601-1671)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "[Leuven (be)]",
+        "recipientLoc": "[Alkmaar (nl)]",
+        "pid": "desc004/2148",
+        "extra": {
+            "alt_id": [
+                "AM2-172-148",
+                "AT115",
+                "EJB156"
+            ]
+        },
+        "date": "1638-03",
+        "language": "Latin"
+    },
+    "pid": "desc004/2148",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.135\">Quod ad responsiones tuas ad mea objecta attinet,\npetis tibi significari quo pacto eae mihi satisfecerint; libere\ndicam me iis ita non posse acquiescere, quin restent quaedam\nquae adhuc enucleatius a te dici postulem.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.266\">Ad primum ais in cordibus exemptis nonnullas sanguinis\nreliquias in partem in qua pulsatio fit ex aliis superioribus\ndelabi: sed observo etiam illas partes superiores, in quas\nex aliis nihil delabi potest, pulsare.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.242\">Subjungis hanc <span class=\"i\">eandem objectionem multo plus viriun\nhabere in vulgarem aliorum opinionem, existimantium\nmotum cordis ab aliqua animae facultate procedere,</span> quam in\ntuam. Sed hoc te non excusat; quia fortassis neque haec,\nneque illa tua vera est motus illius causa. Nihilominus\n<span class=\"pageBreak\"/>\nego vulgarem opinionem salvam facere mihi posse videor;\nnam etsi in corde humano exempto anima non sit, nec\nconsequenter etiam facultas, instrumentum tamen animae\nilli aliquantisper inest, spiritus scilicet in virtute animae\nagens. Sic existimo in cadavere hominis subito decollati\nfieri attractiones et coctiones et assimilationes alimenti\nperinde uti in vivente, quandiu calor et spiritus vivificus\ncadaveri inest.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.258\">Ad secundum dicis, <span class=\"i\">motum arteriarum fieri ex eo, quod\npartem arteriae magnae cordi proximam sanguis occupans,\ntotum alium sanguinem impellat, etc.</span> Non ita fieri\ndocent casus chirurgici. Nam, vulnerata arteria, maximum opus et labor chirurgis est, ut sanguinem sistant:\nintrudunt pulveres astringentes et lintea et nescio quae\nin ipsum vulnus arteriae, adeo ut per ista aliena corpora\narteriae impacta discontinuent sanguinem, qui est in arteria\ninfra vulnus, ab eo qui est supra. Attamen motus arteriae\n<span class=\"pageBreak\"/>\ninfra vulnus non sistitur, neque illa corpora libere fluitant\ncum sanguine in arteriis, sed fixa et impacta sunt: alioquin\nenim non sisteretur sanguis.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.248\">Postea addis: <span class=\"i\">si in arteriam intrudatur calamus tam\ncrassus ut totam capacitatem ejus repleat,</span> intus autem\n<span class=\"i\">cavitatem habeat angustam, ita ut non praebeat liberum transitum sanguini, eo casu non ligatus etiam motum sistet,</span>\natque ideo putas venas non pulsare, etc. Sive intus \u00e0 tubulo\nliber sanguinis transitus impediatur, sive foris a circumjecto\naliquo corpore arteriam comprehendente id ipsum fiat,\nperinde est, uti puto. Atqui quantumcumque \u00e0 corpore\nextrinseco angustentur arteriae et comprimantur, modo\nnon penitus collidantur et constringantur tunicae, motus\nnon aufertur. Est hoc certissimum, ergo, etc. Quae de viva\ncuniculi sectione affers vera sunt, et <span class=\"rpername\" title=\"Galenus, Claudius (129-195)\">Gal(enus)</span> quoque\nin lib. <span class=\"i\">de administ(rationibus) anat(omicis)</span> idem prodidit,\nadmirans quomodo basis cordis ultimo pulset.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.356\">Ad tertium inquis: <span class=\"i\">etsi in cordibus picium non magnus\ncalor sentiatur, est tamen illic major quam in aliis eorum</span>\n<span class=\"pageBreak\"/>\n<span class=\"i\">membris.</span> Sic ita: non tamen est tantus, ut possit sanguinem\npiscium rarefacere, et quidem tam celeriter. Manus nostrae\nmulto sunt cordibus piscium calidiores, at hae sanguinem\npiscium continentes id non faciunt.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.194\">Confugis deinde ad <span class=\"i\">fermentum cordiale,</span> quod rarefaciet\nsanguinem, quod fermentum vereor ne <span class=\"i\">figmentum</span> sit. Et\nut non sit, quomodo, inquam, tam celeriter rarefaciet? hoc\nenimvero contra naturam geniumque fermenti est.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.041\">Haec igitur explicari adhuc desidero, si lubet. Si operae\npretium non videatur, et satis explicata putes, supersede,\net conabor per me tua concoquere. Caetera quae dicis pro\ncirculatione sanguinis, satis bene habent, neque ea sententia\nvalde displicet.</p>\n</div>\n"
+}

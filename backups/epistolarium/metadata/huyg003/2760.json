@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "logarithmique",
+            "egale",
+            "droites",
+            "questions",
+            "trouu\u00e9",
+            "difference",
+            "droite",
+            "lettre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-07-26 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2760"
+            },
+            {
+                "score": "89%",
+                "title": "1692-09-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2765"
+            },
+            {
+                "score": "87%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            },
+            {
+                "score": "87%",
+                "title": "1692-11-23 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2775"
+            },
+            {
+                "score": "85%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "85%",
+                "title": "1692-10-22 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2768"
+            },
+            {
+                "score": "85%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "83%",
+                "title": "1692-08-27 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2762"
+            },
+            {
+                "score": "83%",
+                "title": "1693-02 (Huygens, Christiaan - Basnage de Beauval, Henri)",
+                "id": "huyg003/2793"
+            },
+            {
+                "score": "83%",
+                "title": "1694-01-18 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2843"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-07-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "pid": "huyg003/2760",
+        "language": "French"
+    },
+    "pid": "huyg003/2760",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.585\">J'espere Monsieur que vous voudrez bien que je me serue de l'occasion du depart de Mr. <span class=\"rpername\" title=\"Hartsoeker, Nicolaas (1656-1725)\">Hartsoeker</span> pour vous remercier de la maniere obligeante dont vous parlez de moy dans les remarques que vous avez mis dans les journaux de Hollande, apres la lettre des centres d'oscillation. J'ay l\u00fc auec plaisir dans les\nactes de Leipzig la solution que vous auez trouu\u00e9 du probleme de la courbure que fait vne chaisne pendante, et cela m'a beaucoup serui \u00e0 faire quelque progr\u00e8s dans ces sortes de problemes. J'ay v\u00fc jcy entre les mains d'vn de mes amis vne lettre de Mr. <span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">de leibnitz</span> dans laquelle apres auoir dit beaucoup de merueilles de sa nouuelle analyse des infinis, jl assure que uous luy auez propos\u00e9 plusieurs questions en ce genre, auxquelles jl a satisfait au del\u00e0 mesme de vos esperances. Je vous serois fort oblig\u00e9, si vous me vouliez faire part de quelques vnes de ces questions ou d'autres semblables, asin que je puisse m'exercer et voir si j'en viendrois about. J'ay trouu\u00e9 dans vostre traitt\u00e9 de la lumiere plusieurs propriet\u00e9s de la ligne logarithmique ou logistique. En voicy vne que je croy nouvelle et dont je vous prie de me mander vostre pens\u00e9e.</p>\n<p n=\"p2\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill67.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill67.gif\"/></div></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.293\">Soit la logarithmique jndefinie ABCD, qui a pour asymptote la droite EI, et dont la soustangente qui est partout egale et que l'on suppose connue est FG. Jl faut trouuer geometriquement vne droite egale \u00e0 vne portion quelconque AB de cette courbe.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.341\">Soient men\u00e9es les perpendiculaires AE, BG, la touchante BF et la parallele AM. Soient prise sur EA prolong\u00e9e les parties EK \u221e<span class=\"i\">aa</span>\u221a2+<span class=\"i\">a</span>\u221a2<span class=\"i\">aa</span>+2<span class=\"i\">cc</span>/2<span class=\"i\">c</span> EL \u221e<span class=\"i\">aa</span>\u221a2+\u221a2<span class=\"i\">aa</span>+2<span class=\"i\">bb</span>/2<span class=\"i\">b</span> (FG \u221e <span class=\"i\">a</span>, AE \u221e <span class=\"i\">b</span>, BG \u221e <span class=\"i\">c</span>), d'ou partent les paralleles KC, LD, rencontrant la logarithmique aux points C, D, je dis maintenant que BN, difference des droites BF, FM, plus HI, difference des droites LD, KC, sera egale \u00e0 l'arc cherch\u00e9 AB.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.453\">Je suis auec vne estime tres particuliere Monsieur.</p>\n\n<p lang=\"fr\" n=\"p6\" r=\"1.405\">Vostre treshumble et tresobeissant serviteur</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de lHospital</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.540\">Si vous voulez me faire reponce vous addresserez s'il vous plaist, vostre lettre chez Mr. le <span class=\"upername\">Comte de Ste. Mesme</span> r\u00fce du petit musque proche l'arsenal \u00e0 paris.</p>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p9\" r=\"1.000\">a paris ce 26 juillet 1692.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p10\" r=\"1.370\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Hugens de Zulichem</span>\n<br/>a la Haye.</p>\n</div>\n"
+}

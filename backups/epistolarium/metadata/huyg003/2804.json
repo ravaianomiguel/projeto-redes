@@ -1,0 +1,82 @@
+{
+    "keywords": {
+        "words": [
+            "curvam",
+            "curvae"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-04 (Steigerthal, Johannes Georg - Huygens, Christiaan)",
+                "id": "huyg003/2804"
+            },
+            {
+                "score": "70%",
+                "title": "1692-02~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2737"
+            },
+            {
+                "score": "65%",
+                "title": "1690-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2624"
+            },
+            {
+                "score": "64%",
+                "title": "1692-02-12 (Huygens, Christiaan - Huygens, Hubertus)",
+                "id": "huyg003/2735"
+            },
+            {
+                "score": "64%",
+                "title": "1692-02~ (Huygens, Christiaan - ?)",
+                "id": "huyg003/2736"
+            },
+            {
+                "score": "63%",
+                "title": "1690-12 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2644"
+            },
+            {
+                "score": "62%",
+                "title": "1690 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2612"
+            },
+            {
+                "score": "60%",
+                "title": "1657-10-29 (Schooten, Frans van - Huygens, Christiaan)",
+                "id": "huyg003/0419"
+            },
+            {
+                "score": "59%",
+                "title": "1657-11-23 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0431"
+            },
+            {
+                "score": "59%",
+                "title": "1660~ (Fermat, Pierre de - Carcavy, Pierre de)",
+                "id": "huyg003/0755"
+            },
+            {
+                "score": "59%",
+                "title": "1692-10-29 (Huygens, Christiaan - ?)",
+                "id": "huyg003/2794"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-04",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Steigerthal, Johannes Georg (1666-1740)",
+        "pid": "huyg003/2804",
+        "language": "Latin"
+    },
+    "pid": "huyg003/2804",
+    "text": "\n<div class=\"letter\">\n<p n=\"p1\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill128.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill128.gif\"/></div></p>\n<p lang=\"?\" n=\"p2\" r=\"1.009\"> p. 6 sit <span class=\"i\">a \u03c8</span> \u221e <span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">y</span>/<span class=\"i\">bb</span>+<span class=\"i\">by</span> area trilinei OBC, BO supposito \u221e <span class=\"i\">y</span> AO \u221e \u03b6 OC \u221e OD \u221e <span class=\"i\">x</span>.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.083\">Per Theor. Barov. AO \u25a1 \u221e duplo area BOC <span class=\"i\">\u03b6\u03b6</span> \u221e 2<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">y</span>/<span class=\"i\">bb</span>+<span class=\"i\">by</span> quae aequatio curvam exprimit BA, cum BO communis intercepta tam curvae BC quam curvae AB. AO autem supposita applicata \u221e <span class=\"i\">\u03b6</span>.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.340\">Quapropter facile per methodum <span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusii</span> tangens et subnormalis OD inquiritur, quae cum aequalis sit OC, expuncto <span class=\"i\">\u03b6\u03b6</span> aequationem subministrat ad curvam BC velut requirebatur.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.003\">Subnormalis \u221e <span class=\"i\">a</span><span class=\"sup\">3</span>-\u00bd<span class=\"i\">b\u03b6\u03b6</span>/<span class=\"i\">bb</span>+<span class=\"i\">by</span> \u221e <span class=\"i\">x</span> unde <span class=\"i\">a</span><span class=\"sup\">3</span>-\u00bd<span class=\"i\">b\u03b6\u03b6</span> \u221e <span class=\"i\">bbx</span>+<span class=\"i\">byx</span> vel quia <span class=\"i\">\u03b6\u03b6</span> \u221e 2<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">y</span>/<span class=\"i\">bb</span>+<span class=\"i\">by</span>:<span class=\"i\">a</span><span class=\"sup\">3</span>-<span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">by</span>/<span class=\"i\">bb</span>+<span class=\"i\">by</span> \u221e <span class=\"i\">bbx</span>+<span class=\"i\">byx</span>, factaq. reductione, omnibusque divisis per <span class=\"i\">bb</span>:<span class=\"i\">a</span><span class=\"sup\">3</span> \u221e <span class=\"i\">bbx</span>+2<span class=\"i\">byx</span>+<span class=\"i\">yyx</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.012\">Ita m.p.9. loco <span class=\"i\">y</span><span class=\"sup\">3</span>+<span class=\"i\">ay\u03c8</span> etc. scribo <span class=\"i\">a\u03c8</span> \u221e <span class=\"i\">ay</span><span class=\"sup\">3</span>/-<span class=\"i\">ay</span>+<span class=\"i\">b\u03c8</span>-<span class=\"i\">\u03c8</span><span class=\"sup\">2</span> \u221e <span class=\"i\">\u03b6\u03b6</span>/2 unde 2<span class=\"i\">ay</span><span class=\"sup\">3</span>\u221e-<span class=\"i\">ay\u03b6\u03b6</span>+<span class=\"i\">b\u03c8\u03b6\u03b6</span>-<span class=\"i\">\u03c8</span><span class=\"sup\">2</span><span class=\"i\">\u03b6\u03b6</span> et ad tangentem inquirendam 6<span class=\"i\">ay</span><span class=\"sup\">2</span><span class=\"i\">t</span>+<span class=\"i\">at\u03b6\u03b6</span>\u221e \u221e 2<span class=\"i\">b\u03c8\u03b6\u03b6</span>-2<span class=\"i\">ay\u03b6\u03b6</span>-2<span class=\"i\">\u03c8</span><span class=\"sup\">2</span><span class=\"i\">\u03b6\u03b6</span>; <span class=\"i\">t</span> \u221e subtangenti posito subnormalis itaq. OD erit 6<span class=\"i\">ay</span><span class=\"sup\">2</span>+<span class=\"i\">a\u03b6\u03b6</span>/2<span class=\"i\">b\u03c8</span>-2<span class=\"i\">ay</span>-2<span class=\"i\">\u03c8</span><span class=\"sup\">2</span> vel quia <span class=\"i\">\u03b6\u03b6</span> \u221e 2<span class=\"i\">a\u03c8</span>. 3<span class=\"i\">ay</span><span class=\"sup\">2</span>+<span class=\"i\">aa\u03c8</span> \u221e <span class=\"i\">b\u03c8x</span>-<span class=\"i\">ayx</span>-<span class=\"i\">\u03c8</span><span class=\"sup\">2</span><span class=\"i\">x</span>.</p>\n</div>\n"
+}

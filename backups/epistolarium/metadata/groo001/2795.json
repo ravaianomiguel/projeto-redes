@@ -1,0 +1,79 @@
+{
+    "meta": {
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Reigersberch, Pieter van (1612-)",
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "pid": "groo001/2795",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Lyon (fr)]",
+        "extra": {},
+        "date": "1636-10-14",
+        "language": "French"
+    },
+    "pid": "groo001/2795",
+    "keywords": {
+        "words": [
+            "degevelt",
+            "nouvelles",
+            "bonne",
+            "lettres"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "title": "1636-10-14 (Groot, Hugo de - Reigersberch, Pieter van)",
+                "score": "100%",
+                "id": "groo001/2795"
+            },
+            {
+                "title": "1636-10-10 (Groot, Hugo de - Otto)",
+                "score": "84%",
+                "id": "groo001/2788"
+            },
+            {
+                "title": "1643-11-27 (Groot, Cornelius de - Groot, Hugo de)",
+                "score": "80%",
+                "id": "groo001/6557"
+            },
+            {
+                "title": "1666-02-25 (Huygens, Christiaan - Carcavy, Pierre de)",
+                "score": "79%",
+                "id": "huyg003/1522"
+            },
+            {
+                "title": "1644-10-18 (Marin, Charles - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/7101"
+            },
+            {
+                "title": "1643-12-10 (Marin, Charles - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/6585"
+            },
+            {
+                "title": "1637-07-23 (Marin, Charles - Groot, Hugo de)",
+                "score": "79%",
+                "id": "groo001/3175"
+            },
+            {
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "score": "78%",
+                "id": "huyg003/1530"
+            },
+            {
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "score": "78%",
+                "id": "desc004/8635"
+            },
+            {
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "score": "78%",
+                "id": "huyg001/6448"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.399\">Il nous a est\u00e9 un grand contentement de veoir par voz lettres du 24 de sept. que vous estes arriv\u00e9 \u00e0 Lion en bonne disposition et avez pris la r\u00e9solution de poursuivre vostre voyage par le Piedmont.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.736\">Nous sui[v\u00ee]mes (?) vostre ordre pour l'addresse des lettres et si en quelque chose nous vous pouvons estre utiles, vous n'aurez qu'\u00e0 le nous faire s\u00e7avoir. Ce que nous avons peu faire pour vous, tandis que vous avez est\u00e9 avecq nous a est\u00e9 fort peu et vous remercions de vostre bonne compagnie, et serons bien aises de recevoir souventefois de voz nouvelles.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.450\">Le vent depuis un mois nous empesche les nouvelles par mer. C'est pourquoy ie ne vous puis dire aultre chose que seulement que le dessein de faire entrer M.<span class=\"sup\">r</span> le comte dans les Pays-Bas a est\u00e9 rompu par manquement de vivres et par la peste qui fera aussy le roy bientost revenir icy. Cependant le quartier du <span class=\"rpername\" title=\"Degenfeld, Christoph Martin von (1593-1653)\">baron Degevelt</span> pr\u00e8s de Dorlans a est\u00e9 enlev\u00e9 par le[s] gens de <span class=\"rpername\" title=\"Werth, Johann von (1591-1652)\">Jean de Waert</span> et le jeune prince de Wirtemberg avecq ledict Degevelt \u00e0 peine eschappez.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.660\">Dieu vous conserve.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.575\">Le tout vostre pour vous servir.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">A Paris, le 14<span class=\"sup\">ne</span> d'octobre n. st. MDCXXXVI.</p>\n</div>\n</div>\n"
+}

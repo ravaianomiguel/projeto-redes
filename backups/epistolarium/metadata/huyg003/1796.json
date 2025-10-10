@@ -1,0 +1,79 @@
+{
+    "keywords": {
+        "words": [
+            "daller",
+            "paris",
+            "voir",
+            "roy"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1670-03-17 (Vallot, Antoine - Huygens, Christiaan)",
+                "id": "huyg003/1796"
+            },
+            {
+                "score": "72%",
+                "title": "1666-01-18 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1518"
+            },
+            {
+                "score": "70%",
+                "title": "1664 (Auzout, Adrien - Huygens, Constantijn)",
+                "id": "huyg003/1298"
+            },
+            {
+                "score": "70%",
+                "title": "1669-09-20 (Nonancourt, Franciscus de - Huygens, Christiaan)",
+                "id": "huyg003/1762"
+            },
+            {
+                "score": "70%",
+                "title": "1666-07-30 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1554"
+            },
+            {
+                "score": "70%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "70%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "70%",
+                "title": "1664-07-04 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1239"
+            },
+            {
+                "score": "70%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "70%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1670-03-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Vallot, Antoine (1594-1671)",
+        "pid": "huyg003/1796",
+        "language": "French"
+    },
+    "pid": "huyg003/1796",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Ce 17 Mars 1670.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.546\">Si jauois receu le memoire a paris que ie viens de recepuoir ie naurois pas manque daller voir Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Huguens</span> de la part de Roy et parler par Monsieur <span class=\"upername\">Hujin</span> mais nayant point este aduerti ie parleray au Roy pour auoir la permission daller a paris pour macquitter de cette commission et pour auoir lhonneur de vous voir et vous assurer que ie suis vostre</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.206\">Humble serviteur\n<br/><span class=\"rpername\" title=\"Vallot, Antoine (1594-1671)\">Vallot</span>.</p>\n</div>\n</div>\n"
+}

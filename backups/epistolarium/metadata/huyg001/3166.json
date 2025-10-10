@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-09-26 (Duisburg, magistraat van - Huygens, Constantijn)",
+                "id": "huyg001/3166"
+            },
+            {
+                "score": "65%",
+                "title": "1683-12-28 (Leeuwenhoek, Antoni van - Aston, Francis)",
+                "id": "leeu027/0079"
+            },
+            {
+                "score": "63%",
+                "title": "1706-04-20 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0264"
+            },
+            {
+                "score": "62%",
+                "title": "1695-05-01 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0143"
+            },
+            {
+                "score": "62%",
+                "title": "1694-03-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0134"
+            },
+            {
+                "score": "62%",
+                "title": "1705-03-03 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0254"
+            },
+            {
+                "score": "61%",
+                "title": "1702-04-20 (Leeuwenhoek, Antoni van - Hessen-Kassel, Karl von)",
+                "id": "leeu027/0236"
+            },
+            {
+                "score": "61%",
+                "title": "1686-04-02 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0090"
+            },
+            {
+                "score": "61%",
+                "title": "1692-06-24 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0121"
+            },
+            {
+                "score": "61%",
+                "title": "1691-11-27 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0116"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bezet"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Duisburg, magistraat van",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Duisburg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/3166",
+        "extra": {},
+        "date": "1642-09-26",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3166",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.194\">Het oorlogsschip, dat voor Urdingen lag, is gestrand en Dusseldorf is bezet.\nWij maken ons ongerust, als ook andere plaatsen in de buurt bezet worden.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Duijsburgh, 26 Sept. A.<span class=\"sup\">i</span> 1642.</p>\n</div>\n</div>\n"
+}

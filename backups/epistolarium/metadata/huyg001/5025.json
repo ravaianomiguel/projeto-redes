@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1650-02-04 (Huygens, Constantijn - Lampe, Johannes)",
+                "id": "huyg001/5025"
+            },
+            {
+                "score": "35%",
+                "title": "1635-02-13 (Beeckman, Isaac - Beeckman, Abraham)",
+                "id": "beec002/0028"
+            },
+            {
+                "score": "34%",
+                "title": "1634-07-23 (Junius, Odilia - Huygens, Constantijn)",
+                "id": "huyg001/0962"
+            },
+            {
+                "score": "34%",
+                "title": "1616-11-29 (Hooft, Pieter Cornelisz. - Groot, Hugo de)",
+                "id": "groo001/0487"
+            },
+            {
+                "score": "34%",
+                "title": "1677-07-13 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/7056"
+            },
+            {
+                "score": "34%",
+                "title": "1634-03-15 (Vossius, Gerardus Johannes - Huygens, Constantijn)",
+                "id": "huyg001/0885"
+            },
+            {
+                "score": "34%",
+                "title": "1636~ (Groot, Hugo de - ?)",
+                "id": "groo001/2419A"
+            },
+            {
+                "score": "33%",
+                "title": "1662-10-19 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/5937"
+            },
+            {
+                "score": "33%",
+                "title": "1641-02-09 (Renesse, Lodewijk Gerard van - Huygens, Constantijn)",
+                "id": "huyg001/2626"
+            },
+            {
+                "score": "33%",
+                "title": "1641-09-28 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/5393"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bubbenius"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Lampe, Johannes (1620-)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda, Princenhage (nl)]",
+        "pid": "huyg001/5025",
+        "extra": {},
+        "date": "1650-02-04",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5025",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.166\">Ik geloof, dat mijn zoon <span class=\"upername\">Philip</span> nu het buitenleven voor het stadsleven moet ruilen en heb over hem gesproken met <span class=\"rpername\" title=\"Bubbenius, Adrianus (fl. 1646-1651)\">Bubbenius</span>.\nBrenger dezes, de heer <span class=\"upername\">Buerstede</span>, zal u verder inlichten. Wilt gij u met <span class=\"rpername\" title=\"Bubbenius, Adrianus (fl. 1646-1651)\">Bubbenius</span> in verbinding stellen?</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae Com., prid. Non. Feb. CI\u0186I\u0186CL.</p>\n</div>\n</div>\n"
+}

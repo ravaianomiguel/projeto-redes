@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-07-18 (Groot, Hugo de - Horn, Gustav Karlsson)",
+                "id": "groo001/5792"
+            },
+            {
+                "score": "77%",
+                "title": "1622-08-04 (Nassau, Frederik Hendrik van - Groot, Hugo de)",
+                "id": "groo001/0776"
+            },
+            {
+                "score": "76%",
+                "title": "1652-02-03 (Wicquefort, Abraham de - Huygens, Constantijn)",
+                "id": "huyg001/5212"
+            },
+            {
+                "score": "75%",
+                "title": "1665-06-01 (Holles, Denzil - Huygens, Constantijn)",
+                "id": "huyg001/6448"
+            },
+            {
+                "score": "75%",
+                "title": "1664-09-15 (Huygens, Constantijn - Warwick, Philip)",
+                "id": "huyg001/6333"
+            },
+            {
+                "score": "75%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "75%",
+                "title": "1654-08-03 (Huygens, Constantijn - Solms-Braunfels, Amalia van)",
+                "id": "huyg001/5363"
+            },
+            {
+                "score": "75%",
+                "title": "1644-10-18 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/7101"
+            },
+            {
+                "score": "74%",
+                "title": "1639-12-15 (Scudamore, John - Groot, Hugo de)",
+                "id": "groo001/4429"
+            },
+            {
+                "score": "74%",
+                "title": "1663-06-22 (Solms-Braunfels, Amalia van - Huygens, Constantijn)",
+                "id": "huyg001/6114"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "excellence",
+            "rendre",
+            "reste"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Horn, Gustav Karlsson (1592-1657)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "Amsterdam (nl)",
+        "pid": "groo001/5792",
+        "extra": {},
+        "date": "1642-07-18",
+        "language": "French"
+    },
+    "pid": "groo001/5792",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.376\">Je remercie vostre Excellence de l'advis qu'elle m'a donn\u00e9 de son bon arrivement jusqu'\u00e0 Amsterdam. Dieu en soit lou\u00e9 et continue sa benediction sur le reste du voiage. Je me resjoui aussi qu'elle a veu les reines d'Angleterre et Boheme et la princesse, et de ce qu'elle a peu apprendre de monsieur <span class=\"rpername\" title=\"Wicquefort, Joachim de (1600-1670)\">Vicquefort</span> la constitution des affaires tant du Pays-Bas et de Coulogne que du reste d'Allemagne.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.352\">Ma femme et ma fille se sentent infiniment obligez \u00e0 vostre Excellence de ce qu'elle se souvient d'eux et sont marris de ne l'avoir pas peu rendre de services meilleurs. Mais puisqu'on\npeut quelquesfois rendre service mesmes aux absents, nous prions d'en pouvoir estre employez. Car je suis en verit\u00e9 et sincerit\u00e9, monsieur,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.476\">de vostre Excellence le tres humble serviteur,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. de Groot</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Le 18 de Juillet 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.606\"><span class=\"i\">Adres:</span> Au tres illustre seigneur, le seigneur <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Gustaf Horn</span>, marescal des arm\u00e9es de Suede.</p>\n<p lang=\"nl\" n=\"p7\" r=\"1.108\"><span class=\"i\">En in andere hand:</span> Monsieur l'ambassadeur <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span> de Paris, du 18 Juillet 1642.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.212\"><span class=\"i\">Bovenaan de brief in de copie te Den Haag:</span> Monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span>.</p>\n</div>\n"
+}

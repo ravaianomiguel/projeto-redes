@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-10 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0098"
+            },
+            {
+                "score": "85%",
+                "title": "1656-10-02 (Huygens, Christiaan - Aynscom, Fran\u00e7ois Xavier)",
+                "id": "huyg003/0338"
+            },
+            {
+                "score": "85%",
+                "title": "1658-03-22 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0475"
+            },
+            {
+                "score": "84%",
+                "title": "1662-08 (Huygens, Christiaan - Hobbes, Thomas)",
+                "id": "huyg003/1047"
+            },
+            {
+                "score": "84%",
+                "title": "1652-12-10 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0139"
+            },
+            {
+                "score": "83%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "83%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "83%",
+                "title": "1652-12-02 (Tacquet, Andr\u00e9 - Huygens, Christiaan)",
+                "id": "huyg003/0137"
+            },
+            {
+                "score": "83%",
+                "title": "1654-03-23 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0184"
+            },
+            {
+                "score": "83%",
+                "title": "1653-08-09 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0161"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "notam",
+            "plani",
+            "demonstratum",
+            "ductu",
+            "rationem",
+            "proportionem",
+            "propositione",
+            "planum",
+            "circuli",
+            "corpus",
+            "ait"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0097",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "recipient": "Schooten, Frans van (1615-1660)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Leiden (nl)]",
+        "pid": "huyg003/0098",
+        "extra": {},
+        "date": "1651-10",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0098",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">Schotenio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.068\"><span class=\"rpername\" title=\"Sancto Vincentio, Gregorius a (1584-1667)\">Gregorius de So. Vincentio</span>, hanc rationem quadrandi circuli tradit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.289\">Propositio ultima, quae est 53 Quadraturae circuli, nihil habet quod in dubium vocari possit, praeter unum, quod ait, <span class=\"i\">notam esse proportionem segmenti <span class=\"math\">LMNK</span> ad segmentum <span class=\"math\">EGHF</span></span>. Hanc ipsum docuisse nego, eamve ex ijs quae praemisit cognosci posse, adeoque omnem boni viri conatum irritum esse atque inanem.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.374\">Notam autem esse istam segmentorum proportionem in propositione 52 probare conatur, in qu\u00e2 illud tantum examinandum est, quod dicat <span class=\"i\"><span class=\"corr\">demonstratum</span> esse corpora quae istis cylindricis partibus aequantur, inter se notam habere rationem</span>. id est notam habere rationem corpus ex ductu plani <span class=\"math\">EHIM</span>, in planum <span class=\"math\">HPFI</span> ad corpus ex ductu plani <span class=\"math\">NKLO</span> in planum <span class=\"math\">KQRL</span>. Istud ver\u00f2 demonstratum existimat propositione 44 eod. in qua hoc falsum est quod ait.</p>\n</div>\n"
+}

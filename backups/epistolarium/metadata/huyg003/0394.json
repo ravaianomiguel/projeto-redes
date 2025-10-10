@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1657-07-11? (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0394"
+            },
+            {
+                "score": "89%",
+                "title": "1651-05-13 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0093"
+            },
+            {
+                "score": "88%",
+                "title": "1657-08-13 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0399"
+            },
+            {
+                "score": "85%",
+                "title": "1656-12-06 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0356"
+            },
+            {
+                "score": "85%",
+                "title": "1646 (Huygens, Christiaan - Mersenne, Marin)",
+                "id": "huyg003/0022"
+            },
+            {
+                "score": "85%",
+                "title": "1672-07-01 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1891"
+            },
+            {
+                "score": "83%",
+                "title": "1652-01-24 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0119"
+            },
+            {
+                "score": "83%",
+                "title": "1672-06-22 (Sluse, Ren\u00e9 Fran\u00e7ois de - Oldenburg, Henry)",
+                "id": "huyg003/1897"
+            },
+            {
+                "score": "83%",
+                "title": "1657-12 (Heuraet, Hendrik van - Schooten, Frans van)",
+                "id": "huyg003/0447"
+            },
+            {
+                "score": "82%",
+                "title": "1657-07-27 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0397"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "quotlibet"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0393",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Li\u00e8ge (be)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0394",
+        "extra": {},
+        "date": "1657-07-11?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0394",
+    "text": "\n<div class=\"letter\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Problema.</p>\n\n<p lang=\"la\" n=\"p2\" r=\"1.222\">Datis quotlibet punctis, in quotlibet planis, aliud reperire a quo si ad data puncta ducantur lineae rectae, illarum quadrata simul sumpta sint omnium possibilium minima.</p>\n</div>\n"
+}

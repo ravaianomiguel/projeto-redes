@@ -1,0 +1,81 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-07-08 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5781"
+            },
+            {
+                "score": "83%",
+                "title": "1642-07-12 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5787"
+            },
+            {
+                "score": "82%",
+                "title": "1642-07-19 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5797"
+            },
+            {
+                "score": "81%",
+                "title": "1642-12-02 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5982"
+            },
+            {
+                "score": "81%",
+                "title": "1642-11-04 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5942"
+            },
+            {
+                "score": "81%",
+                "title": "1642-07-15 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5790"
+            },
+            {
+                "score": "80%",
+                "title": "1642-09-09 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5877"
+            },
+            {
+                "score": "80%",
+                "title": "1642-09-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5874"
+            },
+            {
+                "score": "80%",
+                "title": "1642-10-20 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5925"
+            },
+            {
+                "score": "80%",
+                "title": "1642-08-02 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/5822"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "roy",
+            "parlement",
+            "cardinal",
+            "angleterre",
+            "comte",
+            "duc"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/5781",
+        "extra": {},
+        "date": "1642-07-08",
+        "language": "French"
+    },
+    "pid": "groo001/5781",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.262\">J'ay receu la vostre du 19 Juin. Monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">marescal Horn</span> a pass\u00e9, comme je croy, la mer pour passer en Hollande en un navire non pas du roy, mais du parlement d'Angleterre.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.459\">Le <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">comte de Guebrian</span> et le <span class=\"upername\">comte d'Eberstein</span>, \u00e0 la venue de don <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Francisco de Melos</span>, voyant les ennemis beaucoup plus forts, se sont retirez vers des lieux proches de Orsoi, o\u00f9 est l'arm\u00e9e du monsieur le <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span>. La nouvelle de la victoire de monsieur <span class=\"rpername\" title=\"Torstensson, Lennart (1603-1651)\">de Torstenson</span> continue; on y adjouste la mort du duc Fran\u00e7ois Albert.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.376\">Le roy a veu monsieur le cardinal \u00e0 Tarascone. Monsieur <span class=\"upername\">le Grand</span> est \u00e0 Mompelliers. Le <span class=\"upername\">duc de Boullion</span> et quelques-uns de ses capitaines arrestez \u00e0 Cazal, il y va de Sedan. Perpignan ne se veut pas rendre encore et il y a d'apparance d'un combat naval. Le <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">roy d'Angleterre</span> commence avoir avecq luy quelque noblesse, principalement du quartier de Jorck et Lancasse, et quelques-uns du parlement se debandent. Nous esperons avoir icy le roy en quelque peu de semaines. On a faict \u00e0 monsieur le cardinal une incision au bras, qui est bien reussie.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.686\">Je demeure, monsieur,\n<br/>le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">8 Iulii 1642.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.307\"><span class=\"i\">Bovenaan de copie staat:</span> M. <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

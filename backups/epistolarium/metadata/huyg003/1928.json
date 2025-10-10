@@ -1,0 +1,93 @@
+{
+    "keywords": {
+        "words": [
+            "thermometre",
+            "barometre",
+            "dilatation",
+            "vin",
+            "air",
+            "hubin",
+            "chaleur",
+            "monter",
+            "enferm\u00e8",
+            "esprit",
+            "differences",
+            "boete",
+            "tuyau",
+            "froid",
+            "degrez",
+            "boule",
+            "sorte",
+            "marque"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1673-03 (Huygens, Christiaan - ?)",
+                "id": "huyg003/1928"
+            },
+            {
+                "score": "82%",
+                "title": "1672-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1917"
+            },
+            {
+                "score": "76%",
+                "title": "1673-09-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1971"
+            },
+            {
+                "score": "75%",
+                "title": "1648-02-07 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/8620"
+            },
+            {
+                "score": "74%",
+                "title": "1673 (Huygens, Christiaan - Perrault, Pierre)",
+                "id": "huyg003/1944"
+            },
+            {
+                "score": "74%",
+                "title": "1662-02-03 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/0963"
+            },
+            {
+                "score": "74%",
+                "title": "1691-11-02 (Huygens, Christiaan - Papin, Denis)",
+                "id": "huyg003/2706"
+            },
+            {
+                "score": "74%",
+                "title": "1672-07 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1899"
+            },
+            {
+                "score": "74%",
+                "title": "1648-04-04 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/8628"
+            },
+            {
+                "score": "73%",
+                "title": "1662-02-15 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0977"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1673-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "recipient": "?",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1928",
+        "language": "French"
+    },
+    "pid": "huyg003/1928",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.372\">La transformation que vous me demandez de mon second Barometre en Thermometre, de la quelle s'est avis\u00e8 Monsieur <span class=\"upername\">Hubin</span>, se fait en cette sorte. Le Bout N du tuyau remontant, qui dans le barometre demeure ouvert, se ferme icy hermetiquement\n<div class=\"figure\"><img alt=\"[huyg003oeuv07ill60.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv07ill60.gif\"/></div>\nen y adjoutant une boule creuse de verre. Et l'on prolonge mesme auparavant ce tuyau si l'on veut; afin que le thermometre marque de plus grandes differences. Car elles ne sont pas limitees icy comme dans le barometre, mais peuvent estre aussi grandes que l'on desire, pourvu que la longueur du tuyau ne donne point d'incommodit\u00e8; qui pourroit encore estre reduit en moindre volume en le faisant monter en spirale. Il n'est pas necessaire que je vous dise que c'est la condensation et dilatation de l'air enferm\u00e8 dans la boule N, selon qu'elle sent le froid ou le chaud de l'air exterieur, qui fait monter ou descendre la surface de l'eau O qui marque les differences, et que le vif argent vient prendre sa place dans la boete M, ou qu'il en est rechass\u00e8 pour monter en plus grande quantit\u00e8 dans l'autre boete K dont la partie de dessus est vuide d'air. Mais ce qui merite d'estre remarqu\u00e8, ce sont les avantages que ce Thermometre a par dessus ceux dont on s'est servi jusqu'\u00e0 present, soit par la dilatation de l'air ou par le moien de celle de l'Esprit de vin. Car les premiers estant necessairement ouverts et donnant entr\u00e9e a l'air, ressentoient les differentes pressions de sa pesanteur aussi bien que les divers\ndegrez de sa chaleur, de sorte que le Thermometre y estoit confondu avec le Barometre. Ce qui n'arrive point dans ce nouveau Thermometre par ce qu'il est ferm\u00e8 de tout cost\u00e8. Et par ce mesme moyen il n'est point suject a aucune evaporation. L'autre sorte de Thermometres, qui se font avec de l'esprit de vin, parce qu'ils sont fermez de mesme, ne sont pas sujects a la verit\u00e8 a l'effect de la pression de l'air. Mais d'un autre cost\u00e9 ils sont lents a s'emouuoir par les divers degrez de chaleur et de froid, a cause que la dilatation de l'esprit de vin se fait incomparablement plus lentement que celle de l'air. Et l'on a mesme observ\u00e8 que cette qualit\u00e8 de l'Esprit de vin, quoy qu'il soit enferm\u00e8, se rallentit avec le temps: de sorte que la mesme chaleur l'estendra plus quand le thermometre est fraichement fait, qu'elle ne fera un an apres. Il paroit donc que le thermometre de Monsieur <span class=\"upername\">Hubin</span> tant pour la seuret\u00e8, que pour la sensibilit\u00e8 est encore preferable a ces derniers, et qu'ainsi il a toutes les qualitez requises.</p>\n</div>\n"
+}

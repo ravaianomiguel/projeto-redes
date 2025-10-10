@@ -1,0 +1,88 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-27 (Descartes, Ren\u00e9 - Surck, Anthonis van)",
+                "id": "desc004/6403"
+            },
+            {
+                "score": "77%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "77%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "77%",
+                "title": "1641-01-16 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/4285"
+            },
+            {
+                "score": "77%",
+                "title": "1648-06-30 (Pfalz, Elisabeth von der - Descartes, Ren\u00e9)",
+                "id": "desc004/8635"
+            },
+            {
+                "score": "77%",
+                "title": "1646-10-12 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7555"
+            },
+            {
+                "score": "77%",
+                "title": "1643-06-26 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/5386"
+            },
+            {
+                "score": "77%",
+                "title": "1635-04-16 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1068"
+            },
+            {
+                "score": "77%",
+                "title": "1650-01-15 (Descartes, Ren\u00e9 - Fl\u00e9celles, Nicolas de)",
+                "id": "desc004/8702"
+            },
+            {
+                "score": "77%",
+                "title": "1646-03-06 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/7526"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "saisir",
+            "formes",
+            "utrecht",
+            "hollande",
+            "homme"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Surck, Anthonis van (1606-1666)",
+        "senderLoc": "Leiden (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "desc004/6403",
+        "extra": {
+            "alt_id": [
+                "AM6-042-403",
+                "AT322",
+                "EJB448"
+            ]
+        },
+        "date": "1643-10-27",
+        "language": "French"
+    },
+    "pid": "desc004/6403",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.472\">Apr\u00e8s la lettre de femme que vous avez vue, j'en ai\nencore trouv\u00e9 ici une d'un homme, et d'un homme qui ne\ns'\u00e9pouvante pas ais\u00e9ment, en laquelle il r\u00e9p\u00e8te la m\u00eame\nchose, et qu'il y a un accord, entre les Provinces d'Utrecht\net de Hollande, que les sentences qui se font l\u00e0, se peuvent\nex\u00e9cuter ici. On me dit, de plus, qu'ils ont \u00e9crit pour cela\n\u00e0 la Cour de Hollande, de fa\u00e7on que, s'ils y obtiennent ce\nqu'ils d\u00e9sirent, il pourrait arriver que, sans que j'y pensasse,\non viendrait \u00e0 Hoef saisir mes papiers, qui est tout le bien\nqu'ils pourraient saisir, et br\u00fbler cette malheureuse philosophie, qui est cause de toute leur aigreur. Et il ne se faut\npas reposer sur ce que, selon les formes, on doit encore\nattendre quelques d\u00e9fauts; car ils sont r\u00e9solus de faire tout\ncontre les formes. C'est pourquoi je vous prie de voir M.<span class=\"sup\">r</span> de\n<span class=\"rpername\" title=\"Pollotti, Alfonso (1603-1668)\">Pollot</span> et lui communiquer cette lettre, pour le prier de voir\nM.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Brasset, Jean (1591-)\">Brasset</span> et faire qu'il continue le dessein qu'il avait\ndimanche, de supplier son Altesse qu'il lui plaise en faire\n\u00e9crire, de sa part, au prov\u00f4t d'Utrecht, pour faire cesser\nces proc\u00e9dures.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.213\">Je suis, etc.\n<br/><span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Descartes</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.028\">De Leyde, en passant, le mardi \u00e0 midi.</p>\n</div>\n</div>\n"
+}

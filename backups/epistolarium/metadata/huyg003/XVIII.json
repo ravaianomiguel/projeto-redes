@@ -1,0 +1,74 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-08-11 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XVIII"
+            },
+            {
+                "score": "60%",
+                "title": "1643-08-18 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg003/XVI"
+            },
+            {
+                "score": "57%",
+                "title": "1639-09-10 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4288"
+            },
+            {
+                "score": "57%",
+                "title": "1597 (Groot, Hugo de - Meursius, Johannes)",
+                "id": "groo001/0003"
+            },
+            {
+                "score": "57%",
+                "title": "1640-12-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4959"
+            },
+            {
+                "score": "56%",
+                "title": "1614-05-05 (Boreel, Johan - Groot, Hugo de)",
+                "id": "groo001/0335A"
+            },
+            {
+                "score": "56%",
+                "title": "1617-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/0552"
+            },
+            {
+                "score": "56%",
+                "title": "1643-01-24 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/6050-01"
+            },
+            {
+                "score": "56%",
+                "title": "1613-09-03 (Groot, Hugo de - Uytenbogaert, Johannes)",
+                "id": "groo001/0277"
+            },
+            {
+                "score": "56%",
+                "title": "1641-08-03 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5303"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Henrick (1617-1664)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Assenede (be)]",
+        "pid": "huyg003/XVIII",
+        "extra": {},
+        "date": "1644-08-11",
+        "language": "Latin"
+    },
+    "pid": "huyg003/XVIII",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.162\">... Cartesianam Phijsicam mitto et <span class=\"rpername\" title=\"Burgersdijk, Franck Pieterszoon (1590-1635)\">Burgersdicianam</span>. Illam <span class=\"rpername\" title=\"Wendelinus, Godfried (1580-1667)\">Wendelini</span> <span class=\"upername\">Elzevirius</span> necdum nancisci potuit. ipse eam non habeo, sed legi aliquando et probavi cum Cl. <span class=\"rpername\" title=\"Heereboort, Adrianus (1614-1661)\">Heereboordio</span>.\nVidetur satis commodus incipientibus fore <span class=\"rpername\" title=\"Burgersdijk, Franck Pieterszoon (1590-1635)\">Burgersdicius</span>. Quae de Curtio, de Novo Testamento, de <span class=\"upername\">Homero</span> praescribis, studios\u00e8 observabuntur ...</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Hagae IIV Id. Aug. MDCXLIV.</p>\n</div>\n</div>\n"
+}

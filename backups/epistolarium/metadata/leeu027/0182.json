@@ -1,0 +1,91 @@
+{
+    "keywords": {
+        "words": [
+            "gedrukt",
+            "hoog",
+            "socit",
+            "taal",
+            "laaste",
+            "gelieft",
+            "edele",
+            "rotterdam",
+            "senden",
+            "inde",
+            "selvige",
+            "blijven"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1697-02-19 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0182"
+            },
+            {
+                "score": "92%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "92%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "89%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "88%",
+                "title": "1688-09-23 (Leeuwenhoek, Antoni van - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "leeu027/0111"
+            },
+            {
+                "score": "88%",
+                "title": "1693-07-01 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0125"
+            },
+            {
+                "score": "88%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "87%",
+                "title": "1683-09-16 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0075"
+            },
+            {
+                "score": "87%",
+                "title": "1694-05-26 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0138"
+            },
+            {
+                "score": "86%",
+                "title": "1680-02-13 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0056"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "source": "12-130"
+        },
+        "date": "1697-02-19",
+        "extraFields": [
+            "source"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Delft (nl)]",
+        "recipientLoc": "[London (gb)]",
+        "recipient": "Sloane, Hans (1660-1753)",
+        "sender": "Leeuwenhoek, Antoni van (1632-1723)",
+        "pid": "leeu027/0182",
+        "language": "Dutch"
+    },
+    "pid": "leeu027/0182",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">D'Heer <span class=\"rpername\" title=\"Sloane, Hans (1660-1753)\">Hans Sloane</span>.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.379\">Wel Edele Heere.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.367\">Ik hebbe UE. Wel Ed: Heere sijn zeer beleefde ende aangename Missive vanden 8<span class=\"sup\">e</span> december laastleden, die Hare Hoog Edele Heeren die vande Co: Socit: bevoolen hadde aan mij te schrijven wel ontfangen. Ik blijve over alle de betuijginge van onverdiende beleeftheden inde selvige vervat ten hoogsten dankbaar ende verpligt.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.410\">Ik moet tot UE. Wel Ed: Heere seggen, dat ik tegenwoordig op nieuw geen stoffe hebbe omme de Hoog Ed: Heeren die vande Co: So: toe te senden, maar daar sijn elf van mijne laaste brieven in onze taal gedrukt, die nu al voor het meerendeel inde Latijnse taal zijn over geset ende gedrukt, en ten ware de tusschen komende harde koude, ze zouden al gedrukt zijn geweest.</p>\n<p lang=\"nl\" n=\"p5\" r=\"1.284\">Ik zal in geen gebreeke blijven, of zoo ras als deselvige gedrukt zijn sal ik die op Rotterdam in het buertschip op London laten bestellen, met het opschrift an Greshams College, ende te gelijk UE. Wel Ed: Heere advertentie geven, met wat schipper ik het selvige ben sendende.</p>\n<p lang=\"nl\" n=\"p6\" r=\"1.377\">Zoo UE. Wel Ed: Heere zoo veel goetheijt gelieft te hebben, omme mij de Philosopicall Transactions toe te senden, ende de laaste werken van <span class=\"rpername\" title=\"Malpighi, Marcello (1628-1694)\">Malphigius</span>, gelieft die maar te addresseren aan d'Heer <span class=\"rpername\" title=\"Leeuwen, Philips van (1667-1713)\">Philip van Leeuwen</span>, woonende op de Hoog Straat inde Mee Balen. tot Rotterdam ende sulks doende sullen mijn dan wel ter hand komen. En sal na presentatie van mijn onderdanige dienst, soo aan de Hoog Ed: Heeren vande Co: Soci<span class=\"sup\">t</span> als aan UE. Wel Edele Heere blijven</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p7\" r=\"1.270\">UE. Wel Ed: Heere sijn Ootmoedigen Dienaar.</p>\n<p n=\"p8\"><span class=\"rpername\" title=\"Leeuwenhoek, Antoni van (1632-1723)\">Antoni van Leeuwenhoek</span></p>\n</div>\n</div>\n"
+}

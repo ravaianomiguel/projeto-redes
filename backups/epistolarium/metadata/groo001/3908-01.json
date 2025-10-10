@@ -1,0 +1,77 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Groot, Cornelius de - ?)",
+                "id": "groo001/3908-01"
+            },
+            {
+                "score": "67%",
+                "title": "1639 (Fabricius, Vincentius - Groot, Hugo de)",
+                "id": "groo001/3908"
+            },
+            {
+                "score": "66%",
+                "title": "1639-06-11 (Groot, Hugo de - Graswinckel, Dirck)",
+                "id": "groo001/4156"
+            },
+            {
+                "score": "65%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "65%",
+                "title": "1639-01-20 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0376"
+            },
+            {
+                "score": "65%",
+                "title": "1631-04-29 (Episcopius, Simon - Groot, Hugo de)",
+                "id": "groo001/1628"
+            },
+            {
+                "score": "65%",
+                "title": "1642-02-23 (Bode, Gerardus - Groot, Hugo de)",
+                "id": "groo001/5617"
+            },
+            {
+                "score": "65%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            },
+            {
+                "score": "65%",
+                "title": "1633-02-09 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1814"
+            },
+            {
+                "score": "65%",
+                "title": "1639-12-05 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/4417"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "riget",
+            "petit"
+        ]
+    },
+    "meta": {
+        "appendixOf": "groo001/3908",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Cornelius de (1613-1661)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "groo001/3908-01",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "groo001/3908-01",
+    "text": "\n<div class=\"letter\">\n<div class=\"poem\" lang=\"la\">\nBruma riget gelidusque jubet torpere December,<br/>\nEt Ianus rigidas excubat ante fores,<br/>\nSaturnalitiis redeunt sua tempora festis,<br/>\nVnde sibi timeat, non habet iste dies.<br/>\nQuid facis \u00f4 Vatum non infima gloria <span class=\"upername\">Lundi</span>,<br/>\n<span class=\"rpername\" title=\"Fabricius, Vincentius (1612-1667)\">Fabricio</span> nunquam dissociate tuo;<br/>\nAut tu, Vincenti, superat quem nullus, et unum<br/>\nCui se contendat Lundius esse parem?<br/>\nFelices Phoebus quibus est, et amica Cythere<br/>\nQuosque sibi petit h\u00e6c, et petit ille sibi.<br/>\nVobis vel media sub grandine nascitur illud<br/>\nQuod placido Mus\u00e6 condere Vere solent.<br/>\nAt quibus est Paphi\u00e6 tenuis reverentia Div\u00e6,<br/>\nHis riget \u00e6terno Castalis unda gelu.<br/>\n</div>\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"upername\">Cornelius Grotius</span>.</p>\n</div>\n"
+}

@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "horologies",
+            "copia",
+            "weled",
+            "naerder"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1689-09-09 (Verenigde Oost-Indische Compagnie - Huygens, Christiaan)",
+                "id": "huyg003/2546"
+            },
+            {
+                "score": "79%",
+                "title": "1693-03-06 (Huygens, Christiaan - Verenigde Oost-Indische Compagnie)",
+                "id": "huyg003/2796"
+            },
+            {
+                "score": "79%",
+                "title": "1690-05-10 (Huygens, Christiaan - Verenigde Oost-Indische Compagnie)",
+                "id": "huyg003/2588"
+            },
+            {
+                "score": "78%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "77%",
+                "title": "1690-08-29 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2615"
+            },
+            {
+                "score": "76%",
+                "title": "1690-09-28 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2621"
+            },
+            {
+                "score": "76%",
+                "title": "1688-04-24 (Huygens, Christiaan - Hudde, Johannes)",
+                "id": "huyg003/2517"
+            },
+            {
+                "score": "76%",
+                "title": "1689-07-22 (Volder, Burchardus de - Verenigde Oost-Indische Compagnie)",
+                "id": "huyg003/2547"
+            },
+            {
+                "score": "75%",
+                "title": "1693-03-06 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2795"
+            },
+            {
+                "score": "75%",
+                "title": "1690-10-09 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2622"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1689-09-09",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2547"
+        ],
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "[Voorburg, Hofwijck (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Verenigde Oost-Indische Compagnie",
+        "pid": "huyg003/2546",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2546",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.380\">Wel Edele Heer</p>\n</div>\n<p lang=\"nl\" n=\"p2\" r=\"1.285\">Ingevolge d'affspraecke met d'Hr. <span class=\"rpername\" title=\"Blocquery, Salomon van de (1641-1701)\">van de Blocquerij</span> genomen, gaen hier inne gesloten de originele Kaerten en Copia van de schristuure bij VW. WelEd: opgestelt, raeckende 't geobserveerde met de bekende horologies, mitsgaders de Copia rescriptie en gedaghten van de Heer Proffr. <span class=\"rpername\" title=\"Volder, Burchardus de (1643-1709)\">de Volde</span>, over den inhoud van dien, en staet Vw. WelEd: dese nevens de horologies door Mons. <span class=\"rpername\" title=\"Graaf, Abraham de (1635-1717)\">de Graeff</span> overhandight te worden die wij ten dien eijnde daer toe affgesonden hebben, willende vertrouwen dat hij genoeghsaeme informatie sal konnen geven op het geene vorder vereyscht sal zijn, om nogh naerder en perfecter instructie tot d'observatie der te verbeterende horologies op te stellen, die wij te zijnder tijdt met veel verlangen te gemoet sullen zien, omme des te eerder de naerder preuve te konnen nemen, blijven onderwijlen met respect</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p3\" r=\"1.276\">Wel edele Heer\n<br/>Vw wel Ed. Ootmoedige Dienaren\n<br/>De Bewinthebberen van de Oostind. Comp<span class=\"sup\">ie</span> ter Camer Amsterdam en uyt deselve\n<br/><span class=\"upername\">Henr. Dequer</span>\n<br/><span class=\"upername\">A. Bernard</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">In Amsterdam den 9 Septb. 1689.</p>\n</div>\n</div>\n"
+}

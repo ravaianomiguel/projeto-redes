@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-06-07 (Groot, Hugo de - Groot van Kraayenburg, Dirck de)",
+                "id": "groo001/3622"
+            },
+            {
+                "score": "89%",
+                "title": "1635-12-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2381"
+            },
+            {
+                "score": "88%",
+                "title": "1642-03-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5633"
+            },
+            {
+                "score": "88%",
+                "title": "1636-04-10 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2545"
+            },
+            {
+                "score": "87%",
+                "title": "1639-09-01 (Groot, Hugo de - Opitz, Martinus)",
+                "id": "groo001/4276"
+            },
+            {
+                "score": "87%",
+                "title": "1644-10-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7068"
+            },
+            {
+                "score": "87%",
+                "title": "1635-07-27 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2197"
+            },
+            {
+                "score": "87%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "87%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "87%",
+                "title": "1635-03-05 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/1994"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "romae",
+            "librum",
+            "belli"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot van Kraayenburg, Dirck de (1618-1661)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "?",
+        "pid": "groo001/3622",
+        "extra": {},
+        "date": "1638-06-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/3622",
+    "text": "\n<div class=\"letter\">\n<p lang=\"la\" n=\"p1\" r=\"1.175\">Venit ad vos D. John, ab epistolis excellentissimo duci. Ei ut omnibus hinc illuc euntibus te commendavi.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.076\">Pecunia, de qua nobis scripsisti, parata est, ut hic solvatur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.173\">Mitto ad te librum Romae editum de studio militari a Gabriele Naudaeo Gallo, sed medico nec unquam belli spectatore. Itaque quod olim Graecus quidam dux inspecto libro simili dicebat <span class=\"i\">\u03bf\u1f55\u03c4\u03bf\u03c2 \u1f41 \u03bb\u1f79\u03b3\u03bf\u03c2 \u03bf\u1f50 \u03c0\u03b5\u03f1\u03b9\u03c3\u03b5\u03c3\u1f71\u03bb\u03c0\u03b9\u03c3\u03c4\u03b1\u03b9</span>, idem hic dici\npotest. Interim ostendit se multos legisse libros et inter eos meum quoque de Iure belli ac pacis non indiligenter. Me nusquam nominat - id enim Romae nefas - sed designat tantum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.277\">Si frater tuus jam ad vos venerit, quod omnino spero et ex <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mulleri</span> sermonibus ita esse confido, poteris et ipsi hunc librum dare legendum.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.151\">Nos satis recte valemus omnes tibique ac fratri omnia optamus prosperrima.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.092\">Tibi optime volens pater\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">7 Iunii 1638.</p>\n</div>\n</div>\n"
+}

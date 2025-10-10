@@ -1,0 +1,90 @@
+{
+    "keywords": {
+        "words": [
+            "dictionaire",
+            "vie",
+            "baillet",
+            "critique",
+            "memoire",
+            "pere",
+            "edition",
+            "douter",
+            "fautes",
+            "trouv\u00e8",
+            "volontiers",
+            "nouvelle",
+            "lors"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-02-26 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2790"
+            },
+            {
+                "score": "78%",
+                "title": "1693-07-16 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2808"
+            },
+            {
+                "score": "78%",
+                "title": "1687-10-23 (Huygens, Christiaan - Friquet de Vauroze, Jacques Antoine)",
+                "id": "huyg003/2498"
+            },
+            {
+                "score": "77%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "77%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "77%",
+                "title": "1686-09-26 (Huygens, Christiaan - Perrault, Claude)",
+                "id": "huyg003/2437"
+            },
+            {
+                "score": "77%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "77%",
+                "title": "1694-07-15 (Huygens, Christiaan - Bignon, Jean-Paul)",
+                "id": "huyg003/2868"
+            },
+            {
+                "score": "77%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "76%",
+                "title": "1675-01-30 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/2003"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-02-26",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2791"
+        ],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "Rotterdam (nl)",
+        "recipient": "Bayle, Pierre (1647-1706)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2790",
+        "language": "French"
+    },
+    "pid": "huyg003/2790",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">a Mr. <span class=\"rpername\" title=\"Bayle, Pierre (1647-1706)\">Bayle</span> a Rotterdam 26 fev. 93.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.477\">Mon neveu <span class=\"upername\">Huygens</span> m'envoya Monsieur ces jours passez le billet, dans lequel vous le priez de vous faire avoir quelque memoire touchant la vie et les escrits de mon Pere, a qui vous vouliez faire l'honneur d'en faire mention dans vostre Dictionaire Critique. Vous ne pouvez pas douter que je ne prenne tres volontiers ce soin, si vous continuez dans le mesme dessein apres avoir consider\u00e8 ce que je vay dire, c'est que Mr. <span class=\"upername\">le Clerc</span>, par Mr. <span class=\"upername\">Moetjens</span> le libraire, m'a fait demander un pareil memoire,\npour faire entrer mon Pere dans le Dictionaire de <span class=\"upername\">Moreri</span> dont il a entrepris une nouvelle Edition, et ou il doit parler de plusieurs\npersonnes de marque de notre pays ce qui m'a fait penser s'il ne sembleroit pas qu'il y eust de l'affectation et de la superfluit\u00e8 lors qu'on verroit a peu pres les mesmes choses touchant cette vie paroistre en mesme temps dans ces deux dictionaires. J'avois song\u00e8 apres cela si en reprenant les fautes de Mr. <span class=\"upername\">Baillet</span> dans sa vie de Mr. <span class=\"rpername\" title=\"Descartes, Ren\u00e9 (1596-1650)\">Des Cartes</span>, ou il me confond perpetuellement avec mon pere, et me fait Curateur de l'Academie de Breda lors que j'y estudiay et que je n'avois que 17 ans, si disje a l'occasion de cette critique, vous ne pourriez pas raporter quelques particularitez de sa vie. Mais voila Mr. <span class=\"upername\">Baillet</span> luy mesme qui par Mr. <span class=\"rpername\" title=\"Basnage de Beauval, Henri (1657-1710)\">de Beauval</span> m'a pri\u00e8 que je luy fisse un memoire des fautes qu'on luy avoit dit que j'avois trouv\u00e8 dans son ouvrage; dans l'intention, comme il semble de les redresser dans quelque nouvelle edition ou autrement, et d'echaper peut estre par la a vostre censure. En quoy m'estant trouv\u00e8 oblig\u00e8 de le satisfaire c'est a vous Mr. \u00e0 juger, s'il ne vous oste pas, par cette diligence tout sujet de rien dire a son desavantage, dans l'endroit ou vous parleriez de mon Pere et qu'ainsi cet article ne pourroit pas avoir ce pretexte. S'il vous plaist de me mander vostre sentiment sur ces raisons de douter, j'y souscriray volontiers et feray tout ce que vous souhaiterez estant entierement</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p3\" r=\"1.802\">Monsieur\n<br/>Vostre</p>\n</div>\n</div>\n"
+}

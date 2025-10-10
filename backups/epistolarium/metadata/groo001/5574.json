@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-01-26 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5574"
+            },
+            {
+                "score": "96%",
+                "title": "1642-01-26 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5575"
+            },
+            {
+                "score": "94%",
+                "title": "1639-08-20 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4260"
+            },
+            {
+                "score": "94%",
+                "title": "1640-04-14 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4601"
+            },
+            {
+                "score": "94%",
+                "title": "1639-11-05 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4366"
+            },
+            {
+                "score": "94%",
+                "title": "1641-06-15 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5229"
+            },
+            {
+                "score": "94%",
+                "title": "1642-01-04 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5537"
+            },
+            {
+                "score": "94%",
+                "title": "1639-04-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4067"
+            },
+            {
+                "score": "94%",
+                "title": "1641-06-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5217"
+            },
+            {
+                "score": "94%",
+                "title": "1642-02-08 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5595"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "rex",
+            "italiam",
+            "putant",
+            "audimus",
+            "iter",
+            "versus",
+            "futurum"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Oxenstierna, Axel (1583-1654)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/5574",
+        "extra": {},
+        "date": "1642-01-26",
+        "language": "Latin"
+    },
+    "pid": "groo001/5574",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.022\">Excellentissime et illustrissime domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.366\">Rex quanquam non satis firma valetudine - lienosus esse dicitur - iter suscipit, quod alii versus Italiam, alii versus Hispaniam futurum putant, plerique Lugdunum ubi rex venerit, ibi fore ut consilium capiatur. Fecit rex testamentum, quod et ipsum occultatur. Qui ad Italiae fines iter hoc dirigi putant, ii suspicantur in arcano regem aliquid cum pontifice struere, qui pontifex magnum nunc exercitum habet et in Helvetiis praeterea militem scribit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.297\">Mirantur hic omnes, qua spe fultus <span class=\"rpername\" title=\"Charles I, king of England (1600-1649)\">rex Britanniae</span> tantum subito animorum sumserit ut sex summae in parlamento auctoritatis viros apud ipsum parlamentum proditionis reos fecerit. Eos autem omnes audimus semet subduxisse cognitioni, cum rex se nihil nisi legibus acturum diceret. Dicitur Scotia offendi hoc regis facto et in Anglia partes fieri. Hibernicos autem motus crescere.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.253\">Non sunt acceptae ab Hispano quas Gallia obtulit in comitatu Burgundiae inducias, quod eas longiores velint. Itaque facile fieri posset, ut illuc pars belli incumbat. Regi aderit <span class=\"upername\">Mileraius</span> et <span class=\"upername\">vicecomes Turenae</span>. It in Italiam <span class=\"upername\">Bulionius</span>. Harcurtius ad Belgicum finem imperaturus creditur. Ad Hohentwilam <span class=\"upername\">Sparrius</span> munitiones facere pergit.\n<span class=\"rpername\" title=\"Erlach, Johann Ludwig von (1595-1650)\">Erlachius</span> contra in propinquo\nhabet equites mille et quingentos, pedites totidem. In Catalania praepollent hostes. In Ruscinonensem tractum XL centuriae e Languedocia mittuntur. Audimus <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melonem</span> receptum in praefecturam Belgicae, <span class=\"upername\">Leopoldum</span> vero futurum Toleti archiepiscopum. Quae circum Batavos et alibi in Germania geruntur, rectius scribent qui iis locis sunt propiores.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Deus, [etc.].</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, XVI/XXVI Ianuarii anno 1642.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.144\"><span class=\"i\">Bovenaan de brief in de copie te Leipzig:</span> Argumentum. Iter regis, et testamentum. Anglica. Varia nova.</p>\n</div>\n"
+}

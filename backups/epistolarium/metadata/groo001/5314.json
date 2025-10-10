@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1641-08-09 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/5314"
+            },
+            {
+                "score": "81%",
+                "title": "1632-11-30 (Hartzwich, Peter - Groot, Hugo de)",
+                "id": "groo001/1801"
+            },
+            {
+                "score": "81%",
+                "title": "1640-01-14 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/4472"
+            },
+            {
+                "score": "80%",
+                "title": "1643-07-04 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6301"
+            },
+            {
+                "score": "80%",
+                "title": "1635-07-05 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2171A"
+            },
+            {
+                "score": "80%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "80%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "80%",
+                "title": "1633-05-14 (Groot, Hugo de - Lusson, Guillaume)",
+                "id": "groo001/1839"
+            },
+            {
+                "score": "80%",
+                "title": "1635-12-20 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/2402"
+            },
+            {
+                "score": "80%",
+                "title": "1643-10-01 (Ruarus, Martinus - Pels, Paulus)",
+                "id": "groo001/6464-01"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "dom",
+            "nem",
+            "petitioni",
+            "nobiles",
+            "vicissim",
+            "occasione",
+            "consilio",
+            "causa"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Oxenstierna, Axel (1583-1654)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5314",
+        "extra": {},
+        "date": "1641-08-09",
+        "language": "Latin"
+    },
+    "pid": "groo001/5314",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"nl\" n=\"p1\" r=\"1.055\">Magnifice et generose domine legate, amice observande,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.150\">Duo hi patrueles, qui praesens epistolium Dom.<span class=\"sup\">ni</span> tuae exhibent, <span class=\"upername\">Ericus</span> et <span class=\"upername\">Axelius Sparre</span> ex generosa Sparrorum familia oriundi mihique sanguine iuncti, aliquamdiu in Hollandia bonarum litterarum causa commorati. Postquam alias nationes et regna uberioris experientiae causa invisere eaque occasione urbem Parisiorum ingredi instituerunt, illic sine dubio Dom.<span class=\"sup\">nem</span> tuam de peregrinationis recte instituendae consilio compellaturi.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.242\">Ob eam, qua mihi dicti nobiles iunguntur, necessitudinem intermittere non potui, quin ipsos Dom.<span class=\"sup\">ni</span> tuae de meliori nota commendarem. Ideoque, si contigerit, ut memorati nobiles a Dom.<span class=\"sup\">ne</span> tua quid consilii aut meliorem itineris sui ductum requisiverint, oranda mihi est Dom.<span class=\"sup\">o</span> tua, ut eorum petitioni et industriae hoc quod optaverint tribuere velit ac deferre iuvando ipsos in omnibus exquisito suo consilio, certa vicissim et firmiter credens, quod quicquid operae in promovendos ipsorum conatus Dom.<span class=\"sup\">o</span> tua collocare dignata fuerit, id ipsis eorumque parentibus non tantum acceptum fore, verum etiam eos hoc nomine Dom.<span class=\"sup\">ni</span> tuae\nsummopere iri obligatum. Et cum ego fretus Dom.<span class=\"sup\">nis</span> tuae in gentem nostram solito amore nullatenus dubitem, quin Dom.<span class=\"sup\">o</span> tua meae et eorum petitioni id libenter sit datura, certo sibi persuadeat me omnem operam daturum, ut hunc benevolentiae affectum, quem saepe dictis nobilibus Dom.<span class=\"sup\">o</span> tua contestata fuerit, data occasione meis vicissim studiis rependere valeam ac demereri.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.274\">Quibus Dom.<span class=\"sup\">nem</span> tuam divinae protectioni commendo.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.566\">T. amicissimus\n<br/><span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelius Oxenstierna</span> mp.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Dabam Stocholmiae, die 30 Iulii a.<span class=\"sup\">o</span> 1641.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.040\"><span class=\"i\">Adres:</span> Sacrae regiae Maiestatis Sueciae apud christianissimum Galliarum regem legato ordinario, magnifico et generoso domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span>, amico meo observando.</p>\n<p lang=\"nl\" n=\"p8\" r=\"1.309\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 27 Oct.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.045\"><span class=\"i\">En in dorso:</span> 30 Iulii 1641 cancellarius.</p>\n</div>\n"
+}

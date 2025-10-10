@@ -1,0 +1,82 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-04-30 (Brasset, Jean - Descartes, Ren\u00e9)",
+                "id": "desc004/8630"
+            },
+            {
+                "score": "82%",
+                "title": "1647-11-20 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7610"
+            },
+            {
+                "score": "81%",
+                "title": "1649-03-31 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8666"
+            },
+            {
+                "score": "81%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1107"
+            },
+            {
+                "score": "80%",
+                "title": "1646-12-14 (Descartes, Ren\u00e9 - Charlet, \u00c9tienne)",
+                "id": "desc004/7571"
+            },
+            {
+                "score": "80%",
+                "title": "1649-06 (Descartes, Ren\u00e9 - Freinsheim, Johann)",
+                "id": "desc004/8678"
+            },
+            {
+                "score": "80%",
+                "title": "1648-01-31 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8618"
+            },
+            {
+                "score": "80%",
+                "title": "1693-08-19 (Huygens, Christiaan - Hire, Philippe de la)",
+                "id": "huyg003/2816"
+            },
+            {
+                "score": "80%",
+                "title": "1647-06-06 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/7602"
+            },
+            {
+                "score": "80%",
+                "title": "1649-02-22 (Descartes, Ren\u00e9 - Pfalz, Elisabeth von der)",
+                "id": "desc004/8656"
+            }
+        ]
+    },
+    "keywords": {
+        "words": []
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Brasset, Jean (1591-)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Egmond-Binnen (nl)]",
+        "pid": "desc004/8630",
+        "extra": {
+            "alt_id": [
+                "AM8-029-630",
+                "AT515",
+                "EJB690"
+            ]
+        },
+        "date": "1648-04-30",
+        "language": "French"
+    },
+    "pid": "desc004/8630",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.470\">Je ferais scrupule de vous divertir, si l'adresse de cette\nlettre de Monsieur <span class=\"rpername\" title=\"Chanut, Pierre (1601-1662)\">Chanut</span> ne m'en donnait une occasion\npardonnable. S'il vous parle d'un <span class=\"i\">Pan\u00e9gyrique de la Reine\nde Su\u00e8de,</span> je pr\u00e9vois que vous ferez tomber \u00e0 ma charge le\nd\u00e9faut de ne l'avoir point encore vu. Mais quand je vous\naurai dit qu'il est depuis longtemps sur la table de M. l'Ambassadeur, vous \u00eates si discret que vous ne lui en voudrez\npoint de mal, et si juste que vous m'excuserez facilement.\nDe vouloir vous dire ce qui l'a d\u00e9tourn\u00e9 de passer la vue\nsur cette pi\u00e8ce qui repr\u00e9sente les vertus d'une Princesse\nqu'il r\u00e9v\u00e8re au dernier point, ce serait vous prendre pour\nun homme de l'autre monde qui ne saurait pas ce qui se\npasse en celui-ci, o\u00f9 les affaires demandent un attachement\ntout entier pour en consid\u00e9rer les \u00e9tranges myst\u00e8res, et\nvoir par quel biais on les peut attraper pour les d\u00e9m\u00ealer.\nEnfin elles s'en vont toutes dans le pr\u00e9cipice, sans qu'il\n<span class=\"pageBreak\"/>\nreste autre chose \u00e0 ceux qui en pr\u00e9voient le malheur, hors\nla consolation de n'avoir rien omis pour les retenir. Le\nprincipal est que les n\u00f4tres de France sont en bon train, et\nque celles de Naples continuent \u00e0 nous faire esp\u00e9rer que\nce qui nous manque ici pour l'enti\u00e8re mortification des\nEspagnols, se retrouvera largement par del\u00e0. Je m'en\nconjouis avec vous, et suis...</p>\n</div>\n"
+}

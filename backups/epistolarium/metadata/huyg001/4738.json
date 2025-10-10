@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1648-01-18 (Bruno, Martinus - Huygens, Constantijn)",
+                "id": "huyg001/4738"
+            },
+            {
+                "score": "41%",
+                "title": "1640-07-28 (Bruno, Henrick - Huygens, Constantijn)",
+                "id": "huyg001/2461"
+            },
+            {
+                "score": "40%",
+                "title": "1640-04-01 (Huygens, Constantijn - Calandrini, Jean Louis)",
+                "id": "huyg001/2336"
+            },
+            {
+                "score": "40%",
+                "title": "1652-06-01 (Chifflet, Jean Jacques - Huygens, Constantijn)",
+                "id": "huyg001/5229"
+            },
+            {
+                "score": "39%",
+                "title": "1640-04-22 (Calandrini, Jean Louis - Huygens, Constantijn)",
+                "id": "huyg001/2349"
+            },
+            {
+                "score": "39%",
+                "title": "1639-06-16 (Nassau-Siegen, Johan Maurits van - Huygens, Constantijn)",
+                "id": "huyg001/2129"
+            },
+            {
+                "score": "38%",
+                "title": "1635-03-03 (Brouart, Joannes - Huygens, Constantijn)",
+                "id": "huyg001/1084"
+            },
+            {
+                "score": "38%",
+                "title": "1651-09-24 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5181"
+            },
+            {
+                "score": "38%",
+                "title": "1644-11-24 (Stakenbroeck, Lucresse van - Huygens, Constantijn)",
+                "id": "huyg001/3838"
+            },
+            {
+                "score": "38%",
+                "title": "1658-11-22 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/0549"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "vel"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Bruno, Martinus (fl. 1648)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Alkmaar (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/4738",
+        "extra": {},
+        "date": "1648-01-18",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4738",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.159\">Het rectoraat aan de Latijnsche school te Breda is open.\nWilt gij mijn zoon <span class=\"upername\">Hendrik</span> niet helpen, die betrekking te krijgen?\n\u2018Si quid per juvenilem temeritatem forte commiserit, et vel rerum tuarum vel suarum minus satagerit, supplex precor, ignoscatur ipsi.\nApud nos certe modestam, piam, sobriam et studiosam vivit vitam\u2019.\nIk roep uwe hulp in als vader, die 57 jaren predikant is geweest.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Almeriae, 18 Jan. 1648.</p>\n</div>\n</div>\n"
+}

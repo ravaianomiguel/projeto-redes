@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1647-01-07 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/7575"
+            },
+            {
+                "score": "68%",
+                "title": "1639-05-06 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/3200"
+            },
+            {
+                "score": "68%",
+                "title": "1629-07-18 (Descartes, Ren\u00e9 - Gibieuf, Guillaume)",
+                "id": "desc004/1015"
+            },
+            {
+                "score": "68%",
+                "title": "1647-02-04 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/7579"
+            },
+            {
+                "score": "68%",
+                "title": "1633-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/1058"
+            },
+            {
+                "score": "67%",
+                "title": "1645-05-18 (Descartes, Ren\u00e9 - Pollotti, Alfonso)",
+                "id": "desc004/6473"
+            },
+            {
+                "score": "67%",
+                "title": "1637-06-12 (Descartes, Ren\u00e9 - Leu de Wilhem, David le)",
+                "id": "desc004/1108"
+            },
+            {
+                "score": "67%",
+                "title": "1642-05-26 (Huygens, Constantijn - Descartes, Ren\u00e9)",
+                "id": "desc004/5347"
+            },
+            {
+                "score": "67%",
+                "title": "1649-02-26 (Descartes, Ren\u00e9 - Chanut, Pierre)",
+                "id": "desc004/8657"
+            },
+            {
+                "score": "67%",
+                "title": "1629-06-18 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1014"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "fleur",
+            "t\u00f4t",
+            "tard"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "recipient": "Descartes, Ren\u00e9 (1596-1650)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Egmond-Binnen (nl)]",
+        "pid": "desc004/7575",
+        "extra": {
+            "alt_id": [
+                "AM7-248-575",
+                "AT",
+                "EJB630"
+            ]
+        },
+        "date": "1647-01-07",
+        "language": "French"
+    },
+    "pid": "desc004/7575",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.532\">Je r\u00e9ponds tard sur celle que vous avez pris la peine de\nm'\u00e9crire d\u00e8s le 30<span class=\"sup\">e</span> Novembre, mais vous savez mes occupations. Ces noces les ont redoubl\u00e9es, en ce qu'il m'a fallu\nfaire fonction de Commissaire au Trait\u00e9 de mariage; chose\nd'assez longue haleine. Je vous rends donc, t\u00f4t ou tard,\nmes remerciements tr\u00e8s humbles pour la tr\u00e8s bonne r\u00e9futation du pauvre <span class=\"rpername\" title=\"Bannius, Johannes Albertus (1598-1644)\">Bannius</span>. Il avait besoin d'un censeur de\nvotre autorit\u00e9, que seule il reconnaissait parmi nous autres\npetits chiens, qu'il croyait ne faire qu'aboyer. Cependant,\nj'ai cru avoir le mot \u00e0 dire en cette mati\u00e8re, et en suis\nencore d'avis, mais cela serait long pour ce papier. A quelque\nentrevue nous nous en entretiendrons.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.543\">Voici d'autres proportions harmoniques pour l'odorat.\nCe sont les graines de nos ambrettes, dont, si vous ne connaissez la fleur, sachez que c'est une Coien-blom d'extraction\nnoble, et que si elle c\u00e8de \u00e0 la commune en beaut\u00e9, elle la\nsurpasse en odeur et dur\u00e9e; car m\u00eame apr\u00e8s sa mort, j'entends quand elle est coup\u00e9e et entretenue dans de l'eau,\nelle garde sa gr\u00e2ce plus longtemps qu'aucune autre fleur que\nje sache, ni que m\u00eame les plus belles femmes, qui puent\nt\u00f4t apr\u00e8s avoir expir\u00e9. Je n'en puis plus que pour vous\nprotester de nouveau, par ce nouvel an, que tous ceux de\nma vie, je demeurerai,</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.421\">Monsieur,\n<br/>Votre tr\u00e8s humble serviteur,\n<br/><span class=\"rpername\" title=\"Huygens, Constantijn (1596-1687)\">C. Huygens</span>.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.161\">A La Haye, le 7<span class=\"sup\">e</span> Janvier 1647.</p>\n</div>\n</div>\n"
+}

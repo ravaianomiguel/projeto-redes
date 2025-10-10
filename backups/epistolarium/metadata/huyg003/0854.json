@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0854"
+            },
+            {
+                "score": "66%",
+                "title": "1656 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0259"
+            },
+            {
+                "score": "66%",
+                "title": "1659 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0682"
+            },
+            {
+                "score": "65%",
+                "title": "1659-11 (Boulliau, Isma\u00ebl - Huygens, Christiaan)",
+                "id": "huyg003/0685"
+            },
+            {
+                "score": "65%",
+                "title": "1657-06 (Huygens, Christiaan - Kechelius, Samuel Carolus)",
+                "id": "huyg003/0392"
+            },
+            {
+                "score": "64%",
+                "title": "1654-11-26 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0205"
+            },
+            {
+                "score": "64%",
+                "title": "1684-08-31 (Huygens, Christiaan - Fullenius, Bernhardus)",
+                "id": "huyg003/2364"
+            },
+            {
+                "score": "64%",
+                "title": "1658-06-07 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0489"
+            },
+            {
+                "score": "64%",
+                "title": "1665-10-05 (Paget, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1475"
+            },
+            {
+                "score": "64%",
+                "title": "1657-07-16 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0395"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "horologio",
+            "meridiem",
+            "initium"
+        ]
+    },
+    "meta": {
+        "appendixOf": "huyg003/0853",
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Boulliau, Isma\u00ebl (1605-1694)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "?",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg003/0854",
+        "extra": {},
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "huyg003/0854",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.267\">Eclipsis \u2609 obseruata Gedani anno 1661. die 30 Martii stylo nouo ab Amplissimo & Celeberrimo Viro <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Io. Heuelio</span>.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.078\"><table>\n<tr>\n<td/>\n<td>Horologio ambulatorio.</td>\n<td>Horologio perpendiculari.</td>\n<td>Correcta.</td>\n<td/>\n</tr>\n<tr>\n<td>Initium</td>\n<td>H. 10\u203212 \u20333.</td>\n<td>H. 10\u203211 \u203341.</td>\n<td>H. 10\u203213 \u203315.</td>\n<td>Ante Meridiem.</td>\n</tr>\n<tr>\n<td>Maxima obscuritas</td>\n<td>11.20.</td>\n<td colspan=\"3\"/>\n</tr>\n<tr>\n<td>Finis</td>\n<td>12. 26.39.</td>\n<td>H. 12.26.40.</td>\n<td>12.27.3.</td>\n<td>Post Meridiem.</td>\n</tr>\n</table></p>\n<p lang=\"it\" n=\"p3\" r=\"1.459\">Digiti <span class=\"sc\">vii</span>. \u203252 \u2033 30.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.307\">Ratio Semidiametri \u2609 ad \u263e semidiametrum vt \u203215\u203354 ad \u203216\u203334.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.126\">Initium in 118<span class=\"sup\">o</span> a zenith contigit.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.022\">Finis circa 81<span class=\"sup\">o</span> a zenith accidit.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.037\">Caeterae phases alias communicabuntur.</p>\n</div>\n"
+}

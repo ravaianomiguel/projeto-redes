@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-06 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6463"
+            },
+            {
+                "score": "87%",
+                "title": "1643-10-13 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6478"
+            },
+            {
+                "score": "82%",
+                "title": "1643-06-06 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6249"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-31 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6154"
+            },
+            {
+                "score": "82%",
+                "title": "1643-07-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6307"
+            },
+            {
+                "score": "82%",
+                "title": "1643-03-14 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6134"
+            },
+            {
+                "score": "82%",
+                "title": "1643-07-31 (Groot, Hugo de - Wicquefort, Joachim de)",
+                "id": "groo001/6346"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-27 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6501"
+            },
+            {
+                "score": "81%",
+                "title": "1643-05-12 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/6212"
+            },
+            {
+                "score": "81%",
+                "title": "1642-01-07 (Groot, Hugo de - Marin, Charles)",
+                "id": "groo001/5541"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "bled",
+            "ass\u00e9s",
+            "comte",
+            "peuple",
+            "ennemis",
+            "reine",
+            "paix",
+            "affaires"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Marin, Charles (-1651)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Z\u00fcrich (ch)]",
+        "pid": "groo001/6463",
+        "extra": {},
+        "date": "1643-10-06",
+        "language": "French"
+    },
+    "pid": "groo001/6463",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.456\">J'ay receu vos lettres tant du 24 d'Aoust que du deuxiesme de Septembre et vous remercie pour l'affection tesmoign\u00e9e \u00e0 mon fils. Pour vostre affaire particulier j'ay escrit non seulement en Suede, mais aussi \u00e0 monsieur le baron extraordinaire [<span class=\"i\">sic</span>], qui est ass\u00e9s proche et a bien les moyens d'y pou[r]voir.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.428\">Le <span class=\"rpername\" title=\"Lorraine, Henri de (1601-1666)\">comte d'Harcourt</span> est parti pour l'Angleterre, le <span class=\"rpername\" title=\"Mesmes, Claude de (1595-1650)\">comte d'Avaux</span> et monsieur <span class=\"rpername\" title=\"Servien, Abel (1593-1659)\">de Servien</span> partiront cette semaine pour Munster, et le marquis de Sainct-Chaumont la sepmaine qui vient pour l'Italie. Dieu remette la paix partout. On ne peut pas voir la reine \u00e0 cause de son indisposition, mais le <span class=\"upername\">duc d'Orleans</span> et le <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">prince de Cond\u00e9</span> sont ass\u00e9s assidus aux affaires. Le principal maniement des affaires estrangers est entre les mains du cardinal et du <span class=\"upername\">comte de Chavigni</span>. Monsieur l'evesque de Beauvais est en son diocese. Il y [a] eu un faux bruict comme si la reine avoit laiss\u00e9 passer quantit\u00e9 de bled vers la terre de l'Empire et Espagne. Sa Majest\u00e9 non seulement a desabus\u00e9 le peuple, mais mis bon ordre afin que le bled ne sorte point de la France et qu'on en ait ailleurs; ce qui contentera fort le peuple, qui ne desire rien tant que le bon march\u00e9 du pain.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.543\">J'ay travaill\u00e9 icy afin que l'arm\u00e9e du <span class=\"rpername\" title=\"Budes graaf van Gu\u00e9briant, Jean Baptiste (1602-1643)\">marescal de Guebrian</span> fut all\u00e9e de l'Elsace rendue plus forte que les ennemis et transport\u00e9e par [de]l\u00e0 le Rin pour vivre aux despens des ennemis. Tout ceci on m'a promis. Dieu nous donne des bons succes afin que la paix soit meilleure.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.664\">Je demeure, monsieur,\n<br/>du tout le vostre.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">6 Octobre 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.045\"><span class=\"i\">Bovenaan de copie staat:</span> A monsieur <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marini</span>.</p>\n</div>\n"
+}

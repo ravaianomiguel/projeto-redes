@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1656-02-04 (Mylon, Claude - Huygens, Christiaan)",
+                "id": "huyg003/0258"
+            },
+            {
+                "score": "80%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "79%",
+                "title": "1661-08-19 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/0884"
+            },
+            {
+                "score": "79%",
+                "title": "? (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/XLI"
+            },
+            {
+                "score": "79%",
+                "title": "1660-06-26 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0757"
+            },
+            {
+                "score": "79%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "79%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "78%",
+                "title": "1662-09-01 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1055"
+            },
+            {
+                "score": "78%",
+                "title": "1658-10 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0545"
+            },
+            {
+                "score": "78%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "belles",
+            "propositions",
+            "liure"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "huyg003/0259"
+        ],
+        "sender": "Mylon, Claude (1618-1660)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "Den Haag (nl)",
+        "pid": "huyg003/0258",
+        "extra": {},
+        "date": "1656-02-04",
+        "language": "French"
+    },
+    "pid": "huyg003/0258",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris ce 4e feurier 1656.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.541\">Si j'auois en effect autant contribu\u00e8 a vostre diuertissement pendant que vous estiez a paris, comme vous me le faites paroistre, Je souffrirois plus patiemment toutes vos ciuilitez, mais J'ay peur de ne m'estre pas bien acquitt\u00e9 de ce que Je deuois a vostre merite et a l'amiti\u00e9 que vous me faisiez l'honneur de me temoigner. Il est vray que J'esperois repasser et estudier auec vous ces belles sciences ou vous excellez. Je croyois auoir assez de temps cet hyuer pour les voir ensemblez et comparer vos belles Inventions auec celles de nos Geometres, mais vostre retour precipit\u00e9 a coup\u00e9 ces desseins, Je ne vous ay fait voir que peu de chose a la haste, & en ce peu de temps Je n'ay pas laiss\u00e9 de profiter de vos belles propositions et de vostre Liure, c'est donc a moy a m'excuser et a vous en remercier; Je re\u00e7ois a grande faueur l'offre que vous me faitez a present, J'en ay fait feste a tous nos messieurs pour les engager au trauail, mais Je n'en espere pas ce que je souhaite, Je crains fort qu'ils ne fournissent ne pas Assez pour entretenir nostre commerce, en ce cas vous me permettrez bien de visiter mes registres et d'y auoir recours [?] pour vous enuoyer des propositions de dix ou douze ans que vous n'ayez pas encor veues, mais J'attends beaucoup de vous et de monsieur <span class=\"rpername\" title=\"Schooten, Frans van (1615-1660)\">de Schooten</span>.\nJe vous supplie de luy faire tenir la Lettre enclose a luy faire part de l'obseruation de Monsieur <span class=\"rpername\" title=\"Boulliau, Isma\u00ebl (1605-1694)\">Bouillaut</span> qui vous baise les mains. La belle scauante vous remercie, elle m'a dit auoir leu vostre Liure auec grande satisfaction, Je suis de tout mon coeur</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p4\" r=\"1.497\">Monsieur\n<br/>Vostre treshumble et tresobe\u00efssant seruiteur\n<br/><span class=\"rpername\" title=\"Mylon, Claude (1618-1660)\">Mylon</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.233\">A Monsieur Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Hugens de Zulichom</span>\n<br/>A la haye en hollande.</p>\n</div>\n"
+}

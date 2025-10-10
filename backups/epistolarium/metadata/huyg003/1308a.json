@@ -1,0 +1,78 @@
+{
+    "keywords": {
+        "words": [
+            "c\u00f9m",
+            "diligenter",
+            "dies"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-07 (Heinsius, Nicolaas - Lubienietzki, Stanislas)",
+                "id": "huyg003/1308a"
+            },
+            {
+                "score": "85%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "85%",
+                "title": "1678-06-06 (Huygens, Christiaan - Grew, Nehemiah)",
+                "id": "huyg003/2125"
+            },
+            {
+                "score": "85%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "85%",
+                "title": "1667-02-16 (Lubienietzki, Stanislas - Huygens, Christiaan)",
+                "id": "huyg003/1577"
+            },
+            {
+                "score": "85%",
+                "title": "1621-07-08 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0661"
+            },
+            {
+                "score": "85%",
+                "title": "1621-05-28 (Groot, Hugo de - Reigersberch, Nicolaas van)",
+                "id": "groo001/0645"
+            },
+            {
+                "score": "85%",
+                "title": "1627-10-16 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1189"
+            },
+            {
+                "score": "85%",
+                "title": "1606-11-01 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0086"
+            },
+            {
+                "score": "85%",
+                "title": "1617-12-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0548"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-07",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "Hamburg (de)",
+        "recipient": "Lubienietzki, Stanislas (1623-1675)",
+        "sender": "Heinsius, Nicolaas (1620-1681)",
+        "pid": "huyg003/1308a",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1308a",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Holmi\u00e2 Hamburgum die 28 Decembris Juliani 1664.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.337\">Dies octavus nunc, ni fallor, agitur, qu\u00f2d tabellarium sine meis ad Te literis hinc abire in Germaniam sum passus. Erat quippe jam tum Regni Suecici Senatus in rebus proferendis totus: & mihi incumbebat negotiorum nonnihil haud minimi momenti apud illos urgendum, quod ante ferias solemnes expediri oporteret. Quapropter ignoscas aequum est, si Tibi non vacavi illo tempore, quo nec meus eram.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.289\">Cometa ille insignis, cujus postremae tuae meminerunt, c\u00f9m paucas apud nos noctes spectandum sese sub matutinas horas praebuisset, comparere mox desiit; evanuitque, sed sic, ut alius illi successisse dicatur. Mihi in rem eam diligenter inquirere hactenus non est datum, ob occupationes, quas dicebam mod\u00f2, publicas. Iis utcumque defunctus, in dies saltem quindenos, aut vicenos proximos, non intermittam rerum Mathematicarum studiosos ac gnaros percunctari, si quid curiositate tu\u00e2 dignum h\u00eec observarunt. Quanquam vix sunt in hac civitate qui signa caelestia prae militaribus curent impens\u00e8, aut seri\u00f2 amplectantur. Upsaliae unum alterumque ex literarum humaniorum Professoribus novi, qui studiis hujuscemodi delectentur haud modic\u00e8, ad quos confugiendum esse mihi proposui. Sed dubium non est, quin sagacissimus ille siderum perspector <span class=\"rpername\" title=\"Hevelius, Johannes (1611-1687)\">Hevelius</span> vester, qui ingentem hujus argumenti commentarium, ut scis, jam pridem molitur, quo omnem de Cometis historiam est persecuturus diligenter & doct\u00e8, stellae huic crinitae quoque sedulus & solers invigilavit, ut nullum post suam messem spicilegium novae observationis aliis quibuscunque reliquum fecisse videatur. <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christianus Hugenius Constantini filius</span>, popularis & amicus meus, t\u00f9m disciplinae Mathematicae perquam peritus, patriae nostrae patribus offerebat nuper Longitudinum terrestrium et marinarum abs se inventam apodixin, praemiumque huic invento ab iis positum efflagitabat. Auguror & precor uberrimum laboris fructum homini amicissimo: sed rebus ego t\u00e0m magnis tardissimam habere fidem soleo:\nc\u00f9m meminerim & <span class=\"upername\">Wilhelmum nuper Langium</span>, Virum in Dania doctissimum, & alios complures alibi terrarum ejusdem inventi gloriam sibi vindicasse dubio successu. Vale.</p>\n</div>\n"
+}

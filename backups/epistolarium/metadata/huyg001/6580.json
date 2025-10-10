@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "ann\u00e9es",
+            "doibt",
+            "eust",
+            "mons",
+            "tenir",
+            "mettre"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1666-09-14 (Huygens, Constantijn - Camerarius)",
+                "id": "huyg001/6580"
+            },
+            {
+                "score": "83%",
+                "title": "1655-03-14 (Huygens, Constantijn - Merode, Johan van)",
+                "id": "huyg001/5397"
+            },
+            {
+                "score": "83%",
+                "title": "1674-12-20 (Huygens, Constantijn - Bourbon, Louis II de)",
+                "id": "huyg003/2001"
+            },
+            {
+                "score": "82%",
+                "title": "1669-05-23 (Huygens, Constantijn - Bennet, Henry)",
+                "id": "huyg001/6712"
+            },
+            {
+                "score": "82%",
+                "title": "1665-12-31 (Huygens, Constantijn - Beringhen, Henri de)",
+                "id": "huyg001/6503"
+            },
+            {
+                "score": "82%",
+                "title": "1664-09-15 (Huygens, Constantijn - Warwick, Philip)",
+                "id": "huyg001/6333"
+            },
+            {
+                "score": "81%",
+                "title": "1662-06-02 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5828"
+            },
+            {
+                "score": "81%",
+                "title": "1665-06-12 (Holles, Denzil - Huygens, Christiaan)",
+                "id": "huyg003/1418"
+            },
+            {
+                "score": "81%",
+                "title": "1664-09-09 (Huygens, Constantijn - Warwick, Philip)",
+                "id": "huyg001/6332"
+            },
+            {
+                "score": "81%",
+                "title": "1662-03-10 (Huygens, Constantijn - Sauzin, Jean)",
+                "id": "huyg001/5772"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1666-09-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Camerarius (fl. 1666)",
+        "sender": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/6580",
+        "language": "French"
+    },
+    "pid": "huyg001/6580",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.461\">C'en estoit bien assez et trop, que vous eussiez pris la peine de me venir cercher depuis Heidelberg jusqu'\u00e0 Worms, sans que vostre bont\u00e9 vous eust port\u00e9 \u00e0 me poursuivre jusqu'en Hollande avec des presents dans la main.\nJe vous demeure veritablement tres-oblig\u00e9 de l'une et l'autre de ces faveurs que j'ay si peu merit\u00e9es, et vous avou\u00eb, quant \u00e0 la derniere, que ces belles productions de vostre excellent Mons.<span class=\"sup\">r</span> <span class=\"rpername\" title=\"Freinsheim, Johann (1608-1660)\">Freinsheim</span> me causent du murmure en moy de ce que la vie d'un si grand homme a est\u00e9 si courte, et que la miene, toute inutile au monde, va s'estendant \u00e0 un nombre d'ann\u00e9es que ce brave defunct eust p\u00fb employer avec tant de gloire et de satisfaction pour le publicq.\nMais tout cela se doibt mettre au rang <span class=\"i\">\u03c4\u1ff6\u03bd \u1f00\u03bd\u03b5\u03be\u03b9\u03c7\u03bd\u03b9\u1f71\u03c3\u03c4\u03c9\u03bd \u03c4\u03bf\u1fe6 \u03d1\u03b5\u03bf\u1fe6</span>, en quoy nous n'avons rien \u00e0 dire.\nJe vous supplie de vouloir faire compliment de ma part \u00e0 Mons.<span class=\"sup\">r</span> <span class=\"upername\">Holst</span>, de la faveur qu'il luy a pleu me faire par vostre entremise, puisque je suis incapable de luy en tesmoigner autre reconnoissance qu'en paroles.\nJe m'asseure que le Sieur <span class=\"upername\">van Heck</span> n'aura pas voulu negliger de vous faire part du rapport que j'ay faict \u00e0 nos associez de l'estat de nostre canal et de ce que j'en ay sceu depuis.\nCes jours passez je luy ay encor envoy\u00e9 des pieces d'importance que le Sieur <span class=\"rpername\" title=\"Ivoy, Maximiliaan d'Hangest d' (-1680)\">Ivoy</span>, nostre homme, avoit eu\u00ebs du Sieur <span class=\"rpername\" title=\"Morlot, David de (-1660)\">coronel Morlot</span> pour me les faire tenir, avec un abreg\u00e9 des derniers comptes.\nIl doibt vous envoyer copie de tout, pour vous tenir instruict de ce qui se passe.\nLes bonnes ann\u00e9es semblent nous devoir mettre peu \u00e0 peu hors d'arrierage.\nApres cela il reste \u00e0 esperer quelque fruict annuel de nostre argent, si Dieu benit l'entreprise.....</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">A la Haye, ce 14<span class=\"sup\">e</span> Sept. 1666.</p>\n</div>\n</div>\n"
+}

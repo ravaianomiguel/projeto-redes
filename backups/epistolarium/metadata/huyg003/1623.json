@@ -1,0 +1,83 @@
+{
+    "keywords": {
+        "words": [
+            "corrig\u00e8",
+            "verser",
+            "doubles",
+            "flesches",
+            "comprendre",
+            "machine",
+            "invention",
+            "pourroit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-02-02 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1623"
+            },
+            {
+                "score": "84%",
+                "title": "1659-05-14 (Huygens, Christiaan - Boulliau, Isma\u00ebl)",
+                "id": "huyg003/0618"
+            },
+            {
+                "score": "84%",
+                "title": "1668-01-06 (Huygens, Christiaan - Huygens, Lodewijk)",
+                "id": "huyg003/1618"
+            },
+            {
+                "score": "84%",
+                "title": "1665-02-05 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/1324"
+            },
+            {
+                "score": "84%",
+                "title": "1663-11-11 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1165"
+            },
+            {
+                "score": "83%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2884"
+            },
+            {
+                "score": "83%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "83%",
+                "title": "1665-01-02 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1301"
+            },
+            {
+                "score": "83%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "83%",
+                "title": "1663-11-18 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1167"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-02-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Lodewijk (1631-1699)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1623",
+        "language": "French"
+    },
+    "pid": "huyg003/1623",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Paris le 2 feburier 1668.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.490\">Je n'ay pas eu le loisir les 2 derniers jours d'ordinaire, de vous entretenir sur le sujet des Carioles ni de vous feliciter du bon succes de la vostre, que mon Pere dans sa derniere vient de me confirmer. Le frere <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">de Moggershill</span> m'en avoit fait douter en quelque sorte, la depeignant comme sujette a verser facilement; et parce que ma construction avec les flesches doubles devoit avoir le mesme inconvenient je luy ay montr\u00e8 une autre maniere, par la quelle il pourroit estre corrig\u00e8 en retenant pourtant les flesches doubles, qui assurement causeroient bien de la douceur; mais puis que vous dites en avoir suffisamment, je ne les considere plus tant pour cela que pour la seurt\u00e8 a ne point verser. Je l'avois pri\u00e8 de vous monstrer ce que je luy en proposois, sur quoy j'attens vos avis, comme aussi touchant l'invention que l'on m'a fait veoir pour faire rouler aisement les rou\u00ebs, quoy que j'avoue que vous aurez de la peine a la bien comprendre par ce peu que j'en ay expliqu\u00e8. Au reste vous me ferez fort grand plaisir de m'envoier les mesures et la figure de vostre machine avec les observations que vous avez faites, parce que je pourrois bien m'en <span class=\"corr\">faire</span> faire une semblable vers le printemps, si entre cy et la je ne trouve rien de meilleur. Pour l'eloignement du cheval je ne puis pas comprendre que cela pourroit rendre la Cariole plus difficile a trainer, et je ne pense pas que les\nchartiers puisse alleguer aucune raison de ce qu'ils soutienent.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.378\">Ie vous recommande encore l'information touchant les Inventeurs des Longitudes.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.405\">Ie va faire imprimer l'Instruction que j'ay traduite en francois pour l'usage de mes Pendules en cette affaire, et parce que j'y ay aussi retouch\u00e8 et corrig\u00e8 quelque chose, je vous en envoieray 2 ou 3 Exemplaires, pour en donner a Monsieur <span class=\"rpername\" title=\"Gent, Pieter van (1640-)\">de Gent</span>, si son voiage retarde encore quelque temps. L'on m'a dit que ces Interessez dans la dite invention font venir icy la machine qui doit faire le miracle, ce qui me fait croire, que ce sera aussi quelque horologe nouuelle.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p5\" r=\"1.265\">Pour mon frere <span class=\"rpername\" title=\"Huygens, Lodewijk (1631-1699)\">Louis</span>.</p>\n</div>\n"
+}

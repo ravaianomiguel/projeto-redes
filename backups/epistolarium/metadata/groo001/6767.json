@@ -1,0 +1,80 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1644-03-19 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6767"
+            },
+            {
+                "score": "92%",
+                "title": "1644-02-13 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6703"
+            },
+            {
+                "score": "92%",
+                "title": "1644-01-01 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/6623"
+            },
+            {
+                "score": "92%",
+                "title": "1645-04-01 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7395"
+            },
+            {
+                "score": "92%",
+                "title": "1645-04-01 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7400"
+            },
+            {
+                "score": "92%",
+                "title": "1645-03-18 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7374"
+            },
+            {
+                "score": "91%",
+                "title": "1644-11-26 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7166"
+            },
+            {
+                "score": "91%",
+                "title": "1643-09-07 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/6409"
+            },
+            {
+                "score": "91%",
+                "title": "1644-02-27 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6736"
+            },
+            {
+                "score": "91%",
+                "title": "1638-01-02 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3409"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "legatos",
+            "publico",
+            "quatuor",
+            "excellentiae",
+            "partem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Salvius, Johan Adler (1590-1652)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Osnabr\u00fcck (de)]",
+        "pid": "groo001/6767",
+        "extra": {},
+        "date": "1644-03-19",
+        "language": "Latin"
+    },
+    "pid": "groo001/6767",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.046\">Illustrissime Domine,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.194\">Multas simul debeo gratias Excellentiae vestrae pro amicissima epistola scripta 22 Februarii, pro rationibus meis transmissis et pro iis quae ipsius iussu mihi septimo quoque die nuntiantur. Spero illustrissimum <span class=\"upername\">baronem Oxenstiernam</span> brevi Osnabrugae fore. Tunc ad Excellentias vestras communiter scribam. De controversia Danica nihil in\npublico locutus sum, quia res maioris momenti est quam quae sine mandatis specialibus tractari debeat.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.270\">Hic magna flant de quatuor magnis exercitibus, in Italia, in Catalania, in Alsatia, in Picardia, sed initia adhuc tenuia sunt et lenta. Videntur hi sperare tutos se ab hostibus fore, quod eorum partem in se tracturus sit <span class=\"rpername\" title=\"R\u00e1k\u00f3czi, Gy\u00f6rgy I (1593-1648)\">Ragotskius</span>, partem Danus ad se advocaturus. Gaudeo legatos Gallicos Excellentiae vestrae scripsisse ut oportet. Magnos processus nobis nec Galli optant, nec Batavi. Osnabrugam venturos arbitror e Germania electorum legatos, non et aliorum principum aut etiam civitatum.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.150\">Deus, illustrissime domine, Excellentiam vestram bono publico servet,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.013\">Excellentiae vestrae serviturus semper,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 19 Martii 1644.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.074\">Dominus <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marinus</span> flebiliter queritur se ab annis quatuor pecunias non accepisse; est autem exul ac proinde impar longis impendiis.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.103\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Salvius, Johan Adler (1590-1652)\">Joanni Salvio</span>.</p>\n</div>\n"
+}

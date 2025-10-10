@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-11-04 (H\u00f6pfner, Heinrich - Groot, Hugo de)",
+                "id": "groo001/3330"
+            },
+            {
+                "score": "83%",
+                "title": "1633-12-21 (Witten, Johan - Groot, Hugo de)",
+                "id": "groo001/1903"
+            },
+            {
+                "score": "83%",
+                "title": "1636-08-05 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/2701"
+            },
+            {
+                "score": "83%",
+                "title": "1612-02-06 (Casaubonus, Isaac - Groot, Hugo de)",
+                "id": "groo001/0223"
+            },
+            {
+                "score": "83%",
+                "title": "1640-02-18 (Appelboom, Harald Andersson - Groot, Hugo de)",
+                "id": "groo001/4514"
+            },
+            {
+                "score": "83%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "83%",
+                "title": "1621-09-09 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0686"
+            },
+            {
+                "score": "82%",
+                "title": "1608-12-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0150"
+            },
+            {
+                "score": "82%",
+                "title": "1635-08-10 (Oxenstierna, Axel - Groot, Hugo de)",
+                "id": "groo001/2229"
+            },
+            {
+                "score": "82%",
+                "title": "1624-04-25 (Groot, Hugo de - Aligre, \u00c9tienne d')",
+                "id": "groo001/0896"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "temporis"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "H\u00f6pfner, Heinrich (1583-1642)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Leipzig (de)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/3330",
+        "extra": {},
+        "date": "1637-11-04",
+        "language": "Latin"
+    },
+    "pid": "groo001/3330",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.038\">Magnifice et nominatissime vir, domine et fautor plurimum colende,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.159\">Saepe mihi gratulor de temporis illo articulo, quo annis abhinc quatuor Hamburgi datum est magnificentiae Tuae innotescere.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.018\">Vere namque et sine fuco assero nihil iucundius fuisse quam illud <span class=\"i\">\u03c0\u03bf\u03bb\u03c5\u03b9\u03c3\u03c4\u03bf\u03f1\u1f77\u03b1\u03c2 \u03c0\u03b5\u03c0\u03b1\u03b9\u03b4\u03b5\u03c5\u03bc\u1f73\u03bd\u03b7\u03c2</span> nectar degustare.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.067\">Nunc defectum vivi affatus compenso muta instructione, quam scripta vestra mihi foenerant, velut exoptatissima reconditae doctrinae promtuaria.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.259\">Interim vicem veneratione tui praestantem delegavi privigno meo, <span class=\"upername\">Christiano Hanemanno</span>, qui, ad felicius pertexentium studium cum adtractus est medicum, peragrato Belgio et Anglia nuper in Galliam concessit.</p>\n<p lang=\"la\" n=\"p6\" r=\"1.377\">Huic in mandatis dedi, ut Mag. Tuae meis verbis quam officiosissime salutatae cultum suum nuncupet atque obsequium.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.231\">Admitte itaque, vir summe, bonae mentis iuvenem, famae tuae admiratorem, et consiliis monitisque iuva. Cogitat in eo regno plusculum temporis insumere\nprout tulerint vires patrimonii, hisce bellorum motibus non parum attenuatae. Quod si ferret occasio, ut cum tempore posset nobilium sive indigenarum sive advenarum studiis et peregrinationi praecipi, profecto in magna suae felicitationis parte collocaret istam promotionem.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.082\">Vale et salve, vir celeberrime.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p9\" r=\"1.359\"><span class=\"upername\">Lipsiae</span>, 4 Novemb. anno 1637.</p>\n<p lang=\"la\" n=\"p10\" r=\"1.239\">Magnif. T. studiosiss.\n<br/><span class=\"rpername\" title=\"H\u00f6pfner, Heinrich (1583-1642)\">Heinricus H\u00f6pffnerus</span> d.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"it\" n=\"p11\" r=\"1.128\"><span class=\"i\">Adres:</span> Viro magnifico et celeberrimo domino <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugoni Grotio</span> domino et fautori suo plurimum colendo.</p>\n<p lang=\"de\" n=\"p12\" r=\"1.122\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Hofnerus, 4 Nov. 1637.</p>\n</div>\n"
+}

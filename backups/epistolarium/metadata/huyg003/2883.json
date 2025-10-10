@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "nevens"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1694-12-27 (Huygens, Christiaan - Leers, Arnout)",
+                "id": "huyg003/2883"
+            },
+            {
+                "score": "72%",
+                "title": "1693-04-19 (Huygens, Christiaan - Volder, Burchardus de)",
+                "id": "huyg003/2802"
+            },
+            {
+                "score": "72%",
+                "title": "1679-06-13 (Leeuwenhoek, Antoni van - Grew, Nehemiah)",
+                "id": "leeu027/0048"
+            },
+            {
+                "score": "71%",
+                "title": "1700-06-14 (Leeuwenhoek, Antoni van - Sloane, Hans)",
+                "id": "leeu027/0212"
+            },
+            {
+                "score": "71%",
+                "title": "1693-12-08 (Leeuwenhoek, Antoni van - Waller, Richard)",
+                "id": "leeu027/0128"
+            },
+            {
+                "score": "71%",
+                "title": "1707-07-12 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0269"
+            },
+            {
+                "score": "71%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            },
+            {
+                "score": "70%",
+                "title": "1629-09-11 (Dimmer, Erik - Huygens, Constantijn)",
+                "id": "huyg001/0467"
+            },
+            {
+                "score": "70%",
+                "title": "1643-07-18 (Descartes, Ren\u00e9 - Brandt, Geraert)",
+                "id": "desc004/6394"
+            },
+            {
+                "score": "70%",
+                "title": "1679-11-20 (Leeuwenhoek, Antoni van - Hooke, Robert)",
+                "id": "leeu027/0053"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1694-12-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "?",
+        "recipient": "Leers, Arnout (fl. 1694)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2883",
+        "language": "Dutch"
+    },
+    "pid": "huyg003/2883",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Haghe den 27 Dec. '94.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Mijn Heer <span class=\"rpername\" title=\"Leers, Arnout (fl. 1694)\">Leers</span>.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.337\">Ick send hier nevens weder het pack met Fransche prenten, in welcke ick niets gevonden heb dat van mijn gaedingh is. Ick ben te laet gekomen, soo ick wel sien kan aen de lijst die UE aen de Heer <span class=\"rpername\" title=\"Doublet, Philips (1633-1707)\">van St. Annelant</span> gesonden heeft.\nIck sende oock hier nevens het boeck van <span class=\"rpername\" title=\"Renaldini, Carlo (1615-1698)\">Renaldini</span>, en bedanckende UE voor 't gesicht van alles, blijve</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p4\" r=\"1.136\">UE dienstw. dienaer <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Chr. Huygens</span>.</p>\n</div>\n</div>\n"
+}

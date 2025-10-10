@@ -1,0 +1,79 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-07 (Groot, Hugo de - Corvinus, Johannes Arnoldi)",
+                "id": "groo001/4458"
+            },
+            {
+                "score": "83%",
+                "title": "1643-02-14 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6086"
+            },
+            {
+                "score": "83%",
+                "title": "1612-04-04 (Groot, Hugo de - Casaubonus, Isaac)",
+                "id": "groo001/0234"
+            },
+            {
+                "score": "82%",
+                "title": "1635-03-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2038"
+            },
+            {
+                "score": "82%",
+                "title": "1633-11-16 (Groot, Hugo de - Aubery du Maurier, Louis)",
+                "id": "groo001/1892"
+            },
+            {
+                "score": "82%",
+                "title": "1621-07-22 (Vossius, Gerardus Johannes - Groot, Hugo de)",
+                "id": "groo001/0668"
+            },
+            {
+                "score": "82%",
+                "title": "1610-04-04 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0194"
+            },
+            {
+                "score": "82%",
+                "title": "1617-04-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/0507"
+            },
+            {
+                "score": "82%",
+                "title": "1639-09-19 (Groot, Hugo de - Casaubonus, Mericus)",
+                "id": "groo001/4301"
+            },
+            {
+                "score": "82%",
+                "title": "1635-03-23 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/2025"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "lex",
+            "actionis",
+            "naturae",
+            "agere"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Corvinus, Johannes Arnoldi (1582-1650)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Amsterdam (nl)]",
+        "pid": "groo001/4458",
+        "extra": {},
+        "date": "1640-01-07",
+        "language": "Latin"
+    },
+    "pid": "groo001/4458",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.015\">Vir clarissime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.155\">Vidi cum gaudio reducem ab itinere filium Cl.<span class=\"sup\">is</span> v.<span class=\"sup\">ae</span>, cui pro vetere nostra amicitia\nomnia erunt exposita, quae meae erunt facultatis. In negotiis etiam ipsi commendatis mea commendatio consiliumque non deerit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.337\">Erotemata tua vidi, sed multis partibus mutila corruptis aut amissis paginis non paucis. Laudo tamen ordinem et \u03c4\u1f78 \u03c3\u03b1\u03c6\u03b7\u03bd\u1f73\u03c2 judicans tanquam \u1f10\u03be \u1f44\u03bd\u03c5\u03c7\u03bf\u03c2 \u03bb\u1f73\u03bf\u03bd\u03c4\u03b1.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.238\">De permissione quod scripsi hunc sensum habet: Lex, quae id permittit, quod jure naturae ac gentium licet, nihil in ea re agit, tantum abstinet agere quod agere poterat, id est non prohibet, id intellige: nisi lex aliqua civilis prior idem interdixerit. Post id enim si quid lex sinat fieri, ea non tam permissio vocatur quam derogatio legis aut solutio a lege, quae vulgo dispensatio dicitur. Lex quoque naturae cum permittere aliquid dicitur, id nihil est aliud quam non prohibere, quae est negatio actionis, non actio, sed ad actionis genus reducitur eo modo, quo punctum ad quantitatem, zero ad numerum.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.273\">Christus Patiens, juvenilis mea tragoedia, nuper a <span class=\"upername\">Sandesio</span>, po\u00ebta optimo, versa est in Anglicum sermonem et dedicata regi. Multa misi in terras vestras, quae lucem exspectant, futuram eam pulchriorem, si Cl. v.<span class=\"sup\">ae</span> placeat nostris foetibus obstetricari.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.193\">Vale, vir doctissime atque optime.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.158\">Cl. vestrae addictissimus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.069\">VII die Januarii anni MDCXL, quem Cl. V. omnibusque ei caris felicem precor.</p>\n</div>\n</div>\n"
+}

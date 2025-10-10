@@ -1,0 +1,91 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f4d"
+            },
+            {
+                "score": "69%",
+                "title": "1630-04-30 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0019"
+            },
+            {
+                "score": "69%",
+                "title": "1646-02 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/7520"
+            },
+            {
+                "score": "68%",
+                "title": "1652-10-29 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0130"
+            },
+            {
+                "score": "68%",
+                "title": "1619-03-26 (Descartes, Ren\u00e9 - Beeckman, Isaac)",
+                "id": "desc004/1002"
+            },
+            {
+                "score": "68%",
+                "title": "1657-11-02 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/0424"
+            },
+            {
+                "score": "67%",
+                "title": "1652-11-07 (Huygens, Christiaan - Schooten, Frans van)",
+                "id": "huyg003/0135b"
+            },
+            {
+                "score": "67%",
+                "title": "1629-06 (Beeckman, Isaac - Mersenne, Marin)",
+                "id": "beec002/0015"
+            },
+            {
+                "score": "67%",
+                "title": "? (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/1f1a"
+            },
+            {
+                "score": "67%",
+                "title": "1652-03-15 (Huygens, Christiaan - Sancto Vincentio, Gregorius a)",
+                "id": "huyg003/0122"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "appendi",
+            "crassitiei",
+            "duplo",
+            "faciant",
+            "alteri",
+            "debent",
+            "faciat",
+            "caeteris"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "?",
+        "senderLoc": "?",
+        "recipientLoc": "?",
+        "pid": "desc004/1f4d",
+        "extra": {
+            "alt_id": [
+                "?",
+                "AM1-412-f4d",
+                "AT476qua"
+            ]
+        },
+        "date": "?",
+        "language": "Latin"
+    },
+    "pid": "desc004/1f4d",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"la\" n=\"p1\" r=\"1.255\">Quantum ad nervos ejudem crassitiei, quibus aequalia\npondera appensa sunt, non possunt non edere sonos qui se\nhabeant inter se ut eorum longitudines, ita scilicet ut duplo\nlongior faciat 8<span class=\"sup\">am</span>, triplo 12, quadruplo 15<span class=\"sup\">am</span>, quintuplo\n17<span class=\"sup\">am</span> majorem, et sic de caeteris. Quod si tibi non successit,\nfuit inaequalitas in crassitie nervorum, aut in qu\u00e2piam ali\u00e2\nre. Sed, ut duo nervi ejusdem longitudinis et crassitiei\nfaciant octavam, debent uni appendi quatuor librae, et alteri\nuna; et ut faciant 12<span class=\"sup\">am</span>, debent uni appendi novem, alteri\nuna, et sic de caeteris. C\u00f9m vero nervus unus est altero\nduplo crassior, debet ei appendi duplum pondus, ut faciat\nunisonum, etc.</p>\n</div>\n"
+}

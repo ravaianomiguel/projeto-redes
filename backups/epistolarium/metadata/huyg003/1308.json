@@ -1,0 +1,76 @@
+{
+    "keywords": {
+        "words": [
+            "escrit"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-01-05 (Huygens, Christiaan - Sluse, Ren\u00e9 Fran\u00e7ois de)",
+                "id": "huyg003/1308"
+            },
+            {
+                "score": "65%",
+                "title": "1664-06-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1234"
+            },
+            {
+                "score": "64%",
+                "title": "1664-06-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1238"
+            },
+            {
+                "score": "64%",
+                "title": "1661-07-28 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0880"
+            },
+            {
+                "score": "64%",
+                "title": "1661-07-21 (Huygens, Christiaan - Th\u00e9venot, Melchis\u00e9dec)",
+                "id": "huyg003/0877"
+            },
+            {
+                "score": "64%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            },
+            {
+                "score": "64%",
+                "title": "1689-09-20 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2548"
+            },
+            {
+                "score": "64%",
+                "title": "1656-06-08 (Huygens, Christiaan - Chapelain, Jean)",
+                "id": "huyg003/0299"
+            },
+            {
+                "score": "63%",
+                "title": "1664-06-09 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1236"
+            },
+            {
+                "score": "63%",
+                "title": "1660-08-08 (Brunetti, Cosimo - Huygens, Christiaan)",
+                "id": "huyg003/0768"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-01-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Li\u00e8ge (be)]",
+        "recipient": "Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1308",
+        "language": "French"
+    },
+    "pid": "huyg003/1308",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Sluse, Ren\u00e9 Fran\u00e7ois de (1622-1685)\">Slusio</span>.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">5 Janvier 1665.</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.281\">Escrit en Angleterre sur ce qu'il vouloit scavoir de <span class=\"rpername\" title=\"Hobbes, Thomas (1588-1679)\">Hobbes</span>, point eu response la dessus, escrit derechef.\nGraces du soin des lettres. <span class=\"rpername\" title=\"Campani, Matteo (1620-)\">Campani</span> me montre une autre voie. Palinodiam canere <span class=\"rpername\" title=\"Fabri, Honor\u00e9 (1607-1688)\">Fabrium</span>. observationem denuo mittere. Observatio mea cometae. telescopia parum juvant.</p>\n</div>\n"
+}

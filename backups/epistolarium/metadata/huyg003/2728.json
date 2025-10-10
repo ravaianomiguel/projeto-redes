@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1692-01-10 (Leibniz, Gottfried Wilhelm - Huygens, Christiaan)",
+                "id": "huyg003/2728"
+            },
+            {
+                "score": "78%",
+                "title": "1666-04-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1530"
+            },
+            {
+                "score": "77%",
+                "title": "1663-12-09 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1178"
+            },
+            {
+                "score": "77%",
+                "title": "1669-03-30 (Huygens, Christiaan - Hamel, Jean Baptiste du)",
+                "id": "huyg003/1719"
+            },
+            {
+                "score": "77%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "77%",
+                "title": "1682-11-19 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2284"
+            },
+            {
+                "score": "77%",
+                "title": "1690-05-10 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2587"
+            },
+            {
+                "score": "77%",
+                "title": "1683-07-22 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2307"
+            },
+            {
+                "score": "77%",
+                "title": "1670-10-31 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1819"
+            },
+            {
+                "score": "76%",
+                "title": "1682-10-01 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/2279"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1692-01-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Hannover (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Leibniz, Gottfried Wilhelm (1646-1716)",
+        "pid": "huyg003/2728",
+        "language": "French"
+    },
+    "pid": "huyg003/2728",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.659\">Ma derniere vous aura est\u00e9 rendue, ou j'ay repondu aux vostres; et je m'y rapporte; repetant les bons souhaits que j'ay faits.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.335\">Maintenant j'oserois bien vous supplier de me faire la grace de faire tenir la cy-jointe \u00e0 M. le <span class=\"upername\">Comte de Windischgraz</span> Ambassadeur de l'Empereur, qui se trouve \u00e0 la Haye.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.891\">J'ay fait scavoir \u00e0 Messieurs de Leipzig que vous pourri\u00e9s bien leur faire l'honneur de leur communiquer quelque chose touchant la Musique, pour estre mis dans leur journal.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.328\">Je suis avec zele</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p6\" r=\"1.479\">Monsieur\n<br/>Vostre treshumble et tresobeissant serviteur\n<br/><span class=\"rpername\" title=\"Leibniz, Gottfried Wilhelm (1646-1716)\">Leibniz</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Hanover ce 31 de decembre vieux style 1691.</p>\n</div>\n</div>\n"
+}

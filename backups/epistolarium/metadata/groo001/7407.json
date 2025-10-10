@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-04-08 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/7407"
+            },
+            {
+                "score": "89%",
+                "title": "1635-08-02 (Groot, Hugo de - Slupecki de Konary, Jerzy)",
+                "id": "groo001/2216"
+            },
+            {
+                "score": "89%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "89%",
+                "title": "1644-12-24 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/7212"
+            },
+            {
+                "score": "89%",
+                "title": "1643-01-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6030"
+            },
+            {
+                "score": "89%",
+                "title": "1642-03-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5656"
+            },
+            {
+                "score": "88%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "88%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "88%",
+                "title": "1628-02-11 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1222"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-22 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/4845"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "ordines",
+            "ecclesiae",
+            "magna"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/7407",
+        "extra": {},
+        "date": "1645-04-08",
+        "language": "Latin"
+    },
+    "pid": "groo001/7407",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.154\">De Anthologia scripsi domino <span class=\"upername\">Vossio</span> meam sententiam: desiderare me ut forma editionis sit quales Stobaeanorum et Excerptorum. Bicolumnia paginarum nemo hic probat.\nDeinde chartae parcit <span class=\"rpername\" title=\"Blaeu, publishers (Amsterdam)\">Blavius</span>, cuius aliquid manere purum utile est lectoribus.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.305\">Miror quod Foederati Ordines, ideo quod privilegia sua non dederunt, Societatem Indicanam interfectam putant. Vidi edictum Traiectinum de bonis ecclesiae. Disputant inter se Ordines et ministri de rebus, in quas hi nihil habent iuris, illi non multum. Evenit in Anglia quod futurum praedixi, ut numerus sectarum in immensum excresceret.\nMileterius\nse ecclesiae episcopali addixit; idem facturus <span class=\"upername\">Codurcus</span>, et rationes edent. Liturgia Anglicana ab eruditis omnibus habita semper est optima.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.230\">Ad me <span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">regina Suediae</span> scripsit cum magna mei laudatione et promissis magnis. Magna etiam mihi fidei et prudentiae testimonia dedit in literis ad reginam regentem. Exspecto, ecquid ab Osnabruga sim accepturus. Id si non venit, velim navi bona et instructa nautis oceani septentrionalis peritis aut recta proficisci Gothenburgum, aut certe Hamburgum, et inde ut potero. Scio terra marive multa posse timeri infesta, sed Deus, ut solet, mihi aderit. Per Batavos transire multis causis nolim.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.316\"><span class=\"rpername\" title=\"Losecaat, Frederik van (1583-1669)\">Losecatios</span> resalutari velim, sed et uxorem, liberos et amicos,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.430\">tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Lutetiae, 8 Aprilis 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.125\"><span class=\"i\">Adres (volgens de uitgave der Epist.):</span> <span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmo Grotio</span>, iurisconsulto.</p>\n</div>\n"
+}

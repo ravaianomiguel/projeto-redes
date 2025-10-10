@@ -1,0 +1,97 @@
+{
+    "keywords": {
+        "words": [
+            "quantit\u00e8",
+            "aab",
+            "terminaison",
+            "progression",
+            "bba",
+            "multipli\u00e8",
+            "proposition",
+            "compos\u00e9e",
+            "termes",
+            "auteur",
+            "seconds",
+            "esgale",
+            "analytiquement",
+            "convergente",
+            "methode",
+            "bbm",
+            "aabz",
+            "premiers",
+            "septiesme",
+            "esgal"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1668-07-02 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1647"
+            },
+            {
+                "score": "70%",
+                "title": "1687-06-24 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2465"
+            },
+            {
+                "score": "69%",
+                "title": "1668-11-12 (Huygens, Christiaan - Gallois, Jean)",
+                "id": "huyg003/1669"
+            },
+            {
+                "score": "69%",
+                "title": "1691-04-09 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/2673"
+            },
+            {
+                "score": "69%",
+                "title": "1638-06 (Descartes, Ren\u00e9 - Hardy, Claude)",
+                "id": "desc004/2159"
+            },
+            {
+                "score": "68%",
+                "title": "1690-12-19 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2643"
+            },
+            {
+                "score": "66%",
+                "title": "1691-04-03 (Huygens, Christiaan - Fatio de Duillier, Nicolas)",
+                "id": "huyg003/2672"
+            },
+            {
+                "score": "66%",
+                "title": "1687-12-22 (Fatio de Duillier, Nicolas - Huygens, Christiaan)",
+                "id": "huyg003/LXXIV"
+            },
+            {
+                "score": "65%",
+                "title": "1687-05 (Fatio de Duillier, Nicolas - ?)",
+                "id": "huyg003/2460"
+            },
+            {
+                "score": "65%",
+                "title": "1693-02-12 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2787"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1668-07-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/1648"
+        ],
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Gallois, Jean (1632-1707)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1647",
+        "language": "French"
+    },
+    "pid": "huyg003/1647",
+    "text": "\n<div class=\"letter\">\n<p lang=\"it\" n=\"p1\" r=\"1.142\">Examen de \u2018Vera Circuli & Hyperboles Quadratura, in propri\u00e2 su\u00e2 proportionis specie inventa & demonstrata \u00e0 <span class=\"upername\">Jacobo Gregorio</span> Scoto, in 4<span class=\"sup\">o</span>. Patavii.\u2019</p>\n\n<p lang=\"fr\" n=\"p2\" r=\"1.279\">I. Dans la 11 Proposition qui contient cette Demonstration pretendu\u00eb, l'Auteur dit que <span class=\"i\">Si la terminaison des grandeurs propos\u00e9es est compos\u00e9e analytiquement</span>\n<span class=\"i\">des termes premiers</span> a<span class=\"sup\">3</span> + a<span class=\"sup\">2</span>b, & ab<span class=\"sup\">2</span> + b<span class=\"sup\">3</span>, <span class=\"i\">elle sera aussi compos\u00e9e analytiquement & de la mesme maniere des termes seconds</span> ba<span class=\"sup\">2</span> + bba & 2 b<span class=\"sup\">2</span>a. Mais encore que cela soit vray, lors que la terminaison est trouv\u00e9e par la methode qu'il enseigne, on n'en peut pas tirer une conclusion generale; \u00e0 moins que de supposer qu'on ne peut trouver que par sa methode la terminaison d'une suite de grandeurs, qu'il appelle <span class=\"i\">convergentes</span>, ou que si on la trouve par une autre voye, on la pourra aussi trouver par sa methode; ce qu'il n'a pas demontr\u00e8.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.293\">II. L'Auteur avance immediatement apres <span class=\"i\">qu'il n'y a aucune quantit\u00e8 qui puisse estre compos\u00e9e analytiquement & de mesme maniere</span>, <span class=\"i\">des termes</span> a<span class=\"sup\">3</span> + aab, aab + b<span class=\"sup\">3</span>, <span class=\"i\">& des termes</span> aab + bba, 2 bba. Cependant cette quantit\u00e8 se trouve par la methode mesme qu'il enseigne dans la septiesme Proposition: Et en voicy la maniere. Il faut premierement chercher une quantit\u00e8 par laquelle ayant multipli\u00e8 <span class=\"i\">a</span><span class=\"sup\">3</span> + <span class=\"i\">aab</span>, & ajoutant au produit le produit de <span class=\"i\">aab</span> + <span class=\"i\">b</span><span class=\"sup\">3</span> multipli\u00e8 par une quantit\u00e8 donn\u00e8 <span class=\"i\">m</span>, la somme soit la mesme que celle de ces deux autres produits, l'un de <span class=\"i\">aab</span> + <span class=\"i\">bba</span> multipli\u00e8 par la mesme quantit\u00e8 cherch\u00e9e, l'autre de 2<span class=\"i\">bba</span> multipli\u00e8 par la quantit\u00e8 donn\u00e9e <span class=\"i\">m</span>. Suppos\u00e8 donc que cette quantit\u00e8 soit esgale \u00e0 <span class=\"i\">z</span>; il faudra que <span class=\"i\">a</span><span class=\"sup\">3</span><span class=\"i\">z</span> + <span class=\"i\">aabz</span> + <span class=\"i\">abbm</span> + <span class=\"i\">b</span><span class=\"sup\">3</span><span class=\"i\">m</span> soit esgal \u00e0 <span class=\"i\">aabz</span> + <span class=\"i\">bbaz</span> + 2<span class=\"i\">bbam</span>, &<span class=\"i\">z</span> esgal \u00e0 <span class=\"i\">bbm</span> / <span class=\"i\">aa</span> + <span class=\"i\">ab</span>\u2236 Et il est certain que soit qu'on multiplie cette quantit\u00e8 <span class=\"i\">bbm</span> / <span class=\"i\">aa</span> + <span class=\"i\">ab</span> par <span class=\"i\">a</span><span class=\"sup\">3</span> + <span class=\"i\">aab</span>, & qu'on ajoute <span class=\"i\">abb</span> + <span class=\"i\">b</span><span class=\"sup\">3</span> multipli\u00e8 par <span class=\"i\">m</span>, soit qu'on la multiplie par\n<span class=\"i\">aab</span> + <span class=\"i\">bba</span>, & qu'on ajoute 2<span class=\"i\">bbam</span>, elle fait tousjours la mesme quantit\u00e8 2<span class=\"i\">abbm</span> + <span class=\"i\">b</span><span class=\"sup\">3</span><span class=\"i\">m</span>; & par consequent cette derniere quantit\u00e8 est compos\u00e9e de mesme maniere des premiers & des seconds termes de la progression convergente propos\u00e9e; ce que l'Auteur a cru ne se pouvoir faire.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.252\">III. Or cette quantit\u00e8 2<span class=\"i\">abbm</span> + <span class=\"i\">b</span><span class=\"sup\">3</span><span class=\"i\">m</span> estant donn\u00e9e, si l'on s'en sert pour chercher la terminaison de la progression propos\u00e9e suivant la methode que l'Auteur\nenseigne dans la septiesme Proposition & dans la 10, on trouvera qu'elle seroit esgale \u00e0 3<span class=\"i\">aab</span><span class=\"sup\">3</span> + <span class=\"i\">ab</span><span class=\"sup\">4</span> + 2<span class=\"i\">a<span class=\"sup\">3</span>bb</span> / <span class=\"i\">bb</span> + <span class=\"i\">ab</span> + <span class=\"i\">aa</span>: & en supposant <span class=\"i\">a</span> = 1, &<span class=\"i\">b</span> = 2 cette terminaison, qui signifie en ce cas un secteur de cercle contenant le tiers du cercle entier, seroit esgale \u00e0 48/7; & le premier terme de sa progression <span class=\"i\">a</span><span class=\"sup\">3</span> + <span class=\"i\">aab</span>, qui signifie le tiers d'un triangle equilateral inscrit dans le mesme cercle, seroit esgal \u00e0 3; de sorte que la proportion du cercle au triangle equilateral inscrit seroit comme 48/7 \u00e0 3, c'est \u00e0 dire comme 16 \u00e0 7. Cependant il est facile de voir que toutes ces proportions ne sont pas veritables.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.355\">IV. Si l'on examine pourquoy la terminaison se rencontre quelquefois veritable par la methode de l'Auteur, comme dans la 7 Proposition, & quelquefois ne l'est pas; on trouvera que cela vient de ce que le probleme de la 10 Proposition n'est pas bien resolu. Car ce n'est pas assez pour trouver la terminaison d'une progression convergente, d'avoir trouv\u00e8 une quantit\u00e8 qui soit compos\u00e9e de mesme maniere des premiers & des seconds termes: cela n'estant veritable que lors que cette quantit\u00e8 se trouve sans qu'on ait besoin de chercher la quantit\u00e8 appell\u00e9e <span class=\"i\">z</span> dans la 7 Proposition; ou lors que la mesme quantit\u00e8 n'est compos\u00e9e d'aucune quantit\u00e8 qui entre dans les termes de la progression, comme il arrive dans cette Proposition 7, o\u00f9 <span class=\"i\">z</span> est esgale \u00e0 <span class=\"i\">me</span>/<span class=\"i\">d</span>. Car l'Auteur en mettant <span class=\"i\">z</span> esgale \u00e0 <span class=\"i\">mae</span>-<span class=\"i\">mbe</span>/<span class=\"i\">ad</span>-<span class=\"i\">bd</span> semble n'avoir pas remarqu\u00e8 que la division se pouvoit faire par <span class=\"i\">a</span>-<span class=\"i\">b</span>.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.356\">Dans l'exemple qu'il apporte dans la Proposition 10, ce n'est pas la quantit\u00e8 <span class=\"i\">z</span> que l'on cherche, mais il y appelle <span class=\"i\">z</span> la terminaison mesme: o\u00f9 il faut remarquer en passant que cet exemple est allegu\u00e8 hors de propos. Car la progression dont les premiers termes sont <span class=\"i\">a</span>, <span class=\"i\">b</span>, & les seconds \u221a <span class=\"i\">a</span>, <span class=\"i\">b</span>, <span class=\"i\">aa</span>/\u221a<span class=\"i\">ab</span> n'est pas une progression convergente & n'a point de terminaison quoyque l'Auteur y en trouve une.</p>\n</div>\n"
+}

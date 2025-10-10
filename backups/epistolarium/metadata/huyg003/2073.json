@@ -1,0 +1,81 @@
+{
+    "keywords": {
+        "words": [
+            "oldenburg",
+            "justice",
+            "hook",
+            "imprim\u00e9",
+            "entierement",
+            "occasion"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-11-18 (Brouncker, William - Huygens, Christiaan)",
+                "id": "huyg003/2073"
+            },
+            {
+                "score": "78%",
+                "title": "1669-03-30 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1721"
+            },
+            {
+                "score": "77%",
+                "title": "1668-12 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1683"
+            },
+            {
+                "score": "77%",
+                "title": "1665-06-26 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1421"
+            },
+            {
+                "score": "77%",
+                "title": "1674-05-15 (Huygens, Christiaan - Oldenburg, Henry)",
+                "id": "huyg003/1991"
+            },
+            {
+                "score": "77%",
+                "title": "1675-08-28 (Nyert, Pierre de - Huygens, Christiaan)",
+                "id": "huyg003/2051"
+            },
+            {
+                "score": "77%",
+                "title": "1675-01-12 (Oldenburg, Henry - Huygens, Christiaan)",
+                "id": "huyg003/2009"
+            },
+            {
+                "score": "77%",
+                "title": "1665-04-10 (Moray, Robert - Huygens, Christiaan)",
+                "id": "huyg003/1386"
+            },
+            {
+                "score": "76%",
+                "title": "1665-03-27 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1362"
+            },
+            {
+                "score": "76%",
+                "title": "1661-10-06 (Huygens, Christiaan - Habert de Montmort, Henri Louis)",
+                "id": "huyg003/0904"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-11-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "London (gb)",
+        "recipientLoc": "Paris (fr)",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Brouncker, William (1620-1684)",
+        "pid": "huyg003/2073",
+        "language": "French"
+    },
+    "pid": "huyg003/2073",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">A Londres le 8 Nov. 75.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p3\" r=\"1.385\">Bien que i'estois entierement satisfait de l'innocence de M. <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span> en tout ce que M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> luy a voulu imputer; si est ce pourtant que ie vous remercie tres-affectionement de ce qu'il vous a pl\u00fb m'escrire en son endroit et pour sa vindication, dont ie me serviray \u00e0 toute occasion pour luy rendre justice. Ces passages severes, dont vous faitez mention, ont est\u00e9 effac\u00e9s, et le Postscript corrig\u00e9 en plusieurs endroits, (quoy que non pas tant qu'il falloit) devant que l'imprim\u00e9 fut debit\u00e9, et M. <span class=\"rpername\" title=\"Oldenburg, Henry (1619-1677)\">Oldenburg</span> s'est rendu \u00e0 soy mesme quelque justice dans les Transactions nouuellement publi\u00e9es.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.497\">Quant \u00e0 vous mesmes, Monsieur, quoyque rien de ce que M. <span class=\"rpername\" title=\"Hooke, Robert (1635-1703)\">Hook</span> puisse ou dire ou faire, soit capable de deroger de vostre reputation, qui estez trop conu \u00e0 tous les scavans de l'Europe par vos rares Inventions et excellentes pieces donn\u00e9es au monde, i'ay neantmoins tasch\u00e9 \u00e0 cete occasion de vous faire icy toute justice,\nen alleguant ma propre experience de l'insuffisance de sa montre, et de ce qu'il l'auoit entierement abandonn\u00e9 jusques \u00e0 ce que l'imprim\u00e9 de la vostre apparut icy; et en y adjoustant la grande difference qui se trouue entre elles; de sorte qu'il n'y manque rien que de produire vne des vostres qui soit complete, laquelle ie vous prie de vouloir me faire tenir le plus promptement, que vous pourrez; ie veux dire, vne d'or, la voulant mettre entre les mains de son Altesse Royale qui a eu vostre premiere, laquelle luy plaisoit bien, mais qu'elle s'arresta souvent (quoy que nous puissions faire,) et manqua des minutes, qu'on desire fort icy. Au reste, vous pouuez estre persuad\u00e9, que ie suis</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.470\">Monsieur\n<br/>Vostre tres humble et tres affection\u00e9 serviteur <span class=\"rpername\" title=\"Brouncker, William (1620-1684)\">Brouncker</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p6\" r=\"1.498\">A Monsieur\n<br/>Monsieur <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christian Hugens de Zulichem</span>, dans la Bibliotheque du Roy \u00e0 Paris.\n<br/>10 \u03b2</p>\n</div>\n"
+}

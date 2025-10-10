@@ -1,0 +1,76 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1637-09~ (Sandilands, James - Huygens, Constantijn)",
+                "id": "huyg001/1709"
+            },
+            {
+                "score": "74%",
+                "title": "1639-09-28 (Essen, Hendrik van - Huygens, Constantijn)",
+                "id": "huyg001/2248"
+            },
+            {
+                "score": "71%",
+                "title": "1636-04-15 (Huyghens, Rutger - Huygens, Constantijn)",
+                "id": "huyg001/1375"
+            },
+            {
+                "score": "62%",
+                "title": "1636-10-18 (Ploos van Amstel, Adriaan - Huygens, Constantijn)",
+                "id": "huyg001/1486"
+            },
+            {
+                "score": "61%",
+                "title": "1636-05-23 (Hilten, Anthonie van - Huygens, Constantijn)",
+                "id": "huyg001/1388"
+            },
+            {
+                "score": "61%",
+                "title": "1647-07-12 (Nannir, J. - Huygens, Constantijn)",
+                "id": "huyg001/4621"
+            },
+            {
+                "score": "61%",
+                "title": "1641-09-18 (Vosbergen, Caspar van - Huygens, Constantijn)",
+                "id": "huyg001/2861"
+            },
+            {
+                "score": "60%",
+                "title": "1642-06-03 (Gent, Barthold van - Huygens, Constantijn)",
+                "id": "huyg001/3008"
+            },
+            {
+                "score": "60%",
+                "title": "1645-10-25 (Caron, Fran\u00e7ois - Huygens, Constantijn)",
+                "id": "huyg001/4172"
+            },
+            {
+                "score": "60%",
+                "title": "1638-08-07 (Callenfels, Hartmann Gottfried - Huygens, Constantijn)",
+                "id": "huyg001/1915"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "neef"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Sandilands, James (fl. 1637-1638)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Breda, Ginneken (nl)]",
+        "pid": "huyg001/1709",
+        "extra": {},
+        "date": "1637-09~",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/1709",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.408\">Nu <span class=\"upername\">kapitein Williamson</span> dood is, zou ik gaarne zien, dat mijn neef, die nu mijne compagnie commandeert, hem opvolgde, en dat de heer <span class=\"upername\">Hume</span> in plaats van mijn neef kwam.</p>\n<div class=\"closer\">\n<p lang=\"en\" n=\"p2\" r=\"1.582\">From the Hague, this morning.</p>\n</div>\n</div>\n"
+}

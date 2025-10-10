@@ -1,0 +1,83 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-05-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5731"
+            },
+            {
+                "score": "80%",
+                "title": "1643-01-29 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6061"
+            },
+            {
+                "score": "80%",
+                "title": "1642-06-12 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5744"
+            },
+            {
+                "score": "80%",
+                "title": "1643-05-14 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6213"
+            },
+            {
+                "score": "79%",
+                "title": "1644-05-19 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6869"
+            },
+            {
+                "score": "79%",
+                "title": "1644-01-21 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6661"
+            },
+            {
+                "score": "78%",
+                "title": "1642-04-10 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5672"
+            },
+            {
+                "score": "78%",
+                "title": "1641-02-20 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/5068"
+            },
+            {
+                "score": "78%",
+                "title": "1644-05-26 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/6878"
+            },
+            {
+                "score": "78%",
+                "title": "1640-03-22 (Marin, Charles - Groot, Hugo de)",
+                "id": "groo001/4566"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "republique",
+            "combattans",
+            "argent",
+            "horn",
+            "soldats",
+            "venise",
+            "passage",
+            "grisons"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Marin, Charles (-1651)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Z\u00fcrich (ch)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "groo001/5731",
+        "extra": {},
+        "date": "1642-05-29",
+        "language": "French"
+    },
+    "pid": "groo001/5731",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.493\">Croyant que monsieur le <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">mareschal Horn</span> sera desja \u00e0 Paris, je vous addresse son paquet cy-joinct et attend[s] de vous la perfection de ce que je vous ay pri\u00e9 par mes precedantes, esperant que le sieur <span class=\"rpername\" title=\"Hoeufft, Johan (1578-1651)\">Heuf</span> se lairra persuader \u00e0 me payer le reste ou bien quelque chose, puisque mondit seigneur <span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Horn</span> s'en va en Suede et y pourra faire des bons offices pour le parachevement de ces descomtes.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.419\">Icy tout est en paix. Mais les Petis Cantons, irritez de ce que la Republique n'a point demand\u00e9 le passage par leurs terres pour sa lev\u00e9e, mais le fait procurer soubs-main par des corruptions des baillifs, par o\u00f9 les soldats passent vers les Grisons, ont arrest\u00e9 quelques compagnies \u00e0 Lach, o\u00f9 on desbarque quand on vient de Zurig. Mais je crois que l'argent de Venise fera accommoder le tout. Le peuple des Grisons est aussy mal contant que quelques particuliers gagn\u00e9s par argent font passer les soldats de la Republique au desceu des communes, penes quas rerum summa est, et bientost on doit tenir une di\u00e8te sur ce suject. Ainsi la Republique de Venise en voulant espargner argent \u00e0 ne demander point de passage l\u00e0 o\u00f9 il faut, en despendra \u00e0 ceste heur deux fois autant, si elle veut avoir des gens.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.345\">Le pape arme dereschef n'y ayant aucune apparence que l'affaire de <span class=\"rpername\" title=\"Farnese, Odoardo (1612-1646)\">Parme</span> se puisse decider amiablement, faisant estat d'avoir 15 mille combattans, pour l'entretien desquels on\namasse 40 mille escus payables chacque mois. On doit brusler \u00e0 Rome un moine qui nie l'immortalit\u00e9 de l'ame.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p5\" r=\"1.627\">Je demeure, monsieur,\n<br/>tout le vostre,\n<br/><span class=\"rpername\" title=\"Marin, Charles (-1651)\">C. Marin</span> m.p.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.105\">De Zurig, ce 19 de May l'an 1642.</p>\n</div>\n<p lang=\"fr\" n=\"p7\" r=\"1.239\">L'argent estant arriv\u00e9 \u00e0 Genes, les Espagnols sortent en campagne avec le <span class=\"rpername\" title=\"Savoia, Tommaso Francesco di (1596-1656)\">prince Thomas</span>, forts de X mille combattans.</p>\n</div>\n<div class=\"para\">\n<p lang=\"de\" n=\"p8\" r=\"1.089\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 19 May 1642 <span class=\"rpername\" title=\"Marin, Charles (-1651)\">Marin</span>.</p>\n</div>\n"
+}

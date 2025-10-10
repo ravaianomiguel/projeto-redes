@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1651-09-24 (Colvius, Andreas - Huygens, Constantijn)",
+                "id": "huyg001/5181"
+            },
+            {
+                "score": "51%",
+                "title": "1648-08-28 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/4860"
+            },
+            {
+                "score": "51%",
+                "title": "1626-02-14 (Uytenbogaert, Johannes - Groot, Hugo de)",
+                "id": "groo001/1056"
+            },
+            {
+                "score": "50%",
+                "title": "1646-07-12 (Hubert, Herman de - Huygens, Constantijn)",
+                "id": "huyg001/4399"
+            },
+            {
+                "score": "50%",
+                "title": "1632-12-19 (Huygens, Constantijn - Dohna, Christoph von)",
+                "id": "huyg001/0742"
+            },
+            {
+                "score": "50%",
+                "title": "1647-04-17 (Rivet, Andr\u00e9 - Huygens, Constantijn)",
+                "id": "huyg001/4577"
+            },
+            {
+                "score": "50%",
+                "title": "1631-12-04 (Gruterus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0647"
+            },
+            {
+                "score": "49%",
+                "title": "1683-10-14 (Leeuwenhoek, Antoni van - Heinsius, Antoni)",
+                "id": "leeu027/0078"
+            },
+            {
+                "score": "49%",
+                "title": "1707-07-05 (Leeuwenhoek, Antoni van - Royal Society)",
+                "id": "leeu027/0268"
+            },
+            {
+                "score": "49%",
+                "title": "1689-01-12 (Leeuwenhoek, Antoni van - Boyle, Robert)",
+                "id": "leeu027/0112"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "school",
+            "predikant",
+            "breda"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Colvius, Andreas (1594-1671)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "senderLoc": "Dordrecht (nl)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "huyg001/5181",
+        "extra": {},
+        "date": "1651-09-24",
+        "language": "Dutch"
+    },
+    "pid": "huyg001/5181",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.274\">De Nederlandsche en de Waalsche kerk te Hamburg hebben tot predikant beroepen den heer <span class=\"upername\">Hulsius</span>, predikant en professor te Breda. Hij heeft er wel zin aan het beroep te aanvaarden, omdat hij meent, dat de Illustre School te Breda niet lang meer zal bestaan, maar kan geene beslissing nemen. En nu vraag ik u als curator, wat gij denkt van de toekomst dier school.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">De Dordrecht, ce 24<span class=\"sup\">e</span> de Sept. 1651.</p>\n</div>\n</div>\n"
+}

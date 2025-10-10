@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1665-04-03 (Huygens, Christiaan - Auzout, Adrien)",
+                "id": "huyg003/1371"
+            },
+            {
+                "score": "60%",
+                "title": "1683-04-03 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2299"
+            },
+            {
+                "score": "58%",
+                "title": "1686-04-04 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2418"
+            },
+            {
+                "score": "56%",
+                "title": "1685-08-13 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2392"
+            },
+            {
+                "score": "56%",
+                "title": "1685-08-11 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2390a"
+            },
+            {
+                "score": "56%",
+                "title": "1629-10-08 (Descartes, Ren\u00e9 - Ferrier, Jean)",
+                "id": "desc004/1018"
+            },
+            {
+                "score": "56%",
+                "title": "1666-07-22 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/1553"
+            },
+            {
+                "score": "56%",
+                "title": "1685-10-23 (Huygens, Christiaan - Huygens, Constantijn)",
+                "id": "huyg003/2404"
+            },
+            {
+                "score": "56%",
+                "title": "1664-10-31 (Huygens, Christiaan - Moray, Robert)",
+                "id": "huyg003/1266"
+            },
+            {
+                "score": "55%",
+                "title": "1682-02-02 (Huygens, Constantijn - Huygens, Christiaan)",
+                "id": "huyg003/2254"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1665-04-03",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Auzout, Adrien (1622-1691)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/1371",
+        "language": "French"
+    },
+    "pid": "huyg003/1371",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\"><span class=\"rpername\" title=\"Auzout, Adrien (1622-1691)\">A. Auzout</span>.</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.615\">Gouttes de verre se font \u00e0 Paris. Que je fais travailler pour Monsieur <span class=\"rpername\" title=\"Habert de Montmort, Henri Louis (1600-1679)\">de Monmor</span>.</p>\n</div>\n"
+}

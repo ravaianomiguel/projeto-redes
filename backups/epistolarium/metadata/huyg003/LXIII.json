@@ -1,0 +1,87 @@
+{
+    "keywords": {
+        "words": [
+            "soleil",
+            "form\u00e9",
+            "projet",
+            "parut",
+            "meridien",
+            "pi\u00e8ce",
+            "meme",
+            "faux",
+            "arc",
+            "ciel",
+            "mot",
+            "cercle"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1675-11-30 (Pailheres - Huygens, Christiaan)",
+                "id": "huyg003/LXIII"
+            },
+            {
+                "score": "81%",
+                "title": "1675-11-30 (Pailheres - Huygens, Christiaan)",
+                "id": "huyg003/2080"
+            },
+            {
+                "score": "76%",
+                "title": "1692-03-19 (Huygens, Christiaan - Bayle, Pierre)",
+                "id": "huyg003/2746"
+            },
+            {
+                "score": "76%",
+                "title": "1669-11-26 (Mathion, Oded Louis - Huygens, Christiaan)",
+                "id": "huyg003/1780"
+            },
+            {
+                "score": "74%",
+                "title": "1636-07-13 (Descartes, Ren\u00e9 - Huygens, Constantijn)",
+                "id": "desc004/1085"
+            },
+            {
+                "score": "74%",
+                "title": "1640-08-06 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/4255"
+            },
+            {
+                "score": "74%",
+                "title": "1647-03-15 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/7582"
+            },
+            {
+                "score": "73%",
+                "title": "1648/1649 (Descartes, Ren\u00e9 - ?)",
+                "id": "desc004/8652"
+            },
+            {
+                "score": "73%",
+                "title": "1657-02-01 (Huygens, Christiaan - Mylon, Claude)",
+                "id": "huyg003/0370"
+            },
+            {
+                "score": "73%",
+                "title": "1635-05-19 (Descartes, Ren\u00e9 - Golius, Jacobus)",
+                "id": "desc004/1071"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1675-11-30",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Pailheres (fl. 1675)",
+        "pid": "huyg003/LXIII",
+        "language": "French"
+    },
+    "pid": "huyg003/LXIII",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.233\">Le phenomene qui parut sur bordeaux le 26 nouembre doit estre consider\u00e9 sous deux figures differentes. La premiere regarde le soleil en chemin de venir a notre meridien, et lautre represente le meme soleil au sortir de notre meridien. Ce spectacle a dur\u00e9 depuis les dix heures jusques a trois. Un grand Cercle en fa\u00e7on de Couronne parut le premier ayant le Soleil dans son Centre. Sa circonferance qui paroissoit fort grande estoit interrompue en deux endroits oppos\u00e9s, sauoir en lorient et l'occident, dans ce m\u00eame endroit audedans de ce meme Cercle on voioit briller deux faux soleils un de chaque cost\u00e9 auec cette difference pour tant que celuy du Couchant estoit le plus lumineux, et le plus esclattant...</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.349\">En comparant les derni\u00e8res lignes avec les l. 13-19 de la p. 546 du T. VII on voit que la pr\u00e9sente Pi\u00e8ce est un avant-projet de la lettre de <span class=\"upername\">Pailheres</span> du 30 novembre 1675. C'est pourquoi il nous semble inutile de la reproduire en entier. De grandes parties du projet s'accordent presque mot \u00e0 mot avec la lettre. La pi\u00e8ce se termine comme suit:</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.367\">Quelques pilotes ont assur\u00e9 que la nuit precedente ils auoient veu trois Lunes et un arc en ciel tres bien form\u00e9 [comparez les l. 13-11 d'en bas de la p. 548 du T. VII, o\u00f9 il faut lire \u2018form\u00e9\u2019 au lieu de \u2018ferm\u00e9\u2019].</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.695\">Excus\u00e9s sil vous plait la presse auec laquelle ie vous escris de peur de perdre la poste. Joubliois de vous dire que comme le petit arc en ciel est fait par le vray soleil les aultres deux arcs crois\u00e9s estaient faits par les faux soleil.</p>\n</div>\n"
+}

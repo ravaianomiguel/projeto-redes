@@ -1,0 +1,86 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-04-22 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3534"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "90%",
+                "title": "1638-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3550"
+            },
+            {
+                "score": "90%",
+                "title": "1636-04-24 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2565"
+            },
+            {
+                "score": "90%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "89%",
+                "title": "1642-01-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5544"
+            },
+            {
+                "score": "89%",
+                "title": "1639-10-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4337"
+            },
+            {
+                "score": "89%",
+                "title": "1638-08-21 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3734"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/1998"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "sacratissimae",
+            "bonam",
+            "majestati",
+            "majestatis",
+            "anni",
+            "operam",
+            "accepi",
+            "pacem"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [
+            "groo001/3534-01",
+            "groo001/3534-02"
+        ],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "pid": "groo001/3534",
+        "extra": {},
+        "date": "1638-04-22",
+        "language": "Latin"
+    },
+    "pid": "groo001/3534",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac Potentissima Regina, Domina Clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.199\">Accepi per D. <span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Schmalchium</span> Sacratissimae Majestatis Tuae literas datas fine anni ante hunc exacti et hujus anni mense Februario, die ejus mensis decimo. Accepi etiam mandata, tum quae ad implementum probati utrinque federis Wismariensis et oblatam a republica Veneta operam in conficienda pace, tum quae ad inducias a rege Galliae propositas pertinent.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.348\">Dabo operam, ut quam maxima non fide tantum, sed et sedulitate sequar praescripta, et quaecunque in illis negotiis aut scitu aut cogitatu digna se obtulerint, illico significem, Deum Optimus Maximus interim rogans suppliciter, ut et arma Sacratissimae Majestatis Tuae ad pacem gubernet et ipsam pacem det aliquando bonam Tuae Majestati, bonam regno, bonam orbi christiano.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.148\">Idem Deus, Serenissima et Potentissima Regina, Domina Clementissima, Majestati Tuae vitam, valetudinem resque omnes favens prosperet.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.204\">Tuae Augustae Majestatis obedientissimus subditus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 12/22 April. 1638.</p>\n</div>\n</div>\n"
+}

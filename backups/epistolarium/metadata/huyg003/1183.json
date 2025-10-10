@@ -1,0 +1,74 @@
+{
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1663-12 (Peyr\u00e8re, Isaac la - Huygens, Christiaan)",
+                "id": "huyg003/1183"
+            },
+            {
+                "score": "63%",
+                "title": "1640-02-08 (Descartes, Ren\u00e9 - Hogelande, Cornelis van)",
+                "id": "desc004/4234"
+            },
+            {
+                "score": "63%",
+                "title": "1655-03-23 (Colvius, Andreas - Huygens, Christiaan)",
+                "id": "huyg003/0218"
+            },
+            {
+                "score": "63%",
+                "title": "1657-07-20 (Sluse, Ren\u00e9 Fran\u00e7ois de - Huygens, Christiaan)",
+                "id": "huyg003/0396"
+            },
+            {
+                "score": "63%",
+                "title": "1603-03-01 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0038"
+            },
+            {
+                "score": "63%",
+                "title": "1652-12-29 (Huygens, Christiaan - Kinner von L\u00f6wenthurn, Gottfried Aloys)",
+                "id": "huyg003/0146"
+            },
+            {
+                "score": "63%",
+                "title": "1633-11-12 (Cunaeus, Petrus - Huygens, Constantijn)",
+                "id": "huyg001/0845"
+            },
+            {
+                "score": "62%",
+                "title": "1660-01-01 (Huygens, Christiaan - Tacquet, Andr\u00e9)",
+                "id": "huyg003/0703"
+            },
+            {
+                "score": "62%",
+                "title": "1632-04-16 (Golius, Jacobus - Huygens, Constantijn)",
+                "id": "huyg001/0677"
+            },
+            {
+                "score": "62%",
+                "title": "1652-01-17 (Huygens, Christiaan - Gutschoven, Gerard van)",
+                "id": "huyg003/0113"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1663-12",
+        "extraFields": [],
+        "appendixOf": "huyg003/1182",
+        "appendices": [],
+        "senderLoc": "?",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Huygens, Christiaan (1629-1695)",
+        "sender": "Peyr\u00e8re, Isaac la (1596-1676)",
+        "pid": "huyg003/1183",
+        "language": "Latin"
+    },
+    "pid": "huyg003/1183",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.034\">Nobilissimo Viro; et supra annos Mathematico Excelsissimo, <span class=\"rpername\" title=\"Huygens, Christiaan (1629-1695)\">Christiano Hugenio, Constantini Illustris Filio</span>.</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.238\">Noli admirari, Vir admirande! si, dicamne semipaganus an paganus totus in Mathematicis, ad sacra Mathematicorum (quae tua sunt) demonstrationem hanc rudem et indigestam affero. Et si quid in ill\u00e2 vel erraui, vel diuinaui; furentis animi delirium, aut vaticinationem interpretare: aestuabam enim febre ardentissim\u00e2 c\u00f9m haec primum cogitaui, vt me tibi confessus sum. Nescio quid certe me lactat (videris an spe inani) non nihil consecutum esse: Et si non acu, saltem acutissimo circino rem tetigisse mihi videor. Sed tu hoc meum aes Corinthium examina. Fac illud fusile: et repetit\u00e2 tu\u00e2 analysi, tanquam exploratore camino coque et recoque; dum faex in fumos et cineres abeat, et si quid auri in illis est purius elucescat. Inuenies obsequentem si me inter cultores virtutis tuae admiseris. Vale.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Tuus sum\n<br/><span class=\"rpername\" title=\"Peyr\u00e8re, Isaac la (1596-1676)\">Isaacus Peyrerius</span>.</p>\n</div>\n</div>\n"
+}

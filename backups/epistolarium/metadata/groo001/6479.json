@@ -1,0 +1,78 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6479"
+            },
+            {
+                "score": "90%",
+                "title": "1643-09-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6403"
+            },
+            {
+                "score": "90%",
+                "title": "1643-05-09 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6205"
+            },
+            {
+                "score": "89%",
+                "title": "1631-08-07 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/1666"
+            },
+            {
+                "score": "89%",
+                "title": "1639-01-29 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/3951"
+            },
+            {
+                "score": "89%",
+                "title": "1643-04-25 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/6184"
+            },
+            {
+                "score": "89%",
+                "title": "1644-02-20 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6721"
+            },
+            {
+                "score": "89%",
+                "title": "1642-08-30 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5860"
+            },
+            {
+                "score": "89%",
+                "title": "1643-11-01 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/6509"
+            },
+            {
+                "score": "89%",
+                "title": "1642-11-29 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/5975"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "presbyterium",
+            "ecclesiae",
+            "regina"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [],
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Groot, Willem de (1597-1662)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "pid": "groo001/6479",
+        "extra": {},
+        "date": "1643-10-17",
+        "language": "Latin"
+    },
+    "pid": "groo001/6479",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Mi frater,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.170\">Dicere non possum quam desiderem videre omnia mea edita; quare rogo instes. De Bellifortio nihil adhuc editum, sed capti quidam ex quibus speratur aliquid contra eum posse elici.</p>\n<p lang=\"?\" n=\"p3\" r=\"1.003\">Benefacis quod de consilio domini <span class=\"upername\">Vossii</span> super filio suo me mones. Victoriam ad <span class=\"upername\">Grotenhusium</span> remisi per <span class=\"rpername\" title=\"Beuningen, Coenraad van (1622-1693)\">Beuningium</span>. Recudi libros de Precibus et Frequenti communione foret utile ad concordiam.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.179\">De ecclesiis quae dixi videris in eo mentem meam non cepisse. Si illae ecclesiae quae romanae adhaerebant ut Genevae et in Gallia erant ecclesiae, non licuit Vireto et aliis novas ibi ecclesias constituere et scindere unitatem. Fecere autem hoc priusquam excommunicati essent. Nec si quis excommunicatus iniuste est, ideo ius habet presbyterium constituendi contra presbyterium. Tempore\net patientia opus est, ut innocentia patescat. Ita egit <span class=\"upername\">Theodoretus</span>, ita agi suadet <span class=\"rpername\" title=\"Augustinus (354-430)\">Augustinus</span>. Edicta autem regum, quae defendere nolo, facta sunt postquam novae istae ecclesiae erigi coeperant, unde principes sibi malum metuebant, edocti Monasteriensi exemplo quantum ad convellendum statum valeret religionis nomen.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.199\">In Anglia audimus regis res esse potiores, et ei favebit regina Galliae regens. Si Scoti ab una parte veniunt, ab altera aderunt Hiberni. Pax est ibi optanda ac alibi. Regina meliuscule valet. <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">Principi Condaeo</span> dedit Cantiliacum et Damartinum. In Rouarguia inter Guiennam et Languedociam rusticorum est seditio. <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">Dux Anguianus</span> cum suo exercitu dicitur venisse ad Bipontinam regionem, ubi non longe est a Bavaricis et <span class=\"rpername\" title=\"Lorraine, Charles IV de (1604-1675)\">duce Carolo</span>. <span class=\"rpername\" title=\"Mothe-Houdancourt, Philippe de la (1605-1657)\">Motta Odincurtius</span> ab inita expeditione Barcinonem rediit.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.317\">Vale cum tua tuisque,\n<br/>tibi obligatissimus frater,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">17 Octobris 1643.</p>\n</div>\n</div>\n"
+}

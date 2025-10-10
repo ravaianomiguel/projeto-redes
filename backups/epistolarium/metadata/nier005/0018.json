@@ -1,0 +1,88 @@
+{
+    "keywords": {
+        "words": [
+            "punct",
+            "min",
+            "vast",
+            "astronomica",
+            "bewesten",
+            "meridiaan",
+            "gemerkt",
+            "pag",
+            "uuren"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1660-11-08 (Jan Hendriken - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0018"
+            },
+            {
+                "score": "80%",
+                "title": "1682-04-23 (Lantschot, Hendrik van - Nierop, Dirck Rembrantsz van)",
+                "id": "nier005/0071"
+            },
+            {
+                "score": "79%",
+                "title": "1661 (Huygens, Christiaan - Nierop, Dirck Rembrantsz van)",
+                "id": "huyg003/0943"
+            },
+            {
+                "score": "78%",
+                "title": "1690-12-26 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2650"
+            },
+            {
+                "score": "77%",
+                "title": "1690-09-28 (Huygens, Christiaan - Graaf, Jan de)",
+                "id": "huyg003/2621"
+            },
+            {
+                "score": "76%",
+                "title": "1690-08-01 (Huygens, Christiaan - Blocquery, Salomon van de)",
+                "id": "huyg003/2602"
+            },
+            {
+                "score": "76%",
+                "title": "1665-03-06 (Nierop, Dirck Rembrantsz van - ?)",
+                "id": "nier005/0035"
+            },
+            {
+                "score": "75%",
+                "title": "1690-12-20 (Graaf, Jan de - Huygens, Christiaan)",
+                "id": "huyg003/2645"
+            },
+            {
+                "score": "75%",
+                "title": "1687-10-03 (Huygens, Christiaan - Graeff, A. de)",
+                "id": "huyg003/2488"
+            },
+            {
+                "score": "74%",
+                "title": "1686 (Huygens, Christiaan - Helder, Thomas)",
+                "id": "huyg003/2520"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {
+            "alt_id": "ML20"
+        },
+        "date": "1660-11-08",
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendixOf": null,
+        "appendices": [],
+        "senderLoc": "Middelburg (nl)",
+        "recipientLoc": "[Nieuwe Niedorp (nl)]",
+        "recipient": "Nierop, Dirck Rembrantsz van (1610-1682)",
+        "sender": "Jan Hendriken (fl. 1660)",
+        "pid": "nier005/0018",
+        "language": "Dutch"
+    },
+    "pid": "nier005/0018",
+    "text": "\n<div class=\"letter\">\n\n<p lang=\"nl\" n=\"p1\" r=\"1.270\">Goede Vriend <span class=\"rpername\" title=\"Nierop, Dirck Rembrantsz van (1610-1682)\">Dirk Rembrantsz</span>. Na dat ik UE doorlugtig verstand gemerkt hebbe zoo in UE Astronomica als in u konstige Musiek, en ook in 't onderwys der Zeevaart, daar ik veel leeringe uyt hebbe gehadt, en ben daar over ten hoogsten verwonderd in vertaalen van de Uytheemsche woorden daar tegen gy niet en zyt gestudeerd. Na dat ik ook UE Astronomica hebbe hier en daar doorlezen, zoo hebbe ik gevonden in 't eerste Deel pag. 20, dat <span class=\"rpername\" title=\"Lansberg, Philip van (1561-1632)\">P. Lansbergen</span> in 't Jaar 1599 op den 20 Maart 13 Uuren 51 Min. de Zon de Lentsne gesneden heeft, waargenoomen op de Breete van 51 Gr. 31 Min. En 19 Gr. 55 Min. Lengte, het punct <span class=\"math\">\u221a207</span> Gr. 45 Min. bewesten ter Goes; want alzoo 13 Uuren 51 Min. even zoo veel uytbrengt. Maar na dat ik gemerkt hebbe dat dit geen vaste regel is, alzoo deze tyd verloopt, maar ik heb op Pag. 87 en 88 bevonden dat gy schryft dat de Eclips op zoodanige gewesten van de Aardkloot vast [is], welke anders niet kan vast gezeyt worden, ofte het punct <span class=\"symbol\">\u2648</span> moest eerst vast gesteld worden hoeverre dat het is bewesten ofte beoosten onze Meridiaan, dewelke ik niet kan vast bepaalen, maar verzoeke aan UE dat gy zoo veel wilt doen en zende het my toe indien 't UE bekent is, en ook of het is een vast punct ofte verscheyden paalen heeft welk ik meen een vast punct te wezen uyt oorzaake van de Sterren, hoe veel Graaden en Minuten het punct <span class=\"symbol\">\u2648</span> van onze Meridiaan ofte van Texel is. Indien gy my die vriendschap gelieft te doen zoo stiert het my zoo dra over als 't mogelijk is, alzoo ik op myn vertrek staan om na Oostindien te gaan, indien God wil dat ik weder t'Huys kome, zoo hope ik UE te vergelden, en vaart wel.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.196\">U.E.D. Willige Dienaar\n<br/><span class=\"rpername\" title=\"Jan Hendriken (fl. 1660)\">Jan Hendriken</span> tot Middelburg\n<br/>in Zeeland, in de Spanjerstraat\n<br/>tot <span class=\"rpername\" title=\"Decker, Paulus Adriaansz (fl. 1660)\">Paulus Adriaansz Decker</span>.</p>\n<p lang=\"nl\" n=\"p3\">1660\n<br/>11 Maand\n<br/>8 Dag.</p>\n</div>\n</div>\n"
+}

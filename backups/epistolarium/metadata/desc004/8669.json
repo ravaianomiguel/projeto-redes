@@ -1,0 +1,85 @@
+{
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1649-04-02 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8669"
+            },
+            {
+                "score": "56%",
+                "title": "1649-10-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8689"
+            },
+            {
+                "score": "53%",
+                "title": "1645-02-09 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6464"
+            },
+            {
+                "score": "53%",
+                "title": "1644-08-18 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6444"
+            },
+            {
+                "score": "53%",
+                "title": "1649-02-21 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8655"
+            },
+            {
+                "score": "52%",
+                "title": "1643-12-11 (Descartes, Ren\u00e9 - Mersenne, Marin)",
+                "id": "desc004/6417"
+            },
+            {
+                "score": "52%",
+                "title": "1649-04-23 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/8675"
+            },
+            {
+                "score": "52%",
+                "title": "1644-07-29 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6442"
+            },
+            {
+                "score": "52%",
+                "title": "1647-04-26 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/7587"
+            },
+            {
+                "score": "52%",
+                "title": "1645-12-29 (Descartes, Ren\u00e9 - Picot, Claude)",
+                "id": "desc004/6512"
+            }
+        ]
+    },
+    "keywords": {
+        "words": [
+            "laissait",
+            "cheveux"
+        ]
+    },
+    "meta": {
+        "appendixOf": null,
+        "extraFields": [
+            "alt_id"
+        ],
+        "appendices": [],
+        "sender": "Descartes, Ren\u00e9 (1596-1650)",
+        "recipient": "Picot, Claude (1601-1668)",
+        "senderLoc": "Egmond-Binnen (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "pid": "desc004/8669",
+        "extra": {
+            "alt_id": [
+                "AM8-200-669",
+                "AT552",
+                "EJB727"
+            ]
+        },
+        "date": "1649-04-02",
+        "language": "French"
+    },
+    "pid": "desc004/8669",
+    "text": "\n<div class=\"letter\">\n\n<span class=\"pageBreak\"/>\n<p lang=\"fr\" n=\"p1\" r=\"1.241\">Suite du passage reproduit ci-avant, t. IV, p. 563:</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.301\">\u00abIl aimait \u00e0 se voir proprement coiff\u00e9, mais sans faste\net sans luxe. Ses perruques se faisaient toujours \u00e0 Paris,\nm\u00eame lorsqu'il \u00e9tait en Su\u00e8de. Mais elles diff\u00e9raient peu\nde la forme des cheveux qu'il s'\u00e9tait fait couper. Il avait\nsoin seulement de recommander <span class=\"i\">(en marge: Lettr. MS. \u00e0\n<span class=\"rpername\" title=\"Picot, Claude (1601-1668)\">Picot</span> du 2 avril 1649):\nque l'on n'y m\u00eet point de cheveux teints, parce qu'ils\nchangent trop t\u00f4t de couleur, mais qu'ils fussent naturellement noirs, et qu'on y en m\u00eal\u00e2t quelques-uns\nde gris.</span></p>\n<p lang=\"fr\" n=\"p3\" r=\"1.317\">\u00abIl se faisait toujours raser, en Hollande et ailleurs, \u00e0 la\nmani\u00e8re de France. Il suivait moins les modes, qu'il ne s'y\nlaissait entra\u00eener. Il attendait qu'elles devinssent communes\npour \u00e9viter la singularit\u00e9; et quand il \u00e9coutait son g\u00e9nie,\nil laissait ce qui se trouvait de bizarre dans le changement\nde la mode, et n'en retenait que ce qu'il y remarquait de\ncommode.\u00bb</p>\n</div>\n"
+}

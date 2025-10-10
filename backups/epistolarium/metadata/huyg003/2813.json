@@ -1,0 +1,93 @@
+{
+    "keywords": {
+        "words": [
+            "posant",
+            "dqh",
+            "courbe",
+            "perpend",
+            "espace",
+            "beaune",
+            "soutangente",
+            "partie",
+            "trait\u00e8",
+            "tangente",
+            "cru",
+            "autheur",
+            "quarr\u00e8",
+            "tort",
+            "methode",
+            "vois"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1693-08-05 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2813"
+            },
+            {
+                "score": "87%",
+                "title": "1690-11-18 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2633"
+            },
+            {
+                "score": "87%",
+                "title": "1693-12-24 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2842"
+            },
+            {
+                "score": "87%",
+                "title": "1693-10-01 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2828"
+            },
+            {
+                "score": "87%",
+                "title": "1693-08-10 (Hospital, Guillaume Fran\u00e7ois Antoine de l' - Huygens, Christiaan)",
+                "id": "huyg003/2815"
+            },
+            {
+                "score": "87%",
+                "title": "1692-02-04 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2732"
+            },
+            {
+                "score": "87%",
+                "title": "1692-12-29 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2777"
+            },
+            {
+                "score": "87%",
+                "title": "1693-09-03 (Huygens, Christiaan - Hospital, Guillaume Fran\u00e7ois Antoine de l')",
+                "id": "huyg003/2819"
+            },
+            {
+                "score": "86%",
+                "title": "1690-10-09 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2623"
+            },
+            {
+                "score": "86%",
+                "title": "1693-09-17 (Huygens, Christiaan - Leibniz, Gottfried Wilhelm)",
+                "id": "huyg003/2822"
+            }
+        ]
+    },
+    "meta": {
+        "extra": {},
+        "date": "1693-08-05",
+        "extraFields": [],
+        "appendixOf": null,
+        "appendices": [
+            "huyg003/2814"
+        ],
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)",
+        "sender": "Huygens, Christiaan (1629-1695)",
+        "pid": "huyg003/2813",
+        "language": "French"
+    },
+    "pid": "huyg003/2813",
+    "text": "\n<div class=\"letter\">\n<div class=\"summary\">\n<h4 lang=\"?\">Sommaire</h4>\n<p lang=\"fr\" n=\"p1\" r=\"1.556\">2 doutes dont je le quite. les deux sont fort belles je ne doute pas que la 3e ne le soit aussi, collection des sommes paroit icy difficile.</p>\n<p lang=\"fr\" n=\"p2\" r=\"1.239\">que <span class=\"rpername\" title=\"Bernoulli, Jacques (1655-1705)\">Bernoulli</span> s'attribue la solution de la Beaunienne et de la Logarithmique.\nLagni contre <span class=\"rpername\" title=\"Rolle, Michel (1652-1719)\">Rolle</span>. Manoeuvre des vaisseaux. qui est son antagoniste.</p>\n</div>\n<div class=\"opener\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Mr. le <span class=\"rpername\" title=\"Hospital, Guillaume Fran\u00e7ois Antoine de l' (1661-1704)\">Marquis de l'Hospital</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">A la Haye ce 5 ao\u00fbt 1693.</p>\n</div>\n<p lang=\"fr\" n=\"p5\" r=\"1.755\">Depuis ma lettre, Monsieur, du 23 juillet, je me suis satisfait sur quelques uns des doutes sur lesquels je vous avois demand\u00e8 de l'\u00e9claircissement, ce que j'ay cru estre oblig\u00e8 de vous faire scavoir, a fin que vous perdiez moins de temps \u00e0 me respondre, lors que vous me ferez cet honneur.</p>\n<p n=\"p6\"><div class=\"figure\"><img alt=\"[huyg003oeuv10ill141.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill141.gif\"/></div></p>\n<p lang=\"fr\" n=\"p7\" r=\"1.391\">J'avois cru difficile de faire la collection des sommes dans vostre premiere maniere de rediger au quarr\u00e8 la Feuille Cartesienne, mais l'aiant essai\u00e8 j'ay vu qu'elle se faisoit par vostre methode en posant <span class=\"i\">x</span> \u221e <span class=\"i\">my</span><span class=\"sup\">2</span>, par o\u00f9 l'espace ABC se trouve \u00e9gal a <span class=\"figure\"><img alt=\"[huyg003oeuv10fi232.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10fi232.gif\"/></span> c'est-\u00e0-dire \u00bd <span class=\"i\">xy</span>-<span class=\"i\">ayy</span>/6<span class=\"i\">x</span>.</p>\n<p lang=\"fr\" n=\"p8\" r=\"1.581\">Dans la seconde maniere j'ay vu que vous avez pris <span class=\"i\">y</span> pour\nBE et qu'alors la quantit\u00e8 de 2<span class=\"i\">axx</span>/3<span class=\"i\">y</span>-<span class=\"i\">x</span><span class=\"sup\">4</span>/2<span class=\"i\">yy</span> est la vraie valeur de l'espace AEB.</p>\n<p lang=\"fr\" n=\"p9\" r=\"1.587\">Il resteroit \u00e0 rendre raison pourquoy ce n'est pas celle de l'espace ACB. Cependant je trouve ces deux manieres extremement belles, et je crois que la troisieme le sera pour le moins autant.</p>\n<p lang=\"fr\" n=\"p10\" r=\"1.296\">Je m'estois embarass\u00e8 en cherchant la courbe qui a pour soutangente <span class=\"i\">x</span>-<span class=\"i\">y</span>, mais je l'ay trouv\u00e9e depuis et je vois que cette courbe est une partie de la continuation de la vostre dont la soutangente estoit <span class=\"i\">x</span>+<span class=\"i\">y</span>; et qu'en posant la propriet\u00e8 de cette courbe telle en general, que DE partie de l'axe intercept\u00e9e entre la tangente\n<div class=\"figure\"><img alt=\"[huyg003oeuv10ill142.gif]\" src=\"http://tiler01.huygensinstituut.knaw.nl/ckcc/huyg003oeuv/huyg003oeuv10ill142.gif\"/></div>\net le commencement D, soit egale \u00e0 l'appliqu\u00e9e HG; Toute la courbe alors est HAQD. dont la partie DQ jusqu'\u00e0 la tangente QN perpend.<span class=\"sup\">re</span> sur GD, a ses soutangentes <span class=\"i\">x</span>-<span class=\"i\">y</span>, qui sont <span class=\"i\">y</span>-<span class=\"i\">x</span> dans la partie QA, depuis Q jusqu'\u00e0 la perpend.<span class=\"sup\">re</span> DA.</p>\n<p lang=\"fr\" n=\"p11\" r=\"1.409\">J'ai aussi trouv\u00e8, en posant DA \u221e <span class=\"i\">a</span>, DG \u221e <span class=\"i\">x</span>, GH \u221e <span class=\"i\">y</span>, que l'espace ADGH est \u00bd<span class=\"i\">xy</span>+\u00bc<span class=\"i\">yy</span>-\u00bc<span class=\"i\">aa</span>, et non pas comme il vient par vostre calcul, \u00bd<span class=\"i\">xy</span>+\u00bc<span class=\"i\">yy</span>, ce que vous reconnaitrez avec un peu d'attention. Mais la mesure generale des segmens DQH, DQ<span class=\"i\">h</span> est remarquable, qui sont tousjours egaux \u00e0 \u00bc<span class=\"i\">yy</span>, c'est a dire au quart du quarr\u00e8 de la perpendiculaire qui fait leur hauteur sur DG.</p>\n<p lang=\"fr\" n=\"p12\" r=\"1.513\">Pour les autres difficultez que je vous avois proposees, Monsieur, j'attendray, s'il vous plait vos solutions, pour ne pas consumer trop de temps \u00e0 les applanir\npar ma propre meditation, estant de plus incertain si j'y reussirois. Ces speculations sont si agreables et si attraiantes que j'ay bien de la peine \u00e0 m'en abstenir et cependant elles font tort \u00e0 des ouvrages d'une autre nature, que je dois au public il y a longtemps.</p>\n<p lang=\"fr\" n=\"p13\" r=\"1.431\">J'ay vu \u00e0 la fin les acta de Leipsich du moy de May. Et j'ay est\u00e8 surpris de ce que Mr. <span class=\"upername\">Jo. Bernouilly</span> s'y attribue la solution du Probleme de Mr. <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>, disant froidement que c'est luy qui l'a fait inserer au 34 Journal des Scavants de l'an 1692, sans faire mention de vous Monsieur. Comment est ce que je dois entendre cecy, comme aussi ce qu'il assure d'avoir donn\u00e8 (jam olim) la dimension de la Ligne Logarithmique; et qu'il pretend scavoir celle de la Courbe de Mr. <span class=\"rpername\" title=\"Beaune, Florimond de (1601-1652)\">de Beaune</span>. Peut-estre il veut insinuer que pendant son sejour \u00e0 Paris, il vous a communiqu\u00e8 ces inventions, ce que je suis bien eloign\u00e8 de croire.</p>\n<p lang=\"fr\" n=\"p14\" r=\"1.439\">Monsieur <span class=\"upername\">de Lagny</span> m'a envoi\u00e8 depuis peu sa methode pour l'approximation des Racines, que je vois luy estre disput\u00e9e par Mr. <span class=\"rpername\" title=\"Rolle, Michel (1652-1719)\">Rolle</span>,\nmais \u00e0 tort \u00e0 ce qui me semble. Aiez la bont\u00e8 de m'en mander vostre sentiment et aussi touchant le merite de l'Invention qui me semble avoir quelque chose de bon; de plus qui est vostre antagoniste et autheur du trait\u00e8 de la Logistique, sur qui vous avez tant d'avantage.</p>\n<p lang=\"fr\" n=\"p15\" r=\"1.541\">Item qui est autheur du Trait\u00e8 de la manoeuvre des vaisseaux dont j'aurai l'honneur de vous parler une autre fois. Je suis avec respect etc.</p>\n</div>\n"
+}
