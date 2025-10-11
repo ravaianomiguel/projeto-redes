@@ -30,9 +30,9 @@ while True:
         elif nt == "geo": url = f"https://tc13.huygens.knaw.nl/glp-ckcc/places/graph/{key}?json=true"
         elif nt == "rede": url = f"https://tc13.huygens.knaw.nl/glp-ckcc/persons/graph/{key}?json=true"
         elif nt == "cocitation": url = f"https://tc13.huygens.knaw.nl/glp-ckcc/persons/graph/{key}?json=true"
-        cont = requests.get(url)._content
+        cont = requests.get(url).text
         with open(f"{nt}.{ext}", "w", encoding="utf-8") as file:
-            file.write(cont.decode("utf-8"))
+            file.write(cont)
         continue
     res = requests.post("https://tc13.huygens.knaw.nl/glp-ckcc/search", data=gen_query(term)).json()
     new = res['numFound']
