@@ -1,6 +1,17 @@
-# projeto-redes
+# 🗂️ Projeto Redes
 
-## Manuais
+## Uso dos Scripts
 
-* [📥 Baixador](downloader/dl_epistolarium.md)
-* [🔎 Verificador de Termos](verifica-termos/wordcheck.md)
+Todos os programas são **executados pelo terminal**.
+
+### 🧭 Como usar
+
+```bash
+git clone https://github.com/ravaianomiguel/projeto-redes
+cd projeto-redes/<pasta-do-script>
+```
+
+Para cada programa, consulte o manual na mesma pasta:
+
+* [📥 downloader/dl_epistolarium.py](downloader/dl_epistolarium.md)
+* [🔎 verifica-termos/wordcheck.py](verifica-termos/wordcheck.md)
