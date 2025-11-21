@@ -1,0 +1,139 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: zsh
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: /home/miguel/hd/projeto-redes/conversor
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 126
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 46
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 218
+    content: "\e[1m\r\n\r\n\e[36m      /\\\r\n     /  \\\r\n    /    \\\r\n   /      \\\r\n\e[36m  /   ,,   \\\r\n /   |  |   \\\r\n/_-''    ''-_\\\e[m\e[1G\e[8A\e[m\e[?7l\e[18C\r\n\e[18C\e[m         \e[1m\e[36mmiguel\e[m@\e[1m\e[36marchlinux\e[m\e[m\r\n\e[18C\e[m ─────────────────────────── \e[m\r\n\e[18C\e[m\e[1m\e[33m \e[m\e[m -> \e[mLinux 6.17.7-arch1-1\r\n\e[18C\e[m\e[1m\e[34m \e[m\e[m -> \e[mHyprland 0.52.1 (Wayland)\r\n\e[18C\e[m\e[1m\e[33m \e[m\e[m -> \e[mzsh 5.9\r\n\e[18C\e[m\e[1m\e[34m \e[m\e[m -> \e[mMainThread\r\n\e[18C\e[m\e[1m\e[35m\U000F035B \e[m\e[m -> \e[m8.65 GiB / 14.59 GiB\e[m\r\n\e[18C\e[m\e[1m\e[32m\U000F051B \e[m\e[m -> \e[m5 hours\r\n\e[18C\e[m ─────────────────────────── \e[m\r\n\e[18C\e[m   \e[31m  \e[32m  \e[33m  \e[34m  \e[35m  \e[36m  \e[37m  \e[90m \e[m\r\n\e[18C\r\n\e[?7h"
+  - delay: 6
+    content: "\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                             \r \r\e]2;miguel@archlinux:~/hd/projeto-redes/conversor\a\e]1;..des/conversor\a\e]7;file://archlinux/home/miguel/hd/projeto-redes/conversor\e\\"
+  - delay: 212
+    content: "\r\e[0m\e[27m\e[24m\e[J\e[39m\e[0m\e[49m\r\n\e[44m\e[37m \e[01;37mFri 21 Nov - 16:56\e[22;37m \e[46m\e[34m\e[37m \e[01;37m~/hd/projeto-redes/conversor\e[22;37m \e[43m\e[36m\e[35m \e[01;35m origin ☊ main 8☀\e[22;35m \e[49m\e[33m\e[39m\r\n\e[43m\e[35m \e[01;35m@miguel\e[22;35m \e[49m\e[33m\e[39m \e[K\e[?1h\e[?2004h"
+  - delay: 395
+    content: "terminalizer -c config.yml record ../demo\e[41D\e[32mt\e[32me\e[32mr\e[32mm\e[32mi\e[32mn\e[32ma\e[32ml\e[32mi\e[32mz\e[32me\e[32mr\e[39m\e[4C\e[4mc\e[4mo\e[4mn\e[4mf\e[4mi\e[4mg\e[4m.\e[4my\e[4mm\e[4ml\e[24m\e[8C\e[4m.\e[4m.\e[4m/\e[4md\e[4me\e[4mm\e[4mo\e[24m"
+  - delay: 492
+    content: "\e[41D\e[32mp\e[32my\e[32mt\e[32mh\e[32mo\e[32mn\e[32m \e[32mj\e[32ms\e[32mo\e[32mn\e[32m_\e[39mto_g\e[4me\e[4mx\e[4mf\e[4m_\e[4mc\e[4mo\e[4mn\e[4mv\e[4m.\e[4mp\e[24my QRY030\e[4m2\e[4m8\e[4m6\e[4m8\e[4m.\e[4mj\e[4ms\e[24mon\e[38D\e[32mn\e[39m\e[39m \e[39m\e[4mj\e[39m\e[4ms\e[39m\e[4mo\e[39m\e[4mn\e[39m\e[4m_\e[4mt\e[4mo\e[4m_\e[4mg\e[9C\e[4mp\e[4my\e[24m \e[4mQ\e[4mR\e[4mY\e[4m0\e[4m3\e[4m0\e[6C\e[4ms\e[4mo\e[4mn\e[24m"
+  - delay: 567
+    content: "\e[?1l\e[?2004l\r\r\n\e]2;python json_to_gexf_conv.py QRY0302868.json\a\e]1;python\a"
+  - delay: 23
+    content: "Loading JSON file: QRY0302868.json\r\nFound 43 nodes and 38 connections\r\nBuilding GEXF structure...\r\nNode attributes found: group, w\r\nAdding nodes...\r\nAdding connections...\r\nGenerating GEXF file\r\nSuccess! GEXF file created: QRY0302868.gexf\r\n43 nodes processed\r\n38 links processed\r\n\r\nConversion completed successfully\r\n\e[1m\e[7m%\e[27m\e[1m\e[0m                                                                                                                             \r \r\e]2;miguel@archlinux:~/hd/projeto-redes/conversor\a\e]1;..des/conversor\a\e]7;file://archlinux/home/miguel/hd/projeto-redes/conversor\e\\"
+  - delay: 209
+    content: "\r\e[0m\e[27m\e[24m\e[J\e[39m\e[0m\e[49m\r\n\e[44m\e[37m \e[01;37mFri 21 Nov - 16:56\e[22;37m \e[46m\e[34m\e[37m \e[01;37m~/hd/projeto-redes/conversor\e[22;37m \e[43m\e[36m\e[35m \e[01;35m origin ☊ main 8☀\e[22;35m \e[49m\e[33m\e[39m\r\n\e[43m\e[35m \e[01;35m@miguel\e[22;35m \e[49m\e[33m\e[39m \e[K\e[?1h\e[?2004h"
+  - delay: 1416
+    content: "e\b\e[1m\e[31me\e[0m\e[39m\b\e[1m\e[31me\e[0m\e[39m\e[90mxit\e[39m\b\b\b"
+  - delay: 237
+    content: "\b\e[1m\e[31me\e[1m\e[31mx\e[0m\e[39m"
+  - delay: 135
+    content: "\b\b\e[1m\e[31me\e[1m\e[31mx\e[1m\e[31mi\e[0m\e[39m"
+  - delay: 225
+    content: "\b\e[1m\e[31mi\e[1m\e[31mt\e[0m\e[39m\b\b\b\b\e[0m\e[32me\e[0m\e[32mx\e[0m\e[32mi\e[0m\e[32mt\e[39m"
+  - delay: 277
+    content: "\e[?1l\e[?2004l\r\r\n\e]2;exit\a\e]1;exit\a"
