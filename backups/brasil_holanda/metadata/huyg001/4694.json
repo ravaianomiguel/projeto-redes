@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Wijnbergen, Johan van (1590-1658)",
+        "senderLoc": "Rheinberg (de)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/4694",
+        "extra": {},
+        "date": "1647-10-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Dutch"
+    },
+    "pid": "huyg001/4694",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.240\">\u2018Liggende my de kool op de voeten\u2019, kom ik u nog eens lastig vallen over de versterking van het garnizoen hier, \u2018want de soldaeten tegenwoordich hier door t'verswacken van de compagnyen dergeenen, die naer Brasil gaen, van d'eene wacht op d'andere gaen, waerdoor se dermaeten gefatiguiert werden, dat se ontwyfelick souden verloopen, indien haer t'wtgaen der poorten vry stonde\u2019.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Rynberck, den 22 8tob. 1647.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.384\">\u2018De natien hier comende schynen van de fatigue als was van de sonne te smelten.\u2019</p>\n</div>\n",
     "keywords": {
         "words": []
     },
@@ -55,20 +70,5 @@
                 "id": "groo001/2859"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1647-10-22",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "huyg001/4694",
-        "sender": "Wijnbergen, Johan van (1590-1658)",
-        "recipient": "Huygens, Constantijn (1596-1687)",
-        "senderLoc": "Rheinberg (de)",
-        "recipientLoc": "[Den Haag (nl)]",
-        "language": "Dutch"
-    },
-    "pid": "huyg001/4694",
-    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.240\">\u2018Liggende my de kool op de voeten\u2019, kom ik u nog eens lastig vallen over de versterking van het garnizoen hier, \u2018want de soldaeten tegenwoordich hier door t'verswacken van de compagnyen dergeenen, die naer Brasil gaen, van d'eene wacht op d'andere gaen, waerdoor se dermaeten gefatiguiert werden, dat se ontwyfelick souden verloopen, indien haer t'wtgaen der poorten vry stonde\u2019.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">Rynberck, den 22 8tob. 1647.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.384\">\u2018De natien hier comende schynen van de fatigue als was van de sonne te smelten.\u2019</p>\n</div>\n"
+    }
 }

@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Raesfeld, Johan van (fl. 1637-1645)",
+        "senderLoc": "Recife (br)",
+        "recipientLoc": "[Zelzate (be)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/3996",
+        "extra": {},
+        "date": "1645-06-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Dutch"
+    },
+    "pid": "huyg001/3996",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.297\">Ick sende hierneffens een missive, om reden wille bij mij niet onderteeckent, waeruijt U Ed. eenichsints connen affnemen den jegenwoordigen bedroeffden ende elendigen staet van Brazil, van wegen het ontdecte verraet ende conspiratie der Portugesen hier te lande, refererende mij tot den inhoudt van dien, neffens de bijgaende copijen, die ick bidde, dat U Ed. gelieve met mijn onderdaenichste dienstpresentatie an Sijn Hooch.<span class=\"sup\">t</span>, mijnheer den <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Prins van Oranien</span>, te communiceren, met seer dienstich versoeck, dat an niemant anders bekent gemaect werde, dat sodaenich schrijvens van mijn soudt zij[n] gecomen, waerom ick daeronder mijn naem niet en hebbe gestelt. U Ed. can het nae sijne gewoone wijsheit en discretie menageren, soo ende daer het deselve geraeden sal vinden. Ende bevele U Ed. hiermede, neffens mijn seer dienstige eerbiedenisse, in Godes heijlige protectie.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.378\">Datum met haest in Pharnambuco de Brazil, op het Reciffe d'Olinda, den 27 Junij 1645.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.285\">P.S. Indien het Sijn Hooch.<span class=\"sup\">t</span> aengenaem is, sal voortsaen continueren te adviseren t'ghene alhier in t' toecomende voorvalt, ende, om daervan verseeckert te zijn, sal een brieffken van rescriptie ten eersten van U Ed. verwachten, als t' U Ed. belieft.</p>\n</div>\n",
     "keywords": {
         "words": [
             "neffens",
@@ -58,20 +73,5 @@
                 "id": "groo001/6027"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1645-06-27",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "huyg001/3996",
-        "sender": "Raesfeld, Johan van (fl. 1637-1645)",
-        "recipient": "Huygens, Constantijn (1596-1687)",
-        "senderLoc": "Recife (br)",
-        "recipientLoc": "[Zelzate (be)]",
-        "language": "Dutch"
-    },
-    "pid": "huyg001/3996",
-    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.297\">Ick sende hierneffens een missive, om reden wille bij mij niet onderteeckent, waeruijt U Ed. eenichsints connen affnemen den jegenwoordigen bedroeffden ende elendigen staet van Brazil, van wegen het ontdecte verraet ende conspiratie der Portugesen hier te lande, refererende mij tot den inhoudt van dien, neffens de bijgaende copijen, die ick bidde, dat U Ed. gelieve met mijn onderdaenichste dienstpresentatie an Sijn Hooch.<span class=\"sup\">t</span>, mijnheer den <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Prins van Oranien</span>, te communiceren, met seer dienstich versoeck, dat an niemant anders bekent gemaect werde, dat sodaenich schrijvens van mijn soudt zij[n] gecomen, waerom ick daeronder mijn naem niet en hebbe gestelt. U Ed. can het nae sijne gewoone wijsheit en discretie menageren, soo ende daer het deselve geraeden sal vinden. Ende bevele U Ed. hiermede, neffens mijn seer dienstige eerbiedenisse, in Godes heijlige protectie.</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.378\">Datum met haest in Pharnambuco de Brazil, op het Reciffe d'Olinda, den 27 Junij 1645.</p>\n</div>\n<p lang=\"nl\" n=\"p3\" r=\"1.285\">P.S. Indien het Sijn Hooch.<span class=\"sup\">t</span> aengenaem is, sal voortsaen continueren te adviseren t'ghene alhier in t' toecomende voorvalt, ende, om daervan verseeckert te zijn, sal een brieffken van rescriptie ten eersten van U Ed. verwachten, als t' U Ed. belieft.</p>\n</div>\n"
+    }
 }

@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "?",
+        "recipient": "Otto (1578-1637)",
+        "pid": "groo001/2213",
+        "extra": {},
+        "date": "1635-08-02",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "French"
+    },
+    "pid": "groo001/2213",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.635\">Les grandes courses des ennemis m'ont faict douter si mes lettres pr\u00e9c\u00e9dentes vous auront est\u00e9 adress\u00e9es, par lesquelles ie vous avois mand\u00e9 les succ\u00e8s des affaires communes au Pays Bas et ailleurs.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.671\">Les lettres du Pays Bas pour cette fois nous manquent retenues, comme il semble, en Brabante. Ce qui m'empesche de vous en dire d'autres particularitez que ce que le bruit nous apporte, qui est que monseigneur le <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> assi\u00e8ge Rurmond et que l'arm\u00e9e fran\u00e7oise est all\u00e9e contre les gens de <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Picolomini</span> et d'<span class=\"upername\">Isolano</span> pour les battre.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.473\">De la Valteline i'ay des lettres par lesquelles i'apprend que le <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">duc de Rohan</span> apr\u00e8s sa victoire premi\u00e8re en a eu une autre par laquelle il s'est empar\u00e9 de toute la Valteline. Certeleray qui estoit \u00e0 Mohbegno avec 9000 gens de pied et 500 chevaux avec quatre pi\u00e8ces de canon ne l'estant os\u00e9 y venir mais ayant pris la retraitte vers le fort de Fuentes pour attendre d'autres trouppes. A quoy on adiouste que les imp\u00e9riaux ont quitt\u00e9 Bormio, place de grande importance. Monsieur <span class=\"rpername\" title=\"Albert, Honor\u00e9 d' (1581-1649)\">de Chaime</span> est entr\u00e9 au pays de Cambray et y a prins quelque places.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.582\">De Brasil nous apprenons que les Espagnols ont quitt\u00e9 les forteresses de Mossupe, St. Laurens et autres.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.481\">L'alliance que le <span class=\"rpername\" title=\"Savoia, Vittorio Amedeo di (1587-1637)\">duc de Savoye</span> a contract\u00e9 avec le roy faict contrevoir \u00e0 tout le monde des grandes esp\u00e9rances en Italie. La mati\u00e8re touchant le publicq estant maigre \u00e0 cause des empeschements susdits i'y adjousteray par vostre permission, mons., quelque chose du particulier duquel i'avois commenc\u00e9 \u00e0 vous en escrire, qui est de madame la duchesse de Croy laquelle d\u00e9sireroit fort que par vostre sage entremise elle peust tant obtenir que ses gens qui sont \u00e0 s'en estranger pour continuer une possession confirm\u00e9e par une sentente (?) puissent vivre en paix avec mons. vostre fr\u00e8re, le <span class=\"upername\">comte Casimir</span>, et que le dict mons. vostre fr\u00e8re ne se voulut pas rendre ministre, comme elle dit, de passions d'un Espagnol. Ella m'a pri\u00e9 de vous envoyer les copies d'une lettre que monsieur le grand chancelier luy a escrit pour monstrer le soingt qu'il a d'elle, et des lettres que le roy a escrites tant \u00e0 monsieur le <span class=\"rpername\" title=\"Valois, Charles de (1573-1650)\">duc d'Angoulesme</span> qu'\u00e0 monsieur vostre fr\u00e8re. J'esp\u00e8re, monsieur, qu'en consid\u00e9ration de la faveur que la dite duchesse a en cette cour, vous ferez tout ce que vous iugerez estre de la raison.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.406\">Je me recommande tr\u00e8s humblement \u00e0 vos gr\u00e2ces et demeure, monsieur,\n<br/>vostre serviteur tr\u00e8s humble et\n<br/>tr\u00e8s ob\u00e9issant.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">2 Aougst n. style 1635. A Paris.</p>\n</div>\n</div>\n",
     "keywords": {
         "words": [
             "fr\u00e8re",
@@ -66,20 +81,5 @@
                 "id": "groo001/6134"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1635-08-02",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "groo001/2213",
-        "sender": "Groot, Hugo de (1583-1645)",
-        "recipient": "Otto (1578-1637)",
-        "senderLoc": "Paris (fr)",
-        "recipientLoc": "?",
-        "language": "French"
-    },
-    "pid": "groo001/2213",
-    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.635\">Les grandes courses des ennemis m'ont faict douter si mes lettres pr\u00e9c\u00e9dentes vous auront est\u00e9 adress\u00e9es, par lesquelles ie vous avois mand\u00e9 les succ\u00e8s des affaires communes au Pays Bas et ailleurs.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.671\">Les lettres du Pays Bas pour cette fois nous manquent retenues, comme il semble, en Brabante. Ce qui m'empesche de vous en dire d'autres particularitez que ce que le bruit nous apporte, qui est que monseigneur le <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">prince d'Orange</span> assi\u00e8ge Rurmond et que l'arm\u00e9e fran\u00e7oise est all\u00e9e contre les gens de <span class=\"rpername\" title=\"Piccolomini, Ottavio (1599-1656)\">Picolomini</span> et d'<span class=\"upername\">Isolano</span> pour les battre.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.473\">De la Valteline i'ay des lettres par lesquelles i'apprend que le <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">duc de Rohan</span> apr\u00e8s sa victoire premi\u00e8re en a eu une autre par laquelle il s'est empar\u00e9 de toute la Valteline. Certeleray qui estoit \u00e0 Mohbegno avec 9000 gens de pied et 500 chevaux avec quatre pi\u00e8ces de canon ne l'estant os\u00e9 y venir mais ayant pris la retraitte vers le fort de Fuentes pour attendre d'autres trouppes. A quoy on adiouste que les imp\u00e9riaux ont quitt\u00e9 Bormio, place de grande importance. Monsieur <span class=\"rpername\" title=\"Albert, Honor\u00e9 d' (1581-1649)\">de Chaime</span> est entr\u00e9 au pays de Cambray et y a prins quelque places.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.582\">De Brasil nous apprenons que les Espagnols ont quitt\u00e9 les forteresses de Mossupe, St. Laurens et autres.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.481\">L'alliance que le <span class=\"rpername\" title=\"Savoia, Vittorio Amedeo di (1587-1637)\">duc de Savoye</span> a contract\u00e9 avec le roy faict contrevoir \u00e0 tout le monde des grandes esp\u00e9rances en Italie. La mati\u00e8re touchant le publicq estant maigre \u00e0 cause des empeschements susdits i'y adjousteray par vostre permission, mons., quelque chose du particulier duquel i'avois commenc\u00e9 \u00e0 vous en escrire, qui est de madame la duchesse de Croy laquelle d\u00e9sireroit fort que par vostre sage entremise elle peust tant obtenir que ses gens qui sont \u00e0 s'en estranger pour continuer une possession confirm\u00e9e par une sentente (?) puissent vivre en paix avec mons. vostre fr\u00e8re, le <span class=\"upername\">comte Casimir</span>, et que le dict mons. vostre fr\u00e8re ne se voulut pas rendre ministre, comme elle dit, de passions d'un Espagnol. Ella m'a pri\u00e9 de vous envoyer les copies d'une lettre que monsieur le grand chancelier luy a escrit pour monstrer le soingt qu'il a d'elle, et des lettres que le roy a escrites tant \u00e0 monsieur le <span class=\"rpername\" title=\"Valois, Charles de (1573-1650)\">duc d'Angoulesme</span> qu'\u00e0 monsieur vostre fr\u00e8re. J'esp\u00e8re, monsieur, qu'en consid\u00e9ration de la faveur que la dite duchesse a en cette cour, vous ferez tout ce que vous iugerez estre de la raison.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p7\" r=\"1.406\">Je me recommande tr\u00e8s humblement \u00e0 vos gr\u00e2ces et demeure, monsieur,\n<br/>vostre serviteur tr\u00e8s humble et\n<br/>tr\u00e8s ob\u00e9issant.</p>\n<p lang=\"?\" n=\"p8\" r=\"1.000\">2 Aougst n. style 1635. A Paris.</p>\n</div>\n</div>\n"
+    }
 }

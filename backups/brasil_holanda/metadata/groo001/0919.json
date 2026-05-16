@@ -1,0 +1,83 @@
+{
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Willem de (1597-1662)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "pid": "groo001/0919",
+        "extra": {},
+        "date": "1624-09-01",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "pid": "groo001/0919",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Frater optime,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.319\">Intelligo ex iis, quas ad uxorem dedisti, litteris Regem in hoc esse ut spongias exprimat: bonum factum, bene illi, bene populo vortat Deus. Nos hic toti exsultamus propter eam, quam in Brasilia nacti sumus, victoriam; hic dies destinatus est faustis ignibus. Scripserat nuper uxor captum Omnium Sanctorum Sinum; id iam demum certis compertum est nuntiis. Usi sunt nostrates strategemate tali: ex multis navibus instruxerunt quattuor praecipue, multis refertas milibus:\nita post longam satis pugnam tantam in terram exposuerunt multitudinem hominum ex iis quattuor navibus - reliquae enim a tergo manebant - ut res miraculo foret incolis, ac tandem propugnaculo potiti sunt: inde propter pulveris tormentarii penuriam iterum expulsi, copias omnes ad terram appulerunt, atque ita tandem postridie urbem a civibus et praesidiariis derelictam ingressi, omnia spoliarunt. Nunc incolas mitibus edictis revocant, urbemque quantum possunt muniunt. Magnam illic sacchari vim repertam ferunt duo Iesuitae, qui a suis ad Regem Hispaniarum nuntii missi a nostris intercepti sunt. Res magna est si nostri oppidum aliquamdiu tenere possunt, neque enim credibile est quin Rex omnem lapidem sit moturus. Utinam maiorem sibi clementiae famam sub adventum peperissent nostri, magno ea res nobis foret adiumento. Breda ab hostibus obsessa quidem est, nondum tamen omnes aditus praeclusi sunt; Princeps se non movebit antequam hostium consilia explorata habere se crediderit: veretur ne in maius nostrum detrimentum consilia sua mutaturus sit <span class=\"rpername\" title=\"Spinola, Ambrogio (1569-1630)\">Spinola</span>, ubi ipse se illuc contulerit. Steenbergam ab hostibus direptam esse intelligimus. Si uxor tua quid propius resciverit, scribet ipsa. Parentes aliique consanguinei valent satis belle. <span class=\"rpername\" title=\"Graswinckel, Dirck (1601-1666)\">Graswinckelio</span> iam non scribo, quia iam accepisse a me litteras puto, quibus ipsi abunde satisfactum erit. Vale quam dulcissime cum omnibus amicis. Hagae Comitis. Calendis Septembribus 1624.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.309\">Tibi obedientissimus frater\n<br/><span class=\"rpername\" title=\"Groot, Willem de (1597-1662)\">Guilielmus Grotius</span>.</p>\n</div>\n</div>\n",
+    "keywords": {
+        "words": [
+            "quattuor",
+            "terram",
+            "foret",
+            "hostibus",
+            "navibus",
+            "uxor",
+            "multis",
+            "consilia"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1624-09-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/0919"
+            },
+            {
+                "score": "89%",
+                "title": "1624-11-29 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0933"
+            },
+            {
+                "score": "89%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2167"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-17 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2184"
+            },
+            {
+                "score": "88%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            },
+            {
+                "score": "88%",
+                "title": "1629-01-06 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/1362"
+            },
+            {
+                "score": "88%",
+                "title": "1637-07-31 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/3183"
+            },
+            {
+                "score": "88%",
+                "title": "1635-10-05 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/2299"
+            },
+            {
+                "score": "88%",
+                "title": "1635-08-12 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2232"
+            }
+        ]
+    }
+}

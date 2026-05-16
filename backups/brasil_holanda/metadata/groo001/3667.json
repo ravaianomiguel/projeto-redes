@@ -1,0 +1,84 @@
+{
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "senderLoc": "Den Haag (nl)",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "pid": "groo001/3667",
+        "extra": {},
+        "date": "1638-07-12",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "pid": "groo001/3667",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.337\">Profectus hinc est me inscio D. <span class=\"rpername\" title=\"Pels, Paulus (1587-1659)\">Pelzii</span> filius, qui, quamvis mihi promiserat se non discessurum nisi me praemonito, nescio quo casu urgente jam in Zelandiam abiit. Ego libros quos ad voz mittendos jam paratos habebam, dabo qui hic est <span class=\"upername\">Treselii filio</span> ad patrem curandos. D. <span class=\"rpername\" title=\"M\u00fcller, Georg (-1639)\">Mullerus</span> etiam in Suediam abiit.\n<span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">Princeps Arausionensis</span>, qui jam in Zelandia esse dicitur, omnem militem suum commisit ductui comitis Guilielmi <span class=\"upername\">Nassavii</span>. De eo multus et varius quidem adhuc est sermo. De facto ejus judicare non est meum, sed quantum ego arbitror, si eam legisset orationem qua, initio belli Alexandrini timori suorum Caesar occurit, longe alius fuisset concilii. In Brasilia res agitur non infaeliciter; audio in Bahida appulisse naves XL cum militibus nostris ad numerum ferme quinque milium, ex eis descendisse in arenam tria millia, reliquos adhuc in navibus detineri. Sed nec Hispanis militem deesse idem fert nuncius, perisse autem eos tum fame tum aliarum rerum necessariarum inopia.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.094\">De <span class=\"upername\">Acquerlacquio</span> neque nos neque soror ejus, quae Dordrechti est, ex quo ex Gallis discessit, nihil audivit.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.024\">De <span class=\"rpername\" title=\"Melander, Peter (1585-1648)\">Milandro</span> qui cum Caesare convenisse dicebatur, mutatur fama. Miles <span class=\"rpername\" title=\"Pfalz, Karl Ludwig von der (1617-1680)\">Palatinus</span>, ut jam scripsisse me memini, nostras copias augebit numero. Videtur adhuc magna moliri <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">princeps Arausionensis</span>.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.136\">Deus Optimus Maximus tam arduis faveat conatibus. Idem Deus, venerande parens, tibi, matri, sorori omnia det prosperrima.</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p6\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n<p lang=\"?\" n=\"p7\" r=\"1.000\">Hagae Comitis MDCXXXVIII.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p8\" r=\"1.007\"><span class=\"i\">In dorso schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 12 Iulii 1639 <span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. de Groot</span>.</p>\n<p lang=\"nl\" n=\"p9\" r=\"1.258\"><span class=\"i\">En boven aan de brief:</span> Rec. 22 Iul.</p>\n</div>\n",
+    "keywords": {
+        "words": [
+            "neque",
+            "abiit",
+            "militem",
+            "deus"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-07-12 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3667"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-02 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/2167"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-27 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2196"
+            },
+            {
+                "score": "88%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "88%",
+                "title": "1638-10-22 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3814"
+            },
+            {
+                "score": "88%",
+                "title": "1643-08-24 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6383"
+            },
+            {
+                "score": "88%",
+                "title": "1639-12-17 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4430"
+            },
+            {
+                "score": "88%",
+                "title": "1635-09-20 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2279"
+            },
+            {
+                "score": "88%",
+                "title": "1643-07-27 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/6339"
+            },
+            {
+                "score": "88%",
+                "title": "1635-06-29 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2163"
+            },
+            {
+                "score": "88%",
+                "title": "1642-03-01 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5627"
+            }
+        ]
+    }
+}

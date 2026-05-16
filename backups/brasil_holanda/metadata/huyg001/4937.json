@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Siegen, Benjamin von (fl. 1649)",
+        "senderLoc": "Recife (br)",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/4937",
+        "extra": {},
+        "date": "1649-04-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "French"
+    },
+    "pid": "huyg001/4937",
+    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.131\">Gij moet het mij niet kwalijk nemen, dat ik zoo slecht geschreven heb, maar gij hebt zeker reeds alle bijzonderheden over ons gehoord.\nEn gij moet niet denken, \u2018que l'amiti\u00e9 pass\u00e9 par Mons.<span class=\"sup\">r</span> mon cousin <span class=\"rpername\" title=\"Zuerius, Jacob (fl. 1632-1643)\">Zuerius</span> soit tout refroydie par une si longue silence.\u2019\nIk heb altijd den grootsten eerbied voor u gehad. \u2018Il vous souvient que du commencement par vostre favorable recommendation a Mons.<span class=\"sup\">r</span> <span class=\"upername\">Haleweijn</span>, j'ay obtenu la charge de capitain lieutenand de Mons.<span class=\"sup\">r</span> nostre <span class=\"upername\">general Schkoppe</span>, dont peu de temps apres a Rio S. Francisco je suis avanc\u00e9 de capitain, jusques a la derniere nostre malheureuse deffaite, apres quelle ma compagnie a est\u00e9 aussi reform\u00e9, recevant un autre compagnie du regiment de Monsieur <span class=\"upername\">Cerrewer</span>, et puisque nous attendons encore un autre secours de Hollande, j'espere que son Altesse prendra en consideration des vieilles officiers, qui si longtemps ont endur\u00e9 tant de misere.\nSi donc son Altesse fera encore des autres noveaux regimens, il vous plaise avoir souvenance de ma povre et malheureuse persone, ayant servi depuis le siege de Boisleduc a l'arm\u00e9 des Suedois, en Moscovie, aupres des Hessoys et en Portugal, esperant qu'ayant tant cherch\u00e9 la fortune de l'avoir trouv\u00e9 par vostre assistance, et si son Altesse me voudroit gratifier avec la charge de lieutenand collonel, alors j'espere par la grace de Dieu en tous les occasions quitter mon\nobligation comme un homme de bien doibt faire\u2019 ....</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.218\">Fort <span class=\"upername\">Prins Guillaume</span> en Brasill, le 22iesme d'Avril, l'an de grace 1649.</p>\n</div>\n</div>\n",
     "keywords": {
         "words": [
             "lieutenand",
@@ -68,20 +83,5 @@
                 "id": "huyg001/6373"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1649-04-22",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "huyg001/4937",
-        "sender": "Siegen, Benjamin von (fl. 1649)",
-        "recipient": "Huygens, Constantijn (1596-1687)",
-        "senderLoc": "Recife (br)",
-        "recipientLoc": "[Den Haag (nl)]",
-        "language": "French"
-    },
-    "pid": "huyg001/4937",
-    "text": "\n<div class=\"letter\">\n<p lang=\"fr\" n=\"p1\" r=\"1.131\">Gij moet het mij niet kwalijk nemen, dat ik zoo slecht geschreven heb, maar gij hebt zeker reeds alle bijzonderheden over ons gehoord.\nEn gij moet niet denken, \u2018que l'amiti\u00e9 pass\u00e9 par Mons.<span class=\"sup\">r</span> mon cousin <span class=\"rpername\" title=\"Zuerius, Jacob (fl. 1632-1643)\">Zuerius</span> soit tout refroydie par une si longue silence.\u2019\nIk heb altijd den grootsten eerbied voor u gehad. \u2018Il vous souvient que du commencement par vostre favorable recommendation a Mons.<span class=\"sup\">r</span> <span class=\"upername\">Haleweijn</span>, j'ay obtenu la charge de capitain lieutenand de Mons.<span class=\"sup\">r</span> nostre <span class=\"upername\">general Schkoppe</span>, dont peu de temps apres a Rio S. Francisco je suis avanc\u00e9 de capitain, jusques a la derniere nostre malheureuse deffaite, apres quelle ma compagnie a est\u00e9 aussi reform\u00e9, recevant un autre compagnie du regiment de Monsieur <span class=\"upername\">Cerrewer</span>, et puisque nous attendons encore un autre secours de Hollande, j'espere que son Altesse prendra en consideration des vieilles officiers, qui si longtemps ont endur\u00e9 tant de misere.\nSi donc son Altesse fera encore des autres noveaux regimens, il vous plaise avoir souvenance de ma povre et malheureuse persone, ayant servi depuis le siege de Boisleduc a l'arm\u00e9 des Suedois, en Moscovie, aupres des Hessoys et en Portugal, esperant qu'ayant tant cherch\u00e9 la fortune de l'avoir trouv\u00e9 par vostre assistance, et si son Altesse me voudroit gratifier avec la charge de lieutenand collonel, alors j'espere par la grace de Dieu en tous les occasions quitter mon\nobligation comme un homme de bien doibt faire\u2019 ....</p>\n<div class=\"closer\">\n<p lang=\"nl\" n=\"p2\" r=\"1.218\">Fort <span class=\"upername\">Prins Guillaume</span> en Brasill, le 22iesme d'Avril, l'an de grace 1649.</p>\n</div>\n</div>\n"
+    }
 }

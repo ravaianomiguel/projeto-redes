@@ -1,0 +1,74 @@
+{
+    "meta": {
+        "appendices": [],
+        "sender": "Barlaeus, Caspar (1584-1648)",
+        "senderLoc": "Amsterdam (nl)",
+        "recipientLoc": "Den Haag (nl)",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "pid": "barl001/0497",
+        "extra": {},
+        "date": "1646-12-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "pid": "barl001/0497",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.007\">Nobilissime vir,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.276\">Non possum in publico Domus Auriacae gaudio, post aliorum applausus & gratulationes silere, licet serius forte loquar & post festum. Acceperam Haga ab amicis nuptias protractas iri in Sacros Natales. Excusavi moram epigrammate ad <span class=\"upername\">Principem Brandenburgicum</span>, cui si Tu quoque faciles voces commodare velis, feceris mihi rem gratissimam, & quae deceat pectus istud tuum generoso honesto percoctum. In carmine non jam paginam facit Venus Britannica, sed Vandalica: non Tamesis, non Britannus; sed Viadrus, Vistula, Cassubius, aliaque istarum terrarum ad mare Balthicum nomina. Polypi sumus, cui scopulo postremum adhaerescimus, ejus colorem imbibimus. <span class=\"rpername\" title=\"Hooft, Pieter Cornelisz. (1581-1647)\">Hoofdius</span> cum febricula diu luctatus convaluit. <span class=\"rpername\" title=\"Roemers Visscher, Maria Tesselschade (1594-1649)\">Tessela</span> praeter sacra nihil loquitur vel scribit. Me editio Historiae Brasilianae occupat, quae jam carceres mordet.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p3\" r=\"1.000\">Vale. Amstel. 14 Decemb. 1646.</p>\n</div>\n</div>\n",
+    "keywords": {
+        "words": []
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1646-12-14 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "barl001/0497"
+            },
+            {
+                "score": "98%",
+                "title": "1646-12-14 (Barlaeus, Caspar - Huygens, Constantijn)",
+                "id": "huyg001/4498"
+            },
+            {
+                "score": "72%",
+                "title": "1622-11-19 (Groot, Hugo de - Lingelsheim, Georg Michael)",
+                "id": "groo001/0800"
+            },
+            {
+                "score": "72%",
+                "title": "1622-01-06 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0715"
+            },
+            {
+                "score": "72%",
+                "title": "1638-05-01 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3556"
+            },
+            {
+                "score": "72%",
+                "title": "1642-12-01 (Groot, Willem de - Groot, Hugo de)",
+                "id": "groo001/5981"
+            },
+            {
+                "score": "72%",
+                "title": "1622-02-25 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0723"
+            },
+            {
+                "score": "72%",
+                "title": "1607-11-19 (Groot, Hugo de - Heinsius, Dani\u00ebl)",
+                "id": "groo001/0108"
+            },
+            {
+                "score": "71%",
+                "title": "1637-06-26 (Groot, Hugo de - Groot, Willem de)",
+                "id": "groo001/3135"
+            },
+            {
+                "score": "71%",
+                "title": "1629-11-12 (Groot, Hugo de - Vossius, Gerardus Johannes)",
+                "id": "groo001/1442"
+            }
+        ]
+    }
+}

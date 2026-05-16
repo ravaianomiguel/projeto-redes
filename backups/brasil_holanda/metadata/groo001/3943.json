@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "[Paris (fr)]",
+        "recipientLoc": "[Den Haag (nl)]",
+        "recipient": "Reigersberch, Nicolaas van (1584-1654)",
+        "pid": "groo001/3943",
+        "extra": {},
+        "date": "1639-01-22",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Dutch"
+    },
+    "pid": "groo001/3943",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.201\">Myn Huisvrouw neemt by tydt en wylen wat tydts om haar Historie te dicteren.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.208\">Voor de Vereenigde Nederlanden moet genoeg zyn, te konnen behouden, dat zy in onze werelt, in Oostindi\u00eb, Guinea en Brasyl bezitten. De Koningen wel eenigzins, maar vooral de Republyken moeten een maat stellen aan hare begeerlykheit.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.182\">Maar Richelieu is de eenigste mensch, die Vader <span class=\"rpername\" title=\"P\u00e8re Joseph (1577-1638)\">Joseph</span> beklaagt. Hy heeft aan hem een groot Meester verloren van zyne fyne streken en konstgrepen. De Kapucyn dacht weinig tydt voor zyn dood zich te doen verheffen tot Aardsbisschop\nvan Reims. Hy heeft veel tot nadeel van het Huis van den Palts bestaan om den <span class=\"rpername\" title=\"Maximilian I, herzog von Bayern (1573-1651)\">Hartog van Beieren</span> dienst te doen. De Engelschen verheugen zich in zyn dood, uit vermoeden dat hy de beroerten in Schotlandt onder de hand styfde, gebruikende daar toe, gelyk naderhant bleek, een anderen Kapucyn genaamt Hyacinth zynen vertrouwden.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.224\">Ik laat niet na, zoo daar in als in alle andere gevallen het best te doen, en zoo men zeit een oog in 't zeil te houden.</p>\n</div>\n",
     "keywords": {
         "words": [
             "kapucyn",
@@ -59,20 +74,5 @@
                 "id": "huyg001/0233"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1639-01-22",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "groo001/3943",
-        "sender": "Groot, Hugo de (1583-1645)",
-        "recipient": "Reigersberch, Nicolaas van (1584-1654)",
-        "senderLoc": "[Paris (fr)]",
-        "recipientLoc": "[Den Haag (nl)]",
-        "language": "Dutch"
-    },
-    "pid": "groo001/3943",
-    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.201\">Myn Huisvrouw neemt by tydt en wylen wat tydts om haar Historie te dicteren.</p>\n<p lang=\"nl\" n=\"p2\" r=\"1.208\">Voor de Vereenigde Nederlanden moet genoeg zyn, te konnen behouden, dat zy in onze werelt, in Oostindi\u00eb, Guinea en Brasyl bezitten. De Koningen wel eenigzins, maar vooral de Republyken moeten een maat stellen aan hare begeerlykheit.</p>\n<p lang=\"nl\" n=\"p3\" r=\"1.182\">Maar Richelieu is de eenigste mensch, die Vader <span class=\"rpername\" title=\"P\u00e8re Joseph (1577-1638)\">Joseph</span> beklaagt. Hy heeft aan hem een groot Meester verloren van zyne fyne streken en konstgrepen. De Kapucyn dacht weinig tydt voor zyn dood zich te doen verheffen tot Aardsbisschop\nvan Reims. Hy heeft veel tot nadeel van het Huis van den Palts bestaan om den <span class=\"rpername\" title=\"Maximilian I, herzog von Bayern (1573-1651)\">Hartog van Beieren</span> dienst te doen. De Engelschen verheugen zich in zyn dood, uit vermoeden dat hy de beroerten in Schotlandt onder de hand styfde, gebruikende daar toe, gelyk naderhant bleek, een anderen Kapucyn genaamt Hyacinth zynen vertrouwden.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.224\">Ik laat niet na, zoo daar in als in alle andere gevallen het best te doen, en zoo men zeit een oog in 't zeil te houden.</p>\n</div>\n"
+    }
 }

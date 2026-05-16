@@ -1,0 +1,86 @@
+{
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Pieter de (1615-1678)",
+        "senderLoc": "[Den Haag (nl)]",
+        "recipientLoc": "[Paris (fr)]",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "pid": "groo001/3847",
+        "extra": {},
+        "date": "1638-11-14",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "pid": "groo001/3847",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\">Venerande parens,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.368\">Nudiustertius ex Gallia Hagam reversus est D. <span class=\"rpername\" title=\"Knuyt, Johan de (1587-1654)\">Cnutius</span>. Creditur nunc in Angliam iturus, ut reginae referat, quae pro ea apud regem et cardinalem egit.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.316\"><span class=\"rpername\" title=\"Schmalz, Peter Abel (fl. 1635-1638)\">Smalzius</span> etiam cum eo rediit, sed Hagae non moratus est; transiit tantum. Quomodo ille apud vos se gesserit, scripsi ad D. <span class=\"rpername\" title=\"Kruus, Johan Jespersson (1614-1644)\">Crusium</span>, qui ob multa etiam quae mihi narravit ei est infensus.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.309\">In Brasilia res minime prospere procedunt; erant ibi Lusitani aliquot, quos sibi familiares reddiderat et quorum fidei multa etiam credebat <span class=\"upername\">comes Mauritius Nassavius</span>. Illi nacto tempore opportuno comitem in arcem miliare ab urbe distantem ad prandium invitaverant. Erat iam in itinere comes, cum ecce obvius ille factus est Brabantus ex eadem societate, qui totam commilitonum suorum conspirationem comiti aperuit indicavitque, quomodo ille ibi mactandus exspectabatur ad funestum hoc convivium. Comes re audita in urbem rediit statimque validum numerum armatorum ad arcem misit, qui illos apprehenderent: verum illi ex comitis mora sese proditos existimantes plerique iam seorsim se receperant. Magnum etiam damnum passa est ea societas ex tam continua hac tempestate.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.112\"><span class=\"rpername\" title=\"Palts, Ruprecht van de (1619-1682)\">Princeps Robertus</span> a caesarianis captus dicitur ad Caesarem duci. Caetera in Germania satis prospere procedunt.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.042\">Deus, venerande parens, vobis omnibus adsit salutifer.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p7\" r=\"1.000\">XXVI Novemb.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.431\">Tibi obedientissimus filius\n<br/><span class=\"rpername\" title=\"Groot, Pieter de (1615-1678)\">P. Grotius</span>.</p>\n</div>\n<p lang=\"la\" n=\"p9\" r=\"1.467\">Velim mihi scribas locum illum in biblis, ubi de precando pro mortuis exemplum habet.</p>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p10\" r=\"1.206\"><span class=\"i\">Boven aan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> 25 Nov.</p>\n</div>\n",
+    "keywords": {
+        "words": [
+            "prospere",
+            "comes",
+            "procedunt",
+            "rediit",
+            "arcem",
+            "quomodo"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1638-11-14 (Groot, Pieter de - Groot, Hugo de)",
+                "id": "groo001/3847"
+            },
+            {
+                "score": "88%",
+                "title": "1641-03-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5101"
+            },
+            {
+                "score": "87%",
+                "title": "1640-09-08 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4822"
+            },
+            {
+                "score": "86%",
+                "title": "1639-12-17 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4432"
+            },
+            {
+                "score": "86%",
+                "title": "1637-02-12 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/2959"
+            },
+            {
+                "score": "86%",
+                "title": "1642-12-27 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6018"
+            },
+            {
+                "score": "86%",
+                "title": "1641-03-09 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/5091"
+            },
+            {
+                "score": "86%",
+                "title": "1639-12-17 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4430"
+            },
+            {
+                "score": "86%",
+                "title": "1640-01-28 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/4493"
+            },
+            {
+                "score": "86%",
+                "title": "1639-04-16 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/4067"
+            },
+            {
+                "score": "86%",
+                "title": "1641-01-12 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5007"
+            }
+        ]
+    }
+}

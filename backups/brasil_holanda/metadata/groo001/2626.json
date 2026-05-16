@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Chiavenna (it)]",
+        "recipient": "Marin, Charles (-1651)",
+        "pid": "groo001/2626",
+        "extra": {},
+        "date": "1636-06-10",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "French"
+    },
+    "pid": "groo001/2626",
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.559\">La lettre \u00e0 monsieur le grand chancelier qui accompagnoit celle qu'il vous a pleu m'escrire le 10/20 de May a est\u00e9 bien envoy\u00e9e, comme aussi toutes vos pr\u00e9c\u00e9dentes. Je n'ay pas manqu\u00e9 aussi \u00e0 faire response \u00e0 toutes les vostres. Je soulois prendre l'addresse par Gen\u00e8ve: depuis ie me suis servy de l'offre que m'avoit fait le sieur <span class=\"upername\">Priola</span>. Et maintenant ie me conformeray \u00e0 l'advis que me donnez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.585\">Nous sommes bien marrys que la concorde n'est meilleure entre les colliguez de l'Italie et qu'on ne se casse pas plus pour fournir \u00e0 monsieur le <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">duc de Rohan</span> des moyens n\u00e9cessaires pour agir selon sa g\u00e9n\u00e9rosit\u00e9. Nous attendons aussi des nouvelles de ce que monsieur le landgrave fera pour Hanouw, le <span class=\"rpername\" title=\"Nogaret de La Valette, Louis de (1593-1639)\">cardinal de La Valette</span> pour Hagenou et le <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc de Weimar</span> pour Ermestain apr\u00e8s la perte de Coblens importante pour l'Allemagne.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.406\">Cependant les princes du sang fran\u00e7ois font des actions dignes de leur naissance. Car monsieur le comte ayant avec luy trois r\u00e9giments et quatre compagnies de Suisses et douze cents chevaux est all\u00e9 attaquer un quartier des ennemis pr\u00e8s la rivi\u00e8re de Fosse consistant en quatre mille chevaux poulonnois et les a attaqu\u00e9 si fran\u00e7oisement qu'il en a mis \u00e0 bas quatre ou cinq, pris de prisonniers de qualit\u00e9 et le reste mis en fuite. Monsieur le prince cependant avec une fort grande arm\u00e9e presse Dolen ayant pris une petite ville et quatre chasteaux aux environs.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.406\">Si avec cela Dieu donne quelque bonne fortune au roy en son armement naval, comme les Hollandois ont est\u00e9 fort heureux au Brasil, s'en estant rendus les maistres exceptez trois ou quatre places qui restent \u00e0 l'Espagnol (\u00e0) sa tr\u00e8s grande charge, nos Su\u00e9dois auront tant plus de courage \u00e0 d\u00e9fendre ce qu'ils tiennent dans la Pom\u00e9ranie, le Brandebourg et Saxen et avec le temps faire des plus grands progr\u00e8s principalement si le <span class=\"rpername\" title=\"Georg, Herzog von Braunschweig und L\u00fcneburg (1582-1641)\">duc de Lunenburg</span> comme on esp\u00e8re se resent du manquement des imp\u00e9rialistes \u00e0 accomplir ce qu'ils luy avoient promis.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.110\">Nos gens font tousiours de lev\u00e9es tant en Su\u00e8de qu'en Livonie.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.198\">Il faut prier Dieu que tout aille bien.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p8\" r=\"1.577\">Je demeurerai, monsieur,\n<br/>vostre tr\u00e8s humble serviteur.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">10 juin n.st. 1636. A Paris.</p>\n</div>\n</div>\n",
     "keywords": {
         "words": [
             "chevaux",
@@ -59,20 +74,5 @@
                 "id": "groo001/2396"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1636-06-10",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "groo001/2626",
-        "sender": "Groot, Hugo de (1583-1645)",
-        "recipient": "Marin, Charles (-1651)",
-        "senderLoc": "Paris (fr)",
-        "recipientLoc": "[Chiavenna (it)]",
-        "language": "French"
-    },
-    "pid": "groo001/2626",
-    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"?\" n=\"p1\" r=\"1.000\">Monsieur,</p>\n</div>\n<p lang=\"fr\" n=\"p2\" r=\"1.559\">La lettre \u00e0 monsieur le grand chancelier qui accompagnoit celle qu'il vous a pleu m'escrire le 10/20 de May a est\u00e9 bien envoy\u00e9e, comme aussi toutes vos pr\u00e9c\u00e9dentes. Je n'ay pas manqu\u00e9 aussi \u00e0 faire response \u00e0 toutes les vostres. Je soulois prendre l'addresse par Gen\u00e8ve: depuis ie me suis servy de l'offre que m'avoit fait le sieur <span class=\"upername\">Priola</span>. Et maintenant ie me conformeray \u00e0 l'advis que me donnez.</p>\n<p lang=\"fr\" n=\"p3\" r=\"1.585\">Nous sommes bien marrys que la concorde n'est meilleure entre les colliguez de l'Italie et qu'on ne se casse pas plus pour fournir \u00e0 monsieur le <span class=\"rpername\" title=\"Rohan, Henri de (1579-1638)\">duc de Rohan</span> des moyens n\u00e9cessaires pour agir selon sa g\u00e9n\u00e9rosit\u00e9. Nous attendons aussi des nouvelles de ce que monsieur le landgrave fera pour Hanouw, le <span class=\"rpername\" title=\"Nogaret de La Valette, Louis de (1593-1639)\">cardinal de La Valette</span> pour Hagenou et le <span class=\"rpername\" title=\"Sachsen-Weimar, Bernhard von (1604-1639)\">duc de Weimar</span> pour Ermestain apr\u00e8s la perte de Coblens importante pour l'Allemagne.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.406\">Cependant les princes du sang fran\u00e7ois font des actions dignes de leur naissance. Car monsieur le comte ayant avec luy trois r\u00e9giments et quatre compagnies de Suisses et douze cents chevaux est all\u00e9 attaquer un quartier des ennemis pr\u00e8s la rivi\u00e8re de Fosse consistant en quatre mille chevaux poulonnois et les a attaqu\u00e9 si fran\u00e7oisement qu'il en a mis \u00e0 bas quatre ou cinq, pris de prisonniers de qualit\u00e9 et le reste mis en fuite. Monsieur le prince cependant avec une fort grande arm\u00e9e presse Dolen ayant pris une petite ville et quatre chasteaux aux environs.</p>\n<p lang=\"fr\" n=\"p5\" r=\"1.406\">Si avec cela Dieu donne quelque bonne fortune au roy en son armement naval, comme les Hollandois ont est\u00e9 fort heureux au Brasil, s'en estant rendus les maistres exceptez trois ou quatre places qui restent \u00e0 l'Espagnol (\u00e0) sa tr\u00e8s grande charge, nos Su\u00e9dois auront tant plus de courage \u00e0 d\u00e9fendre ce qu'ils tiennent dans la Pom\u00e9ranie, le Brandebourg et Saxen et avec le temps faire des plus grands progr\u00e8s principalement si le <span class=\"rpername\" title=\"Georg, Herzog von Braunschweig und L\u00fcneburg (1582-1641)\">duc de Lunenburg</span> comme on esp\u00e8re se resent du manquement des imp\u00e9rialistes \u00e0 accomplir ce qu'ils luy avoient promis.</p>\n<p lang=\"fr\" n=\"p6\" r=\"1.110\">Nos gens font tousiours de lev\u00e9es tant en Su\u00e8de qu'en Livonie.</p>\n<p lang=\"fr\" n=\"p7\" r=\"1.198\">Il faut prier Dieu que tout aille bien.</p>\n<div class=\"closer\">\n<p lang=\"fr\" n=\"p8\" r=\"1.577\">Je demeurerai, monsieur,\n<br/>vostre tr\u00e8s humble serviteur.</p>\n<p lang=\"?\" n=\"p9\" r=\"1.000\">10 juin n.st. 1636. A Paris.</p>\n</div>\n</div>\n"
+    }
 }

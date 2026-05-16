@@ -1,4 +1,19 @@
 {
+    "meta": {
+        "appendices": [],
+        "sender": "Nassau-Siegen, Johan Maurits van (1604-1679)",
+        "senderLoc": "Recife (br)",
+        "recipientLoc": "[Bergen op Zoom (nl)]",
+        "recipient": "Huygens, Constantijn (1596-1687)",
+        "pid": "huyg001/2129",
+        "extra": {},
+        "date": "1639-06-16",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Dutch"
+    },
+    "pid": "huyg001/2129",
+    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.242\">De heeren van de Compagnie maken, hoor ik, mijne brievenpakketten wel eens open en daardoor gaan misschien sommige brieven aan Z.H. verloren. Heeft de Prins een brief ontvangen, waarbij ik hem soorten van hout overzond, een anderen over het gouverneurschap van Breda en een derden over <span class=\"upername\">kolonel Artischofsky</span>? Ook mijne brieven aan u, b.v. over den buit, blijven somtijds onbeantwoord.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Antonivaz, ce 16 de Juin 1639.</p>\n</div>\n</div>\n",
     "keywords": {
         "words": [
             "brieven"
@@ -57,20 +72,5 @@
                 "id": "groo001/1115"
             }
         ]
-    },
-    "meta": {
-        "extra": {},
-        "date": "1639-06-16",
-        "extraFields": [],
-        "appendixOf": null,
-        "appendices": [],
-        "pid": "huyg001/2129",
-        "sender": "Nassau-Siegen, Johan Maurits van (1604-1679)",
-        "recipient": "Huygens, Constantijn (1596-1687)",
-        "senderLoc": "Recife (br)",
-        "recipientLoc": "[Bergen op Zoom (nl)]",
-        "language": "Dutch"
-    },
-    "pid": "huyg001/2129",
-    "text": "\n<div class=\"letter\">\n<p lang=\"nl\" n=\"p1\" r=\"1.242\">De heeren van de Compagnie maken, hoor ik, mijne brievenpakketten wel eens open en daardoor gaan misschien sommige brieven aan Z.H. verloren. Heeft de Prins een brief ontvangen, waarbij ik hem soorten van hout overzond, een anderen over het gouverneurschap van Breda en een derden over <span class=\"upername\">kolonel Artischofsky</span>? Ook mijne brieven aan u, b.v. over den buit, blijven somtijds onbeantwoord.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p2\" r=\"1.000\">D'Antonivaz, ce 16 de Juin 1639.</p>\n</div>\n</div>\n"
+    }
 }
