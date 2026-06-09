@@ -1,0 +1,77 @@
+{
+    "pid": "groo001/7366",
+    "meta": {
+        "pid": "groo001/7366",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1645-03-18",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "maiestatis",
+            "literas"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-03-18 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7366"
+            },
+            {
+                "score": "89%",
+                "title": "1638-08-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3707"
+            },
+            {
+                "score": "89%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "89%",
+                "title": "1644-06-18 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6913"
+            },
+            {
+                "score": "88%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "88%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "88%",
+                "title": "1640-04-14 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4598"
+            },
+            {
+                "score": "87%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "87%",
+                "title": "1645-02-11 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7306"
+            },
+            {
+                "score": "87%",
+                "title": "1635-01-06 (Oxenstierna, Axel - Louis XIII, king of France)",
+                "id": "groo001/9999-02"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac potentissima regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.202\">Accepi cum debita reverentia et obsequio literas augustae Maiestatis tuae, scriptas fine Decembris anni exacti. Voluissem in iisdem expressum fuisset, quo me deposita legatione conferre deberem. Dum ea de re sententiam Maiestatis tuae exspecto, scripsi ad illustrissimum dominum <span class=\"upername\">baronem Oxenstiernam</span>, Maiestatis tuae cum summa potestate legatum, ut ad me mittere velit literas tuti itineris ab iis quorum per terras mihi erit transeundum. Maiestati tuae pro honorifica de me existimatione summas habeo gratias, Deumque precor, serenissima ac potentissima regina, domina clementissima, ut gubernacula regni per manum Maiestatis tuae in hoc rerum salo feliciter dirigat,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.177\">augustae Maiestatis tuae obedientissimus subditus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, VIII/XVIII Martii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p5\" r=\"1.064\"><span class=\"i\">Bovenaan de brief in de eerste copie te Leipzig:</span> Argumentum. Responsoriae sunt quibus se ex legatione dimissum significat, et quem in alium locum sibi eundem sit, quaerit.</p>\n</div>\n"
+}

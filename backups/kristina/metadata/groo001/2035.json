@@ -1,0 +1,79 @@
+{
+    "pid": "groo001/2035",
+    "meta": {
+        "pid": "groo001/2035",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1635-03-29",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "majestatis",
+            "quanti",
+            "amicitia",
+            "iter"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1635-03-29 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2035"
+            },
+            {
+                "score": "90%",
+                "title": "1638-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3550"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "89%",
+                "title": "1640-04-14 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4598"
+            },
+            {
+                "score": "89%",
+                "title": "1643-07-25 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6330"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/1998"
+            },
+            {
+                "score": "89%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "89%",
+                "title": "1636-03-20 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2518"
+            },
+            {
+                "score": "88%",
+                "title": "1642-01-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5544"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.119\">Serenissima ac Potentissima Regina, Domina mea Clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.187\">Salutavi hodie nomine Sacratae tuae Majestatis Galliae Reginam, quae in urbem nunc demum rediit; officium hoc et testata ipsi meis verbis Tuae Majestatis amicitia, quantum ex sermone vultuque benignissimis judicare licuit, gratissima ipsi fuere nec minus nuntiata Majestatis Tuae et valetudo et res prosperae, quas illa ipsi diuturna precatur optareque ait, ut rebus ipsis ostendere possit, quanti aestimet amari a Majestate Tua quamque sit parata mutuum facere.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.256\">Magnus Majestatis Tuae cancellarius ex locis Rheno adsitis Albi propiora petens, cum tutissimum per Galliam iter judicaret, regi id significavit et <span class=\"rpername\" title=\"Richelieu (1585-1642)\">cardinali Riceliaco</span> expositis consilii sui gravissimis causis, simul an iter, qua brevissimum deproperare deberet, an coram ipsis conspectu colloquioque jungi arbitrii faciens ipsorum; qui ita ostenderunt desiderio ipsius videndi teneri, ut tamen omnia ipsi ad deliberandum integra servaverint. Interea paratur et hospitium ministeriaque regia eo apparatu, qui satis conspicuum omnibus faciat, quanti in hoc regno fiat Majestatis Tuae amicitia.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.048\">De novando tamen federe cum Majestate Tua quid exspectare debeamus, ne nunc quidem cum cardinali collocutus certo adfirmare possum, nisi quod in Gallia saepe multum profici non festinando didici.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.032\">Deum rogo, Serenissima ac Potentissima Regina, Domina Clementissima, ut Majestati Tuae omnia secundissima largiatur.</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, 19/29 Martii, 1635.</p>\n<p lang=\"la\" n=\"p7\" r=\"1.326\">Tuae sacratissimae Majestati obedientissimus subditus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n"
+}

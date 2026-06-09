@@ -1,0 +1,79 @@
+{
+    "pid": "groo001/5928",
+    "meta": {
+        "pid": "groo001/5928",
+        "appendices": [
+            "groo001/5928-01"
+        ],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1642-10-20",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "regi",
+            "literis"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1642-10-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/5928"
+            },
+            {
+                "score": "84%",
+                "title": "1643-09-19 (Kristina, queen of Sweden - Oostenrijk, Anna van)",
+                "id": "groo001/6434-02"
+            },
+            {
+                "score": "81%",
+                "title": "1635-03-23 (Groot, Hugo de - Sprecher von Bernegg, Fortunatus)",
+                "id": "groo001/2023"
+            },
+            {
+                "score": "81%",
+                "title": "1621-08-13 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0676"
+            },
+            {
+                "score": "81%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "81%",
+                "title": "1631-07-25 (Groot, Willem de - Wicquefort, Joachim de)",
+                "id": "groo001/1666-01"
+            },
+            {
+                "score": "81%",
+                "title": "1636-07-09 (Oxenstierna, Axel - Chevri\u00e8res, Melchior Mitte de)",
+                "id": "groo001/2724-01"
+            },
+            {
+                "score": "81%",
+                "title": "1638-01-23 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3432"
+            },
+            {
+                "score": "81%",
+                "title": "1637-08-29 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/3227"
+            },
+            {
+                "score": "80%",
+                "title": "1621-01-15 (Groot, Hugo de - Aubery du Maurier, Benjamin)",
+                "id": "groo001/0613"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.155\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span> [Dei gratia Suecorum, Gothorum Waldalorumque designata regina et princeps haereditaria, magna princeps Finlandiae, dux Esthoniae et Careliae Ingriaeque domina], etc., gratiam et favorem nostrum singularem.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.028\">Nobilis et magnifice nobis sincere fidelis,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.300\">Significavit nobis non ita pridem suis ad nos literis serenissimus Galliarum rex matrem suam fato functam. Proinde convenientissimum duximus illi qua nos intercedit amicitiae, literis nostris acerbitatem illius casus prodere. Eas necesse est ut ea qua condecet doloris affectusque nostri testificatione regi exhibeas, adiungendo illi quem nostro nomine testaris\nmaestitia vota pro successu ac felicitate rei communis precandoque ut Deus Optimus Maximus multa etiamnum iis quae per hoc tempus communi bono ac exitio hostium regi indulserat, in honorem nominis sui mutuamque felicitatem adiicere velit.</p>\n<p lang=\"nl\" n=\"p4\" r=\"1.079\">Hisce te Deo clementer commendamus,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.097\">M[atthias] S[oop], G[ustavus] H[orn], C[laudius] F[lemingh],\n<br/>A[xelius] O[xenstierna], G[abriel] Oxenst[ierna].</p>\n<p lang=\"it\" n=\"p6\" r=\"1.133\">Dabamus [in regia nostra Stockholmensi, 10 die Octobris anno 1642].</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"?\" n=\"p7\" r=\"1.047\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Ad <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span> concernentes consolatorias ad regem Galliae super obitu matris eius. Datum Stockholm, anno 1642, October 10.</p>\n</div>\n"
+}

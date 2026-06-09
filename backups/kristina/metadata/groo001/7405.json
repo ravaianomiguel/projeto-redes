@@ -1,0 +1,84 @@
+{
+    "pid": "groo001/7405",
+    "meta": {
+        "pid": "groo001/7405",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1645-04-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "uxori",
+            "aurelianensis",
+            "catalania",
+            "duci",
+            "plurimum",
+            "exercitum",
+            "regina",
+            "ducis",
+            "dux"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-04-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7405"
+            },
+            {
+                "score": "92%",
+                "title": "1643-06-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6247"
+            },
+            {
+                "score": "92%",
+                "title": "1644-01-23 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6666"
+            },
+            {
+                "score": "92%",
+                "title": "1643-07-25 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6334"
+            },
+            {
+                "score": "92%",
+                "title": "1643-08-22 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6379"
+            },
+            {
+                "score": "91%",
+                "title": "1643-11-28 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6561"
+            },
+            {
+                "score": "91%",
+                "title": "1643-06-13 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/6259"
+            },
+            {
+                "score": "91%",
+                "title": "1645-04-22 (Groot, Hugo de - Rosenhane, Schering)",
+                "id": "groo001/7423"
+            },
+            {
+                "score": "91%",
+                "title": "1641-04-06 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/5131"
+            },
+            {
+                "score": "91%",
+                "title": "1644-12-24 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7207"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac potentissima regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.319\">Valedixi regi, reginae regenti, <span class=\"rpername\" title=\"Nassau, Frederik Hendrik van (1584-1647)\">duci Aurelianensi</span> et uxori eius, <span class=\"rpername\" title=\"Bourbon, Henri II de (1588-1648)\">principi Condaeo</span> et uxori eius, <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">duci Anguiano</span> et huius itidem uxori, filiae <span class=\"upername\">ducis Aurelianensis</span>, uxori <span class=\"upername\">ducis Longovillani</span>. Omnes plurimum desiderant amari ab augusta tua Maiestate. Laetantur de eius victoriis sperantque per eius et felicitatem et bonitatem\npacem redituram orbi christiano. Quod tanto magis nunc optandum est, quod videamus communem christianismi hostem id serio agere, ut dissidia nostra in suam vertat occasionem.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.126\"><span class=\"upername\">Dux Aurelianensis</span> ad exercitum in Flandria ibit, ut puto, hoc mense exacto, serius aliquanto ad Germanicum exercitum <span class=\"rpername\" title=\"Bourbon, Louis II de (1621-1686)\">dux Anguianus</span>. Galli in Catalania Rosas, in Lotharingia Mottam obsident; damnum aliquod, sed non grave, in Catalania accepere. Cardinales omnes qui Romae nuper facti sunt Hispano favent.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.208\">Deus, serenissima ac potentissima regina, domina clementissima, augustam Maiestatem tuam servet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p5\" r=\"1.177\">augustae Maiestatis tuae obedientissimus subditus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.000\">Lutetiae, XX[I]X Martii/VIII Aprilis 1645.</p>\n</div>\n<p lang=\"la\" n=\"p7\" r=\"1.140\">Etiam <span class=\"rpername\" title=\"Henrietta Maria, queen of England (1609-1669)\">regina Angliae</span>, pro rebus malis satis bene valens, plurimum se Maiestati tuae commendat.</p>\n</div>\n<div class=\"para\">\n<p lang=\"fr\" n=\"p8\" r=\"1.067\"><span class=\"i\">Bovenaan de brief in de eerste copie te Leipzig:</span> Argumentum. Valedictiones plures recenset. Gallorum duces et exercitus. Cardinales recenter creatos Hispano favere ait.</p>\n</div>\n"
+}

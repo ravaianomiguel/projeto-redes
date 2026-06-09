@@ -1,0 +1,81 @@
+{
+    "pid": "groo001/7306",
+    "meta": {
+        "pid": "groo001/7306",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1645-02-11",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "favent",
+            "maiestatem",
+            "maiestatis",
+            "armis",
+            "daniae",
+            "summa"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1645-02-11 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7306"
+            },
+            {
+                "score": "91%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "90%",
+                "title": "1638-08-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3707"
+            },
+            {
+                "score": "89%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            },
+            {
+                "score": "89%",
+                "title": "1645-01-28 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7279"
+            },
+            {
+                "score": "89%",
+                "title": "1643-01-03 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6021"
+            },
+            {
+                "score": "89%",
+                "title": "1639-05-14 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4109"
+            },
+            {
+                "score": "89%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "89%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "88%",
+                "title": "1640-06-19 (Groot, Hugo de - Scudamore, John)",
+                "id": "groo001/4700"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac potentissima regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.295\">Legi summa cum voluptate scriptum in Suedia Germanico sermone editum contra Danorum scripta. Vidi et documenta quae isti scripto sunt addita, continentia historiam rerum quas <span class=\"rpername\" title=\"Christiaan IV, king of Denmark (1577-1648)\">Daniae rex</span> gessit in pacis negotio et quibus commercia foederaque turbavit. Nemo erit qui istis lectis addubitet, quin summa necessitas augustam Maiestatem tuam adegerit ad vitandam armis et vim et fraudes, nisi qui <span class=\"upername\">Daniae regi</span> favent. Favent autem ei nonnulli, non quod eum ament - quid enim fecit ut amaretur? -, sed quod alio vellent verti omnes vires Maiestatis tuae, aut etiam quod successibus eius invideant. Plane\nconfido\nfuturum, ut et alii sua arma iungant cum armis Maiestatis tuae, quo sic et honestior et tutior et in commune utilior pax paretur.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.203\">Deus id velit idemque, serenissima ac potentissima regina, domina clementissima, in rebus omnibus Maiestatem tuam beet atque felicitet,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p4\" r=\"1.177\">augustae Maiestatis tuae obedientissimus subditus,\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p5\" r=\"1.000\">Lutetiae, I/XI\u2039I\u203a Februarii 1645.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p6\" r=\"1.091\"><span class=\"i\">Bovenaan de brief in de eerste copie te Leipzig:</span> Argumentum. Invectiva est in Danos. Manifestum Suecicum contra illos laudat.</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "pid": "groo001/6485",
+    "meta": {
+        "pid": "groo001/6485",
+        "appendices": [
+            "groo001/6485-01",
+            "groo001/6485-02"
+        ],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1643-10-17",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "geer"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-10-17 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6485"
+            },
+            {
+                "score": "83%",
+                "title": "1643-09-19 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6434"
+            },
+            {
+                "score": "82%",
+                "title": "1643-09-10 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6414"
+            },
+            {
+                "score": "81%",
+                "title": "1642-03-06 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/5631"
+            },
+            {
+                "score": "81%",
+                "title": "1642-12-25 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6013"
+            },
+            {
+                "score": "81%",
+                "title": "1643-06-27 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6289"
+            },
+            {
+                "score": "81%",
+                "title": "1644-05-28 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6883"
+            },
+            {
+                "score": "78%",
+                "title": "1643-06-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6274"
+            },
+            {
+                "score": "77%",
+                "title": "1643-01-17 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6044"
+            },
+            {
+                "score": "77%",
+                "title": "1643-08-07 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6350"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.866\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span>, etc., gratiam et favorem nostrum singularem.</p>\n<p lang=\"?\" n=\"p2\" r=\"1.028\">Nobilis et magnifice nobis sincere fidelis,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.309\">Commendavimus literis nostris regi ac reginae regenti subditi nostri, <span class=\"rpername\" title=\"Geer, Louis de (1587-1652)\">Ludovici de Geer</span>, desideria ac petita, ut tibi ex adiuncto exemplari earundem literarum fusius patebit.\nMandamus tibi proinde ut literas nostras recte adhibeas ac annitaris quibus condecet rationibus eo permovere reginam regisque ministros, ut dicto <span class=\"rpername\" title=\"Geer, Louis de (1587-1652)\">de Geer</span> in iis quae pro eo petivimus quantum umquam fieri potest, satisfiat, utendo in iis informatione eorum quos a parte sua hoc in negotio usurus erit. Hoc ipso feceris quod voluntati nostrae convenit,</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.098\">sacrae regiae Maiestatis regnique Sueciae [respective tutores et administratores],</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.017\">P[etrus] B[rahe], G[ustavus] H[orn], C[laudius] F[lemingh], A[xelius] O[xenstierna],\n<br/>G[abriel] Ofxenstierna].</p>\n<p lang=\"la\" n=\"p6\" r=\"1.069\">Dabamus, etc.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.083\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Ad <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>, ut intercessionales pro <span class=\"rpername\" title=\"Geer, Louis de (1587-1652)\">Ludovico de Geer</span> offerat regi et reginae regenti Galliae. Datum Stockholm, anno 1643, October 7. L. Canth[er].</p>\n</div>\n"
+}

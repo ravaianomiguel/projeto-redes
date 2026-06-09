@@ -1,0 +1,79 @@
+{
+    "pid": "groo001/6289",
+    "meta": {
+        "pid": "groo001/6289",
+        "appendices": [
+            "groo001/6289-01"
+        ],
+        "sender": "Kristina, queen of Sweden (1626-1689)",
+        "recipient": "Groot, Hugo de (1583-1645)",
+        "senderLoc": "Stockholm (se)",
+        "recipientLoc": "[Paris (fr)]",
+        "extra": {},
+        "date": "1643-06-27",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "regi",
+            "regem"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1643-06-27 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6289"
+            },
+            {
+                "score": "87%",
+                "title": "1643-09-19 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6434"
+            },
+            {
+                "score": "86%",
+                "title": "1642-03-06 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/5631"
+            },
+            {
+                "score": "85%",
+                "title": "1643-01-17 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6044"
+            },
+            {
+                "score": "84%",
+                "title": "1643-09-10 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6414"
+            },
+            {
+                "score": "84%",
+                "title": "1644-05-28 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6883"
+            },
+            {
+                "score": "84%",
+                "title": "1642-12-25 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6013"
+            },
+            {
+                "score": "83%",
+                "title": "1643-06-20 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6274"
+            },
+            {
+                "score": "81%",
+                "title": "1643-10-17 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6485"
+            },
+            {
+                "score": "80%",
+                "title": "1643-08-07 (Kristina, queen of Sweden - Groot, Hugo de)",
+                "id": "groo001/6350"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"la\" n=\"p1\" r=\"1.145\"><span class=\"rpername\" title=\"Kristina, queen of Sweden (1626-1689)\">Christina</span> Dei gratia Suecorum, Gothorum Wandalorumque designata regina et princeps hereditaria, magna princeps Finlandiae, dux Esthoniae et Careliae Ingriaeque domina, etc., gratiam et favorem nostrum singularem.</p>\n<p lang=\"la\" n=\"p2\" r=\"1.070\">Nobilis ac magnifice nobis sincere fidelis,</p>\n</div>\n<p lang=\"la\" n=\"p3\" r=\"1.373\">Eodem fere tempore quo ad nos perlatum est supremum vitae diem obiisse christianissimum regem Galliae, nuntiatur nobis de insigni victoria quam dux Anguinensis ad Rocrocium obtinuit de <span class=\"rpername\" title=\"Melo, Francisco de (1597-1651)\">Melone</span> generali et exercitu Hispanico. Igitur postquam iam nuper\ntibi mandavimus ut dolorem nostrum filio novo regi et huius matri reginae testeris, hisce tibi mandamus ut gratuleris christianissimo regi tam insignem victoriam; quo nomine tibi mittimus hasce fidei pro te literas ad regem scriptas, quarum exemplum vides ex adiecto apographo.</p>\n<p lang=\"fr\" n=\"p4\" r=\"1.122\">Atque hisce divinae te protectioni clementer commendamus, sacrae regiae Maiestatis regnique Sueciae respective tutores et administratores,</p>\n<div class=\"closer\">\n<p lang=\"?\" n=\"p5\" r=\"1.039\"><span class=\"rpername\" title=\"Brahe, Per (1602-1680)\">Petrus Brahe</span>, comes in Wissingsborg, R.S. drotzetus, m.pp.\n<br/><span class=\"rpername\" title=\"Horn, Gustav Karlsson (1592-1657)\">Gustavus Horn</span>, loco R.S. marschallii.\n<br/><span class=\"rpername\" title=\"Fleming, Clas Larsson (1592-1644)\">Claudius Flemingh</span>, loco R.S. ammiralii, m.propria.\n<br/><span class=\"rpername\" title=\"Oxenstierna, Axel (1583-1654)\">Axelius Oxenstierna</span>, R.S. cancellarius, m.p.\n<br/><span class=\"upername\">Gabriel Oxenstierna</span>, liber baro in Moereby et Lindholm, etc.,\n<br/>R.S. thesaurarius, m.p.</p>\n<p lang=\"it\" n=\"p6\" r=\"1.416\">Dabantur in regia nostra Stocholmensi, die 17 Iunii anno 1643.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"nl\" n=\"p7\" r=\"1.217\"><span class=\"i\">Bovenaan de brief schreef <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Grotius</span>:</span> Rec. 4 Aug.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.136\"><span class=\"i\">Bovenaan de copie te Stockholm:</span> Ad legatum dominum <span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">Hugonem Grotium</span>, ut nomine suae regiae Maiestatis gratuletur christianissimo regi de obtenta ad Rocrocium victoria. Datum Stockholm, anno 1643, Iunius 17. A. G[yldenclau].</p>\n</div>\n"
+}

@@ -1,0 +1,79 @@
+{
+    "pid": "groo001/4482",
+    "meta": {
+        "pid": "groo001/4482",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1640-01-21",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "pecuniarum",
+            "unde",
+            "pecunia",
+            "tempore"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1640-01-21 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4482"
+            },
+            {
+                "score": "90%",
+                "title": "1635-03-30 (Groot, Hugo de - Camerarius, Ludwig)",
+                "id": "groo001/2037"
+            },
+            {
+                "score": "89%",
+                "title": "1644-10-08 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/7083"
+            },
+            {
+                "score": "89%",
+                "title": "1638-12-11 (Groot, Hugo de - M\u00fcller, Georg)",
+                "id": "groo001/3885"
+            },
+            {
+                "score": "89%",
+                "title": "1644-08-06 (Groot, Hugo de - Oxenstierna, Johan Axelsson)",
+                "id": "groo001/6993"
+            },
+            {
+                "score": "89%",
+                "title": "1645-01-28 (Groot, Hugo de - Appelboom, Harald Andersson)",
+                "id": "groo001/7284"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-20 (Groot, Hugo de - Oxenstierna, Axel)",
+                "id": "groo001/2188"
+            },
+            {
+                "score": "89%",
+                "title": "1638-08-07 (Groot, Hugo de - Salvius, Johan Adler)",
+                "id": "groo001/3714"
+            },
+            {
+                "score": "89%",
+                "title": "1639-09-17 (Groot, Hugo de - Camerarius, Joachim)",
+                "id": "groo001/4296"
+            },
+            {
+                "score": "89%",
+                "title": "1635-07-27 (Groot, Hugo de - Schmalz, Peter Abel)",
+                "id": "groo001/2201"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.089\">Serenissima ac potentissima Regina, domina clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.198\">Augescentibus in hac urbe per immensa onera rerum omnium pretiis et magnos sumptus exigente hoc in loco legatione, valde me premit dilata pecuniarum, unde necessitates istae sustinendae sunt, solutio, quod mihi pecuniarum praesentium non est ea abundantia unde praerogationes facere possim eaeque sollicitudines non parum obstant melioribus curis, quibus augustae Majestati Tuae honorique Suedici nominis inservire debeo cupioque. Absunt mihi hoc tempore XIV millia dalerorum imperialium. Ea rogo mihi ex Gallica pecunia aut aliunde percipere liceat utque in posterum statuatur certi aliquid, unde suo tempore habeam quod erogem. Batavica pecunia majores indies moras ac difficultates patietur. Ego nihil malim, Serenissima ac potentissima Regina, domina clementissima, quam omnibus rebus ostendere quam sim,</p>\n<div class=\"closer\">\n<p lang=\"la\" n=\"p3\" r=\"1.210\">Augustae Majestatis tuae obedientissimus subditus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n<p lang=\"?\" n=\"p4\" r=\"1.000\">Lutetiae, 11/21 Ianuarii 1640.</p>\n</div>\n</div>\n"
+}

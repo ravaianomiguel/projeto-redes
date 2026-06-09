@@ -1,0 +1,82 @@
+{
+    "pid": "groo001/1998",
+    "meta": {
+        "pid": "groo001/1998",
+        "appendices": [],
+        "sender": "Groot, Hugo de (1583-1645)",
+        "recipient": "Kristina, queen of Sweden (1626-1689)",
+        "senderLoc": "Paris (fr)",
+        "recipientLoc": "[Stockholm (se)]",
+        "extra": {},
+        "date": "1635-03-08",
+        "extraFields": [],
+        "appendixOf": null,
+        "language": "Latin"
+    },
+    "keywords": {
+        "words": [
+            "majestate",
+            "iussu",
+            "majestatis",
+            "magnus",
+            "verbis",
+            "postquam",
+            "regi"
+        ]
+    },
+    "simLetters": {
+        "letters": [
+            {
+                "score": "100%",
+                "title": "1635-03-08 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/1998"
+            },
+            {
+                "score": "92%",
+                "title": "1635-03-15 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2010"
+            },
+            {
+                "score": "91%",
+                "title": "1645-01-28 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/7279"
+            },
+            {
+                "score": "91%",
+                "title": "1636-04-24 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2565"
+            },
+            {
+                "score": "91%",
+                "title": "1638-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/3550"
+            },
+            {
+                "score": "91%",
+                "title": "1636-03-20 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/2518"
+            },
+            {
+                "score": "91%",
+                "title": "1640-04-14 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/4598"
+            },
+            {
+                "score": "91%",
+                "title": "1644-04-30 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6838"
+            },
+            {
+                "score": "90%",
+                "title": "1641-01-12 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/5004"
+            },
+            {
+                "score": "90%",
+                "title": "1643-02-07 (Groot, Hugo de - Kristina, queen of Sweden)",
+                "id": "groo001/6073"
+            }
+        ]
+    },
+    "text": "\n<div class=\"letter\">\n<div class=\"opener\">\n<p lang=\"it\" n=\"p1\" r=\"1.119\">Serenissima ac potentissima regina, Domina mea clementissima,</p>\n</div>\n<p lang=\"la\" n=\"p2\" r=\"1.209\">Legationis, quam mihi magnus sacratissimae majestatis tuae cancellarius ex potestate, quam ab ea accepit, nuper injunxit, eventum qua debeo fide renuntiaturus hoc primum significandum habeo solennia omnia honorifice peracta. Nam et marescallus Franciae <span class=\"rpername\" title=\"Estr\u00e9es, Fran\u00e7ois Annibal d' (1573-1670)\">Detraeus</span> in urbem me regio iussu deduxit et iussu eodem dux Mercaeurius, <span class=\"rpername\" title=\"Vend\u00f4me, C\u00e9sar de (1594-1665)\">ducis Verdocinensis</span> filius, obviam mihi factus me perduxit ad regem, qui Silvanecti erat, qui et comiter me excepit postquam transivi per armatas cohortes praetorias, qui magnus heic honos habetur, et audivit benigne iisque respondit verbis, quae spem mihi facerent boni et honesti foederis.</p>\n<p lang=\"la\" n=\"p3\" r=\"1.543\">Veneti legati magnam in majestatem tuam reverentiam multis cum factis testatam satis praedicare nequeo.</p>\n<p lang=\"la\" n=\"p4\" r=\"1.399\">Nobiles hic Poloni omnes cum sacratissima majestate tua bellum magis quam inducias loquuntur. Sunt et qui, si quid imperatori humanitus eveniat, ei regi fastigium Caesareum votis aut tacito etiam ambitu destinent, ut remoto ab omni religionum studio odioque.</p>\n<p lang=\"la\" n=\"p5\" r=\"1.216\">Ego postquam cardinalem ducem <span class=\"rpername\" title=\"Richelieu (1585-1642)\">Riceliacum</span> principesque regii sanguinis - id enim mihi restat - videro propiusque et res introspexero et animos Gallorum, certiora etiam tuae regiae Majestati potero significare. Nunc illo contentus ero regi amicitiae constantiam a tua Majestate meis oblatam verbis nuntiumque prosperae valetudinis ac rerum tuae Majestatis fuisse gratissima.</p>\n<p lang=\"?\" n=\"p6\" r=\"1.018\">Deus, Serenissima ac Potentissima Regina ac Domina mea Clementissima, solium Tuae Majestatis stabiliat bono publico Suediae orbisque Christiani.</p>\n<div class=\"closer\">\n<p lang=\"it\" n=\"p7\" r=\"1.061\">XXVII Febr./VIII Martii MDCXXXV, Lutetiae.</p>\n<p lang=\"la\" n=\"p8\" r=\"1.235\">Sacratissimae Majestatis tuae humillimus\n<br/>obedientissimusque subditus\n<br/><span class=\"rpername\" title=\"Groot, Hugo de (1583-1645)\">H. Grotius</span>.</p>\n</div>\n</div>\n<div class=\"para\">\n<p lang=\"la\" n=\"p9\" r=\"1.181\"><span class=\"i\">Adres:</span> Serenissimae ac Potentissimae Reginae Christinae, Reginae Sueciae, Gothorum, Vandalorum etc.</p>\n</div>\n"
+}
